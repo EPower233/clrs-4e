@@ -1,0 +1,15 @@
+# Solution to Exercise 22.5-3
+
+原版第 329 页 · [中文](../zh/clrs-sup-3-s-22-5-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+If δ(s, u) = ∞, then δ(s, v) ≤ δ(s, u), so that δ(s, v) ≤ δ(s, u) + w(u, v). If δ(s, v) = ∞, then δ(s, u) must also equal ∞, because otherwise there would be a path s ⇝ u → v and δ(s, v) would be finite.
+
+<a id="b1"></a>
+
+If δ(s, u) = −∞, then δ(s, u) + w(u, v) = −∞, so that there is a path s ⇝ u → v with weight −∞. If δ(s, v) = −∞, then δ(s, v) ≤ δ(s, u), so that δ(s, v) ≤
+
+<a id="b2"></a>
+
+δ(s, u) + w(u, v).

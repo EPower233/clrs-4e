@@ -1,0 +1,11 @@
+# Solution to Exercise 6.4-1
+
+原版第 78 页 · [中文](../zh/clrs-sup-3-s-6-4-1.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+> <strong><em>This solution is also posted publicly</em></strong>
+
+<a id="b1"></a>
+
+![Diagram from Solution to Exercise 6.4-1](../../assets/supfig/c145.svg)

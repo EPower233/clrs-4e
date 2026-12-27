@@ -1,0 +1,17 @@
+# 练习 4.4-3 解答
+
+原版第 89 页 · [English](../en/clrs-sup-2-s-4-4-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+为了用代入法证明 T(n) = Ω(n lg n)，我们猜测 T(n) ≥ dn lg n，其中 d &gt; 0 为待选的常数。设 c &gt; 0 是递归式中 Θ(n) 项的常数，得到
+
+<a id="b1"></a>
+
+$$
+\begin{aligned}T(n)&=T(n/3)+T(2n/3)+cn\\&\ge(dn/3)\lg(n/3)+(2dn/3)\lg(2n/3)+cn\\&=(dn/3)\lg n-(dn/3)\lg 3+(2dn/3)\lg n+(2dn/3)\lg(2/3)+cn\\&=dn\lg n-(dn/3)\lg 3+(2dn/3)\lg(2/3)+cn\\&\ge dn\lg n\end{aligned}
+$$
+
+<a id="b2"></a>
+
+只要 −(dn/3) lg 3 + (2dn/3) lg(2/3) + cn ≥ 0 即可。这个要求等价于 d ≤ c/((1/3) lg 3 − (2/3) lg(2/3))。由于右端的分母为正，可以选出这样的 d &gt; 0。因此，T(n) = Ω(n lg n)。又因为教材已经证明了 T(n) = O(n lg n)，所以 T(n) = Θ(n lg n)。

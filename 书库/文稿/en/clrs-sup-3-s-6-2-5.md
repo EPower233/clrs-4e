@@ -1,0 +1,7 @@
+# Solution to Exercise 6.2-5
+
+原版第 75 页 · [中文](../zh/clrs-sup-3-s-6-2-5.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+The heap doesn’t change because by [Exercise 6.1-8](clrs-6-1.md#b26), node i is a leaf for i &gt; A.heap-size/2.

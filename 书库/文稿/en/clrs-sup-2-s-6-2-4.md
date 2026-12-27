@@ -1,0 +1,7 @@
+# Solution to Exercise 6.2-4
+
+原版第 139 页 · [中文](../zh/clrs-sup-2-s-6-2-4.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+The heap doesn’t change because line 8 of `MAX-HEAPIFY` finds that <em>largest</em> = i.

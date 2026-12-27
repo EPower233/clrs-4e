@@ -1,0 +1,7 @@
+# Solution to Exercise 3.3-6
+
+原版第 28 页 · [中文](../zh/clrs-sup-3-s-3-3-6.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+lg<sup>∗</sup>(lg n) is asymptotically larger because lg<sup>∗</sup>(lg n) = lg<sup>∗</sup> n − 1.

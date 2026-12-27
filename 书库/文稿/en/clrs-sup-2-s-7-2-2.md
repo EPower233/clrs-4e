@@ -1,0 +1,11 @@
+# Solution to Exercise 7.2-2
+
+原版第 161 页 · [中文](../zh/clrs-sup-2-s-7-2-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+When all elements of array A have the same value, every split of partition yields a maximally unbalanced partition. The recurrence for the running time is then
+
+<a id="b1"></a>
+
+T(n) = T(n − 1) + Θ(n) = Θ(n<sup>2</sup>).

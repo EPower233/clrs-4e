@@ -1,0 +1,14 @@
+# Solution to Exercise 14.2-2
+
+原版第 183 页 · [中文](../zh/clrs-sup-3-s-14-2-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+```
+MATRIX-CHAIN-MULTIPLY(A, s, i, j)
+  if j > i
+    X = MATRIX-CHAIN-MULTIPLY(A, s, i, s[i, j])
+    Y = MATRIX-CHAIN-MULTIPLY(A, s, s[i, j] + 1, j)
+    return MATRIX-MULTIPLY(X, Y)
+  else return A_{i}
+```

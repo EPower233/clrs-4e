@@ -1,0 +1,22 @@
+# Solution to Exercise 22.3-4
+
+原版第 322 页 · [中文](../zh/clrs-sup-3-s-22-3-4.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+```
+DIJKSTRA(G, w, s)
+  INITIALIZE-SINGLE-SOURCE(G, s)
+  S = ∅
+  Q = ∅
+  INSERT(Q, s)
+  while Q ≠ ∅
+    u = EXTRACT-MIN(Q)
+    S = S ∪ {u}
+    for each vertex v in G.Adj[u]
+      if v.d == ∞
+        INSERT(Q, v)
+      RELAX(u, v, w)
+      if the call of RELAX decreased v.d
+        DECREASE-KEY(Q, v, v.d)
+```

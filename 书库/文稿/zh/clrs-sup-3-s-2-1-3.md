@@ -1,0 +1,7 @@
+# 练习 2.1-3 解答
+
+原版第 11 页 · [English](../en/clrs-sup-3-s-2-1-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+在 `INSERTION-SORT` 的第 5 行，把判断条件 A\[j\] &gt; key 改为 A\[j\] &lt; key。

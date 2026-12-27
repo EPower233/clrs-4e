@@ -1,0 +1,7 @@
+# Solution to Exercise 8.2-7
+
+原版第 101 页 · [中文](../zh/clrs-sup-3-s-8-2-7.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Modify the counting array C to be C\[0: 10<sup>d</sup>k + 1\], initializing all entries to 0. Everywhere that C\[A\[j\]\] appears in `COUNTING-SORT`, change it to C\[A\[j\] ⋅ 10<sup>d</sup>\].

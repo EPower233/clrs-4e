@@ -1,0 +1,7 @@
+# Solution to Exercise 25.3-3
+
+原版第 660 页 · [中文](../zh/clrs-sup-2-s-25-3-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+For an edge (l, r) to leave the directed equality subgraph, we must have l.h′ + r.h′ &gt; l.h + r.h. This can happen only if l ∈ V − T and r ∈ F<sub>R</sub>.

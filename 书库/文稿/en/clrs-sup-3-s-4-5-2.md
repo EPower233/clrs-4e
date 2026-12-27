@@ -1,0 +1,7 @@
+# Solution to Exercise 4.5-2
+
+原版第 45 页 · [中文](../zh/clrs-sup-3-s-4-5-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+We need to find the largest integer a such that log<sub>4</sub> a &lt; lg 7. The answer is a = 48.

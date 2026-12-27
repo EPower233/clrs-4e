@@ -1,0 +1,7 @@
+# Solution to Exercise 22.4-11
+
+原版第 329 页 · [中文](../zh/clrs-sup-3-s-22-4-11.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+In each difference constraint, replace b<sub>k</sub> by ⌊b<sub>k</sub>⌋. Then solve the resulting system. After all, if x<sub>j</sub> and x<sub>i</sub> are integers such that x<sub>j</sub> − x<sub>i</sub> ≤ b<sub>k</sub>, then x<sub>j</sub> − x<sub>i</sub> is an integer value, and it is at most ⌊b<sub>k</sub>⌋.

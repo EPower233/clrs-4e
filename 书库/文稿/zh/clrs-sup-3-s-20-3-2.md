@@ -1,0 +1,7 @@
+# 练习 20.3-2 解答
+
+原版第 285 页 · [English](../en/clrs-sup-3-s-20-3-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+![Diagram from Solution to Exercise 20.3-2](../../assets/supfig/c176.svg)

@@ -1,0 +1,7 @@
+# Solution to Exercise 24.2-4
+
+原版第 357 页 · [中文](../zh/clrs-sup-3-s-24-2-4.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+({s, v<sub>1</sub>, v<sub>2</sub>, v<sub>4</sub>}, {v<sub>3</sub>, t}) is the minimum cut for the flow. The augmenting path in part (c) cancels flow previously shipped from v<sub>2</sub> to v<sub>1</sub> in part (b).

@@ -1,0 +1,7 @@
+# Solution to Exercise 6.5-5
+
+原版第 80 页 · [中文](../zh/clrs-sup-3-s-6-5-5.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Setting the key of the inserted object to −∞ avoids the “new key is smaller than current key” error in `MAX-HEAP-INCREASE-KEY`.

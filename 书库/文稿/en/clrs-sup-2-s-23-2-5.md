@@ -1,0 +1,33 @@
+# Solution to Exercise 23.2-5
+
+原版第 593–594 页 · [中文](../zh/clrs-sup-2-s-23-2-5.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+The alternative definition of Π is incorrect. Try it on the following matrix W:
+
+<a id="b1"></a>
+
+$$
+\begin{pmatrix}0&1&\infty&\infty\\\infty&0&-3&1\\\infty&3&0&4\\\infty&\infty&\infty&0\end{pmatrix}.
+$$
+
+<a id="b2"></a>
+
+The resulting Π matrix should be
+
+<a id="b3"></a>
+
+$$
+\begin{pmatrix}\mathrm{NIL}&1&2&2\\\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&3\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}\end{pmatrix},
+$$
+
+<a id="b4"></a>
+
+but instead comes to
+
+<a id="b5"></a>
+
+$$
+\begin{pmatrix}\mathrm{NIL}&\mathrm{NIL}&2&\mathrm{NIL}\\\mathrm{NIL}&\mathrm{NIL}&2&\mathrm{NIL}\\\mathrm{NIL}&\mathrm{NIL}&2&\mathrm{NIL}\\\mathrm{NIL}&\mathrm{NIL}&2&\mathrm{NIL}\end{pmatrix}.
+$$

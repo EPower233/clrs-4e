@@ -1,0 +1,7 @@
+# Solution to Exercise 8.2-6
+
+原版第 181 页 · [中文](../zh/clrs-sup-2-s-8-2-6.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Compute the C array as is done in counting sort. The number of integers in the range \[a: b\] is C\[b\] − C\[a − 1\], where we interpret C\[−1\] as 0.

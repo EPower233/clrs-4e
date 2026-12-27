@@ -1,0 +1,17 @@
+# Solution to Exercise 4.4-2
+
+原版第 43 页 · [中文](../zh/clrs-sup-3-s-4-4-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+We guess that L(n) ≥ dn, where d &gt; 0 is a constant that we will choose. We have
+
+<a id="b1"></a>
+
+$$
+\begin{aligned}L(n)&=L(n/3)+L(2n/3)\\&\ge dn/3+2dn/3\\&=dn.\end{aligned}
+$$
+
+<a id="b2"></a>
+
+Choosing d &gt; 0 so that L(n) ≥ dn for all n &lt; n<sub>0</sub> finishes the proof.

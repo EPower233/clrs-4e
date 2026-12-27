@@ -1,0 +1,19 @@
+# Solution to Exercise 3.3-2
+
+原版第 58 页 · [中文](../zh/clrs-sup-2-s-3-3-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Equation (3.3) gives ⌊αn⌋ = − ⌈−αn⌉, so that ⌊αn⌋ + ⌈−αn⌉ = 0. Thus, we have
+
+<a id="b1"></a>
+
+⌊αn⌋ + ⌈(1 − α)n⌉ = ⌊αn⌋ + ⌈n − αn⌉
+
+<a id="b2"></a>
+
+= ⌊αn⌋ + ⌈−αn⌉ + n (by equation (3.10))
+
+<a id="b3"></a>
+
+= n (⌊αn⌋ + ⌈−αn⌉ = 0).

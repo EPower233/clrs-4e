@@ -1,0 +1,7 @@
+# Solution to Exercise 4.5-3
+
+原版第 91 页 · [中文](../zh/clrs-sup-2-s-4-5-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Here, we have $n^{\log_{b}a}=n^{\lg1}=n^{0}$. Since the driving function is Θ(n<sup>0</sup>), case 2 of the master theorem applies with k = 0. The solution is T(n) = Θ(lg n).

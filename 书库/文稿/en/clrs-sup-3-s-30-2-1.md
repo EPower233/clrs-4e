@@ -1,0 +1,23 @@
+# Solution to Exercise 30.2-1
+
+原版第 395 页 · [中文](../zh/clrs-sup-3-s-30-2-1.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+By the cancellation lemma,
+
+<a id="b1"></a>
+
+$$
+\begin{aligned}\omega^{n/2}_{n}&=\omega^{2n/2}_{2n}\\&=\omega^{n}_{2n}\end{aligned}
+$$
+
+<a id="b2"></a>
+
+= ω<sub>2</sub>
+
+<a id="b3"></a>
+
+$$
+\begin{aligned}&=e^{2\pi i/2}\\&=e^{\pi i}\\&=-1.\end{aligned}
+$$

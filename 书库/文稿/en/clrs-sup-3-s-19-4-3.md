@@ -1,0 +1,7 @@
+# Solution to Exercise 19.4-3
+
+原版第 270 页 · [中文](../zh/clrs-sup-3-s-19-4-3.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+Since every rank is at most ⌊lg n⌋, the number of bits needed to store a rank is ⌊lg ⌊lg n⌋⌋ + 1, which is the same as ⌊lg lg n⌋ + 1.

@@ -1,0 +1,15 @@
+# Solution to Exercise 10.1-1
+
+原版第 130 页 · [中文](../zh/clrs-sup-3-s-10-1-1.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+We can construct the binary representation of the (lg m + lg n)-bit index as
+
+<a id="b1"></a>
+
+⟨i<sub>lgm−1</sub>, j<sub>lg n−1</sub>, i<sub>lgm−2</sub>, …, i<sub>0</sub>, j<sub>lg n−2</sub>, …, j<sub>0</sub>⟩.
+
+<a id="b2"></a>
+
+The two most significant bits in block order correspond to the block row and column. These bits come from the most significant bits of the row and column numbers i and j. The relative orderings within each block remain the same as in the full matrix, so that the rest of the bits are the lg m − 1 least significant bits of i followed by the lg n − 1 least significant bits of j.

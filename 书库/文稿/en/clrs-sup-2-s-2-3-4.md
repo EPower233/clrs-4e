@@ -1,0 +1,21 @@
+# Solution to Exercise 2.3-4
+
+原版第 36 页 · [中文](../zh/clrs-sup-2-s-2-3-4.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+The base case is when n = 2, and we have n lg n = 2 lg 2 = 2 ⋅ 1 = 2.
+
+<a id="b1"></a>
+
+For the inductive step, our inductive hypothesis is that T(n/2) = (n/2) lg(n/2). Then
+
+<a id="b2"></a>
+
+$$
+\begin{aligned}T(n)&=2T(n/2)+n\\&=2(n/2)\lg(n/2)+n\\&=n(\lg n-1)+n\\&=n\lg n-n+n\\&=n\lg n,\end{aligned}
+$$
+
+<a id="b3"></a>
+
+which completes the inductive proof for exact powers of 2.
