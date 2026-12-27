@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-2-s-14-2-2",[{"p":349,"k":"code","e":"MATRIX-CHAIN-MULTIPLY(A, s, i, j)\n  if j &gt; i\n    X = MATRIX-CHAIN-MULTIPLY(A, s, i, s[i, j])\n    Y = MATRIX-CHAIN-MULTIPLY(A, s, s[i, j] + 1, j)\n    return MATRIX-MULTIPLY(X, Y)\n  else return A<sub>i</sub>"}]);

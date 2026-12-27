@@ -1,0 +1,1 @@
+Reader.load("clrs-1",[{"p":28,"k":"p","e":"What are algorithms? Why is the study of algorithms worthwhile? What is the role of algorithms relative to other technologies used in computers? This chapter will answer these questions.","z":"什么是算法？为什么算法值得研究？与计算机所用的其他技术相比，算法扮演着怎样的角色？本章将回答这些问题。"}]);

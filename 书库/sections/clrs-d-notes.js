@@ -1,0 +1,1 @@
+Reader.load("clrs-d-notes",[{"p":1572,"k":"p","e":"Linear-algebra textbooks provide plenty of background information on matrices. The books by Strang <span class=\"math\">[422, 423]</span> are particularly good.","z":"线性代数教材提供了丰富的矩阵背景知识。Strang 的著作 <span class=\"math\">[422, 423]</span> 尤其出色。"}]);

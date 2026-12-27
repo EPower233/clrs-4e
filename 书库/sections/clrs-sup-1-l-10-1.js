@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-1-l-10-1",[{"p":99,"k":"p","e":"This chapter examines representations of dynamic sets by simple data structures which use pointers. We will look at rudimentary data structures: arrays, matrices, stacks, queues, linked lists, rooted trees.","z":"本章考察如何用涉及指针的简单数据结构表示动态集合。我们将介绍几种基本数据结构：数组、矩阵、栈、队列、链表和有根树。"}]);
