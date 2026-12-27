@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1134" height="222" viewBox="0 0 1134 222" role="img" aria-labelledby="head detail">
+<title id="head">图 7.2 · 划分的四个区域</title><desc id="detail">图 7.2 · 划分的四个区域</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.var{font-style:italic}
+.chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
+.white{fill:white;font-weight:bold}
+</style>
+<defs></defs>
+<rect width="1134" height="222" fill="#fff"/>
+<rect x="23" y="65" width="68" height="60" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="0" data-state="T"/>
+<rect x="91" y="65" width="68" height="60" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="1" data-state="T"/>
+<rect x="159" y="65" width="68" height="60" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="2" data-state="T"/>
+<rect x="227" y="65" width="68" height="60" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="3" data-state="T"/>
+<rect x="295" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="4" data-state="B"/>
+<rect x="363" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="5" data-state="B"/>
+<rect x="431" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="6" data-state="B"/>
+<rect x="499" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="7" data-state="B"/>
+<rect x="567" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="8" data-state="B"/>
+<rect x="635" y="65" width="68" height="60" fill="#abdff7" stroke="none" stroke-width="0" data-cell="9" data-state="B"/>
+<rect x="703" y="65" width="68" height="60" fill="#fbf7e8" stroke="none" stroke-width="0" data-cell="10" data-state="N"/>
+<rect x="771" y="65" width="68" height="60" fill="#fbf7e8" stroke="none" stroke-width="0" data-cell="11" data-state="N"/>
+<rect x="839" y="65" width="68" height="60" fill="#fbf7e8" stroke="none" stroke-width="0" data-cell="12" data-state="N"/>
+<rect x="907" y="65" width="68" height="60" fill="#fbf7e8" stroke="none" stroke-width="0" data-cell="13" data-state="N"/>
+<rect x="975" y="65" width="68" height="60" fill="#fbf7e8" stroke="none" stroke-width="0" data-cell="14" data-state="N"/>
+<rect x="1043" y="65" width="68" height="60" fill="#fff6a2" stroke="none" stroke-width="0" data-cell="15" data-state="P"/>
+<path d="M23 65h1088 M23 125h1088 M23 65v60 M91 65v60 M159 65v60 M227 65v60 M295 65v60 M363 65v60 M431 65v60 M499 65v60 M567 65v60 M635 65v60 M703 65v60 M771 65v60 M839 65v60 M907 65v60 M975 65v60 M1043 65v60 M1111 65v60" fill="none" stroke="#171a20" stroke-width="2.2"/>
+<text x="1077" y="103.7" class="roman var" font-size="30" data-cell-value="15">x</text>
+<path d="M295 61 L295 129" fill="none" stroke="#c82830" stroke-width="7" data-split="4"/>
+<path d="M703 61 L703 129" fill="none" stroke="#c82830" stroke-width="7" data-split="10"/>
+<path d="M1043 61 L1043 129" fill="none" stroke="#c82830" stroke-width="7" data-split="15"/>
+<text x="57" y="43.86" class="roman var" font-size="34" data-pin="p" data-pos="0">p</text>
+<text x="261" y="43.86" class="roman var" font-size="34" data-pin="i" data-pos="3">i</text>
+<text x="737" y="43.86" class="roman var" font-size="34" data-pin="j" data-pos="10">j</text>
+<text x="1077" y="43.86" class="roman var" font-size="34" data-pin="r" data-pos="15">r</text>
+<path d="M31 138 C31 148 134.0 141.33333333333334 159.0 154.0 C184.0 141.33333333333334 287 148 287 138" fill="none" stroke="#171a20" stroke-width="1.9"/>
+<text x="159" y="193.99" class="roman var" font-size="31">≤ x</text>
+<path d="M303 138 C303 148 474.0 141.33333333333334 499.0 154.0 C524.0 141.33333333333334 695 148 695 138" fill="none" stroke="#171a20" stroke-width="1.9"/>
+<text x="499" y="193.99" class="roman var" font-size="31">&gt; x</text>
+<path d="M711 138 C711 148 848.0 141.33333333333334 873.0 154.0 C898.0 141.33333333333334 1035 148 1035 138" fill="none" stroke="#171a20" stroke-width="1.9"/>
+<text x="873" y="195.23" class="chinese" font-size="31">未知</text>
+</svg>

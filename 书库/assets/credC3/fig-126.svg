@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="348" viewBox="0 0 670 348" role="img" aria-label="24.5">
+<title>24.5</title>
+<style>text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+text:not(.ui) { font-family:'Times New Roman', 'Liberation Serif', 'Noto Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', serif; }</style>
+<defs><marker id="cr126m0" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#293548"/></marker></defs>
+<rect width="670" height="348" fill="#ffffff"/>
+<path d="M335 20 L335 328" fill="none" stroke="#bf3c34" stroke-width="2"/>
+<path d="M 69.87 132.08 L 167.42 73.55" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="s&gt;v1" data-flow="11/16"/>
+<path d="M 69.87 161.92 L 167.42 220.45" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="s&gt;v2" data-flow="8/13"/>
+<path d="M 200 211 L 200 92" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v2&gt;v1" data-flow="1/4"/>
+<path d="M 229 54 L 432 54" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v1&gt;v3" data-flow="12/12"/>
+<path d="M 446.12 70.45 L 231.29 218.44" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v3&gt;v2" data-flow="4/9"/>
+<path d="M 229 240 L 432 240" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v2&gt;v4" data-flow="11/14"/>
+<path d="M 470 211 L 470 92" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v4&gt;v3" data-flow="7/7"/>
+<path d="M 494.87 68.92 L 592.42 127.45" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v3&gt;t" data-flow="15/20"/>
+<path d="M 494.87 225.08 L 592.42 166.55" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)" data-edge="v4&gt;t" data-flow="4/4"/>
+<path d="M289 310 L245 310" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)"/>
+<path d="M381 310 L425 310" fill="none" stroke="#293548" stroke-width="1.8" marker-end="url(#cr126m0)"/>
+<circle cx="45" cy="147" r="24" fill="#f57f17" stroke="#da630e" stroke-width="1.6" data-node="s"/>
+<circle cx="625" cy="147" r="24" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.6" data-node="t"/>
+<circle cx="200" cy="54" r="24" fill="#f57f17" stroke="#da630e" stroke-width="1.6" data-node="v1"/>
+<circle cx="200" cy="240" r="24" fill="#f57f17" stroke="#da630e" stroke-width="1.6" data-node="v2"/>
+<circle cx="470" cy="54" r="24" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.6" data-node="v3"/>
+<circle cx="470" cy="240" r="24" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.6" data-node="v4"/>
+<text x="112.21" y="90.28" fill="#1e293b" text-anchor="middle" transform="rotate(-30.96 112.21 83.35)" font-size="21" font-weight="500">11/16</text>
+<text x="112.21" y="217.58" fill="#1e293b" text-anchor="middle" transform="rotate(30.96 112.21 210.65)" font-size="21" font-weight="500">8/13</text>
+<text x="220" y="153.93" fill="#1e293b" text-anchor="middle" transform="rotate(-90 220 147)" font-size="21" font-weight="500">1/4</text>
+<text x="286.4" y="40.93" fill="#1e293b" text-anchor="middle" font-size="21" font-weight="500">12/12</text>
+<text x="389.55" y="140.64" fill="#1e293b" text-anchor="middle" transform="rotate(-34.56 389.55 133.71)" font-size="21" font-weight="500">4/9</text>
+<text x="286.4" y="266.93" fill="#1e293b" text-anchor="middle" font-size="21" font-weight="500">11/14</text>
+<text x="490" y="153.93" fill="#1e293b" text-anchor="middle" transform="rotate(-90 490 147)" font-size="21" font-weight="500">7/7</text>
+<text x="557.79" y="90.28" fill="#1e293b" text-anchor="middle" transform="rotate(30.96 557.79 83.35)" font-size="21" font-weight="500">15/20</text>
+<text x="557.79" y="217.58" fill="#1e293b" text-anchor="middle" transform="rotate(-30.96 557.79 210.65)" font-size="21" font-weight="500">4/4</text>
+<text x="45" y="154.58" fill="white" text-anchor="middle" font-size="26" font-style="italic" font-weight="600">s</text>
+<text x="625" y="154.58" fill="#1e293b" text-anchor="middle" font-size="26" font-style="italic" font-weight="600">t</text>
+<text x="199" y="60.92" fill="white" text-anchor="middle" font-size="24" font-weight="600"><tspan font-style="italic">v</tspan><tspan dy="4" font-size="16">1</tspan><tspan dy="-4"></tspan></text>
+<text x="199" y="246.92" fill="white" text-anchor="middle" font-size="24" font-weight="600"><tspan font-style="italic">v</tspan><tspan dy="4" font-size="16">2</tspan><tspan dy="-4"></tspan></text>
+<text x="469" y="60.92" fill="#1e293b" text-anchor="middle" font-size="24" font-weight="600"><tspan font-style="italic">v</tspan><tspan dy="4" font-size="16">3</tspan><tspan dy="-4"></tspan></text>
+<text x="469" y="246.92" fill="#1e293b" text-anchor="middle" font-size="24" font-weight="600"><tspan font-style="italic">v</tspan><tspan dy="4" font-size="16">4</tspan><tspan dy="-4"></tspan></text>
+<text x="312" y="317.92" fill="#1e293b" text-anchor="middle" font-size="24" font-style="italic">S</text>
+<text x="358" y="317.92" fill="#1e293b" text-anchor="middle" font-size="24" font-style="italic">T</text>
+</svg>

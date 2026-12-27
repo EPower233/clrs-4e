@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="467" viewBox="0 0 670 467" role="img" aria-labelledby="title">
+<title id="title">Figure 33.4</title>
+<defs><marker id="arr202934a" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#202934"/></marker></defs>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24,410 L24,27" fill="none" stroke="#202934" stroke-width="1.65" marker-end="url(#arr202934a)"/>
+<path d="M24,410 L639,410" fill="none" stroke="#202934" stroke-width="1.65" marker-end="url(#arr202934a)"/>
+<path d="M159,347 L159,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="159" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">*</tspan></text>
+<path d="M204,341.499 L204,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="204" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(4)</tspan></text>
+<path d="M256,320.769 L256,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="256" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(3)</tspan></text>
+<path d="M327,274.349 L327,320" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<path d="M327,355 L327,364" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<path d="M327,397 L327,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="327" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(2)</tspan></text>
+<path d="M421,191.908 L421,277" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<path d="M421,312 L421,321" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<path d="M421,355 L421,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="421" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(1)</tspan></text>
+<path d="M550,39 L550,199" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<path d="M550,231 L550,410" fill="none" stroke="#80909c" stroke-width="1.1"/>
+<text x="550" y="439" font-size="21" font-style="italic" font-weight="400"><tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(0)</tspan></text>
+<path d="M51 23 C67 185 105 347 159 347 C174,347 189,345.166 204,341.499 C221.333,337.26 238.667,330.35 256,320.769 C279.667,307.686 303.333,292.213 327,274.349 C358.333,250.699 389.667,223.219 421,191.908 C464,148.938 507,97.969 550,39 Q556 30.77 562 21" fill="none" stroke="#299ac9" stroke-width="2.25"/>
+<path d="M204,341.499 L181,347.122" fill="none" stroke="#e97822" stroke-width="2.3"/>
+<path d="M256,320.769 L204,349.514" fill="none" stroke="#e97822" stroke-width="2.3"/>
+<path d="M327,274.349 L256,327.939" fill="none" stroke="#e97822" stroke-width="2.3"/>
+<path d="M421,191.908 L327,285.841" fill="none" stroke="#e97822" stroke-width="2.3"/>
+<path d="M550,39 L421,215.907" fill="none" stroke="#e97822" stroke-width="2.3"/>
+<circle cx="159" cy="347" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="204" cy="341.499" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="256" cy="320.769" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="327" cy="274.349" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="421" cy="191.908" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="550" cy="39" r="4.5" fill="#202934" stroke="none" stroke-width="1.5"/>
+<text x="550" y="220" font-size="18" font-style="italic" font-weight="400">−γ · (∇f)(<tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(0)</tspan><tspan font-size="100%" dy=".396em">)</tspan></text>
+<text x="461" y="302" font-size="18" font-style="italic" font-weight="400">−γ · (∇f)(<tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(1)</tspan><tspan font-size="100%" dy=".396em">)</tspan></text>
+<text x="378" y="346" font-size="18" font-style="italic" font-weight="400">−γ · (∇f)(<tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(2)</tspan><tspan font-size="100%" dy=".396em">)</tspan></text>
+<text x="307" y="385" font-size="18" font-style="italic" font-weight="400">−γ · (∇f)(<tspan font-weight="600">x</tspan><tspan font-style="normal" font-size="72%" dy="-.55em">(3)</tspan><tspan font-size="100%" dy=".396em">)</tspan></text>
+</g>
+</svg>

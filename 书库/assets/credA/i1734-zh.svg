@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1117" height="1478" viewBox="0 0 1117 1478" role="img" aria-labelledby="head detail">
+<title id="head">图 2.5 · 构造递归树</title><desc id="detail">T(n) = 2T(n/2) + c₂n. T(1) = c₁. Total = c₂n lg n + c₁n.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.var{font-style:italic}
+.chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
+.white{fill:white;font-weight:bold}
+</style>
+<defs><marker id="arrowef872516" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="#ef8725"/></marker><marker id="arrow118dc416" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="#118dc4"/></marker></defs>
+<rect width="1117" height="1478" fill="#fff"/>
+<g transform="translate(0 0)" data-panel="a">
+<text x="53" y="51.55" class="roman" font-size="35" data-formula="root"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>)</text>
+<text x="53" y="468.22" class="roman" font-size="34" data-letter="a">(a)</text>
+</g>
+<g transform="translate(0 0)" data-panel="b">
+<text x="307" y="51.55" class="roman" font-size="35" data-formula="root"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<text x="228" y="218.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/2)</text>
+<path d="M290.44 75 L244.56 172" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="386" y="218.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/2)</text>
+<path d="M323.56 75 L369.44 172" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="307" y="468.22" class="roman" font-size="34" data-letter="b">(b)</text>
+</g>
+<g transform="translate(0 0)" data-panel="c">
+<text x="791" y="51.55" class="roman" font-size="35" data-formula="root"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<text x="617" y="218.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/2</text>
+<path d="M754.53 75 L653.47 172" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="537" y="385.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/4)</text>
+<path d="M600.23 242 L553.77 339" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="697" y="385.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/4)</text>
+<path d="M633.77 242 L680.23 339" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="965" y="218.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/2</text>
+<path d="M827.47 75 L928.53 172" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="885" y="385.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/4)</text>
+<path d="M948.23 242 L901.77 339" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="1045" y="385.55" class="roman" font-size="35" data-formula="subproblem"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>/4)</text>
+<path d="M981.77 242 L1028.23 339" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="791" y="468.22" class="roman" font-size="34" data-letter="c">(c)</text>
+</g>
+<g transform="translate(0 0)" data-panel="d">
+<text x="475" y="599.55" class="roman" font-size="35" data-formula="root"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<text x="301" y="766.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/2</text>
+<path d="M438.53 623 L337.47 720" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="217" y="933.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/4</text>
+<path d="M283.4 790 L234.6 887" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M206 957 L182 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M182 1031 L171.2 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M228 957 L252 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M252 1031 L262.8 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<text x="385" y="933.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/4</text>
+<path d="M318.6 790 L367.4 887" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M374 957 L350 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M350 1031 L339.2 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M396 957 L420 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M420 1031 L430.8 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<text x="649" y="766.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/2</text>
+<path d="M511.47 623 L612.53 720" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<text x="565" y="933.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/4</text>
+<path d="M631.4 790 L582.6 887" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M554 957 L530 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M530 1031 L519.2 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M576 957 L600 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M600 1031 L610.8 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<text x="733" y="933.55" class="roman" font-size="35" data-formula="cost"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan>/4</text>
+<path d="M666.6 790 L715.4 887" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M722 957 L698 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M698 1031 L687.2 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M744 957 L768 1031" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
+<path d="M768 1031 L778.8 1064.3" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M78 855 L78 600" fill="none" stroke="#ef8725" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
+<path d="M78 933 L78 1188" fill="none" stroke="#ef8725" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
+<text x="78" y="904.56" class="roman" font-size="32" data-formula="level-count">lg <tspan font-style="italic">n</tspan> + 1</text>
+<text x="145" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M145 1110 L145 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="200" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M200 1110 L200 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="255" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M255 1110 L255 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="310" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M310 1110 L310 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="365" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M365 1110 L365 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="420" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M420 1110 L420 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="475" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M475 1110 L475 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="530" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M530 1110 L530 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="585" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M585 1110 L585 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="640" y="1212.21" class="roman" font-size="37">⋯</text>
+<text x="695" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M695 1110 L695 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="750" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M750 1110 L750 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<text x="805" y="1210.89" class="roman" font-size="33" data-formula="leaf"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan></text>
+<path d="M805 1110 L805 1164" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M127 1236 C127 1259 450.0 1243.6666666666667 475.0 1272.8 C500.0 1243.6666666666667 823 1259 823 1236" fill="none" stroke="#ef8725" stroke-width="1.9"/>
+<text x="475" y="1320.21" class="roman" font-size="37" data-formula="leaf-count"><tspan font-style="italic">n</tspan></text>
+<path d="M534 588 L957 588" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="588"/>
+<text x="1030" y="599.55" class="roman" font-size="35" data-formula="level-sum"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<path d="M721 755 L957 755" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="755"/>
+<text x="1030" y="766.55" class="roman" font-size="35" data-formula="level-sum"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<path d="M807 922 L957 922" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="922"/>
+<text x="1030" y="933.55" class="roman" font-size="35" data-formula="level-sum"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan></text>
+<path d="M854 1200 L957 1200" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="1200"/>
+<text x="1030" y="1211.55" class="roman" font-size="35" data-formula="level-sum"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan><tspan font-style="italic">n</tspan></text>
+<text x="1030" y="1053.53" class="roman" font-size="41">⋮</text>
+<path d="M942 1300 L1094 1300" fill="none" stroke="#171a20" stroke-width="2.4"/>
+<text x="768" y="1372.22" class="chinese" font-size="34">合计</text>
+<text x="951" y="1372.55" class="roman" font-size="35" data-formula="total"><tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">2</tspan><tspan font-style="italic">n</tspan> lg <tspan font-style="italic">n</tspan> + <tspan font-style="italic">c</tspan><tspan baseline-shift="-7" font-size="76%">1</tspan><tspan font-style="italic">n</tspan></text>
+<text x="475" y="1447.22" class="roman" font-size="34" data-letter="d">(d)</text>
+</g>
+</svg>

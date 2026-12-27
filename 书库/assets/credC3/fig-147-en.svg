@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="385" viewBox="0 0 670 385" role="img" aria-label="26.6">
+<title>26.6</title>
+<style>text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+text:not(.ui) { font-family:'Times New Roman', 'Liberation Serif', 'Noto Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', serif; }</style>
+<defs><marker id="cr147enm0" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#c09c00"/></marker>
+<marker id="cr147enm1" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#da630e"/></marker>
+<marker id="cr147enm2" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#008bbe"/></marker></defs>
+<rect width="670" height="385" fill="#ffffff"/>
+<rect x="100" y="100" width="108" height="48" fill="#ffbd64" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="208" y="100" width="30" height="48" fill="#ffec27" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="238" y="100" width="108" height="48" fill="#b0e3fb" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="406" y="100" width="108" height="48" fill="#ffbd64" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="514" y="100" width="72" height="48" fill="#b0e3fb" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="134" y="282" width="216" height="48" fill="#ffbd64" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="350" y="282" width="30" height="48" fill="#ffec27" stroke="#293548" stroke-width="1.4" rx="0"/>
+<rect x="380" y="282" width="180" height="48" fill="#b0e3fb" stroke="#293548" stroke-width="1.4" rx="0"/>
+<path d="M 50 100 L 645 100" fill="none" stroke="#293548" stroke-width="1.5"/>
+<path d="M 50 148 L 645 148" fill="none" stroke="#293548" stroke-width="1.5"/>
+<path d="M 87 282 L 607 282" fill="none" stroke="#293548" stroke-width="1.5"/>
+<path d="M 87 330 L 607 330" fill="none" stroke="#293548" stroke-width="1.5"/>
+<path d="M233 94 C305 40 440 40 505 87" fill="none" stroke="#c09c00" stroke-width="2.3" marker-end="url(#cr147enm0)" data-edge="q1&gt;q2"/>
+<path d="M 154 155 L 191 267" fill="none" stroke="#da630e" stroke-width="2.35" marker-end="url(#cr147enm1)" data-edge="A1L&gt;BL"/>
+<path d="M 223 155 L 355 267" fill="none" stroke="#c09c00" stroke-width="2.35" marker-end="url(#cr147enm0)" data-edge="x&gt;x"/>
+<path d="M 292 155 L 443 267" fill="none" stroke="#008bbe" stroke-width="2.35" marker-end="url(#cr147enm2)" data-edge="A1R&gt;BR"/>
+<path d="M 460 155 L 285 267" fill="none" stroke="#da630e" stroke-width="2.35" marker-end="url(#cr147enm1)" data-edge="A2L&gt;BL"/>
+<path d="M 550 155 L 525 267" fill="none" stroke="#008bbe" stroke-width="2.35" marker-end="url(#cr147enm2)" data-edge="A2R&gt;BR"/>
+<text x="30" y="131.59" fill="#1e293b" text-anchor="middle" font-size="23" font-style="italic">A</text>
+<text x="75" y="131.26" fill="#1e293b" text-anchor="middle" font-size="22">⋯</text>
+<text x="154" y="130.6" fill="#1e293b" text-anchor="middle" font-size="20">≤ <tspan font-style="italic">x</tspan></text>
+<text x="223" y="130.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">x</tspan></text>
+<text x="292" y="130.6" fill="#1e293b" text-anchor="middle" font-size="20">≥ <tspan font-style="italic">x</tspan></text>
+<text x="376" y="131.26" fill="#1e293b" text-anchor="middle" font-size="22">⋯</text>
+<text x="460" y="130.6" fill="#1e293b" text-anchor="middle" font-size="20">≤ <tspan font-style="italic">x</tspan></text>
+<text x="550" y="130.6" fill="#1e293b" text-anchor="middle" font-size="20">≥ <tspan font-style="italic">x</tspan></text>
+<text x="615.5" y="131.26" fill="#1e293b" text-anchor="middle" font-size="22">⋯</text>
+<text x="67" y="313.59" fill="#1e293b" text-anchor="middle" font-size="23" font-style="italic">B</text>
+<text x="110.5" y="313.26" fill="#1e293b" text-anchor="middle" font-size="22">⋯</text>
+<text x="242" y="312.6" fill="#1e293b" text-anchor="middle" font-size="20">≤ <tspan font-style="italic">x</tspan></text>
+<text x="365" y="312.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">x</tspan></text>
+<text x="470" y="312.6" fill="#1e293b" text-anchor="middle" font-size="20">≥ <tspan font-style="italic">x</tspan></text>
+<text x="583.5" y="313.26" fill="#1e293b" text-anchor="middle" font-size="22">⋯</text>
+<text x="114" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">p</tspan><tspan dy="4" font-size="14">1</tspan><tspan dy="-4"></tspan></text>
+<text x="219" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">q</tspan><tspan dy="4" font-size="14">1</tspan><tspan dy="-4"></tspan></text>
+<text x="332" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">r</tspan><tspan dy="4" font-size="14">1</tspan><tspan dy="-4"></tspan></text>
+<text x="420" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">p</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"></tspan></text>
+<text x="530" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">q</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"></tspan></text>
+<text x="573" y="84.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">r</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"></tspan></text>
+<text x="149" y="359.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">p</tspan><tspan dy="4" font-size="14">3</tspan><tspan dy="-4"></tspan></text>
+<text x="365" y="359.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">q</tspan><tspan dy="4" font-size="14">3</tspan><tspan dy="-4"></tspan></text>
+<text x="545" y="359.6" fill="#1e293b" text-anchor="middle" font-size="20"><tspan font-style="italic">r</tspan><tspan dy="4" font-size="14">3</tspan><tspan dy="-4"></tspan></text>
+<text x="376" y="37.11" fill="#1e293b" text-anchor="middle" font-size="18.5">binary search</text>
+<text x="241" y="258.11" fill="#1e293b" text-anchor="middle" font-size="18.5">merge</text>
+<text x="377" y="255.1" fill="#1e293b" text-anchor="middle" font-size="18.5">copy</text>
+<text x="481" y="258.11" fill="#1e293b" text-anchor="middle" font-size="18.5">merge</text>
+</svg>

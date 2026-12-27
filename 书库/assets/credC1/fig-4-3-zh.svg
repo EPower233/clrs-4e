@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="1338" height="726" viewBox="0 0 836 454">
+<title id="title">4.3 · T(n) = aT(n/b) + f(n)</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; }
+text.roman { font-family:'Times New Roman','Liberation Serif','Nimbus Roman',Times,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+text.math { font-family:'Cambria Math','STIX Two Math','Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+</style>
+<defs>
+<marker id="cost" markerWidth="10" markerHeight="7" refX="2.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 3.5 L0 7 L2.5 3.5 Z" fill="#00a4d5"/></marker>
+<marker id="height" markerWidth="10" markerHeight="7" refX="2.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 3.5 L0 7 L2.5 3.5 Z" fill="#e88429"/></marker>
+</defs>
+<rect width="836" height="454" fill="white"/>
+<g id="depth">
+<path d="M45 159 L45 30.5" stroke="#e88429" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#height)" data-edge="up"/>
+<path d="M45 184 L45 323.5" stroke="#e88429" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#height)" data-edge="down"/>
+<text x="45" y="175.762" text-anchor="middle" font-size="14.3" fill="#221e1f" class="roman" data-label="height">⌊log<tspan font-style="italic" dy="3.024" font-size="10.368">b</tspan><tspan font-style="italic" dy="-3.024"> n</tspan>⌋ + 1</text>
+</g>
+<g id="branches">
+<path d="M373 32 L180 92" stroke="#221e1f" stroke-width="0.86" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M379 32 L365 92" stroke="#221e1f" stroke-width="0.86" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M385 32 L561 92" stroke="#221e1f" stroke-width="0.86" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M304 49 C304 70 454 70 454 49" stroke="#221e1f" stroke-width="0.88" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="409" y="57.995" text-anchor="middle" font-size="15" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<path d="M164 118 L118 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M169 118 L165 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M179 118 L226 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M138 139 C138 158 202 158 202 139" stroke="#221e1f" stroke-width="0.88" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="181" y="147.895" text-anchor="middle" font-size="14.7" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<path d="M111 205 L104.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M104.34 246 L102 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M116 205 L113.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M113.78 246 L113 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M129 205 L134.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M134.92 246 L137 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M103 234 C103 243 135 243 135 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="124" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="125" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M166 205 L159.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M159.34 246 L157 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M171 205 L168.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M168.78 246 L168 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M184 205 L189.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M189.92 246 L192 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M158 234 C158 243 190 243 190 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="179" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="180" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M236 205 L229.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M229.34 246 L227 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M241 205 L238.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M238.78 246 L238 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M254 205 L259.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M259.92 246 L262 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M228 234 C228 243 260 243 260 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="249" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="250" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M364 118 L318 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M369 118 L365 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M379 118 L426 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M338 139 C338 158 402 158 402 139" stroke="#221e1f" stroke-width="0.88" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="381" y="147.895" text-anchor="middle" font-size="14.7" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<path d="M311 205 L304.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M304.34 246 L302 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M316 205 L313.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M313.78 246 L313 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M329 205 L334.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M334.92 246 L337 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M303 234 C303 243 335 243 335 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="324" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="325" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M366 205 L359.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M359.34 246 L357 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M371 205 L368.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M368.78 246 L368 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M384 205 L389.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M389.92 246 L392 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M358 234 C358 243 390 243 390 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="379" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="380" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M436 205 L429.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M429.34 246 L427 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M441 205 L438.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M438.78 246 L438 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M454 205 L459.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M459.92 246 L462 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M428 234 C428 243 460 243 460 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="449" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="450" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M564 118 L518 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M569 118 L565 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M579 118 L626 178" stroke="#221e1f" stroke-width="0.89" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M538 139 C538 158 602 158 602 139" stroke="#221e1f" stroke-width="0.88" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="581" y="147.895" text-anchor="middle" font-size="14.7" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<path d="M511 205 L504.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M504.34 246 L502 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M516 205 L513.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M513.78 246 L513 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M529 205 L534.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M534.92 246 L537 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M503 234 C503 243 535 243 535 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="524" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="525" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M566 205 L559.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M559.34 246 L557 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M571 205 L568.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M568.78 246 L568 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M584 205 L589.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M589.92 246 L592 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M558 234 C558 243 590 243 590 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="579" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="580" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M636 205 L629.34 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M629.34 246 L627 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M641 205 L638.78 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M638.78 246 L638 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M654 205 L659.92 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="branch"/>
+<path d="M659.92 246 L662 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6 3" data-edge="branch-end"/>
+<path d="M628 234 C628 243 660 243 660 234" stroke="#221e1f" stroke-width="0.83" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="fan"/>
+<text x="649" y="235.729" text-anchor="middle" font-size="14.2" font-style="italic" fill="#221e1f" class="roman" data-label="arity">a</text>
+<text x="650" y="256.929" text-anchor="middle" font-size="11.8" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+</g>
+<g id="nodes">
+<text x="379" y="23.128" text-anchor="middle" font-size="15.4" fill="#221e1f" class="roman" data-label="root"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>)</text>
+<text x="169" y="109.995" text-anchor="middle" font-size="15" fill="#221e1f" class="roman" data-label="child"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan>)</text>
+<text x="369" y="109.995" text-anchor="middle" font-size="15" fill="#221e1f" class="roman" data-label="child"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan>)</text>
+<text x="569" y="109.995" text-anchor="middle" font-size="15" fill="#221e1f" class="roman" data-label="child"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan>)</text>
+<text x="470" y="110.994" text-anchor="middle" font-size="18" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<text x="118" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="173" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="243" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="208" y="195.495" text-anchor="middle" font-size="13.5" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<text x="318" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="373" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="443" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="408" y="195.495" text-anchor="middle" font-size="13.5" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<text x="518" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="573" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="643" y="195.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="grandchild"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<text x="608" y="195.495" text-anchor="middle" font-size="13.5" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+<path d="M87 285 L87 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="87" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M129 285 L129 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="129" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M171 285 L171 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="171" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M213 285 L213 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="213" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M255 285 L255 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="255" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M297 285 L297 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="297" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M339 285 L339 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="339" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M381 285 L381 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="381" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M423 285 L423 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="423" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M465 285 L465 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="465" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M562 285 L562 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="562" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M604 285 L604 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="604" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<path d="M646 285 L646 312" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" data-edge="leaf-branch"/>
+<text x="646" y="330.895" text-anchor="middle" font-size="14.7" fill="#221e1f" class="roman" data-label="leaf">Θ(1)</text>
+<text x="514" y="331.994" text-anchor="middle" font-size="18" fill="#221e1f" class="math" data-label="ellipsis">⋯</text>
+</g>
+<g id="leaves">
+<path d="M73 343 C73 356 346 347 366.5 357 C387 347 660 356 660 343" stroke="#e88429" stroke-width="1.02" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="underbrace"/>
+<text x="366.5" y="383.128" text-anchor="middle" font-size="15.4" fill="#221e1f" class="roman" data-label="leaf-count"><tspan font-style="italic">a</tspan><tspan dy="-5.5" font-size="10.6">⌊log</tspan><tspan font-style="italic" dy="2.3" font-size="8">b</tspan><tspan font-style="italic" dy="-2.3" font-size="10.6"> n</tspan><tspan font-size="10.6">⌋+1</tspan></text>
+</g>
+<g id="costs">
+<path d="M402 18 L716.5 18" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="level"/>
+<text x="822" y="22.862" text-anchor="end" font-size="14.6" fill="#221e1f" class="roman" data-label="cost"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>)</text>
+<path d="M603 105 L716.5 105" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="level"/>
+<text x="822" y="109.862" text-anchor="end" font-size="14.6" fill="#221e1f" class="roman" data-label="cost"><tspan font-style="italic">a</tspan> <tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan>)</text>
+<path d="M676 191 L716.5 191" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="level"/>
+<text x="822" y="195.862" text-anchor="end" font-size="14.6" fill="#221e1f" class="roman" data-label="cost"><tspan font-style="italic">a</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3"> </tspan><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan dy="-5.3" font-size="10">2</tspan><tspan dy="5.3">)</tspan></text>
+<path d="M668 326 L716.5 326" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="level"/>
+<text x="822" y="330.862" text-anchor="end" font-size="14.6" fill="#221e1f" class="roman" data-label="cost">Θ(<tspan font-style="italic">n</tspan><tspan dy="-5.4" font-size="10.5">log</tspan><tspan font-style="italic" dy="2.1" font-size="8">b</tspan><tspan font-style="italic" dy="-2.1" font-size="10.5"> a</tspan><tspan dy="5.4">)</tspan></text>
+<text x="802" y="264.327" text-anchor="middle" font-size="19" fill="#221e1f" class="math" data-label="ellipsis">⋮</text>
+<path d="M583 370 L822 370" stroke="#221e1f" stroke-width="1.07" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="412.729" text-anchor="middle" font-size="14.2" fill="#221e1f" class="cjk" data-label="total">总计：</text>
+<text x="680" y="412.862" text-anchor="middle" font-size="14.6" fill="#221e1f" class="roman" data-label="leaf-cost">Θ(<tspan font-style="italic">n</tspan><tspan dy="-5.4" font-size="10.5">log</tspan><tspan font-style="italic" dy="2.1" font-size="8">b</tspan><tspan font-style="italic" dy="-2.1" font-size="10.5"> a</tspan><tspan dy="5.4">)</tspan> +</text>
+<text x="735" y="415.992" text-anchor="middle" font-size="24" fill="#221e1f" class="math" data-label="sum">∑</text>
+<text x="735" y="390.563" text-anchor="middle" font-size="10.7" fill="#221e1f" class="roman" data-label="sum-upper">⌊log<tspan font-style="italic" dy="2.247" font-size="7.703999999999999">b</tspan><tspan font-style="italic" dy="-2.247"> n</tspan>⌋</text>
+<text x="735" y="438.829" text-anchor="middle" font-size="11.5" fill="#221e1f" class="roman" data-label="sum-lower"><tspan font-style="italic">j</tspan> = 0</text>
+<text x="822" y="412.862" text-anchor="end" font-size="14.6" fill="#221e1f" class="roman" data-label="summand"><tspan font-style="italic">a</tspan><tspan font-style="italic" dy="-5.3" font-size="10.2">j</tspan><tspan dy="5.3"> </tspan><tspan font-style="italic">f</tspan>(<tspan font-style="italic">n</tspan>/<tspan font-style="italic">b</tspan><tspan font-style="italic" dy="-5.3" font-size="10">j</tspan><tspan dy="5.3">)</tspan></text>
+</g>
+</svg>

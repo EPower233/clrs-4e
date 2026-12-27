@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="1050" height="995" viewBox="0 0 656 622">
+<title id="title">13.7 · RB-DELETE-FIXUP 的四种情况</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; }
+text.roman { font-family:'Times New Roman','Liberation Serif','Nimbus Roman',Times,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+text.math { font-family:'Cambria Math','STIX Two Math','Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+</style>
+<defs>
+<marker id="cost" markerWidth="10" markerHeight="7" refX="2.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 3.5 L0 7 L2.5 3.5 Z" fill="#00a4d5"/></marker>
+</defs>
+<rect width="656" height="622" fill="white"/>
+<text x="21" y="78.562" text-anchor="middle" font-size="13.7" fill="#221e1f" class="roman">(a)</text>
+<text x="310" y="36.396" text-anchor="middle" font-size="13.2" fill="#221e1f" class="cjk">情况 1</text>
+<path d="M254 45 L358.5 45" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="case-1"/>
+<g id="phase-0-0">
+<path d="M137 14 L137 43" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M137 43 L79 74" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M137 43 L195 74" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;D"/>
+<path d="M195 74 L152 105" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;C"/>
+<path d="M195 74 L238 105" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M79 74 L58 96.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="54" y="110.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M79 74 L100 96.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="104" y="110.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M152 105 L131 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="127" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M152 105 L173 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="177" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M238 105 L217 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="213" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M238 105 L259 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="263" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="79" cy="74" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="79" y="78.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="137" cy="43" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="B"/>
+<text x="137" y="47.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="152" cy="105" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="152" y="109.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="195" cy="74" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="195" y="78.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="238" cy="105" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="238" y="109.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="57" y="78.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="217" y="78.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="w">w</text>
+</g>
+<g id="phase-0-1">
+<path d="M482 14 L482 43" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;D"/>
+<path d="M482 43 L424 74" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;B"/>
+<path d="M482 43 L540 74" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M424 74 L381 105" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M424 74 L467 105" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;C"/>
+<path d="M381 105 L360 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="356" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M381 105 L402 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="406" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M467 105 L446 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="442" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M467 105 L488 127.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="492" y="141.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M540 74 L519 96.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="515" y="110.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M540 74 L561 96.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="565" y="110.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="381" cy="105" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="381" y="109.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="424" cy="74" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="B"/>
+<text x="424" y="78.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="467" cy="105" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="467" y="109.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="482" cy="43" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="482" y="47.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="540" cy="74" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="540" y="78.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="359" y="109.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="448" y="109.562" text-anchor="end" font-size="13.7" fill="#221e1f" class="roman" data-label="new-w">新的 <tspan font-style="italic">w</tspan></text>
+</g>
+<text x="21" y="233.562" text-anchor="middle" font-size="13.7" fill="#221e1f" class="roman">(b)</text>
+<text x="310" y="191.396" text-anchor="middle" font-size="13.2" fill="#221e1f" class="cjk">情况 2</text>
+<path d="M254 200 L358.5 200" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="case-2"/>
+<g id="phase-1-0">
+<path d="M137 169 L137 198" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M137 198 L79 229" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M137 198 L195 229" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;D"/>
+<path d="M195 229 L152 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;C"/>
+<path d="M195 229 L238 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M79 229 L58 251.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="54" y="265.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M79 229 L100 251.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="104" y="265.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M152 260 L131 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="127" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M152 260 L173 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="177" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M238 260 L217 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="213" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M238 260 L259 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="263" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="79" cy="229" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="79" y="233.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="137" cy="198" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="B"/>
+<text x="137" y="202.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="152" cy="260" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="152" y="264.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="195" cy="229" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="195" y="233.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="238" cy="260" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="238" y="264.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="57" y="233.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="217" y="233.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="w">w</text>
+<text x="159" y="202.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+</g>
+<g id="phase-1-1">
+<path d="M482 169 L482 198" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M482 198 L424 229" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M482 198 L540 229" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;D"/>
+<path d="M540 229 L497 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;C"/>
+<path d="M540 229 L583 260" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M424 229 L403 251.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="399" y="265.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M424 229 L445 251.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="449" y="265.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M497 260 L476 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="472" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M497 260 L518 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="522" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M583 260 L562 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="558" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M583 260 L604 282.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="608" y="296.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="424" cy="229" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="424" y="233.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="482" cy="198" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="B"/>
+<text x="482" y="202.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="497" cy="260" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="497" y="264.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="540" cy="229" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="540" y="233.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="583" cy="260" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="583" y="264.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="504" y="202.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+<text x="463" y="202.562" text-anchor="end" font-size="13.7" fill="#221e1f" class="roman" data-label="new-x">新的 <tspan font-style="italic">x</tspan></text>
+</g>
+<text x="21" y="388.562" text-anchor="middle" font-size="13.7" fill="#221e1f" class="roman">(c)</text>
+<text x="310" y="346.396" text-anchor="middle" font-size="13.2" fill="#221e1f" class="cjk">情况 3</text>
+<path d="M254 355 L358.5 355" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="case-3"/>
+<g id="phase-2-0">
+<path d="M137 324 L137 353" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M137 353 L79 384" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M137 353 L195 384" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;D"/>
+<path d="M195 384 L152 415" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;C"/>
+<path d="M195 384 L238 415" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M79 384 L58 406.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="54" y="420.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M79 384 L100 406.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="104" y="420.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M152 415 L131 437.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="127" y="451.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M152 415 L173 437.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="177" y="451.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M238 415 L217 437.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="213" y="451.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M238 415 L259 437.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="263" y="451.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="79" cy="384" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="79" y="388.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="137" cy="353" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="B"/>
+<text x="137" y="357.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="152" cy="415" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="152" y="419.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="195" cy="384" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="195" y="388.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="238" cy="415" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="238" y="419.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="57" y="388.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="217" y="388.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="w">w</text>
+<text x="159" y="357.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+</g>
+<g id="phase-2-1">
+<path d="M482 324 L482 353" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M482 353 L424 384" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M482 353 L540 384" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;C"/>
+<path d="M540 384 L583 415" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;D"/>
+<path d="M583 415 L612 446" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M424 384 L403 406.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="399" y="420.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M424 384 L445 406.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="449" y="420.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M540 384 L519 406.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="515" y="420.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M583 415 L562 437.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;δ"/>
+<text x="558" y="451.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M612 446 L591 468.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="587" y="482.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M612 446 L633 468.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="637" y="482.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="424" cy="384" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="424" y="388.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="482" cy="353" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="B"/>
+<text x="482" y="357.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="540" cy="384" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="C"/>
+<text x="540" y="388.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="583" cy="415" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="583" y="419.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="612" cy="446" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="612" y="450.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="402" y="388.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="504" y="357.829" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+<text x="602" y="388.562" text-anchor="end" font-size="13.7" fill="#221e1f" class="roman" data-label="new-w">新的 <tspan font-style="italic">w</tspan></text>
+</g>
+<text x="21" y="543.562" text-anchor="middle" font-size="13.7" fill="#221e1f" class="roman">(d)</text>
+<text x="310" y="501.396" text-anchor="middle" font-size="13.2" fill="#221e1f" class="cjk">情况 4</text>
+<path d="M254 510 L358.5 510" stroke="#00a4d5" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cost)" data-edge="case-4"/>
+<g id="phase-3-0">
+<path d="M137 479 L137 508" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;B"/>
+<path d="M137 508 L79 539" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M137 508 L195 539" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;D"/>
+<path d="M195 539 L152 570" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;C"/>
+<path d="M195 539 L238 570" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M79 539 L58 561.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="54" y="575.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M79 539 L100 561.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="104" y="575.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M152 570 L131 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="127" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M152 570 L173 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="177" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M238 570 L217 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="213" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M238 570 L259 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="263" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="79" cy="539" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="79" y="543.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="137" cy="508" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="B"/>
+<text x="137" y="512.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="152" cy="570" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="C"/>
+<text x="152" y="574.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="195" cy="539" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="D"/>
+<text x="195" y="543.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="238" cy="570" r="14.6" fill="#c62630" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="238" y="574.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="57" y="543.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="x">x</text>
+<text x="217" y="543.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="w">w</text>
+<text x="159" y="512.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+<text x="177" y="574.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="cprime">c′</text>
+</g>
+<g id="phase-3-1">
+<path d="M482 479 L482 508" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="parent&gt;D"/>
+<path d="M482 508 L424 539" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;B"/>
+<path d="M482 508 L540 539" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="D&gt;E"/>
+<path d="M424 539 L381 570" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;A"/>
+<path d="M424 539 L467 570" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="B&gt;C"/>
+<path d="M381 570 L360 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;α"/>
+<text x="356" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">α</text>
+<path d="M381 570 L402 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="A&gt;β"/>
+<text x="406" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">β</text>
+<path d="M467 570 L446 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;γ"/>
+<text x="442" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">γ</text>
+<path d="M467 570 L488 592.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="C&gt;δ"/>
+<text x="492" y="606.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">δ</text>
+<path d="M540 539 L519 561.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ε"/>
+<text x="515" y="575.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ε</text>
+<path d="M540 539 L561 561.94" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="E&gt;ζ"/>
+<text x="565" y="575.028" text-anchor="middle" font-size="15.1" font-style="italic" fill="#221e1f" class="roman" data-label="subtree">ζ</text>
+<circle cx="381" cy="570" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="A"/>
+<text x="381" y="574.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">A</text>
+<circle cx="424" cy="539" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="B"/>
+<text x="424" y="543.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">B</text>
+<circle cx="467" cy="570" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="C"/>
+<text x="467" y="574.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">C</text>
+<circle cx="482" cy="508" r="14.6" fill="#c28b78" stroke="#9c453d" stroke-width="0.7" data-node="D"/>
+<text x="482" y="512.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">D</text>
+<circle cx="540" cy="539" r="14.6" fill="#221e1f" stroke="none" stroke-width="0.7" data-node="E"/>
+<text x="540" y="543.928" text-anchor="middle" font-size="14.8" font-style="italic" font-weight="bold" fill="#ffffff" class="roman" data-label="node">E</text>
+<text x="504" y="512.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="c">c</text>
+<text x="492" y="574.828" text-anchor="middle" font-size="14.5" font-style="italic" fill="#221e1f" class="roman" data-label="cprime">c′</text>
+<text x="633" y="603.562" text-anchor="end" font-size="13.7" fill="#221e1f" class="roman" data-label="new-x">新的 <tspan font-style="italic">x</tspan> = <tspan font-style="italic">T.root</tspan></text>
+</g>
+</svg>

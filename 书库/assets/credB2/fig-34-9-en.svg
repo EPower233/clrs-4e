@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="929" viewBox="0 0 750 929" role="img" aria-labelledby="title">
+<title id="title">34.9 · Configurations</title>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#172331}
+ .math,.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif}
+ .math{font-style:italic}</style>
+ <defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="#172331"/></marker>
+ </defs>
+<rect width="750" height="929" fill="#fff"/>
+<g id="step-0">
+<path d="M117.768 65.506L254.511 108.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M260.232 176.506L123.489 219.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M196.175 65.774L307.715 108.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M313.325 176.774L201.785 219.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M333.247 67.802L363.856 103.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M367.753 178.802L337.144 214.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M467.021 67.591L431.654 104.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M427.479 178.591L462.846 215.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M532.121 67.155L485.533 105.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M480.879 178.155L527.467 216.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M644.86 65.864L540.207 107.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M534.64 176.864L639.293 218.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="240" y="112" width="315" height="63" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="397.5" y="150.01" class="math" font-size="21" >M</text>
+</g>
+<g id="step-1">
+<path d="M117.768 266.506L254.511 309.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M260.232 377.506L123.489 420.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M196.175 266.774L307.715 309.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M313.325 377.774L201.785 420.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M333.247 268.802L363.856 304.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M367.753 379.802L337.144 415.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M467.021 268.591L431.654 305.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M427.479 379.591L462.846 416.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M532.121 268.155L485.533 306.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M480.879 379.155L527.467 417.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M644.86 266.864L540.207 308.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M534.64 377.864L639.293 419.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="240" y="313" width="315" height="63" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="397.5" y="351.01" class="math" font-size="21" >M</text>
+</g>
+<g id="step-2">
+<path d="M117.768 467.506L254.511 510.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M260.232 578.506L123.489 621.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M196.175 467.774L307.715 510.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M313.325 578.774L201.785 621.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M333.247 469.802L363.856 505.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M367.753 580.802L337.144 616.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M467.021 469.591L431.654 506.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M427.479 580.591L462.846 617.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M532.121 469.155L485.533 507.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M480.879 580.155L527.467 618.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M644.86 467.864L540.207 509.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M534.64 578.864L639.293 620.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="240" y="514" width="315" height="63" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="397.5" y="552.01" class="math" font-size="21" >M</text>
+</g>
+<g id="step-3">
+<circle cx="398" cy="634" r="2" fill="#172331" stroke="none" stroke-width="1.1"/>
+<circle cx="398" cy="646" r="2" fill="#172331" stroke="none" stroke-width="1.1"/>
+<circle cx="398" cy="658" r="2" fill="#172331" stroke="none" stroke-width="1.1"/>
+<path d="M117.768 668.506L254.511 711.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M260.232 779.506L123.489 822.688" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M196.175 668.774L307.715 711.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M313.325 779.774L201.785 822.098" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M333.247 670.802L363.856 706.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M367.753 781.802L337.144 817.636" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M467.021 670.591L431.654 707.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M427.479 781.591L462.846 818.099" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M532.121 670.155L485.533 708.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M480.879 781.155L527.467 819.058" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M644.86 668.864L540.207 710.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M534.64 779.864L639.293 821.9" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="240" y="715" width="315" height="63" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="397.5" y="753.01" class="math" font-size="21" >M</text>
+</g>
+<g id="state-0">
+<text x="33" y="46.98" class="math" font-size="18" >c<tspan dy="4.5" font-size="13.32" font-style="normal">0</tspan></text>
+<rect x="65" y="22" width="96" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="113.0" y="48.58" class="math" font-size="18" >A</text>
+<rect x="161" y="22" width="61" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="191.5" y="48.115" class="roman" font-size="16.5" >PC</text>
+<rect x="222" y="22" width="216" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="330.0" y="48.115" class="roman" font-size="16.5" >auxiliary machine state</text>
+<rect x="438" y="22" width="65" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="470.5" y="48.58" class="math" font-size="18" >x</text>
+<rect x="503" y="22" width="66" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="536.0" y="48.58" class="math" font-size="18" >y</text>
+<rect x="569" y="22" width="161" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="649.5" y="48.115" class="roman" font-size="16.5" >working storage</text>
+</g>
+<g id="state-1">
+<text x="33" y="247.98" class="math" font-size="18" >c<tspan dy="4.5" font-size="13.32" font-style="normal">1</tspan></text>
+<rect x="65" y="223" width="96" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="113.0" y="249.58" class="math" font-size="18" >A</text>
+<rect x="161" y="223" width="61" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="191.5" y="249.115" class="roman" font-size="16.5" >PC</text>
+<rect x="222" y="223" width="216" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="330.0" y="249.115" class="roman" font-size="16.5" >auxiliary machine state</text>
+<rect x="438" y="223" width="65" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="470.5" y="249.58" class="math" font-size="18" >x</text>
+<rect x="503" y="223" width="66" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="536.0" y="249.58" class="math" font-size="18" >y</text>
+<rect x="569" y="223" width="161" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="649.5" y="249.115" class="roman" font-size="16.5" >working storage</text>
+</g>
+<g id="state-2">
+<text x="33" y="448.98" class="math" font-size="18" >c<tspan dy="4.5" font-size="13.32" font-style="normal">2</tspan></text>
+<rect x="65" y="424" width="96" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="113.0" y="450.58" class="math" font-size="18" >A</text>
+<rect x="161" y="424" width="61" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="191.5" y="450.115" class="roman" font-size="16.5" >PC</text>
+<rect x="222" y="424" width="216" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="330.0" y="450.115" class="roman" font-size="16.5" >auxiliary machine state</text>
+<rect x="438" y="424" width="65" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="470.5" y="450.58" class="math" font-size="18" >x</text>
+<rect x="503" y="424" width="66" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="536.0" y="450.58" class="math" font-size="18" >y</text>
+<rect x="569" y="424" width="161" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="649.5" y="450.115" class="roman" font-size="16.5" >working storage</text>
+</g>
+<g id="state-4">
+<text x="33" y="850.98" class="math" font-size="18" >c<tspan dy="4.5" font-size="13.32" font-style="italic">T(n)</tspan></text>
+<rect x="65" y="826" width="96" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="113.0" y="852.58" class="math" font-size="18" >A</text>
+<rect x="161" y="826" width="61" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="191.5" y="852.115" class="roman" font-size="16.5" >PC</text>
+<rect x="222" y="826" width="216" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="330.0" y="852.115" class="roman" font-size="16.5" >auxiliary machine state</text>
+<rect x="438" y="826" width="65" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<text x="470.5" y="852.58" class="math" font-size="18" >x</text>
+<rect x="503" y="826" width="66" height="42" fill="#ffe6b8" stroke="#172331" stroke-width="1.35"/>
+<text x="536.0" y="852.58" class="math" font-size="18" >y</text>
+<rect x="569" y="826" width="161" height="42" fill="#f9b65c" stroke="#172331" stroke-width="1.35"/>
+<rect x="578" y="826" width="13" height="42" fill="#afe2fa" stroke="#172331" stroke-width="1.2"/>
+<text x="662.5" y="852.115" class="roman" font-size="16.5" >working storage</text>
+</g>
+<path d="M584.5 894.0L584.5 877.0" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="584.5" y="906.65" class="roman" font-size="15" >0/1 output</text>
+</svg>

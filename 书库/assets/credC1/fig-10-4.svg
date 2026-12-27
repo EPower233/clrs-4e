@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="1206" height="416" viewBox="0 0 754 260">
+<title id="title">10.4 · L.head</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; }
+text.roman { font-family:'Times New Roman','Liberation Serif','Nimbus Roman',Times,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+text.math { font-family:'Cambria Math','STIX Two Math','Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; }
+</style>
+<defs>
+<marker id="pointer" markerWidth="10" markerHeight="7" refX="2.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 3.5 L0 7 L2.5 3.5 Z" fill="#221e1f"/></marker>
+</defs>
+<rect width="754" height="260" fill="white"/>
+<g id="list-0">
+<text x="21" y="61.429" text-anchor="middle" font-size="13.3" fill="#221e1f" class="roman">(a)</text>
+<text x="101" y="61.828" text-anchor="end" font-size="14.5" font-style="italic" fill="#221e1f" class="roman">L.head</text>
+<path d="M108 57 L132.5 57" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="ref"/>
+<rect x="143" y="45" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="9"/>
+<path d="M167 45 L167 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 45 L191 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="179" y="61.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">9</text>
+<path d="M148.5 63.5 L161.5 50.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<rect x="248" y="45" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="16"/>
+<path d="M272 45 L272 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 45 L296 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="61.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">16</text>
+<path d="M203 51 L237.5 51" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="0&gt;1"/>
+<path d="M260 63 L225.5 63" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;0"/>
+<rect x="353" y="45" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="4"/>
+<path d="M377 45 L377 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401 45 L401 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="389" y="61.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">4</text>
+<path d="M308 51 L342.5 51" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;2"/>
+<path d="M365 63 L330.5 63" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;1"/>
+<rect x="458" y="45" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="1"/>
+<path d="M482 45 L482 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 45 L506 69" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="494" y="61.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">1</text>
+<path d="M511.5 63.5 L524.5 50.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<path d="M413 51 L447.5 51" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;3"/>
+<path d="M470 63 L435.5 63" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;2"/>
+<text x="246" y="22.662" text-anchor="middle" font-size="14" font-style="italic" fill="#221e1f" class="roman">prev</text>
+<path d="M251 29 L260 41" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="22.662" text-anchor="middle" font-size="14" font-style="italic" fill="#221e1f" class="roman">key</text>
+<path d="M284 29 L284 41" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="322" y="22.662" text-anchor="middle" font-size="14" font-style="italic" fill="#221e1f" class="roman">next</text>
+<path d="M317 29 L308 41" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="list-1">
+<text x="21" y="120.429" text-anchor="middle" font-size="13.3" fill="#221e1f" class="roman">(b)</text>
+<text x="101" y="120.829" text-anchor="end" font-size="14.5" font-style="italic" fill="#221e1f" class="roman">L.head</text>
+<path d="M108 116 L132.5 116" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="ref"/>
+<rect x="143" y="104" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="25"/>
+<path d="M167 104 L167 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 104 L191 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="179" y="120.829" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">25</text>
+<path d="M148.5 122.5 L161.5 109.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<rect x="248" y="104" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="9"/>
+<path d="M272 104 L272 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 104 L296 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="120.829" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">9</text>
+<path d="M203 110 L237.5 110" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="0&gt;1"/>
+<path d="M260 122 L225.5 122" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;0"/>
+<rect x="353" y="104" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="16"/>
+<path d="M377 104 L377 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401 104 L401 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="389" y="120.829" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">16</text>
+<path d="M308 110 L342.5 110" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;2"/>
+<path d="M365 122 L330.5 122" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;1"/>
+<rect x="458" y="104" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="4"/>
+<path d="M482 104 L482 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 104 L506 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="494" y="120.829" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">4</text>
+<path d="M413 110 L447.5 110" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;3"/>
+<path d="M470 122 L435.5 122" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;2"/>
+<rect x="563" y="104" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="1"/>
+<path d="M587 104 L587 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M611 104 L611 128" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="599" y="120.829" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">1</text>
+<path d="M616.5 122.5 L629.5 109.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<path d="M518 110 L552.5 110" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;4"/>
+<path d="M575 122 L540.5 122" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="4&gt;3"/>
+</g>
+<g id="list-2">
+<text x="21" y="179.429" text-anchor="middle" font-size="13.3" fill="#221e1f" class="roman">(c)</text>
+<text x="101" y="179.828" text-anchor="end" font-size="14.5" font-style="italic" fill="#221e1f" class="roman">L.head</text>
+<path d="M108 175 L132.5 175" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="ref"/>
+<rect x="143" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="25"/>
+<path d="M167 163 L167 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 163 L191 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="179" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">25</text>
+<path d="M148.5 181.5 L161.5 168.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<rect x="248" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="9"/>
+<path d="M272 163 L272 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 163 L296 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">9</text>
+<path d="M203 169 L237.5 169" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="0&gt;1"/>
+<path d="M260 181 L225.5 181" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;0"/>
+<rect x="353" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="36"/>
+<path d="M377 163 L377 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401 163 L401 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="389" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">36</text>
+<path d="M308 169 L342.5 169" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;2"/>
+<path d="M365 181 L330.5 181" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;1"/>
+<rect x="458" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="16"/>
+<path d="M482 163 L482 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 163 L506 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="494" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">16</text>
+<path d="M413 169 L447.5 169" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;3"/>
+<path d="M470 181 L435.5 181" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;2"/>
+<rect x="563" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="4"/>
+<path d="M587 163 L587 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M611 163 L611 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="599" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">4</text>
+<path d="M518 169 L552.5 169" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;4"/>
+<path d="M575 181 L540.5 181" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="4&gt;3"/>
+<rect x="668" y="163" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="1"/>
+<path d="M692 163 L692 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M716 163 L716 187" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="704" y="179.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">1</text>
+<path d="M721.5 181.5 L734.5 168.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<path d="M623 169 L657.5 169" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="4&gt;5"/>
+<path d="M680 181 L645.5 181" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="5&gt;4"/>
+</g>
+<g id="list-3">
+<text x="21" y="238.429" text-anchor="middle" font-size="13.3" fill="#221e1f" class="roman">(d)</text>
+<text x="101" y="238.828" text-anchor="end" font-size="14.5" font-style="italic" fill="#221e1f" class="roman">L.head</text>
+<path d="M108 234 L132.5 234" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="ref"/>
+<rect x="143" y="222" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="25"/>
+<path d="M167 222 L167 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 222 L191 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="179" y="238.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">25</text>
+<path d="M148.5 240.5 L161.5 227.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<rect x="248" y="222" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="9"/>
+<path d="M272 222 L272 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 222 L296 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="238.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">9</text>
+<path d="M203 228 L237.5 228" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="0&gt;1"/>
+<path d="M260 240 L225.5 240" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;0"/>
+<rect x="353" y="222" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="36"/>
+<path d="M377 222 L377 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401 222 L401 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="389" y="238.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">36</text>
+<path d="M308 228 L342.5 228" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="1&gt;2"/>
+<path d="M365 240 L330.5 240" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;1"/>
+<rect x="458" y="222" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="16"/>
+<path d="M482 222 L482 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 222 L506 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="494" y="238.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">16</text>
+<path d="M413 228 L447.5 228" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="2&gt;3"/>
+<path d="M470 240 L435.5 240" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;2"/>
+<rect x="563" y="222" width="72" height="24" stroke="#221e1f" stroke-width="0.94" fill="#fce3b3" data-node="1"/>
+<path d="M587 222 L587 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M611 222 L611 246" stroke="#221e1f" stroke-width="0.87" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="599" y="238.828" text-anchor="middle" font-size="14.5" fill="#221e1f" class="roman" data-label="value">1</text>
+<path d="M616.5 240.5 L629.5 227.5" stroke="#221e1f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round" data-edge="slash"/>
+<path d="M518 228 L552.5 228" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="3&gt;4"/>
+<path d="M575 240 L540.5 240" stroke="#221e1f" stroke-width="1.03" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pointer)" data-edge="4&gt;3"/>
+</g>
+</svg>

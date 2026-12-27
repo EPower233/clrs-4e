@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1710" height="919" viewBox="0 0 1710 919" role="img" aria-labelledby="head detail">
+<title id="head">Figure 22.6 · Dijkstra</title><desc id="detail">s → t, x, y, z. Blue edges denote predecessors. Orange marks changes in the current step.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.var{font-style:italic}
+.chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
+.white{fill:white;font-weight:bold}
+</style>
+<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#171a20"/></marker></defs>
+<rect width="1710" height="919" fill="#fff"/>
+<g transform="translate(8 -5)" data-panel="a">
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="s" data-settled="0" data-marked="0"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<text x="23" y="218.7" class="roman var" font-size="30" data-name="s">s</text>
+<circle cx="231" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="t" data-settled="0" data-marked="0"/>
+<text x="231" y="101.55" class="roman" font-size="35" data-value="t">∞</text>
+<text x="231" y="45.7" class="roman var" font-size="30" data-name="t">t</text>
+<circle cx="478" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="x" data-settled="0" data-marked="0"/>
+<text x="478" y="101.55" class="roman" font-size="35" data-value="x">∞</text>
+<text x="478" y="45.7" class="roman var" font-size="30" data-name="x">x</text>
+<circle cx="231" cy="330" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="y" data-settled="0" data-marked="0"/>
+<text x="231" y="341.55" class="roman" font-size="35" data-value="y">∞</text>
+<text x="231" y="390.7" class="roman var" font-size="30" data-name="y">y</text>
+<circle cx="478" cy="330" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="z" data-settled="0" data-marked="0"/>
+<text x="478" y="341.55" class="roman" font-size="35" data-value="z">∞</text>
+<text x="478" y="390.7" class="roman var" font-size="30" data-name="z">z</text>
+<text x="266" y="440.56" class="roman" font-size="32">(a)</text>
+</g>
+<g transform="translate(580 -5)" data-panel="b">
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="st"/>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="sy"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="st"/>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="sy"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#abdff7" stroke="#ef8725" stroke-width="7" data-vertex="s" data-settled="1" data-marked="1"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<circle cx="231" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="t" data-settled="0" data-marked="0"/>
+<text x="231" y="99.57" class="roman" font-size="29" data-value="t">10</text>
+<circle cx="478" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="x" data-settled="0" data-marked="0"/>
+<text x="478" y="101.55" class="roman" font-size="35" data-value="x">∞</text>
+<circle cx="231" cy="330" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="y" data-settled="0" data-marked="0"/>
+<text x="231" y="339.57" class="roman" font-size="29" data-value="y">5</text>
+<circle cx="478" cy="330" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="z" data-settled="0" data-marked="0"/>
+<text x="478" y="341.55" class="roman" font-size="35" data-value="z">∞</text>
+<text x="266" y="440.56" class="roman" font-size="32">(b)</text>
+</g>
+<g transform="translate(1152 -5)" data-panel="c">
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="yt"/>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="yx"/>
+<path d="M263 330 L437 330" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="yz"/>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="sy"/>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yt"/>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yx"/>
+<path d="M263 330 L437 330" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yz"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="s" data-settled="1" data-marked="0"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<circle cx="231" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="t" data-settled="0" data-marked="0"/>
+<text x="231" y="99.57" class="roman" font-size="29" data-value="t">8</text>
+<circle cx="478" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="x" data-settled="0" data-marked="0"/>
+<text x="478" y="99.57" class="roman" font-size="29" data-value="x">14</text>
+<circle cx="231" cy="330" r="27" fill="#abdff7" stroke="#ef8725" stroke-width="7" data-vertex="y" data-settled="1" data-marked="1"/>
+<text x="231" y="339.57" class="roman" font-size="29" data-value="y">5</text>
+<circle cx="478" cy="330" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="z" data-settled="0" data-marked="0"/>
+<text x="478" y="339.57" class="roman" font-size="29" data-value="z">7</text>
+<text x="266" y="440.56" class="roman" font-size="32">(c)</text>
+</g>
+<g transform="translate(8 449)" data-panel="d">
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="zx"/>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="sy"/>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yt"/>
+<path d="M263 330 L437 330" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yz"/>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="zx"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="s" data-settled="1" data-marked="0"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<circle cx="231" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="t" data-settled="0" data-marked="0"/>
+<text x="231" y="99.57" class="roman" font-size="29" data-value="t">8</text>
+<circle cx="478" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="x" data-settled="0" data-marked="0"/>
+<text x="478" y="99.57" class="roman" font-size="29" data-value="x">13</text>
+<circle cx="231" cy="330" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="y" data-settled="1" data-marked="0"/>
+<text x="231" y="339.57" class="roman" font-size="29" data-value="y">5</text>
+<circle cx="478" cy="330" r="27" fill="#abdff7" stroke="#ef8725" stroke-width="7" data-vertex="z" data-settled="1" data-marked="1"/>
+<text x="478" y="339.57" class="roman" font-size="29" data-value="z">7</text>
+<text x="266" y="440.56" class="roman" font-size="32">(d)</text>
+</g>
+<g transform="translate(580 449)" data-panel="e">
+<path d="M263 90 L437 90" fill="none" stroke="#ef8725" stroke-width="18" stroke-linecap="round" data-changed="tx"/>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="sy"/>
+<path d="M263 90 L437 90" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="tx"/>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yt"/>
+<path d="M263 330 L437 330" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yz"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="s" data-settled="1" data-marked="0"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<circle cx="231" cy="90" r="27" fill="#abdff7" stroke="#ef8725" stroke-width="7" data-vertex="t" data-settled="1" data-marked="1"/>
+<text x="231" y="99.57" class="roman" font-size="29" data-value="t">8</text>
+<circle cx="478" cy="90" r="27" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="x" data-settled="0" data-marked="0"/>
+<text x="478" y="99.57" class="roman" font-size="29" data-value="x">9</text>
+<circle cx="231" cy="330" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="y" data-settled="1" data-marked="0"/>
+<text x="231" y="339.57" class="roman" font-size="29" data-value="y">5</text>
+<circle cx="478" cy="330" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="z" data-settled="1" data-marked="0"/>
+<text x="478" y="339.57" class="roman" font-size="29" data-value="z">7</text>
+<text x="266" y="440.56" class="roman" font-size="32">(e)</text>
+</g>
+<g transform="translate(1152 449)" data-panel="f">
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="sy"/>
+<path d="M263 90 L437 90" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="tx"/>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yt"/>
+<path d="M263 330 L437 330" fill="none" stroke="#55bce9" stroke-width="10" stroke-linecap="round" data-pre="yz"/>
+<path d="M99.42 190.57 L198.43 114.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="st"/>
+<text x="126" y="126.9" class="roman" font-size="30" data-weight="st">10</text>
+<path d="M99.42 229.43 L198.43 305.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sy"/>
+<text x="130" y="309.9" class="roman" font-size="30" data-weight="sy">5</text>
+<path d="M263 90 L437 90" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="tx"/>
+<text x="354" y="69.9" class="roman" font-size="30" data-weight="tx">1</text>
+<path d="M222.28 120.79 Q197 210 219.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ty"/>
+<text x="180" y="215.9" class="roman" font-size="30" data-weight="ty">2</text>
+<path d="M239.72 299.21 Q265 210 242.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yt"/>
+<text x="281" y="202.9" class="roman" font-size="30" data-weight="yt">3</text>
+<path d="M253.95 307.7 L448.59 118.57" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yx"/>
+<text x="352" y="174.9" class="roman" font-size="30" data-weight="yx">9</text>
+<path d="M263 330 L437 330" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="yz"/>
+<text x="354" y="374.9" class="roman" font-size="30" data-weight="yz">2</text>
+<path d="M469.28 120.79 Q444 210 466.82 290.55" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="xz"/>
+<text x="425" y="218.9" class="roman" font-size="30" data-weight="xz">4</text>
+<path d="M486.72 299.21 Q512 210 489.18 129.45" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zx"/>
+<text x="528" y="221.9" class="roman" font-size="30" data-weight="zx">6</text>
+<path d="M447.32 320.89 L113.3 221.67" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="zs"/>
+<text x="364" y="275.9" class="roman" font-size="30" data-weight="zs">7</text>
+<circle cx="74" cy="210" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="s" data-settled="1" data-marked="0"/>
+<text x="74" y="219.57" class="roman" font-size="29" data-value="s">0</text>
+<circle cx="231" cy="90" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="t" data-settled="1" data-marked="0"/>
+<text x="231" y="99.57" class="roman" font-size="29" data-value="t">8</text>
+<circle cx="478" cy="90" r="27" fill="#abdff7" stroke="#ef8725" stroke-width="7" data-vertex="x" data-settled="1" data-marked="1"/>
+<text x="478" y="99.57" class="roman" font-size="29" data-value="x">9</text>
+<circle cx="231" cy="330" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="y" data-settled="1" data-marked="0"/>
+<text x="231" y="339.57" class="roman" font-size="29" data-value="y">5</text>
+<circle cx="478" cy="330" r="27" fill="#abdff7" stroke="#118dc4" stroke-width="2.2" data-vertex="z" data-settled="1" data-marked="0"/>
+<text x="478" y="339.57" class="roman" font-size="29" data-value="z">7</text>
+<text x="266" y="440.56" class="roman" font-size="32">(f)</text>
+</g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 319" width="670" height="319" role="img" aria-labelledby="title">
+<title id="title">21.1 · Minimum spanning tree / 最小生成树</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+.math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
+.italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
+</style>
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+</defs>
+<rect width="670" height="319" fill="white"/>
+<path d="M60.76,142.24 L124.24,78.76" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="ab"/>
+<path d="M164.7,62 L311.3,62" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="bc"/>
+<path d="M318.24,78.76 L254.76,142.24" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="ci"/>
+<path d="M164.7,256 L311.3,256" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="hg"/>
+<path d="M358.7,62 L505.3,62" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="cd"/>
+<path d="M351.76,78.76 L512.24,239.24" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="cf"/>
+<path d="M358.7,256 L505.3,256" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="gf"/>
+<path d="M545.76,78.76 L609.24,142.24" stroke="#81d9f4" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" data-highlight="de"/>
+<path d="M60.76,142.24 L124.24,78.76" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="ab" data-w="4"/>
+<path d="M60.76,175.76 L124.24,239.24" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="ah" data-w="8"/>
+<path d="M141,85.7 L141,232.3" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="bh" data-w="11"/>
+<path d="M164.7,62 L311.3,62" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="bc" data-w="8"/>
+<path d="M157.76,239.24 L221.24,175.76" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="hi" data-w="7"/>
+<path d="M318.24,78.76 L254.76,142.24" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="ci" data-w="2"/>
+<path d="M254.76,175.76 L318.24,239.24" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="ig" data-w="6"/>
+<path d="M164.7,256 L311.3,256" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="hg" data-w="1"/>
+<path d="M358.7,62 L505.3,62" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="cd" data-w="7"/>
+<path d="M351.76,78.76 L512.24,239.24" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="cf" data-w="4"/>
+<path d="M358.7,256 L505.3,256" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="gf" data-w="2"/>
+<path d="M529,85.7 L529,232.3" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="df" data-w="14"/>
+<path d="M545.76,78.76 L609.24,142.24" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="de" data-w="9"/>
+<path d="M545.76,239.24 L609.24,175.76" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="fe" data-w="10"/>
+<text x="74" y="98.82" font-size="23" class="weight" data-for="ab">4</text>
+<text x="74" y="234.82" font-size="23" class="weight" data-for="ah">8</text>
+<text x="115" y="166.82" font-size="23" class="weight" data-for="bh">11</text>
+<text x="238" y="39.82" font-size="23" class="weight" data-for="bc">8</text>
+<text x="172" y="195.82" font-size="23" class="weight" data-for="hi">7</text>
+<text x="305" y="138.82" font-size="23" class="weight" data-for="ci">2</text>
+<text x="305" y="195.82" font-size="23" class="weight" data-for="ig">6</text>
+<text x="238" y="293.82" font-size="23" class="weight" data-for="hg">1</text>
+<text x="432" y="39.82" font-size="23" class="weight" data-for="cd">7</text>
+<text x="412" y="186.82" font-size="23" class="weight" data-for="cf">4</text>
+<text x="432" y="293.82" font-size="23" class="weight" data-for="gf">2</text>
+<text x="555" y="166.82" font-size="23" class="weight" data-for="df">14</text>
+<text x="596" y="98.82" font-size="23" class="weight" data-for="de">9</text>
+<text x="598" y="234.82" font-size="23" class="weight" data-for="fe">10</text>
+<g data-node="a">
+<circle cx="44" cy="159" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="44" y="166.84" font-size="26" class="italic">a</text>
+</g>
+<g data-node="b">
+<circle cx="141" cy="62" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="141" y="69.84" font-size="26" class="italic">b</text>
+</g>
+<g data-node="c">
+<circle cx="335" cy="62" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="335" y="69.84" font-size="26" class="italic">c</text>
+</g>
+<g data-node="d">
+<circle cx="529" cy="62" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="529" y="69.84" font-size="26" class="italic">d</text>
+</g>
+<g data-node="e">
+<circle cx="626" cy="159" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="626" y="166.84" font-size="26" class="italic">e</text>
+</g>
+<g data-node="f">
+<circle cx="529" cy="256" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="529" y="263.84" font-size="26" class="italic">f</text>
+</g>
+<g data-node="g">
+<circle cx="335" cy="256" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="335" y="263.84" font-size="26" class="italic">g</text>
+</g>
+<g data-node="h">
+<circle cx="141" cy="256" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="141" y="263.84" font-size="26" class="italic">h</text>
+</g>
+<g data-node="i">
+<circle cx="238" cy="159" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="238" y="166.84" font-size="26" class="italic">i</text>
+</g>
+</svg>

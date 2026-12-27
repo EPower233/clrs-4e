@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="605" height="350" viewBox="0 0 605 350" role="img" aria-labelledby="title desc">
+<title id="title">MERGE(A, 9, 12, 16) · (c)</title>
+<desc id="desc">(c) k=11, i=1, j=1. A[9…16] = 1, 2, 6, 7, 1, 2, 3, 5. The original prints R[0] in blue.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#171a20}
+.array,.index,.number,.pointer,.panel-id,.label{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.array,.pointer{font-style:italic;font-size:32px}
+.index{font-size:27px}
+.number{font-size:34px}
+.panel-id,.label{font-size:30px}
+.number.used{fill:white;font-weight:bold;stroke:#865747;stroke-width:1.55;paint-order:stroke fill;stroke-linejoin:round}
+.grid{stroke:#171a20;fill:none;stroke-width:2.25;stroke-linecap:butt;stroke-linejoin:miter}</style>
+
+<rect width="605" height="350" fill="#fff"/>
+<g data-panel="c" transform="translate(-50 0)">
+<!-- A grid bounds x=114..634, y=55..107 -->
+<g class="row" data-row="A" data-origin="8" data-x="114" data-y="55" data-cell="52">
+<rect class="cell" x="114" y="55" width="52" height="52" fill="#ffffff" data-index="8" data-state="W"/>
+<rect class="cell" x="166" y="55" width="52" height="52" fill="#fce3b3" data-index="9" data-state="T"/>
+<rect class="cell" x="218" y="55" width="52" height="52" fill="#fce3b3" data-index="10" data-state="T"/>
+<rect class="cell" x="270" y="55" width="52" height="52" fill="#abdff7" data-index="11" data-state="B"/>
+<rect class="cell" x="322" y="55" width="52" height="52" fill="#abdff7" data-index="12" data-state="B"/>
+<rect class="cell" x="374" y="55" width="52" height="52" fill="#abdff7" data-index="13" data-state="B"/>
+<rect class="cell" x="426" y="55" width="52" height="52" fill="#abdff7" data-index="14" data-state="B"/>
+<rect class="cell" x="478" y="55" width="52" height="52" fill="#abdff7" data-index="15" data-state="B"/>
+<rect class="cell" x="530" y="55" width="52" height="52" fill="#abdff7" data-index="16" data-state="B"/>
+<rect class="cell" x="582" y="55" width="52" height="52" fill="#ffffff" data-index="17" data-state="W"/>
+<path class="grid" d="M114 55H634 M114 107H634 M166 55V107 M218 55V107 M270 55V107 M322 55V107 M374 55V107 M426 55V107 M478 55V107 M530 55V107 M582 55V107"/>
+<text x="84" y="92" class="array" >A</text>
+<text x="140" y="40" class="index" >8</text>
+<text x="140" y="93" class="number" data-index="8">⋯</text>
+<text x="192" y="40" class="index" >9</text>
+<text x="192" y="93" class="number" data-index="9">1</text>
+<text x="244" y="40" class="index" >10</text>
+<text x="244" y="93" class="number" data-index="10">2</text>
+<text x="296" y="40" class="index" >11</text>
+<text x="296" y="93" class="number" data-index="11">6</text>
+<text x="348" y="40" class="index" >12</text>
+<text x="348" y="93" class="number" data-index="12">7</text>
+<text x="400" y="40" class="index" >13</text>
+<text x="400" y="93" class="number" data-index="13">1</text>
+<text x="452" y="40" class="index" >14</text>
+<text x="452" y="93" class="number" data-index="14">2</text>
+<text x="504" y="40" class="index" >15</text>
+<text x="504" y="93" class="number" data-index="15">3</text>
+<text x="556" y="40" class="index" >16</text>
+<text x="556" y="93" class="number" data-index="16">5</text>
+<text x="608" y="40" class="index" >17</text>
+<text x="608" y="93" class="number" data-index="17">⋯</text>
+<text x="296" y="143" class="pointer" data-index="11">k</text>
+</g>
+<!-- L grid bounds x=114..322, y=205..257 -->
+<g class="row" data-row="L" data-origin="0" data-x="114" data-y="205" data-cell="52">
+<rect class="cell" x="114" y="205" width="52" height="52" fill="#c08c7a" data-index="0" data-state="D"/>
+<rect class="cell" x="166" y="205" width="52" height="52" fill="#fce3b3" data-index="1" data-state="T"/>
+<rect class="cell" x="218" y="205" width="52" height="52" fill="#fce3b3" data-index="2" data-state="T"/>
+<rect class="cell" x="270" y="205" width="52" height="52" fill="#fce3b3" data-index="3" data-state="T"/>
+<path class="grid" d="M114 205H322 M114 257H322 M114 205V257 M166 205V257 M218 205V257 M270 205V257 M322 205V257"/>
+<text x="84" y="242" class="array" >L</text>
+<text x="140" y="190" class="index" >0</text>
+<text x="140" y="243" class="number used" data-index="0">2</text>
+<text x="192" y="190" class="index" >1</text>
+<text x="192" y="243" class="number" data-index="1">4</text>
+<text x="244" y="190" class="index" >2</text>
+<text x="244" y="243" class="number" data-index="2">6</text>
+<text x="296" y="190" class="index" >3</text>
+<text x="296" y="243" class="number" data-index="3">7</text>
+<text x="192" y="293" class="pointer" data-index="1">i</text>
+</g>
+<!-- R grid bounds x=426..634, y=205..257 -->
+<g class="row" data-row="R" data-origin="0" data-x="426" data-y="205" data-cell="52">
+<rect class="cell" x="426" y="205" width="52" height="52" fill="#abdff7" data-index="0" data-state="B"/>
+<rect class="cell" x="478" y="205" width="52" height="52" fill="#fce3b3" data-index="1" data-state="T"/>
+<rect class="cell" x="530" y="205" width="52" height="52" fill="#fce3b3" data-index="2" data-state="T"/>
+<rect class="cell" x="582" y="205" width="52" height="52" fill="#fce3b3" data-index="3" data-state="T"/>
+<path class="grid" d="M426 205H634 M426 257H634 M426 205V257 M478 205V257 M530 205V257 M582 205V257 M634 205V257"/>
+<text x="396" y="242" class="array" >R</text>
+<text x="452" y="190" class="index" >0</text>
+<text x="452" y="243" class="number" data-index="0">1</text>
+<text x="504" y="190" class="index" >1</text>
+<text x="504" y="243" class="number" data-index="1">2</text>
+<text x="556" y="190" class="index" >2</text>
+<text x="556" y="243" class="number" data-index="2">3</text>
+<text x="608" y="190" class="index" >3</text>
+<text x="608" y="243" class="number" data-index="3">5</text>
+<text x="504" y="293" class="pointer" data-index="1">j</text>
+</g>
+<text x="374" y="320" class="panel-id" >(c)</text>
+</g>
+</svg>

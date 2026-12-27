@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="181" viewBox="0 0 670 181" role="img" aria-labelledby="title">
+<title id="title">Figure B.1</title>
+<defs><clipPath id="cut1_1"><circle cx="12" cy="-12" r="34"/></clipPath><clipPath id="cut2_0"><circle cx="-12" cy="-12" r="34"/></clipPath><clipPath id="cut2_1"><circle cx="12" cy="-12" r="34"/></clipPath><clipPath id="cut3_0"><circle cx="-12" cy="-12" r="34"/></clipPath><clipPath id="cut4_0"><circle cx="-12" cy="-12" r="34"/></clipPath></defs>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(68,69)">
+<circle cx="-12" cy="-12" r="34" fill="#a8e0f8" stroke="none" stroke-width="1.5"/>
+<circle cx="-12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="0" cy="12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<text x="-31" y="-11" font-size="16.8" font-style="italic" font-weight="400">A</text>
+<text x="31" y="-11" font-size="16.8" font-style="italic" font-weight="400">B</text>
+<text x="0" y="39" font-size="16.8" font-style="italic" font-weight="400">C</text>
+<text x="0" y="86" font-size="17.6" font-style="italic" font-weight="400">A</text>
+<text x="66.75" y="7" font-size="21" font-style="normal" font-weight="400">−</text>
+<text x="66.75" y="86" font-size="21" font-style="normal" font-weight="400">−</text>
+</g>
+<g transform="translate(201.5,69)">
+<g clip-path="url(#cut1_1)">
+<circle cx="0" cy="12" r="34" fill="#a8e0f8" stroke="none" stroke-width="1.5"/>
+</g>
+<circle cx="-12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="0" cy="12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<text x="-31" y="-11" font-size="16.8" font-style="italic" font-weight="400">A</text>
+<text x="31" y="-11" font-size="16.8" font-style="italic" font-weight="400">B</text>
+<text x="0" y="39" font-size="16.8" font-style="italic" font-weight="400">C</text>
+<text x="0" y="86" font-size="17.6" font-style="italic" font-weight="400">(B ∩ C)</text>
+<text x="66.75" y="7" font-size="21" font-style="normal" font-weight="400">=</text>
+<text x="66.75" y="86" font-size="21" font-style="normal" font-weight="400">=</text>
+</g>
+<g transform="translate(335,69)">
+<circle cx="-12" cy="-12" r="34" fill="#a8e0f8" stroke="none" stroke-width="1.5"/>
+<g clip-path="url(#cut2_0)">
+<g clip-path="url(#cut2_1)">
+<circle cx="0" cy="12" r="34" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+</g>
+</g>
+<circle cx="-12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="0" cy="12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<text x="-31" y="-11" font-size="16.8" font-style="italic" font-weight="400">A</text>
+<text x="31" y="-11" font-size="16.8" font-style="italic" font-weight="400">B</text>
+<text x="0" y="39" font-size="16.8" font-style="italic" font-weight="400">C</text>
+<text x="0" y="86" font-size="17.6" font-style="italic" font-weight="400">A − (B ∩ C)</text>
+<text x="66.75" y="7" font-size="21" font-style="normal" font-weight="400">=</text>
+<text x="66.75" y="86" font-size="21" font-style="normal" font-weight="400">=</text>
+</g>
+<g transform="translate(468.5,69)">
+<circle cx="-12" cy="-12" r="34" fill="#a8e0f8" stroke="none" stroke-width="1.5"/>
+<g clip-path="url(#cut3_0)">
+<circle cx="12" cy="-12" r="34" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+</g>
+<circle cx="-12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="0" cy="12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<text x="-31" y="-11" font-size="16.8" font-style="italic" font-weight="400">A</text>
+<text x="31" y="-11" font-size="16.8" font-style="italic" font-weight="400">B</text>
+<text x="0" y="39" font-size="16.8" font-style="italic" font-weight="400">C</text>
+<text x="0" y="86" font-size="17.6" font-style="italic" font-weight="400">(A − B)</text>
+<text x="66.75" y="7" font-size="21" font-style="normal" font-weight="400">∪</text>
+<text x="66.75" y="86" font-size="21" font-style="normal" font-weight="400">∪</text>
+</g>
+<g transform="translate(602,69)">
+<circle cx="-12" cy="-12" r="34" fill="#a8e0f8" stroke="none" stroke-width="1.5"/>
+<g clip-path="url(#cut4_0)">
+<circle cx="0" cy="12" r="34" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+</g>
+<circle cx="-12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="12" cy="-12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<circle cx="0" cy="12" r="34" fill="none" stroke="#202934" stroke-width="1.4"/>
+<text x="-31" y="-11" font-size="16.8" font-style="italic" font-weight="400">A</text>
+<text x="31" y="-11" font-size="16.8" font-style="italic" font-weight="400">B</text>
+<text x="0" y="39" font-size="16.8" font-style="italic" font-weight="400">C</text>
+<text x="0" y="86" font-size="17.6" font-style="italic" font-weight="400">(A − C)</text>
+</g>
+</g>
+</svg>

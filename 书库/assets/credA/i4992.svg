@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1023" height="743" viewBox="0 0 1023 743" role="img" aria-labelledby="head detail">
+<title id="head">Figure 8.4 · BUCKET-SORT</title><desc id="detail">Ten input values are linked in order in the buckets B[0…9].</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.var{font-style:italic}
+.chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
+.white{fill:white;font-weight:bold}
+</style>
+<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#171a20"/></marker></defs>
+<rect width="1023" height="743" fill="#fff"/>
+<g transform="translate(0 0)" data-panel="a">
+<rect x="63" y="78" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="1"/>
+<text x="37" y="115.91" class="roman" font-size="27" data-index="1">1</text>
+<text x="103.5" y="117.56" class="roman" font-size="32" data-item="1">.78</text>
+<rect x="63" y="136" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="2"/>
+<text x="37" y="173.91" class="roman" font-size="27" data-index="2">2</text>
+<text x="103.5" y="175.56" class="roman" font-size="32" data-item="2">.17</text>
+<rect x="63" y="194" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="3"/>
+<text x="37" y="231.91" class="roman" font-size="27" data-index="3">3</text>
+<text x="103.5" y="233.56" class="roman" font-size="32" data-item="3">.39</text>
+<rect x="63" y="252" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="4"/>
+<text x="37" y="289.91" class="roman" font-size="27" data-index="4">4</text>
+<text x="103.5" y="291.56" class="roman" font-size="32" data-item="4">.26</text>
+<rect x="63" y="310" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="5"/>
+<text x="37" y="347.91" class="roman" font-size="27" data-index="5">5</text>
+<text x="103.5" y="349.56" class="roman" font-size="32" data-item="5">.72</text>
+<rect x="63" y="368" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="6"/>
+<text x="37" y="405.91" class="roman" font-size="27" data-index="6">6</text>
+<text x="103.5" y="407.56" class="roman" font-size="32" data-item="6">.94</text>
+<rect x="63" y="426" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="7"/>
+<text x="37" y="463.91" class="roman" font-size="27" data-index="7">7</text>
+<text x="103.5" y="465.56" class="roman" font-size="32" data-item="7">.21</text>
+<rect x="63" y="484" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="8"/>
+<text x="37" y="521.91" class="roman" font-size="27" data-index="8">8</text>
+<text x="103.5" y="523.56" class="roman" font-size="32" data-item="8">.12</text>
+<rect x="63" y="542" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="9"/>
+<text x="37" y="579.91" class="roman" font-size="27" data-index="9">9</text>
+<text x="103.5" y="581.56" class="roman" font-size="32" data-item="9">.23</text>
+<rect x="63" y="600" width="81" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="10"/>
+<text x="37" y="637.91" class="roman" font-size="27" data-index="10">10</text>
+<text x="103.5" y="639.56" class="roman" font-size="32" data-item="10">.68</text>
+<path d="M63 78h81 M63 136h81 M63 194h81 M63 252h81 M63 310h81 M63 368h81 M63 426h81 M63 484h81 M63 542h81 M63 600h81 M63 658h81 M63 78v580 M144 78v580" fill="none" stroke="#171a20" stroke-width="2.2"/>
+<text x="104" y="44.86" class="roman var" font-size="34">A</text>
+<text x="104" y="713.56" class="roman" font-size="32">(a)</text>
+</g>
+<g transform="translate(0 0)" data-panel="b">
+<rect x="301" y="78" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="0"/>
+<text x="275" y="115.91" class="roman" font-size="27" data-index="0">0</text>
+<rect x="301" y="136" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="1"/>
+<text x="275" y="173.91" class="roman" font-size="27" data-index="1">1</text>
+<rect x="301" y="194" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="2"/>
+<text x="275" y="231.91" class="roman" font-size="27" data-index="2">2</text>
+<rect x="301" y="252" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="3"/>
+<text x="275" y="289.91" class="roman" font-size="27" data-index="3">3</text>
+<rect x="301" y="310" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="4"/>
+<text x="275" y="347.91" class="roman" font-size="27" data-index="4">4</text>
+<rect x="301" y="368" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="5"/>
+<text x="275" y="405.91" class="roman" font-size="27" data-index="5">5</text>
+<rect x="301" y="426" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="6"/>
+<text x="275" y="463.91" class="roman" font-size="27" data-index="6">6</text>
+<rect x="301" y="484" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="7"/>
+<text x="275" y="521.91" class="roman" font-size="27" data-index="7">7</text>
+<rect x="301" y="542" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="8"/>
+<text x="275" y="579.91" class="roman" font-size="27" data-index="8">8</text>
+<rect x="301" y="600" width="65" height="58" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="9"/>
+<text x="275" y="637.91" class="roman" font-size="27" data-index="9">9</text>
+<path d="M301 78h65 M301 136h65 M301 194h65 M301 252h65 M301 310h65 M301 368h65 M301 426h65 M301 484h65 M301 542h65 M301 600h65 M301 658h65 M301 78v580 M366 78v580" fill="none" stroke="#171a20" stroke-width="2.2"/>
+<text x="333" y="44.86" class="roman var" font-size="34">B</text>
+<path d="M319 121 L348 93" fill="none" stroke="#171a20" stroke-width="2.4" data-null="0"/>
+<rect x="432" y="139" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="1" data-position="0"/>
+<path d="M519 139 L519 191" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="175.23" class="roman" font-size="31" data-bucket-value="1">.12</text>
+<path d="M334 165 L418 165" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="1-0"/>
+<rect x="640" y="139" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="1" data-position="1"/>
+<path d="M727 139 L727 191" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="683" y="175.23" class="roman" font-size="31" data-bucket-value="1">.17</text>
+<path d="M552 165 L626 165" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="1-1"/>
+<path d="M745 179 L773 151" fill="none" stroke="#171a20" stroke-width="2.4" data-null="1"/>
+<rect x="432" y="197" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="2" data-position="0"/>
+<path d="M519 197 L519 249" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="233.23" class="roman" font-size="31" data-bucket-value="2">.21</text>
+<path d="M334 223 L418 223" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="2-0"/>
+<rect x="640" y="197" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="2" data-position="1"/>
+<path d="M727 197 L727 249" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="683" y="233.23" class="roman" font-size="31" data-bucket-value="2">.23</text>
+<path d="M552 223 L626 223" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="2-1"/>
+<rect x="848" y="197" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="2" data-position="2"/>
+<path d="M935 197 L935 249" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="891" y="233.23" class="roman" font-size="31" data-bucket-value="2">.26</text>
+<path d="M760 223 L834 223" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="2-2"/>
+<path d="M953 237 L981 209" fill="none" stroke="#171a20" stroke-width="2.4" data-null="2"/>
+<rect x="432" y="255" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="3" data-position="0"/>
+<path d="M519 255 L519 307" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="291.23" class="roman" font-size="31" data-bucket-value="3">.39</text>
+<path d="M334 281 L418 281" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="3-0"/>
+<path d="M537 295 L565 267" fill="none" stroke="#171a20" stroke-width="2.4" data-null="3"/>
+<path d="M319 353 L348 325" fill="none" stroke="#171a20" stroke-width="2.4" data-null="4"/>
+<path d="M319 411 L348 383" fill="none" stroke="#171a20" stroke-width="2.4" data-null="5"/>
+<rect x="432" y="429" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="6" data-position="0"/>
+<path d="M519 429 L519 481" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="465.23" class="roman" font-size="31" data-bucket-value="6">.68</text>
+<path d="M334 455 L418 455" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="6-0"/>
+<path d="M537 469 L565 441" fill="none" stroke="#171a20" stroke-width="2.4" data-null="6"/>
+<rect x="432" y="487" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="7" data-position="0"/>
+<path d="M519 487 L519 539" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="523.23" class="roman" font-size="31" data-bucket-value="7">.72</text>
+<path d="M334 513 L418 513" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="7-0"/>
+<rect x="640" y="487" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="7" data-position="1"/>
+<path d="M727 487 L727 539" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="683" y="523.23" class="roman" font-size="31" data-bucket-value="7">.78</text>
+<path d="M552 513 L626 513" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="7-1"/>
+<path d="M745 527 L773 499" fill="none" stroke="#171a20" stroke-width="2.4" data-null="7"/>
+<path d="M319 585 L348 557" fill="none" stroke="#171a20" stroke-width="2.4" data-null="8"/>
+<rect x="432" y="603" width="152" height="52" fill="#fce3b3" stroke="#171a20" stroke-width="2.2" data-bucket="9" data-position="0"/>
+<path d="M519 603 L519 655" fill="none" stroke="#171a20" stroke-width="2.1"/>
+<text x="475" y="639.23" class="roman" font-size="31" data-bucket-value="9">.94</text>
+<path d="M334 629 L418 629" fill="none" stroke="#171a20" stroke-width="2.3" marker-end="url(#arrow171a2012)" data-pointer="9-0"/>
+<path d="M537 643 L565 615" fill="none" stroke="#171a20" stroke-width="2.4" data-null="9"/>
+<text x="652" y="713.56" class="roman" font-size="32">(b)</text>
+</g>
+</svg>

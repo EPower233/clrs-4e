@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="244" viewBox="0 0 670 244" role="img" aria-labelledby="title">
+<title id="title">Figure 32.7</title>
+<defs></defs>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 57 C43.63333333333333 44.2 259.6 54.76 318.5 41 C377.4 54.76 593.3666666666667 44.2 613 57" fill="none" stroke="#202934" stroke-width="1.6"/>
+<text x="318.5" y="33" font-size="22" font-style="italic" font-weight="400">x</text>
+<path d="M629.5,127 L629.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M596.5,127 L596.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M563.5,127 L563.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M530.5,127 L530.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M497.5,127 L497.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M464.5,127 L464.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M431.5,127 L431.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<path d="M398.5,127 L398.5,168" fill="none" stroke="#299ac9" stroke-width="1.6"/>
+<rect x="24" y="70" width="358" height="57" fill="#ffe4b1" stroke="#202934" stroke-width="1.6"/>
+<rect x="613" y="70" width="33" height="57" fill="#a8e0f8" stroke="none" stroke-width="1.6"/>
+<text x="629.5" y="105" font-size="22" font-style="italic" font-weight="400">a</text>
+<rect x="382" y="70" width="231" height="57" fill="#a8e0f8" stroke="#202934" stroke-width="1.6"/>
+<text x="497.5" y="105" font-size="23" font-style="italic" font-weight="400">P[:r − 1]</text>
+<rect x="382" y="168" width="264" height="57" fill="#a8e0f8" stroke="#202934" stroke-width="1.6"/>
+<text x="514" y="203" font-size="23" font-style="italic" font-weight="400">P[:r]</text>
+</g>
+</svg>

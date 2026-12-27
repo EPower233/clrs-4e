@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="326" viewBox="0 0 670 326" role="img" aria-label="30.5">
+<title>30.5</title>
+<style>text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+text:not(.ui) { font-family:'Times New Roman', 'Liberation Serif', 'Noto Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', serif; }</style>
+<defs></defs>
+<rect width="670" height="326" fill="#ffffff"/>
+<path d="M 290.2 67.84 L 215.89 104.06" fill="none" stroke="#293548" stroke-width="1.5" data-child="0246"/>
+<path d="M 152.33 146.1 L 116.17 181.36" fill="none" stroke="#293548" stroke-width="1.5" data-child="04"/>
+<path d="M 83.55 224.34 L 65.74 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="0"/>
+<path d="M 106.45 224.34 L 124.26 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="4"/>
+<path d="M 197.67 146.1 L 233.83 181.36" fill="none" stroke="#293548" stroke-width="1.5" data-child="26"/>
+<path d="M 243.55 224.34 L 225.74 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="2"/>
+<path d="M 266.45 224.34 L 284.26 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="6"/>
+<path d="M 379.8 67.84 L 454.11 104.06" fill="none" stroke="#293548" stroke-width="1.5" data-child="1357"/>
+<path d="M 472.33 146.1 L 436.17 181.36" fill="none" stroke="#293548" stroke-width="1.5" data-child="15"/>
+<path d="M 403.55 224.34 L 385.74 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="1"/>
+<path d="M 426.45 224.34 L 444.26 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="5"/>
+<path d="M 517.67 146.1 L 553.83 181.36" fill="none" stroke="#293548" stroke-width="1.5" data-child="37"/>
+<path d="M 563.55 224.34 L 545.74 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="3"/>
+<path d="M 586.45 224.34 L 604.26 259.05" fill="none" stroke="#293548" stroke-width="1.5" data-child="7"/>
+<ellipse cx="335" cy="46" rx="143" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="0,1,2,3,4,5,6,7"/>
+<ellipse cx="175" cy="124" rx="82" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="0,2,4,6"/>
+<ellipse cx="95" cy="202" rx="48" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="0,4"/>
+<ellipse cx="55" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="0"/>
+<ellipse cx="135" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="4"/>
+<ellipse cx="255" cy="202" rx="48" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="2,6"/>
+<ellipse cx="215" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="2"/>
+<ellipse cx="295" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="6"/>
+<ellipse cx="495" cy="124" rx="82" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="1,3,5,7"/>
+<ellipse cx="415" cy="202" rx="48" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="1,5"/>
+<ellipse cx="375" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="1"/>
+<ellipse cx="455" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="5"/>
+<ellipse cx="575" cy="202" rx="48" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="3,7"/>
+<ellipse cx="535" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="3"/>
+<ellipse cx="615" cy="280" rx="26" ry="23" fill="#ffe5ac" stroke="#dc771f" stroke-width="1.4" data-order="7"/>
+<text x="335" y="51.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">0</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">1</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">2</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">3</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">4</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">5</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">6</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">7</tspan><tspan dy="-4">)</tspan></text>
+<text x="175" y="129.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">0</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">2</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">4</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">6</tspan><tspan dy="-4">)</tspan></text>
+<text x="95" y="207.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">0</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">4</tspan><tspan dy="-4">)</tspan></text>
+<text x="55" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">0</tspan><tspan dy="-4">)</tspan></text>
+<text x="135" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">4</tspan><tspan dy="-4">)</tspan></text>
+<text x="255" y="207.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">2</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">6</tspan><tspan dy="-4">)</tspan></text>
+<text x="215" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">2</tspan><tspan dy="-4">)</tspan></text>
+<text x="295" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">6</tspan><tspan dy="-4">)</tspan></text>
+<text x="495" y="129.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">1</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">3</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">5</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">7</tspan><tspan dy="-4">)</tspan></text>
+<text x="415" y="207.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">1</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">5</tspan><tspan dy="-4">)</tspan></text>
+<text x="375" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">1</tspan><tspan dy="-4">)</tspan></text>
+<text x="455" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">5</tspan><tspan dy="-4">)</tspan></text>
+<text x="575" y="207.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">3</tspan><tspan dy="-4">, </tspan><tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">7</tspan><tspan dy="-4">)</tspan></text>
+<text x="535" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">3</tspan><tspan dy="-4">)</tspan></text>
+<text x="615" y="285.27" fill="#1e293b" text-anchor="middle" font-size="19">(<tspan font-style="italic">a</tspan><tspan font-size="13" dy="4">7</tspan><tspan dy="-4">)</tspan></text>
+</svg>

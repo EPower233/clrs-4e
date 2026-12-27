@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="271" viewBox="0 0 670 271" role="img" aria-labelledby="title">
+<title id="title">Figure 33.6</title>
+<defs></defs>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(12,0)">
+<path d="M116,60 L167,162 L90,222 L23,201 L17,111 L40,60 Z" fill="#a8e0f8" stroke="#299ac9" stroke-width="1.5"/>
+<path d="M11,147.5 L199,53.5" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M121,165 L178,64" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M121,165 L130,88" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M121,165 L92,107" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M134 96 l8 -4 l-4 -8" fill="none" stroke="#202934" stroke-width="1.25"/>
+<path d="M96 115 l8 -4 l-4 -8" fill="none" stroke="#202934" stroke-width="1.25"/>
+<circle cx="92" cy="107" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="88" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="121" cy="165" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="178" cy="64" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<text x="105" y="36" font-size="19" font-style="italic" font-weight="400">b = Π<tspan dy=".3em" font-size="72%">K</tspan><tspan dy="-.216em">(b′)</tspan></text>
+<text x="195" y="84" font-size="19" font-style="italic" font-weight="400">b′</text>
+<text x="199" y="37" font-size="18" font-style="italic" font-weight="400">ℓ</text>
+<text x="106" y="181" font-size="19" font-style="italic" font-weight="400">a</text>
+<text x="78" y="132" font-size="19" font-style="italic" font-weight="400">c</text>
+<text x="48" y="184" font-size="21" font-style="italic" font-weight="400">K</text>
+<text x="105" y="246" font-size="18" font-style="normal" font-weight="400">(a)</text>
+</g>
+<g transform="translate(231,0)">
+<path d="M116,60 L167,162 L90,222 L58,202 L53,182 L84,60 Z" fill="#a8e0f8" stroke="#299ac9" stroke-width="1.5"/>
+<path d="M11,147.5 L199,53.5" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M72,184.5 L178,64" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M72,184.5 L130,88" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M72,184.5 L45,130.5" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M134 96 l8 -4 l-4 -8" fill="none" stroke="#202934" stroke-width="1.25"/>
+<path d="M49 138.5 l8 -4 l-4 -8" fill="none" stroke="#202934" stroke-width="1.25"/>
+<circle cx="130" cy="88" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="45" cy="130.5" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="178" cy="64" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="72" cy="184.5" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<text x="105" y="36" font-size="19" font-style="italic" font-weight="400">b = Π<tspan dy=".3em" font-size="72%">K</tspan><tspan dy="-.216em">(b′)</tspan></text>
+<text x="195" y="84" font-size="19" font-style="italic" font-weight="400">b′</text>
+<text x="199" y="37" font-size="18" font-style="italic" font-weight="400">ℓ</text>
+<text x="88" y="199" font-size="19" font-style="italic" font-weight="400">a</text>
+<text x="40" y="113" font-size="19" font-style="italic" font-weight="400">c</text>
+<text x="133" y="169" font-size="21" font-style="italic" font-weight="400">K</text>
+<text x="105" y="246" font-size="18" font-style="normal" font-weight="400">(b)</text>
+</g>
+<g transform="translate(450,0)">
+<path d="M116,60 L167,162 L90,222 L58,202 L53,182 L84,60 Z" fill="#a8e0f8" stroke="#299ac9" stroke-width="1.5"/>
+<path d="M11,147.5 L199,53.5" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M155,138 L178,64" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M155,138 L130,88" fill="none" stroke="#202934" stroke-width="1.5"/>
+<path d="M134 96 l8 -4 l-4 -8" fill="none" stroke="#202934" stroke-width="1.25"/>
+<circle cx="130" cy="88" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="155" cy="138" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<circle cx="178" cy="64" r="3.65" fill="#202934" stroke="none" stroke-width="1.5"/>
+<text x="105" y="36" font-size="19" font-style="italic" font-weight="400">c = b = Π<tspan dy=".3em" font-size="72%">K</tspan><tspan dy="-.216em">(b′)</tspan></text>
+<text x="195" y="84" font-size="19" font-style="italic" font-weight="400">b′</text>
+<text x="199" y="37" font-size="18" font-style="italic" font-weight="400">ℓ</text>
+<text x="140" y="155" font-size="19" font-style="italic" font-weight="400">a</text>
+<text x="84" y="177" font-size="21" font-style="italic" font-weight="400">K</text>
+<text x="105" y="246" font-size="18" font-style="normal" font-weight="400">(c)</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1757" height="1722" viewBox="0 0 1757 1722" role="img" aria-labelledby="head detail">
+<title id="head">Figure 6.4 · HEAPSORT</title><desc id="detail">Blue nodes are in the heap. Tan nodes are the sorted suffix of A.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
+.var{font-style:italic}
+.chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
+.white{fill:white;font-weight:bold}
+</style>
+<defs></defs>
+<rect width="1757" height="1722" fill="#fff"/>
+<g transform="translate(40 0)" data-panel="a">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<path d="M389.59 169.33 L346.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="6"/>
+<path d="M430.41 169.33 L473.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="7"/>
+<path d="M65.57 270.4 L48.43 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="8"/>
+<path d="M90.43 270.4 L107.57 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="9"/>
+<path d="M233.57 270.4 L216.43 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="10"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">16</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">14</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">10</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">8</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">9</text>
+<circle cx="494" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">3</text>
+<circle cx="36" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">2</text>
+<circle cx="120" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">4</text>
+<circle cx="204" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">1</text>
+<text x="286" y="399.56" class="roman" font-size="32">(a)</text>
+</g>
+<g transform="translate(625 0)" data-panel="b">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<path d="M389.59 169.33 L346.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="6"/>
+<path d="M430.41 169.33 L473.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="7"/>
+<path d="M65.57 270.4 L48.43 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="8"/>
+<path d="M90.43 270.4 L107.57 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="9"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">14</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">8</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">10</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">9</text>
+<circle cx="494" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">3</text>
+<circle cx="36" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">2</text>
+<circle cx="120" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">1</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="255" y="346.7" class="roman var" font-size="30" data-i="10">i</text>
+<text x="286" y="399.56" class="roman" font-size="32">(b)</text>
+</g>
+<g transform="translate(1210 0)" data-panel="c">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<path d="M389.59 169.33 L346.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="6"/>
+<path d="M430.41 169.33 L473.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="7"/>
+<path d="M65.57 270.4 L48.43 309.6" fill="none" stroke="#171a20" stroke-width="2.4" data-link="8"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">10</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">8</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">9</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">1</text>
+<circle cx="494" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">3</text>
+<circle cx="36" cy="338" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">2</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<text x="138" y="298.7" class="roman var" font-size="30" data-i="9">i</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(c)</text>
+</g>
+<g transform="translate(40 431)" data-panel="d">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<path d="M389.59 169.33 L346.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="6"/>
+<path d="M430.41 169.33 L473.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="7"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">9</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">8</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">1</text>
+<circle cx="494" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">2</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<text x="-15" y="346.7" class="roman var" font-size="30" data-i="8">i</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(d)</text>
+</g>
+<g transform="translate(625 431)" data-panel="e">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<path d="M389.59 169.33 L346.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="6"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">8</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">7</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">2</text>
+<circle cx="326" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">1</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<text x="443" y="250.7" class="roman var" font-size="30" data-i="7">i</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(e)</text>
+</g>
+<g transform="translate(1210 431)" data-panel="f">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<path d="M182.41 169.33 L225.59 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="5"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">7</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">4</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">1</text>
+<circle cx="246" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">2</text>
+<circle cx="326" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">8</text>
+<text x="377" y="250.7" class="roman var" font-size="30" data-i="6">i</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(f)</text>
+</g>
+<g transform="translate(40 862)" data-panel="g">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<path d="M141.59 169.33 L98.41 218.67" fill="none" stroke="#171a20" stroke-width="2.4" data-link="4"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">4</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">2</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<circle cx="78" cy="242" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">1</text>
+<circle cx="246" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<text x="195" y="250.7" class="roman var" font-size="30" data-i="5">i</text>
+<circle cx="326" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">8</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(g)</text>
+</g>
+<g transform="translate(625 862)" data-panel="h">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<path d="M310.51 68.98 L385.49 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="3"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">3</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">2</text>
+<circle cx="410" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">1</text>
+<circle cx="78" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<text x="27" y="250.7" class="roman var" font-size="30" data-i="4">i</text>
+<circle cx="246" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">8</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(h)</text>
+</g>
+<g transform="translate(1210 862)" data-panel="i">
+<path d="M261.49 68.98 L186.51 127.02" fill="none" stroke="#171a20" stroke-width="2.4" data-link="2"/>
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">2</text>
+<circle cx="162" cy="146" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">1</text>
+<circle cx="410" cy="146" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<text x="461" y="154.7" class="roman var" font-size="30" data-i="3">i</text>
+<circle cx="78" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">8</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(i)</text>
+</g>
+<g transform="translate(40 1293)" data-panel="j">
+<circle cx="286" cy="50" r="28" fill="#abdff7" stroke="#118dc4" stroke-width="2.3" data-vertex="1"/>
+<text x="286" y="59.57" class="roman" font-size="29" data-value="1">1</text>
+<circle cx="162" cy="146" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="2"/>
+<text x="162" y="155.57" class="roman" font-size="29" data-value="2">2</text>
+<text x="111" y="154.7" class="roman var" font-size="30" data-i="2">i</text>
+<circle cx="410" cy="146" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="3"/>
+<text x="410" y="155.57" class="roman" font-size="29" data-value="3">3</text>
+<circle cx="78" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="4"/>
+<text x="78" y="251.57" class="roman" font-size="29" data-value="4">4</text>
+<circle cx="246" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="5"/>
+<text x="246" y="251.57" class="roman" font-size="29" data-value="5">7</text>
+<circle cx="326" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="6"/>
+<text x="326" y="251.57" class="roman" font-size="29" data-value="6">8</text>
+<circle cx="494" cy="242" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="7"/>
+<text x="494" y="251.57" class="roman" font-size="29" data-value="7">9</text>
+<circle cx="36" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="8"/>
+<text x="36" y="347.57" class="roman" font-size="29" data-value="8">10</text>
+<circle cx="120" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="9"/>
+<text x="120" y="347.57" class="roman" font-size="29" data-value="9">14</text>
+<circle cx="204" cy="338" r="28" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" data-vertex="10"/>
+<text x="204" y="347.57" class="roman" font-size="29" data-value="10">16</text>
+<text x="286" y="399.56" class="roman" font-size="32">(j)</text>
+</g>
+<g transform="translate(24 1293)" data-panel="k">
+<text x="575" y="202.57" class="roman var" font-size="33">A</text>
+<rect x="605" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="0" data-state="T"/>
+<rect x="661" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="1" data-state="T"/>
+<rect x="717" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="2" data-state="T"/>
+<rect x="773" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="3" data-state="T"/>
+<rect x="829" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="4" data-state="T"/>
+<rect x="885" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="5" data-state="T"/>
+<rect x="941" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="6" data-state="T"/>
+<rect x="997" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="7" data-state="T"/>
+<rect x="1053" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="8" data-state="T"/>
+<rect x="1109" y="165" width="56" height="56" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="9" data-state="T"/>
+<path d="M605 165h560 M605 221h560 M605 165v56 M661 165v56 M717 165v56 M773 165v56 M829 165v56 M885 165v56 M941 165v56 M997 165v56 M1053 165v56 M1109 165v56 M1165 165v56" fill="none" stroke="#171a20" stroke-width="2.2"/>
+<text x="633" y="202.9" class="roman" font-size="30" data-cell-value="0">1</text>
+<text x="689" y="202.9" class="roman" font-size="30" data-cell-value="1">2</text>
+<text x="745" y="202.9" class="roman" font-size="30" data-cell-value="2">3</text>
+<text x="801" y="202.9" class="roman" font-size="30" data-cell-value="3">4</text>
+<text x="857" y="202.9" class="roman" font-size="30" data-cell-value="4">7</text>
+<text x="913" y="202.9" class="roman" font-size="30" data-cell-value="5">8</text>
+<text x="969" y="202.9" class="roman" font-size="30" data-cell-value="6">9</text>
+<text x="1025" y="202.9" class="roman" font-size="30" data-cell-value="7">10</text>
+<text x="1081" y="202.9" class="roman" font-size="30" data-cell-value="8">14</text>
+<text x="1137" y="202.9" class="roman" font-size="30" data-cell-value="9">16</text>
+<text x="885" y="399.56" class="roman" font-size="32">(k)</text>
+</g>
+</svg>

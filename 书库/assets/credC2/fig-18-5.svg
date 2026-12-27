@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 282" width="670" height="282" role="img" aria-labelledby="title">
+<title id="title">18.5 · B-tree / B 树 · t = 4</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+.math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
+.italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
+</style>
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+</defs>
+<rect width="670" height="282" fill="white"/>
+<g transform="translate(0,-3)">
+<rect x="63" y="79" width="132" height="32" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="84" y="101.12" font-size="18" class="math">⋯</text>
+<text x="114" y="101.12" font-size="18" class="italic">N</text>
+<text x="144" y="101.12" font-size="18" class="italic">W</text>
+<text x="174" y="101.12" font-size="18" class="math">⋯</text>
+<text x="70" y="68.12" font-size="18" class="italic">x</text>
+<text x="109" y="74.44" font-size="16" class="italic" transform="rotate(-51 109.0 69)" style="text-anchor:start">x.key<tspan dy=".35em" class="sub">i<tspan font-style="normal">−1</tspan></tspan></text>
+<text x="139" y="74.44" font-size="16" class="italic" transform="rotate(-51 139.0 69)" style="text-anchor:start">x.key<tspan dy=".35em" class="sub">i</tspan></text>
+<rect x="433" y="79" width="162" height="32" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="454" y="101.12" font-size="18" class="math">⋯</text>
+<text x="484" y="101.12" font-size="18" class="italic">N</text>
+<text x="514" y="101.12" font-size="18" class="italic">S</text>
+<text x="544" y="101.12" font-size="18" class="italic">W</text>
+<text x="574" y="101.12" font-size="18" class="math">⋯</text>
+<text x="440" y="68.12" font-size="18" class="italic">x</text>
+<text x="479" y="74.44" font-size="16" class="italic" transform="rotate(-51 479.0 69)" style="text-anchor:start">x.key<tspan dy=".35em" class="sub">i<tspan font-style="normal">−1</tspan></tspan></text>
+<text x="509" y="74.44" font-size="16" class="italic" transform="rotate(-51 509.0 69)" style="text-anchor:start">x.key<tspan dy=".35em" class="sub">i</tspan></text>
+<text x="539" y="74.44" font-size="16" class="italic" transform="rotate(-51 539.0 69)" style="text-anchor:start">x.key<tspan dy=".35em" class="sub">i<tspan font-style="normal">+1</tspan></tspan></text>
+<path d="M129,111 L129,171" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M499,111 L437,171" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529,111 L583,171" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260,140 L332,140" stroke="#0097c8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#shift)"/>
+<text x="76" y="155.12" font-size="18" class="italic">y = x.c<tspan dy=".35em" class="sub">i</tspan></text>
+<text x="388" y="148.12" font-size="18" class="italic">y = x.c<tspan dy=".35em" class="sub">i</tspan></text>
+<text x="609" y="141.12" font-size="18" class="italic">z = x.c<tspan dy=".35em" class="sub">i<tspan font-style="normal">+1</tspan></tspan></text>
+<rect x="21.5" y="171" width="215" height="32" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="42" y="193.12" font-size="18" class="italic">P</text>
+<text x="71" y="193.12" font-size="18" class="italic">Q</text>
+<text x="100" y="193.12" font-size="18" class="italic">R</text>
+<text x="129" y="193.12" font-size="18" class="italic">S</text>
+<text x="158" y="193.12" font-size="18" class="italic">T</text>
+<text x="187" y="193.12" font-size="18" class="italic">U</text>
+<text x="216" y="193.12" font-size="18" class="italic">V</text>
+<path d="M27.5,203 L27.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">1</tspan></tspan></text>
+<path d="M56.5,203 L56.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">2</tspan></tspan></text>
+<path d="M85.5,203 L85.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">3</tspan></tspan></text>
+<path d="M114.5,203 L114.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">4</tspan></tspan></text>
+<path d="M143.5,203 L143.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">5</tspan></tspan></text>
+<path d="M172.5,203 L172.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">6</tspan></tspan></text>
+<path d="M201.5,203 L201.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="201.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">7</tspan></tspan></text>
+<path d="M230.5,203 L230.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">8</tspan></tspan></text>
+<rect x="372.5" y="171" width="99" height="32" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="393" y="193.12" font-size="18" class="italic">P</text>
+<text x="422" y="193.12" font-size="18" class="italic">Q</text>
+<text x="451" y="193.12" font-size="18" class="italic">R</text>
+<path d="M378.5,203 L378.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">1</tspan></tspan></text>
+<path d="M407.5,203 L407.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">2</tspan></tspan></text>
+<path d="M436.5,203 L436.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="436.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">3</tspan></tspan></text>
+<path d="M465.5,203 L465.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="465.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">4</tspan></tspan></text>
+<rect x="548.5" y="171" width="99" height="32" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="569" y="193.12" font-size="18" class="italic">T</text>
+<text x="598" y="193.12" font-size="18" class="italic">U</text>
+<text x="627" y="193.12" font-size="18" class="italic">V</text>
+<path d="M554.5,203 L554.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="554.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">5</tspan></tspan></text>
+<path d="M583.5,203 L583.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="583.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">6</tspan></tspan></text>
+<path d="M612.5,203 L612.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="612.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">7</tspan></tspan></text>
+<path d="M641.5,203 L641.5,235" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="641.5" y="258.12" font-size="18" class="italic">T<tspan dy=".35em" class="sub"><tspan font-style="normal">8</tspan></tspan></text>
+</g>
+</svg>

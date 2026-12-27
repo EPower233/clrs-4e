@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 778" width="670" height="778" role="img" aria-labelledby="title">
+<title id="title">18.7 · 向 B 树中插入键</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+.math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
+.italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
+</style>
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+</defs>
+<rect width="670" height="778" fill="white"/>
+<g data-panel="a">
+<text x="34" y="43.44" font-size="16" class="caption">(a)</text>
+<text x="60" y="43.1" font-size="15" class="zh" style="text-anchor:start">初始树</text>
+<g data-keys="GMPX" data-modified="0">
+<rect x="286" y="21" width="98" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="302" y="43.78" font-size="17" class="italic">G</text>
+<text x="324" y="43.78" font-size="17" class="italic">M</text>
+<text x="346" y="43.78" font-size="17" class="italic">P</text>
+<text x="368" y="43.78" font-size="17" class="italic">X</text>
+<path d="M291,55 L169.44,85" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="ACDE"/>
+<path d="M313,55 L259.12,85" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="JK"/>
+<path d="M335,55 L339.12,85" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="NO"/>
+<path d="M357,55 L403.4,85" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="RSTUV"/>
+<path d="M379,55 L534.88,85" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="YZ"/>
+</g>
+<g data-keys="ACDE" data-modified="0">
+<rect x="93" y="85" width="98" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="109" y="107.78" font-size="17" class="italic">A</text>
+<text x="131" y="107.78" font-size="17" class="italic">C</text>
+<text x="153" y="107.78" font-size="17" class="italic">D</text>
+<text x="175" y="107.78" font-size="17" class="italic">E</text>
+</g>
+<g data-keys="JK" data-modified="0">
+<rect x="217" y="85" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="233" y="107.78" font-size="17" class="italic">J</text>
+<text x="255" y="107.78" font-size="17" class="italic">K</text>
+</g>
+<g data-keys="NO" data-modified="0">
+<rect x="297" y="85" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="313" y="107.78" font-size="17" class="italic">N</text>
+<text x="335" y="107.78" font-size="17" class="italic">O</text>
+</g>
+<g data-keys="RSTUV" data-modified="0">
+<rect x="377" y="85" width="120" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="393" y="107.78" font-size="17" class="italic">R</text>
+<text x="415" y="107.78" font-size="17" class="italic">S</text>
+<text x="437" y="107.78" font-size="17" class="italic">T</text>
+<text x="459" y="107.78" font-size="17" class="italic">U</text>
+<text x="481" y="107.78" font-size="17" class="italic">V</text>
+</g>
+<g data-keys="YZ" data-modified="0">
+<rect x="523" y="85" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="539" y="107.78" font-size="17" class="italic">Y</text>
+<text x="561" y="107.78" font-size="17" class="italic">Z</text>
+</g>
+</g>
+<g data-panel="b">
+<text x="34" y="171.44" font-size="16" class="caption">(b)</text>
+<text x="60" y="171.1" font-size="15" class="zh" style="text-anchor:start">插入 <tspan class="italic">B</tspan></text>
+<g data-keys="GMPX" data-modified="0">
+<rect x="286" y="149" width="98" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="302" y="171.78" font-size="17" class="italic">G</text>
+<text x="324" y="171.78" font-size="17" class="italic">M</text>
+<text x="346" y="171.78" font-size="17" class="italic">P</text>
+<text x="368" y="171.78" font-size="17" class="italic">X</text>
+<path d="M291,183 L175.6,213" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="ABCDE"/>
+<path d="M313,183 L270.12,213" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="JK"/>
+<path d="M335,183 L335,213" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="NO"/>
+<path d="M357,183 L414.4,213" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="RSTUV"/>
+<path d="M379,183 L545.88,213" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="YZ"/>
+</g>
+<g data-keys="ABCDE" data-modified="1">
+<rect x="82" y="213" width="120" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="98" y="235.78" font-size="17" class="italic">A</text>
+<text x="120" y="235.78" font-size="17" class="italic">B</text>
+<text x="142" y="235.78" font-size="17" class="italic">C</text>
+<text x="164" y="235.78" font-size="17" class="italic">D</text>
+<text x="186" y="235.78" font-size="17" class="italic">E</text>
+</g>
+<g data-keys="JK" data-modified="0">
+<rect x="228" y="213" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="244" y="235.78" font-size="17" class="italic">J</text>
+<text x="266" y="235.78" font-size="17" class="italic">K</text>
+</g>
+<g data-keys="NO" data-modified="0">
+<rect x="308" y="213" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="324" y="235.78" font-size="17" class="italic">N</text>
+<text x="346" y="235.78" font-size="17" class="italic">O</text>
+</g>
+<g data-keys="RSTUV" data-modified="0">
+<rect x="388" y="213" width="120" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="404" y="235.78" font-size="17" class="italic">R</text>
+<text x="426" y="235.78" font-size="17" class="italic">S</text>
+<text x="448" y="235.78" font-size="17" class="italic">T</text>
+<text x="470" y="235.78" font-size="17" class="italic">U</text>
+<text x="492" y="235.78" font-size="17" class="italic">V</text>
+</g>
+<g data-keys="YZ" data-modified="0">
+<rect x="534" y="213" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="550" y="235.78" font-size="17" class="italic">Y</text>
+<text x="572" y="235.78" font-size="17" class="italic">Z</text>
+</g>
+</g>
+<g data-panel="c">
+<text x="34" y="299.44" font-size="16" class="caption">(c)</text>
+<text x="60" y="299.1" font-size="15" class="zh" style="text-anchor:start">插入 <tspan class="italic">Q</tspan></text>
+<g data-keys="GMPTX" data-modified="1">
+<rect x="275" y="277" width="120" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="291" y="299.78" font-size="17" class="italic">G</text>
+<text x="313" y="299.78" font-size="17" class="italic">M</text>
+<text x="335" y="299.78" font-size="17" class="italic">P</text>
+<text x="357" y="299.78" font-size="17" class="italic">T</text>
+<text x="379" y="299.78" font-size="17" class="italic">X</text>
+<path d="M280,311 L157.6,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="ABCDE"/>
+<path d="M302,311 L252.12,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="JK"/>
+<path d="M324,311 L332.12,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="NO"/>
+<path d="M346,311 L386.72,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="QRS"/>
+<path d="M368,311 L483.88,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="UV"/>
+<path d="M390,311 L563.88,341" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="YZ"/>
+</g>
+<g data-keys="ABCDE" data-modified="0">
+<rect x="64" y="341" width="120" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="80" y="363.78" font-size="17" class="italic">A</text>
+<text x="102" y="363.78" font-size="17" class="italic">B</text>
+<text x="124" y="363.78" font-size="17" class="italic">C</text>
+<text x="146" y="363.78" font-size="17" class="italic">D</text>
+<text x="168" y="363.78" font-size="17" class="italic">E</text>
+</g>
+<g data-keys="JK" data-modified="0">
+<rect x="210" y="341" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="226" y="363.78" font-size="17" class="italic">J</text>
+<text x="248" y="363.78" font-size="17" class="italic">K</text>
+</g>
+<g data-keys="NO" data-modified="0">
+<rect x="290" y="341" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="306" y="363.78" font-size="17" class="italic">N</text>
+<text x="328" y="363.78" font-size="17" class="italic">O</text>
+</g>
+<g data-keys="QRS" data-modified="1">
+<rect x="370" y="341" width="76" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="386" y="363.78" font-size="17" class="italic">Q</text>
+<text x="408" y="363.78" font-size="17" class="italic">R</text>
+<text x="430" y="363.78" font-size="17" class="italic">S</text>
+</g>
+<g data-keys="UV" data-modified="1">
+<rect x="472" y="341" width="54" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="488" y="363.78" font-size="17" class="italic">U</text>
+<text x="510" y="363.78" font-size="17" class="italic">V</text>
+</g>
+<g data-keys="YZ" data-modified="0">
+<rect x="552" y="341" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="568" y="363.78" font-size="17" class="italic">Y</text>
+<text x="590" y="363.78" font-size="17" class="italic">Z</text>
+</g>
+</g>
+<g data-panel="d">
+<text x="34" y="427.44" font-size="16" class="caption">(d)</text>
+<text x="60" y="427.1" font-size="15" class="zh" style="text-anchor:start">插入 <tspan class="italic">L</tspan></text>
+<g data-keys="P" data-modified="1">
+<rect x="319" y="405" width="32" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="335" y="427.78" font-size="17" class="italic">P</text>
+<path d="M324,439 L205.12,469" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="GM"/>
+<path d="M346,439 L497.88,469" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="TX"/>
+</g>
+<g data-keys="GM" data-modified="1">
+<rect x="163" y="469" width="54" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="179" y="491.78" font-size="17" class="italic">G</text>
+<text x="201" y="491.78" font-size="17" class="italic">M</text>
+<path d="M168,503 L132.6,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="ABCDE"/>
+<path d="M190,503 L201.72,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="JKL"/>
+<path d="M212,503 L298.88,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="NO"/>
+</g>
+<g data-keys="TX" data-modified="1">
+<rect x="486" y="469" width="54" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="502" y="491.78" font-size="17" class="italic">T</text>
+<text x="524" y="491.78" font-size="17" class="italic">X</text>
+<path d="M491,503 L454.28,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="QRS"/>
+<path d="M513,503 L508.88,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="UV"/>
+<path d="M535,503 L588.88,533" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="YZ"/>
+</g>
+<g data-keys="ABCDE" data-modified="0">
+<rect x="39" y="533" width="120" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="55" y="555.78" font-size="17" class="italic">A</text>
+<text x="77" y="555.78" font-size="17" class="italic">B</text>
+<text x="99" y="555.78" font-size="17" class="italic">C</text>
+<text x="121" y="555.78" font-size="17" class="italic">D</text>
+<text x="143" y="555.78" font-size="17" class="italic">E</text>
+</g>
+<g data-keys="JKL" data-modified="1">
+<rect x="185" y="533" width="76" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="201" y="555.78" font-size="17" class="italic">J</text>
+<text x="223" y="555.78" font-size="17" class="italic">K</text>
+<text x="245" y="555.78" font-size="17" class="italic">L</text>
+</g>
+<g data-keys="NO" data-modified="0">
+<rect x="287" y="533" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="303" y="555.78" font-size="17" class="italic">N</text>
+<text x="325" y="555.78" font-size="17" class="italic">O</text>
+</g>
+<g data-keys="QRS" data-modified="0">
+<rect x="395" y="533" width="76" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="411" y="555.78" font-size="17" class="italic">Q</text>
+<text x="433" y="555.78" font-size="17" class="italic">R</text>
+<text x="455" y="555.78" font-size="17" class="italic">S</text>
+</g>
+<g data-keys="UV" data-modified="0">
+<rect x="497" y="533" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="513" y="555.78" font-size="17" class="italic">U</text>
+<text x="535" y="555.78" font-size="17" class="italic">V</text>
+</g>
+<g data-keys="YZ" data-modified="0">
+<rect x="577" y="533" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="593" y="555.78" font-size="17" class="italic">Y</text>
+<text x="615" y="555.78" font-size="17" class="italic">Z</text>
+</g>
+</g>
+<g data-panel="e">
+<text x="34" y="619.44" font-size="16" class="caption">(e)</text>
+<text x="60" y="619.1" font-size="15" class="zh" style="text-anchor:start">插入 <tspan class="italic">F</tspan></text>
+<g data-keys="P" data-modified="0">
+<rect x="319" y="597" width="32" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="335" y="619.78" font-size="17" class="italic">P</text>
+<path d="M324,631 L211.28,661" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="CGM"/>
+<path d="M346,631 L515.88,661" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="TX"/>
+</g>
+<g data-keys="CGM" data-modified="1">
+<rect x="152" y="661" width="76" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="168" y="683.78" font-size="17" class="italic">C</text>
+<text x="190" y="683.78" font-size="17" class="italic">G</text>
+<text x="212" y="683.78" font-size="17" class="italic">M</text>
+<path d="M157,695 L63.12,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="AB"/>
+<path d="M179,695 L160.28,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="DEF"/>
+<path d="M201,695 L219.72,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="JKL"/>
+<path d="M223,695 L316.88,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="NO"/>
+</g>
+<g data-keys="TX" data-modified="0">
+<rect x="504" y="661" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="520" y="683.78" font-size="17" class="italic">T</text>
+<text x="542" y="683.78" font-size="17" class="italic">X</text>
+<path d="M509,695 L472.28,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="QRS"/>
+<path d="M531,695 L526.88,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="UV"/>
+<path d="M553,695 L606.88,725" stroke="#233245" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" data-child="YZ"/>
+</g>
+<g data-keys="AB" data-modified="1">
+<rect x="21" y="725" width="54" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="37" y="747.78" font-size="17" class="italic">A</text>
+<text x="59" y="747.78" font-size="17" class="italic">B</text>
+</g>
+<g data-keys="DEF" data-modified="1">
+<rect x="101" y="725" width="76" height="34" fill="#bce9fa" stroke="#0097c8" stroke-width="1.4"/>
+<text x="117" y="747.78" font-size="17" class="italic">D</text>
+<text x="139" y="747.78" font-size="17" class="italic">E</text>
+<text x="161" y="747.78" font-size="17" class="italic">F</text>
+</g>
+<g data-keys="JKL" data-modified="0">
+<rect x="203" y="725" width="76" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="219" y="747.78" font-size="17" class="italic">J</text>
+<text x="241" y="747.78" font-size="17" class="italic">K</text>
+<text x="263" y="747.78" font-size="17" class="italic">L</text>
+</g>
+<g data-keys="NO" data-modified="0">
+<rect x="305" y="725" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="321" y="747.78" font-size="17" class="italic">N</text>
+<text x="343" y="747.78" font-size="17" class="italic">O</text>
+</g>
+<g data-keys="QRS" data-modified="0">
+<rect x="413" y="725" width="76" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="429" y="747.78" font-size="17" class="italic">Q</text>
+<text x="451" y="747.78" font-size="17" class="italic">R</text>
+<text x="473" y="747.78" font-size="17" class="italic">S</text>
+</g>
+<g data-keys="UV" data-modified="0">
+<rect x="515" y="725" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="531" y="747.78" font-size="17" class="italic">U</text>
+<text x="553" y="747.78" font-size="17" class="italic">V</text>
+</g>
+<g data-keys="YZ" data-modified="0">
+<rect x="595" y="725" width="54" height="34" fill="#ffebbd" stroke="#dc882c" stroke-width="1.4"/>
+<text x="611" y="747.78" font-size="17" class="italic">Y</text>
+<text x="633" y="747.78" font-size="17" class="italic">Z</text>
+</g>
+</g>
+</svg>

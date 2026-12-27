@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="174" viewBox="0 0 804 174" role="img" aria-labelledby="title">
+<title id="title">30.3 · FFT</title>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#172331}
+ .math,.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif}
+ .math{font-style:italic}</style>
+ <defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="#172331"/></marker>
+ </defs>
+<rect width="804" height="174" fill="#fff"/>
+<g id="panel-a">
+<path d="M57 33L103 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M84 33L93 33" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M103 33L240 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 119L103 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M84 119L93 119" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M103 119L240 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M63 76H101Q111 76 111 86V106" fill="none" stroke="#172331" stroke-width="1.25" stroke-linejoin="round" />
+<path d="M72 76L83 76" fill="none" stroke="#172331" stroke-width="1.25" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M146 33L240 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M146 119L240 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<circle cx="146" cy="33" r="3.5" fill="#172331" stroke="none" stroke-width="1.1"/>
+<path d="M240 33L301 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M282 33L291 33" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<circle cx="146" cy="119" r="3.5" fill="#172331" stroke="none" stroke-width="1.1"/>
+<path d="M240 119L301 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M282 119L291 119" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<circle cx="111" cy="119" r="14.5" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
+<circle cx="111" cy="119" r="2.8" fill="#172331" stroke="none" stroke-width="1.1"/>
+<circle cx="240" cy="33" r="14.5" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
+<text x="240" y="39.2" class="roman" font-size="20" >+</text>
+<circle cx="240" cy="119" r="14.5" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
+<text x="240" y="125.2" class="roman" font-size="20" >−</text>
+<text x="34" y="81.58" class="math" font-size="18" >ω</text>
+<text x="44" y="73.72" class="math" font-size="12" >k</text>
+<text x="44" y="86.72" class="math" font-size="12" >n</text>
+<text x="23" y="38.58" class="math" font-size="18" >y</text>
+<text x="32" y="43.72" class="math" font-size="12" >k</text>
+<text x="38" y="30.565" class="roman" font-size="11.5" >even</text>
+<text x="314" y="38.58" class="math" font-size="18" >y</text>
+<text x="323" y="43.72" class="math" font-size="12" >k</text>
+<text x="329" y="30.565" class="roman" font-size="11.5" >even</text>
+<text x="354" y="39.2" class="roman" font-size="20" >+</text>
+<text x="377" y="38.58" class="math" font-size="18" >ω</text>
+<text x="387" y="30.72" class="math" font-size="12" >k</text>
+<text x="387" y="43.72" class="math" font-size="12" >n</text>
+<text x="402" y="38.58" class="math" font-size="18" >y</text>
+<text x="411" y="43.72" class="math" font-size="12" >k</text>
+<text x="417" y="30.565" class="roman" font-size="11.5" >odd</text>
+<text x="23" y="124.58" class="math" font-size="18" >y</text>
+<text x="32" y="129.72" class="math" font-size="12" >k</text>
+<text x="38" y="116.565" class="roman" font-size="11.5" >odd</text>
+<text x="314" y="124.58" class="math" font-size="18" >y</text>
+<text x="323" y="129.72" class="math" font-size="12" >k</text>
+<text x="329" y="116.565" class="roman" font-size="11.5" >even</text>
+<text x="354" y="125.2" class="roman" font-size="20" >−</text>
+<text x="377" y="124.58" class="math" font-size="18" >ω</text>
+<text x="387" y="116.72" class="math" font-size="12" >k</text>
+<text x="387" y="129.72" class="math" font-size="12" >n</text>
+<text x="402" y="124.58" class="math" font-size="18" >y</text>
+<text x="411" y="129.72" class="math" font-size="12" >k</text>
+<text x="417" y="116.565" class="roman" font-size="11.5" >odd</text>
+<text x="187" y="155.65" class="roman" font-size="15" >(a)</text>
+</g>
+<g id="panel-b">
+<rect x="552.0" y="23" width="58" height="106" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
+<path d="M557.0 33L605.0 119" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M605.0 33L557.0 119" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M496 76L552 76" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M533 76L542 76" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M490 33L552 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M533 33L542 33" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M552 33L654 33" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M635 33L644 33" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M490 119L552 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M533 119L542 119" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M552 119L654 119" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M635 119L644 119" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="467" y="81.58" class="math" font-size="18" >ω</text>
+<text x="477" y="73.72" class="math" font-size="12" >k</text>
+<text x="477" y="86.72" class="math" font-size="12" >n</text>
+<text x="456" y="38.58" class="math" font-size="18" >y</text>
+<text x="465" y="43.72" class="math" font-size="12" >k</text>
+<text x="471" y="30.565" class="roman" font-size="11.5" >even</text>
+<text x="667" y="38.58" class="math" font-size="18" >y</text>
+<text x="676" y="43.72" class="math" font-size="12" >k</text>
+<text x="682" y="30.565" class="roman" font-size="11.5" >even</text>
+<text x="707" y="39.2" class="roman" font-size="20" >+</text>
+<text x="730" y="38.58" class="math" font-size="18" >ω</text>
+<text x="740" y="30.72" class="math" font-size="12" >k</text>
+<text x="740" y="43.72" class="math" font-size="12" >n</text>
+<text x="755" y="38.58" class="math" font-size="18" >y</text>
+<text x="764" y="43.72" class="math" font-size="12" >k</text>
+<text x="770" y="30.565" class="roman" font-size="11.5" >odd</text>
+<text x="456" y="124.58" class="math" font-size="18" >y</text>
+<text x="465" y="129.72" class="math" font-size="12" >k</text>
+<text x="471" y="116.565" class="roman" font-size="11.5" >odd</text>
+<text x="667" y="124.58" class="math" font-size="18" >y</text>
+<text x="676" y="129.72" class="math" font-size="12" >k</text>
+<text x="682" y="116.565" class="roman" font-size="11.5" >even</text>
+<text x="707" y="125.2" class="roman" font-size="20" >−</text>
+<text x="730" y="124.58" class="math" font-size="18" >ω</text>
+<text x="740" y="116.72" class="math" font-size="12" >k</text>
+<text x="740" y="129.72" class="math" font-size="12" >n</text>
+<text x="755" y="124.58" class="math" font-size="18" >y</text>
+<text x="764" y="129.72" class="math" font-size="12" >k</text>
+<text x="770" y="116.565" class="roman" font-size="11.5" >odd</text>
+<text x="581" y="155.65" class="roman" font-size="15" >(b)</text>
+</g>
+</svg>

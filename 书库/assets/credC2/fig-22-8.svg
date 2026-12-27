@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 545" width="670" height="545" role="img" aria-labelledby="title">
+<title id="title">22.8 · Constraint graph / 约束图</title>
+<style>
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+.math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
+.italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
+</style>
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+</defs>
+<rect width="670" height="545" fill="white"/>
+<g transform="translate(0,7)">
+<path d="M84.85,268.37 C169,-59 544,-59 616.29,202.82" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="02" data-w="0" marker-end="url(#arrL)"/>
+<path d="M91.24,270.9 C156,153 331,131 401.63,125.06" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="01" data-w="0" marker-end="url(#arrL)"/>
+<path d="M99.67,278.07 Q142,245 208.58,240.47" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="05" data-w="0" marker-end="url(#arrL)"/>
+<path d="M93.16,317.95 Q150,404 303.81,424.24" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="04" data-w="0" marker-end="url(#arrL)"/>
+<path d="M85.3,321.51 C151,560 411,541 512.44,452.93" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="03" data-w="0" marker-end="url(#arrL)"/>
+<path d="M602.6,223.56 L469.06,141.17" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="21" data-w="0" marker-end="url(#arrL)"/>
+<path d="M268.57,223.83 L406.72,140.8" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="51" data-w="-1" marker-end="url(#arrL)"/>
+<path d="M272.5,238 L589.5,238" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="52" data-w="1" marker-end="url(#arrL)"/>
+<path d="M446.67,148.1 L528.49,394.36" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="13" data-w="5" marker-end="url(#arrL)"/>
+<path d="M429.64,148.2 L351.1,394.23" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="14" data-w="4" marker-end="url(#arrL)"/>
+<path d="M512.5,429 L376.5,429" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="34" data-w="-1" marker-end="url(#arrL)"/>
+<path d="M516.92,414.05 L275.64,257.84" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="35" data-w="-3" marker-end="url(#arrL)"/>
+<path d="M327.75,404.38 L261.25,270.68" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="45" data-w="-3" marker-end="url(#arrL)"/>
+<text x="281" y="81.48" font-size="22" class="weight" data-for="02">0</text>
+<text x="261" y="129.48" font-size="22" class="weight" data-for="01">0</text>
+<text x="163" y="275.48" font-size="22" class="weight" data-for="05">0</text>
+<text x="246" y="400.48" font-size="22" class="weight" data-for="04">0</text>
+<text x="265" y="483.48" font-size="22" class="weight" data-for="03">0</text>
+<text x="546" y="164.48" font-size="22" class="weight" data-for="21">0</text>
+<text x="316" y="173.48" font-size="22" class="weight" data-for="51">−1</text>
+<text x="543" y="221.48" font-size="22" class="weight" data-for="52">1</text>
+<text x="522" y="340.48" font-size="22" class="weight" data-for="13">5</text>
+<text x="383" y="379.48" font-size="22" class="weight" data-for="14">4</text>
+<text x="440" y="412.48" font-size="22" class="weight" data-for="34">−1</text>
+<text x="423" y="331.48" font-size="22" class="weight" data-for="35">−3</text>
+<text x="262" y="354.48" font-size="22" class="weight" data-for="45">−3</text>
+<g data-node="0">
+<circle cx="78" cy="295" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="78" y="302.48" font-size="22" class="math">0</text>
+</g>
+<text x="32" y="302.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">0</tspan></tspan></text>
+<g data-node="1">
+<circle cx="438" cy="122" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="438" y="129.48" font-size="22" class="math">−5</text>
+</g>
+<text x="438" y="83.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">1</tspan></tspan></text>
+<g data-node="2">
+<circle cx="626" cy="238" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="626" y="245.48" font-size="22" class="math">−3</text>
+</g>
+<text x="626" y="291.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">2</tspan></tspan></text>
+<g data-node="3">
+<circle cx="540" cy="429" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="540" y="436.48" font-size="22" class="math">0</text>
+</g>
+<text x="587" y="436.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">3</tspan></tspan></text>
+<g data-node="4">
+<circle cx="340" cy="429" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="340" y="436.48" font-size="22" class="math">−1</text>
+</g>
+<text x="340" y="478.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">4</tspan></tspan></text>
+<g data-node="5">
+<circle cx="245" cy="238" r="23" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<text x="245" y="245.48" font-size="22" class="math">−4</text>
+</g>
+<text x="245" y="200.82" font-size="23" class="italic">v<tspan dy=".35em" class="sub"><tspan font-style="normal">5</tspan></tspan></text>
+</g>
+</svg>
