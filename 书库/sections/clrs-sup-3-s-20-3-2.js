@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-20-3-2",[{"p":285,"k":"figure","e":"<img src=\"书库/assets/supfig/c176.svg\" class=\"paper diagram vector-art\" alt=\"Diagram from Solution to Exercise 20.3-2\" width=\"1060\" height=\"429\" style=\"width:22.083em;max-width:100%;height:auto;aspect-ratio:1060.0 / 429.0\" decoding=\"async\">"}]);

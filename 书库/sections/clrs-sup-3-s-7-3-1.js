@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-7-3-1",[{"p":91,"k":"p","e":"We may be interested in the worst-case performance, but in that case, the randomization is irrelevant: it won’t improve the worst case. What randomization can do is make the chance of encountering a worst-case scenario small.","z":"我们可能关心最坏情况性能，但就此而言，随机化无济于事，因为它无法改善最坏情况。随机化能做的是降低遇到最坏情况的概率。"}]);

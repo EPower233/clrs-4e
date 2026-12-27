@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-2-s-6-1-4",[{"p":138,"k":"p","e":"The smallest element must reside in a leaf.","z":"最小元素必定位于某个叶结点。"}]);

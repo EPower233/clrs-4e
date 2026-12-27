@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-20-3-3",[{"p":285,"k":"p","e":"Parenthesis structure: <span class=\"math\">(u(v(y(x x) y) v) u)(w(z z) w)</span>","z":"括号结构：<span class=\"math\">(u(v(y(x x) y) v) u)(w(z z) w)</span>"}]);

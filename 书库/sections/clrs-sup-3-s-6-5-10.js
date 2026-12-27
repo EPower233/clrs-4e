@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-6-5-10",[{"p":81,"k":"code","e":"MAX-HEAP-DELETE(A, x)\n  find the index i in array A where object x occurs\n  A[i] = A[A.heap-size]\n  update the mapping information\n  A.heap-size = A.heap-size − 1\n  MAX-HEAPIFY(A, i), updating the mapping information"}]);

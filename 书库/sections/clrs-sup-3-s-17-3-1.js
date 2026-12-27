@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-17-3-1",[{"p":257,"k":"p","e":"To the end of <code>LEFT-ROTATE</code>, add the following two lines:","z":"在 <code>LEFT-ROTATE</code> 末尾增加以下两行。"},{"p":257,"k":"p","e":"<span class=\"math\">x.max = max {x.int.high, x.left.max, x.right.max} y.max = max {y.int.high, x.max, y.right.max}</span>"}]);

@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-6-2-4",[{"p":75,"k":"p","e":"The heap doesn’t change because line 8 of <code>MAX-HEAPIFY</code> finds that <em>largest</em> <span class=\"math\">= i</span>.","z":"堆不会改变，因为 <code>MAX-HEAPIFY</code> 的第 8 行发现 largest <span class=\"math\">= i</span>。"}]);

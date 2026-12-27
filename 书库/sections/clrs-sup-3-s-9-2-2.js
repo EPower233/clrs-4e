@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-9-2-2",[{"p":115,"k":"code","e":"ITERATIVE-RANDOMIZED-SELECT(A, p, r, i)\n  while p &lt; r\n    q = RANDOMIZED-PARTITION(A, p, r)\n    k = q − p + 1\n    if i == k\n      return A[q]\n    elseif i &lt; k\n      r = q − 1\n    else p = q + 1\n      i = i − k\n  return A[p]"}]);

@@ -1,0 +1,1 @@
+Reader.load("clrs-sup-3-s-25-3-1",[{"p":376,"k":"p","e":"Instead of checking when a vertex is discovered, check when a vertex is removed from the queue. The downside of doing so is that the search could continue even after discovering an unmatched vertex in <span class=\"math\">R</span>.","z":"将检查时机从发现顶点时改为顶点出队时。这样做的缺点是，即使已在 <span class=\"math\">R</span> 中发现一个未匹配顶点，搜索仍可能继续。"}]);
