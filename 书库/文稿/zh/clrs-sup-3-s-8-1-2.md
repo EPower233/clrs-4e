@@ -1,0 +1,33 @@
+# 练习 8.1-2 解答
+
+原版第 98 页 · [English](../en/clrs-sup-3-s-8-1-2.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+无论证明上界还是下界，首先都要注意到
+
+<a id="b1"></a>
+
+$$
+\begin{aligned}\lg(n!)&=\lg\left(\prod_{k=1}^{n}k\right)\\&=\sum_{k=1}^{n}\lg k.\end{aligned}
+$$
+
+<a id="b2"></a>
+
+对于下界 Ω(n lg n)：
+
+<a id="b3"></a>
+
+$$
+\begin{aligned}\lg(n!)&=\sum_{k=1}^n\lg k\\ &\ge\sum_{k=\lceil n/2\rceil}^n\lg k\\ &\ge\left\lfloor\frac n2\right\rfloor\lg\left\lceil\frac n2\right\rceil\\ &\ge\left(\frac n2-1\right)\lg\frac n2\\ &=\left(\frac n2-1\right)(\lg n-1)\\ &=\frac{n\lg n}2-\frac n2-\lg n+1\\ &=\Omega(n\lg n).\end{aligned}
+$$
+
+<a id="b4"></a>
+
+对于上界 O(n lg n)：
+
+<a id="b5"></a>
+
+$$
+\begin{aligned}\lg(n!)&=\sum_{k=1}^{n}\lg k\\&\le\sum_{k=1}^{n}\lg n\\&=n\lg n.\end{aligned}
+$$

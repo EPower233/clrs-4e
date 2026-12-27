@@ -1,0 +1,11 @@
+# 练习 4.2-5 解答
+
+原版第 37 页 · [English](../en/clrs-sup-3-s-4-2-5.md) · [目录](../目录.md)
+
+<a id="b0"></a>
+
+所需的三个乘积为 ac、bd 和 (a + b)(c + d) = ac + ad + bc + bd。利用 ac 和 bd 计算实部 ac − bd。利用 ac、bd 和 (a + b)(c + d) 计算虚部 (a + b)(c + d) − ac − bd =
+
+<a id="b1"></a>
+
+ad + bc.
