@@ -42,7 +42,7 @@ The expected hiring cost of the procedure RANDOMIZED-HIRE-ASSISTANT is <em>O</em
 
 <a id="b8"></a>
 
-<strong><em>Proof</em></strong> Permuting the input array achieves a situation identical to that of the probabilistic analysis of HIRE-ASSISTANT in Secetion 5.2. ▪
+<strong><em>Proof</em></strong> Permuting the input array achieves a situation identical to that of the probabilistic analysis of HIRE-ASSISTANT in [Section 5.2](clrs-5-2.md). ▪
 
 <a id="b9"></a>
 

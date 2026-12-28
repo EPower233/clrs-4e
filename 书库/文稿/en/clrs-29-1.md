@@ -88,7 +88,7 @@ In line (29.14), <em>c</em><sup>T</sup><em>x</em> is the inner product of two <e
 
 <a id="b19"></a>
 
-The standard form above may not naturally correspond to real-life situations you are trying to model. For example, you might have equality constraints or variables that can take on negative values. Exercises 29.1-6 and 29.1-7 ask you to show how to convert any linear program into this standard form.
+The standard form above may not naturally correspond to real-life situations you are trying to model. For example, you might have equality constraints or variables that can take on negative values. [Exercises 29.1-6](clrs-29-1.md#b57) and [29.1-7](clrs-29-1.md#b60) ask you to show how to convert any linear program into this standard form.
 
 <a id="b20"></a>
 

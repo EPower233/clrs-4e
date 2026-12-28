@@ -232,7 +232,7 @@ Because each of the ⌈lg(<em>n</em> – 1)⌉ matrix products takes Θ(<em>n</e
 
 <a id="b47"></a>
 
-<strong>[Figure 23.2](clrs-23-1.md#b46)</strong> A weighted, directed graph for use in Exercises 23.1-1, 23.2-1, and 23.3-1.
+<strong>[Figure 23.2](clrs-23-1.md#b46)</strong> A weighted, directed graph for use in [Exercises 23.1-1](clrs-23-1.md#b45), 23.2-1, and 23.3-1.
 
 <a id="b48"></a>
 

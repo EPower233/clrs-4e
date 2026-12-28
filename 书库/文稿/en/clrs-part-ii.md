@@ -84,7 +84,7 @@ Insertion sort, merge sort, heapsort, and quicksort are all comparison sorts: th
 
 <a id="b20"></a>
 
-The [table](clrs-part-ii.md#b21) summarizes the running times of the sorting algorithms from Chapters 2 and 6–8. As usual, <em>n</em> denotes the number of items to sort. For counting sort, the items to sort are integers in the set {0, 1, … , <em>k</em>}. For radix sort, each item is a <em>d</em>-digit number, where each digit takes on <em>k</em> possible values. For bucket sort, we assume that the keys are real numbers uniformly distributed in the half-open interval \[0, 1). The rightmost column gives the average-case or expected running time, indicating which one it gives when it differs from the worst-case running time. We omit the average-case running time of heapsort because we do not analyze it in this book.
+The [table](clrs-part-ii.md#b21) summarizes the running times of the sorting algorithms from [Chapters 2](clrs-2.md) and 6–8. As usual, <em>n</em> denotes the number of items to sort. For counting sort, the items to sort are integers in the set {0, 1, … , <em>k</em>}. For radix sort, each item is a <em>d</em>-digit number, where each digit takes on <em>k</em> possible values. For bucket sort, we assume that the keys are real numbers uniformly distributed in the half-open interval \[0, 1). The rightmost column gives the average-case or expected running time, indicating which one it gives when it differs from the worst-case running time. We omit the average-case running time of heapsort because we do not analyze it in this book.
 
 <a id="b21"></a>
 

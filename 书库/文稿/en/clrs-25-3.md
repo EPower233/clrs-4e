@@ -8,7 +8,7 @@ Let us once again add some information to a complete bipartite graph <em>G</em> 
 
 <a id="b1"></a>
 
-The goal is to find a perfect matching <em>M</em><sup>\*</sup> (see Exercises 25.1-5 and 25.1-6) whose edges have the maximum total weight over all perfect matchings. That is, letting <em>w</em>(<em>M</em>) = ∑<sub>(<em>l</em>,<em>r</em>)∈<em>M</em></sub> <em>w</em>(<em>l</em>, <em>r</em>) denote the total weight of the edges in matching <em>M</em>, we want to find a perfect matching <em>M</em><sup>\*</sup> such that
+The goal is to find a perfect matching <em>M</em><sup>\*</sup> (see [Exercises 25.1-5](clrs-25-1.md#b80) and [25.1-6](clrs-25-1.md#b82)) whose edges have the maximum total weight over all perfect matchings. That is, letting <em>w</em>(<em>M</em>) = ∑<sub>(<em>l</em>,<em>r</em>)∈<em>M</em></sub> <em>w</em>(<em>l</em>, <em>r</em>) denote the total weight of the edges in matching <em>M</em>, we want to find a perfect matching <em>M</em><sup>\*</sup> such that
 
 <a id="b2"></a>
 

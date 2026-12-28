@@ -28,7 +28,7 @@ An early paper on variable-length binary encodings by Gilbert and Moore [\[181\]
 
 <a id="b6"></a>
 
-> [<sup>1</sup>](clrs-14-1.md#b4) If pieces are required to be cut in order of monotonically increasing size, there are fewer ways to consider. For <em>n</em> = 4, only 5 such ways are possible: parts (a), (b), (c), (e), and (h) in [Figure 14.2](clrs-14-1.md#b8). The number of ways is called the [<strong><em>partition function</em></strong>](clrs-14-1.md#b2), which is approximately equal to $e^{\pi\sqrt{2n/3}}/4n\sqrt3$. This quantity is less than 2<sup><em>n</em>−1</sup>, but still much greater than any polynomial in <em>n</em>. We won’t pursue this line of inquiry further, however.
+> [<sup>1</sup>](clrs-14-1.md#b4) If pieces are required to be cut in order of monotonically increasing size, there are fewer ways to consider. For <em>n</em> = 4, only 5 such ways are possible: parts (a), (b), (c), (e), and (h) in [Figure 14.2](clrs-14-1.md#b8). The number of ways is called the <strong><em>partition function</em></strong>, which is approximately equal to $e^{\pi\sqrt{2n/3}}/4n\sqrt3$. This quantity is less than 2<sup><em>n</em>−1</sup>, but still much greater than any polynomial in <em>n</em>. We won’t pursue this line of inquiry further, however.
 
 <a id="b7"></a>
 
@@ -44,7 +44,7 @@ An early paper on variable-length binary encodings by Gilbert and Moore [\[181\]
 
 <a id="b10"></a>
 
-> [<sup>5</sup>](clrs-14-3.md#b21) We use the term “unweighted” to distinguish this problem from that of finding shortest paths with weighted edges, which we shall see in Chapters 22 and [23](clrs-23.md#b0). You can use the breadth-first search technique of [Chapter 20](clrs-20.md) to solve the unweighted problem.
+> [<sup>5</sup>](clrs-14-3.md#b21) We use the term “unweighted” to distinguish this problem from that of finding shortest paths with weighted edges, which we shall see in [Chapters 22](clrs-22.md) and [23](clrs-23.md#b0). You can use the breadth-first search technique of [Chapter 20](clrs-20.md) to solve the unweighted problem.
 
 <a id="b11"></a>
 

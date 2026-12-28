@@ -58,7 +58,7 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b13"></a>
 
-在乘法下构成一个群（见 31.3 节）。这个群与模 <em>n</em> 的加法群 (ℤ<sub><em>n</em></sub>, +) 具有相同的结构，因为由 ω<sub>n</sub><sup>n</sup> = ω<sub>n</sub><sup>0</sup> = 1 可推出 ω<sub>n</sub><sup>j</sup>ω<sub>n</sub><sup>k</sup> = ω<sub>n</sub><sup>j+k</sup> = ω<sub>n</sub><sup>(j+k) mod n</sup>。类似地，有 ω<sub>n</sub><sup>−1</sup> = ω<sub>n</sub><sup>n−1</sup>。下面的引理给出了 <em>n</em> 次复单位根的若干重要性质。
+在乘法下构成一个群（见 [31.3 节](clrs-31-3.md)）。这个群与模 <em>n</em> 的加法群 (ℤ<sub><em>n</em></sub>, +) 具有相同的结构，因为由 ω<sub>n</sub><sup>n</sup> = ω<sub>n</sub><sup>0</sup> = 1 可推出 ω<sub>n</sub><sup>j</sup>ω<sub>n</sub><sup>k</sup> = ω<sub>n</sub><sup>j+k</sup> = ω<sub>n</sub><sup>(j+k) mod n</sup>。类似地，有 ω<sub>n</sub><sup>−1</sup> = ω<sub>n</sub><sup>n−1</sup>。下面的引理给出了 <em>n</em> 次复单位根的若干重要性质。
 
 <a id="b14"></a>
 

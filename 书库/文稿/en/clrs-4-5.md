@@ -114,7 +114,7 @@ Next, let’s look at the recurrence <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>
 
 <a id="b27"></a>
 
-We can use the master method to solve the recurrences we saw in Sections 2.3.2, 4.1, and 4.2.
+We can use the master method to solve the recurrences we saw in [Sections 2.3.2](clrs-2-3.md#b25), [4.1](clrs-4-1.md), and [4.2](clrs-4-2.md).
 
 <a id="b28"></a>
 

@@ -66,7 +66,7 @@ In practice, a hash function is designed to handle keys that are one of the foll
 
 <a id="b15"></a>
 
-To begin, we assume that keys are short nonnegative integers. Handling vector keys is more complicated and discussed in Sections 11.3.5 and 11.5.2.
+To begin, we assume that keys are short nonnegative integers. Handling vector keys is more complicated and discussed in [Sections 11.3.5](clrs-11-3.md#b88) and [11.5.2](clrs-11-5.md#b23).
 
 <a id="b16"></a>
 

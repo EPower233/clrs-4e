@@ -251,7 +251,7 @@ The next two sections apply the above theorems about depth-first search.
 
 <a id="b56"></a>
 
-<strong>[Figure 20.6](clrs-20-3.md#b55)</strong> A directed graph for use in Exercises 20.3-2 and 20.5-2.
+<strong>[Figure 20.6](clrs-20-3.md#b55)</strong> A directed graph for use in [Exercises 20.3-2](clrs-20-3.md#b59) and [20.5-2](clrs-20-5.md#b31).
 
 <a id="b57"></a>
 

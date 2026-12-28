@@ -98,7 +98,7 @@ The coefficients of A can be computed in Θ(n<sup>2</sup>) time using Lagrange�
 
 <a id="b22"></a>
 
-> \[given in section 30.1\]. Therefore, n-point evaluation and interpolation are well-defined inverse operations that transform between the coefficient representation of a polynomial and a point-value representation, and they can be computed in time Θ(n<sup>2</sup>).
+> \[given in [section 30.1](clrs-30-1.md)\]. Therefore, n-point evaluation and interpolation are well-defined inverse operations that transform between the coefficient representation of a polynomial and a point-value representation, and they can be computed in time Θ(n<sup>2</sup>).
 
 <a id="b23"></a>
 

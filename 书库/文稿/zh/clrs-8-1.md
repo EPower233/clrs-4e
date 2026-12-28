@@ -86,7 +86,7 @@
 
 <a id="b20"></a>
 
-<strong>8.1-2</strong> 不使用斯特林近似公式，求 lg(<em>n</em>!) 的渐近紧确界。请改用 A.2 节的技术计算求和式 ∑<sub>k=1</sub><sup>n</sup> lg k。
+<strong>8.1-2</strong> 不使用斯特林近似公式，求 lg(<em>n</em>!) 的渐近紧确界。请改用 [A.2 节](clrs-a-2.md)的技术计算求和式 ∑<sub>k=1</sub><sup>n</sup> lg k。
 
 [答案](clrs-sup-3-s-8-1-2.md#b0) · [手册](clrs-sup-2-s-8-1-2.md#b0)
 

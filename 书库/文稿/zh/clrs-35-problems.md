@@ -60,7 +60,7 @@ b. 说明如果存在求最大团的常数近似比算法，那么该问题就�
 
 <a id="b14"></a>
 
-假设集合覆盖问题中的集合带有权重，即集合族 <em>ℱ</em> 中的每个集合 <em>S</em><sub><em>i</em></sub> 都有一个对应的权重 <em>w</em><sub><em>i</em></sub>。覆盖 𝒞 的权重为 ∑<sub>S<sub>i</sub>∈𝒞</sub> w<sub>i</sub>。目标是确定一个权重最小的覆盖。（35.3 节处理的是对所有 <em>i</em> 都有 <em>w</em><sub><em>i</em></sub> = 1 的情况。）
+假设集合覆盖问题中的集合带有权重，即集合族 <em>ℱ</em> 中的每个集合 <em>S</em><sub><em>i</em></sub> 都有一个对应的权重 <em>w</em><sub><em>i</em></sub>。覆盖 𝒞 的权重为 ∑<sub>S<sub>i</sub>∈𝒞</sub> w<sub>i</sub>。目标是确定一个权重最小的覆盖。（[35.3 节](clrs-35-3.md)处理的是对所有 <em>i</em> 都有 <em>w</em><sub><em>i</em></sub> = 1 的情况。）
 
 <a id="b15"></a>
 

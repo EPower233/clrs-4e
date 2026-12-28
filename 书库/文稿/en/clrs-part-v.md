@@ -8,7 +8,7 @@ This part returns to studying data structures that support operations on dynamic
 
 <a id="b1"></a>
 
-[Chapter 17](clrs-17.md) shows how to augment red-black trees—adding additional information in each node—to support dynamic-set operations in addition to those covered in Chapters 12 and 13. The first example augments red-black trees to dynamically maintain order statistics for a set of keys. Another example augments them in a different way to maintain intervals of real numbers. [Chapter 17](clrs-17.md) includes a theorem giving sufficient conditions for when a red-black tree can be augmented while maintaining the <em>O</em>(lg <em>n</em>) running times for insertion and deletion.
+[Chapter 17](clrs-17.md) shows how to augment red-black trees—adding additional information in each node—to support dynamic-set operations in addition to those covered in [Chapters 12](clrs-12.md) and [13](clrs-13.md). The first example augments red-black trees to dynamically maintain order statistics for a set of keys. Another example augments them in a different way to maintain intervals of real numbers. [Chapter 17](clrs-17.md) includes a theorem giving sufficient conditions for when a red-black tree can be augmented while maintaining the <em>O</em>(lg <em>n</em>) running times for insertion and deletion.
 
 <a id="b2"></a>
 

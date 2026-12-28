@@ -24,7 +24,7 @@ Tarjan [\[426\]](clrs-bibliography-401.md#b25) gave a linear-time algorithm for 
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](clrs-20-2.md#b23) Chapters 22 and [23](clrs-23.md#b0) generalize shortest paths to weighted graphs, in which every edge has a real-valued weight and the weight of a path is the sum of the weights of its constituent edges. The graphs considered in the present chapter are unweighted or, equivalently, all edges have unit weight.
+> [<sup>2</sup>](clrs-20-2.md#b23) [Chapters 22](clrs-22.md) and [23](clrs-23.md#b0) generalize shortest paths to weighted graphs, in which every edge has a real-valued weight and the weight of a path is the sum of the weights of its constituent edges. The graphs considered in the present chapter are unweighted or, equivalently, all edges have unit weight.
 
 <a id="b6"></a>
 

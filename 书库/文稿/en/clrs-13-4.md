@@ -106,7 +106,7 @@ If node <em>y</em> was black, three problems may arise, which the call of RB-DEL
 
 <a id="b17"></a>
 
-The procedure [RB-DELETE-FIXUP](clrs-13-4.md#b25) restores properties 1, 2, and 4. Exercises 13.4-2 and 13.4-3 ask you to show that the procedure restores properties 2 and 4, and so in the remainder of this section, we focus on property 1. The goal of the <strong>while</strong> loop in lines 1–43 is to move the extra black up the tree until
+The procedure [RB-DELETE-FIXUP](clrs-13-4.md#b25) restores properties 1, 2, and 4. [Exercises 13.4-2](clrs-13-4.md#b42) and 13.4-3 ask you to show that the procedure restores properties 2 and 4, and so in the remainder of this section, we focus on property 1. The goal of the <strong>while</strong> loop in lines 1–43 is to move the extra black up the tree until
 
 <a id="b18"></a>
 

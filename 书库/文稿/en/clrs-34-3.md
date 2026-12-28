@@ -195,7 +195,7 @@ The boolean combinational elements appearing in the circuit-satisfiability probl
 
 <a id="b40"></a>
 
-The operation of each gate, or of any boolean combinational element, is defined by a [<strong><em>truth table</em></strong>](clrs-34-3.md#b32), shown under each gate in [Figure 34.7](clrs-34-3.md#b36). A truth table gives the outputs of the combinational element for each possible setting of the inputs. For example, the truth table for the OR gate says that when the inputs are <em>x</em> = 0 and <em>y</em> = 1, the output value is <em>z</em> = 1. The symbol ¬ denotes the NOT function, ∧ denotes the AND function, and ∨ denotes the OR function. Thus, for example, 0 ∨ 1 = 1.
+The operation of each gate, or of any boolean combinational element, is defined by a <strong><em>truth table</em></strong>, shown under each gate in [Figure 34.7](clrs-34-3.md#b36). A truth table gives the outputs of the combinational element for each possible setting of the inputs. For example, the truth table for the OR gate says that when the inputs are <em>x</em> = 0 and <em>y</em> = 1, the output value is <em>z</em> = 1. The symbol ¬ denotes the NOT function, ∧ denotes the AND function, and ∨ denotes the OR function. Thus, for example, 0 ∨ 1 = 1.
 
 <a id="b41"></a>
 

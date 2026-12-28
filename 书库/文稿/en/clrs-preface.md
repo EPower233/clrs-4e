@@ -72,7 +72,7 @@ What are the prerequisites for reading this book?
 
 <a id="b17"></a>
 
-- You should have some facility with mathematical proofs, and especially proofs by mathematical induction. A few portions of the book rely on some knowledge of elementary calculus. Although this book uses mathematics throughout, Part I and Appendices A–D teach you all the mathematical techniques you will need.
+- You should have some facility with mathematical proofs, and especially proofs by mathematical induction. A few portions of the book rely on some knowledge of elementary calculus. Although this book uses mathematics throughout, Part I and [Appendices A](clrs-a.md)–D teach you all the mathematical techniques you will need.
 
 <a id="b18"></a>
 

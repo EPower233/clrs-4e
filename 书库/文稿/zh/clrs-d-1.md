@@ -208,7 +208,7 @@ $$
 
 <a id="b45"></a>
 
-这里 <em>i</em> = 1, 2，…，<em>m</em>，<em>j</em> = 1, 2，…，<em>p</em>。过程 [RECTANGULAR-MATRIX-MULTIPLY](clrs-14-2.md#b6) 根据式 (D.2) 以直接的方式实现矩阵乘法。假设 <em>C</em> 初始时为零矩阵，该过程使用 pqr 次乘法和 <em>p</em>(<em>q</em> − 1)<em>r</em> 次加法，运行时间为 Θ(pqr)。如果各矩阵都是 <em>n</em>×<em>n</em> 方阵，即 <em>n</em> = <em>p</em> = <em>q</em> = <em>r</em>，那么伪代码就简化为 [MATRIX-MULTIPLY](clrs-4-1.md#b4)，运行时间为 Θ(<em>n</em><sup>3</sup>)。（4.2 节介绍了 V. Strassen 提出的一种渐近更快的算法，运行时间为 Θ(<em>n</em><sup>lg7</sup>)。）
+这里 <em>i</em> = 1, 2，…，<em>m</em>，<em>j</em> = 1, 2，…，<em>p</em>。过程 [RECTANGULAR-MATRIX-MULTIPLY](clrs-14-2.md#b6) 根据式 (D.2) 以直接的方式实现矩阵乘法。假设 <em>C</em> 初始时为零矩阵，该过程使用 pqr 次乘法和 <em>p</em>(<em>q</em> − 1)<em>r</em> 次加法，运行时间为 Θ(pqr)。如果各矩阵都是 <em>n</em>×<em>n</em> 方阵，即 <em>n</em> = <em>p</em> = <em>q</em> = <em>r</em>，那么伪代码就简化为 [MATRIX-MULTIPLY](clrs-4-1.md#b4)，运行时间为 Θ(<em>n</em><sup>3</sup>)。（[4.2 节](clrs-4-2.md)介绍了 V. Strassen 提出的一种渐近更快的算法，运行时间为 Θ(<em>n</em><sup>lg7</sup>)。）
 
 <a id="b46"></a>
 
