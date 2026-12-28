@@ -54,11 +54,15 @@
 
 <a id="b12"></a>
 
-<em>M</em> ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) = <em>M</em> ⊕ (<em>P</em><sub>1</sub> ⊕ <em>P</em><sub>2</sub> ⊕ ⋯ ⊕ <em>P</em><sub><em>k</em></sub>)
+$$
+M ⊕ (P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}) = M ⊕ (P_{1} ⊕ P_{2} ⊕ \cdots  ⊕ P_{k})
+$$
 
 <a id="b13"></a>
 
-= (⋯ ((<em>M</em> ⊕ <em>P</em><sub>1</sub>) ⊕ <em>P</em><sub>2</sub>) ⊕ ⋯ ⊕ <em>P</em><sub><em>k</em>−1</sub>) ⊕ <em>P</em><sub><em>k</em></sub>.
+$$
+= (\cdots  ((M ⊕ P_{1}) ⊕ P_{2}) ⊕ \cdots  ⊕ P_{k-1}) ⊕ P_{k}.
+$$
 
 <a id="b14"></a>
 
@@ -82,11 +86,15 @@ Hopcroft-Karp 算法从一个匹配逐步得到另一个匹配，在这一过程
 
 <a id="b19"></a>
 
-<em>E</em>′ = <em>M</em> ⊕ <em>M</em><sup>\*</sup>
+$$
+E' = M ⊕ M^{*}
+$$
 
 <a id="b20"></a>
 
-= (<em>M</em> ∪ <em>M</em><sup>\*</sup>) − (<em>M</em> ∩ <em>M</em><sup>\*</sup>)
+$$
+= (M ∪ M^{*}) - (M ∩ M^{*})
+$$
 
 <a id="b21"></a>
 
@@ -166,7 +174,9 @@ HOPCROFT-KARP (G)
 
 <a id="b38"></a>
 
-$\begin{aligned}E_H={}&\{(l,r)\in E_M:r.d\le q\ \text{且}\ r.d=l.d+1\}\\&{}\cup\{(r,l)\in E_M:l.d\le q\},\end{aligned}$
+$$
+\begin{aligned}E_H={}&\{(l,r)\in E_M:r.d\le q\ \text{且}\ r.d=l.d+1\}\\&{}\cup\{(r,l)\in E_M:l.d\le q\},\end{aligned}
+$$
 
 <a id="b39"></a>
 
@@ -250,7 +260,9 @@ $\begin{aligned}E_H={}&\{(l,r)\in E_M:r.d\le q\ \text{且}\ r.d=l.d+1\}\\&{}\cup
 
 <a id="b59"></a>
 
-<em>kq</em> + <em>q</em> ≤ |<em>A</em>|<br>&lt; |<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>| + |<em>P</em>|<br>= <em>kq</em> + |<em>P</em>|,
+$$
+\begin{aligned}kq + q &\le  |A|\\&< |P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}| + |P|\\&= kq + |P|,\allowbreak\end{aligned}
+$$
 
 <a id="b60"></a>
 

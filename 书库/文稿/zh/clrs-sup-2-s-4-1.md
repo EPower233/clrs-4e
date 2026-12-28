@@ -12,7 +12,9 @@ a. T(n) = 2T(n/2) + n<sup>3</sup> = Θ(n<sup>3</sup>)。这是一个分治递归
 
 <a id="b2"></a>
 
-T(n) = Θ(n<sup>3</sup>).
+$$
+T(n) = \Theta (n^{3}) .
+$$
 
 <a id="b3"></a>
 
@@ -24,7 +26,9 @@ c. T(n) = 16T(n/4) + n<sup>2</sup> = Θ(n<sup>2</sup> lg n)。这是一个分治
 
 <a id="b5"></a>
 
-Θ(n<sup>2</sup> lg n).
+$$
+\Theta (n^{2} \lg  n) .
+$$
 
 <a id="b6"></a>
 
@@ -32,7 +36,9 @@ d. T(n) = 4T(n/2) + n<sup>2</sup> lg n = Θ(n<sup>2</sup> lg<sup>2</sup> n)。�
 
 <a id="b7"></a>
 
-Θ(n<sup>2</sup> lg<sup>2</sup> n).
+$$
+\Theta (n^{2} \lg ^{2} n) .
+$$
 
 <a id="b8"></a>
 
@@ -48,7 +54,9 @@ g. <math style="font-family:Cambria Math,math;font-size:1em"><mi>T</mi><mo stret
 
 <a id="b11"></a>
 
-<math style="font-family:Cambria Math,math;font-size:1em"><mi>T</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo>=</mo><mi mathvariant="normal">Θ</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><msqrt><mi>n</mi></msqrt><mspace width=".15em"></mspace><mi mathvariant="normal">lg</mi><mspace width=".15em"></mspace><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo>.</mo></math>
+$$
+T(n)=\Theta (\sqrt{n}\,\lg \,n).
+$$
 
 <a id="b12"></a>
 
@@ -70,7 +78,9 @@ $$
 
 <a id="b16"></a>
 
-0 &lt; c ≤ 1/6.
+$$
+0 < c \le \frac{1}{6} .
+$$
 
 <a id="b17"></a>
 

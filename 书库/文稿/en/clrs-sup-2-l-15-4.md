@@ -179,19 +179,27 @@ $$
 
 <a id="b38"></a>
 
-= x.freq ⋅ d<sub>T</sub>(x) + a.freq ⋅ d<sub>T</sub>(a) − x.freq ⋅ d<sub>T</sub>′(x) − a.freq ⋅ d<sub>T</sub>′(a)
+$$
+= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}'(x) - a.\mathrm{freq} \cdot  d_{T}'(a)
+$$
 
 <a id="b39"></a>
 
-= x.freq ⋅ d<sub>T</sub>(x) + a.freq ⋅ d<sub>T</sub>(a) − x.freq ⋅ d<sub>T</sub>(a) − a.freq ⋅ d<sub>T</sub>(x)
+$$
+= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}(a) - a.\mathrm{freq} \cdot  d_{T}(x)
+$$
 
 <a id="b40"></a>
 
-= (a.freq − x.freq)(d<sub>T</sub>(a) − d<sub>T</sub>(x))
+$$
+= (a.\mathrm{freq} - x.\mathrm{freq})(d_{T}(a) - d_{T}(x))
+$$
 
 <a id="b41"></a>
 
-≥ 0.
+$$
+\ge  0.
+$$
 
 <a id="b42"></a>
 
@@ -219,15 +227,21 @@ For alphabet C, let x, y be the two characters with minimum frequency. Let C′ 
 
 <a id="b48"></a>
 
-d<sub>T</sub>(x) = d<sub>T</sub>(y) = d<sub>T</sub>′(z) + 1 ⇒
+$$
+d_{T}(x) = d_{T}(y) = d_{T}'(z) + 1 ⇒
+$$
 
 <a id="b49"></a>
 
-x.freq ⋅ d<sub>T</sub>(x) + y.freq ⋅ d<sub>T</sub>(y) = (x.freq + y.freq)(d<sub>T</sub>′(z) + 1)
+$$
+x.\mathrm{freq} \cdot  d_{T}(x) + y.\mathrm{freq} \cdot  d_{T}(y) = (x.\mathrm{freq} + y.\mathrm{freq})(d_{T}'(z) + 1)
+$$
 
 <a id="b50"></a>
 
-= z.freq ⋅ d<sub>T</sub>′(z) + (x.freq + y.freq),
+$$
+= z.\mathrm{freq} \cdot  d_{T}'(z) + (x.\mathrm{freq} + y.\mathrm{freq}),\allowbreak
+$$
 
 <a id="b51"></a>
 
@@ -239,15 +253,21 @@ Now suppose T doesn’t represent an optimal prefix-free code for C. Then B(T′
 
 <a id="b53"></a>
 
-B(T′′′) = B(T′′) − x.freq − y.freq
+$$
+B(T''') = B(T'') - x.\mathrm{freq} - y.\mathrm{freq}
+$$
 
 <a id="b54"></a>
 
-&lt; B(T) − x.freq − y.freq
+$$
+< B(T) - x.\mathrm{freq} - y.\mathrm{freq}
+$$
 
 <a id="b55"></a>
 
-= B(T′),
+$$
+= B(T'),\allowbreak
+$$
 
 <a id="b56"></a>
 

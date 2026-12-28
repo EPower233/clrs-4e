@@ -13,7 +13,7 @@ Consider the tridiagonal matrix
 <a id="b2"></a>
 
 $$
-A=\begin{pmatrix}1&-1&0&0&0\\-1&2&-1&0&0\\0&-1&2&-1&0\\0&0&-1&2&-1\\0&0&0&-1&2\end{pmatrix}.
+A=\begin{bmatrix}1&-1&0&0&0\\-1&2&-1&0&0\\0&-1&2&-1&0\\0&0&-1&2&-1\\0&0&0&-1&2\end{bmatrix}.
 $$
 
 <a id="b3"></a>
@@ -50,7 +50,9 @@ To ensure continuity of <em>f</em>(<em>x</em>), require that
 
 <a id="b11"></a>
 
-<em>f</em>(<em>x</em><sub><em>i</em></sub>) = <em>f</em><sub><em>i</em></sub>(0) = <em>y</em><sub><em>i</em></sub>,<br><em>f</em>(<em>x</em><sub><em>i</em>+1</sub>) = <em>f</em><sub><em>i</em></sub>(1) = <em>y</em><sub><em>i</em>+1</sub>
+$$
+\begin{aligned}f(x_{i}) &= f_{i}(0) = y_{i},\allowbreak\\f(x_{i+1}) &= f_{i}(1) = y_{i+1}\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -58,11 +60,15 @@ for <em>i</em> = 0, 1, … , <em>n</em> − 1. To ensure that <em>f</em>(<em>x</
 
 <a id="b13"></a>
 
-f′(x<sub>i+1</sub>) = f′<sub>i</sub>(1) = f′<sub>i+1</sub>(0)
+$$
+f'(x_{i+1}) = f'_{i}(1) = f'_{i+1}(0)
+$$
 
 <a id="b14"></a>
 
-$\text{for }i=0,1,\ldots,n-2\,.$
+$$
+\text{for }i=0,1,\ldots,n-2\,.
+$$
 
 <a id="b15"></a>
 
@@ -74,7 +80,9 @@ The question remains of how to choose the first derivatives of <em>f</em>(<em>x<
 
 <a id="b17"></a>
 
-f″(x<sub>i+1</sub>) = f″<sub>i</sub>(1) = f″<sub>i+1</sub>(0)
+$$
+f''(x_{i+1}) = f''_{i}(1) = f''_{i+1}(0)
+$$
 
 <a id="b18"></a>
 
@@ -86,7 +94,9 @@ for <em>i</em> = 0, 1, … , <em>n</em>−2. At the first and last knots, assume
 
 <a id="b20"></a>
 
-D<sub>i−1</sub> + 4D<sub>i</sub> + D<sub>i+1</sub> = 3(y<sub>i+1</sub> − y<sub>i−1</sub>).  (28.23)
+$$
+D_{i-1} + 4D_{i} + D_{i+1} = 3(y_{i+1} - y_{i-1}).\tag{28.23}
+$$
 
 <a id="b21"></a>
 
@@ -94,7 +104,15 @@ D<sub>i−1</sub> + 4D<sub>i</sub> + D<sub>i+1</sub> = 3(y<sub>i+1</sub> − y<s
 
 <a id="b22"></a>
 
-2D<sub>0</sub> + D<sub>1</sub> = 3(y<sub>1</sub> − y<sub>0</sub>),  (28.24)<br>D<sub>n−1</sub> + 2D<sub>n</sub> = 3(y<sub>n</sub> − y<sub>n−1</sub>).  (28.25)
+$$
+2D_{0} + D_{1} = 3(y_{1} - y_{0}),\allowbreak \tag{28.24}
+$$
+
+
+
+$$
+D_{n-1} + 2D_{n} = 3(y_{n} - y_{n-1}).\tag{28.25}
+$$
 
 <a id="b23"></a>
 

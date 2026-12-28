@@ -16,7 +16,9 @@
 
 <a id="b3"></a>
 
-s → L → R → ⋯ → L → R → t,
+$$
+s → L → R → \cdots  → L → R → t,\allowbreak
+$$
 
 <a id="b4"></a>
 
@@ -24,4 +26,6 @@ s → L → R → ⋯ → L → R → t,
 
 <a id="b5"></a>
 
-2 ⋅ min(|L|, |R|) + 1.
+$$
+2 \cdot  \min (|L|,\allowbreak  |R|) + 1 .
+$$

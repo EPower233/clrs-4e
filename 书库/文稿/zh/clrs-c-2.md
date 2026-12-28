@@ -14,7 +14,9 @@
 
 <a id="b2"></a>
 
-<em>S</em> = {HH, HT, TH, TT}.
+$$
+S = \{ HH,\allowbreak  HT,\allowbreak  TH,\allowbreak  TT\} .
+$$
 
 <a id="b3"></a>
 
@@ -34,7 +36,9 @@
 
 <a id="b7"></a>
 
-2\. Pr {<em>S</em>} = 1.
+$$
+2. \Pr  \{ S\}  = 1.
+$$
 
 <a id="b8"></a>
 
@@ -56,7 +60,15 @@ $$
 
 <a id="b12"></a>
 
-Pr{A ∪ B} = Pr{A} + Pr{B} − Pr{A ∩ B}  (C.14)<br>≤ Pr{A} + Pr{B}.  (C.15)
+$$
+\Pr \{ A ∪ B\}  = \Pr \{ A\}  + \Pr \{ B\}  - \Pr \{ A ∩ B\} \tag{C.14}
+$$
+
+
+
+$$
+\le  \Pr \{ A\}  + \Pr \{ B\} .\tag{C.15}
+$$
 
 <a id="b13"></a>
 
@@ -64,7 +76,9 @@ Pr{A ∪ B} = Pr{A} + Pr{B} − Pr{A ∩ B}  (C.14)<br>≤ Pr{A} + Pr{B}. 
 
 <a id="b14"></a>
 
-Pr {HH, HT, TH} = Pr {HH} + Pr {HT} + Pr {TH}<br>= 3/4.
+$$
+\begin{aligned}\Pr  \{ HH,\allowbreak  HT,\allowbreak  TH\}  &= \Pr  \{ HH\}  + \Pr  \{ HT\}  + \Pr  \{ TH\}\\&= \frac{3}{4}.\end{aligned}
+$$
 
 <a id="b15"></a>
 
@@ -142,7 +156,9 @@ $$
 
 <a id="b32"></a>
 
-Pr{A ∩ B} = Pr{A} Pr{B},  (C.17)
+$$
+\Pr \{ A ∩ B\}  = \Pr \{ A\}  \Pr \{ B\} ,\allowbreak \tag{C.17}
+$$
 
 <a id="b33"></a>
 
@@ -150,7 +166,9 @@ Pr{A ∩ B} = Pr{A} Pr{B},  (C.17)
 
 <a id="b34"></a>
 
-Pr {<em>A</em> | <em>B</em>} = Pr {<em>A</em>}.
+$$
+\Pr  \{ A | B\}  = \Pr  \{ A\} .
+$$
 
 <a id="b35"></a>
 
@@ -162,7 +180,9 @@ Pr {<em>A</em> | <em>B</em>} = Pr {<em>A</em>}.
 
 <a id="b37"></a>
 
-Pr {<em>A</em><sub><em>i</em></sub> ∩ <em>A</em><sub><em>j</em></sub> } = Pr {<em>A</em><sub><em>i</em></sub>} Pr {<em>A</em><sub><em>j</em></sub>}
+$$
+\Pr  \{ A_{i} ∩ A_{j} \}  = \Pr  \{ A_{i}\}  \Pr  \{ A_{j}\}
+$$
 
 <a id="b38"></a>
 
@@ -170,7 +190,9 @@ Pr {<em>A</em><sub><em>i</em></sub> ∩ <em>A</em><sub><em>j</em></sub> } = Pr {
 
 <a id="b39"></a>
 
-Pr{A<sub>i<sub>1</sub></sub> ∩ A<sub>i<sub>2</sub></sub> ∩ ⋯ ∩ A<sub>i<sub>k</sub></sub>} = Pr{A<sub>i<sub>1</sub></sub>} Pr{A<sub>i<sub>2</sub></sub>} ⋯ Pr{A<sub>i<sub>k</sub></sub>}.
+$$
+\Pr \{ A_{i_{1}} ∩ A_{i_{2}} ∩ \cdots  ∩ A_{i_{k}}\}  = \Pr \{ A_{i_{1}}\}  \Pr \{ A_{i_{2}}\}  \cdots  \Pr \{ A_{i_{k}}\} .
+$$
 
 <a id="b40"></a>
 
@@ -178,7 +200,45 @@ Pr{A<sub>i<sub>1</sub></sub> ∩ A<sub>i<sub>2</sub></sub> ∩ ⋯ ∩ A<sub>i<s
 
 <a id="b41"></a>
 
-Pr {<em>A</em><sub>1</sub>} = 1/2,<br>Pr {<em>A</em><sub>2</sub>} = 1/2,<br>Pr {<em>A</em><sub>3</sub>} = 1/2,<br>Pr {<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub>} = 1/4,<br>Pr {<em>A</em><sub>1</sub> ∩ <em>A</em><sub>3</sub>} = 1/4,<br>Pr {<em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub>} = 1/4,<br>Pr {<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub>} = 0.
+$$
+\Pr \{ A_{1}\} = \frac{1}{2},
+$$
+
+
+
+$$
+\Pr \{ A_{2}\} = \frac{1}{2},
+$$
+
+
+
+$$
+\Pr \{ A_{3}\} = \frac{1}{2},
+$$
+
+
+
+$$
+\Pr \{ A_{1} ∩ A_{2}\} = \frac{1}{4},
+$$
+
+
+
+$$
+\Pr \{ A_{1} ∩ A_{3}\} = \frac{1}{4},
+$$
+
+
+
+$$
+\Pr \{ A_{2} ∩ A_{3}\} = \frac{1}{4},
+$$
+
+
+
+$$
+\Pr  \{ A_{1} ∩ A_{2} ∩ A_{3}\}  = 0.
+$$
 
 <a id="b42"></a>
 
@@ -194,7 +254,15 @@ Pr {<em>A</em><sub>1</sub>} = 1/2,<br>Pr {<em>A</em><sub>2</sub>} = 1/2,<br>Pr {
 
 <a id="b45"></a>
 
-Pr{A ∩ B} = Pr{B} Pr{A | B}  (C.18)<br>= Pr{A} Pr{B | A}.
+$$
+\Pr \{ A ∩ B\}  = \Pr \{ B\}  \Pr \{ A | B\} \tag{C.18}
+$$
+
+
+
+$$
+= \Pr \{ A\}  \Pr \{ B | A\} .
+$$
 
 <a id="b46"></a>
 
@@ -212,7 +280,9 @@ $$
 
 <a id="b49"></a>
 
-Pr {<em>B</em>} = Pr {<em>B</em> ∩ <em>A</em>} + Pr {<em>B</em> ∩ <em>Ā</em>}<br>= Pr {<em>A</em>} Pr {<em>B</em> | <em>A</em>} + Pr {<em>Ā</em>} Pr {<em>B</em> | <em>Ā</em>}.
+$$
+\begin{aligned}\Pr  \{ B\}  &= \Pr  \{ B ∩ A\}  + \Pr  \{ B ∩ Ā\}\\&= \Pr  \{ A\}  \Pr  \{ B | A\}  + \Pr  \{ Ā\}  \Pr  \{ B | Ā\} .\end{aligned}
+$$
 
 <a id="b50"></a>
 
@@ -237,7 +307,7 @@ $$
 <a id="b54"></a>
 
 $$
-\begin{aligned}\Pr\{A\mid B\}&=\frac{(1/2)\cdot1}{(1/2)\cdot1+(1/2)\cdot(1/4)}\\&=4/5.\end{aligned}
+\begin{aligned}\Pr\{A\mid B\}&=\frac{\left(\frac{1}{2}\right)\cdot1}{\left(\frac{1}{2}\right)\cdot1+\left(\frac{1}{2}\right)\cdot\left(\frac{1}{4}\right)}\\&=\frac{4}{5}.\end{aligned}
 $$
 
 <a id="b55"></a>
@@ -254,7 +324,9 @@ $$
 
 <a id="b58"></a>
 
-Pr{A<sub>1</sub> ∪ A<sub>2</sub> ∪ ⋯} ≤ Pr{A<sub>1</sub>} + Pr{A<sub>2</sub>} + ⋯.  (C.21)
+$$
+\Pr \{ A_{1} ∪ A_{2} ∪ \cdots \}  \le  \Pr \{ A_{1}\}  + \Pr \{ A_{2}\}  + \cdots .\tag{C.21}
+$$
 
 <a id="b59"></a>
 
@@ -266,7 +338,9 @@ Pr{A<sub>1</sub> ∪ A<sub>2</sub> ∪ ⋯} ≤ Pr{A<sub>1</sub>} + Pr{A<sub>2</
 
 <a id="b61"></a>
 
-Pr {<em>A</em> | <em>B</em>} + Pr {<em>Ā</em> | <em>B</em>} = 1.
+$$
+\Pr  \{ A | B\}  + \Pr  \{ Ā | B\}  = 1.
+$$
 
 <a id="b62"></a>
 
@@ -288,7 +362,9 @@ $$
 
 <a id="b66"></a>
 
-Pr {<em>A</em> ∩ <em>B</em> | <em>C</em>} = Pr {<em>A</em> | <em>C</em>} · Pr {<em>B</em> | <em>C</em>}.
+$$
+\Pr  \{ A ∩ B | C\}  = \Pr  \{ A | C\}  \cdot  \Pr  \{ B | C\} .
+$$
 
 <a id="b67"></a>
 

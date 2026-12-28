@@ -24,7 +24,9 @@ We are given that A(x) = 7x<sup>3</sup> − x<sup>2</sup> + x − 10 and B(x) = 
 
 <a id="b5"></a>
 
-−80 + 6 + 21 = −53.
+$$
+-80 + 6 + 21 = -53 .
+$$
 
 <a id="b6"></a>
 
@@ -36,15 +38,21 @@ We are given that A(x) = 7x<sup>3</sup> − x<sup>2</sup> + x − 10 and B(x) = 
 
 <a id="b8"></a>
 
-\+ 7 ⋅ 0 + 0 ⋅ −6 + 0 ⋅ 3 = −8.
+$$
++ 7 \cdot  0 + 0 \cdot  -6 + 0 \cdot  3 = -8 .
+$$
 
 <a id="b9"></a>
 
-- c<sub>6</sub> = a<sub>0</sub>b<sub>6</sub> + a<sub>1</sub>b<sub>5</sub> + a<sub>2</sub>b<sub>4</sub> + a<sub>3</sub>b<sub>3</sub> + a<sub>4</sub>b<sub>2</sub> + a<sub>5</sub>b<sub>1</sub> + a<sub>6</sub>b<sub>0</sub> = −10 ⋅ 0 + 1 ⋅ 0 +
+$$
+\begin{aligned}c_6&=a_0b_6+a_1b_5+a_2b_4+a_3b_3\\&\quad+a_4b_2+a_5b_1+a_6b_0\end{aligned}
+$$
 
 <a id="b10"></a>
 
-−1 ⋅ 0 + 7 ⋅ 8 + 0 ⋅ 0 + 0 ⋅ −6 + 0 ⋅ 3 = 56.
+$$
+\begin{aligned}&=(-10)\cdot0+1\cdot0+(-1)\cdot0+7\cdot8\\&\quad+0\cdot0+0\cdot(-6)+0\cdot3\\&=56.\end{aligned}
+$$
 
 <a id="b11"></a>
 

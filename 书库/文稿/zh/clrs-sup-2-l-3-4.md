@@ -41,7 +41,7 @@
 <a id="b8"></a>
 
 $$
-\begin{aligned}a^{-1}&=1/a,\\(a^{m})^{n}&=a^{mn},\\a^{m}a^{n}&=a^{m+n}.\end{aligned}
+\begin{aligned}a^{-1}&=\frac{1}{a},\\(a^{m})^{n}&=a^{mn},\\a^{m}a^{n}&=a^{m+n}.\end{aligned}
 $$
 
 <a id="b9"></a>
@@ -64,7 +64,9 @@ $$
 
 <a id="b13"></a>
 
-e<sup>x</sup> ≥ 1 + x.
+$$
+e^{x} \ge  1 + x.
+$$
 
 <a id="b14"></a>
 
@@ -117,7 +119,7 @@ lg lg n = lg(lg n)（函数复合）。
 <a id="b26"></a>
 
 $$
-\begin{aligned}a&=b^{\log_b a},\\\log_c(ab)&=\log_c a+\log_c b,\\\log_b a^n&=n\log_b a,\\\log_b a&=\frac{\log_c a}{\log_c b},\\\log_b(1/a)&=-\log_b a,\\\log_b a&=\frac{1}{\log_a b},\\a^{\log_b c}&=c^{\log_b a}.\end{aligned}
+\begin{aligned}a&=b^{\log_b a},\\\log_c(ab)&=\log_c a+\log_c b,\\\log_b a^n&=n\log_b a,\\\log_b a&=\frac{\log_c a}{\log_c b},\\\log_b\left(\frac{1}{a}\right)&=-\log_b a,\\\log_b a&=\frac{1}{\log_a b},\\a^{\log_b c}&=c^{\log_b a}.\end{aligned}
 $$
 
 <a id="b27"></a>

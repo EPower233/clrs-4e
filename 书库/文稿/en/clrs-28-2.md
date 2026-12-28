@@ -22,7 +22,9 @@ Let’s think of the equation
 
 <a id="b4"></a>
 
-AX = I<sub>n</sub>,  (28.11)
+$$
+AX = I_{n},\allowbreak \tag{28.11}
+$$
 
 <a id="b5"></a>
 
@@ -30,7 +32,9 @@ which defines the matrix <em>X</em>, the inverse of <em>A</em>, as a set of <em>
 
 <a id="b6"></a>
 
-<em>AX</em><sub><em>i</em></sub> = <em>e</em><sub><em>i</em></sub>
+$$
+AX_{i} = e_{i}
+$$
 
 <a id="b7"></a>
 
@@ -59,7 +63,7 @@ If an <em>n</em> × <em>n</em> matrix can be inverted in <em>I</em>(<em>n</em>) 
 <a id="b13"></a>
 
 $$
-D=\begin{pmatrix}I_n&A&0\\0&I_n&B\\0&0&I_n\end{pmatrix}.
+D=\begin{bmatrix}I_n&A&0\\0&I_n&B\\0&0&I_n\end{bmatrix}.
 $$
 
 <a id="b14"></a>
@@ -69,7 +73,7 @@ The inverse of <em>D</em> is
 <a id="b15"></a>
 
 $$
-D^{-1}=\begin{pmatrix}I_n&-A&AB\\0&I_n&-B\\0&0&I_n\end{pmatrix},
+D^{-1}=\begin{bmatrix}I_n&-A&AB\\0&I_n&-B\\0&0&I_n\end{bmatrix},
 $$
 
 <a id="b16"></a>
@@ -119,7 +123,7 @@ For the moment, assume that the <em>n</em> × <em>n</em> matrix <em>A</em> is sy
 <a id="b27"></a>
 
 $$
-A=\begin{pmatrix}B&C^{\mathrm T}\\C&D\end{pmatrix}\quad\text{and}\quad A^{-1}=\begin{pmatrix}R&T\\U&V\end{pmatrix}.\tag{28.12}
+A=\begin{bmatrix}B&C^{\mathrm T}\\C&D\end{bmatrix}\quad\text{and}\quad A^{-1}=\begin{bmatrix}R&T\\U&V\end{bmatrix}.\tag{28.12}
 $$
 
 <a id="b28"></a>
@@ -128,7 +132,9 @@ Then, if we let
 
 <a id="b29"></a>
 
-S = D − CB<sup>−1</sup>C<sup>T</sup>  (28.13)
+$$
+S = D - CB^{-1}C^{T}\tag{28.13}
+$$
 
 <a id="b30"></a>
 
@@ -137,7 +143,7 @@ be the Schur complement of <em>A</em> with respect to <em>B</em> (we’ll see mo
 <a id="b31"></a>
 
 $$
-A^{-1}=\begin{pmatrix}R&T\\U&V\end{pmatrix}=\begin{pmatrix}B^{-1}+B^{-1}C^{\mathrm T}S^{-1}CB^{-1}&-B^{-1}C^{\mathrm T}S^{-1}\\-S^{-1}CB^{-1}&S^{-1}\end{pmatrix},\tag{28.14}
+A^{-1}=\begin{bmatrix}R&T\\U&V\end{bmatrix}=\begin{bmatrix}B^{-1}+B^{-1}C^{\mathrm T}S^{-1}CB^{-1}&-B^{-1}C^{\mathrm T}S^{-1}\\-S^{-1}CB^{-1}&S^{-1}\end{bmatrix},\tag{28.14}
 $$
 
 <a id="b32"></a>
@@ -146,7 +152,9 @@ since <em>AA</em><sup>−1</sup> = <em>I</em><sub><em>n</em></sub>, as you can v
 
 <a id="b33"></a>
 
-<em>R</em> = <em>B</em><sup>−1</sup> + <em>B</em><sup>−1</sup><em>C</em><sup>T</sup><em>S</em><sup>−1</sup><em>CB</em><sup>−1</sup>,<br><em>T</em> = −<em>B</em><sup>−1</sup><em>C</em><sup>T</sup><em>S</em><sup>−1</sup>,<br><em>U</em> = −<em>S</em><sup>−1</sup><em>CB</em><sup>−1</sup>, and<br><em>V</em> = <em>S</em><sup>−1</sup>
+$$
+\begin{aligned}R&=B^{-1}+B^{-1}C^{\mathrm T}S^{-1}CB^{-1},\\T&=-B^{-1}C^{\mathrm T}S^{-1},\\U&=-S^{-1}CB^{-1},\\V&=S^{-1}\end{aligned}
+$$
 
 <a id="b34"></a>
 
@@ -202,7 +210,21 @@ Thus, to invert an <em>n</em>×<em>n</em> symmetric positive-definite matrix, in
 
 <a id="b47"></a>
 
-I(n) ≤ 2I(n/2) + 4M(n/2) + O(n<sup>2</sup>)<br>= 2I(n/2) + Θ(M(n))  (28.15)<br>= O(M(n)).
+$$
+I(n) \le 2I\left(\frac{n}{2}\right) + 4M\left(\frac{n}{2}\right) + O(n^{2})
+$$
+
+
+
+$$
+= 2I\left(\frac{n}{2}\right) + \Theta (M(n))\tag{28.15}
+$$
+
+
+
+$$
+= O(M(n)).
+$$
 
 <a id="b48"></a>
 
@@ -218,7 +240,9 @@ The reduction is based on the observation that when <em>A</em> is an <em>n</em> 
 
 <a id="b51"></a>
 
-<em>A</em><sup>−1</sup> = (<em>A</em><sup>T</sup><em>A</em>)<sup>−1</sup><em>A</em><sup>T</sup>,
+$$
+A^{-1} = (A^{T}A)^{-1}A^{T} ,
+$$
 
 <a id="b52"></a>
 
@@ -231,7 +255,7 @@ The above proof assumed that <em>A</em> is an <em>n</em> × <em>n</em> matrix, w
 <a id="b54"></a>
 
 $$
-A'=\begin{pmatrix}A&0\\0&I_k\end{pmatrix}.
+A'=\begin{bmatrix}A&0\\0&I_k\end{bmatrix}.
 $$
 
 <a id="b55"></a>
@@ -241,7 +265,7 @@ Then the inverse of <em>A</em>′ is
 <a id="b56"></a>
 
 $$
-\begin{pmatrix}A&0\\0&I_k\end{pmatrix}^{-1}=\begin{pmatrix}A^{-1}&0\\0&I_k\end{pmatrix},
+\begin{bmatrix}A&0\\0&I_k\end{bmatrix}^{-1}=\begin{bmatrix}A^{-1}&0\\0&I_k\end{bmatrix},
 $$
 
 <a id="b57"></a>

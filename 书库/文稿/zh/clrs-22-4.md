@@ -34,7 +34,9 @@
 
 <a id="b7"></a>
 
-<em>x</em><sub><em>j</em></sub> − <em>x</em><sub><em>i</em></sub> ≤ <em>b</em><sub><em>k</em></sub>,
+$$
+x_{j} - x_{i} \le  b_{k},\allowbreak
+$$
 
 <a id="b8"></a>
 
@@ -47,7 +49,7 @@
 <a id="b10"></a>
 
 $$
-\begin{pmatrix}1&-1&0&0&0\\1&0&0&0&-1\\0&1&0&0&-1\\-1&0&1&0&0\\-1&0&0&1&0\\0&0&-1&1&0\\0&0&-1&0&1\\0&0&0&-1&1\end{pmatrix}\begin{pmatrix}x_1\\x_2\\x_3\\x_4\\x_5\end{pmatrix}\le\begin{pmatrix}0\\-1\\1\\5\\4\\-1\\-3\\-3\end{pmatrix}.
+\begin{bmatrix}1&-1&0&0&0\\1&0&0&0&-1\\0&1&0&0&-1\\-1&0&1&0&0\\-1&0&0&1&0\\0&0&-1&1&0\\0&0&-1&0&1\\0&0&0&-1&1\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\\x_4\\x_5\end{bmatrix}\le\begin{bmatrix}0\\-1\\1\\5\\4\\-1\\-3\\-3\end{bmatrix}.
 $$
 
 <a id="b11"></a>
@@ -56,7 +58,51 @@ $$
 
 <a id="b12"></a>
 
-x<sub>1</sub> − x<sub>2</sub> ≤ 0,  (22.2)<br>x<sub>1</sub> − x<sub>5</sub> ≤ −1,  (22.3)<br>x<sub>2</sub> − x<sub>5</sub> ≤ 1,  (22.4)<br>x<sub>3</sub> − x<sub>1</sub> ≤ 5,  (22.5)<br>x<sub>4</sub> − x<sub>1</sub> ≤ 4,  (22.6)<br>x<sub>4</sub> − x<sub>3</sub> ≤ −1,  (22.7)<br>x<sub>5</sub> − x<sub>3</sub> ≤ −3,  (22.8)<br>x<sub>5</sub> − x<sub>4</sub> ≤ −3.  (22.9)
+$$
+x_{1} - x_{2} \le  0,\allowbreak \tag{22.2}
+$$
+
+
+
+$$
+x_{1} - x_{5} \le  -1,\allowbreak \tag{22.3}
+$$
+
+
+
+$$
+x_{2} - x_{5} \le  1,\allowbreak \tag{22.4}
+$$
+
+
+
+$$
+x_{3} - x_{1} \le  5,\allowbreak \tag{22.5}
+$$
+
+
+
+$$
+x_{4} - x_{1} \le  4,\allowbreak \tag{22.6}
+$$
+
+
+
+$$
+x_{4} - x_{3} \le  -1,\allowbreak \tag{22.7}
+$$
+
+
+
+$$
+x_{5} - x_{3} \le  -3,\allowbreak \tag{22.8}
+$$
+
+
+
+$$
+x_{5} - x_{4} \le  -3.\tag{22.9}
+$$
 
 <a id="b13"></a>
 
@@ -96,7 +142,9 @@ x<sub>1</sub> − x<sub>2</sub> ≤ 0,  (22.2)<br>x<sub>1</sub> − x<sub>5<
 
 <a id="b22"></a>
 
-<em>V</em> = {<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>n</em></sub>}
+$$
+V = \{ v_{0},\allowbreak  v_{1},\allowbreak  \ldots  ,\allowbreak  v_{n}\}
+$$
 
 <a id="b23"></a>
 
@@ -132,7 +180,9 @@ x<sub>1</sub> − x<sub>2</sub> ≤ 0,  (22.2)<br>x<sub>1</sub> − x<sub>5<
 
 <a id="b31"></a>
 
-x = (δ(v<sub>0</sub>, v<sub>1</sub>), δ(v<sub>0</sub>, v<sub>2</sub>), δ(v<sub>0</sub>, v<sub>3</sub>), …, δ(v<sub>0</sub>, v<sub>n</sub>))  (22.10)
+$$
+x = (δ(v_{0},\allowbreak  v_{1}),\allowbreak  δ(v_{0},\allowbreak  v_{2}),\allowbreak  δ(v_{0},\allowbreak  v_{3}),\allowbreak  \ldots ,\allowbreak  δ(v_{0},\allowbreak  v_{n}))\tag{22.10}
+$$
 
 <a id="b32"></a>
 
@@ -148,19 +198,27 @@ x = (δ(v<sub>0</sub>, v<sub>1</sub>), δ(v<sub>0</sub>, v<sub>2</sub>), δ(v<su
 
 <a id="b35"></a>
 
-<em>x</em><sub>2</sub> − <em>x</em><sub>1</sub> ≤ <em>w</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>),<br><em>x</em><sub>3</sub> − <em>x</em><sub>2</sub> ≤ <em>w</em>(<em>v</em><sub>2</sub>, <em>v</em><sub>3</sub>),
+$$
+\begin{aligned}x_{2} - x_{1} &\le  w(v_{1},\allowbreak  v_{2}),\allowbreak\\x_{3} - x_{2} &\le  w(v_{2},\allowbreak  v_{3}),\allowbreak\end{aligned}
+$$
 
 <a id="b36"></a>
 
+$$
 ⋮
+$$
 
 <a id="b37"></a>
 
-<em>x</em><sub><em>k</em>−1</sub> − <em>x</em><sub><em>k</em>−2</sub> ≤ <em>w</em>(<em>v</em><sub><em>k</em>−2</sub>, <em>v</em><sub><em>k</em>−1</sub>),
+$$
+x_{k-1} - x_{k-2} \le  w(v_{k-2},\allowbreak  v_{k-1}),\allowbreak
+$$
 
 <a id="b38"></a>
 
-<em>x</em><sub><em>k</em></sub> − <em>x</em><sub><em>k</em>−1</sub> ≤ <em>w</em>(<em>v</em><sub><em>k</em>−1</sub>, <em>v</em><sub><em>k</em></sub>).
+$$
+x_{k} - x_{k-1} \le  w(v_{k-1},\allowbreak  v_{k}).
+$$
 
 <a id="b39"></a>
 
@@ -188,7 +246,9 @@ x = (δ(v<sub>0</sub>, v<sub>1</sub>), δ(v<sub>0</sub>, v<sub>2</sub>), δ(v<su
 
 <a id="b45"></a>
 
-$\begin{aligned}x_1-x_2&\le 1\,,\\x_1-x_4&\le -4\,,\\x_2-x_3&\le 2\,,\\x_2-x_5&\le 7\,,\\x_2-x_6&\le 5\,,\\x_3-x_6&\le 10\,,\\x_4-x_2&\le 2\,,\\x_5-x_1&\le -1\,,\\x_5-x_4&\le 3\,,\\x_6-x_3&\le -8\,.\end{aligned}$
+$$
+\begin{aligned}x_1-x_2&\le 1\,,\\x_1-x_4&\le -4\,,\\x_2-x_3&\le 2\,,\\x_2-x_5&\le 7\,,\\x_2-x_6&\le 5\,,\\x_3-x_6&\le 10\,,\\x_4-x_2&\le 2\,,\\x_5-x_1&\le -1\,,\\x_5-x_4&\le 3\,,\\x_6-x_3&\le -8\,.\end{aligned}
+$$
 
 <a id="b46"></a>
 
@@ -198,7 +258,9 @@ $\begin{aligned}x_1-x_2&\le 1\,,\\x_1-x_4&\le -4\,,\\x_2-x_3&\le 2\,,\\x_2-x_5&\
 
 <a id="b47"></a>
 
-$\begin{aligned}x_1-x_2&\le 4\,,\\x_1-x_5&\le 5\,,\\x_2-x_4&\le -6\,,\\x_3-x_2&\le 1\,,\\x_4-x_1&\le 3\,,\\x_4-x_3&\le 5\,,\\x_4-x_5&\le 10\,,\\x_5-x_3&\le -4\,,\\x_5-x_4&\le -8\,.\end{aligned}$
+$$
+\begin{aligned}x_1-x_2&\le 4\,,\\x_1-x_5&\le 5\,,\\x_2-x_4&\le -6\,,\\x_3-x_2&\le 1\,,\\x_4-x_1&\le 3\,,\\x_4-x_3&\le 5\,,\\x_4-x_5&\le 10\,,\\x_5-x_3&\le -4\,,\\x_5-x_4&\le -8\,.\end{aligned}
+$$
 
 <a id="b48"></a>
 

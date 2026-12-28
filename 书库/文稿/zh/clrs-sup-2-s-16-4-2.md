@@ -13,7 +13,7 @@
 <a id="b2"></a>
 
 $$
-\Phi(T)=\begin{cases}3(T.\mathit{num}-T.\mathit{size}/2)&\text{若 }\alpha(T)\ge1/2,\\T.\mathit{size}/2-T.\mathit{num}&\text{若 }\alpha(T)<1/2.\end{cases}
+\Phi(T)=\begin{cases}3\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)&\text{若 }\alpha(T)\ge\frac{1}{2},\\\frac{T.\mathit{size}}{2}-T.\mathit{num}&\text{若 }\alpha(T)<\frac{1}{2}.\end{cases}
 $$
 
 <a id="b3"></a>

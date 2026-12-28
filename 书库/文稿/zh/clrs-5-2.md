@@ -30,7 +30,9 @@ $$
 
 <a id="b5"></a>
 
-E \[<em>X</em><sub><em>H</em></sub>\] = E \[I {<em>H</em>}\]<br>= 1 · Pr {<em>H</em>} + 0 · Pr {<em>T</em>}<br>= 1 · (1/2) + 0 · (1/2)<br>= 1/2.
+$$
+\begin{aligned}E [X_{H}] &= E [I \{ H\} ]\\&= 1 \cdot  \Pr  \{ H\}  + 0 \cdot  \Pr  \{ T\}\\&= 1 \cdot \left(\frac{1}{2}\right) + 0 \cdot \left(\frac{1}{2}\right)\\&= \frac{1}{2}.\end{aligned}
+$$
 
 <a id="b6"></a>
 
@@ -50,7 +52,9 @@ E \[<em>X</em><sub><em>H</em></sub>\] = E \[I {<em>H</em>}\]<br>= 1 · Pr {<em>H
 
 <a id="b10"></a>
 
-E \[<em>X</em><sub><em>A</em></sub>\] = E \[I {<em>A</em>}\]<br>= 1 · Pr {<em>A</em>} + 0 · Pr {<span style="text-decoration:overline"><em>A</em></span>}<br>= Pr {<em>A</em>},
+$$
+\begin{aligned}E [X_{A}] &= E [I \{ A\} ]\\&= 1 \cdot  \Pr  \{ A\}  + 0 \cdot  \Pr  \{ \overline{A}\}\\&= \Pr  \{ A\} ,\allowbreak\end{aligned}
+$$
 
 <a id="b11"></a>
 
@@ -83,7 +87,7 @@ $$
 <a id="b17"></a>
 
 $$
-\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^n X_i\right]\\&=\sum_{i=1}^n\mathrm E[X_i]\\&=\sum_{i=1}^n1/2\\&=n/2\,.\end{aligned}
+\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^n X_i\right]\\&=\sum_{i=1}^n\mathrm E[X_i]\\&=\sum_{i=1}^n\frac{1}{2}\\&=\frac{n}{2}\,.\end{aligned}
 $$
 
 <a id="b18"></a>
@@ -124,7 +128,9 @@ $$
 
 <a id="b26"></a>
 
-X = X<sub>1</sub> + X<sub>2</sub> + ⋯ + X<sub>n</sub>.  (5.3)
+$$
+X = X_{1} + X_{2} + \cdots  + X_{n}.\tag{5.3}
+$$
 
 <a id="b27"></a>
 
@@ -144,7 +150,9 @@ E \[<em>X</em><sub><em>i</em></sub>\] = Pr {第 <em>i</em> 位应聘者获聘}�
 
 <a id="b31"></a>
 
-E\[X<sub>i</sub>\] = 1/i.  (5.4)
+$$
+E[X_{i}] = \frac{1}{i}.\tag{5.4}
+$$
 
 <a id="b32"></a>
 

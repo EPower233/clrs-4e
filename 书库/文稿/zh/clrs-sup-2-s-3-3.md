@@ -98,7 +98,7 @@ a. 排序如下。同一行的函数属于同一个等价类，页面上方的�
 <a id="b17"></a>
 
 $$
-\sqrt{2\lg n}.\quad(1/2)\lg n=\omega(\sqrt{2\lg n}).
+\sqrt{2\lg n}.\quad\left(\frac{1}{2}\right)\lg n=\omega(\sqrt{2\lg n}).
 $$
 
 <a id="b18"></a>
@@ -107,7 +107,9 @@ $$
 
 <a id="b19"></a>
 
-$\sqrt{2\lg n}=\omega(2\lg\lg n)$.
+$$
+\sqrt{2\lg n}=\omega(2\lg\lg n) .
+$$
 
 <a id="b20"></a>
 

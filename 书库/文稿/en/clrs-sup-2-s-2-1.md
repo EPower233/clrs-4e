@@ -20,7 +20,9 @@ To achieve Θ(n lg(n/k))-time merging, merge the lists pairwise, then merge the 
 
 <a id="b4"></a>
 
-Θ(n lg(n/k)).
+$$
+\Theta \left(n \lg \left(\frac{n}{k}\right)\right) .
+$$
 
 <a id="b5"></a>
 

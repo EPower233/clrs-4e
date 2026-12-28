@@ -22,7 +22,9 @@
 
 <a id="b4"></a>
 
-<em>x</em>.<em>size</em> = <em>x</em>.<em>left</em>.<em>size</em> + <em>x</em>.<em>right</em>.<em>size</em> + 1.
+$$
+x.\mathrm{size} = x.\mathrm{left}.\mathrm{size} + x.\mathrm{right}.\mathrm{size} + 1.
+$$
 
 <a id="b5"></a>
 

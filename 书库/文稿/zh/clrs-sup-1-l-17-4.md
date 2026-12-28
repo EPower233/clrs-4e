@@ -182,7 +182,9 @@ INTERVAL-SEARCH(T, i)
 
 <a id="b42"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b43"></a>
 
@@ -270,7 +272,9 @@ O(lg n).
 
 <a id="b64"></a>
 
-i.low ≤ x.left.max
+$$
+i.\mathrm{low} \le  x.\mathrm{left}.\max
+$$
 
 <a id="b65"></a>
 

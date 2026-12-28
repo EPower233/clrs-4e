@@ -91,7 +91,7 @@ $$
 <a id="b18"></a>
 
 $$
-\begin{aligned}\frac{(k+2)/3^{k+2}}{(k+1)/3^{k+1}}&=\frac13\cdot\frac{k+2}{k+1}\\&\le\frac23\end{aligned}
+\begin{aligned}\frac{\frac{(k+2)}{3^{k+2}}}{\frac{(k+1)}{3^{k+1}}}&=\frac13\cdot\frac{k+2}{k+1}\\&\le\frac23\end{aligned}
 $$
 
 <a id="b19"></a>
@@ -101,7 +101,7 @@ $$
 <a id="b20"></a>
 
 $$
-\begin{aligned}\sum_{k=1}^\infty\frac{k}{3^k}&=\sum_{k=0}^\infty\frac{k+1}{3^{k+1}}\\&\le\frac13\cdot\frac1{1-2/3}\\&=1.\end{aligned}
+\begin{aligned}\sum_{k=1}^\infty\frac{k}{3^k}&=\sum_{k=0}^\infty\frac{k+1}{3^{k+1}}\\&\le\frac13\cdot\frac1{1-\frac{2}{3}}\\&=1.\end{aligned}
 $$
 
 <a id="b21"></a>
@@ -133,7 +133,7 @@ $$
 <a id="b27"></a>
 
 $$
-\begin{aligned}\sum_{k=1}^n k&=\sum_{k=1}^{n/2}k+\sum_{k=n/2+1}^n k\\&\ge\sum_{k=1}^{n/2}0+\sum_{k=n/2+1}^n\frac n2\\&=\left(\frac n2\right)^2\\&=\Omega(n^2),\end{aligned}
+\begin{aligned}\sum_{k=1}^n k&=\sum_{k=1}^{\frac{n}{2}}k+\sum_{k=\frac{n}{2}+1}^n k\\&\ge\sum_{k=1}^{\frac{n}{2}}0+\sum_{k=\frac{n}{2}+1}^n\frac n2\\&=\left(\frac n2\right)^2\\&=\Omega(n^2),\end{aligned}
 $$
 
 <a id="b28"></a>
@@ -157,7 +157,7 @@ $$
 <a id="b32"></a>
 
 $$
-\begin{aligned}\frac{(k+1)^2/2^{k+1}}{k^2/2^k}&=\frac{(k+1)^2}{2k^2}\\&\le 8/9\end{aligned}
+\begin{aligned}\frac{\frac{(k+1)^2}{2^{k+1}}}{\frac{k^2}{2^k}}&=\frac{(k+1)^2}{2k^2}\\&\le \frac{8}{9}\end{aligned}
 $$
 
 <a id="b33"></a>
@@ -167,7 +167,7 @@ $$
 <a id="b34"></a>
 
 $$
-\begin{aligned}\sum_{k=0}^\infty\frac{k^2}{2^k}&=\sum_{k=0}^2\frac{k^2}{2^k}+\sum_{k=3}^\infty\frac{k^2}{2^k}\\&=\sum_{k=0}^2\frac{k^2}{2^k}+\sum_{k=0}^\infty\frac{(k+3)^2}{2^{k+3}}&&\text{(重新编号)}\\&\le\sum_{k=0}^2\frac{k^2}{2^k}+\frac98\sum_{k=0}^\infty\left(\frac89\right)^k&&\text{(由不等式（A.15）)}\\&=(0+1/2+1)+\frac{9/8}{1-8/9}&&\text{(由式（A.16）)}\\&=O(1).\end{aligned}
+\begin{aligned}\sum_{k=0}^\infty\frac{k^2}{2^k}&=\sum_{k=0}^2\frac{k^2}{2^k}+\sum_{k=3}^\infty\frac{k^2}{2^k}\\&=\sum_{k=0}^2\frac{k^2}{2^k}+\sum_{k=0}^\infty\frac{(k+3)^2}{2^{k+3}}&&\text{(重新编号)}\\&\le\sum_{k=0}^2\frac{k^2}{2^k}+\frac98\sum_{k=0}^\infty\left(\frac89\right)^k&&\text{(由不等式（A.15）)}\\&=\left(0+\frac{1}{2}+1\right)+\frac{\frac{9}{8}}{1-\frac{8}{9}}&&\text{(由式（A.16）)}\\&=O(1).\end{aligned}
 $$
 
 <a id="b35"></a>
@@ -249,7 +249,7 @@ $$
 <a id="b51"></a>
 
 $$
-\sum_{k=0}^{\lfloor\lg n\rfloor}\left\lceil n/2^k\right\rceil.
+\sum_{k=0}^{\lfloor\lg n\rfloor}\left\lceil \frac{n}{2^k}\right\rceil.
 $$
 
 <a id="b52"></a>

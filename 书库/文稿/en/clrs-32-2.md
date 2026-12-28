@@ -26,7 +26,9 @@ Indeed, you can compute <em>p</em> in Θ(<em>m</em>) time using Horner’s rule 
 
 <a id="b5"></a>
 
-p = P\[m\] + 10 (P\[m − 1\] + 10(P\[m − 2\] + ⋯ + 10(P\[2\] + 10P\[1\]) ⋯)).
+$$
+p = P[m] + 10 (P[m - 1] + 10(P[m - 2] + \cdots  + 10(P[2] + 10P[1]) \cdots )).
+$$
 
 <a id="b6"></a>
 
@@ -38,7 +40,9 @@ To compute the remaining values <em>t</em><sub>1</sub>, <em>t</em><sub>2</sub>, 
 
 <a id="b8"></a>
 
-t<sub>s+1</sub> = 10 (t<sub>s</sub> − 10<sup>m−1</sup>T\[s + 1\]) + T\[s + m + 1\].  (32.1)
+$$
+t_{s+1} = 10 (t_{s} - 10^{m-1}T[s + 1]) + T[s + m + 1].\tag{32.1}
+$$
 
 <a id="b9"></a>
 
@@ -46,7 +50,9 @@ Subtracting 10<sup><em>m</em>−1</sup><em>T</em> \[<em>s</em> + 1\] removes the
 
 <a id="b10"></a>
 
-<em>t</em><sub><em>s</em>+1</sub> = 10 (31415 − 10000 · 3) + 2<br>= 14152.
+$$
+\begin{aligned}t_{s+1} &= 10 (31415 - 10000 \cdot  3) + 2\\&= 14152.\end{aligned}
+$$
 
 <a id="b11"></a>
 
@@ -58,7 +64,9 @@ This scheme works well if <em>P</em> is short enough and the alphabet Σ is smal
 
 <a id="b13"></a>
 
-t<sub>s+1</sub> = (d(t<sub>s</sub> − T\[s + 1\]h) + T\[s + m + 1\]) mod q,  (32.2)
+$$
+t_{s+1} = (d(t_{s} - T[s + 1]h) + T[s + m + 1]) \bmod  q,\allowbreak \tag{32.2}
+$$
 
 <a id="b14"></a>
 
@@ -126,7 +134,9 @@ RABIN-KARP-MATCHER(T, P, n, m, d, q)
 
 <a id="b24"></a>
 
-<em>O</em>(<em>n</em>) + <em>O</em>(<em>m</em>(<em>v</em> + <em>n</em>/<em>q</em>)),
+$$
+O(n) + O\left(m\left(v + \frac{n}{q}\right)\right) ,
+$$
 
 <a id="b25"></a>
 

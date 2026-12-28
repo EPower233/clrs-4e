@@ -8,7 +8,9 @@
 
 <a id="b1"></a>
 
-T(n) = T(αn) + T((1 − α)n) + cn
+$$
+T(n) = T(\alpha n) + T((1 - \alpha )n) + cn
+$$
 
 <a id="b2"></a>
 
@@ -42,7 +44,9 @@ $$
 
 <a id="b9"></a>
 
-d(α lg α + (1 − α) lg(1 − α)) ≤ −c.
+$$
+d(\alpha  \lg  \alpha  + (1 - \alpha ) \lg (1 - \alpha )) \le  -c.
+$$
 
 <a id="b10"></a>
 

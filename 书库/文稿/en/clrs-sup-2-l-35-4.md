@@ -132,7 +132,7 @@ Need to prove the approximation bound.
 <a id="b29"></a>
 
 $$
-\begin{aligned}|U_{i+1}|&\le |U_{i}|-|U_{i}|/k\\&=U_{i}(1-1/k).\end{aligned}
+\begin{aligned}|U_{i+1}|&\le |U_{i}|-\frac{|U_{i}|}{k}\\&=U_{i}\left(1-\frac{1}{k}\right).\end{aligned}
 $$
 
 <a id="b30"></a>
@@ -142,7 +142,7 @@ $$
 <a id="b31"></a>
 
 $$
-\begin{aligned}&|U_{0}|=X,\\&|U_{1}|\le |U_{0}|(1-1/k),\\&|U_{2}|\le |U_{1}|(1-1/k)\le |U_{0}|(1-1/k)^{2}.\end{aligned}
+\begin{aligned}&|U_{0}|=X,\\&|U_{1}|\le |U_{0}|\left(1-\frac{1}{k}\right),\\&|U_{2}|\le |U_{1}|\left(1-\frac{1}{k}\right)\le |U_{0}|\left(1-\frac{1}{k}\right)^{2}.\end{aligned}
 $$
 
 <a id="b32"></a>
@@ -151,7 +151,9 @@ In general:
 
 <a id="b33"></a>
 
-|U<sub>i</sub>| ≤ |U<sub>0</sub>|(1 − 1/k)<sup>i</sup> = |X|(1 − 1/k)<sup>i</sup>.
+$$
+|U_{i}| \le |U_{0}|\left(1 - \frac{1}{k}\right)^{i} = |X|\left(1 - \frac{1}{k}\right)^{i}.
+$$
 
 <a id="b34"></a>
 
@@ -159,7 +161,9 @@ In general:
 
 <a id="b35"></a>
 
-⇒ |U<sub>i</sub>| &lt; 1
+$$
+⇒ |U_{i}| < 1
+$$
 
 <a id="b36"></a>
 
@@ -187,4 +191,6 @@ In general:
 
 <a id="b42"></a>
 
-⇒ |𝓒| = |𝓒<sup>∗</sup>| O(lg X). ∎
+$$
+⇒ |𝓒| = |𝓒^{∗}| O(\lg  X) .  \blacksquare
+$$

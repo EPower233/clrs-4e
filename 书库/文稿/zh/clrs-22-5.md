@@ -26,7 +26,9 @@
 
 <a id="b5"></a>
 
-δ(<em>s</em>, <em>v</em>) ≤ δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>).
+$$
+δ(s,\allowbreak  v) \le  δ(s,\allowbreak  u) + w(u,\allowbreak  v).
+$$
 
 <a id="b6"></a>
 

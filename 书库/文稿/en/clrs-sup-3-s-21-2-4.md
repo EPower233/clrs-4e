@@ -24,4 +24,6 @@ Kruskal’s algorithm can avoid sorting altogether if edge weights are integers 
 
 <a id="b5"></a>
 
-O(E + W + E α(V)) = O(E α(V)).
+$$
+O(E + W + E \alpha (V)) = O(E \alpha (V)) .
+$$

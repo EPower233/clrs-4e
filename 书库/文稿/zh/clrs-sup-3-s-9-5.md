@@ -57,7 +57,7 @@ E \[X<sub>ijk</sub>\] = Pr {z<sub>j</sub> 与 z<sub>k</sub> 在算法执行过�
 <a id="b12"></a>
 
 $$
-\begin{aligned}&=\frac{1}{|Z_{ijk}|}+\frac{1}{|Z_{ijk}|}\\&=\begin{cases}2/(k-j+1)&\text{若 }j\le i\le k,\\2/(k-i+1)&\text{若 }i<j<k,\\2/(i-j+1)&\text{若 }j<k<i.\end{cases}\end{aligned}
+\begin{aligned}&=\frac{1}{|Z_{ijk}|}+\frac{1}{|Z_{ijk}|}\\&=\begin{cases}\frac{2}{(k-j+1)}&\text{若 }j\le i\le k,\\\frac{2}{(k-i+1)}&\text{若 }i<j<k,\\\frac{2}{(i-j+1)}&\text{若 }j<k<i.\end{cases}\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -106,7 +106,9 @@ $$
 
 <a id="b21"></a>
 
+$$
 = n.
+$$
 
 <a id="b22"></a>
 

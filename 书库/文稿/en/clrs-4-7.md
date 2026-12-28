@@ -13,7 +13,7 @@ In particular, we’ll look at the class of algorithmic divide-and-conquer recur
 <a id="b2"></a>
 
 $$
-T(n)=f(n)+\sum_{i=1}^k a_iT(n/b_i)\,,\tag{4.22}
+T(n)=f(n)+\sum_{i=1}^k a_iT\left(\frac{n}{b_i}\right)\,,\tag{4.22}
 $$
 
 <a id="b3"></a>
@@ -92,7 +92,9 @@ As an example, consider the recurrence
 
 <a id="b21"></a>
 
-T(n) = T(n/5) + T(7n/10) + n.  (4.24)
+$$
+T(n) = T\left(\frac{n}{5}\right) + T\left(\frac{7n}{10}\right) + n.\tag{4.24}
+$$
 
 <a id="b22"></a>
 
@@ -129,7 +131,7 @@ Although the Akra-Bazzi method is more general than the master theorem, it requi
 <a id="b29"></a>
 
 $$
-T'(n)=cf(n)+\sum_{i=1}^k a_i T'(n/b_i)\,,
+T'(n)=cf(n)+\sum_{i=1}^k a_i T'\left(\frac{n}{b_i}\right)\,,
 $$
 
 <a id="b30"></a>
@@ -138,11 +140,11 @@ where <em>c</em> &gt; 0 is constant. Prove that whatever the implicit initial co
 
 <a id="b31"></a>
 
-<strong>4.7-2</strong> Show that <em>f</em> (<em>n</em>) = <em>n</em><sup>2</sup> satisfies the polynomial-growth condition but that <em>f</em>
+<strong>4.7-2</strong>
 
 <a id="b32"></a>
 
-(<em>n</em>) = 2<sup><em>n</em></sup> does not.
+Show that <em>f</em> (<em>n</em>) = <em>n</em><sup>2</sup> satisfies the polynomial-growth condition but that <em>f</em>(<em>n</em>) = 2<sup><em>n</em></sup> does not.
 
 <a id="b33"></a>
 

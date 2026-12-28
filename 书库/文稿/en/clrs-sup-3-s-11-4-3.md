@@ -8,7 +8,9 @@ By [Theorem 11.6](clrs-11-4.md#b35), the expected number of probes in an unsucce
 
 <a id="b1"></a>
 
-α = 7/8.
+$$
+\alpha = \frac{7}{8} .
+$$
 
 <a id="b2"></a>
 
@@ -16,4 +18,6 @@ By [Theorem 11.6](clrs-11-4.md#b35), the expected number of probes in an unsucce
 
 <a id="b3"></a>
 
-2.376… when α = 7/8.
+$$
+2.376\ldots\quad\text{when }\alpha=\frac78.
+$$

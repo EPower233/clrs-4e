@@ -60,7 +60,9 @@ $$
 
 <a id="b12"></a>
 
-Pr{B<sub>k</sub>} = Pr{B<sub>k−1</sub>} Pr{A<sub>k</sub> ∣ B<sub>k−1</sub>},  (5.8)
+$$
+\Pr \{ B_{k}\}  = \Pr \{ B_{k-1}\}  \Pr \{ A_{k} ∣ B_{k-1}\} ,\allowbreak \tag{5.8}
+$$
 
 <a id="b13"></a>
 
@@ -83,7 +85,7 @@ $$
 <a id="b17"></a>
 
 $$
-\begin{aligned}\Pr\{B_k\}&\le e^{-1/n}e^{-2/n}\cdots e^{-(k-1)/n}\\&=e^{-\sum_{i=1}^{k-1}i/n}\\&=e^{-k(k-1)/2n}\\&\le\frac12\end{aligned}
+\begin{aligned}\Pr\{B_k\}&\le e^{-\frac{1}{n}}e^{-\frac{2}{n}}\cdots e^{-\frac{(k-1)}{n}}\\&=e^{-\sum_{i=1}^{k-1}\frac{i}{n}}\\&=e^{-\frac{k(k-1)}{2n}}\\&\le\frac12\end{aligned}
 $$
 
 <a id="b18"></a>
@@ -114,7 +116,9 @@ $$
 
 <a id="b24"></a>
 
-E \[<em>X</em><sub><em>ij</em></sub>\] = Pr {第 <em>i</em> 个人与第 <em>j</em> 个人生日相同}<br> = 1/<em>n</em>。
+$$
+\begin{aligned}\mathrm E[X_{ij}]&=\Pr\{\text{第 }i\text{ 个人与第 }j\text{ 个人生日相同}\}\\&=\frac1n.\end{aligned}
+$$
 
 <a id="b25"></a>
 
@@ -279,7 +283,7 @@ $$
 <a id="b60"></a>
 
 $$
-\begin{aligned}\Pr\{A_{i,\lfloor(\lg n)/2\rfloor}\}&=\frac1{2^{\lfloor(\lg n)/2\rfloor}}\\&\ge\frac1{\sqrt n}\,.\end{aligned}
+\begin{aligned}\Pr\{A_{i,\left\lfloor\frac{(\lg n)}{2}\right\rfloor}\}&=\frac1{2^{\left\lfloor\frac{(\lg n)}{2}\right\rfloor}}\\&\ge\frac1{\sqrt n}\,.\end{aligned}
 $$
 
 <a id="b61"></a>
@@ -289,7 +293,7 @@ $$
 <a id="b62"></a>
 
 $$
-\begin{aligned}(1-1/\sqrt n)^{\lfloor n/\lfloor(\lg n)/2\rfloor\rfloor}&\le(1-1/\sqrt n)^{n/\lfloor(\lg n)/2\rfloor-1}\\&\le(1-1/\sqrt n)^{2n/\lg n-1}\\&\le e^{-(2n/\lg n-1)/\sqrt n}\\&=O(e^{-\ln n})\\&=O(1/n)\,.\end{aligned}\tag{5.12}
+\begin{aligned}\left(1-\frac{1}{\sqrt n}\right)^{\left\lfloor \frac{n}{\left\lfloor\frac{(\lg n)}{2}\right\rfloor}\right\rfloor}&\le\left(1-\frac{1}{\sqrt n}\right)^{\frac{n}{\left\lfloor\frac{(\lg n)}{2}\right\rfloor}-1}\\&\le\left(1-\frac{1}{\sqrt n}\right)^{\frac{2n}{\lg n}-1}\\&\le e^{-\frac{\left(\frac{2n}{\lg n}-1\right)}{\sqrt n}}\\&=O(e^{-\ln n})\\&=O\left(\frac{1}{n}\right)\,.\end{aligned}\tag{5.12}
 $$
 
 <a id="b63"></a>
@@ -302,7 +306,9 @@ $$
 
 <a id="b65"></a>
 
-Pr {<em>L</em>} = 1 – Pr {<span style="text-decoration:overline"><em>L</em></span>}<br>≥ 1 – Pr {<em>F</em>}<br>= 1 – <em>O</em>(1/<em>n</em>).
+$$
+\begin{aligned}\Pr  \{ L\}  &= 1 - \Pr  \{ \overline{L}\}\\&\ge  1 - \Pr  \{ F\}\\&= 1 - O\left(\frac{1}{n}\right).\end{aligned}
+$$
 
 <a id="b66"></a>
 
@@ -311,7 +317,7 @@ Pr {<em>L</em>} = 1 – Pr {<span style="text-decoration:overline"><em>L</em></s
 <a id="b67"></a>
 
 $$
-\sum_{j=\lfloor(\lg n)/2\rfloor}^n \Pr\{L_j\}\ge 1-O(1/n)\,.\tag{5.13}
+\sum_{j=\left\lfloor\frac{(\lg n)}{2}\right\rfloor}^n \Pr\{L_j\}\ge 1-O\left(\frac{1}{n}\right)\,.\tag{5.13}
 $$
 
 <a id="b68"></a>
@@ -321,7 +327,7 @@ $$
 <a id="b69"></a>
 
 $$
-\begin{aligned}\mathrm E[L]&=\sum_{j=0}^n j\Pr\{L_j\}\\&=\sum_{j=0}^{\lfloor(\lg n)/2\rfloor-1}j\Pr\{L_j\}+\sum_{j=\lfloor(\lg n)/2\rfloor}^n j\Pr\{L_j\}\\&\ge\sum_{j=0}^{\lfloor(\lg n)/2\rfloor-1}0\cdot \Pr\{L_j\}+\sum_{j=\lfloor(\lg n)/2\rfloor}^n \lfloor(\lg n)/2\rfloor \Pr\{L_j\}\\&=0\cdot\sum_{j=0}^{\lfloor(\lg n)/2\rfloor-1}\Pr\{L_j\}+\lfloor(\lg n)/2\rfloor\sum_{j=\lfloor(\lg n)/2\rfloor}^n \Pr\{L_j\}\\&\ge 0+\lfloor(\lg n)/2\rfloor(1-O(1/n))&&\text{（由不等式（5.13））}\\&=\Omega(\lg n)\,.\end{aligned}
+\begin{aligned}\mathrm E[L]&=\sum_{j=0}^n j\Pr\{L_j\}\\&=\sum_{j=0}^{\left\lfloor\frac{(\lg n)}{2}\right\rfloor-1}j\Pr\{L_j\}+\sum_{j=\left\lfloor\frac{(\lg n)}{2}\right\rfloor}^n j\Pr\{L_j\}\\&\ge\sum_{j=0}^{\left\lfloor\frac{(\lg n)}{2}\right\rfloor-1}0\cdot \Pr\{L_j\}+\sum_{j=\left\lfloor\frac{(\lg n)}{2}\right\rfloor}^n \left\lfloor\frac{(\lg n)}{2}\right\rfloor \Pr\{L_j\}\\&=0\cdot\sum_{j=0}^{\left\lfloor\frac{(\lg n)}{2}\right\rfloor-1}\Pr\{L_j\}+\left\lfloor\frac{(\lg n)}{2}\right\rfloor\sum_{j=\left\lfloor\frac{(\lg n)}{2}\right\rfloor}^n \Pr\{L_j\}\\&\ge 0+\left\lfloor\frac{(\lg n)}{2}\right\rfloor\left(1-O\left(\frac{1}{n}\right)\right)&&\text{（由不等式（5.13））}\\&=\Omega(\lg n)\,.\end{aligned}
 $$
 
 <a id="b70"></a>
@@ -351,7 +357,7 @@ $$
 <a id="b75"></a>
 
 $$
-\begin{aligned}\mathrm E[X_{c\lg n}]&=\frac{n-c\lg n+1}{2^{c\lg n}}\\&=\frac{n-c\lg n+1}{n^c}\\&=\frac1{n^{c-1}}-\frac{(c\lg n-1)/n}{n^{c-1}}\\&=\Theta(1/n^{c-1})\,.\end{aligned}
+\begin{aligned}\mathrm E[X_{c\lg n}]&=\frac{n-c\lg n+1}{2^{c\lg n}}\\&=\frac{n-c\lg n+1}{n^c}\\&=\frac1{n^{c-1}}-\frac{\frac{(c\lg n-1)}{n}}{n^{c-1}}\\&=\Theta\left(\frac{1}{n^{c-1}}\right)\,.\end{aligned}
 $$
 
 <a id="b76"></a>

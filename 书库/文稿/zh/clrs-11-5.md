@@ -44,7 +44,9 @@
 
 <a id="b10"></a>
 
-<em>g</em>(<em>k</em>, <em>q</em>) = (<em>q</em> − <em>h</em><sub>1</sub>(<em>k</em>)) mod <em>m</em>.
+$$
+g(k,\allowbreak  q) = (q - h_{1}(k)) \bmod  m.
+$$
 
 <a id="b11"></a>
 

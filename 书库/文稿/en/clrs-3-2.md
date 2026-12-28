@@ -42,11 +42,11 @@ The definition of <em>O</em>(<em>g</em>(<em>n</em>)) requires that every functio
 
 <a id="b9"></a>
 
-You might be surprised that we define <em>O</em>-notation in terms of sets. Indeed, you might expect that we would write “<em>f</em> (<em>n</em>) ∈ <em>O</em>(<em>g</em>(<em>n</em>))” to indicate that <em>f</em> (<em>n</em>) belongs to the set <em>O</em>(<em>g</em>(<em>n</em>)). Instead, we usually write “<em>f</em>
+You might be surprised that we define <em>O</em>-notation in terms of sets. Indeed, you might expect that we would write “<em>f</em> (<em>n</em>) ∈ <em>O</em>(<em>g</em>(<em>n</em>))” to indicate that <em>f</em> (<em>n</em>) belongs to the set <em>O</em>(<em>g</em>(<em>n</em>)).
 
 <a id="b10"></a>
 
-(<em>n</em>) = <em>O</em>(<em>g</em>(<em>n</em>))” and say “<em>f</em> (<em>n</em>) is big-oh of <em>g</em>(<em>n</em>)” to express the same notion. Although it may seem confusing at first to abuse equality in this way, we’ll see later in this section that doing so has its advantages.
+Instead, we usually write “<em>f</em>(<em>n</em>) = <em>O</em>(<em>g</em>(<em>n</em>))” and say “<em>f</em> (<em>n</em>) is big-oh of <em>g</em>(<em>n</em>)” to express the same notion. Although it may seem confusing at first to abuse equality in this way, we’ll see later in this section that doing so has its advantages.
 
 <a id="b11"></a>
 
@@ -158,7 +158,9 @@ Using asymptotic notation in this manner can help eliminate inessential detail a
 
 <a id="b38"></a>
 
-<em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2) + Θ(<em>n</em>).
+$$
+T (n) = 2T \left(\frac{n}{2}\right) + \Theta (n).
+$$
 
 <a id="b39"></a>
 
@@ -184,7 +186,9 @@ In some cases, asymptotic notation appears on the left-hand side of an equation,
 
 <a id="b44"></a>
 
-2<em>n</em><sup>2</sup> + Θ(<em>n</em>) = Θ(<em>n</em><sup>2</sup>).
+$$
+2n^{2} + \Theta (n) = \Theta (n^{2}).
+$$
 
 <a id="b45"></a>
 
@@ -196,7 +200,9 @@ We can chain together a number of such relationships, as in
 
 <a id="b47"></a>
 
-2<em>n</em><sup>2</sup> + 3<em>n</em> + 1 = 2<em>n</em><sup>2</sup> + Θ(<em>n</em>)<br>= Θ(<em>n</em><sup>2</sup>).
+$$
+\begin{aligned}2n^{2} + 3n + 1 &= 2n^{2} + \Theta (n)\\&= \Theta (n^{2}).\end{aligned}
+$$
 
 <a id="b48"></a>
 
@@ -212,11 +218,11 @@ Besides the abuse of equality to mean set membership, which we now see has a pre
 
 <a id="b51"></a>
 
-The most common situation requiring contextual knowledge of which variable tends to ∞ occurs when the function inside the asymptotic notation is a constant, as in the expression <em>O</em>(1). We cannot infer from the expression which variable is going to ∞, because no variable appears there. The context must disambiguate. For example, if the equation using asymptotic notation is <em>f</em> (<em>n</em>) = <em>O</em>(1), it’s apparent that the variable we’re interested in is <em>n</em>. Knowing from context that the variable of interest is <em>n</em>, however, allows us to make perfect sense of the expression by using the formal definition of <em>O</em>-notation: the expression <em>f</em>
+The most common situation requiring contextual knowledge of which variable tends to ∞ occurs when the function inside the asymptotic notation is a constant, as in the expression <em>O</em>(1). We cannot infer from the expression which variable is going to ∞, because no variable appears there. The context must disambiguate. For example, if the equation using asymptotic notation is <em>f</em> (<em>n</em>) = <em>O</em>(1), it’s apparent that the variable we’re interested in is <em>n</em>. Knowing from context that the variable of interest is <em>n</em>, however, allows us to make perfect sense of the expression by using the formal definition of <em>O</em>-notation:
 
 <a id="b52"></a>
 
-(<em>n</em>) = <em>O</em>(1) means that the function <em>f</em> (<em>n</em>) is bounded from above by a constant as <em>n</em> goes to ∞. Technically, it might be less ambiguous if we explicitly indicated the variable tending to ∞ in the asymptotic notation itself, but that would clutter the notation. Instead, we simply ensure that the context makes it clear which variable (or variables) tend to ∞.
+the expression <em>f</em>(<em>n</em>) = <em>O</em>(1) means that the function <em>f</em> (<em>n</em>) is bounded from above by a constant as <em>n</em> goes to ∞. Technically, it might be less ambiguous if we explicitly indicated the variable tending to ∞ in the asymptotic notation itself, but that would clutter the notation. Instead, we simply ensure that the context makes it clear which variable (or variables) tend to ∞.
 
 <a id="b53"></a>
 
@@ -326,15 +332,21 @@ Many of the relational properties of real numbers apply to asymptotic comparison
 
 <a id="b77"></a>
 
-<em>f</em> (<em>n</em>) = Θ(<em>f</em> (<em>n</em>)),
+$$
+f (n) = \Theta (f (n)),\allowbreak
+$$
 
 <a id="b78"></a>
 
-<em>f</em> (<em>n</em>) = <em>O</em>(<em>f</em> (<em>n</em>)),
+$$
+f (n) = O(f (n)),\allowbreak
+$$
 
 <a id="b79"></a>
 
-<em>f</em> (<em>n</em>) = Ω(<em>f</em> (<em>n</em>)).
+$$
+f (n) = \Omega (f (n)).
+$$
 
 <a id="b80"></a>
 

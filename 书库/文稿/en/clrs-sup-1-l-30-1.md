@@ -84,7 +84,9 @@ c<sub>j</sub> = a<sub>j</sub> + b<sub>j</sub> for j = 0, 1, …, n − 1.
 
 <a id="b20"></a>
 
-A(x) + B(x) = 4x<sup>3</sup> + 7x<sup>2</sup> − 6x + 4.
+$$
+A(x) + B(x) = 4x^{3} + 7x^{2} - 6x + 4 .
+$$
 
 <a id="b21"></a>
 

@@ -13,7 +13,7 @@ Source pages 267–268 · [中文](../zh/clrs-sup-2-s-11-2.md) · [目录](../�
 <a id="b2"></a>
 
 $$
-\frac1{1-n/m}\le c\lg n
+\frac1{1-\frac{n}{m}}\le c\lg n
 $$
 
 <a id="b3"></a>
@@ -33,5 +33,5 @@ We now bound m − n from below by
 <a id="b6"></a>
 
 $$
-\begin{aligned}m-n&\ge\frac{cn\lg n}{c\lg n-1}-n\\&=\frac{n}{c\lg n-1}\\&=\Omega(n/\lg n).\end{aligned}
+\begin{aligned}m-n&\ge\frac{cn\lg n}{c\lg n-1}-n\\&=\frac{n}{c\lg n-1}\\&=\Omega\left(\frac{n}{\lg n}\right).\end{aligned}
 $$

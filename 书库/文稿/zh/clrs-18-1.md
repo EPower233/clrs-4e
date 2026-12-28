@@ -38,7 +38,9 @@ c. <em>x</em>.leaf，一个布尔值。若 <em>x</em> 为叶结点，则取值 T
 
 <a id="b8"></a>
 
-<em>k</em><sub>1</sub> ≤ <em>x</em>.<em>key</em><sub>1</sub> ≤ <em>k</em><sub>2</sub> ≤ <em>x</em>.<em>key</em><sub>2</sub> ≤ ⋯ ≤ <em>x</em>.<em>key</em><sub><em>x</em>.<em>n</em></sub> ≤ <em>k</em><sub><em>x</em>.<em>n</em>+1</sub>.
+$$
+k_{1} \le  x . \mathrm{key}_{1} \le  k_{2} \le  x . \mathrm{key}_{2} \le  \cdots  \le  x . \mathrm{key}_{x.n} \le  k_{x.n+1} .
+$$
 
 <a id="b9"></a>
 

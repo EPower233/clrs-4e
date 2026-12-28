@@ -16,7 +16,9 @@ a. 可以在适当的带权有向图 G = (V, E) 上使用 Bellman–Ford 算法�
 
 <a id="b3"></a>
 
-R\[i<sub>1</sub>, i<sub>2</sub>\] ⋅ R\[i<sub>2</sub>, i<sub>3</sub>\] ⋯ R\[i<sub>k −1</sub>, i<sub>k</sub>\] ⋅ R\[i<sub>k</sub>, i<sub>1</sub>\] &gt; 1.
+$$
+R[i_{1},\allowbreak  i_{2}] \cdot  R[i_{2},\allowbreak  i_{3}] \cdots  R[i_{k -1},\allowbreak  i_{k}] \cdot  R[i_{k},\allowbreak  i_{1}] > 1.
+$$
 
 <a id="b4"></a>
 
@@ -24,7 +26,9 @@ R\[i<sub>1</sub>, i<sub>2</sub>\] ⋅ R\[i<sub>2</sub>, i<sub>3</sub>\] ⋯ R\[i
 
 <a id="b5"></a>
 
-lg R\[i<sub>1</sub>, i<sub>2</sub>\] + lg R\[i<sub>2</sub>, i<sub>3</sub>\] + ⋯ + lg R\[i<sub>k −1</sub>, i<sub>k</sub>\] + lg R\[i<sub>k</sub>, i<sub>1</sub>\] &gt; 0.
+$$
+\lg  R[i_{1},\allowbreak  i_{2}] + \lg  R[i_{2},\allowbreak  i_{3}] + \cdots  + \lg  R[i_{k -1},\allowbreak  i_{k}] + \lg  R[i_{k},\allowbreak  i_{1}] > 0.
+$$
 
 <a id="b6"></a>
 

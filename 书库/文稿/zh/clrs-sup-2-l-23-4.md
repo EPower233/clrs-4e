@@ -16,7 +16,9 @@
 
 <a id="b3"></a>
 
-E = o(V<sup>2</sup>).
+$$
+E = o(V^{2}) .
+$$
 
 <a id="b4"></a>
 
@@ -96,7 +98,9 @@ $\displaystyle =\sum^{k}_{i=1}w(v_{i-1},v_{i})+h(v_{0})-h(v_{k})$（求和时中
 
 <a id="b22"></a>
 
-= w(p) + h(v<sub>0</sub>) − h(v<sub>k</sub>).
+$$
+= w(p) + h(v_{0}) - h(v_{k}).
+$$
 
 <a id="b23"></a>
 

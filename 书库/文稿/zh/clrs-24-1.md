@@ -34,7 +34,9 @@
 
 <a id="b7"></a>
 
-0 ≤ <em>f</em>(<em>u</em>, <em>v</em>) ≤ <em>c</em>(<em>u</em>, <em>v</em>).
+$$
+0 \le  f(u,\allowbreak  v) \le  c(u,\allowbreak  v).
+$$
 
 <a id="b8"></a>
 
@@ -148,7 +150,9 @@ $$
 
 <a id="b33"></a>
 
-(<em>αf</em>)(<em>u</em>, <em>v</em>) = <em>α</em> · <em>f</em> (<em>u</em>, <em>v</em>).
+$$
+(\alpha f)(u,\allowbreak  v) = \alpha  \cdot  f (u,\allowbreak  v).
+$$
 
 <a id="b34"></a>
 

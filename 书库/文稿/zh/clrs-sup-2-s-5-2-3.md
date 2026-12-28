@@ -22,7 +22,9 @@ $$
 
 <a id="b4"></a>
 
-i = 1, 2, …, 6.
+$$
+i = 1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  6 .
+$$
 
 <a id="b5"></a>
 

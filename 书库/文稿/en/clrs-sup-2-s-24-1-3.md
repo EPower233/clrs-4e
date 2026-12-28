@@ -96,7 +96,9 @@ The capacity constraint is satisfied, since whenever f(u, v) = f′(u, v), we ha
 
 <a id="b20"></a>
 
-c(u, v).
+$$
+c(u,\allowbreak  v) .
+$$
 
 <a id="b21"></a>
 

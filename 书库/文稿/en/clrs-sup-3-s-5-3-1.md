@@ -29,4 +29,6 @@ The maintenance and termination parts remain the same. The initialization part i
 
 <a id="b5"></a>
 
-(n − 1)!/n! = 1/n.
+$$
+\frac{(n - 1)!}{n!} = \frac{1}{n} .
+$$

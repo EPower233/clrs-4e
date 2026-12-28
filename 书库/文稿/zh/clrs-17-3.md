@@ -166,7 +166,9 @@ INTERVAL-SEARCH(T, i)
 
 <a id="b38"></a>
 
-<em>i</em>′.<em>high</em> ≤ <em>x</em>.<em>left</em>.<em>max</em><br>&lt; <em>i</em>.<em>low</em>.
+$$
+\begin{aligned}i' . \mathrm{high} &\le  x . \mathrm{left} . \max\\&< i . \mathrm{low} .\end{aligned}
+$$
 
 <a id="b39"></a>
 
@@ -186,7 +188,9 @@ INTERVAL-SEARCH(T, i)
 
 <a id="b43"></a>
 
-<em>i</em>′.<em>high</em> = <em>x</em>.<em>left</em>.<em>max</em><br>≥ <em>i</em>.<em>low</em>,
+$$
+\begin{aligned}i' . \mathrm{high} &= x . \mathrm{left} . \max\\&\ge  i . \mathrm{low} ,\end{aligned}
+$$
 
 <a id="b44"></a>
 
@@ -194,7 +198,9 @@ INTERVAL-SEARCH(T, i)
 
 <a id="b45"></a>
 
-<em>i</em>.<em>high</em> &lt; <em>i</em>′.<em>low</em> <br> ≤ <em>x</em>.int.<em>low</em> <br> ≤ <em>i</em>″.<em>low</em>。
+$$
+\begin{aligned}i.\mathit{high}&<i'.\mathit{low}\\&\le x.\mathit{int}.\mathit{low}\\&\le i''.\mathit{low}.\end{aligned}
+$$
 
 <a id="b46"></a>
 

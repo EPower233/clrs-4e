@@ -38,7 +38,9 @@ b. 由于每个结点有 d 个孩子，含 n 个结点的 d 叉堆的高度为
 
 <a id="b7"></a>
 
-Θ(log<sub>d</sub> n) = Θ(lg n/ lg d).
+$$
+\Theta (\log _{d} n) = \Theta \left(\frac{\lg n}{\lg d}\right) .
+$$
 
 <a id="b8"></a>
 
@@ -70,7 +72,9 @@ d. 将对 `PARENT` 的调用改为对 `D-ARY-PARENT` 的调用后，教材中针
 
 <a id="b12"></a>
 
-Θ(lg n/ lg d).
+$$
+\Theta \left(\frac{\lg n}{\lg d}\right) .
+$$
 
 <a id="b13"></a>
 
@@ -78,4 +82,6 @@ e. 过程 `MAX-HEAP-INSERT` 无须修改就能用于 d 叉堆。其最坏情况�
 
 <a id="b14"></a>
 
-Θ(log<sub>d</sub> n) = Θ(lg n/ lg d).
+$$
+\Theta (\log _{d} n) = \Theta \left(\frac{\lg n}{\lg d}\right) .
+$$

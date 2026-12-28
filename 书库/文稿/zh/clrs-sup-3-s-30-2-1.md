@@ -9,15 +9,17 @@
 <a id="b1"></a>
 
 $$
-\begin{aligned}\omega^{n/2}_{n}&=\omega^{2n/2}_{2n}\\&=\omega^{n}_{2n}\end{aligned}
+\begin{aligned}\omega^{\frac{n}{2}}_{n}&=\omega^{\frac{2n}{2}}_{2n}\\&=\omega^{n}_{2n}\end{aligned}
 $$
 
 <a id="b2"></a>
 
-= ω<sub>2</sub>
+$$
+= \omega _{2}
+$$
 
 <a id="b3"></a>
 
 $$
-\begin{aligned}&=e^{2\pi i/2}\\&=e^{\pi i}\\&=-1.\end{aligned}
+\begin{aligned}&=e^{\frac{2\pi i}{2}}\\&=e^{\pi i}\\&=-1.\end{aligned}
 $$

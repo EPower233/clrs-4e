@@ -53,7 +53,9 @@ i.e., k ≥ min {|f<sub>uv</sub>|: v ∈ V − {u}}.
 
 <a id="b10"></a>
 
-k ≤ min {|f<sub>uv</sub>|: v ∈ V − {u}}.
+$$
+k \le  \min  \{ |f_{uv}|: v \in  V - \{ u\} \} .
+$$
 
 <a id="b11"></a>
 

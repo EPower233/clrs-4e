@@ -23,7 +23,7 @@ $\displaystyle =\sum^{m}_{i=1}\Pr\{X\ge i\}$（因为当 i &gt; m 时，Pr {X = 
 <a id="b4"></a>
 
 $$
-\begin{aligned}&=\sum_{i=1}^{m}\frac{1}{d^{i-1}}\\&=\sum_{i=0}^{m-1}\left(\frac{1}{d}\right)^i\\&=\frac{(1/d)^m-1}{(1/d)-1}\quad\text{（由式 (A.6)）}\\&=\frac{1-d^{-m}}{1-d^{-1}}.\end{aligned}
+\begin{aligned}&=\sum_{i=1}^{m}\frac{1}{d^{i-1}}\\&=\sum_{i=0}^{m-1}\left(\frac{1}{d}\right)^i\\&=\frac{\left(\frac{1}{d}\right)^m-1}{\left(\frac{1}{d}\right)-1}\quad\text{（由式 (A.6)）}\\&=\frac{1-d^{-m}}{1-d^{-1}}.\end{aligned}
 $$
 
 <a id="b5"></a>
@@ -43,12 +43,14 @@ $$
 <a id="b8"></a>
 
 $$
-\begin{aligned}\frac{1-d^{-m}}{1-d^{-1}}&\le\frac{1-d^{-m}}{1-1/2}\\&=2(1-d^{-m})\end{aligned}
+\begin{aligned}\frac{1-d^{-m}}{1-d^{-1}}&\le\frac{1-d^{-m}}{1-\frac{1}{2}}\\&=2(1-d^{-m})\end{aligned}
 $$
 
 <a id="b9"></a>
 
-&lt; 2,
+$$
+< 2,\allowbreak
+$$
 
 <a id="b10"></a>
 

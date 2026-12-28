@@ -12,7 +12,9 @@ Now consider any set S ∈ 𝓕. Since each element x ∈ S has at most 1 unit o
 
 <a id="b2"></a>
 
-max {|S|: S ∈ 𝓕}.
+$$
+\max  \{ |S|: S \in  𝓕\} .
+$$
 
 <a id="b3"></a>
 

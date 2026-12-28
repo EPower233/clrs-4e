@@ -74,7 +74,9 @@ CLIQUE = {〈<em>G, k</em>〉 : <em>G</em> 是包含大小为 <em>k</em> 的团�
 
 <a id="b17"></a>
 
-<em>ϕ</em> = (<em>x</em><sub>1</sub> ∨ ¬<em>x</em><sub>2</sub> ∨ ¬<em>x</em><sub>3</sub>) ∧ (¬<em>x</em><sub>1</sub> ∨ <em>x</em><sub>2</sub> ∨ <em>x</em><sub>3</sub>) ∧ (<em>x</em><sub>1</sub> ∨ <em>x</em><sub>2</sub> ∨ <em>x</em><sub>3</sub>),
+$$
+\phi  = (x_{1} ∨ ¬x_{2} ∨ ¬x_{3}) ∧ (¬x_{1} ∨ x_{2} ∨ x_{3}) ∧ (x_{1} ∨ x_{2} ∨ x_{3}),\allowbreak
+$$
 
 <a id="b18"></a>
 
@@ -230,7 +232,9 @@ VERTEX-COVER = {〈<em>G, k</em>〉：图 <em>G</em> 有大小为 <em>k</em> 的
 
 <a id="b56"></a>
 
-$\{(s_j,[u,u^{(1)},1]):u\in V\ \text{且}\ 1\le j\le k\}$
+$$
+\{(s_j,[u,u^{(1)},1]):u\in V\ \text{且}\ 1\le j\le k\}
+$$
 
 <a id="b57"></a>
 
@@ -254,7 +258,9 @@ $\{(s_j,[u,u^{(1)},1]):u\in V\ \text{且}\ 1\le j\le k\}$
 
 <a id="b62"></a>
 
-|<em>V′</em>| = 12 |<em>E</em>| + <em>k</em>
+$$
+|V'| = 12 |E| + k
+$$
 
 <a id="b63"></a>
 
@@ -276,7 +282,9 @@ $$
 
 <a id="b67"></a>
 
-|<em>E′</em>| = (14 |<em>E</em>|) + (2 |<em>E</em>| − |<em>V</em>|) + (2<em>k</em> |<em>V</em>|)
+$$
+|E'| = (14 |E|) + (2 |E| - |V|) + (2k |V|)
+$$
 
 <a id="b68"></a>
 

@@ -98,7 +98,9 @@ Thus, you need to show that the expected value of <em>P</em>(<em>T</em>) is <em>
 
 <a id="b22"></a>
 
-<em>P</em>(<em>T</em>) = <em>P</em>(<em>T</em><sub><em>L</em></sub>) + <em>P</em>(<em>T</em><sub><em>R</em></sub>) + <em>n</em> − 1.
+$$
+P(T) = P(T_{L}) + P(T_{R}) + n - 1.
+$$
 
 <a id="b23"></a>
 
@@ -205,5 +207,5 @@ $$
 <a id="b45"></a>
 
 $$
-b_n=\frac{4^n}{\sqrt{\pi}\,n^{3/2}}(1+O(1/n))\,.
+b_n=\frac{4^n}{\sqrt{\pi}\,n^{\frac{3}{2}}}\left(1+O\left(\frac{1}{n}\right)\right)\,.
 $$

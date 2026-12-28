@@ -18,7 +18,9 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b3"></a>
 
-<em>ω</em><sup><em>n</em></sup> = 1.
+$$
+\omega ^{n} = 1.
+$$
 
 <a id="b4"></a>
 
@@ -26,7 +28,9 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b5"></a>
 
-<em>e</em><sup><em>iu</em></sup> = cos(<em>u</em>) + <em>i</em> sin(<em>u</em>).
+$$
+e^{iu} = \cos (u) + i \sin (u) .
+$$
 
 <a id="b6"></a>
 
@@ -42,7 +46,9 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b9"></a>
 
-ω<sub>n</sub> = e<sup>2πi/n</sup>  (30.6)
+$$
+\omega _{n} = e^{\frac{2\pi i}{n}}\tag{30.6}
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +60,9 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b12"></a>
 
-ω<sub>n</sub><sup>0</sup>, ω<sub>n</sub><sup>1</sup>, …, ω<sub>n</sub><sup>n−1</sup>,
+$$
+\omega _{n}^{0},\allowbreak  \omega _{n}^{1},\allowbreak  \ldots ,\allowbreak  \omega _{n}^{n-1},\allowbreak
+$$
 
 <a id="b13"></a>
 
@@ -70,7 +78,9 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b16"></a>
 
-ω<sub>dn</sub><sup>dk</sup> = ω<sub>n</sub><sup>k</sup>.  (30.7)
+$$
+\omega _{dn}^{dk} = \omega _{n}^{k}.\tag{30.7}
+$$
 
 <a id="b17"></a>
 
@@ -78,7 +88,11 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b18"></a>
 
-$\begin{aligned}\omega_{dn}^{dk}&=(e^{2\pi i/dn})^{dk}\\&=(e^{2\pi i/n})^k\\&=\omega_n^k.\end{aligned}$ ▪
+$$
+\begin{aligned}\omega_{dn}^{dk}&=\left(e^{\frac{2\pi i}{dn}}\right)^{dk}\\&=\left(e^{\frac{2\pi i}{n}}\right)^k\\&=\omega_n^k.\end{aligned}
+$$
+
+▪
 
 <a id="b19"></a>
 
@@ -90,7 +104,9 @@ $\begin{aligned}\omega_{dn}^{dk}&=(e^{2\pi i/dn})^{dk}\\&=(e^{2\pi i/n})^k\\&=\o
 
 <a id="b21"></a>
 
-ω<sub>n</sub><sup>n/2</sup> = ω<sub>2</sub> = −1.
+$$
+\omega _{n}^{\frac{n}{2}} = \omega _{2} = -1.
+$$
 
 <a id="b22"></a>
 
@@ -111,7 +127,7 @@ $\begin{aligned}\omega_{dn}^{dk}&=(e^{2\pi i/dn})^{dk}\\&=(e^{2\pi i/n})^k\\&=\o
 <a id="b26"></a>
 
 $$
-\begin{aligned}(\omega_n^{k+n/2})^2&=\omega_n^{2k+n}\\&=\omega_n^{2k}\omega_n^n\\&=\omega_n^{2k}\\&=(\omega_n^k)^2.\end{aligned}
+\begin{aligned}\left(\omega_n^{k+\frac{n}{2}}\right)^2&=\omega_n^{2k+n}\\&=\omega_n^{2k}\omega_n^n\\&=\omega_n^{2k}\\&=(\omega_n^k)^2.\end{aligned}
 $$
 
 <a id="b27"></a>
@@ -192,11 +208,15 @@ FFT 方法采用分治策略，分别利用 <em>A</em>(<em>x</em>) 中下标为�
 
 <a id="b44"></a>
 
-<em>A</em><sup>even</sup>(<em>x</em>) = <em>a</em><sub>0</sub> + <em>a</em><sub>2</sub><em>x</em> + <em>a</em><sub>4</sub><em>x</em><sup>2</sup> + ⋯ + <em>a</em><sub><em>n</em>−2</sub><em>x</em><sup><em>n</em>/2−1</sup>,
+$$
+A^{\mathrm{even}}(x) = a_{0} + a_{2}x + a_{4}x^{2} + \cdots + a_{n-2}x^{\frac{n}{2}-1} ,
+$$
 
 <a id="b45"></a>
 
-<em>A</em><sup>odd</sup>(<em>x</em>) = <em>a</em><sub>1</sub> + <em>a</em><sub>3</sub><em>x</em> + <em>a</em><sub>5</sub><em>x</em><sup>2</sup> + ⋯ + <em>a</em><sub><em>n</em>−1</sub><em>x</em><sup><em>n</em>/2−1</sup>.
+$$
+A^{\mathrm{odd}}(x) = a_{1} + a_{3}x + a_{5}x^{2} + \cdots + a_{n-1}x^{\frac{n}{2}-1} .
+$$
 
 <a id="b46"></a>
 
@@ -204,7 +224,9 @@ FFT 方法采用分治策略，分别利用 <em>A</em>(<em>x</em>) 中下标为�
 
 <a id="b47"></a>
 
-A(x) = A<sup>even</sup>(x<sup>2</sup>) + xA<sup>odd</sup>(x<sup>2</sup>),  (30.9)
+$$
+A(x) = A^{\mathrm{even}}(x^{2}) + xA^{\mathrm{odd}}(x^{2}),\allowbreak \tag{30.9}
+$$
 
 <a id="b48"></a>
 
@@ -216,7 +238,9 @@ A(x) = A<sup>even</sup>(x<sup>2</sup>) + xA<sup>odd</sup>(x<sup>2</sup>),  (
 
 <a id="b50"></a>
 
-(ω<sub>n</sub><sup>0</sup>)<sup>2</sup>, (ω<sub>n</sub><sup>1</sup>)<sup>2</sup>, …, (ω<sub>n</sub><sup>n−1</sup>)<sup>2</sup>,  (30.10)
+$$
+(\omega _{n}^{0})^{2},\allowbreak  (\omega _{n}^{1})^{2},\allowbreak  \ldots ,\allowbreak  (\omega _{n}^{n-1})^{2},\allowbreak \tag{30.10}
+$$
 
 <a id="b51"></a>
 
@@ -236,7 +260,9 @@ FFT 过程的工作原理如下。第 1～2 行处理递归的基本情形。单
 
 <a id="b55"></a>
 
-<em>y</em><sub>0</sub> = a<sub>0</sub> ω<sub>1</sub><sup>0</sup><br>= <em>a</em><sub>0</sub> · 1<br>= <em>a</em><sub>0</sub>.
+$$
+\begin{aligned}y_{0} &= a_{0} \omega _{1}^{0}\\&= a_{0} \cdot  1\\&= a_{0}.\end{aligned}
+$$
 
 <a id="b56"></a>
 
@@ -264,7 +290,7 @@ FFT(a, n)
 <a id="b58"></a>
 
 $$
-\begin{aligned}y_k^{\mathrm{even}}&=A^{\mathrm{even}}(\omega_{n/2}^k),\\y_k^{\mathrm{odd}}&=A^{\mathrm{odd}}(\omega_{n/2}^k),\end{aligned}
+\begin{aligned}y_k^{\mathrm{even}}&=A^{\mathrm{even}}\left(\omega_{\frac{n}{2}}^k\right),\\y_k^{\mathrm{odd}}&=A^{\mathrm{odd}}\left(\omega_{\frac{n}{2}}^k\right),\end{aligned}
 $$
 
 <a id="b59"></a>
@@ -294,7 +320,7 @@ $$
 <a id="b64"></a>
 
 $$
-\begin{aligned}y_{k+(n/2)}&=y_k^{\mathrm{even}}-\omega_n^k y_k^{\mathrm{odd}}\\&=y_k^{\mathrm{even}}+\omega_n^{k+(n/2)}y_k^{\mathrm{odd}}&&\text{(因为 }\omega_n^{k+(n/2)}=-\omega_n^k)\\&=A^{\mathrm{even}}(\omega_n^{2k})+\omega_n^{k+(n/2)} A^{\mathrm{odd}}(\omega_n^{2k})\\&=A^{\mathrm{even}}(\omega_n^{2k+n})+\omega_n^{k+(n/2)} A^{\mathrm{odd}}(\omega_n^{2k+n})&&\text{(因为 }\omega_n^{2k+n}=\omega_n^{2k})\\&=A(\omega_n^{k+(n/2)})&&\text{(由式 (30.9))}.\end{aligned}
+\begin{aligned}y_{k+\left(\frac{n}{2}\right)}&=y_k^{\mathrm{even}}-\omega_n^k y_k^{\mathrm{odd}}\\&=y_k^{\mathrm{even}}+\omega_n^{k+\left(\frac{n}{2}\right)}y_k^{\mathrm{odd}}&&\text{(因为 }\omega_n^{k+\left(\frac{n}{2}\right)}=-\omega_n^k)\\&=A^{\mathrm{even}}(\omega_n^{2k})+\omega_n^{k+\left(\frac{n}{2}\right)} A^{\mathrm{odd}}(\omega_n^{2k})\\&=A^{\mathrm{even}}(\omega_n^{2k+n})+\omega_n^{k+\left(\frac{n}{2}\right)} A^{\mathrm{odd}}(\omega_n^{2k+n})&&\text{(因为 }\omega_n^{2k+n}=\omega_n^{2k})\\&=A\left(\omega_n^{k+\left(\frac{n}{2}\right)}\right)&&\text{(由式 (30.9))}.\end{aligned}
 $$
 
 <a id="b65"></a>
@@ -315,7 +341,9 @@ $$
 
 <a id="b69"></a>
 
-<em>T</em>(<em>n</em>) = 2<em>T</em>(<em>n</em>/2) + Θ(<em>n</em>)<br>= Θ(<em>n</em> lg <em>n</em>),
+$$
+\begin{aligned}T(n) &= 2T\left(\frac{n}{2}\right) + \Theta (n)\\&= \Theta (n \lg  n),\allowbreak\end{aligned}
+$$
 
 <a id="b70"></a>
 
@@ -336,7 +364,7 @@ $$
 <a id="b74"></a>
 
 $$
-\begin{pmatrix}y_0\\y_1\\y_2\\y_3\\\vdots\\y_{n-1}\end{pmatrix}=\begin{pmatrix}1&1&1&1&\cdots&1\\1&\omega_n&\omega_n^2&\omega_n^3&\cdots&\omega_n^{n-1}\\1&\omega_n^2&\omega_n^4&\omega_n^6&\cdots&\omega_n^{2(n-1)}\\1&\omega_n^3&\omega_n^6&\omega_n^9&\cdots&\omega_n^{3(n-1)}\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots\\1&\omega_n^{n-1}&\omega_n^{2(n-1)}&\omega_n^{3(n-1)}&\cdots&\omega_n^{(n-1)(n-1)}\end{pmatrix}\begin{pmatrix}a_0\\a_1\\a_2\\a_3\\\vdots\\a_{n-1}\end{pmatrix}.
+\begin{bmatrix}y_0\\y_1\\y_2\\y_3\\\vdots\\y_{n-1}\end{bmatrix}=\begin{bmatrix}1&1&1&1&\cdots&1\\1&\omega_n&\omega_n^2&\omega_n^3&\cdots&\omega_n^{n-1}\\1&\omega_n^2&\omega_n^4&\omega_n^6&\cdots&\omega_n^{2(n-1)}\\1&\omega_n^3&\omega_n^6&\omega_n^9&\cdots&\omega_n^{3(n-1)}\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots\\1&\omega_n^{n-1}&\omega_n^{2(n-1)}&\omega_n^{3(n-1)}&\cdots&\omega_n^{(n-1)(n-1)}\end{bmatrix}\begin{bmatrix}a_0\\a_1\\a_2\\a_3\\\vdots\\a_{n-1}\end{bmatrix}.
 $$
 
 <a id="b75"></a>
@@ -362,7 +390,7 @@ $$
 <a id="b80"></a>
 
 $$
-\begin{aligned}[V_n^{-1}V_n]_{kk'}&=\sum_{j=0}^{n-1}(\omega_n^{-jk}/n)(\omega_n^{jk'})\\&=\sum_{j=0}^{n-1}\omega_n^{j(k'-k)}/n.\end{aligned}
+\begin{aligned}[V_n^{-1}V_n]_{kk'}&=\sum_{j=0}^{n-1}\left(\frac{\omega_n^{-jk}}{n}\right)(\omega_n^{jk'})\\&=\sum_{j=0}^{n-1}\frac{\omega_n^{j(k'-k)}}{n}.\end{aligned}
 $$
 
 <a id="b81"></a>
@@ -397,7 +425,9 @@ $$
 
 <a id="b88"></a>
 
-a ⊗ b = DFT<sub>2n</sub><sup>−1</sup>(DFT<sub>2n</sub>(a) · DFT<sub>2n</sub>(b)),
+$$
+a ⊗ b = \mathrm{DFT}_{2n}^{-1}(\mathrm{DFT}_{2n}(a) \cdot  \mathrm{DFT}_{2n}(b)),\allowbreak
+$$
 
 <a id="b89"></a>
 
@@ -448,7 +478,7 @@ a ⊗ b = DFT<sub>2n</sub><sup>−1</sup>(DFT<sub>2n</sub>(a) · DFT<sub>2n</sub
 <a id="b99"></a>
 
 $$
-y_k=z^{k^2/2}\sum_{j=0}^{n-1}\left(a_j z^{j^2/2}\right)\left(z^{-(k-j)^2/2}\right)
+y_k=z^{\frac{k^2}{2}}\sum_{j=0}^{n-1}\left(a_j z^{\frac{j^2}{2}}\right)\left(z^{-\frac{(k-j)^2}{2}}\right)
 $$
 
 <a id="b100"></a>

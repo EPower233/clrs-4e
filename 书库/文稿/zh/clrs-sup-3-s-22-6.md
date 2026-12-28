@@ -24,4 +24,6 @@
 
 <a id="b5"></a>
 
-O(E lg V + V + E) = O(V + E lg V).
+$$
+O(E \lg  V + V + E) = O(V + E \lg  V) .
+$$

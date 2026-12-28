@@ -8,4 +8,6 @@ No, this array is not a max-heap. Element 15 has 13 and 16 as children, and
 
 <a id="b1"></a>
 
-16 &gt; 15.
+$$
+16 > 15 .
+$$

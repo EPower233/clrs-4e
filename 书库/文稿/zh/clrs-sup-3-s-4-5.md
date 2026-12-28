@@ -96,12 +96,12 @@ $$
 
 <a id="b18"></a>
 
-e. 先证明对 i = 0, 1, 2 有 F<sub>i +2</sub> ≥ φ<sup>i</sup>：F<sub>2</sub> = 1 = φ<sup>0</sup>，F<sub>3</sub> = 2 &gt; φ = 1.61803…，且 $F_4=3>(3+\sqrt{5})/2=\varphi^2$（因为 $\varphi^2=(3+\sqrt{5})/2$
+e. 先证明对 i = 0, 1, 2 有 F<sub>i +2</sub> ≥ φ<sup>i</sup>：F<sub>2</sub> = 1 = φ<sup>0</sup>，F<sub>3</sub> = 2 &gt; φ = 1.61803…，且 $F_4=3>(3+\sqrt{5})/2=\varphi^2$，这是因为
 
 <a id="b19"></a>
 
 $$
-\text{且 }2<\sqrt{5}<3).
+\varphi^2=\frac{3+\sqrt5}{2},\qquad 2<\sqrt5<3.
 $$
 
 <a id="b20"></a>
@@ -156,7 +156,9 @@ $$
 
 <a id="b30"></a>
 
-= 1,
+$$
+= 1,\allowbreak
+$$
 
 <a id="b31"></a>
 

@@ -159,7 +159,7 @@ A recurrence for the running time of a divide-and-conquer algorithm falls out fr
 <a id="b28"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{if }n<n_0\,,\\D(n)+aT(n/b)+C(n)&\text{otherwise}\,.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{if }n<n_0\,,\\D(n)+aT\left(\frac{n}{b}\right)+C(n)&\text{otherwise}\,.\end{cases}
 $$
 
 <a id="b29"></a>
@@ -180,11 +180,11 @@ Sometimes, the <em>n</em>/<em>b</em> size of the divide step isn’t an integer.
 
 <a id="b33"></a>
 
-Another convention we’ll adopt is to omit a statement of the base cases of the recurrence, which we’ll also discuss in more detail in [Chapter 4](clrs-4.md). The reason is that the base cases are pretty much always <em>T</em>
+Another convention we’ll adopt is to omit a statement of the base cases of the recurrence, which we’ll also discuss in more detail in [Chapter 4](clrs-4.md).
 
 <a id="b34"></a>
 
-(<em>n</em>) = Θ(1) if <em>n</em> &lt; <em>n</em><sub>0</sub> for some constant <em>n</em><sub>0</sub> &gt; 0. That’s because the running time of an algorithm on an input of constant size is constant. We save ourselves a lot of extra writing by adopting this convention.
+The reason is that the base cases are pretty much always <em>T</em>(<em>n</em>) = Θ(1) if <em>n</em> &lt; <em>n</em><sub>0</sub> for some constant <em>n</em><sub>0</sub> &gt; 0. That’s because the running time of an algorithm on an input of constant size is constant. We save ourselves a lot of extra writing by adopting this convention.
 
 <a id="b35"></a>
 
@@ -213,7 +213,7 @@ When we add the functions <em>D</em>(<em>n</em>) and <em>C</em>(<em>n</em>) for 
 <a id="b41"></a>
 
 $$
-T(n)=2T(n/2)+\Theta(n)\,.\tag{2.3}
+T(n)=2T\left(\frac{n}{2}\right)+\Theta(n)\,.\tag{2.3}
 $$
 
 <a id="b42"></a>
@@ -227,7 +227,7 @@ We do not need the master theorem, however, to understand intuitively why the so
 <a id="b44"></a>
 
 $$
-T(n)=\begin{cases}c_1&\text{if }n=1\,,\\2T(n/2)+c_2n&\text{if }n>1\,,\end{cases}\tag{2.4}
+T(n)=\begin{cases}c_1&\text{if }n=1\,,\\2T\left(\frac{n}{2}\right)+c_2n&\text{if }n>1\,,\end{cases}\tag{2.4}
 $$
 
 <a id="b45"></a>
@@ -287,12 +287,14 @@ To compute the total cost represented by the recurrence [(2.4)](clrs-2-3.md#b44)
 <a id="b57"></a>
 
 $$
-T(n)=\begin{cases}2&\text{if }n=2\,,\\2T(n/2)+n&\text{if }n>2\end{cases}
+T(n)=\begin{cases}2&\text{if }n=2\,,\\2T\left(\frac{n}{2}\right)+n&\text{if }n>2\end{cases}
 $$
 
 <a id="b58"></a>
 
-$\text{is } T(n)=n\lg n\,.$
+$$
+\text{is } T(n)=n\lg n\,.
+$$
 
 <a id="b59"></a>
 

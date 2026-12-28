@@ -62,7 +62,7 @@ P-STENCIL-3(A, i, j, n)
 <a id="b6"></a>
 
 $$
-\begin{pmatrix}1&2&3\\2&3&4\\3&4&5\end{pmatrix}.
+\begin{bmatrix}1&2&3\\2&3&4\\3&4&5\end{bmatrix}.
 $$
 
 <a id="b7"></a>
@@ -80,7 +80,7 @@ c. 与上一问类似，可以将 b<sup>2</sup> 个子问题分成 2b − 1 组�
 <a id="b10"></a>
 
 $$
-\begin{pmatrix} 1&2&3&\cdots&b-2&b-1&b\\ 2&3&4&\cdots&b-1&b&b+1\\ 3&4&5&\cdots&b&b+1&b+2\\ \vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\ b-2&b-1&b&\cdots&2b-5&2b-4&2b-3\\ b-1&b&b+1&\cdots&2b-4&2b-3&2b-2\\ b&b+1&b+2&\cdots&2b-3&2b-2&2b-1 \end{pmatrix}.
+\begin{bmatrix} 1&2&3&\cdots&b-2&b-1&b\\ 2&3&4&\cdots&b-1&b&b+1\\ 3&4&5&\cdots&b&b+1&b+2\\ \vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\ b-2&b-1&b&\cdots&2b-5&2b-4&2b-3\\ b-1&b&b+1&\cdots&2b-4&2b-3&2b-2\\ b&b+1&b+2&\cdots&2b-3&2b-2&2b-1 \end{bmatrix}.
 $$
 
 <a id="b11"></a>

@@ -67,7 +67,9 @@ a<sub>i</sub> 在时间段 \[s<sub>i</sub>, f<sub>i</sub>) 内需要使用资源
 
 <a id="b15"></a>
 
-{a<sub>1</sub>, a<sub>5</sub>, a<sub>7</sub>, a<sub>9</sub>}, {a<sub>2</sub>, a<sub>5</sub>, a<sub>7</sub>, a<sub>8</sub>}, {a<sub>2</sub>, a<sub>5</sub>, a<sub>7</sub>, a<sub>9</sub>}.
+$$
+\{ a_{1},\allowbreak  a_{5},\allowbreak  a_{7},\allowbreak  a_{9}\} ,  \{ a_{2},\allowbreak  a_{5},\allowbreak  a_{7},\allowbreak  a_{8}\} ,  \{ a_{2},\allowbreak  a_{5},\allowbreak  a_{7},\allowbreak  a_{9}\} .
+$$
 
 <a id="b16"></a>
 
@@ -131,7 +133,9 @@ A<sub>kj</sub> = A<sub>ij</sub> ∩ S<sub>kj</sub> = A<sub>ij</sub> 中在 a<sub
 
 <a id="b31"></a>
 
-⇒ |A<sub>ij</sub>| = |A<sub>ik</sub>| + |A<sub>kj</sub>| + 1.
+$$
+⇒ |A_{ij}| = |A_{ik}| + |A_{kj}| + 1 .
+$$
 
 <a id="b32"></a>
 
@@ -167,7 +171,9 @@ S<sub>ik</sub> 和 S<sub>kj</sub>。
 
 <a id="b40"></a>
 
-c\[i, j\] = c\[i, k\] + c\[k, j\] + 1.
+$$
+c[i,\allowbreak  j] = c[i,\allowbreak  k] + c[k,\allowbreak  j] + 1.
+$$
 
 <a id="b41"></a>
 

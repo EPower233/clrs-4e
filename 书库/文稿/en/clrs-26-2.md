@@ -78,7 +78,9 @@ Let’s analyze the P-MATRIX-MULTIPLY-RECURSIVE procedure. We start by analyzing
 
 <a id="b11"></a>
 
-<em>M</em><sub>1</sub>(<em>n</em>) = 8<em>M</em><sub>1</sub>(<em>n</em>/2) + Θ(<em>n</em><sup>2</sup>)<br>= Θ(<em>n</em><sup>3</sup>)
+$$
+\begin{aligned}M_{1}(n) &= 8M_{1}\left(\frac{n}{2}\right) + \Theta (n^{2})\\&= \Theta (n^{3})\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -90,7 +92,9 @@ Let’s determine the span <em>M</em><sub>∞</sub>(<em>n</em>) of P-MATRIX-MULT
 
 <a id="b14"></a>
 
-M<sub>∞</sub>(n) = M<sub>∞</sub>(n/2) + Θ(lg n).  (26.6)
+$$
+M_{\infty }(n) = M_{\infty }\left(\frac{n}{2}\right) + \Theta (\lg n).\tag{26.6}
+$$
 
 <a id="b15"></a>
 

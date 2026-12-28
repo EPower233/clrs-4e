@@ -34,7 +34,9 @@ which, since c and k are constants, means that lg f(n) = O(lg n).
 
 <a id="b7"></a>
 
-0 ≤ f(n) = 2<sup>lgf(n)</sup> ≤ 2<sup>clg n</sup> = (2<sup>lg n</sup>)<sup>c</sup> = n<sup>c</sup>
+$$
+0 \le  f(n) = 2^{\mathrm{lgf}(n)} \le  2^{\mathrm{clg} n} = (2^{\lg  n})^{c} = n^{c}
+$$
 
 <a id="b8"></a>
 
@@ -66,15 +68,21 @@ We have
 
 <a id="b15"></a>
 
-lg(⌈lg n⌉!) = Θ(⌈lg n⌉ lg ⌈lg n⌉)
+$$
+\lg (\lceil \lg  n\rceil !) = \Theta (\lceil \lg  n\rceil  \lg  \lceil \lg  n\rceil )
+$$
 
 <a id="b16"></a>
 
-= Θ((lg n)(lg lg n))
+$$
+= \Theta ((\lg  n)(\lg  \lg  n))
+$$
 
 <a id="b17"></a>
 
-= ω(lg n).
+$$
+= \omega (\lg  n).
+$$
 
 <a id="b18"></a>
 
@@ -86,15 +94,21 @@ We also have
 
 <a id="b20"></a>
 
-lg(⌈lg lg n⌉!) = Θ(⌈lg lg n⌉ lg ⌈lg lg n⌉)
+$$
+\lg (\lceil \lg  \lg  n\rceil !) = \Theta (\lceil \lg  \lg  n\rceil  \lg  \lceil \lg  \lg  n\rceil )
+$$
 
 <a id="b21"></a>
 
-= Θ((lg lg n)(lg lg lg n))
+$$
+= \Theta ((\lg  \lg  n)(\lg  \lg  \lg  n))
+$$
 
 <a id="b22"></a>
 
-= o((lg lg n)<sup>2</sup>)
+$$
+= o((\lg  \lg  n)^{2})
+$$
 
 <a id="b23"></a>
 
@@ -108,7 +122,9 @@ The last step above follows from the property that any polylogarithmic function 
 
 <a id="b25"></a>
 
-lg<sup>2</sup>(lg n) = o(lg n).
+$$
+\lg ^{2}(\lg  n) = o(\lg  n) .
+$$
 
 <a id="b26"></a>
 

@@ -39,7 +39,9 @@ To analyze this algorithm, let <em>T</em> (<em>n</em>) denote the running time o
 
 <a id="b6"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> − 1) + <em>T</em> (<em>n</em> − 2) + Θ(1).
+$$
+T (n) = T (n - 1) + T (n - 2) + \Theta (1).
+$$
 
 <a id="b7"></a>
 
@@ -47,7 +49,9 @@ This recurrence has solution <em>T</em> (<em>n</em>) = Θ(<em>F</em><sub><em>n</
 
 <a id="b8"></a>
 
-<em>T</em> (<em>n</em>) ≤ (<em>aF</em><sub><em>n</em>−<em>1</em></sub> − <em>b</em>) + (<em>aF</em><sub><em>n</em>−<em>2</em></sub> − <em>b</em>) + Θ(1)<br>= <em>a</em>(<em>F</em><sub><em>n</em>−1</sub> + <em>F</em><sub><em>n</em>−2</sub>) − 2<em>b</em> + Θ(1)<br>≤ <em>aF</em><sub><em>n</em></sub> − <em>b</em>,
+$$
+\begin{aligned}T (n) &\le  (aF_{n-1} - b) + (aF_{n-2} - b) + \Theta (1)\\&= a(F_{n-1} + F_{n-2}) - 2b + \Theta (1)\\&\le  aF_{n} - b ,\end{aligned}
+$$
 
 <a id="b9"></a>
 
@@ -55,7 +59,9 @@ if we choose <em>b</em> large enough to dominate the upper-bound constant in the
 
 <a id="b10"></a>
 
-T(n) = Θ(ϕ<sup>n</sup>).  (26.1)
+$$
+T(n) = \Theta (\phi ^{n}).\tag{26.1}
+$$
 
 <a id="b11"></a>
 
@@ -187,7 +193,9 @@ The work and span provide lower bounds on the running time <em>T</em><sub><em>P<
 
 <a id="b41"></a>
 
-T<sub>P</sub> ≥ T<sub>1</sub>/P.  (26.2)
+$$
+T_{P} \ge \frac{T_{1}}{P}.\tag{26.2}
+$$
 
 <a id="b42"></a>
 
@@ -195,7 +203,9 @@ T<sub>P</sub> ≥ T<sub>1</sub>/P.  (26.2)
 
 <a id="b43"></a>
 
-T<sub>P</sub> ≥ T<sub>∞</sub>.  (26.3)
+$$
+T_{P} \ge  T_{\infty }.\tag{26.3}
+$$
 
 <a id="b44"></a>
 
@@ -251,7 +261,9 @@ On an ideal parallel computer with <em>P</em> processors, a greedy scheduler exe
 
 <a id="b57"></a>
 
-T<sub>P</sub> ≤ T<sub>1</sub>/P + T<sub>∞</sub>.  (26.4)
+$$
+T_{P} \le \frac{T_{1}}{P} + T_{\infty }.\tag{26.4}
+$$
 
 <a id="b58"></a>
 
@@ -287,7 +299,11 @@ The running time <em>T</em><sub><em>P</em></sub> of any task-parallel computatio
 
 <a id="b66"></a>
 
-$\begin{aligned}T_P&\le T_1/P+T_\infty\\&\le2\cdot\max\{T_1/P,T_\infty\}\\&\le2T_P^*.\end{aligned}$ ▪
+$$
+\begin{aligned}T_P&\le \frac{T_1}{P}+T_\infty\\&\le2\cdot\max\{\frac{T_1}{P},T_\infty\}\\&\le2T_P^*.\end{aligned}
+$$
+
+▪
 
 <a id="b67"></a>
 
@@ -350,7 +366,9 @@ Armed with an understanding of series-parallel composition, we can analyze the s
 
 <a id="b79"></a>
 
-<em>T</em><sub>∞</sub>(<em>n</em>) = max {<em>T</em><sub>∞</sub>(<em>n</em> − 1), <em>T</em><sub>∞</sub>(<em>n</em> − 2)} + Θ(1)<br>= <em>T</em><sub>∞</sub>(<em>n</em> − 1) + Θ(1),
+$$
+\begin{aligned}T_{\infty }(n) &= \max  \{ T_{\infty }(n - 1),\allowbreak  T_{\infty }(n - 2)\}  + \Theta (1)\\&= T_{\infty }(n - 1) + \Theta (1),\allowbreak\end{aligned}
+$$
 
 <a id="b80"></a>
 

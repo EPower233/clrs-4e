@@ -28,7 +28,9 @@ b. 维护一棵存储各端点的平衡二叉搜索树。也就是说，要插�
 
 <a id="b6"></a>
 
-x.v = x.left.v + p(x) + x.right.v,
+$$
+x.v = x.\mathrm{left}.v + p(x) + x.\mathrm{right}.v,\allowbreak
+$$
 
 <a id="b7"></a>
 

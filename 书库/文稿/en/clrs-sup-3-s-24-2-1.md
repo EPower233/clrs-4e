@@ -40,7 +40,9 @@ Source page 356 · [中文](../zh/clrs-sup-3-s-24-2-1.md) · [目录](../目录.
 
 <a id="b9"></a>
 
-f′(u, v) = 0.
+$$
+f'(u,\allowbreak  v) = 0 .
+$$
 
 <a id="b10"></a>
 

@@ -24,4 +24,6 @@ Kruskal 算法需要 O(V) 时间进行初始化，O(E lg E) 时间对边排序�
 
 <a id="b5"></a>
 
-O(E + W + E α(V)) = O(E α(V)).
+$$
+O(E + W + E \alpha (V)) = O(E \alpha (V)) .
+$$

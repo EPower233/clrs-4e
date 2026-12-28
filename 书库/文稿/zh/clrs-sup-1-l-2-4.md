@@ -369,7 +369,7 @@ MERGE(A, p, q, r)
 <a id="b81"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{若 }n\le n_0,\\aT(n/b)+D(n)+C(n)&\text{其他情况}.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{若 }n\le n_0,\\aT\left(\frac{n}{b}\right)+D(n)+C(n)&\text{其他情况}.\end{cases}
 $$
 
 <a id="b82"></a>
@@ -407,7 +407,7 @@ $$
 <a id="b90"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{若 }n=1,\\2T(n/2)+\Theta(n)&\text{若 }n>1.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{若 }n=1,\\2T\left(\frac{n}{2}\right)+\Theta(n)&\text{若 }n>1.\end{cases}
 $$
 
 <a id="b91"></a>
@@ -445,7 +445,7 @@ $$
 <a id="b99"></a>
 
 $$
-T(n)=\begin{cases}c_1&\text{若 }n=1,\\2T(n/2)+c_2n&\text{若 }n>1.\end{cases}
+T(n)=\begin{cases}c_1&\text{若 }n=1,\\2T\left(\frac{n}{2}\right)+c_2n&\text{若 }n>1.\end{cases}
 $$
 
 <a id="b100"></a>

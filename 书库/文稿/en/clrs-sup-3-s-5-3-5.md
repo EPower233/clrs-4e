@@ -18,7 +18,9 @@ For the inductive step, denote by S′ the set S after the iteration for k − 1
 
 <a id="b3"></a>
 
-Pr {R<sub>j</sub>} = 1/k.
+$$
+\Pr \{ R_{j}\} = \frac{1}{k} .
+$$
 
 <a id="b4"></a>
 
@@ -64,7 +66,9 @@ Thus,
 
 <a id="b14"></a>
 
-Pr {k ∈ S}
+$$
+\Pr  \{ k \in  S\}
+$$
 
 <a id="b15"></a>
 

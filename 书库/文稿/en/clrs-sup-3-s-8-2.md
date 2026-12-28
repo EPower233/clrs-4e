@@ -58,4 +58,6 @@ This algorithm is not stable. If the input is ⟨2<sub>1</sub>, 2<sub>2</sub>, 2
 
 <a id="b7"></a>
 
-⟨1<sub>1</sub>, 2<sub>2</sub>, 2<sub>3</sub>, 2<sub>1</sub>⟩.
+$$
+\langle 1_{1},\allowbreak  2_{2},\allowbreak  2_{3},\allowbreak  2_{1}\rangle .
+$$

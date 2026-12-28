@@ -12,7 +12,9 @@ b. 对于 T<sub>L</sub> 中的任意结点 x，有 d(x, T<sub>L</sub>) = d(x, T)
 
 <a id="b2"></a>
 
-P(T) = P(T<sub>L</sub>) + P(T<sub>R</sub>) + n − 1,
+$$
+P(T) = P(T_{L}) + P(T_{R}) + n - 1,\allowbreak
+$$
 
 <a id="b3"></a>
 
@@ -59,7 +61,7 @@ $$
 <a id="b12"></a>
 
 $$
-\sum^{n-1}_{k=1}k\lg k=\sum^{\lceil n/2\rceil-1}_{k=1}k\lg k+\sum^{n-1}_{k=\lceil n/2\rceil}k\lg k.
+\sum^{n-1}_{k=1}k\lg k=\sum^{\left\lceil \frac{n}{2}\right\rceil-1}_{k=1}k\lg k+\sum^{n-1}_{k=\left\lceil \frac{n}{2}\right\rceil}k\lg k.
 $$
 
 <a id="b13"></a>
@@ -69,7 +71,7 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}\sum_{k=2}^{n-1}k\lg k&<(\lg n-1)\sum_{k=1}^{\lceil n/2\rceil-1}k+\lg n\sum_{k=\lceil n/2\rceil}^{n-1}k\\ &=\lg n\sum_{k=1}^{n-1}k-\sum_{k=1}^{\lceil n/2\rceil-1}k\\ &\le\frac12n(n-1)\lg n-\frac12\left(\frac n2-1\right)\frac n2\\ &\le\frac12n^2\lg n-\frac18n^2\end{aligned}
+\begin{aligned}\sum_{k=2}^{n-1}k\lg k&<(\lg n-1)\sum_{k=1}^{\left\lceil \frac{n}{2}\right\rceil-1}k+\lg n\sum_{k=\left\lceil \frac{n}{2}\right\rceil}^{n-1}k\\ &=\lg n\sum_{k=1}^{n-1}k-\sum_{k=1}^{\left\lceil \frac{n}{2}\right\rceil-1}k\\ &\le\frac12n(n-1)\lg n-\frac12\left(\frac n2-1\right)\frac n2\\ &\le\frac12n^2\lg n-\frac18n^2\end{aligned}
 $$
 
 <a id="b15"></a>
@@ -108,7 +110,9 @@ $$
 
 <a id="b22"></a>
 
-P(n) = O(n lg n).
+$$
+P(n) = O(n \lg  n) .
+$$
 
 <a id="b23"></a>
 

@@ -49,7 +49,9 @@ b. 考虑把边 (v<sub>|V|</sub>, v<sub>1</sub>) 插入下面的链状图 v<sub>
 
 <a id="b9"></a>
 
-⋯ → v<sub>|V|</sub>.
+$$
+\cdots  → v_{|V|} .
+$$
 
 <a id="b10"></a>
 

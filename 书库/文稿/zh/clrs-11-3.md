@@ -34,7 +34,9 @@
 
 <a id="b7"></a>
 
-<em>h</em>(<em>k</em>) = ⌊<em>km</em>⌋
+$$
+h(k) = \lfloor km\rfloor
+$$
 
 <a id="b8"></a>
 
@@ -86,7 +88,9 @@
 
 <a id="b20"></a>
 
-<em>h</em>(<em>k</em>) = <em>k</em> mod <em>m</em>.
+$$
+h(k) = k \bmod  m.
+$$
 
 <a id="b21"></a>
 
@@ -106,7 +110,9 @@
 
 <a id="b25"></a>
 
-<em>h</em>(<em>k</em>) = ⌊<em>m</em> (<em>kA</em> mod 1)⌋,
+$$
+h(k) = \lfloor m (kA \bmod  1)\rfloor ,\allowbreak
+$$
 
 <a id="b26"></a>
 
@@ -138,7 +144,9 @@
 
 <a id="b33"></a>
 
-h<sub>a</sub>(k) = (ka mod 2<sup>w</sup>) ⋙ (w − ℓ)  (11.2)
+$$
+h_{a}(k) = (ka \bmod  2^{w}) \ggg  (w - \ell )\tag{11.2}
+$$
 
 <a id="b34"></a>
 
@@ -250,7 +258,9 @@ h<sub>a</sub>(k) = (ka mod 2<sup>w</sup>) ⋙ (w − ℓ)  (11.2)
 
 <a id="b61"></a>
 
-h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.  (11.3)
+$$
+h_{ab}(k) = ((ak + b) \bmod  p) \bmod  m.\tag{11.3}
+$$
 
 <a id="b62"></a>
 
@@ -258,7 +268,9 @@ h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.  (11.3)
 
 <a id="b63"></a>
 
-<em>h</em><sub>3,4</sub>(8) = ((3 · 8 + 4) mod 17) mod 6<br>= (28 mod 17) mod 6<br>= 11 mod 6<br>= 5.
+$$
+\begin{aligned}h_{3,\allowbreak 4}(8) &= ((3 \cdot  8 + 4) \bmod  17) \bmod  6\\&= (28 \bmod  17) \bmod  6\\&= 11 \bmod  6\\&= 5.\end{aligned}
+$$
 
 <a id="b64"></a>
 
@@ -266,7 +278,9 @@ h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.  (11.3)
 
 <a id="b65"></a>
 
-ℋ<sub>pm</sub> = {h<sub>ab</sub> : a ∈ ℤ<sub>p</sub><sup>\*</sup> and b ∈ ℤ<sub>p</sub>}.  (11.4)
+$$
+\mathcal{H} _{pm} = \{ h_{ab} : a \in  \mathbb{Z} _{p}^{*} \mathrm{and} b \in  \mathbb{Z} _{p}\} .\tag{11.4}
+$$
 
 <a id="b66"></a>
 
@@ -286,11 +300,15 @@ h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.  (11.3)
 
 <a id="b70"></a>
 
-<em>r</em><sub>1</sub> = (<em>ak</em><sub>1</sub> + <em>b</em>) mod <em>p</em>,
+$$
+r_{1} = (ak_{1} + b) \bmod  p,\allowbreak
+$$
 
 <a id="b71"></a>
 
-<em>r</em><sub>2</sub> = (<em>ak</em><sub>2</sub> + <em>b</em>) mod <em>p</em>.
+$$
+r_{2} = (ak_{2} + b) \bmod  p.
+$$
 
 <a id="b72"></a>
 
@@ -298,11 +316,15 @@ h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.  (11.3)
 
 <a id="b73"></a>
 
-<em>a</em> = ((<em>r</em> − <em>r</em><sub>2</sub>)((<em>k</em><sub>1</sub> − <em>k</em><sub>2</sub>)<sup>−1</sup> mod <em>p</em>)) mod <em>p</em>,
+$$
+a = ((r - r_{2})((k_{1} - k_{2})^{-1} \bmod  p)) \bmod  p,\allowbreak
+$$
 
 <a id="b74"></a>
 
-<em>b</em> = (<em>r</em><sub>1</sub> − <em>ak</em><sub>1</sub>) mod <em>p</em>,
+$$
+b = (r_{1} - ak_{1}) \bmod  p,\allowbreak
+$$
 
 <a id="b75"></a>
 

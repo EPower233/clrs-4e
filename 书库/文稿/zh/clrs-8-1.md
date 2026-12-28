@@ -54,7 +54,9 @@
 
 <a id="b12"></a>
 
-<em>n</em>! ≤ <em>l</em> ≤ 2<sup><em>h</em></sup>,
+$$
+n! \le  l \le  2^{h},\allowbreak
+$$
 
 <a id="b13"></a>
 

@@ -76,7 +76,9 @@ MST-KRUSKAL(G, w)
 
 <a id="b15"></a>
 
-O((V + E) α(V)) + O(E lg E).
+$$
+O((V + E) \alpha (V)) + O(E \lg  E).
+$$
 
 <a id="b16"></a>
 

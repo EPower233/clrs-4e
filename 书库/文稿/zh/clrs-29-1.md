@@ -28,7 +28,9 @@ $$
 
 <a id="b5"></a>
 
-<em>f</em>(<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>) = <em>b</em>
+$$
+f(x_{1},\allowbreak  x_{2},\allowbreak  \ldots  ,\allowbreak  x_{n}) = b
+$$
 
 <a id="b6"></a>
 
@@ -36,7 +38,9 @@ $$
 
 <a id="b7"></a>
 
-$f(x_1,x_2,\ldots,x_n)\le b\quad\text{且}\quad f(x_1,x_2,\ldots,x_n)\ge b$
+$$
+f(x_1,x_2,\ldots,x_n)\le b\quad\text{且}\quad f(x_1,x_2,\ldots,x_n)\ge b
+$$
 
 <a id="b8"></a>
 
@@ -72,7 +76,9 @@ $$
 
 <a id="b15"></a>
 
-maximize c<sup>T</sup>x  (29.14)
+$$
+\mathrm{maximize}\quad c^{T}x\tag{29.14}
+$$
 
 <a id="b16"></a>
 
@@ -80,7 +86,15 @@ maximize c<sup>T</sup>x  (29.14)
 
 <a id="b17"></a>
 
-Ax ≤ b  (29.15)<br>x ≥ 0.  (29.16)
+$$
+Ax \le  b\tag{29.15}
+$$
+
+
+
+$$
+x \ge  0.\tag{29.16}
+$$
 
 <a id="b18"></a>
 
@@ -112,7 +126,9 @@ Ax ≤ b  (29.15)<br>x ≥ 0.  (29.16)
 
 <a id="b25"></a>
 
-maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
+$$
+\mathrm{maximize}\quad x_{1} + x_{2}\tag{29.17}
+$$
 
 <a id="b26"></a>
 
@@ -120,7 +136,27 @@ maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
 
 <a id="b27"></a>
 
-4x<sub>1</sub> − x<sub>2</sub> ≤ 8  (29.18)<br>2x<sub>1</sub> + x<sub>2</sub> ≤ 10  (29.19)<br>5x<sub>1</sub> − 2x<sub>2</sub> ≥ −2  (29.20)<br>x<sub>1</sub>, x<sub>2</sub> ≥ 0.  (29.21)
+$$
+4x_{1} - x_{2} \le  8\tag{29.18}
+$$
+
+
+
+$$
+2x_{1} + x_{2} \le  10\tag{29.19}
+$$
+
+
+
+$$
+5x_{1} - 2x_{2} \ge  -2\tag{29.20}
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2} \ge  0.\tag{29.21}
+$$
 
 <a id="b28"></a>
 
@@ -176,7 +212,9 @@ maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
 
 <a id="b41"></a>
 
-<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> = 7<br><em>x</em><sub>1</sub> − 2<em>x</em><sub>2</sub> ≤ 4<br><em>x</em><sub>1</sub> ≥ 0.
+$$
+\begin{aligned}x_{1} + x_{2} &= 7\\x_{1} - 2x_{2} &\le  4\\x_{1} &\ge  0.\end{aligned}
+$$
 
 <a id="b42"></a>
 
@@ -196,7 +234,9 @@ maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
 
 <a id="b46"></a>
 
-<em>x</em><sub>1</sub> − <em>x</em><sub>3</sub> = 7<br>3<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> ≥ 24<br><em>x</em><sub>2</sub> ≥ 0<br><em>x</em><sub>3</sub> ≤ 0.
+$$
+\begin{aligned}x_{1} - x_{3} &= 7\\3x_{1} + x_{2} &\ge  24\\x_{2} &\ge  0\\x_{3} &\le  0.\end{aligned}
+$$
 
 <a id="b47"></a>
 
@@ -216,7 +256,21 @@ maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
 
 <a id="b51"></a>
 
-<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> ≤ 2<br>−2<em>x</em><sub>1</sub> − 2<em>x</em><sub>2</sub> ≤ −10<br><em>x</em><sub>1</sub>, <em>x</em><sub>2</sub> ≥ 0.
+$$
+x_{1} + x_{2} \le  2
+$$
+
+
+
+$$
+-2x_{1} - 2x_{2} \le  -10
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2} \ge  0.
+$$
 
 <a id="b52"></a>
 
@@ -232,7 +286,21 @@ maximize x<sub>1</sub> + x<sub>2</sub>  (29.17)
 
 <a id="b55"></a>
 
-−2<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> ≤ −1<br>−<em>x</em><sub>1</sub> − 2<em>x</em><sub>2</sub> ≤ −2<br><em>x</em><sub>1</sub>, <em>x</em><sub>2</sub> ≥ 0.
+$$
+-2x_{1} + x_{2} \le  -1
+$$
+
+
+
+$$
+-x_{1} - 2x_{2} \le  -2
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2} \ge  0.
+$$
 
 <a id="b56"></a>
 

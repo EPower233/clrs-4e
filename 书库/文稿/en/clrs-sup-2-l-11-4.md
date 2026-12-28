@@ -64,7 +64,9 @@ A single, fixed hash function. Randomization comes only from the hoped-for distr
 
 <a id="b15"></a>
 
-h(k) = k mod m.
+$$
+h(k) = k \bmod  m.
+$$
 
 <a id="b16"></a>
 
@@ -168,7 +170,9 @@ A special case of the multiplication method.
 
 <a id="b41"></a>
 
-h<sub>a</sub>(k) = 67.
+$$
+h_{a}(k) = 67 .
+$$
 
 <a id="b42"></a>
 
@@ -268,7 +272,9 @@ d<strong>-independent:</strong> For any distinct keys k<sub>1</sub>, k<sub>2</su
 
 <a id="b66"></a>
 
-h<sub>ab</sub>(k) = ((ak + b) mod p) mod m.
+$$
+h_{ab}(k) = ((ak + b) \bmod  p) \bmod  m.
+$$
 
 <a id="b67"></a>
 
@@ -282,7 +288,9 @@ $$
 
 <a id="b69"></a>
 
+$$
 = 5.
+$$
 
 <a id="b70"></a>
 
@@ -316,7 +324,9 @@ The family 𝓗<sub>pm</sub> of hash functions defined above is universal.
 
 <a id="b77"></a>
 
-r<sub>2</sub> = (ak<sub>2</sub> + b) mod p.
+$$
+r_{2} = (ak_{2} + b) \bmod  p .
+$$
 
 <a id="b78"></a>
 

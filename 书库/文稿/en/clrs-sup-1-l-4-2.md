@@ -53,7 +53,7 @@ If n &gt; 1, partition each of A, B, C into four n/2 × n/2 matrices:
 <a id="b10"></a>
 
 $$
-A=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix},\quad B=\begin{pmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{pmatrix},\quad C=\begin{pmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{pmatrix}.
+A=\begin{bmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{bmatrix},\quad B=\begin{bmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{bmatrix},\quad C=\begin{bmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{bmatrix}.
 $$
 
 <a id="b11"></a>
@@ -63,7 +63,7 @@ Rewrite C = A ⋅ B as
 <a id="b12"></a>
 
 $$
-\begin{pmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{pmatrix}=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix}\cdot\begin{pmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{pmatrix},
+\begin{bmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{bmatrix}=\begin{bmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{bmatrix}\cdot\begin{bmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{bmatrix},
 $$
 
 <a id="b13"></a>
@@ -137,7 +137,9 @@ Let T(n) be the time to multiply two n × n matrices.
 
 <a id="b25"></a>
 
-8T(n/2).
+$$
+8T\left(\frac{n}{2}\right) .
+$$
 
 <a id="b26"></a>
 
@@ -201,7 +203,9 @@ The algorithm:
 
 <a id="b40"></a>
 
-Θ(n<sup>2</sup>).
+$$
+\Theta (n^{2}) .
+$$
 
 <a id="b41"></a>
 

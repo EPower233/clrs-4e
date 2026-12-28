@@ -18,4 +18,6 @@ By [Exercise 31.4-4](clrs-31-4.md#b52), the polynomial $\sum^{n-1}_{i=0}(a_{i}-b
 
 <a id="b3"></a>
 
-n/q &lt; n/(1000n) = 1/1000.
+$$
+\frac{n}{q} < \frac{n}{(1000n)} = \frac{1}{1000} .
+$$

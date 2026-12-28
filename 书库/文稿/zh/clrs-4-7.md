@@ -13,7 +13,7 @@
 <a id="b2"></a>
 
 $$
-T(n)=f(n)+\sum_{i=1}^k a_iT(n/b_i)\,,\tag{4.22}
+T(n)=f(n)+\sum_{i=1}^k a_iT\left(\frac{n}{b_i}\right)\,,\tag{4.22}
 $$
 
 <a id="b3"></a>
@@ -92,7 +92,9 @@ $$
 
 <a id="b21"></a>
 
-T(n) = T(n/5) + T(7n/10) + n.  (4.24)
+$$
+T(n) = T\left(\frac{n}{5}\right) + T\left(\frac{7n}{10}\right) + n.\tag{4.24}
+$$
 
 <a id="b22"></a>
 
@@ -129,7 +131,7 @@ $$
 <a id="b29"></a>
 
 $$
-T'(n)=cf(n)+\sum_{i=1}^k a_i T'(n/b_i)\,,
+T'(n)=cf(n)+\sum_{i=1}^k a_i T'\left(\frac{n}{b_i}\right)\,,
 $$
 
 <a id="b30"></a>
@@ -138,11 +140,11 @@ $$
 
 <a id="b31"></a>
 
-<strong>4.7-2</strong> 证明 <em>f</em> (<em>n</em>) = <em>n</em><sup>2</sup> 满足多项式增长条件，而 <em>f</em>
+<strong>4.7-2</strong>
 
 <a id="b32"></a>
 
-(<em>n</em>) = 2<sup><em>n</em></sup> 不满足该条件。
+证明 <em>f</em> (<em>n</em>) = <em>n</em><sup>2</sup> 满足多项式增长条件，而 <em>f</em>(<em>n</em>) = 2<sup><em>n</em></sup> 不满足该条件。
 
 <a id="b33"></a>
 

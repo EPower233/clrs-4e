@@ -36,7 +36,9 @@ g(n) 是 f(n) 的渐近上界。
 
 <a id="b8"></a>
 
-n<sup>2</sup>
+$$
+n^{2}
+$$
 
 <a id="b9"></a>
 
@@ -51,12 +53,14 @@ $$
 <a id="b11"></a>
 
 $$
-\begin{aligned}&n/1000\\&n^{1.99999}\end{aligned}
+\begin{aligned}&\frac{n}{1000}\\&n^{1.99999}\end{aligned}
 $$
 
 <a id="b12"></a>
 
-n<sup>2</sup>/ lg lg lg n
+$$
+\frac{n^{2}}{\lg \lg \lg n}
+$$
 
 <a id="b13"></a>
 
@@ -88,7 +92,9 @@ $\sqrt{n}=\Omega(\lg n)$，取 c = 1，n<sub>0</sub> = 16。
 
 <a id="b20"></a>
 
-n<sup>2</sup>
+$$
+n^{2}
+$$
 
 <a id="b21"></a>
 
@@ -102,11 +108,15 @@ $$
 
 <a id="b23"></a>
 
-n<sup>2.00001</sup>
+$$
+n^{2.00001}
+$$
 
 <a id="b24"></a>
 
-n<sup>2</sup> lg lg lg n $2^{2^{n}}$
+$$
+n^{2} \lg  \lg  \lg  n   2^{2^{n}}
+$$
 
 <a id="b25"></a>
 
@@ -285,7 +295,7 @@ o(g(n)) = {f(n): 对任意常数 c &gt; 0，存在常数 n<sub>0</sub> &gt; 0，
 <a id="b68"></a>
 
 $$
-\begin{aligned}&\text{另一种可能更方便的表述是：}\lim_{n\to\infty}\frac{f(n)}{g(n)}=0.\\&n^{1.9999}=o(n^2)\\&n^2/\lg n=o(n^2)\end{aligned}
+\begin{aligned}&\text{另一种可能更方便的表述是：}\lim_{n\to\infty}\frac{f(n)}{g(n)}=0.\\&n^{1.9999}=o(n^2)\\&\frac{n^2}{\lg n}=o(n^2)\end{aligned}
 $$
 
 <a id="b69"></a>
@@ -294,7 +304,9 @@ n<sup>2</sup> ≠ o(n<sup>2</sup>)（正如 $2\not<2$）
 
 <a id="b70"></a>
 
-n<sup>2</sup>/1000 ≠ o(n<sup>2</sup>)
+$$
+\frac{n^{2}}{1000} \ne o(n^{2})
+$$
 
 <a id="b71"></a>
 
@@ -340,7 +352,9 @@ f(n) = Θ(g(n)) 且 g(n) = Θ(h(n)) ⇒ f(n) = Θ(h(n))。
 
 <a id="b81"></a>
 
-f(n) = Θ(f(n)).
+$$
+f(n) = \Theta (f(n)) .
+$$
 
 <a id="b82"></a>
 

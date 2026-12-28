@@ -92,7 +92,9 @@ Let M be a matching and P<sub>1</sub>, P<sub>2</sub>, …, P<sub>k</sub> be vert
 
 <a id="b22"></a>
 
-M ⊕ (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>i −1</sub>). ∎
+$$
+M ⊕ (P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{i -1}) .  \blacksquare
+$$
 
 <a id="b23"></a>
 
@@ -357,7 +359,9 @@ Assume that in G, each vertex has ≥ 1 incident edge ⇒ |V | = O(E)
 
 <a id="b86"></a>
 
-⇒ |V | + |E| = O(E).
+$$
+⇒ |V | + |E| = O(E) .
+$$
 
 <a id="b87"></a>
 
@@ -369,7 +373,9 @@ Assume that in G, each vertex has ≥ 1 incident edge ⇒ |V | = O(E)
 
 <a id="b89"></a>
 
-O(E<sub>M</sub>) = O(E).
+$$
+O(E_{M}) = O(E) .
+$$
 
 <a id="b90"></a>
 
@@ -441,7 +447,9 @@ Now assume that P visits at least 1 vertex from the M -augmenting paths in 𝓟.
 
 <a id="b107"></a>
 
-A = (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P.
+$$
+A = (P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}) ⊕ P .
+$$
 
 <a id="b108"></a>
 
@@ -499,7 +507,9 @@ A = (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P and P shar
 
 <a id="b121"></a>
 
-⇒ |A| &lt; |P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>| + |P |.
+$$
+⇒ |A| < |P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}| + |P | .
+$$
 
 <a id="b122"></a>
 
@@ -534,7 +544,7 @@ Let M be a matching, and let a shortest M -augmenting path contain q edges. Then
 <a id="b129"></a>
 
 $$
-\begin{aligned}&\Rightarrow(|M^\ast |-|M|)(q+1)\le |V|\\&\Rightarrow |M^\ast |\le |M|+|V|/(q+1).\qquad\blacksquare\end{aligned}
+\begin{aligned}&\Rightarrow(|M^\ast |-|M|)(q+1)\le |V|\\&\Rightarrow |M^\ast |\le |M|+\frac{|V|}{(q+1)}.\qquad\blacksquare\end{aligned}
 $$
 
 <a id="b130"></a>

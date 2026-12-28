@@ -70,11 +70,15 @@ Now we can see how quickly <em>A</em><sub><em>k</em></sub>(<em>j</em>) grows by 
 
 <a id="b15"></a>
 
-<em>A</em><sub>3</sub>(1) = A<sub>2</sub><sup>(2)</sup>(1)
+$$
+A_{3}(1) = A_{2}^{(2)}(1)
+$$
 
 <a id="b16"></a>
 
-= <em>A</em><sub>2</sub>(<em>A</em><sub>2</sub>(1))<br>= <em>A</em><sub>2</sub>(7)<br>= 2<sup>8</sup> · 8 − 1<br>= 2<sup>11</sup> − 1<br>= 2047
+$$
+\begin{aligned}&= A_{2}(A_{2}(1))\\&= A_{2}(7)\\&= 2^{8} \cdot  8 - 1\\&= 2^{11} - 1\\&= 2047\end{aligned}
+$$
 
 <a id="b17"></a>
 
@@ -82,11 +86,15 @@ and
 
 <a id="b18"></a>
 
-<em>A</em><sub>4</sub>(1) = A<sub>3</sub><sup>(2)</sup>(1)
+$$
+A_{4}(1) = A_{3}^{(2)}(1)
+$$
 
 <a id="b19"></a>
 
-= <em>A</em><sub>3</sub>(<em>A</em><sub>3</sub>(1)) = <em>A</em><sub>3</sub>(2047) = A<sub>2</sub><sup>(2048)</sup>(2047) ≫<em>A</em><sub>2</sub>(2047) = 2<sup>2048</sup> · 2048 − 1 = 2<sup>2059</sup> − 1 &gt; 2<sup>2056</sup> = (2<sup>4</sup>)<sup>514</sup> = 16<sup>514</sup> ≫10<sup>80</sup>,
+$$
+= A_{3}(A_{3}(1)) = A_{3}(2047) = A_{2}^{(2048)}(2047) ≫A_{2}(2047) = 2^{2048} \cdot  2048 - 1 = 2^{2059} - 1 > 2^{2056} = (2^{4})^{514} = 16^{514} ≫10^{80},\allowbreak
+$$
 
 <a id="b20"></a>
 
@@ -98,7 +106,9 @@ We define the inverse of the function <em>A</em><sub><em>k</em></sub>(<em>n</em>
 
 <a id="b22"></a>
 
-α(n) = min {k : A<sub>k</sub>(1) ≥ n}.  (19.2)
+$$
+\alpha (n) = \min  \{ k : A_{k}(1) \ge  n\} .\tag{19.2}
+$$
 
 <a id="b23"></a>
 
@@ -200,7 +210,9 @@ Now suppose that after the <em>q</em>th operation, <em>x</em> is not a root and 
 
 <a id="b47"></a>
 
-level(x) = max {k : x.p.rank ≥ A<sub>k</sub>(x.rank)}.  (19.3)
+$$
+\mathrm{level}(x) = \max  \{ k : x.p.\mathrm{rank} \ge  A_{k}(x.\mathrm{rank})\} .\tag{19.3}
+$$
 
 <a id="b48"></a>
 
@@ -212,7 +224,9 @@ We claim that
 
 <a id="b50"></a>
 
-0 ≤ level(x) &lt; α(n),  (19.4)
+$$
+0 \le  \mathrm{level}(x) < \alpha (n),\allowbreak \tag{19.4}
+$$
 
 <a id="b51"></a>
 
@@ -256,7 +270,9 @@ We claim that when <em>x</em>.<em>rank</em> ≥ 1, we have
 
 <a id="b61"></a>
 
-1 ≤ iter(x) ≤ x.rank,  (19.6)
+$$
+1 \le  \mathrm{iter}(x) \le  x.\mathrm{rank},\allowbreak \tag{19.6}
+$$
 
 <a id="b62"></a>
 
@@ -306,7 +322,9 @@ For every node <em>x</em>, and for all operation counts <em>q</em>, we have
 
 <a id="b73"></a>
 
-0 ≤ <em>ϕ</em><sub><em>q</em></sub>(<em>x</em>) ≤ <em>α</em>(<em>n</em>) · <em>x</em>.<em>rank</em>.
+$$
+0 \le  \phi _{q}(x) \le  \alpha (n) \cdot  x.\mathrm{rank}.
+$$
 
 <a id="b74"></a>
 
@@ -314,7 +332,9 @@ For every node <em>x</em>, and for all operation counts <em>q</em>, we have
 
 <a id="b75"></a>
 
-<em>ϕ</em><sub><em>q</em></sub>(<em>x</em>) = (<em>α</em>(<em>n</em>) − level(<em>x</em>)) · <em>x</em>.<em>rank</em> − iter(<em>x</em>)<br>≥ <em>x</em>.<em>rank</em> − <em>x</em>.<em>rank</em><br>= 0.
+$$
+\begin{aligned}\phi_q(x)&=(\alpha(n)-\mathit{level}(x))\cdot x.\mathit{rank}-\mathit{iter}(x)\\&\ge x.\mathit{rank}-x.\mathit{rank}\\&=0.\end{aligned}
+$$
 
 <a id="b76"></a>
 
@@ -322,7 +342,9 @@ Similarly, minimizing level(<em>x</em>) and iter(<em>x</em>) provides an upper b
 
 <a id="b77"></a>
 
-<em>ϕ</em><sub><em>q</em></sub>(<em>x</em>) ≤ (<em>α</em>(<em>n</em>) − 0) · <em>x</em>.<em>rank</em> − 1 = <em>α</em>(<em>n</em>) · <em>x</em>.<em>rank</em> − 1 &lt; <em>α</em>(<em>n</em>) · <em>x</em>.<em>rank</em>. ▪
+$$
+\phi _{q}(x) \le  (\alpha (n) - 0) \cdot  x.\mathrm{rank} - 1 = \alpha (n) \cdot  x.\mathrm{rank} - 1 < \alpha (n) \cdot  x.\mathrm{rank}. \blacksquare
+$$
 
 <a id="b78"></a>
 
@@ -454,13 +476,21 @@ Putting these inequalities together gives
 
 <a id="b110"></a>
 
-<em>y</em>.<em>p</em>.<em>rank</em> ≥ <em>A</em><sub><em>k</em></sub>(<em>y</em>.<em>rank</em>)<br>≥ <em>A</em><sub><em>k</em></sub>(<em>x</em>.<em>p</em>.<em>rank</em>) (because <em>A</em><sub><em>k</em></sub>(<em>j</em>) is strictly increasing)<br>≥ $A_k(A_k^{(i)}$
+$$
+\begin{aligned}y.p.\mathit{rank}&\ge A_k(y.\mathit{rank})\\&\ge A_k(x.p.\mathit{rank})\\&\ge A_k\!\left(A_k^{(i)}(x.\mathit{rank})\right)\end{aligned}
+$$
+
+The second inequality uses strict monotonicity of A<sub>k</sub>(j). Editorial note. The end of the third line is missing in the source. It is restored from the first preceding bound and the definition of iteration below.
 
 > 校注　这一行的右端漏了自变量和右括号，应为 Aₖ(Aₖ⁽ⁱ⁾(x.rank))。按式（3.30），这就是对 x.rank 连续应用 i + 1 次 Aₖ。
 
 <a id="b111"></a>
 
-= A<sub>k</sub><sup>(i+1)</sup>(x.rank) (by the definition (3.30) of functional iteration).
+$$
+=A_k^{(i+1)}(x.\mathit{rank})
+$$
+
+(by the definition (3.30) of functional iteration).
 
 <a id="b112"></a>
 

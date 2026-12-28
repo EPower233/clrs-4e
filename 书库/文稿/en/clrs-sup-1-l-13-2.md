@@ -128,7 +128,9 @@ A red-black tree with n internal nodes has height ≤ 2 lg(n + 1).
 
 <a id="b31"></a>
 
-n ≥ 2<sup>b</sup> − 1 ≥ 2<sup>h/2</sup> − 1.
+$$
+n \ge 2^{b} - 1 \ge 2^{\frac{h}{2}} - 1.
+$$
 
 <a id="b32"></a>
 

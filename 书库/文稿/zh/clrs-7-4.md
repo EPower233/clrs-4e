@@ -22,7 +22,9 @@
 
 <a id="b4"></a>
 
-T(n) = max {T(q) + T(n − 1 − q) : 0 ≤ q ≤ n − 1} + Θ(n),  (7.1)
+$$
+T(n) = \max  \{ T(q) + T(n - 1 - q) : 0 \le  q \le  n - 1\}  + \Theta (n),\allowbreak \tag{7.1}
+$$
 
 <a id="b5"></a>
 
@@ -30,7 +32,9 @@ T(n) = max {T(q) + T(n − 1 − q) : 0 ≤ q ≤ n − 1} + Θ(n),  (7.1)
 
 <a id="b6"></a>
 
-<em>T</em> (<em>n</em>) ≤ max {<em>cq</em><sup>2</sup> + <em>c</em>(<em>n</em> – 1 – <em>q</em>)<sup>2</sup> : 0 ≤ <em>q</em> ≤ <em>n</em> – 1} + Θ(<em>n</em>)<br>= <em>c</em> · max {<em>q</em><sup>2</sup> + (<em>n</em> – 1 – <em>q</em>)<sup>2</sup> : 0 ≤ <em>q</em> ≤ <em>n</em> – 1} + Θ(<em>n</em>).
+$$
+\begin{aligned}T (n) &\le  \max  \{ cq^{2} + c(n - 1 - q)^{2} : 0 \le  q \le  n - 1\}  + \Theta (n)\\&= c \cdot  \max  \{ q^{2} + (n - 1 - q)^{2} : 0 \le  q \le  n - 1\}  + \Theta (n).\end{aligned}
+$$
 
 <a id="b7"></a>
 
@@ -38,7 +42,9 @@ T(n) = max {T(q) + T(n − 1 − q) : 0 ≤ q ≤ n − 1} + Θ(n),  (7.1)
 
 <a id="b8"></a>
 
-<em>q</em><sup>2</sup> + (<em>n</em> – 1 – <em>q</em>)<sup>2</sup> = <em>q</em><sup>2</sup> + (<em>n</em> – 1)<sup>2</sup> – 2<em>q</em>(<em>n</em> – 1) + <em>q</em><sup>2</sup><br>= (<em>n</em> – 1)<sup>2</sup> + 2<em>q</em>(<em>q</em> – (<em>n</em> – 1))<br>≤ (<em>n</em> – 1)<sup>2</sup>
+$$
+\begin{aligned}q^{2} + (n - 1 - q)^{2} &= q^{2} + (n - 1)^{2} - 2q(n - 1) + q^{2}\\&= (n - 1)^{2} + 2q(q - (n - 1))\\&\le  (n - 1)^{2}\end{aligned}
+$$
 
 <a id="b9"></a>
 
@@ -50,7 +56,9 @@ T(n) = max {T(q) + T(n − 1 − q) : 0 ≤ q ≤ n − 1} + Θ(n),  (7.1)
 
 <a id="b11"></a>
 
-<em>T</em> (<em>n</em>) ≤ <em>c</em>(<em>n</em> – 1)<sup>2</sup> + Θ(<em>n</em>)<br>≤ <em>cn</em><sup>2</sup> – <em>c</em>(2<em>n</em> – 1) + Θ(<em>n</em>)<br>≤ <em>cn</em><sup>2</sup>,
+$$
+\begin{aligned}T (n) &\le  c(n - 1)^{2} + \Theta (n)\\&\le  cn^{2} - c(2n - 1) + \Theta (n)\\&\le  cn^{2},\allowbreak\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -134,7 +142,9 @@ Pr {<em>z</em><sub><em>i</em></sub> 与 <em>z</em><sub><em>j</em></sub> 进行�
 
 <a id="b32"></a>
 
-= $\frac2{j-i+1}$,
+$$
+= {\frac2{j-i+1}},\allowbreak
+$$
 
 <a id="b33"></a>
 
@@ -196,7 +206,9 @@ $$
 
 <a id="b46"></a>
 
-<em>T</em> (<em>n</em>) = max {<em>T</em> (<em>q</em>) + <em>T</em> (<em>n</em> – <em>q</em> – 1) : 0 ≤ <em>q</em> ≤ <em>n</em> – 1} + Θ(<em>n</em>)
+$$
+T (n) = \max  \{ T (q) + T (n - q - 1) : 0 \le  q \le  n - 1\}  + \Theta (n)
+$$
 
 <a id="b47"></a>
 

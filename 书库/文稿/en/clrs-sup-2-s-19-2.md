@@ -12,7 +12,9 @@ Each `MAKE-TREE` and `GRAFT` operation takes O(1) time. Each `FIND-DEPTH` operat
 
 <a id="b2"></a>
 
-Θ(n<sup>2</sup>) = Θ(m<sup>2</sup>).
+$$
+\Theta (n^{2}) = \Theta (m^{2}) .
+$$
 
 <a id="b3"></a>
 

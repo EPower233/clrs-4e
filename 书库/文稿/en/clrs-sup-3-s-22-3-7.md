@@ -40,7 +40,9 @@ In Dijkstra’s algorithm, use the reliabilities as edge weights and make the fo
 
 <a id="b9"></a>
 
-v.d = −∞
+$$
+v.d = -\infty
+$$
 
 <a id="b10"></a>
 

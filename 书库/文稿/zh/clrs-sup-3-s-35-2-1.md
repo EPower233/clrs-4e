@@ -12,4 +12,6 @@
 
 <a id="b2"></a>
 
-c(u, v) ≥ 0.
+$$
+c(u,\allowbreak  v) \ge  0 .
+$$

@@ -34,7 +34,9 @@ $$
 
 <a id="b7"></a>
 
-$\text{对 }0\le k_1<n_1,\ 0\le k_2<n_2,\ \ldots,\ 0\le k_d<n_d\text{ 成立。}$
+$$
+\text{对 }0\le k_1<n_1,\ 0\le k_2<n_2,\ \ldots,\ 0\le k_d<n_d\text{ 成立。}
+$$
 
 <a id="b8"></a>
 
@@ -101,7 +103,7 @@ $$
 <a id="b22"></a>
 
 $$
-g(l)=\begin{cases}x_0^{-l}/(-l)!&\text{若 }-(n-1)\le l\le0,\\0&\text{若 }1\le l\le n-1.\end{cases}
+g(l)=\begin{cases}\frac{x_0^{-l}}{(-l)!}&\text{若 }-(n-1)\le l\le0,\\0&\text{若 }1\le l\le n-1.\end{cases}
 $$
 
 <a id="b23"></a>
@@ -122,7 +124,9 @@ d. 说明如何在 <em>O</em>(<em>n</em> lg <em>n</em>) 时间内求出 <em>k</e
 
 <a id="b27"></a>
 
-(3<em>x</em><sup>3</sup> + <em>x</em><sup>2</sup> − 3<em>x</em> + 1) mod (<em>x</em><sup>2</sup> + <em>x</em> + 2) = −7<em>x</em> + 5.
+$$
+(3x^{3} + x^{2} - 3x + 1) \bmod  (x^{2} + x + 2) = -7x + 5.
+$$
 
 <a id="b28"></a>
 

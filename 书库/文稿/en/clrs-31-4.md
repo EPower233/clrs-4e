@@ -10,7 +10,9 @@ We now consider the problem of finding solutions to the equation
 
 <a id="b1"></a>
 
-ax = b (mod n),  (31.26)
+$$
+ax = b\quad (\bmod  n),\allowbreak \tag{31.26}
+$$
 
 <a id="b2"></a>
 
@@ -30,7 +32,9 @@ For any positive integers <em>a</em> and <em>n</em>, if <em>d</em> = gcd(<em>a</
 
 <a id="b6"></a>
 
-〈<em>a</em>〉 = 〈<em>d</em>〉<br>= {0, <em>d</em>, 2<em>d</em>, …, ((<em>n</em>/<em>d</em>) – 1)<em>d</em>}
+$$
+\begin{aligned}\langle a\rangle  &= \langle d\rangle\\&= \{ 0, d, 2d, \ldots , \left(\left(\frac{n}{d}\right) - 1\right)d\}\end{aligned}
+$$
 
 <a id="b7"></a>
 
@@ -38,7 +42,9 @@ in ℤ<sub><em>n</em></sub>, and thus
 
 <a id="b8"></a>
 
-|〈<em>a</em>〉| = <em>n</em>/<em>d</em>.
+$$
+|\langle a\rangle | = \frac{n}{d}.
+$$
 
 <a id="b9"></a>
 
@@ -70,7 +76,9 @@ The equation <em>ax</em> = <em>b</em> (mod <em>n</em>) is solvable for the unkno
 
 <a id="b16"></a>
 
-(<em>b</em> mod <em>n</em>) ∈ {0, <em>d</em>, 2<em>d</em>, …, ((<em>n</em>/<em>d</em>) – 1)<em>d</em>},
+$$
+(b \bmod n) \in \{ 0, d, 2d, \ldots , \left(\left(\frac{n}{d}\right) - 1\right)d\} ,
+$$
 
 <a id="b17"></a>
 
@@ -98,7 +106,9 @@ Let <em>d</em> = gcd(<em>a</em>, <em>n</em>), and suppose that <em>d</em> = <em>
 
 <a id="b23"></a>
 
-<em>x</em><sub>0</sub> = <em>x</em>′(<em>b</em>/<em>d</em>) mod <em>n</em>.
+$$
+x_{0} = x'\left(\frac{b}{d}\right) \bmod n.
+$$
 
 <a id="b24"></a>
 
@@ -106,7 +116,9 @@ Let <em>d</em> = gcd(<em>a</em>, <em>n</em>), and suppose that <em>d</em> = <em>
 
 <a id="b25"></a>
 
-<em>ax</em><sub>0</sub> = <em>ax</em>′(<em>b</em>/<em>d</em>) (mod <em>n</em>)<br>= <em>d</em>(<em>b</em>/<em>d</em>) (mod <em>n</em>) (because <em>ax</em>′ = <em>d</em> (mod <em>n</em>))<br>= <em>b</em> (mod <em>n</em>),
+$$
+\begin{aligned}ax_0&=ax^{\prime}\left(\frac bd\right)\pmod n\\&=d\left(\frac bd\right)\pmod n\\&\quad(\text{since }ax^{\prime}=d\pmod n)\\&=b\pmod n,\end{aligned}
+$$
 
 <a id="b26"></a>
 
@@ -194,7 +206,9 @@ Thanks to [Corollary 31.26](clrs-31-4.md#b42), the notation <em>a</em><sup>−1<
 
 <a id="b45"></a>
 
-gcd(<em>a</em>, <em>n</em>) = 1 = <em>ax</em> + <em>ny</em>
+$$
+\gcd (a,\allowbreak  n) = 1 = ax + ny
+$$
 
 <a id="b46"></a>
 

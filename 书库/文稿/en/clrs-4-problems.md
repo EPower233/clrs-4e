@@ -96,7 +96,9 @@ Sometimes, a little algebraic manipulation can make an unknown recurrence simila
 
 <a id="b22"></a>
 
-T(n) = 2T(√n) + Θ(lg n)  (4.25)
+$$
+T(n) = 2T(\sqrt{n}) + \Theta (\lg  n)\tag{4.25}
+$$
 
 <a id="b23"></a>
 
@@ -293,7 +295,9 @@ An <em>m</em> × <em>n</em> array <em>A</em> of real numbers is a <strong><em>Mo
 
 <a id="b67"></a>
 
-<em>A</em>\[<em>i</em>, <em>j</em>\] + <em>A</em>\[<em>k, l</em>\] ≤ <em>A</em>\[<em>i, l</em>\] + <em>A</em>\[<em>k</em>, <em>j</em>\].
+$$
+A[i,\allowbreak  j] + A[k,\allowbreak  l] \le  A[i,\allowbreak  l] + A[k,\allowbreak  j].
+$$
 
 <a id="b68"></a>
 
@@ -317,7 +321,9 @@ In other words, whenever we pick two rows and two columns of a Monge array and c
 
 <a id="b71"></a>
 
-<em>A</em>\[<em>i</em>, <em>j</em>\] + <em>A</em>\[<em>i</em> + 1, <em>j</em> + 1\] ≤ <em>A</em>\[<em>i</em>, <em>j</em> + 1\] + <em>A</em>\[<em>i</em> + 1, <em>j</em>\].
+$$
+A[i,\allowbreak  j] + A[i + 1,\allowbreak  j + 1] \le  A[i,\allowbreak  j + 1] + A[i + 1,\allowbreak  j].
+$$
 
 <a id="b72"></a>
 

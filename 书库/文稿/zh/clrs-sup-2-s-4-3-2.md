@@ -9,7 +9,7 @@
 <a id="b1"></a>
 
 $$
-\begin{aligned}T(n)&=4T(n/2)+n\\&\le 4c\left(\frac n2\right)^2+n\\&=cn^2+n,\end{aligned}
+\begin{aligned}T(n)&=4T\left(\frac{n}{2}\right)+n\\&\le 4c\left(\frac n2\right)^2+n\\&=cn^2+n,\end{aligned}
 $$
 
 <a id="b2"></a>
@@ -19,7 +19,7 @@ $$
 <a id="b3"></a>
 
 $$
-\begin{aligned}T(n)&=4T(n/2)+n\\&\le 4\left(c\left(\frac n2\right)^2-\frac{dn}{2}\right)+n\\&=cn^2-2dn+n,\end{aligned}
+\begin{aligned}T(n)&=4T\left(\frac{n}{2}\right)+n\\&\le 4\left(c\left(\frac n2\right)^2-\frac{dn}{2}\right)+n\\&=cn^2-2dn+n,\end{aligned}
 $$
 
 <a id="b4"></a>

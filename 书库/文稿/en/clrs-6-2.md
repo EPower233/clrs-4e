@@ -42,7 +42,9 @@ To analyze MAX-HEAPIFY, let <em>T</em> (<em>n</em>) be the worst-case running ti
 
 <a id="b6"></a>
 
-T(n) ≤ T(2n/3) + Θ(1).  (6.1)
+$$
+T(n) \le T\left(\frac{2n}{3}\right) + \Theta (1).\tag{6.1}
+$$
 
 <a id="b7"></a>
 

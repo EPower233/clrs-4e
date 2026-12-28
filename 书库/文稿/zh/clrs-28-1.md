@@ -29,7 +29,7 @@ $$
 <a id="b5"></a>
 
 $$
-\begin{pmatrix}a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&\ddots&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}\end{pmatrix}\begin{pmatrix}x_1\\x_2\\\vdots\\x_n\end{pmatrix}=\begin{pmatrix}b_1\\b_2\\\vdots\\b_n\end{pmatrix}
+\begin{bmatrix}a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&\ddots&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}\end{bmatrix}\begin{bmatrix}x_1\\x_2\\\vdots\\x_n\end{bmatrix}=\begin{bmatrix}b_1\\b_2\\\vdots\\b_n\end{bmatrix}
 $$
 
 <a id="b6"></a>
@@ -38,7 +38,9 @@ $$
 
 <a id="b7"></a>
 
-Ax = b.  (28.2)
+$$
+Ax = b.\tag{28.2}
+$$
 
 <a id="b8"></a>
 
@@ -46,7 +48,9 @@ Ax = b.  (28.2)
 
 <a id="b9"></a>
 
-x = A<sup>−1</sup>b  (28.3)
+$$
+x = A^{-1}b\tag{28.3}
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +58,9 @@ x = A<sup>−1</sup>b  (28.3)
 
 <a id="b11"></a>
 
-<em>x</em> = <em>Ix</em> = (<em>A</em><sup>−1</sup><em>A</em>)<em>x</em> = <em>A</em><sup>−1</sup>(<em>Ax</em>) = <em>A</em><sup>−1</sup>(<em>Ax</em>′) = (<em>A</em><sup>−1</sup><em>A</em>)<em>x</em>′ = <em>Ix</em>′ = <em>x</em>′.
+$$
+x = Ix = (A^{-1}A)x = A^{-1}(Ax) = A^{-1}(Ax') = (A^{-1}A)x' = Ix' = x'.
+$$
 
 <a id="b12"></a>
 
@@ -74,7 +80,9 @@ LUP 分解的思路是找出三个 <em>n</em> × <em>n</em> 矩阵 <em>L</em>, <
 
 <a id="b16"></a>
 
-PA = LU,  (28.4)
+$$
+PA = LU,\allowbreak \tag{28.4}
+$$
 
 <a id="b17"></a>
 
@@ -110,7 +118,9 @@ LUx = <em>Pb</em>。
 
 <a id="b25"></a>
 
-Ly = Pb  (28.5)
+$$
+Ly = Pb\tag{28.5}
+$$
 
 <a id="b26"></a>
 
@@ -118,7 +128,9 @@ Ly = Pb  (28.5)
 
 <a id="b27"></a>
 
-Ux = y  (28.6)
+$$
+Ux = y\tag{28.6}
+$$
 
 <a id="b28"></a>
 
@@ -126,7 +138,9 @@ Ux = y  (28.6)
 
 <a id="b29"></a>
 
-A = P<sup>−1</sup>LU.  (28.7)
+$$
+A = P^{-1}LU.\tag{28.7}
+$$
 
 <a id="b30"></a>
 
@@ -154,15 +168,21 @@ A = P<sup>−1</sup>LU.  (28.7)
 
 <a id="b36"></a>
 
-$\begin{aligned}y_1&=b_{\pi[1]},\\l_{21}y_1+y_2&=b_{\pi[2]},\\l_{31}y_1+l_{32}y_2+y_3&=b_{\pi[3]},\end{aligned}$
+$$
+\begin{aligned}y_1&=b_{\pi[1]},\\l_{21}y_1+y_2&=b_{\pi[2]},\\l_{31}y_1+l_{32}y_2+y_3&=b_{\pi[3]},\end{aligned}
+$$
 
 <a id="b37"></a>
 
+$$
 ⋮
+$$
 
 <a id="b38"></a>
 
-$l_{n1}y_1+l_{n2}y_2+l_{n3}y_3+\cdots+y_n=b_{\pi[n]}\,.$
+$$
+l_{n1}y_1+l_{n2}y_2+l_{n3}y_3+\cdots+y_n=b_{\pi[n]}\,.
+$$
 
 <a id="b39"></a>
 
@@ -170,7 +190,9 @@ $l_{n1}y_1+l_{n2}y_2+l_{n3}y_3+\cdots+y_n=b_{\pi[n]}\,.$
 
 <a id="b40"></a>
 
-<em>y</em><sub>2</sub> = <em>b</em><sub><em>π</em>\[2\]</sub> − <em>l</em><sub>21</sub><em>y</em><sub>1</sub>.
+$$
+y_{2} = b_{\pi [2]} - l_{21}y_{1}.
+$$
 
 <a id="b41"></a>
 
@@ -178,7 +200,9 @@ $l_{n1}y_1+l_{n2}y_2+l_{n3}y_3+\cdots+y_n=b_{\pi[n]}\,.$
 
 <a id="b42"></a>
 
-<em>y</em><sub>3</sub> = <em>b</em><sub><em>π</em>\[3\]</sub> − (<em>l</em><sub>31</sub><em>y</em><sub>1</sub> + <em>l</em><sub>32</sub><em>y</em><sub>2</sub>).
+$$
+y_{3} = b_{\pi [3]} - (l_{31}y_{1} + l_{32}y_{2}).
+$$
 
 <a id="b43"></a>
 
@@ -196,23 +220,33 @@ $$
 
 <a id="b46"></a>
 
-<em>u</em><sub>11</sub><em>x</em><sub>1</sub> + <em>u</em><sub>12</sub><em>x</em><sub>2</sub> + ⋯ + <em>u</em><sub>1,<em>n</em>−2</sub><em>x</em><sub><em>n</em>−2</sub> + <em>u</em><sub>1,<em>n</em>−1</sub><em>x</em><sub><em>n</em>−1</sub> + <em>u</em><sub>1<em>n</em></sub><em>x</em><sub><em>n</em></sub> = <em>y</em><sub>1</sub>,
+$$
+u_{11}x_{1} + u_{12}x_{2} + \cdots  + u_{1,\allowbreak n-2}x_{n-2} + u_{1,\allowbreak n-1}x_{n-1} + u_{1n}x_{n} = y_{1} ,
+$$
 
 <a id="b47"></a>
 
-<em>u</em><sub>22</sub><em>x</em><sub>2</sub> + ⋯ + <em>u</em><sub>2,<em>n</em>−2</sub><em>x</em><sub><em>n</em>−2</sub> + <em>u</em><sub>2,<em>n</em>−1</sub><em>x</em><sub><em>n</em>−1</sub> + <em>u</em><sub>2<em>n</em></sub><em>x</em><sub><em>n</em></sub> = <em>y</em><sub>2</sub>,
+$$
+u_{22}x_{2} + \cdots  + u_{2,\allowbreak n-2}x_{n-2} + u_{2,\allowbreak n-1}x_{n-1} + u_{2n}x_{n} = y_{2} ,
+$$
 
 <a id="b48"></a>
 
-$\begin{aligned}&\vdots\\&u_{n-2,n-2}x_{n-2}+u_{n-2,n-1}x_{n-1}+u_{n-2,n}x_n=y_{n-2},\end{aligned}$
+$$
+\begin{aligned}&\vdots\\&u_{n-2,n-2}x_{n-2}+u_{n-2,n-1}x_{n-1}+u_{n-2,n}x_n=y_{n-2},\end{aligned}
+$$
 
 <a id="b49"></a>
 
-<em>u</em><sub><em>n</em>−1,<em>n</em>−1</sub><em>x</em><sub><em>n</em>−1</sub> + <em>u</em><sub><em>n</em>−1,<em>n</em></sub><em>x</em><sub><em>n</em></sub> = <em>y</em><sub><em>n</em>−1</sub>,
+$$
+u_{n-1,\allowbreak n-1}x_{n-1} + u_{n-1,\allowbreak n}x_{n} = y_{n-1} ,
+$$
 
 <a id="b50"></a>
 
-<em>u</em><sub><em>n,n</em></sub><em>x</em><sub><em>n</em></sub> = <em>y</em><sub><em>n</em></sub>.
+$$
+u_{n,\allowbreak n}x_{n} = y_{n} .
+$$
 
 <a id="b51"></a>
 
@@ -220,11 +254,15 @@ $\begin{aligned}&\vdots\\&u_{n-2,n-2}x_{n-2}+u_{n-2,n-1}x_{n-1}+u_{n-2,n}x_n=y_{
 
 <a id="b52"></a>
 
-$\begin{aligned}x_n&=y_n/u_{n,n},\\x_{n-1}&=(y_{n-1}-u_{n-1,n}x_n)/u_{n-1,n-1},\\x_{n-2}&=(y_{n-2}-(u_{n-2,n-1}x_{n-1}+u_{n-2,n}x_n))/u_{n-2,n-2},\end{aligned}$
+$$
+\begin{aligned}x_n&=\frac{y_n}{u_{n,n}},\\x_{n-1}&=\frac{(y_{n-1}-u_{n-1,n}x_n)}{u_{n-1,n-1}},\\x_{n-2}&=\frac{(y_{n-2}-(u_{n-2,n-1}x_{n-1}+u_{n-2,n}x_n))}{u_{n-2,n-2}},\end{aligned}
+$$
 
 <a id="b53"></a>
 
+$$
 ⋮
+$$
 
 <a id="b54"></a>
 
@@ -233,7 +271,7 @@ $\begin{aligned}x_n&=y_n/u_{n,n},\\x_{n-1}&=(y_{n-1}-u_{n-1,n}x_n)/u_{n-1,n-1},\
 <a id="b55"></a>
 
 $$
-x_i=\left(y_i-\sum_{j=i+1}^n u_{ij}x_j\right)/u_{ii}.
+x_i=\frac{\left(y_i-\sum_{j=i+1}^n u_{ij}x_j\right)}{u_{ii}}.
 $$
 
 <a id="b56"></a>
@@ -247,7 +285,7 @@ $$
 <a id="b58"></a>
 
 $$
-A=\begin{pmatrix}1&2&0\\3&4&4\\5&6&3\end{pmatrix}\quad\text{和}\quad b=\begin{pmatrix}3\\7\\8\end{pmatrix},
+A=\begin{bmatrix}1&2&0\\3&4&4\\5&6&3\end{bmatrix}\quad\text{和}\quad b=\begin{bmatrix}3\\7\\8\end{bmatrix},
 $$
 
 <a id="b59"></a>
@@ -269,7 +307,7 @@ LUP-SOLVE(L, U, π, b, n)
 <a id="b61"></a>
 
 $$
-L=\begin{pmatrix}1&0&0\\0.2&1&0\\0.6&0.5&1\end{pmatrix},\quad U=\begin{pmatrix}5&6&3\\0&0.8&-0.6\\0&0&2.5\end{pmatrix},\quad\text{以及}\quad P=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix}.
+L=\begin{bmatrix}1&0&0\\0.2&1&0\\0.6&0.5&1\end{bmatrix},\quad U=\begin{bmatrix}5&6&3\\0&0.8&-0.6\\0&0&2.5\end{bmatrix},\quad\text{以及}\quad P=\begin{bmatrix}0&0&1\\1&0&0\\0&1&0\end{bmatrix}.
 $$
 
 <a id="b62"></a>
@@ -279,7 +317,7 @@ $$
 <a id="b63"></a>
 
 $$
-\begin{pmatrix}1&0&0\\0.2&1&0\\0.6&0.5&1\end{pmatrix}\begin{pmatrix}y_1\\y_2\\y_3\end{pmatrix}=\begin{pmatrix}8\\3\\7\end{pmatrix},
+\begin{bmatrix}1&0&0\\0.2&1&0\\0.6&0.5&1\end{bmatrix}\begin{bmatrix}y_1\\y_2\\y_3\end{bmatrix}=\begin{bmatrix}8\\3\\7\end{bmatrix},
 $$
 
 <a id="b64"></a>
@@ -289,7 +327,7 @@ $$
 <a id="b65"></a>
 
 $$
-y=\begin{pmatrix}8\\1.4\\1.5\end{pmatrix}
+y=\begin{bmatrix}8\\1.4\\1.5\end{bmatrix}
 $$
 
 <a id="b66"></a>
@@ -299,7 +337,7 @@ $$
 <a id="b67"></a>
 
 $$
-\begin{pmatrix}5&6&3\\0&0.8&-0.6\\0&0&2.5\end{pmatrix}\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}=\begin{pmatrix}8\\1.4\\1.5\end{pmatrix},
+\begin{bmatrix}5&6&3\\0&0.8&-0.6\\0&0&2.5\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}8\\1.4\\1.5\end{bmatrix},
 $$
 
 <a id="b68"></a>
@@ -309,7 +347,7 @@ $$
 <a id="b69"></a>
 
 $$
-x=\begin{pmatrix}-1.4\\2.2\\0.6\end{pmatrix}
+x=\begin{bmatrix}-1.4\\2.2\\0.6\end{bmatrix}
 $$
 
 <a id="b70"></a>
@@ -335,7 +373,7 @@ $$
 <a id="b75"></a>
 
 $$
-\begin{aligned}A&=\left(\begin{array}{c|ccc}a_{11}&a_{12}&\cdots&a_{1n}\\\hline a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&\ddots&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}\end{array}\right)\\&=\begin{pmatrix}a_{11}&w^{\mathrm T}\\v&A'\end{pmatrix},\end{aligned}\tag{28.8}
+\begin{aligned}A&=\left(\begin{array}{c|ccc}a_{11}&a_{12}&\cdots&a_{1n}\\\hline a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&\ddots&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}\end{array}\right)\\&=\begin{bmatrix}a_{11}&w^{\mathrm T}\\v&A'\end{bmatrix},\end{aligned}\tag{28.8}
 $$
 
 <a id="b76"></a>
@@ -345,7 +383,7 @@ $$
 <a id="b77"></a>
 
 $$
-\begin{aligned}A&=\begin{pmatrix}a_{11}&w^{\mathrm T}\\v&A'\end{pmatrix}\\&=\begin{pmatrix}1&0\\v/a_{11}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{11}\end{pmatrix}.\end{aligned}\tag{28.9}
+\begin{aligned}A&=\begin{bmatrix}a_{11}&w^{\mathrm T}\\v&A'\end{bmatrix}\\&=\begin{bmatrix}1&0\\\frac{v}{a_{11}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{11}}\end{bmatrix}.\end{aligned}\tag{28.9}
 $$
 
 <a id="b78"></a>
@@ -354,7 +392,9 @@ $$
 
 <a id="b79"></a>
 
-A′ − vw<sup>T</sup>/a<sub>11</sub>  (28.10)
+$$
+A' - \frac{vw^{T}}{a_{11}}\tag{28.10}
+$$
 
 <a id="b80"></a>
 
@@ -367,7 +407,7 @@ A′ − vw<sup>T</sup>/a<sub>11</sub>  (28.10)
 <a id="b82"></a>
 
 $$
-\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{11}\end{pmatrix}
+\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{11}}\end{bmatrix}
 $$
 
 <a id="b83"></a>
@@ -385,7 +425,7 @@ $$
 <a id="b86"></a>
 
 $$
-L=\begin{pmatrix}1&0\\v/a_{11}&L'\end{pmatrix}\quad\text{和}\quad U=\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&U'\end{pmatrix},
+L=\begin{bmatrix}1&0\\\frac{v}{a_{11}}&L'\end{bmatrix}\quad\text{和}\quad U=\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&U'\end{bmatrix},
 $$
 
 <a id="b87"></a>
@@ -395,7 +435,7 @@ $$
 <a id="b88"></a>
 
 $$
-\begin{aligned}A&=\begin{pmatrix}1&0\\v/a_{11}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{11}\end{pmatrix}\quad\text{(由式 (28.9))}\\&=\begin{pmatrix}1&0\\v/a_{11}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&L'U'\end{pmatrix}\\&=\begin{pmatrix}a_{11}&w^{\mathrm T}\\v&vw^{\mathrm T}/a_{11}+L'U'\end{pmatrix}\\&=\begin{pmatrix}1&0\\v/a_{11}&L'\end{pmatrix}\begin{pmatrix}a_{11}&w^{\mathrm T}\\0&U'\end{pmatrix}\\&=LU.\end{aligned}
+\begin{aligned}A&=\begin{bmatrix}1&0\\\frac{v}{a_{11}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{11}}\end{bmatrix}\quad\text{(由式 (28.9))}\\&=\begin{bmatrix}1&0\\\frac{v}{a_{11}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&L'U'\end{bmatrix}\\&=\begin{bmatrix}a_{11}&w^{\mathrm T}\\v&\frac{vw^{\mathrm T}}{a_{11}}+L'U'\end{bmatrix}\\&=\begin{bmatrix}1&0\\\frac{v}{a_{11}}&L'\end{bmatrix}\begin{bmatrix}a_{11}&w^{\mathrm T}\\0&U'\end{bmatrix}\\&=LU.\end{aligned}
 $$
 
 <a id="b89"></a>
@@ -480,7 +520,7 @@ LU-DECOMPOSITION(A, n)
 | 1 | 4 | 1 | 2 |
 | 2 | 1 | 7 | 3 |
 
-(d)$\underset{A}{\begin{pmatrix}2&3&1&5\\6&13&5&19\\2&19&10&23\\4&10&11&31\end{pmatrix}}=\underset{L}{\begin{pmatrix}1&0&0&0\\3&1&0&0\\1&4&1&0\\2&1&7&1\end{pmatrix}}\,\underset{U}{\begin{pmatrix}2&3&1&5\\0&4&2&4\\0&0&1&2\\0&0&0&3\end{pmatrix}}$(e)
+(d)$\underset{A}{\begin{bmatrix}2&3&1&5\\6&13&5&19\\2&19&10&23\\4&10&11&31\end{bmatrix}}=\underset{L}{\begin{bmatrix}1&0&0&0\\3&1&0&0\\1&4&1&0\\2&1&7&1\end{bmatrix}}\,\underset{U}{\begin{bmatrix}2&3&1&5\\0&4&2&4\\0&0&1&2\\0&0&0&3\end{bmatrix}}$(e)
 
 <a id="b98"></a>
 
@@ -501,7 +541,7 @@ LU-DECOMPOSITION(A, n)
 <a id="b102"></a>
 
 $$
-QA=\begin{pmatrix}a_{k1}&w^{\mathrm T}\\v&A'\end{pmatrix},
+QA=\begin{bmatrix}a_{k1}&w^{\mathrm T}\\v&A'\end{bmatrix},
 $$
 
 <a id="b103"></a>
@@ -511,7 +551,7 @@ $$
 <a id="b104"></a>
 
 $$
-\begin{aligned}QA&=\begin{pmatrix}a_{k1}&w^{\mathrm T}\\v&A'\end{pmatrix}\\&=\begin{pmatrix}1&0\\v/a_{k1}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{k1}\end{pmatrix}.\end{aligned}
+\begin{aligned}QA&=\begin{bmatrix}a_{k1}&w^{\mathrm T}\\v&A'\end{bmatrix}\\&=\begin{bmatrix}1&0\\\frac{v}{a_{k1}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{k1}}\end{bmatrix}.\end{aligned}
 $$
 
 <a id="b105"></a>
@@ -520,7 +560,9 @@ $$
 
 <a id="b106"></a>
 
-<em>P</em>′(<em>A</em>′ − <em>vw</em><sup>T</sup>/<em>a</em><sub><em>k</em>1</sub>) = <em>L</em>′<em>U</em>′.
+$$
+P'\left(A' - \frac{vw^{T}}{a_{k1}}\right) = L'U' .
+$$
 
 <a id="b107"></a>
 
@@ -529,7 +571,7 @@ $$
 <a id="b108"></a>
 
 $$
-P=\begin{pmatrix}1&0\\0&P'\end{pmatrix}Q,
+P=\begin{bmatrix}1&0\\0&P'\end{bmatrix}Q,
 $$
 
 <a id="b109"></a>
@@ -539,7 +581,7 @@ $$
 <a id="b110"></a>
 
 $$
-\begin{aligned}PA&=\begin{pmatrix}1&0\\0&P'\end{pmatrix}QA\\&=\begin{pmatrix}1&0\\0&P'\end{pmatrix}\begin{pmatrix}1&0\\v/a_{k1}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{k1}\end{pmatrix}\\&=\begin{pmatrix}1&0\\P'v/a_{k1}&P'\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&A'-vw^{\mathrm T}/a_{k1}\end{pmatrix}\\&=\begin{pmatrix}1&0\\P'v/a_{k1}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&P'(A'-vw^{\mathrm T}/a_{k1})\end{pmatrix}\\&=\begin{pmatrix}1&0\\P'v/a_{k1}&I_{n-1}\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&L'U'\end{pmatrix}\\&=\begin{pmatrix}1&0\\P'v/a_{k1}&L'\end{pmatrix}\begin{pmatrix}a_{k1}&w^{\mathrm T}\\0&U'\end{pmatrix}\\&=LU,\end{aligned}
+\begin{aligned}PA&=\begin{bmatrix}1&0\\0&P'\end{bmatrix}QA\\&=\begin{bmatrix}1&0\\0&P'\end{bmatrix}\begin{bmatrix}1&0\\\frac{v}{a_{k1}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{k1}}\end{bmatrix}\\&=\begin{bmatrix}1&0\\P'\frac{v}{a_{k1}}&P'\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&A'-\frac{vw^{\mathrm T}}{a_{k1}}\end{bmatrix}\\&=\begin{bmatrix}1&0\\P'\frac{v}{a_{k1}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&P'\left(A'-\frac{vw^{\mathrm T}}{a_{k1}}\right)\end{bmatrix}\\&=\begin{bmatrix}1&0\\P'\frac{v}{a_{k1}}&I_{n-1}\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&L'U'\end{bmatrix}\\&=\begin{bmatrix}1&0\\P'\frac{v}{a_{k1}}&L'\end{bmatrix}\begin{bmatrix}a_{k1}&w^{\mathrm T}\\0&U'\end{bmatrix}\\&=LU,\end{aligned}
 $$
 
 <a id="b111"></a>
@@ -648,7 +690,7 @@ $$
 |   | 4 |   | −0.2 | 0.5 | 4 | −0.5 |
 |   | 2 |   | 0.6 | 0 | 0.4 | −3 |
 
-(i)$\underset{P}{\begin{pmatrix}0&0&1&0\\1&0&0&0\\0&0&0&1\\0&1&0&0\end{pmatrix}}\,\underset{A}{\begin{pmatrix}2&0&2&0.6\\3&3&4&-2\\5&5&4&2\\-1&-2&3.4&-1\end{pmatrix}}=\underset{L}{\begin{pmatrix}1&0&0&0\\0.4&1&0&0\\-0.2&0.5&1&0\\0.6&0&0.4&1\end{pmatrix}}\,\underset{U}{\begin{pmatrix}5&5&4&2\\0&-2&0.4&-0.2\\0&0&4&-0.5\\0&0&0&-3\end{pmatrix}}$(j)
+(i)$\underset{P}{\begin{bmatrix}0&0&1&0\\1&0&0&0\\0&0&0&1\\0&1&0&0\end{bmatrix}}\,\underset{A}{\begin{bmatrix}2&0&2&0.6\\3&3&4&-2\\5&5&4&2\\-1&-2&3.4&-1\end{bmatrix}}=\underset{L}{\begin{bmatrix}1&0&0&0\\0.4&1&0&0\\-0.2&0.5&1&0\\0.6&0&0.4&1\end{bmatrix}}\,\underset{U}{\begin{bmatrix}5&5&4&2\\0&-2&0.4&-0.2\\0&0&4&-0.5\\0&0&0&-3\end{bmatrix}}$(j)
 
 <a id="b118"></a>
 
@@ -669,7 +711,7 @@ $$
 <a id="b122"></a>
 
 $$
-\begin{pmatrix}1&0&0\\4&1&0\\-6&5&1\end{pmatrix}\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}=\begin{pmatrix}3\\14\\-7\end{pmatrix}
+\begin{bmatrix}1&0&0\\4&1&0\\-6&5&1\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}3\\14\\-7\end{bmatrix}
 $$
 
 <a id="b123"></a>
@@ -683,7 +725,7 @@ $$
 <a id="b125"></a>
 
 $$
-\begin{pmatrix}4&-5&6\\8&-6&7\\12&-7&12\end{pmatrix}.
+\begin{bmatrix}4&-5&6\\8&-6&7\\12&-7&12\end{bmatrix}.
 $$
 
 <a id="b126"></a>
@@ -693,7 +735,7 @@ $$
 <a id="b127"></a>
 
 $$
-\begin{pmatrix}1&5&4\\2&0&3\\5&8&2\end{pmatrix}\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}=\begin{pmatrix}12\\9\\5\end{pmatrix}
+\begin{bmatrix}1&5&4\\2&0&3\\5&8&2\end{bmatrix}\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}12\\9\\5\end{bmatrix}
 $$
 
 <a id="b128"></a>

@@ -49,7 +49,9 @@ TRANSITIVE-CLOSURE-UPDATE(T, u, v)
 
 <a id="b9"></a>
 
-⋯ → v<sub>|V|</sub>.
+$$
+\cdots  → v_{|V|} .
+$$
 
 <a id="b10"></a>
 

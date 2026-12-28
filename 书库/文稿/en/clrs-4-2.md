@@ -42,7 +42,9 @@ We’ll see the details of steps 2–4 in a moment, but we already have enough i
 
 <a id="b9"></a>
 
-T(n) = 7T(n/2) + Θ(n<sup>2</sup>).  (4.10)
+$$
+T(n) = 7T\left(\frac{n}{2}\right) + \Theta (n^{2}).\tag{4.10}
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +56,9 @@ Now, let’s delve into the details. Step 2 creates the following 10 matrices:
 
 <a id="b12"></a>
 
-$\begin{aligned}S_{1}&=B_{12}-B_{22}\,,\\S_{2}&=A_{11}+A_{12}\,,\\S_{3}&=A_{21}+A_{22}\,,\\S_{4}&=B_{21}-B_{11}\,,\\S_{5}&=A_{11}+A_{22}\,,\\S_{6}&=B_{11}+B_{22}\,,\\S_{7}&=A_{12}-A_{22}\,,\\S_{8}&=B_{21}+B_{22}\,,\\S_{9}&=A_{11}-A_{21}\,,\\S_{10}&=B_{11}+B_{12}\,.\end{aligned}$
+$$
+\begin{aligned}S_{1}&=B_{12}-B_{22}\,,\\S_{2}&=A_{11}+A_{12}\,,\\S_{3}&=A_{21}+A_{22}\,,\\S_{4}&=B_{21}-B_{11}\,,\\S_{5}&=A_{11}+A_{22}\,,\\S_{6}&=B_{11}+B_{22}\,,\\S_{7}&=A_{12}-A_{22}\,,\\S_{8}&=B_{21}+B_{22}\,,\\S_{9}&=A_{11}-A_{21}\,,\\S_{10}&=B_{11}+B_{12}\,.\end{aligned}
+$$
 
 <a id="b13"></a>
 
@@ -66,7 +70,9 @@ Step 3 recursively multiplies <em>n</em>/2 × <em>n</em>/2 matrices 7 times to c
 
 <a id="b15"></a>
 
-$\begin{aligned}P_1&=A_{11}\cdot S_{1} &&(=A_{11}\cdot B_{12}-A_{11}\cdot B_{22})\,,\\P_2&=S_{2}\cdot B_{22} &&(=A_{11}\cdot B_{22}+A_{12}\cdot B_{22})\,,\\P_3&=S_{3}\cdot B_{11} &&(=A_{21}\cdot B_{11}+A_{22}\cdot B_{11})\,,\\P_4&=A_{22}\cdot S_{4} &&(=A_{22}\cdot B_{21}-A_{22}\cdot B_{11})\,,\\P_5&=S_{5}\cdot S_{6} &&(=A_{11}\cdot B_{11}+A_{11}\cdot B_{22}+A_{22}\cdot B_{11}+A_{22}\cdot B_{22})\,,\\P_6&=S_{7}\cdot S_{8} &&(=A_{12}\cdot B_{21}+A_{12}\cdot B_{22}-A_{22}\cdot B_{21}-A_{22}\cdot B_{22})\,,\\P_7&=S_{9}\cdot S_{10} &&(=A_{11}\cdot B_{11}+A_{11}\cdot B_{12}-A_{21}\cdot B_{11}-A_{21}\cdot B_{12})\,.\end{aligned}$
+$$
+\begin{aligned}P_1&=A_{11}\cdot S_{1} &&(=A_{11}\cdot B_{12}-A_{11}\cdot B_{22})\,,\\P_2&=S_{2}\cdot B_{22} &&(=A_{11}\cdot B_{22}+A_{12}\cdot B_{22})\,,\\P_3&=S_{3}\cdot B_{11} &&(=A_{21}\cdot B_{11}+A_{22}\cdot B_{11})\,,\\P_4&=A_{22}\cdot S_{4} &&(=A_{22}\cdot B_{21}-A_{22}\cdot B_{11})\,,\\P_5&=S_{5}\cdot S_{6} &&(=A_{11}\cdot B_{11}+A_{11}\cdot B_{22}+A_{22}\cdot B_{11}+A_{22}\cdot B_{22})\,,\\P_6&=S_{7}\cdot S_{8} &&(=A_{12}\cdot B_{21}+A_{12}\cdot B_{22}-A_{22}\cdot B_{21}-A_{22}\cdot B_{22})\,,\\P_7&=S_{9}\cdot S_{10} &&(=A_{11}\cdot B_{11}+A_{11}\cdot B_{12}-A_{21}\cdot B_{11}-A_{21}\cdot B_{12})\,.\end{aligned}
+$$
 
 <a id="b16"></a>
 
@@ -78,7 +84,9 @@ Step 4 adds to and subtracts from the four <em>n</em>/2 × <em>n</em>/2 submatri
 
 <a id="b18"></a>
 
-<em>C</em><sub>11</sub> = <em>C</em><sub>11</sub> + <em>P</em><sub>5</sub> + <em>P</em><sub>4</sub> – <em>P</em><sub>2</sub> + <em>P</em><sub>6</sub>.
+$$
+C_{11} = C_{11} + P_{5} + P_{4} - P_{2} + P_{6}.
+$$
 
 <a id="b19"></a>
 
@@ -96,7 +104,9 @@ which corresponds to equation (4.5). Similarly, setting
 
 <a id="b22"></a>
 
-<em>C</em><sub>12</sub> = <em>C</em><sub>12</sub> + <em>P</em><sub>1</sub> + <em>P</em><sub>2</sub>
+$$
+C_{12} = C_{12} + P_{1} + P_{2}
+$$
 
 <a id="b23"></a>
 
@@ -114,7 +124,9 @@ corresponding to equation (4.6). Setting
 
 <a id="b26"></a>
 
-<em>C</em><sub>21</sub> = <em>C</em><sub>21</sub> + <em>P</em><sub>3</sub> + <em>P</em><sub>4</sub>
+$$
+C_{21} = C_{21} + P_{3} + P_{4}
+$$
 
 <a id="b27"></a>
 
@@ -132,7 +144,9 @@ corresponding to equation (4.7). Finally, setting
 
 <a id="b30"></a>
 
-<em>C</em><sub>22</sub> = <em>C</em><sub>22</sub> + <em>P</em><sub>5</sub> + <em>P</em><sub>1</sub> – <em>P</em><sub>3</sub> – <em>P</em><sub>7</sub>
+$$
+C_{22} = C_{22} + P_{5} + P_{1} - P_{3} - P_{7}
+$$
 
 <a id="b31"></a>
 
@@ -169,7 +183,7 @@ We can see that Strassen’s remarkable algorithm, comprising steps 1– 4, prod
 <a id="b38"></a>
 
 $$
-\begin{pmatrix}1&3\\7&5\end{pmatrix}\begin{pmatrix}6&8\\4&2\end{pmatrix}\,.
+\begin{bmatrix}1&3\\7&5\end{bmatrix}\begin{bmatrix}6&8\\4&2\end{bmatrix}\,.
 $$
 
 <a id="b39"></a>

@@ -72,7 +72,9 @@ Our analysis of gradient descent focuses on convex functions. Inequality (C.29) 
 
 <a id="b15"></a>
 
-f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ) f(y).  (33.18)
+$$
+f(\lambda x + (1 - \lambda )y) \le  \lambda f(x) + (1 - \lambda ) f(y).\tag{33.18}
+$$
 
 <a id="b16"></a>
 
@@ -140,7 +142,7 @@ $$
 f\left(\frac{\mathbf x^{(0)}+\cdots+\mathbf x^{(T-1)}}{T}\right)\le\frac{f(\mathbf x^{(0)})+\cdots+f(\mathbf x^{(T-1)})}{T}.\tag{33.19}
 $$
 
- ▪
+▪
 
 <a id="b31"></a>
 
@@ -152,7 +154,9 @@ We now proceed to analyze GRADIENT-DESCENT. It might not return the exact global
 
 <a id="b33"></a>
 
-R = ‖x<sup>(0)</sup> − x<sup>\*</sup>‖,  (33.20)
+$$
+R = \Vert x^{(0)} - x^{*}\Vert ,\allowbreak \tag{33.20}
+$$
 
 <a id="b34"></a>
 
@@ -160,7 +164,9 @@ the euclidean norm (or distance, defined on page 1219) of the difference between
 
 <a id="b35"></a>
 
-‖(∇f)(x)‖ ≤ L,  (33.21)
+$$
+\Vert (∇f)(x)\Vert  \le  L,\allowbreak \tag{33.21}
+$$
 
 <a id="b36"></a>
 
@@ -180,7 +186,9 @@ We now prove this theorem. We do not give an absolute bound on how much progress
 
 <a id="b40"></a>
 
-p(t) = f(x<sup>(t)</sup>) − f(x<sup>\*</sup>) + Φ(t + 1) − Φ(t).  (33.22)
+$$
+p(t) = f(x^{(t)}) - f(x^{*}) + \Phi (t + 1) - \Phi (t).\tag{33.22}
+$$
 
 <a id="b41"></a>
 
@@ -188,7 +196,9 @@ Along with including the change in potential (Φ(<em>t</em> + 1) – Φ(<em>t</e
 
 <a id="b42"></a>
 
-f(x<sup>(t)</sup>) − f(x<sup>\*</sup>) ≤ B − Φ(t + 1) + Φ(t).  (33.23)
+$$
+f(x^{(t)}) - f(x^{*}) \le  B - \Phi (t + 1) + \Phi (t).\tag{33.23}
+$$
 
 <a id="b43"></a>
 
@@ -278,7 +288,9 @@ From line 4 in GRADIENT-DESCENT, we know that
 
 <a id="b61"></a>
 
-x<sup>(t+1)</sup> − x<sup>(t)</sup> = −γ · (∇f)(x<sup>(t)</sup>),  (33.28)
+$$
+x^{(t+1)} - x^{(t)} = -\gamma  \cdot  (∇f)(x^{(t)}),\allowbreak \tag{33.28}
+$$
 
 <a id="b62"></a>
 
@@ -286,7 +298,9 @@ and so we would like to rewrite equation (33.27) to have <strong>x</strong><sup>
 
 <a id="b63"></a>
 
-‖a + b‖<sup>2</sup> − ‖a‖<sup>2</sup> = 2〈b, a〉 + ‖b‖<sup>2</sup>.  (33.29)
+$$
+\Vert a + b\Vert ^{2} - \Vert a\Vert ^{2} = 2\langle b,\allowbreak  a\rangle  + \Vert b\Vert ^{2}.\tag{33.29}
+$$
 
 <a id="b64"></a>
 
@@ -312,7 +326,11 @@ We can now proceed to bound <em>p</em>(<em>t</em>). By the bound on the potentia
 
 <a id="b69"></a>
 
-$\begin{aligned}p(t)&= f(\mathbf{x}^{(t)})-f(\mathbf{x}^*)+\Phi(t+1)-\Phi(t)&& \text{(by equation (33.22))}\\&\le f(\mathbf{x}^{(t)})-f(\mathbf{x}^*)-(f(\mathbf{x}^{(t)})-f(\mathbf{x}^*))+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2\\&\qquad \text{(by inequality (33.31))}\\&=\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2\\&\le \frac{\gamma L^2}{2}&& \text{(by inequality (33.21))}.\end{aligned}$ ▪
+$$
+\begin{aligned}p(t)&= f(\mathbf{x}^{(t)})-f(\mathbf{x}^*)+\Phi(t+1)-\Phi(t)&& \text{(by equation (33.22))}\\&\le f(\mathbf{x}^{(t)})-f(\mathbf{x}^*)-(f(\mathbf{x}^{(t)})-f(\mathbf{x}^*))+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2\\&\qquad \text{(by inequality (33.31))}\\&=\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2\\&\le \frac{\gamma L^2}{2}&& \text{(by inequality (33.21))}.\end{aligned}
+$$
+
+▪
 
 <a id="b70"></a>
 
@@ -456,7 +474,7 @@ A 1-dimensional function is convex when its second derivative is positive. The e
 <a id="b100"></a>
 
 $$
-(\nabla^2 f)(\mathbf{x})=\begin{pmatrix}\dfrac{\partial^2 f}{\partial x_1\partial x_1}&\dfrac{\partial^2 f}{\partial x_1\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_1\partial x_n}\\[5pt]\dfrac{\partial^2 f}{\partial x_2\partial x_1}&\dfrac{\partial^2 f}{\partial x_2\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_2\partial x_n}\\ \vdots&\vdots&\ddots&\vdots\\[4pt]\dfrac{\partial^2 f}{\partial x_n\partial x_1}&\dfrac{\partial^2 f}{\partial x_n\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_n\partial x_n}\end{pmatrix}.
+(\nabla^2 f)(\mathbf{x})=\begin{bmatrix}\dfrac{\partial^2 f}{\partial x_1\partial x_1}&\dfrac{\partial^2 f}{\partial x_1\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_1\partial x_n}\\[5pt]\dfrac{\partial^2 f}{\partial x_2\partial x_1}&\dfrac{\partial^2 f}{\partial x_2\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_2\partial x_n}\\ \vdots&\vdots&\ddots&\vdots\\[4pt]\dfrac{\partial^2 f}{\partial x_n\partial x_1}&\dfrac{\partial^2 f}{\partial x_n\partial x_2}&\cdots&\dfrac{\partial^2 f}{\partial x_n\partial x_n}\end{bmatrix}.
 $$
 
 <a id="b101"></a>

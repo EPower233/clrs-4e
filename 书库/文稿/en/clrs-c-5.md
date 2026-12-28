@@ -32,7 +32,11 @@ $$
 
 <a id="b6"></a>
 
-$\begin{aligned}\Pr\{X\ge k\}&=\Pr\{\text{there exists } S\subseteq\{1,2,\ldots,n\}:|S|=k\text{ and }A_S\}\\&=\Pr\left\{\bigcup_{S\subseteq\{1,2,\ldots,n\}:|S|=k}A_S\right\}\\&\le\sum_{S\subseteq\{1,2,\ldots,n\}:|S|=k}\Pr\{A_S\}\qquad\text{(by inequality (C.21) on page 1190)}\\&=\binom nk p^k.\end{aligned}$ ▪
+$$
+\begin{aligned}\Pr\{X\ge k\}&=\Pr\{\text{there exists } S\subseteq\{1,2,\ldots,n\}:|S|=k\text{ and }A_S\}\\&=\Pr\left\{\bigcup_{S\subseteq\{1,2,\ldots,n\}:|S|=k}A_S\right\}\\&\le\sum_{S\subseteq\{1,2,\ldots,n\}:|S|=k}\Pr\{A_S\}\qquad\text{(by inequality (C.21) on page 1190)}\\&=\binom nk p^k.\end{aligned}
+$$
+
+▪
 
 <a id="b7"></a>
 
@@ -48,7 +52,11 @@ Consider a sequence of <em>n</em> Bernoulli trials, where success occurs with pr
 
 <a id="b10"></a>
 
-$\begin{aligned}\Pr\{X\le k\}&=\sum_{i=0}^k b(i;n,p)\\&\le\binom n{n-k}(1-p)^{n-k}\\&=\binom nk(1-p)^{n-k}.\end{aligned}$ ▪
+$$
+\begin{aligned}\Pr\{X\le k\}&=\sum_{i=0}^k b(i;n,p)\\&\le\binom n{n-k}(1-p)^{n-k}\\&=\binom nk(1-p)^{n-k}.\end{aligned}
+$$
+
+▪
 
 <a id="b11"></a>
 
@@ -94,7 +102,9 @@ it follows that
 
 <a id="b20"></a>
 
-b(<em>i</em> − 1; <em>n</em>, <em>p</em>) &lt; <em>xb</em>(<em>i</em>; <em>n</em>, <em>p</em>)
+$$
+b(i - 1; n,\allowbreak  p) < xb(i; n,\allowbreak  p)
+$$
 
 <a id="b21"></a>
 
@@ -102,7 +112,9 @@ for 0 &lt; <em>i</em> ≤ <em>k</em>. Iteratively applying this inequality <em>k
 
 <a id="b22"></a>
 
-<em>b</em>(<em>i</em>; <em>n</em>, <em>p</em>) &lt; <em>x</em><sup><em>k</em>−<em>i</em></sup> <em>b</em>(<em>k</em>; <em>n</em>, <em>p</em>)
+$$
+b(i; n,\allowbreak  p) < x^{k-i} b(k; n,\allowbreak  p)
+$$
 
 <a id="b23"></a>
 
@@ -110,7 +122,11 @@ for 0 ≤ <em>i</em> &lt; <em>k</em>, and hence
 
 <a id="b24"></a>
 
-$\begin{aligned}\sum_{i=0}^{k-1}b(i;n,p)&<\sum_{i=0}^{k-1} x^{k-i}b(k;n,p)\\&<b(k;n,p)\sum_{i=1}^\infty x^i\\&=\frac{x}{1-x}b(k;n,p)\\&=\frac{kq/((n-k)p)}{((n-k)p-kq)/((n-k)p)}b(k;n,p)\\&=\frac{kq}{np-kp-kq}b(k;n,p)\\&=\frac{kq}{np-k}b(k;n,p).\end{aligned}$ ▪
+$$
+\begin{aligned}\sum_{i=0}^{k-1}b(i;n,p)&<\sum_{i=0}^{k-1} x^{k-i}b(k;n,p)\\&<b(k;n,p)\sum_{i=1}^\infty x^i\\&=\frac{x}{1-x}b(k;n,p)\\&=\frac{\frac{kq}{((n-k)p)}}{\frac{((n-k)p-kq)}{((n-k)p)}}b(k;n,p)\\&=\frac{kq}{np-kp-kq}b(k;n,p)\\&=\frac{kq}{np-k}b(k;n,p).\end{aligned}
+$$
+
+▪
 
 <a id="b25"></a>
 
@@ -127,7 +143,7 @@ Consider a sequence of <em>n</em> Bernoulli trials, where success occurs with pr
 <a id="b28"></a>
 
 $$
-\begin{aligned}\frac{kq}{np-k}&\le\frac{(np/2)q}{np-(np/2)}\\&=\frac{(np/2)q}{np/2}\\&\le1,\end{aligned}\tag{C.46}
+\begin{aligned}\frac{kq}{np-k}&\le\frac{\left(\frac{np}{2}\right)q}{np-\left(\frac{np}{2}\right)}\\&=\frac{\left(\frac{np}{2}\right)q}{\frac{np}{2}}\\&\le1,\end{aligned}\tag{C.46}
 $$
 
 <a id="b29"></a>
@@ -147,7 +163,7 @@ Thus we have
 <a id="b32"></a>
 
 $$
-\begin{aligned}\frac{\Pr\{X<k\}}{\Pr\{X<k+1\}}&=\frac{\sum_{i=0}^{k-1}b(i;n,p)}{\sum_{i=0}^k b(i;n,p)}\\&=\frac{\sum_{i=0}^{k-1}b(i;n,p)}{\sum_{i=0}^{k-1}b(i;n,p)+b(k;n,p)}\\&<1/2,\end{aligned}
+\begin{aligned}\frac{\Pr\{X<k\}}{\Pr\{X<k+1\}}&=\frac{\sum_{i=0}^{k-1}b(i;n,p)}{\sum_{i=0}^k b(i;n,p)}\\&=\frac{\sum_{i=0}^{k-1}b(i;n,p)}{\sum_{i=0}^{k-1}b(i;n,p)+b(k;n,p)}\\&<\frac{1}{2},\end{aligned}
 $$
 
 <a id="b33"></a>
@@ -168,7 +184,11 @@ Consider a sequence of <em>n</em> Bernoulli trials, where success occurs with pr
 
 <a id="b37"></a>
 
-$\begin{aligned}\Pr\{X>k\}&=\sum_{i=k+1}^n b(i;n,p)\\&<\frac{(n-k)p}{k-np}b(k;n,p).\end{aligned}$ ▪
+$$
+\begin{aligned}\Pr\{X>k\}&=\sum_{i=k+1}^n b(i;n,p)\\&<\frac{(n-k)p}{k-np}b(k;n,p).\end{aligned}
+$$
+
+▪
 
 <a id="b38"></a>
 
@@ -202,7 +222,9 @@ $$
 
 <a id="b45"></a>
 
-Pr{X − μ ≥ r} = Pr{e<sup>α(X−μ)</sup> ≥ e<sup>αr</sup>},  (C.47)
+$$
+\Pr \{ X - μ \ge  r\}  = \Pr \{ e^{\alpha (X-μ)} \ge  e^{\alpha r}\} ,\allowbreak \tag{C.47}
+$$
 
 <a id="b46"></a>
 
@@ -210,7 +232,9 @@ where we will determine <em>α</em> later. Using Markov’s inequality (C.34), w
 
 <a id="b47"></a>
 
-Pr{e<sup>α(X−μ)</sup> ≥ e<sup>αr</sup>} ≤ E\[e<sup>α(X−μ)</sup>\] e<sup>−αr</sup>,  (C.48)
+$$
+\Pr \{ e^{\alpha (X-μ)} \ge  e^{\alpha r}\}  \le  E[e^{\alpha (X-μ)}] e^{-\alpha r},\allowbreak \tag{C.48}
+$$
 
 <a id="b48"></a>
 
@@ -278,7 +302,9 @@ since μ = ∑<sub>i=1</sub><sup>n</sup> p<sub>i</sub>. Therefore, from equation
 
 <a id="b61"></a>
 
-Pr{X − μ ≥ r} ≤ exp(μe<sup>α</sup> − αr).  (C.51)
+$$
+\Pr \{ X - μ \ge  r\}  \le  \exp (μe^{\alpha } - \alpha r).\tag{C.51}
+$$
 
 <a id="b62"></a>
 
@@ -286,7 +312,11 @@ Choosing <em>α</em> = ln(<em>r</em>/<em>μ</em>) (see [Exercise C.5-7](clrs-c-5
 
 <a id="b63"></a>
 
-$\begin{aligned}\Pr\{X-\mu\ge r\}&\le\exp(\mu e^{\ln(r/\mu)}-r\ln(r/\mu))\\&=\exp(r-r\ln(r/\mu))\\&=\frac{e^r}{(r/\mu)^r}\\&=\left(\frac{\mu e}r\right)^r.\end{aligned}$ ▪
+$$
+\begin{aligned}\Pr\{X-\mu\ge r\}&\le\exp\left(\mu e^{\ln\left(\frac{r}{\mu}\right)}-r\ln\left(\frac{r}{\mu}\right)\right)\\&=\exp\left(r-r\ln\left(\frac{r}{\mu}\right)\right)\\&=\frac{e^r}{\left(\frac{r}{\mu}\right)^r}\\&=\left(\frac{\mu e}r\right)^r.\end{aligned}
+$$
+
+▪
 
 <a id="b64"></a>
 
@@ -329,7 +359,7 @@ $$
 <a id="b73"></a>
 
 $$
-\sum_{i=0}^{k-1}\binom ni a^i<(a+1)^n\,\frac{k}{na-k(a+1)}\,b(k;n,a/(a+1))
+\sum_{i=0}^{k-1}\binom ni a^i<(a+1)^n\,\frac{k}{na-k(a+1)}\,b\left(k;n,\frac{a}{(a+1)}\right)
 $$
 
 <a id="b74"></a>
@@ -368,7 +398,9 @@ $$
 
 <a id="b81"></a>
 
-$\text{for }r>n-np\,.$
+$$
+\text{for }r>n-np\,.
+$$
 
 <a id="b82"></a>
 
@@ -376,7 +408,9 @@ $\text{for }r>n-np\,.$
 
 <a id="b83"></a>
 
-Pr{X − μ ≥ r} ≤ e<sup>−r<sup>2</sup>/2n</sup>.
+$$
+\Pr \{ X - μ \ge r\} \le e^{-\frac{r^{2}}{2n}}.
+$$
 
 <a id="b84"></a>
 

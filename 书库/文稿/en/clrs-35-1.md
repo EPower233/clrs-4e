@@ -55,7 +55,9 @@ To see that APPROX-VERTEX-COVER returns a vertex cover that is at most twice the
 
 <a id="b10"></a>
 
-|C<sup>\*</sup>| ≥ |A|  (35.2)
+$$
+|C^{*}| \ge  |A|\tag{35.2}
+$$
 
 <a id="b11"></a>
 
@@ -63,7 +65,9 @@ on the size of an optimal vertex cover. Each execution of line 4 picks an edge f
 
 <a id="b12"></a>
 
-|C| = 2 |A|.  (35.3)
+$$
+|C| = 2 |A|.\tag{35.3}
+$$
 
 <a id="b13"></a>
 
@@ -71,7 +75,9 @@ Combining equations (35.2) and (35.3) yields
 
 <a id="b14"></a>
 
-$\begin{aligned}|C|&=2|A|\\&\le 2|C^*|,\end{aligned}$
+$$
+\begin{aligned}|C|&=2|A|\\&\le 2|C^*|,\end{aligned}
+$$
 
 <a id="b15"></a>
 

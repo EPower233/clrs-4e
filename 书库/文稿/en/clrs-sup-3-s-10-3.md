@@ -48,7 +48,9 @@ Therefore, `COMPACT-LIST-SEARCH`′ needs to check at least the next r − t pos
 
 <a id="b11"></a>
 
-t + (r − t) = r.
+$$
+t + (r - t) = r .
+$$
 
 <a id="b12"></a>
 
@@ -101,7 +103,7 @@ Thus,
 <a id="b23"></a>
 
 $$
-\mathrm{E}[X_{t}]=\sum^{n}_{r=1}\Pr\{X_{t}\ge r\}=\sum^{n}_{r=1}(1-r/n)^{t}.
+\mathrm{E}[X_{t}]=\sum^{n}_{r=1}\Pr\{X_{t}\ge r\}=\sum^{n}_{r=1}\left(1-\frac{r}{n}\right)^{t}.
 $$
 
 <a id="b24"></a>
@@ -121,7 +123,7 @@ $$
 <a id="b27"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X_t]&\le\sum_{r=1}^n(1-r/n)^t\quad\text{(from part (c))}\\&=\sum_{r=1}^n\frac{(n-r)^t}{n^t}\end{aligned}
+\begin{aligned}\mathrm{E}[X_t]&\le\sum_{r=1}^n\left(1-\frac{r}{n}\right)^t\quad\text{(from part (c))}\\&=\sum_{r=1}^n\frac{(n-r)^t}{n^t}\end{aligned}
 $$
 
 <a id="b28"></a>
@@ -136,7 +138,9 @@ $$
 
 <a id="b30"></a>
 
-O(t + n/t).
+$$
+O\left(t + \frac{n}{t}\right) .
+$$
 
 <a id="b31"></a>
 
@@ -145,7 +149,7 @@ O(t + n/t).
 <a id="b32"></a>
 
 $$
-O(\sqrt{n}+n/\sqrt{n})=O(\sqrt{n}).
+O\left(\sqrt{n}+\frac{n}{\sqrt{n}}\right)=O(\sqrt{n}).
 $$
 
 <a id="b33"></a>

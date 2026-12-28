@@ -105,7 +105,7 @@ Y<sub>i</sub> = I { 子句 i 得到满足},
 <a id="b25"></a>
 
 $$
-\begin{aligned}\mathrm E[Y]&=\mathrm E\left[\sum_{i=1}^{m}Y_i\right]\\&=\sum_{i=1}^{m}\mathrm E[Y_i]\qquad\text{（由期望的线性性）}\\&=\sum_{i=1}^{m}7/8\\&=7m/8.\end{aligned}
+\begin{aligned}\mathrm E[Y]&=\mathrm E\left[\sum_{i=1}^{m}Y_i\right]\\&=\sum_{i=1}^{m}\mathrm E[Y_i]\qquad\text{（由期望的线性性）}\\&=\sum_{i=1}^{m}\frac{7}{8}\\&=\frac{7m}{8}.\end{aligned}
 $$
 
 <a id="b26"></a>
@@ -279,7 +279,7 @@ APPROX-MIN-WEIGHT-VC(G, w)
 <a id="b65"></a>
 
 $$
-\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge1/2}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge1/2}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}
+\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge\frac{1}{2}}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge\frac{1}{2}}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}
 $$
 
 <a id="b66"></a>
@@ -288,7 +288,9 @@ $$
 
 <a id="b67"></a>
 
-w(C) ≤ 2z<sup>∗</sup> ≤ 2w(C<sup>∗</sup>),
+$$
+w(C) \le  2z^{∗} \le  2w(C^{∗}),\allowbreak
+$$
 
 <a id="b68"></a>
 

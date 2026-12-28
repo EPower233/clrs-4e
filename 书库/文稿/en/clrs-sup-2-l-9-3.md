@@ -43,7 +43,9 @@ After the call to `RANDOMIZED-PARTITION`, the array is partitioned into two suba
 
 <a id="b7"></a>
 
-q − p + 1.
+$$
+q - p + 1 .
+$$
 
 <a id="b8"></a>
 
@@ -162,7 +164,7 @@ A partitioning is helpful with probability ≥ 1/2.
 <a id="b36"></a>
 
 $$
-\begin{aligned}\frac{2(\lceil n/4\rceil-1)}{n}&\le \frac{2((n/4+1)-1)}{n}\quad\text{(inequailty (3.2))}\\&=\frac{n/2}{n}\\&=1/2.\end{aligned}
+\begin{aligned}\frac{2\left(\left\lceil \frac{n}{4}\right\rceil-1\right)}{n}&\le \frac{2\left(\left(\frac{n}{4}+1\right)-1\right)}{n}\quad\text{(inequailty (3.2))}\\&=\frac{\frac{n}{2}}{n}\\&=\frac{1}{2}.\end{aligned}
 $$
 
 <a id="b37"></a>
@@ -191,7 +193,9 @@ The expected running time of `RANDOMIZED-SELECT` is Θ(n).
 
 <a id="b43"></a>
 
-$(3/4)|A^{(h_{k}-1)}|=(3/4)n_{k-1}$ for k = 1, 2, …, m.
+$$
+\frac34\left|A^{(h_k-1)}\right|=\frac34n_{k-1},\qquad k=1,2,\ldots,m.
+$$
 
 <a id="b44"></a>
 

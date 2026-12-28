@@ -30,7 +30,9 @@ $$
 
 <a id="b6"></a>
 
-E<sub>f</sub> = {(u, v) ∈ V × V: c<sub>f</sub>(u, v) &gt; 0}.
+$$
+E_{f} = \{ (u,\allowbreak  v) \in  V \times  V: c_{f}(u,\allowbreak  v) > 0\} .
+$$
 
 <a id="b7"></a>
 
@@ -198,7 +200,9 @@ S = {v ∈ V: 存在路径 s ⇝ v，所在的图为 G<sub>f</sub>},
 
 <a id="b47"></a>
 
-T = V − S.
+$$
+T = V - S.
+$$
 
 <a id="b48"></a>
 
@@ -214,7 +218,9 @@ T = V − S.
 
 <a id="b51"></a>
 
-(u, v) ∈ E<sub>f</sub> ⇒ v ∈ S.
+$$
+(u,\allowbreak  v) \in  E_{f} ⇒ v \in  S .
+$$
 
 <a id="b52"></a>
 
@@ -343,7 +349,9 @@ Edmonds-Karp 算法的运行时间为 O(VE<sup>2</sup>)。
 
 <a id="b80"></a>
 
-(u, v) ∉ E<sub>f</sub>.
+$$
+(u,\allowbreak  v) \notin  E_{f} .
+$$
 
 <a id="b81"></a>
 
@@ -419,7 +427,9 @@ Edmonds-Karp 算法执行 O(VE) 次增广。
 
 <a id="b98"></a>
 
-δ<sub>f</sub>(s, u) + 1.
+$$
+δ_{f}(s,\allowbreak  u) + 1 .
+$$
 
 <a id="b99"></a>
 

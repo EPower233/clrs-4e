@@ -8,4 +8,6 @@ When all elements of array A have the same value, every split of partition yield
 
 <a id="b1"></a>
 
-T(n) = T(n − 1) + Θ(n) = Θ(n<sup>2</sup>).
+$$
+T(n) = T(n - 1) + \Theta (n) = \Theta (n^{2}) .
+$$

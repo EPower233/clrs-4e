@@ -93,7 +93,9 @@ We next show that <em>T</em>′ is a minimum spanning tree. Since (<em>u</em>, <
 
 <a id="b20"></a>
 
-<em>w</em>(<em>T</em>′) = <em>w</em>(<em>T</em>) − <em>w</em>(<em>x</em>, <em>y</em>) + <em>w</em>(<em>u</em>, <em>v</em>)<br>≤ <em>w</em>(<em>T</em>).
+$$
+\begin{aligned}w(T') &= w(T) - w(x,\allowbreak  y) + w(u,\allowbreak  v)\\&\le  w(T).\end{aligned}
+$$
 
 <a id="b21"></a>
 

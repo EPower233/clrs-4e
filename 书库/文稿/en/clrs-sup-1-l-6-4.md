@@ -37,7 +37,9 @@ Building a max-heap by calling `BUILD-MAX-HEAP`(A, 10) on the following unsorted
 
 <a id="b7"></a>
 
-A\[3\], A\[2\], A\[1\].
+$$
+A[3] ,  A[2] ,  A[1] .
+$$
 
 <a id="b8"></a>
 
@@ -92,12 +94,14 @@ Evaluate the last summation by substituting x = 1/2 in the formula (A.11) $\left
 <a id="b20"></a>
 
 $$
-\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{1/2}{(1-1/2)^2}\end{aligned}
+\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}\end{aligned}
 $$
 
 <a id="b21"></a>
 
+$$
 = 2.
+$$
 
 <a id="b22"></a>
 

@@ -32,7 +32,9 @@ Let’s suppose for the moment that we know what was the last operation used to 
 
 <a id="b7"></a>
 
-c\[i, j\] = c\[i − 1, j\] + Q<sub>D</sub>.
+$$
+c[i,\allowbreak  j] = c[i - 1,\allowbreak  j] + Q_{D} .
+$$
 
 <a id="b8"></a>
 
@@ -40,7 +42,9 @@ c\[i, j\] = c\[i − 1, j\] + Q<sub>D</sub>.
 
 <a id="b9"></a>
 
-c\[i, j\] = c\[i, j − 1\] + Q<sub>I</sub>.
+$$
+c[i,\allowbreak  j] = c[i,\allowbreak  j - 1] + Q_{I} .
+$$
 
 <a id="b10"></a>
 
@@ -48,7 +52,9 @@ c\[i, j\] = c\[i, j − 1\] + Q<sub>I</sub>.
 
 <a id="b11"></a>
 
-c\[m, n\] = min {c\[i, n\]: 0 ≤ i &lt; m} + Q<sub>K</sub>.
+$$
+c[m,\allowbreak  n] = \min  \{ c[i,\allowbreak  n]: 0 \le  i < m\}  + Q_{K}.
+$$
 
 <a id="b12"></a>
 

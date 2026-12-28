@@ -6,15 +6,23 @@ let menu,contents,toc,outline,modal,media,outlineHome
 // Separate project sites share their GitHub Pages origin. Keep both HTML
 // entry points in the same directory on one key and preserve offline data.
 const settingsName='epower:cs-library:1'+(location.protocol==='file:'?'':':'+new URL('.',location.href).pathname)
-const defaults={mode:'zh',size:16,leading:1.75,face:'sans',width:'standard',tone:'day',nav:true,margin:true,spots:{},recent:{},marks:{},last:null,zoom:1}
+const defaults={mode:'zh',size:17,leading:1.86,face:'sans',width:'standard',tone:'day',nav:true,margin:true,spots:{},recent:{},marks:{},last:null,zoom:1}
 let opts={...defaults}
 try {Object.assign(opts,JSON.parse(localStorage.getItem(settingsName)||'{}'))}catch(e){}
 if(!opts.pressVersion){
  if(opts.size===18&&opts.leading===1.85&&opts.face==='serif'){
-  opts.size=16;opts.leading=1.75;opts.face='sans'
+  opts.size=defaults.size;opts.leading=defaults.leading;opts.face='sans'
   if(opts.mode==='bi')opts.mode='zh'
  }
  opts.pressVersion=2
+}
+// Bring forward the previous stock setting only. Keep custom reading choices.
+if(opts.pressVersion===2){
+ if(opts.size===16&&opts.leading===1.75&&opts.face==='sans'){
+  opts.size=defaults.size;opts.leading=defaults.leading
+ }
+ if(opts.leading===1.85)opts.leading=1.86
+ opts.pressVersion=3
 }
 let memoryWarning=false
 function save(){try{localStorage.setItem(settingsName,JSON.stringify(opts))}catch(e){if(!memoryWarning){memoryWarning=true;toast('此浏览器暂不允许保存本地阅读记录')}}}
@@ -833,7 +841,7 @@ function showPrefs(){
  popup('阅读设置',`<div class="pref"><span>正文字号</span><div class="size-step">${btn('size:-1','minus','缩小字号')}<b>${opts.size}</b>${btn('size:1','plus','增大字号')}</div></div>
  ${row('正文语言','mode',['中文','English','对照'],['zh','en','bi'])}
  ${row('字体','face',['衬线','无衬线'],['serif','sans'])}
- ${row('行距','leading',['紧凑','标准','舒展','宽松'],[1.58,1.75,1.85,2.08])}
+ ${row('行距','leading',['紧凑','适中','标准','宽松'],[1.58,1.75,1.86,2.08])}
  ${row('栏宽','width',['窄','标准','宽'],['narrow','standard','broad'])}
  ${row('纸色','tone',['白昼','暖纸','深色'],['day','cream','dark'])}
  ${row('边注','margin',['展开','折叠'],[true,false])}

@@ -24,4 +24,6 @@ The total time is O(V + E lg V), as follows. The time to sort |E| edges by weigh
 
 <a id="b5"></a>
 
-O(E lg V + V + E) = O(V + E lg V).
+$$
+O(E \lg  V + V + E) = O(V + E \lg  V) .
+$$

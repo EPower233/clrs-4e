@@ -25,7 +25,7 @@ We now show that each such move increases the number of collisions, so that all 
 <a id="b5"></a>
 
 $$
-\begin{aligned}u_j&<u_k+1\\ 2u_j&<2u_k+2\\ -u_k&<u_k-2u_j+2\\ u_j^2-u_j+u_k^2-u_k&<u_j^2-3u_j+2+u_k^2+u_k\\ u_j(u_j-1)+u_k(u_k-1)&<(u_j-1)(u_j-2)+(u_k+1)u_k\\ u_j(u_j-1)/2+u_k(u_k-1)/2&<(u_j-1)(u_j-2)/2+(u_k+1)u_k/2.\end{aligned}
+\begin{aligned}u_j&<u_k+1\\ 2u_j&<2u_k+2\\ -u_k&<u_k-2u_j+2\\ u_j^2-u_j+u_k^2-u_k&<u_j^2-3u_j+2+u_k^2+u_k\\ u_j(u_j-1)+u_k(u_k-1)&<(u_j-1)(u_j-2)+(u_k+1)u_k\\ \frac{u_j(u_j-1)}{2}+\frac{u_k(u_k-1)}{2}&<\frac{(u_j-1)(u_j-2)}{2}+\frac{(u_k+1)u_k}{2}.\end{aligned}
 $$
 
 <a id="b6"></a>
@@ -39,7 +39,7 @@ By the above lemma, for any hash function, the total number of collisions must b
 <a id="b8"></a>
 
 $$
-\begin{aligned}\frac{q(u/q)(u/q-1)/2}{u(u-1)/2}&=\frac{u/q-1}{u-1}\\&>\frac{u/q-1}{u}\\&=\frac{1}{q}-\frac{1}{u}.\end{aligned}
+\begin{aligned}\frac{\frac{q\left(\frac{u}{q}\right)\left(\frac{u}{q}-1\right)}{2}}{\frac{u(u-1)}{2}}&=\frac{\frac{u}{q}-1}{u-1}\\&>\frac{\frac{u}{q}-1}{u}\\&=\frac{1}{q}-\frac{1}{u}.\end{aligned}
 $$
 
 <a id="b9"></a>

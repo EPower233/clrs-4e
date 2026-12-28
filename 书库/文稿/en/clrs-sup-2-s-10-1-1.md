@@ -8,7 +8,9 @@ We can construct the binary representation of the (lg m + lg n)-bit index as
 
 <a id="b1"></a>
 
-⟨i<sub>lgm−1</sub>, j<sub>lg n−1</sub>, i<sub>lgm−2</sub>, …, i<sub>0</sub>, j<sub>lg n−2</sub>, …, j<sub>0</sub>⟩.
+$$
+\langle i_{\mathrm{lgm}-1},\allowbreak  j_{\lg  n-1},\allowbreak  i_{\mathrm{lgm}-2},\allowbreak  \ldots ,\allowbreak  i_{0},\allowbreak  j_{\lg  n-2},\allowbreak  \ldots ,\allowbreak  j_{0}\rangle .
+$$
 
 <a id="b2"></a>
 

@@ -42,7 +42,15 @@ RSA 公钥密码体制所依据的是，寻找大素数相当容易，而将两�
 
 <a id="b9"></a>
 
-M = S<sub>A</sub>(P<sub>A</sub>(M)),  (31.35)<br>M = P<sub>A</sub>(S<sub>A</sub>(M))  (31.36)
+$$
+M = S_{A}(P_{A}(M)),\allowbreak \tag{31.35}
+$$
+
+
+
+$$
+M = P_{A}(S_{A}(M))\tag{31.36}
+$$
 
 <a id="b10"></a>
 
@@ -146,7 +154,9 @@ M = S<sub>A</sub>(P<sub>A</sub>(M)),  (31.35)<br>M = P<sub>A</sub>(S<sub>A</
 
 <a id="b35"></a>
 
-P(M) = M<sup>e</sup> mod n.  (31.37)
+$$
+P(M) = M^{e} \bmod  n.\tag{31.37}
+$$
 
 <a id="b36"></a>
 
@@ -154,7 +164,9 @@ P(M) = M<sup>e</sup> mod n.  (31.37)
 
 <a id="b37"></a>
 
-S(C) = C<sup>d</sup> mod n.  (31.38)
+$$
+S(C) = C^{d} \bmod  n.\tag{31.38}
+$$
 
 <a id="b38"></a>
 
@@ -178,7 +190,9 @@ RSA 等式 (31.37) 和 (31.38) 定义了 ℤ<sub><em>n</em></sub> 上互为逆�
 
 <a id="b43"></a>
 
-<em>P</em>(<em>S</em>(<em>M</em>)) = <em>S</em>(<em>P</em>(<em>M</em>)) = <em>M</em><sup><em>ed</em></sup> (mod <em>n</em>).
+$$
+P(S(M)) = S(P(M)) = M^{ed} (\bmod  n) .
+$$
 
 <a id="b44"></a>
 
@@ -186,7 +200,9 @@ RSA 等式 (31.37) 和 (31.38) 定义了 ℤ<sub><em>n</em></sub> 上互为逆�
 
 <a id="b45"></a>
 
-<em>ed</em> = 1 + <em>k</em>(<em>p</em> – 1)(<em>q</em> – 1)
+$$
+ed = 1 + k(p - 1)(q - 1)
+$$
 
 <a id="b46"></a>
 
@@ -202,7 +218,9 @@ RSA 等式 (31.37) 和 (31.38) 定义了 ℤ<sub><em>n</em></sub> 上互为逆�
 
 <a id="b49"></a>
 
-<em>M</em><sup><em>ed</em></sup> = <em>M</em> (mod <em>p</em>)
+$$
+M^{ed} = M (\bmod  p)
+$$
 
 <a id="b50"></a>
 
@@ -210,7 +228,9 @@ RSA 等式 (31.37) 和 (31.38) 定义了 ℤ<sub><em>n</em></sub> 上互为逆�
 
 <a id="b51"></a>
 
-<em>M</em><sup><em>ed</em></sup> = <em>M</em> (mod <em>q</em>)
+$$
+M^{ed} = M (\bmod  q)
+$$
 
 <a id="b52"></a>
 
@@ -218,7 +238,9 @@ RSA 等式 (31.37) 和 (31.38) 定义了 ℤ<sub><em>n</em></sub> 上互为逆�
 
 <a id="b53"></a>
 
-<em>M</em><sup><em>ed</em></sup> = <em>M</em> (mod <em>n</em>)
+$$
+M^{ed} = M (\bmod  n)
+$$
 
 <a id="b54"></a>
 
@@ -262,7 +284,9 @@ The security of the RSA cryptosystem rests in large part on the difficulty of fa
 
 <a id="b64"></a>
 
-<em>P</em><sub><em>A</em></sub>(<em>M</em><sub>1</sub>)<em>P</em><sub><em>A</em></sub>(<em>M</em><sub>2</sub>) = <em>P</em><sub><em>A</em></sub>(<em>M</em><sub>1</sub><em>M</em><sub>2</sub>) (mod <em>n</em>).
+$$
+P_{A}(M_{1})P_{A}(M_{2}) = P_{A}(M_{1}M_{2}) (\bmod  n).
+$$
 
 <a id="b65"></a>
 

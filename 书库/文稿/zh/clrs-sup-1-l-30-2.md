@@ -83,7 +83,7 @@ $$
 <a id="b19"></a>
 
 $$
-\begin{pmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{pmatrix}\begin{pmatrix}a_0\\a_1\\\vdots\\a_{n-1}\end{pmatrix}=\begin{pmatrix}y_0\\y_1\\\vdots\\y_{n-1}\end{pmatrix}.
+\begin{bmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{bmatrix}\begin{bmatrix}a_0\\a_1\\\vdots\\a_{n-1}\end{bmatrix}=\begin{bmatrix}y_0\\y_1\\\vdots\\y_{n-1}\end{bmatrix}.
 $$
 
 <a id="b20"></a>
@@ -110,7 +110,9 @@ $$
 
 <a id="b25"></a>
 
-(x<sub>1</sub>, y<sub>1</sub> + y′<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub> + y′<sub>n−1</sub>)}.
+$$
+(x_{1},\allowbreak  y_{1} + y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{n-1},\allowbreak  y_{n-1} + y'_{n-1})\} .
+$$
 
 <a id="b26"></a>
 
@@ -146,7 +148,9 @@ $$
 
 <a id="b34"></a>
 
-{(x<sub>0</sub>, y<sub>0</sub>y′<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>y′<sub>1</sub>), …, (x<sub>2n−1</sub>, y<sub>2n−1</sub>y′<sub>2n−1</sub>)}.
+$$
+\{ (x_{0},\allowbreak  y_{0}y'_{0}),\allowbreak  (x_{1},\allowbreak  y_{1}y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{2n-1},\allowbreak  y_{2n-1}y'_{2n-1})\} .
+$$
 
 <a id="b35"></a>
 

@@ -9,7 +9,7 @@ In all parts of this problem, we have a = 2 and b = 4, and thus $n^{\log_{b}a}=n
 <a id="b1"></a>
 
 $$
-n^{1/2}=\sqrt{n}.
+n^{\frac{1}{2}}=\sqrt{n}.
 $$
 
 <a id="b2"></a>
@@ -19,7 +19,7 @@ $$
 <a id="b3"></a>
 
 $$
-T(n)=\Theta(n^{1/2})=\Theta(\sqrt{n}).
+T(n)=\Theta\left(n^{\frac{1}{2}}\right)=\Theta(\sqrt{n}).
 $$
 
 <a id="b4"></a>

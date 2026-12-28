@@ -18,7 +18,9 @@ $$
 
 <a id="b3"></a>
 
-= (l.freq ⋅ d<sub>T</sub>(l)) + (r.freq ⋅ d<sub>T</sub>(r))
+$$
+= (l.\mathrm{freq} \cdot  d_{T}(l)) + (r.\mathrm{freq} \cdot  d_{T}(r))
+$$
 
 <a id="b4"></a>
 
@@ -28,7 +30,9 @@ $$
 
 <a id="b5"></a>
 
+$$
 = B(T).
+$$
 
 <a id="b6"></a>
 
@@ -42,11 +46,15 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle =\sum_{c\in C(L)}c.\mathit{freq}\cdot(d_{L}(c)+1)+\sum_{c\in C(R)}c.\mathit{freq}\cdot(d_{R}(c)+1)$
+$$
+\displaystyle =\sum_{c\in C(L)}c.\mathit{freq}\cdot(d_{L}(c)+1)+\sum_{c\in C(R)}c.\mathit{freq}\cdot(d_{R}(c)+1)
+$$
 
 <a id="b9"></a>
 
-$\displaystyle =\sum_{c\in C(L)}c.\mathit{freq}\cdot d_{L}(c)+\sum_{c\in C(R)}c.\mathit{freq}\cdot d_{R}(c)+\sum_{c\in C(L)}c.\mathit{freq}+\sum_{c\in C(R)}c.\mathit{freq}$
+$$
+\displaystyle =\sum_{c\in C(L)}c.\mathit{freq}\cdot d_{L}(c)+\sum_{c\in C(R)}c.\mathit{freq}\cdot d_{R}(c)+\sum_{c\in C(L)}c.\mathit{freq}+\sum_{c\in C(R)}c.\mathit{freq}
+$$
 
 <a id="b10"></a>
 

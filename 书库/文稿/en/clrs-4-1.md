@@ -53,7 +53,7 @@ The divide step views each of the <em>n</em> × <em>n</em> matrices <em>A</em>, 
 <a id="b10"></a>
 
 $$
-A=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix}\,,\quad B=\begin{pmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{pmatrix}\,,\quad C=\begin{pmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{pmatrix}\,.\tag{4.2}
+A=\begin{bmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{bmatrix}\,,\quad B=\begin{bmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{bmatrix}\,,\quad C=\begin{bmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{bmatrix}\,.\tag{4.2}
 $$
 
 <a id="b11"></a>
@@ -63,7 +63,7 @@ Then we can write the matrix product as
 <a id="b12"></a>
 
 $$
-\begin{aligned}\begin{pmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{pmatrix}&=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix}\begin{pmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{pmatrix}&\qquad&(4.3)\\&=\begin{pmatrix}A_{11}\cdot B_{11}+A_{12}\cdot B_{21}&A_{11}\cdot B_{12}+A_{12}\cdot B_{22}\\A_{21}\cdot B_{11}+A_{22}\cdot B_{21}&A_{21}\cdot B_{12}+A_{22}\cdot B_{22}\end{pmatrix}\,,&&(4.4)\end{aligned}
+\begin{aligned}\begin{bmatrix}C_{11}&C_{12}\\C_{21}&C_{22}\end{bmatrix}&=\begin{bmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{bmatrix}\begin{bmatrix}B_{11}&B_{12}\\B_{21}&B_{22}\end{bmatrix}&\qquad&(4.3)\\&=\begin{bmatrix}A_{11}\cdot B_{11}+A_{12}\cdot B_{21}&A_{11}\cdot B_{12}+A_{12}\cdot B_{22}\\A_{21}\cdot B_{11}+A_{22}\cdot B_{21}&A_{21}\cdot B_{12}+A_{22}\cdot B_{22}\end{bmatrix}\,,&&(4.4)\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -139,7 +139,9 @@ Thus, omitting the statement of the base case, our recurrence for the running ti
 
 <a id="b26"></a>
 
-T(n) = 8T(n/2) + Θ(1).  (4.9)
+$$
+T(n) = 8T\left(\frac{n}{2}\right) + \Theta (1).\tag{4.9}
+$$
 
 <a id="b27"></a>
 

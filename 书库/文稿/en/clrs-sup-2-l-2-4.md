@@ -369,7 +369,7 @@ Let T(n) = running time on a problem of size n.
 <a id="b81"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{if }n\le n_0,\\aT(n/b)+D(n)+C(n)&\text{otherwise}.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{if }n\le n_0,\\aT\left(\frac{n}{b}\right)+D(n)+C(n)&\text{otherwise}.\end{cases}
 $$
 
 <a id="b82"></a>
@@ -407,7 +407,7 @@ Since D(n) = Θ(1) and C(n) = Θ(n), summed together they give a function that i
 <a id="b90"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{if }n=1,\\2T(n/2)+\Theta(n)&\text{if }n>1.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{if }n=1,\\2T\left(\frac{n}{2}\right)+\Theta(n)&\text{if }n>1.\end{cases}
 $$
 
 <a id="b91"></a>
@@ -445,7 +445,7 @@ We can understand how to solve the merge-sort recurrence without the master theo
 <a id="b99"></a>
 
 $$
-T(n)=\begin{cases}c_1&\text{if }n=1,\\2T(n/2)+c_2n&\text{if }n>1.\end{cases}
+T(n)=\begin{cases}c_1&\text{if }n=1,\\2T\left(\frac{n}{2}\right)+c_2n&\text{if }n>1.\end{cases}
 $$
 
 <a id="b100"></a>

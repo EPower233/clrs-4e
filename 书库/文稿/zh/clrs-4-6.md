@@ -39,7 +39,7 @@
 <a id="b8"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{若 }0\le n<1\,,\\aT(n/b)+f(n)&\text{若 }n\ge1\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{若 }0\le n<1\,,\\aT\left(\frac{n}{b}\right)+f(n)&\text{若 }n\ge1\end{cases}
 $$
 
 <a id="b9"></a>
@@ -49,7 +49,7 @@ $$
 <a id="b10"></a>
 
 $$
-T(n)=\Theta(n^{\log_b a})+\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf(n/b^j)\,.\tag{4.18}
+T(n)=\Theta(n^{\log_b a})+\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf\left(\frac{n}{b^j}\right)\,.\tag{4.18}
 $$
 
 <a id="b11"></a>
@@ -68,7 +68,11 @@ $$
 
 <a id="b14"></a>
 
-$\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf(n/b^j)\,.$ ▪
+$$
+\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf\!\left(\frac{n}{b^j}\right)\,.
+$$
+
+▪
 
 <a id="b15"></a>
 
@@ -109,7 +113,7 @@ $\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf(n/b^j)\,.$ ▪
 <a id="b24"></a>
 
 $$
-g(n)=\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf(n/b^j)\,,\tag{4.19}
+g(n)=\sum_{j=0}^{\lfloor\log_b n\rfloor}a^jf\left(\frac{n}{b^j}\right)\,,\tag{4.19}
 $$
 
 <a id="b25"></a>
@@ -149,7 +153,7 @@ $$
 <a id="b33"></a>
 
 $$
-\begin{aligned}g(n)&=\Theta\left(\sum_{j=0}^{\lfloor\log_b n\rfloor} a^j\left(\frac{n}{b^j}\right)^{\log_b a}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\frac{a^j}{b^{j\log_b a}}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\left(\frac{\log_b(n/b^j)}{\log_b2}\right)^k\right)&&\text{（由第 66 页的式（3.19））}\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\left(\frac{\log_b n-j}{\log_b2}\right)^k\right)&&\begin{array}{l}\text{（由式（3.17）、（3.18）}\\\text{和（3.20））}\end{array}\\&=\Theta\left(\frac{n^{\log_b a}}{\log_b^k2}\sum_{j=0}^{\lfloor\log_b n\rfloor}(\log_b n-j)^k\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}(\log_b n-j)^k\right)&& (b>1\text{ 和 }k\text{ 均为常数})\,.\end{aligned}
+\begin{aligned}g(n)&=\Theta\left(\sum_{j=0}^{\lfloor\log_b n\rfloor} a^j\left(\frac{n}{b^j}\right)^{\log_b a}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\frac{a^j}{b^{j\log_b a}}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\lg^k\left(\frac{n}{b^j}\right)\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\left(\frac{\log_b\left(\frac{n}{b^j}\right)}{\log_b2}\right)^k\right)&&\text{（由第 66 页的式（3.19））}\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}\left(\frac{\log_b n-j}{\log_b2}\right)^k\right)&&\begin{array}{l}\text{（由式（3.17）、（3.18）}\\\text{和（3.20））}\end{array}\\&=\Theta\left(\frac{n^{\log_b a}}{\log_b^k2}\sum_{j=0}^{\lfloor\log_b n\rfloor}(\log_b n-j)^k\right)\\&=\Theta\left(n^{\log_b a}\sum_{j=0}^{\lfloor\log_b n\rfloor}(\log_b n-j)^k\right)&& (b>1\text{ 和 }k\text{ 均为常数})\,.\end{aligned}
 $$
 
 <a id="b34"></a>
@@ -173,7 +177,7 @@ $$
 <a id="b38"></a>
 
 $$
-\begin{aligned}g(n)&=\sum_{j=0}^{\lfloor\log_b n\rfloor} a^jf(n/b^j)\\&\le \sum_{j=0}^{\lfloor\log_b n\rfloor} c^jf(n)\\&\le f(n)\sum_{j=0}^{\infty}c^j\\&=f(n)\left(\frac{1}{1-c}\right)&&\text{(由第 1142 页的式（A.7），因为 }|c|<1)\\&=O(f(n))\,.\end{aligned}
+\begin{aligned}g(n)&=\sum_{j=0}^{\lfloor\log_b n\rfloor} a^jf\left(\frac{n}{b^j}\right)\\&\le \sum_{j=0}^{\lfloor\log_b n\rfloor} c^jf(n)\\&\le f(n)\sum_{j=0}^{\infty}c^j\\&=f(n)\left(\frac{1}{1-c}\right)&&\text{(由第 1142 页的式（A.7），因为 }|c|<1)\\&=O(f(n))\,.\end{aligned}
 $$
 
 <a id="b39"></a>
@@ -194,7 +198,9 @@ $$
 
 <a id="b43"></a>
 
-<em>T</em> (<em>n</em>) = <em>aT</em> (<em>n</em>/<em>b</em>) + <em>f</em> (<em>n</em>).
+$$
+T (n) = aT \left(\frac{n}{b}\right) + f (n).
+$$
 
 <a id="b44"></a>
 
@@ -225,7 +231,7 @@ $$
 <a id="b50"></a>
 
 $$
-\begin{aligned}T'(n)&=T(n_0n)\\&=\begin{cases}\Theta(1)&\text{若 }n_0n<n_0\,,\\aT(n_0n/b)+f(n_0n)&\text{若 }n_0n\ge n_0\end{cases}\\&=\begin{cases}\Theta(1)&\text{若 }n<1\,,\\aT'(n/b)+f'(n)&\text{若 }n\ge 1\,.\end{cases}\end{aligned}\tag{4.20}
+\begin{aligned}T'(n)&=T(n_0n)\\&=\begin{cases}\Theta(1)&\text{若 }n_0n<n_0\,,\\aT\left(\frac{n_0n}{b}\right)+f(n_0n)&\text{若 }n_0n\ge n_0\end{cases}\\&=\begin{cases}\Theta(1)&\text{若 }n<1\,,\\aT'\left(\frac{n}{b}\right)+f'(n)&\text{若 }n\ge 1\,.\end{cases}\end{aligned}\tag{4.20}
 $$
 
 <a id="b51"></a>
@@ -235,7 +241,7 @@ $$
 <a id="b52"></a>
 
 $$
-T'(n)=\Theta(n^{\log_b a})+\sum_{j=0}^{\lfloor\log_b n\rfloor} a^jf'(n/b^j)\,.\tag{4.21}
+T'(n)=\Theta(n^{\log_b a})+\sum_{j=0}^{\lfloor\log_b n\rfloor} a^jf'\left(\frac{n}{b^j}\right)\,.\tag{4.21}
 $$
 
 <a id="b53"></a>
@@ -259,7 +265,7 @@ $$
 <a id="b57"></a>
 
 $$
-\begin{aligned}T(n)&=T'(n/n_0)\\&=\Theta((n/n_0)^{\log_b a})+O((n/n_0)^{\log_b a})\\&=\Theta(n^{\log_b a})+O(n^{\log_b a})\\&=\Theta(n^{\log_b a})&&\text{（由思考题 3-5(b)）}\,,\end{aligned}
+\begin{aligned}T(n)&=T'\left(\frac{n}{n_0}\right)\\&=\Theta\left(\left(\frac{n}{n_0}\right)^{\log_b a}\right)+O\left(\left(\frac{n}{n_0}\right)^{\log_b a}\right)\\&=\Theta(n^{\log_b a})+O(n^{\log_b a})\\&=\Theta(n^{\log_b a})&&\text{（由思考题 3-5(b)）}\,,\end{aligned}
 $$
 
 <a id="b58"></a>
@@ -287,7 +293,7 @@ $$
 <a id="b63"></a>
 
 $$
-\begin{aligned}T(n)&=T'(n/n_0)\\&=\Theta((n/n_0)^{\log_b a})+\Theta((n/n_0)^{\log_b a}\lg^{k+1}(n/n_0))\\&=\Theta(n^{\log_b a})+\Theta(n^{\log_b a}\lg^{k+1}n)\\&=\Theta(n^{\log_b a}\lg^{k+1}n)&&\text{（由思考题 3-5(c)）}\,,\end{aligned}
+\begin{aligned}T(n)&=T'\left(\frac{n}{n_0}\right)\\&=\Theta\left(\left(\frac{n}{n_0}\right)^{\log_b a}\right)+\Theta\left(\left(\frac{n}{n_0}\right)^{\log_b a}\lg^{k+1}\left(\frac{n}{n_0}\right)\right)\\&=\Theta(n^{\log_b a})+\Theta(n^{\log_b a}\lg^{k+1}n)\\&=\Theta(n^{\log_b a}\lg^{k+1}n)&&\text{（由思考题 3-5(c)）}\,,\end{aligned}
 $$
 
 <a id="b64"></a>
@@ -310,7 +316,9 @@ $$
 
 <a id="b68"></a>
 
-$\begin{aligned}af'(n/b)&=af(n_0 n/b)\\&\le cf(n_0 n)\\&=cf'(n)\,.\end{aligned}$
+$$
+\begin{aligned}af'\left(\frac{n}{b}\right)&=af\left(\frac{n_0 n}{b}\right)\\&\le cf(n_0 n)\\&=cf'(n)\,.\end{aligned}
+$$
 
 <a id="b69"></a>
 
@@ -318,11 +326,15 @@ $\begin{aligned}af'(n/b)&=af(n_0 n/b)\\&\le cf(n_0 n)\\&=cf'(n)\,.\end{aligned}$
 
 <a id="b70"></a>
 
-$\begin{aligned}T(n)&=T'(n/n_0)\\&=\Theta((n/n_0)^{\log_b a})+\Theta(f'(n/n_0))\end{aligned}$
+$$
+\begin{aligned}T(n)&=T'\left(\frac{n}{n_0}\right)\\&=\Theta\left(\left(\frac{n}{n_0}\right)^{\log_b a}\right)+\Theta\left(f'\left(\frac{n}{n_0}\right)\right)\end{aligned}
+$$
 
 <a id="b71"></a>
 
-$\begin{aligned}{}&=\Theta(f'(n/n_0))\\&=\Theta(f(n))\,,\end{aligned}$
+$$
+\begin{aligned}{}&=\Theta\left(f'\left(\frac{n}{n_0}\right)\right)\\&=\Theta(f(n))\,,\end{aligned}
+$$
 
 <a id="b72"></a>
 
@@ -342,8 +354,8 @@ $\begin{aligned}{}&=\Theta(f'(n/n_0))\\&=\Theta(f(n))\,,\end{aligned}$
 
 <a id="b76"></a>
 
-★ 4.6-3 对 f(n) = Θ(n<sup>log<sub>b</sub> a</sup>/lg n)，证明式 (4.19) 中的和式的解为 g(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg lg n)。由此推断，主递归式 <em>T</em>
+★ 4.6-3 对 f(n) = Θ(n<sup>log<sub>b</sub> a</sup>/lg n)，证明式 (4.19) 中的和式的解为 g(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg lg n)。
 
 <a id="b77"></a>
 
-(<em>n</em>) 以 <em>f</em> (<em>n</em>) 为驱动函数时，解为 T(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg lg n)。
+由此推断，主递归式 <em>T</em>(<em>n</em>) 以 <em>f</em> (<em>n</em>) 为驱动函数时，解为 T(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg lg n)。

@@ -76,7 +76,9 @@ MAX-HEAPIFY(A, i)
 
 <a id="b15"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b16"></a>
 

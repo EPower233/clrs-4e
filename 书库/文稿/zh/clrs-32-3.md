@@ -60,7 +60,9 @@
 
 <a id="b13"></a>
 
-$\begin{aligned}\phi(\epsilon)&=q_0\,,\\\phi(wa)&=\delta(\phi(w),a)\quad\text{其中 }w\in\Sigma^*,\ a\in\Sigma\,.\end{aligned}$
+$$
+\begin{aligned}\phi(\epsilon)&=q_0\,,\\\phi(wa)&=\delta(\phi(w),a)\quad\text{其中 }w\in\Sigma^*,\ a\in\Sigma\,.\end{aligned}
+$$
 
 <a id="b14"></a>
 
@@ -76,7 +78,9 @@ $\begin{aligned}\phi(\epsilon)&=q_0\,,\\\phi(wa)&=\delta(\phi(w),a)\quad\text{�
 
 <a id="b17"></a>
 
-σ(x) = max {k : P\[: k\] ⊐ x}.  (32.3)
+$$
+\sigma (x) = \max  \{ k : P[: k] ⊐ x\} .\tag{32.3}
+$$
 
 <a id="b18"></a>
 
@@ -110,7 +114,9 @@ $\begin{aligned}\phi(\epsilon)&=q_0\,,\\\phi(wa)&=\delta(\phi(w),a)\quad\text{�
 
 <a id="b24"></a>
 
-δ(q, a) = σ(P\[: q\]a).  (32.4)
+$$
+δ(q,\allowbreak  a) = \sigma (P[: q]a).\tag{32.4}
+$$
 
 <a id="b25"></a>
 
@@ -122,7 +128,9 @@ $\begin{aligned}\phi(\epsilon)&=q_0\,,\\\phi(wa)&=\delta(\phi(w),a)\quad\text{�
 
 <a id="b27"></a>
 
-ϕ(T\[: i\]) = σ(T\[: i\]).  (32.5)
+$$
+\phi (T[: i]) = \sigma (T[: i]).\tag{32.5}
+$$
 
 <a id="b28"></a>
 
@@ -215,11 +223,15 @@ FINITE-AUTOMATON-MATCHER(T, δ, n, m)
 
 <a id="b48"></a>
 
-<em>ϕ</em>(<em>T</em>\[:<em>i</em>\]) = <em>σ</em>(<em>T</em>\[:<em>i</em>\])
+$$
+\phi (T[:i]) = \sigma (T[:i])
+$$
 
 <a id="b49"></a>
 
-$\text{对 }i=0,1,\ldots,n\text{ 成立。}$
+$$
+\text{对 }i=0,1,\ldots,n\text{ 成立。}
+$$
 
 <a id="b50"></a>
 

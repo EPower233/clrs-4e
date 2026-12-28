@@ -22,7 +22,11 @@
 
 <a id="b4"></a>
 
-$\lim_{n\to\infty}\frac{\pi(n)}{n/\ln n}=1.$ ▪
+$$
+\lim_{n\to\infty}\frac{\pi(n)}{\frac{n}{\ln n}}=1.
+$$
+
+▪
 
 <a id="b5"></a>
 
@@ -38,7 +42,9 @@ $\lim_{n\to\infty}\frac{\pi(n)}{n/\ln n}=1.$ ▪
 
 <a id="b8"></a>
 
-n = p<sub>1</sub><sup>e<sub>1</sub></sup> p<sub>2</sub><sup>e<sub>2</sub></sup> ⋯ p<sub>r</sub><sup>e<sub>r</sub></sup>,
+$$
+n = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots  p_{r}^{e_{r}},\allowbreak
+$$
 
 <a id="b9"></a>
 
@@ -62,7 +68,9 @@ One simple approach to the problem of testing for primality is <strong><em>trial
 
 <a id="b14"></a>
 
-ℤ<sub>n</sub><sup>+</sup> = {1, 2, …, n − 1}.
+$$
+\mathbb{Z} _{n}^{+} = \{ 1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  n - 1\} .
+$$
 
 <a id="b15"></a>
 
@@ -74,7 +82,9 @@ One simple approach to the problem of testing for primality is <strong><em>trial
 
 <a id="b17"></a>
 
-a<sup>n−1</sup> = 1 (mod n).  (31.39)
+$$
+a^{n-1} = 1\quad (\bmod  n).\tag{31.39}
+$$
 
 <a id="b18"></a>
 
@@ -257,7 +267,9 @@ WITNESS(a, n)
 
 <a id="b57"></a>
 
-<em>x</em><sup><em>n</em>–1</sup> ≠ 1 (mod <em>n</em>).
+$$
+x^{n-1} \ne  1 (\bmod  n).
+$$
 
 <a id="b58"></a>
 
@@ -273,7 +285,9 @@ WITNESS(a, n)
 
 <a id="b61"></a>
 
-x<sup>n−1</sup> = 1 (mod n).  (31.40)
+$$
+x^{n-1} = 1\quad (\bmod  n).\tag{31.40}
+$$
 
 <a id="b62"></a>
 
@@ -285,7 +299,9 @@ x<sup>n−1</sup> = 1 (mod n).  (31.40)
 
 <a id="b64"></a>
 
-(<em>p</em> – 1)<em>p</em><sup><em>e</em>−1</sup> | <em>p</em><sup><em>e</em></sup> – 1.
+$$
+(p - 1)p^{e-1} | p^{e} - 1 .
+$$
 
 <a id="b65"></a>
 
@@ -301,7 +317,9 @@ x<sup>n−1</sup> = 1 (mod n).  (31.40)
 
 <a id="b68"></a>
 
-X = 〈a<sup>u</sup>, a<sup>2u</sup>, a<sup>2<sup>2</sup>u</sup>, …, a<sup>2<sup>t</sup>u</sup>〉
+$$
+X = \langle a^{u},\allowbreak  a^{2u},\allowbreak  a^{2^{2}u},\allowbreak  \ldots ,\allowbreak  a^{2^{t}u}\rangle
+$$
 
 <a id="b69"></a>
 
@@ -313,7 +331,9 @@ X = 〈a<sup>u</sup>, a<sup>2u</sup>, a<sup>2<sup>2</sup>u</sup>, …, a<sup>2<s
 
 <a id="b71"></a>
 
-v<sup>2<sup>j</sup>u</sup> = −1 (mod n).
+$$
+v^{2^{j}u} = -1\quad (\bmod  n).
+$$
 
 <a id="b72"></a>
 
@@ -321,7 +341,9 @@ v<sup>2<sup>j</sup>u</sup> = −1 (mod n).
 
 <a id="b73"></a>
 
-B = {x ∈ ℤ<sub>n</sub><sup>\*</sup> : x<sup>2<sup>j</sup>u</sup> = ±1 (mod n)}.
+$$
+B = \{ x \in  \mathbb{Z} _{n}^{*} : x^{2^{j}u} = ±1\quad (\bmod  n)\} .
+$$
 
 <a id="b74"></a>
 
@@ -333,7 +355,9 @@ B = {x ∈ ℤ<sub>n</sub><sup>\*</sup> : x<sup>2<sup>j</sup>u</sup> = ±1 (mo
 
 <a id="b76"></a>
 
-<em>w</em> = <em>v</em> (mod <em>n</em><sub>1</sub>),<br><em>w</em> = 1 (mod <em>n</em><sub>2</sub>).
+$$
+\begin{aligned}w &= v (\bmod  n_{1}),\allowbreak\\w &= 1 (\bmod  n_{2}).\end{aligned}
+$$
 
 <a id="b77"></a>
 
@@ -341,7 +365,9 @@ B = {x ∈ ℤ<sub>n</sub><sup>\*</sup> : x<sup>2<sup>j</sup>u</sup> = ±1 (mo
 
 <a id="b78"></a>
 
-w<sup>2<sup>j</sup>u</sup> = −1 (mod n<sub>1</sub>),<br>w<sup>2<sup>j</sup>u</sup> = 1 (mod n<sub>2</sub>).
+$$
+\begin{aligned}w^{2^{j}u} &= -1\quad (\bmod  n_{1}),\allowbreak\\w^{2^{j}u} &= 1\quad (\bmod  n_{2}).\end{aligned}
+$$
 
 <a id="b79"></a>
 
@@ -381,7 +407,15 @@ w<sup>2<sup>j</sup>u</sup> = −1 (mod n<sub>1</sub>),<br>w<sup>2<sup>j</sup>u
 
 <a id="b88"></a>
 
-Pr {<em>A</em>} ≈ 1/ln <em>n</em><br>≈ 1.443/<em>β</em>.
+$$
+\Pr \{ A\} ≈ \frac{1}{\ln n}
+$$
+
+
+
+$$
+≈ \frac{1.443}{\beta} .
+$$
 
 <a id="b89"></a>
 
@@ -394,7 +428,7 @@ Pr {<em>A</em>} ≈ 1/ln <em>n</em><br>≈ 1.443/<em>β</em>.
 <a id="b91"></a>
 
 $$
-\begin{aligned}\Pr\{A\mid B\}&=\frac{\Pr\{A\}\Pr\{B\mid A\}}{\Pr\{A\}\Pr\{B\mid A\}+\Pr\{\overline A\}\Pr\{B\mid\overline A\}}\\&\approx\frac{(1/\ln n)\cdot1}{(1/\ln n)\cdot1+(1-1/\ln n)\cdot2^{-s}}\\&\approx\frac1{1+2^{-s}(\ln n-1)}.\end{aligned}
+\begin{aligned}\Pr\{A\mid B\}&=\frac{\Pr\{A\}\Pr\{B\mid A\}}{\Pr\{A\}\Pr\{B\mid A\}+\Pr\{\overline A\}\Pr\{B\mid\overline A\}}\\&\approx\frac{\left(\frac{1}{\ln n}\right)\cdot1}{\left(\frac{1}{\ln n}\right)\cdot1+\left(1-\frac{1}{\ln n}\right)\cdot2^{-s}}\\&\approx\frac1{1+2^{-s}(\ln n-1)}.\end{aligned}
 $$
 
 <a id="b92"></a>
@@ -403,7 +437,15 @@ $$
 
 <a id="b93"></a>
 
-lg(ln <em>n</em> – 1) ≈ lg(<em>β</em>/1.443)<br>≈ 9
+$$
+\lg (\ln n - 1) ≈ \lg \left(\frac{\beta}{1.443}\right)
+$$
+
+
+
+$$
+≈ 9
+$$
 
 <a id="b94"></a>
 
@@ -431,7 +473,9 @@ lg(ln <em>n</em> – 1) ≈ lg(<em>β</em>/1.443)<br>≈ 9
 
 <a id="b100"></a>
 
-a<sup>λ(n)</sup> = 1 (mod n) for all a ∈ ℤ<sub>n</sub><sup>\*</sup>,
+$$
+a^{\lambda (n)} = 1\quad (\bmod  n) \mathrm{for} \mathrm{all} a \in  \mathbb{Z} _{n}^{*},\allowbreak
+$$
 
 <a id="b101"></a>
 
@@ -439,7 +483,9 @@ a<sup>λ(n)</sup> = 1 (mod n) for all a ∈ ℤ<sub>n</sub><sup>\*</sup>,
 
 <a id="b102"></a>
 
-λ(n) = lcm(ϕ(p<sub>1</sub><sup>e<sub>1</sub></sup>), …, ϕ(p<sub>r</sub><sup>e<sub>r</sub></sup>)).
+$$
+\lambda (n) = \mathrm{lcm}(\phi (p_{1}^{e_{1}}),\allowbreak  \ldots ,\allowbreak  \phi (p_{r}^{e_{r}})).
+$$
 
 <a id="b103"></a>
 

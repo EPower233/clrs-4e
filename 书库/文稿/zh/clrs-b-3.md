@@ -14,7 +14,9 @@
 
 <a id="b2"></a>
 
-$f=\{(a,b):a,b\in\mathbb N\ \text{且}\ b=a\bmod 2\}$
+$$
+f=\{(a,b):a,b\in\mathbb N\ \text{且}\ b=a\bmod 2\}
+$$
 
 <a id="b3"></a>
 
@@ -30,11 +32,11 @@ $f=\{(a,b):a,b\in\mathbb N\ \text{且}\ b=a\bmod 2\}$
 
 <a id="b6"></a>
 
-给定函数 <em>f</em> : <em>A</em> → <em>B</em>，若 <em>b</em> = <em>f</em> (<em>a</em>)，就称 <em>a</em> 是 <em>f</em> 的自变量，<em>b</em> 是 <em>f</em> 在 <em>a</em> 处的值。可以通过指定函数在定义域中每个元素处的值来定义这个函数。例如，可以定义 <em>f</em>
+给定函数 <em>f</em> : <em>A</em> → <em>B</em>，若 <em>b</em> = <em>f</em> (<em>a</em>)，就称 <em>a</em> 是 <em>f</em> 的自变量，<em>b</em> 是 <em>f</em> 在 <em>a</em> 处的值。可以通过指定函数在定义域中每个元素处的值来定义这个函数。
 
 <a id="b7"></a>
 
-(<em>n</em>) = 2<em>n</em>，其中 <em>n</em> ∈ ℕ，这意味着 <em>f</em> = {(<em>n</em>, 2<em>n</em>) : <em>n</em> ∈ ℕ}。若两个函数 <em>f</em> 和 <em>g</em> 有相同的定义域和陪域，且对定义域内所有 <em>a</em> 都有 <em>f</em> (<em>a</em>) = <em>g</em>(<em>a</em>)，就称这两个函数相等。
+例如，可以定义 <em>f</em>(<em>n</em>) = 2<em>n</em>，其中 <em>n</em> ∈ ℕ，这意味着 <em>f</em> = {(<em>n</em>, 2<em>n</em>) : <em>n</em> ∈ ℕ}。若两个函数 <em>f</em> 和 <em>g</em> 有相同的定义域和陪域，且对定义域内所有 <em>a</em> 都有 <em>f</em> (<em>a</em>) = <em>g</em>(<em>a</em>)，就称这两个函数相等。
 
 <a id="b8"></a>
 
@@ -70,7 +72,9 @@ $f=\{(a,b):a,b\in\mathbb N\ \text{且}\ b=a\bmod 2\}$
 
 <a id="b16"></a>
 
-0→ 0, 1→ −1, 2→ 1, 3→ −2, 4→ 2, ⋮
+$$
+0→ 0,\allowbreak  1→ -1,\allowbreak  2→ 1,\allowbreak  3→ -2,\allowbreak  4→ 2,\allowbreak  ⋮
+$$
 
 <a id="b17"></a>
 

@@ -36,4 +36,6 @@ Because `BEST-CASE-QUICKSORT` always recurses on subarrays that are at most half
 
 <a id="b6"></a>
 
-T(n) ≤ 2T(n/2) + Θ(n) = O(n lg n).
+$$
+T(n) \le 2T\left(\frac{n}{2}\right) + \Theta (n) = O(n \lg n) .
+$$

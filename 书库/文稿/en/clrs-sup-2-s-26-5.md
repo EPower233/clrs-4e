@@ -62,7 +62,7 @@ From the pseudocode, we can informally say that we can solve the nine subproblem
 <a id="b6"></a>
 
 $$
-\begin{pmatrix}1&2&3\\2&3&4\\3&4&5\end{pmatrix}.
+\begin{bmatrix}1&2&3\\2&3&4\\3&4&5\end{bmatrix}.
 $$
 
 <a id="b7"></a>
@@ -80,7 +80,7 @@ The recurrence for the work is T<sub>1</sub>(n) = 9T<sub>1</sub>(n/3) + Θ(1) = 
 <a id="b10"></a>
 
 $$
-\begin{pmatrix} 1&2&3&\cdots&b-2&b-1&b\\ 2&3&4&\cdots&b-1&b&b+1\\ 3&4&5&\cdots&b&b+1&b+2\\ \vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\ b-2&b-1&b&\cdots&2b-5&2b-4&2b-3\\ b-1&b&b+1&\cdots&2b-4&2b-3&2b-2\\ b&b+1&b+2&\cdots&2b-3&2b-2&2b-1 \end{pmatrix}.
+\begin{bmatrix} 1&2&3&\cdots&b-2&b-1&b\\ 2&3&4&\cdots&b-1&b&b+1\\ 3&4&5&\cdots&b&b+1&b+2\\ \vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\ b-2&b-1&b&\cdots&2b-5&2b-4&2b-3\\ b-1&b&b+1&\cdots&2b-4&2b-3&2b-2\\ b&b+1&b+2&\cdots&2b-3&2b-2&2b-1 \end{bmatrix}.
 $$
 
 <a id="b11"></a>

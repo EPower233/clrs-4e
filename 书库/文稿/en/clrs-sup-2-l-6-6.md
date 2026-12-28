@@ -121,7 +121,9 @@ MAX-HEAP-MAXIMUM(A)
 
 <a id="b28"></a>
 
-Θ(1).
+$$
+\Theta (1) .
+$$
 
 <a id="b29"></a>
 
@@ -176,7 +178,9 @@ Constant-time assignments plus time for `MAX-HEAPIFY`.
 
 <a id="b40"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b41"></a>
 
@@ -258,7 +262,9 @@ Upward path from node i has length O(lg n) in an n-element heap.
 
 <a id="b58"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b59"></a>
 
@@ -328,7 +334,9 @@ Constant time assignments + time for `HEAP-INCREASE-KEY`.
 
 <a id="b73"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b74"></a>
 

@@ -58,7 +58,9 @@ Let v be reachable from s, and let p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<s
 
 <a id="b11"></a>
 
-k ≤ |V | − 1.
+$$
+k \le  |V | - 1 .
+$$
 
 <a id="b12"></a>
 
@@ -94,7 +96,9 @@ At termination, for all (u, v) ∈ E,
 
 <a id="b20"></a>
 
-v.d = δ(s, v)
+$$
+v.d = δ(s,\allowbreak  v)
+$$
 
 <a id="b21"></a>
 
@@ -102,7 +106,9 @@ v.d = δ(s, v)
 
 <a id="b22"></a>
 
-= u.d + w(u, v).
+$$
+= u.d + w(u,\allowbreak  v).
+$$
 
 <a id="b23"></a>
 

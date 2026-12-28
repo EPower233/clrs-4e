@@ -60,7 +60,7 @@ b. 说明如何利用记忆化在 <em>O</em>(<em>n</em>) 时间内计算 <em>F</
 
 <a id="b14"></a>
 
-c. 说明如何只用整数加法和乘法在 <em>O</em>(lg <em>n</em>) 时间内计算 <em>F</em><sub><em>n</em></sub>。（提示：考虑矩阵 $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ 及其各次幂。）
+c. 说明如何只用整数加法和乘法在 <em>O</em>(lg <em>n</em>) 时间内计算 <em>F</em><sub><em>n</em></sub>。（提示：考虑矩阵 $\begin{bmatrix}0&1\\1&1\end{bmatrix}$ 及其各次幂。）
 
 <a id="b15"></a>
 
@@ -85,7 +85,7 @@ b. 若 <em>p</em> 是素数，则对 a ∈ ℤ<sub>p</sub><sup>\*</sup>，勒让
 <a id="b20"></a>
 
 $$
-\left(\frac{a}{p}\right)=a^{(p-1)/2}\pmod p.
+\left(\frac{a}{p}\right)=a^{\frac{(p-1)}{2}}\pmod p.
 $$
 
 <a id="b21"></a>

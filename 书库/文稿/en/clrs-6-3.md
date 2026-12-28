@@ -64,7 +64,7 @@ The time required by MAX-HEAPIFY when called on a node of height <em>h</em> is <
 <a id="b13"></a>
 
 $$
-\begin{aligned}&\sum_{h=0}^{\lfloor\lg n\rfloor}\left\lceil\frac n{2^{h+1}}\right\rceil ch\\&\qquad\le\sum_{h=0}^{\lfloor\lg n\rfloor}\frac n{2^h}ch\\&\qquad=cn\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}\\&\qquad\le cn\sum_{h=0}^\infty\frac h{2^h}\\&\qquad\le cn\cdot\frac{1/2}{(1-1/2)^2}&&\text{(by equation (A.11) on page 1142 with }x=1/2)\\&\qquad=O(n)\,.\end{aligned}
+\begin{aligned}&\sum_{h=0}^{\lfloor\lg n\rfloor}\left\lceil\frac n{2^{h+1}}\right\rceil ch\\&\qquad\le\sum_{h=0}^{\lfloor\lg n\rfloor}\frac n{2^h}ch\\&\qquad=cn\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}\\&\qquad\le cn\sum_{h=0}^\infty\frac h{2^h}\\&\qquad\le cn\cdot\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}&&\text{(by equation (A.11) on page 1142 with }x=\frac{1}{2})\\&\qquad=O(n)\,.\end{aligned}
 $$
 
 <a id="b14"></a>

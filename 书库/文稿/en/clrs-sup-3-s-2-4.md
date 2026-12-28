@@ -103,4 +103,6 @@ Since we have added only a constant amount of additional work to each procedure 
 
 <a id="b15"></a>
 
-Θ(n lg n).
+$$
+\Theta (n \lg  n) .
+$$

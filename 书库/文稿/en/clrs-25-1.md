@@ -54,11 +54,15 @@ Let <em>M</em> be a matching in any undirected graph <em>G</em> = (<em>V</em>, <
 
 <a id="b12"></a>
 
-<em>M</em> ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) = <em>M</em> ⊕ (<em>P</em><sub>1</sub> ⊕ <em>P</em><sub>2</sub> ⊕ ⋯ ⊕ <em>P</em><sub><em>k</em></sub>)
+$$
+M ⊕ (P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}) = M ⊕ (P_{1} ⊕ P_{2} ⊕ \cdots  ⊕ P_{k})
+$$
 
 <a id="b13"></a>
 
-= (⋯ ((<em>M</em> ⊕ <em>P</em><sub>1</sub>) ⊕ <em>P</em><sub>2</sub>) ⊕ ⋯ ⊕ <em>P</em><sub><em>k</em>−1</sub>) ⊕ <em>P</em><sub><em>k</em></sub>.
+$$
+= (\cdots  ((M ⊕ P_{1}) ⊕ P_{2}) ⊕ \cdots  ⊕ P_{k-1}) ⊕ P_{k}.
+$$
 
 <a id="b14"></a>
 
@@ -82,11 +86,15 @@ Let <em>M</em> and <em>M</em><sup>\*</sup> be matchings in graph <em>G</em> = (<
 
 <a id="b19"></a>
 
-<em>E</em>′ = <em>M</em> ⊕ <em>M</em><sup>\*</sup>
+$$
+E' = M ⊕ M^{*}
+$$
 
 <a id="b20"></a>
 
-= (<em>M</em> ∪ <em>M</em><sup>\*</sup>) − (<em>M</em> ∩ <em>M</em><sup>\*</sup>)
+$$
+= (M ∪ M^{*}) - (M ∩ M^{*})
+$$
 
 <a id="b21"></a>
 
@@ -166,7 +174,9 @@ The dag <em>H</em> = (<em>V</em><sub><em>H</em></sub>, <em>E</em><sub><em>H</em>
 
 <a id="b38"></a>
 
-$\begin{aligned}E_H={}&\{(l,r)\in E_M:r.d\le q\ \text{and}\ r.d=l.d+1\}\\&{}\cup\{(r,l)\in E_M:l.d\le q\},\end{aligned}$
+$$
+\begin{aligned}E_H={}&\{(l,r)\in E_M:r.d\le q\ \text{and}\ r.d=l.d+1\}\\&{}\cup\{(r,l)\in E_M:l.d\le q\},\end{aligned}
+$$
 
 <a id="b39"></a>
 
@@ -250,7 +260,9 @@ Because <em>A</em> = (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ 
 
 <a id="b59"></a>
 
-<em>kq</em> + <em>q</em> ≤ |<em>A</em>|<br>&lt; |<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>| + |<em>P</em>|<br>= <em>kq</em> + |<em>P</em>|,
+$$
+\begin{aligned}kq + q &\le  |A|\\&< |P_{1} ∪ P_{2} ∪ \cdots  ∪ P_{k}| + |P|\\&= kq + |P|,\allowbreak\end{aligned}
+$$
 
 <a id="b60"></a>
 

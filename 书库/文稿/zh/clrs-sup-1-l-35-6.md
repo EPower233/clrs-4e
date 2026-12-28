@@ -36,7 +36,9 @@
 
 <a id="b8"></a>
 
-{x<sub>1</sub>, x<sub>2</sub>, …, x<sub>i −1</sub>}.
+$$
+\{ x_{1},\allowbreak  x_{2},\allowbreak  \ldots ,\allowbreak  x_{i -1}\} .
+$$
 
 <a id="b9"></a>
 
@@ -250,7 +252,9 @@ APPROX-SUBSET-SUM(S, n, t, ϵ)
 
 <a id="b55"></a>
 
-i = 1:
+$$
+i = 1 :
+$$
 
 <a id="b56"></a>
 
@@ -266,7 +270,9 @@ i = 1:
 
 <a id="b59"></a>
 
-i = 2:
+$$
+i = 2 :
+$$
 
 <a id="b60"></a>
 
@@ -282,7 +288,9 @@ i = 2:
 
 <a id="b63"></a>
 
-i = 3:
+$$
+i = 3 :
+$$
 
 <a id="b64"></a>
 
@@ -298,7 +306,9 @@ i = 3:
 
 <a id="b67"></a>
 
-i = 4:
+$$
+i = 4 :
+$$
 
 <a id="b68"></a>
 
@@ -339,7 +349,7 @@ i = 4:
 <a id="b77"></a>
 
 $$
-\frac{y}{(1+\epsilon /2n)^i}\le z\le y.
+\frac{y}{\left(1+\frac{\epsilon}{2n}\right)^i}\le z\le y.
 $$
 
 <a id="b78"></a>
@@ -349,7 +359,7 @@ $$
 <a id="b79"></a>
 
 $$
-\frac{y^\ast}{(1+\epsilon /2n)^n}\le z\le y^\ast,
+\frac{y^\ast}{\left(1+\frac{\epsilon}{2n}\right)^n}\le z\le y^\ast,
 $$
 
 <a id="b80"></a>
@@ -397,7 +407,7 @@ $$
 <a id="b89"></a>
 
 $$
-\begin{aligned}\left(1+\frac{\epsilon}{2n}\right)^n&\le e^{\epsilon/2}\\&\le 1+\epsilon/2+(\epsilon/2)^2\end{aligned}
+\begin{aligned}\left(1+\frac{\epsilon}{2n}\right)^n&\le e^{\frac{\epsilon}{2}}\\&\le 1+\frac{\epsilon}{2}+\left(\frac{\epsilon}{2}\right)^2\end{aligned}
 $$
 
 <a id="b90"></a>
@@ -406,7 +416,9 @@ $$
 
 <a id="b91"></a>
 
-≤ 1 + ϵ.
+$$
+\le  1 + \epsilon .
+$$
 
 <a id="b92"></a>
 
@@ -427,7 +439,7 @@ $$
 <a id="b96"></a>
 
 $$
-\left\lfloor\log_{1+\epsilon /2n}t\right\rfloor
+\left\lfloor\log_{1+\frac{\epsilon}{2n}}t\right\rfloor
 $$
 
 <a id="b97"></a>
@@ -441,7 +453,7 @@ $$
 <a id="b99"></a>
 
 $$
-\begin{aligned}&\log_{1+\epsilon/2n}t+2\\&\qquad=\frac{\ln t}{\ln(1+\epsilon/2n)}+2\\&\qquad\le\frac{2n(1+\epsilon/2n)\ln t}{\epsilon}+2\end{aligned}
+\begin{aligned}&\log_{1+\frac{\epsilon}{2n}}t+2\\&\qquad=\frac{\ln t}{\ln\left(1+\frac{\epsilon}{2n}\right)}+2\\&\qquad\le\frac{2n\left(1+\frac{\epsilon}{2n}\right)\ln t}{\epsilon}+2\end{aligned}
 $$
 
 <a id="b100"></a>

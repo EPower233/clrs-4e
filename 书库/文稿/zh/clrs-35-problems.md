@@ -126,7 +126,9 @@ a. 证明最优调度的最大完工时间不小于最长的作业处理时间�
 
 <a id="b30"></a>
 
-C<sub>max</sub><sup>\*</sup> ≥ max {p<sub>k</sub> : 1 ≤ k ≤ n}.
+$$
+C_{\max }^{*} \ge  \max  \{ p_{k} : 1 \le  k \le  n\} .
+$$
 
 <a id="b31"></a>
 

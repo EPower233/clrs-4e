@@ -34,7 +34,9 @@ $\displaystyle =\sum_{v\in V}f(u,v)$（因为 f 满足流量守恒）
 
 <a id="b7"></a>
 
-= f′(u<sub>1</sub>, u<sub>2</sub>)
+$$
+= f'(u_{1},\allowbreak  u_{2})
+$$
 
 <a id="b8"></a>
 

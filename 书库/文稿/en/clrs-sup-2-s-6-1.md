@@ -43,7 +43,7 @@ $$
 <a id="b9"></a>
 
 $$
-\begin{aligned}\sum_{i=1}^n\Theta(\lfloor\lg i\rfloor)&\ge\sum_{i=\lceil n/2\rceil}^n\Theta(\lfloor\lg\lceil n/2\rceil\rfloor)\\&\ge\sum_{i=\lceil n/2\rceil}^n\Theta(\lfloor\lg(n/2)\rfloor)\\&=\sum_{i=\lceil n/2\rceil}^n\Theta(\lfloor\lg n-1\rfloor)\\&\ge(n/2)\cdot\Theta(\lg n)\\&=\Omega(n\lg n).\end{aligned}
+\begin{aligned}\sum_{i=1}^n\Theta(\lfloor\lg i\rfloor)&\ge\sum_{i=\left\lceil \frac{n}{2}\right\rceil}^n\Theta\left(\left\lfloor\lg\left\lceil \frac{n}{2}\right\rceil\right\rfloor\right)\\&\ge\sum_{i=\left\lceil \frac{n}{2}\right\rceil}^n\Theta\left(\left\lfloor\lg\left(\frac{n}{2}\right)\right\rfloor\right)\\&=\sum_{i=\left\lceil \frac{n}{2}\right\rceil}^n\Theta(\lfloor\lg n-1\rfloor)\\&\ge\left(\frac{n}{2}\right)\cdot\Theta(\lg n)\\&=\Omega(n\lg n).\end{aligned}
 $$
 
 <a id="b10"></a>

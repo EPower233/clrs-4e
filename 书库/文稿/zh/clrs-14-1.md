@@ -26,7 +26,9 @@
 
 <a id="b5"></a>
 
-<em>n</em> = <em>i</em><sub>1</sub> + <em>i</em><sub>2</sub> + ⋯ + <em>i</em><sub><em>k</em></sub>
+$$
+n = i_{1} + i_{2} + \cdots  + i_{k}
+$$
 
 <a id="b6"></a>
 
@@ -52,7 +54,9 @@
 
 <a id="b11"></a>
 
-r<sub>n</sub> = p<sub>i<sub>1</sub></sub> + p<sub>i<sub>2</sub></sub> + ⋯ + p<sub>i<sub>k</sub></sub>.
+$$
+r_{n} = p_{i_{1}} + p_{i_{2}} + \cdots  + p_{i_{k}}.
+$$
 
 <a id="b12"></a>
 
@@ -79,7 +83,9 @@ r<sub>n</sub> = p<sub>i<sub>1</sub></sub> + p<sub>i<sub>2</sub></sub> + ⋯ + p<
 
 <a id="b15"></a>
 
-r<sub>n</sub> = max {p<sub>n</sub>, r<sub>1</sub> + r<sub>n−1</sub>, r<sub>2</sub> + r<sub>n−2</sub>, …, r<sub>n−1</sub> + r<sub>1</sub>}.  (14.1)
+$$
+r_{n} = \max  \{ p_{n},\allowbreak  r_{1} + r_{n-1},\allowbreak  r_{2} + r_{n-2},\allowbreak  \ldots ,\allowbreak  r_{n-1} + r_{1}\} .\tag{14.1}
+$$
 
 <a id="b16"></a>
 
@@ -95,7 +101,9 @@ r<sub>n</sub> = max {p<sub>n</sub>, r<sub>1</sub> + r<sub>n−1</sub>, r<sub>2</
 
 <a id="b19"></a>
 
-r<sub>n</sub> = max {p<sub>i</sub> + r<sub>n−i</sub> : 1 ≤ i ≤ n}.  (14.2)
+$$
+r_{n} = \max  \{ p_{i} + r_{n-i} : 1 \le  i \le  n\} .\tag{14.2}
+$$
 
 <a id="b20"></a>
 
@@ -145,7 +153,9 @@ $$
 
 <a id="b29"></a>
 
-T(n) = 2<sup>n</sup>,  (14.4)
+$$
+T(n) = 2^{n},\allowbreak \tag{14.4}
+$$
 
 <a id="b30"></a>
 

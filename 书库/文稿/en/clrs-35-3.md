@@ -111,7 +111,15 @@ If an optimal set cover for an instance (<em>U</em><sub><em>i</em></sub>, <em>�
 
 <a id="b22"></a>
 
-|U<sub>i+1</sub>| ≤ |U<sub>i</sub>| − |U<sub>i</sub>|/k<br>= |U<sub>i</sub>| (1 − 1/k).  (35.8)
+$$
+|U_{i+1}| \le |U_{i}| - \frac{|U_{i}|}{k}
+$$
+
+
+
+$$
+= |U_{i}| \left(1 - \frac{1}{k}\right).\tag{35.8}
+$$
 
 <a id="b23"></a>
 
@@ -119,7 +127,9 @@ Iterating inequality (35.8) gives
 
 <a id="b24"></a>
 
-|<em>U</em><sub>0</sub>| = |<em>X</em>|,<br>|<em>U</em><sub>1</sub>| ≤ |<em>U</em><sub>0</sub>| (1 − 1/<em>k</em>),<br>|<em>U</em><sub>2</sub>| ≤ |<em>U</em><sub>1</sub>| (1 − 1/<em>k</em>) = |<em>U</em>| (1 − 1/<em>k</em>)<sup>2</sup>,
+$$
+\begin{aligned}|U_{0}| &= |X|,\allowbreak\\|U_{1}| &\le |U_{0}| \left(1 - \frac{1}{k}\right),\\|U_{2}| &\le |U_{1}| \left(1 - \frac{1}{k}\right) = |U| \left(1 - \frac{1}{k}\right)^{2},\end{aligned}
+$$
 
 <a id="b25"></a>
 
@@ -127,7 +137,9 @@ and in general
 
 <a id="b26"></a>
 
-|U<sub>i</sub>| ≤ |U<sub>0</sub>| (1 − 1/k)<sup>i</sup> = |X| (1 − 1/k)<sup>i</sup>.  (35.9)
+$$
+|U_{i}| \le |U_{0}| \left(1 - \frac{1}{k}\right)^{i} = |X| \left(1 - \frac{1}{k}\right)^{i}.\tag{35.9}
+$$
 
 <a id="b27"></a>
 
@@ -139,7 +151,9 @@ Since 1 + <em>x</em> ≤ <em>e</em><sup><em>x</em></sup> for all real <em>x</em>
 
 <a id="b29"></a>
 
-|X| (1 − 1/k)<sup>ck</sup> ≤ |X| e<sup>−c</sup> &lt; 1.  (35.10)
+$$
+|X| \left(1 - \frac{1}{k}\right)^{ck} \le |X| e^{-c} < 1.\tag{35.10}
+$$
 
 <a id="b30"></a>
 
@@ -173,7 +187,9 @@ Multiplying both sides by <em>e</em><sup><em>c</em></sup> and then taking the na
 
 <a id="b36"></a>
 
-$|\mathcal C|\le|\mathcal C^*|\max\{|S|:S\in\mathcal F\}\,.$
+$$
+|\mathcal C|\le|\mathcal C^*|\max\{|S|:S\in\mathcal F\}\,.
+$$
 
 <a id="b37"></a>
 

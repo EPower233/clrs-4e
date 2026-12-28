@@ -234,7 +234,9 @@ Example: 32-bit words, 8-bit digits. b = 32, r = 8, d = ⌈32/8⌉ = 4,
 
 <a id="b48"></a>
 
-k = 2<sup>8</sup> − 1 = 255.
+$$
+k = 2^{8} - 1 = 255 .
+$$
 
 <a id="b49"></a>
 
@@ -262,7 +264,9 @@ If b ≥ ⌊lg n⌋, then choosing r ≈ lg n gives Θ((b/ lg n)(n + n)) = Θ(bn
 
 <a id="b55"></a>
 
-2<sup>2lg n</sup> = (2<sup>lg n</sup>)<sup>2</sup> = n<sup>2</sup>.
+$$
+2^{2\lg  n} = (2^{\lg  n})^{2} = n^{2} .
+$$
 
 <a id="b56"></a>
 
@@ -450,7 +454,9 @@ $$
 
 <a id="b95"></a>
 
-E \[n<sup>2</sup><sub>i</sub>\] = 2 − (1/n) for i = 0, …, n − 1.
+$$
+\mathrm E[n_i^2]=2-\frac1n,\qquad i=0,\ldots,n-1.
+$$
 
 <a id="b96"></a>
 
@@ -478,7 +484,9 @@ E $\left[n_i^2\right]=$ Var \[n<sub>i</sub>\] + E<sup>2</sup> \[n<sub>i</sub>\]
 
 <a id="b102"></a>
 
-= (1 − 1/n) + 1<sup>2</sup>
+$$
+= \left(1 - \frac{1}{n}\right) + 1^{2}
+$$
 
 <a id="b103"></a>
 
@@ -491,7 +499,7 @@ Therefore:
 <a id="b105"></a>
 
 $$
-\begin{aligned}\mathrm E[T(n)]&=\Theta(n)+\sum_{i=0}^{n-1}O(2-1/n)\\&=\Theta(n)+O(n)\\&=\Theta(n)\end{aligned}
+\begin{aligned}\mathrm E[T(n)]&=\Theta(n)+\sum_{i=0}^{n-1}O\left(2-\frac{1}{n}\right)\\&=\Theta(n)+O(n)\\&=\Theta(n)\end{aligned}
 $$
 
 <a id="b106"></a>

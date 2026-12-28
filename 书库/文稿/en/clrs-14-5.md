@@ -141,7 +141,9 @@ Thus, if <em>k</em><sub><em>r</em></sub> is the root of an optimal subtree conta
 
 <a id="b23"></a>
 
-<em>e</em>\[<em>i</em>, <em>j</em>\] = <em>p</em><sub><em>r</em></sub> + (<em>e</em>\[<em>i</em>, <em>r</em> − 1\] + <em>w</em>(<em>i</em>, <em>r</em> − 1)) + (<em>e</em>\[<em>r</em> + 1, <em>j</em>\] + <em>w</em>(<em>r</em> + 1, <em>j</em>)).
+$$
+e[i,\allowbreak  j] = p_{r} + (e[i,\allowbreak  r - 1] + w(i,\allowbreak  r - 1)) + (e[r + 1,\allowbreak  j] + w(r + 1,\allowbreak  j)).
+$$
 
 <a id="b24"></a>
 
@@ -149,7 +151,9 @@ Noting that
 
 <a id="b25"></a>
 
-<em>w</em>(<em>i</em>, <em>j</em>) = <em>w</em>(<em>i</em>, <em>r</em> − 1) + <em>p</em><sub><em>r</em></sub> + <em>w</em>(<em>r</em> + 1, <em>j</em>),
+$$
+w(i,\allowbreak  j) = w(i,\allowbreak  r - 1) + p_{r} + w(r + 1,\allowbreak  j),\allowbreak
+$$
 
 <a id="b26"></a>
 
@@ -157,7 +161,9 @@ we rewrite <em>e</em>\[<em>i</em>, <em>j</em>\] as
 
 <a id="b27"></a>
 
-e\[i, j\] = e\[i, r − 1\] + e\[r + 1, j\] + w(i, j).  (14.13)
+$$
+e[i,\allowbreak  j] = e[i,\allowbreak  r - 1] + e[r + 1,\allowbreak  j] + w(i,\allowbreak  j).\tag{14.13}
+$$
 
 <a id="b28"></a>
 
@@ -187,7 +193,9 @@ One other table makes the dynamic-programming algorithm a little faster. Instead
 
 <a id="b34"></a>
 
-w\[i, j\] = w\[i, j − 1\] + p<sub>j</sub> + q<sub>j</sub>.  (14.15)
+$$
+w[i,\allowbreak  j] = w[i,\allowbreak  j - 1] + p_{j} + q_{j}.\tag{14.15}
+$$
 
 <a id="b35"></a>
 

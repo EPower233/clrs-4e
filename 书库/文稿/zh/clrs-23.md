@@ -48,7 +48,15 @@ $$
 
 <a id="b10"></a>
 
-<em>V</em><sub>π,<em>i</em></sub> = {<em>j</em> ∈ <em>V</em> : π<sub><em>ij</em></sub> ≠ NIL} ∪ {<em>i</em>},<br><em>E</em><sub>π,<em>i</em></sub> = {(π<sub><em>ij</em></sub>, <em>j</em>) : <em>j</em> ∈ <em>V</em><sub>π,<em>i</em></sub> − {<em>i</em>}}.
+$$
+V_{\pi ,\allowbreak i} = \{ j \in  V : \pi _{ij} \ne  \mathrm{NIL}\}  ∪ \{ i\} ,\allowbreak
+$$
+
+
+
+$$
+E_{\pi ,\allowbreak i} = \{ (\pi _{ij},\allowbreak  j) : j \in  V_{\pi ,\allowbreak i} - \{ i\} \} .
+$$
 
 <a id="b11"></a>
 

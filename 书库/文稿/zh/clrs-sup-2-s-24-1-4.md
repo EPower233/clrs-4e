@@ -12,11 +12,15 @@
 
 <a id="b2"></a>
 
-αf<sub>1</sub>(u, v) + (1 − α)f<sub>2</sub>(u, v) ≥ 0 ⋅ f<sub>1</sub>(u, v) + 0 ⋅ (1 − α)f<sub>2</sub>(u, v)
+$$
+\alpha f_{1}(u,\allowbreak  v) + (1 - \alpha )f_{2}(u,\allowbreak  v) \ge  0 \cdot  f_{1}(u,\allowbreak  v) + 0 \cdot  (1 - \alpha )f_{2}(u,\allowbreak  v)
+$$
 
 <a id="b3"></a>
 
+$$
 = 0.
+$$
 
 <a id="b4"></a>
 

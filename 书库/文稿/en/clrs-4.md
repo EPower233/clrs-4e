@@ -110,7 +110,9 @@ This chapter illustrates the divide-and-conquer method by presenting and using r
 
 <a id="b26"></a>
 
-<em>T</em> (<em>n</em>) = 7<em>T</em> (<em>n</em>/2) + Θ(<em>n</em><sup>2</sup>),
+$$
+T (n) = 7T \left(\frac{n}{2}\right) + \Theta (n^{2}),
+$$
 
 <a id="b27"></a>
 
@@ -122,7 +124,9 @@ These two divide-and-conquer algorithms both break a problem of size <em>n</em> 
 
 <a id="b29"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/3) + <em>T</em> (2<em>n</em>/3) + Θ(<em>n</em>),
+$$
+T (n) = T \left(\frac{n}{3}\right) + T \left(\frac{2n}{3}\right) + \Theta (n),
+$$
 
 <a id="b30"></a>
 
@@ -130,7 +134,9 @@ which turns out to have solution <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>
 
 <a id="b31"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/5) + <em>T</em> (7<em>n</em>/10) + Θ(<em>n</em>),
+$$
+T (n) = T \left(\frac{n}{5}\right) + T \left(\frac{7n}{10}\right) + \Theta (n),
+$$
 
 <a id="b32"></a>
 
@@ -142,7 +148,9 @@ Although divide-and-conquer algorithms usually create subproblems with sizes a c
 
 <a id="b34"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 1) + Θ(1),
+$$
+T (n) = T (n - 1) + \Theta (1),\allowbreak
+$$
 
 <a id="b35"></a>
 
@@ -170,7 +178,9 @@ After learning about divide-and-conquer algorithms for matrix multiplication in 
 
 <a id="b41"></a>
 
-<em>T</em> (<em>n</em>) = <em>aT</em> (<em>n</em>/<em>b</em>) + <em>f</em> (<em>n</em>),
+$$
+T (n) = aT \left(\frac{n}{b}\right) + f (n),
+$$
 
 <a id="b42"></a>
 

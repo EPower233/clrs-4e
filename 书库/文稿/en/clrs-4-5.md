@@ -10,7 +10,9 @@ The master method provides a “cookbook” method for solving algorithmic recur
 
 <a id="b1"></a>
 
-T(n) = aT(n/b) + f(n),  (4.16)
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n), \tag{4.16}
+$$
 
 <a id="b2"></a>
 
@@ -46,7 +48,9 @@ Let <em>a</em> &gt; 0 and <em>b</em> &gt; 1 be constants, and let <em>f</em> (<e
 
 <a id="b10"></a>
 
-T(n) = aT(n/b) + f(n),  (4.17)
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n), \tag{4.17}
+$$
 
 <a id="b11"></a>
 

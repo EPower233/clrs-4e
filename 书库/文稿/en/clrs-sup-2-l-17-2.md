@@ -241,11 +241,15 @@ Will see how to maintain without increasing O(lg n) time for insert and delete.
 
 <a id="b55"></a>
 
-y.size = x.size
+$$
+y.\mathrm{size} = x.\mathrm{size}
+$$
 
 <a id="b56"></a>
 
-x.size = x.left.size + x.right.size + 1
+$$
+x.\mathrm{size} = x.\mathrm{left}.\mathrm{size} + x.\mathrm{right}.\mathrm{size} + 1
+$$
 
 <a id="b57"></a>
 

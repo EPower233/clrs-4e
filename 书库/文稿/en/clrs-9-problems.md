@@ -137,7 +137,7 @@ Let’s denote by <em>S</em>(<em>n</em>) the worst-case number of comparisons us
 <a id="b27"></a>
 
 $$
-U_i(n)=\begin{cases}S(n)&\text{if }i\ge n/2\,,\\\lfloor n/2\rfloor+U_i(\lceil n/2\rceil)+S(2i)&\text{otherwise}\,.\end{cases}
+U_i(n)=\begin{cases}S(n)&\text{if }i\ge \frac{n}{2}\,,\\\left\lfloor \frac{n}{2}\right\rfloor+U_i\left(\left\lceil \frac{n}{2}\right\rceil\right)+S(2i)&\text{otherwise}\,.\end{cases}
 $$
 
 <a id="b28"></a>

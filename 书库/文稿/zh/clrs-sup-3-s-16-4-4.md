@@ -9,7 +9,7 @@
 <a id="b1"></a>
 
 $$
-\Phi(T)=\begin{cases}2(T.\mathit{num}-T.\mathit{size}/2)&\text{若 }\alpha\ge1/2,\\2(T.\mathit{size}/2-T.\mathit{num})&\text{若 }\alpha<1/2.\end{cases}
+\Phi(T)=\begin{cases}2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)&\text{若 }\alpha\ge\frac{1}{2},\\2\left(\frac{T.\mathit{size}}{2}-T.\mathit{num}\right)&\text{若 }\alpha<\frac{1}{2}.\end{cases}
 $$
 
 <a id="b2"></a>
@@ -26,15 +26,21 @@ $$
 
 <a id="b5"></a>
 
-= 2(size<sub>i −1</sub>/2 − size<sub>i −1</sub>/3)
+$$
+= 2\left(\frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{3}\right)
+$$
 
 <a id="b6"></a>
 
-= 2(size<sub>i −1</sub>/6)
+$$
+= 2\left(\frac{\mathrm{size}_{i -1}}{6}\right)
+$$
 
 <a id="b7"></a>
 
-= size<sub>i −1</sub>/3
+$$
+= \frac{\mathrm{size}_{i -1}}{3}
+$$
 
 <a id="b8"></a>
 

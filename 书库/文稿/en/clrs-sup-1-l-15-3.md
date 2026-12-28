@@ -226,7 +226,9 @@ Greedy doesn’t work for the 0-1 knapsack problem. Might get empty space, which
 
 <a id="b52"></a>
 
-W = 50.
+$$
+W = 50 .
+$$
 
 <a id="b53"></a>
 

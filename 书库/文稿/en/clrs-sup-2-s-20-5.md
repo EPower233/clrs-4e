@@ -22,11 +22,15 @@ $$
 
 <a id="b4"></a>
 
-= c<sub>i</sub>
+$$
+= c_{i}
+$$
 
 <a id="b5"></a>
 
+$$
 = O(1).
+$$
 
 <a id="b6"></a>
 
@@ -35,11 +39,15 @@ If the ith operation is `INSERT` and the <em>neighbor</em> array consists of k v
 <a id="b7"></a>
 
 $$
-\begin{aligned}\widehat c_i&=c_i+\Phi(G_i)-\Phi(G_{i-1})\\ &=(k+1)+(3\,|V_i|-|E_i|)-(3\,|V_{i-1}|-|E_{i-1}|)\\ &=(k+1)+(3(|V_{i-1}|+1)-(|E_{i-1}|+k))-|E_{i-1}|)\\ &=(k+1)+3-k\end{aligned}
+\begin{aligned}\widehat c_i&=c_i+\Phi(G_i)-\Phi(G_{i-1})\\ &=(k+1)+(3\,|V_i|-|E_i|)-(3\,|V_{i-1}|-|E_{i-1}|)\\ &=(k+1)+(3(|V_{i-1}|+1)-(|E_{i-1}|+k))-(3\,|V_{i-1}|-|E_{i-1}|)\\ &=(k+1)+3-k\end{aligned}
 $$
+
+Editorial note. The third row restores the full term subtracted in the preceding row.
 
 > 校注　第三行漏印了旧势能的一部分。顶点数增加 1、边数增加 k，势能变化为 3 − k，摊还代价为 (k + 1) + (3 − k) = 4。
 
 <a id="b8"></a>
 
+$$
 = 4.
+$$

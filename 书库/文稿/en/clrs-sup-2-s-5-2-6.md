@@ -43,7 +43,7 @@ $$
 <a id="b8"></a>
 
 $$
-\begin{aligned}&=\sum_{i=1}^{n-1}\sum_{j=i+1}^n\mathrm E[X_{ij}]\\&=\sum_{i=1}^{n-1}\sum_{j=i+1}^n1/2\\&=\binom n2\frac12\\&=\frac{n(n-1)}2\cdot\frac12\\&=\frac{n(n-1)}4.\end{aligned}
+\begin{aligned}&=\sum_{i=1}^{n-1}\sum_{j=i+1}^n\mathrm E[X_{ij}]\\&=\sum_{i=1}^{n-1}\sum_{j=i+1}^n\frac{1}{2}\\&=\binom n2\frac12\\&=\frac{n(n-1)}2\cdot\frac12\\&=\frac{n(n-1)}4.\end{aligned}
 $$
 
 <a id="b9"></a>

@@ -12,7 +12,9 @@
 
 <a id="b2"></a>
 
-kT(n/3) + Θ(n<sup>2</sup>).
+$$
+kT\left(\frac{n}{3}\right) + \Theta (n^{2}) .
+$$
 
 <a id="b3"></a>
 
@@ -24,7 +26,9 @@ kT(n/3) + Θ(n<sup>2</sup>).
 
 <a id="b5"></a>
 
-T(n) = o(n<sup>lg7</sup>).
+$$
+T(n) = o(n^{\lg 7}) .
+$$
 
 <a id="b6"></a>
 
@@ -32,7 +36,9 @@ T(n) = o(n<sup>lg7</sup>).
 
 <a id="b7"></a>
 
-T(n) = o(n<sup>lg7</sup>).
+$$
+T(n) = o(n^{\lg 7}) .
+$$
 
 <a id="b8"></a>
 

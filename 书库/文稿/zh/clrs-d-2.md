@@ -19,7 +19,7 @@
 <a id="b3"></a>
 
 $$
-\begin{pmatrix}1&1\\1&0\end{pmatrix}^{-1}=\begin{pmatrix}0&1\\1&-1\end{pmatrix}.
+\begin{bmatrix}1&1\\1&0\end{bmatrix}^{-1}=\begin{bmatrix}0&1\\1&-1\end{bmatrix}.
 $$
 
 <a id="b4"></a>
@@ -29,7 +29,7 @@ $$
 <a id="b5"></a>
 
 $$
-\begin{pmatrix}1&0\\1&0\end{pmatrix}.
+\begin{bmatrix}1&0\\1&0\end{bmatrix}.
 $$
 
 <a id="b6"></a>
@@ -38,7 +38,9 @@ $$
 
 <a id="b7"></a>
 
-(<em>BA</em>)<sup>−1</sup> = <em>A</em><sup>−1</sup><em>B</em><sup>−1</sup>.
+$$
+(BA)^{-1} = A^{-1}B^{-1}.
+$$
 
 <a id="b8"></a>
 
@@ -46,7 +48,9 @@ $$
 
 <a id="b9"></a>
 
-(<em>A</em><sup>−1</sup>)<sup>T</sup> = (<em>A</em><sup>T</sup>)<sup>−1</sup>.
+$$
+(A^{-1})^{T} = (A^{T})^{-1}.
+$$
 
 <a id="b10"></a>
 
@@ -222,7 +226,9 @@ $$
 
 <a id="b52"></a>
 
-rank(<em>AB</em>) ≤ min {rank(<em>A</em>), rank(<em>B</em>)},
+$$
+\mathrm{rank}(AB) \le  \min  \{ \mathrm{rank}(A),\allowbreak  \mathrm{rank}(B)\} ,\allowbreak
+$$
 
 <a id="b53"></a>
 

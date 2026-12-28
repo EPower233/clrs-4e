@@ -22,7 +22,9 @@
 
 <a id="b4"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 1) + <em>T</em> (0) + Θ(<em>n</em>)<br>= <em>T</em> (<em>n</em> – 1) + Θ(<em>n</em>).
+$$
+\begin{aligned}T (n) &= T (n - 1) + T (0) + \Theta (n)\\&= T (n - 1) + \Theta (n).\end{aligned}
+$$
 
 <a id="b5"></a>
 
@@ -42,7 +44,9 @@
 
 <a id="b9"></a>
 
-<em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2) + Θ(<em>n</em>).
+$$
+T (n) = 2T \left(\frac{n}{2}\right) + \Theta (n).
+$$
 
 <a id="b10"></a>
 
@@ -62,7 +66,9 @@
 
 <a id="b14"></a>
 
-<em>T</em> (<em>n</em>) = <em>T</em> (9<em>n</em>/10) + <em>T</em> (<em>n</em>/10) + Θ(<em>n</em>),
+$$
+T (n) = T \left(\frac{9n}{10}\right) + T \left(\frac{n}{10}\right) + \Theta (n),
+$$
 
 <a id="b15"></a>
 

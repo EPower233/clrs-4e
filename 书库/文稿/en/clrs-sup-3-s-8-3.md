@@ -30,7 +30,9 @@ Unfortunately, this scheme does not always run in the required time bound. Suppo
 
 <a id="b6"></a>
 
-Θ(dm) = Θ(n<sup>2</sup>).
+$$
+\Theta (dm) = \Theta (n^{2}) .
+$$
 
 <a id="b7"></a>
 

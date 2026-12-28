@@ -96,7 +96,9 @@ A language <em>L</em> ⊆ {0, 1}<sup>\*</sup> is <strong><em>NP-complete</em></s
 
 <a id="b22"></a>
 
-$1.\quad L\in\mathrm{NP},\ \text{and}$
+$$
+1.\quad L\in\mathrm{NP},\ \text{and}
+$$
 
 <a id="b23"></a>
 

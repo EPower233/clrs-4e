@@ -48,7 +48,9 @@ $$
 
 <a id="b10"></a>
 
-y<sub>k</sub> = A(x<sub>k</sub>)  (30.3)
+$$
+y_{k} = A(x_{k})\tag{30.3}
+$$
 
 <a id="b11"></a>
 
@@ -77,7 +79,7 @@ y<sub>k</sub> = A(x<sub>k</sub>)  (30.3)
 <a id="b17"></a>
 
 $$
-\begin{pmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{pmatrix}\begin{pmatrix}a_0\\a_1\\\vdots\\a_{n-1}\end{pmatrix}=\begin{pmatrix}y_0\\y_1\\\vdots\\y_{n-1}\end{pmatrix}.\tag{30.4}
+\begin{bmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{bmatrix}\begin{bmatrix}a_0\\a_1\\\vdots\\a_{n-1}\end{bmatrix}=\begin{bmatrix}y_0\\y_1\\\vdots\\y_{n-1}\end{bmatrix}.\tag{30.4}
 $$
 
 <a id="b18"></a>
@@ -96,7 +98,9 @@ $$
 
 <a id="b21"></a>
 
-<em>a</em> = <em>V</em>(<em>x</em><sub>0</sub>, <em>x</em><sub>1</sub>, … , <em>x</em><sub><em>n</em>−1</sub>)<sup>−1</sup><em>y</em>. ▪
+$$
+a = V(x_{0},\allowbreak  x_{1},\allowbreak  \ldots  ,\allowbreak  x_{n-1})^{-1}y. \blacksquare
+$$
 
 <a id="b22"></a>
 
@@ -130,7 +134,9 @@ $$
 
 <a id="b29"></a>
 
-{(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>n−1</sub>, y′<sub>n−1</sub>)},
+$$
+\{ (x_{0},\allowbreak  y'_{0}),\allowbreak  (x_{1},\allowbreak  y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{n-1},\allowbreak  y'_{n-1})\} ,\allowbreak
+$$
 
 <a id="b30"></a>
 
@@ -138,7 +144,9 @@ $$
 
 <a id="b31"></a>
 
-{(x<sub>0</sub>, y<sub>0</sub> + y′<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub> + y′<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub> + y′<sub>n−1</sub>)}.
+$$
+\{ (x_{0},\allowbreak  y_{0} + y'_{0}),\allowbreak  (x_{1},\allowbreak  y_{1} + y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{n-1},\allowbreak  y_{n-1} + y'_{n-1})\} .
+$$
 
 <a id="b32"></a>
 
@@ -150,7 +158,9 @@ $$
 
 <a id="b34"></a>
 
-{(<em>x</em><sub>0</sub>, <em>y</em><sub>0</sub>), (<em>x</em><sub>1</sub>, <em>y</em><sub>1</sub>), … , (<em>x</em><sub>2<em>n</em>−1</sub>, <em>y</em><sub>2<em>n</em>−1</sub>)},
+$$
+\{ (x_{0},\allowbreak  y_{0}),\allowbreak  (x_{1},\allowbreak  y_{1}),\allowbreak  \ldots  ,\allowbreak  (x_{2n-1},\allowbreak  y_{2n-1})\} ,
+$$
 
 <a id="b35"></a>
 
@@ -158,7 +168,9 @@ $$
 
 <a id="b36"></a>
 
-{(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>2n−1</sub>, y′<sub>2n−1</sub>)},
+$$
+\{ (x_{0},\allowbreak  y'_{0}),\allowbreak  (x_{1},\allowbreak  y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{2n-1},\allowbreak  y'_{2n-1})\} ,\allowbreak
+$$
 
 <a id="b37"></a>
 
@@ -166,7 +178,9 @@ $$
 
 <a id="b38"></a>
 
-{(x<sub>0</sub>, y<sub>0</sub>y′<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>y′<sub>1</sub>), …, (x<sub>2n−1</sub>, y<sub>2n−1</sub>y′<sub>2n−1</sub>)}.
+$$
+\{ (x_{0},\allowbreak  y_{0}y'_{0}),\allowbreak  (x_{1},\allowbreak  y_{1}y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{2n-1},\allowbreak  y_{2n-1}y'_{2n-1})\} .
+$$
 
 <a id="b39"></a>
 
@@ -251,7 +265,9 @@ $$
 
 <a id="b58"></a>
 
-<em>A</em>(<em>x</em>) = <em>q</em>(<em>x</em>)(<em>x</em> − <em>x</em><sub>0</sub>) + <em>r</em>.
+$$
+A(x) = q(x)(x - x_{0}) + r.
+$$
 
 <a id="b59"></a>
 
@@ -283,7 +299,9 @@ $$
 
 <a id="b65"></a>
 
-$C=\{x+y:x\in A\ \text{且}\ y\in B\}\,.$
+$$
+C=\{x+y:x\in A\ \text{且}\ y\in B\}\,.
+$$
 
 <a id="b66"></a>
 

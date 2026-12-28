@@ -67,7 +67,9 @@
 
 <a id="b14"></a>
 
-−2x<sub>1</sub> + 8x<sub>2</sub> + 0x<sub>3</sub> + 10x<sub>4</sub> ≥ 50.  (29.1)
+$$
+-2x_{1} + 8x_{2} + 0x_{3} + 10x_{4} \ge  50.\tag{29.1}
+$$
 
 <a id="b15"></a>
 
@@ -75,7 +77,9 @@
 
 <a id="b16"></a>
 
-5x<sub>1</sub> + 2x<sub>2</sub> + 0x<sub>3</sub> + 0x<sub>4</sub> ≥ 100  (29.2)
+$$
+5x_{1} + 2x_{2} + 0x_{3} + 0x_{4} \ge  100\tag{29.2}
+$$
 
 <a id="b17"></a>
 
@@ -83,7 +87,9 @@
 
 <a id="b18"></a>
 
-3x<sub>1</sub> − 5x<sub>2</sub> + 10x<sub>3</sub> − 2x<sub>4</sub> ≥ 25.  (29.3)
+$$
+3x_{1} - 5x_{2} + 10x_{3} - 2x_{4} \ge  25.\tag{29.3}
+$$
 
 <a id="b19"></a>
 
@@ -95,7 +101,9 @@
 
 <a id="b21"></a>
 
-x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub> + x<sub>4</sub>.  (29.4)
+$$
+x_{1} + x_{2} + x_{3} + x_{4}.\tag{29.4}
+$$
 
 <a id="b22"></a>
 
@@ -113,7 +121,9 @@ $$
 
 <a id="b25"></a>
 
-minimize x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub> + x<sub>4</sub>  (29.6)
+$$
+\mathrm{minimize}\quad x_{1} + x_{2} + x_{3} + x_{4}\tag{29.6}
+$$
 
 <a id="b26"></a>
 
@@ -121,7 +131,27 @@ minimize x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub> + x<sub>4</sub>  (2
 
 <a id="b27"></a>
 
-−2x<sub>1</sub> + 8x<sub>2</sub> + 0x<sub>3</sub> + 10x<sub>4</sub> ≥ 50  (29.7)<br>5x<sub>1</sub> + 2x<sub>2</sub> + 0x<sub>3</sub> + 0x<sub>4</sub> ≥ 100  (29.8)<br>3x<sub>1</sub> − 5x<sub>2</sub> + 10x<sub>3</sub> − 2x<sub>4</sub> ≥ 25  (29.9)<br>x<sub>1</sub>, x<sub>2</sub>, x<sub>3</sub>, x<sub>4</sub> ≥ 0.  (29.10)
+$$
+-2x_{1} + 8x_{2} + 0x_{3} + 10x_{4} \ge  50\tag{29.7}
+$$
+
+
+
+$$
+5x_{1} + 2x_{2} + 0x_{3} + 0x_{4} \ge  100\tag{29.8}
+$$
+
+
+
+$$
+3x_{1} - 5x_{2} + 10x_{3} - 2x_{4} \ge  25\tag{29.9}
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2},\allowbreak  x_{3},\allowbreak  x_{4} \ge  0.\tag{29.10}
+$$
 
 <a id="b28"></a>
 

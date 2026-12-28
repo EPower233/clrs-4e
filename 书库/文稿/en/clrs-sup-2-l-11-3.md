@@ -225,7 +225,9 @@ Focus on average-case performance of hashing with chaining.
 
 <a id="b53"></a>
 
-n = n<sub>0</sub> + n<sub>1</sub> + ⋯ + n<sub>m−1</sub>.
+$$
+n = n_{0} + n_{1} + \cdots  + n_{m-1} .
+$$
 
 <a id="b54"></a>
 
@@ -277,7 +279,9 @@ Adding in the time to compute the hash function, the total time required is
 
 <a id="b66"></a>
 
-Θ(1 + α). ∎
+$$
+\Theta (1 + \alpha ) .  \blacksquare
+$$
 
 <a id="b67"></a>
 
@@ -330,7 +334,7 @@ Pr {the search is for x<sub>i</sub>} = 1/n,
 <a id="b79"></a>
 
 $$
-\begin{aligned}\Pr\{h(k_{i})&=q\}=1/m,\\\Pr\{h(k_{j})&=q\}=1/m,\end{aligned}
+\begin{aligned}\Pr\{h(k_{i})&=q\}=\frac{1}{m},\\\Pr\{h(k_{j})&=q\}=\frac{1}{m},\end{aligned}
 $$
 
 <a id="b80"></a>
@@ -339,7 +343,9 @@ and these events are all independent
 
 <a id="b81"></a>
 
-⇒ Pr {X<sub>ijq</sub> = 1} = 1/nm<sup>2</sup>
+$$
+⇒ \Pr \{ X_{\mathrm{ijq}} = 1\} = \frac{1}{nm^{2}}
+$$
 
 <a id="b82"></a>
 

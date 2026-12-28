@@ -9,7 +9,7 @@ We guess that L(n) ≥ dn, where d &gt; 0 is a constant that we will choose. We 
 <a id="b1"></a>
 
 $$
-\begin{aligned}L(n)&=L(n/3)+L(2n/3)\\&\ge dn/3+2dn/3\\&=dn.\end{aligned}
+\begin{aligned}L(n)&=L\left(\frac{n}{3}\right)+L\left(\frac{2n}{3}\right)\\&\ge \frac{dn}{3}+\frac{2dn}{3}\\&=dn.\end{aligned}
 $$
 
 <a id="b2"></a>

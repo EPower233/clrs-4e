@@ -30,7 +30,9 @@ Floors and ceilings obey the following properties. For any integer <em>n</em>, w
 
 <a id="b6"></a>
 
-⌊n⌋ = n = ⌈n⌉.  (3.1)
+$$
+\lfloor n\rfloor  = n = \lceil n\rceil .\tag{3.1}
+$$
 
 <a id="b7"></a>
 
@@ -38,7 +40,9 @@ For all real <em>x</em>, we have
 
 <a id="b8"></a>
 
-x − 1 &lt; ⌊x⌋ ≤ x ≤ ⌈x⌉ &lt; x + 1.  (3.2)
+$$
+x - 1 < \lfloor x\rfloor  \le  x \le  \lceil x\rceil  < x + 1.\tag{3.2}
+$$
 
 <a id="b9"></a>
 
@@ -46,7 +50,9 @@ We also have
 
 <a id="b10"></a>
 
-−⌊x⌋ = ⌈−x⌉,  (3.3)
+$$
+-\lfloor x\rfloor  = \lceil -x\rceil ,\allowbreak \tag{3.3}
+$$
 
 <a id="b11"></a>
 
@@ -54,7 +60,9 @@ or equivalently,
 
 <a id="b12"></a>
 
-−⌈x⌉ = ⌊−x⌋.  (3.4)
+$$
+-\lceil x\rceil  = \lfloor -x\rfloor .\tag{3.4}
+$$
 
 <a id="b13"></a>
 
@@ -63,7 +71,7 @@ For any real number <em>x</em> ≥ 0 and integers <em>a</em>, <em>b</em> &gt; 0,
 <a id="b14"></a>
 
 $$
-\begin{aligned}\left\lceil\frac{\lceil x/a\rceil}b\right\rceil&=\left\lceil\frac{x}{ab}\right\rceil\,,&\qquad&(3.5)\\\left\lfloor\frac{\lfloor x/a\rfloor}b\right\rfloor&=\left\lfloor\frac{x}{ab}\right\rfloor\,,&&(3.6)\\\left\lceil\frac ab\right\rceil&\le\frac{a+(b-1)}b\,,&&(3.7)\\\left\lfloor\frac ab\right\rfloor&\ge\frac{a-(b-1)}b\,.&&(3.8)\end{aligned}
+\begin{aligned}\left\lceil\frac{\left\lceil \frac{x}{a}\right\rceil}b\right\rceil&=\left\lceil\frac{x}{ab}\right\rceil\,,&\qquad&(3.5)\\\left\lfloor\frac{\left\lfloor \frac{x}{a}\right\rfloor}b\right\rfloor&=\left\lfloor\frac{x}{ab}\right\rfloor\,,&&(3.6)\\\left\lceil\frac ab\right\rceil&\le\frac{a+(b-1)}b\,,&&(3.7)\\\left\lfloor\frac ab\right\rfloor&\ge\frac{a-(b-1)}b\,.&&(3.8)\end{aligned}
 $$
 
 <a id="b15"></a>
@@ -72,7 +80,15 @@ For any integer <em>n</em> and real number <em>x</em>, we have
 
 <a id="b16"></a>
 
-⌊n + x⌋ = n + ⌊x⌋,  (3.9)<br>⌈n + x⌉ = n + ⌈x⌉.  (3.10)
+$$
+\lfloor n + x\rfloor  = n + \lfloor x\rfloor ,\allowbreak \tag{3.9}
+$$
+
+
+
+$$
+\lceil n + x\rceil  = n + \lceil x\rceil .\tag{3.10}
+$$
 
 <a id="b17"></a>
 
@@ -84,7 +100,9 @@ For any integer <em>a</em> and any positive integer <em>n</em>, the value <em>a<
 
 <a id="b19"></a>
 
-a mod n = a − n⌊a/n⌋.  (3.11)
+$$
+a \bmod n = a - n\left\lfloor \frac{a}{n}\right\rfloor .\tag{3.11}
+$$
 
 <a id="b20"></a>
 
@@ -92,7 +110,9 @@ It follows that
 
 <a id="b21"></a>
 
-0 ≤ a mod n &lt; n,  (3.12)
+$$
+0 \le  a \bmod  n < n,\allowbreak \tag{3.12}
+$$
 
 <a id="b22"></a>
 
@@ -130,7 +150,9 @@ For all real <em>a</em> &gt; 0, <em>m</em>, and <em>n</em>, we have the followin
 
 <a id="b30"></a>
 
-<em>a</em><sup>0</sup> = 1,<br><em>a</em><sup>1</sup> = <em>a</em>,<br><em>a</em><sup>–1</sup> = 1/<em>a</em>,<br>(<em>a</em><sup><em>m</em></sup>)<sup><em>n</em></sup> = <em>a</em><sup><em>mn</em></sup>,<br>(<em>a</em><sup><em>m</em></sup>)<sup><em>n</em></sup> = (<em>a</em><sup><em>n</em></sup>)<sup><em>m</em></sup>,<br><em>a</em><sup><em>m</em></sup><em>a</em><sup><em>n</em></sup> = <em>a</em><sup><em>m</em>+<em>n</em></sup>.
+$$
+\begin{aligned}a^{0} &= 1 ,\\a^{1} &= a ,\\a^{-1} &= \frac{1}{a} ,\\(a^{m})^{n} &= a^{mn} ,\\(a^{m})^{n} &= (a^{n})^{m} ,\\a^{m}a^{n} &= a^{m+n} .\end{aligned}
+$$
 
 <a id="b31"></a>
 
@@ -152,7 +174,9 @@ from which we can conclude that
 
 <a id="b35"></a>
 
-n<sup>b</sup> = o(a<sup>n</sup>).  (3.13)
+$$
+n^{b} = o(a^{n}).\tag{3.13}
+$$
 
 <a id="b36"></a>
 
@@ -174,7 +198,9 @@ where “!” denotes the factorial function defined later in this section. For 
 
 <a id="b40"></a>
 
-1 + x ≤ e<sup>x</sup>,  (3.14)
+$$
+1 + x \le  e^{x},\allowbreak \tag{3.14}
+$$
 
 <a id="b41"></a>
 
@@ -182,7 +208,9 @@ where equality holds only when <em>x</em> = 0. When |<em>x</em>| ≤ 1, we have 
 
 <a id="b42"></a>
 
-1 + x ≤ e<sup>x</sup> ≤ 1 + x + x<sup>2</sup>.  (3.15)
+$$
+1 + x \le  e^{x} \le  1 + x + x^{2}.\tag{3.15}
+$$
 
 <a id="b43"></a>
 
@@ -190,7 +218,9 @@ When <em>x</em> → 0, the approximation of <em>e</em><sup><em>x</em></sup> by 1
 
 <a id="b44"></a>
 
-<em>e</em><sup><em>x</em></sup> = 1 + <em>x</em> + Θ(<em>x</em><sup>2</sup>).
+$$
+e^{x} = 1 + x + \Theta (x^{2}).
+$$
 
 <a id="b45"></a>
 
@@ -228,7 +258,7 @@ For any constant <em>b</em> &gt; 1, the function log<sub><em>b</em></sub> <em>n<
 <a id="b52"></a>
 
 $$
-\begin{aligned}a&=b^{\log_b a}\,,&\qquad&(3.17)\\\log_c(ab)&=\log_c a+\log_c b\,,&&(3.18)\\\log_b a^n&=n\log_b a\,,\\\log_b a&=\frac{\log_c a}{\log_c b}\,,&&(3.19)\\\log_b(1/a)&=-\log_b a\,,&&(3.20)\\\log_b a&=\frac{1}{\log_a b}\,,\\a^{\log_b c}&=c^{\log_b a}\,,&&(3.21)\end{aligned}
+\begin{aligned}a&=b^{\log_b a}\,,&\qquad&(3.17)\\\log_c(ab)&=\log_c a+\log_c b\,,&&(3.18)\\\log_b a^n&=n\log_b a\,,\\\log_b a&=\frac{\log_c a}{\log_c b}\,,&&(3.19)\\\log_b\left(\frac{1}{a}\right)&=-\log_b a\,,&&(3.20)\\\log_b a&=\frac{1}{\log_a b}\,,\\a^{\log_b c}&=c^{\log_b a}\,,&&(3.21)\end{aligned}
 $$
 
 <a id="b53"></a>
@@ -267,7 +297,9 @@ We say that a function <em>f</em> (<em>n</em>) is <strong><em>polylogarithmicall
 
 <a id="b61"></a>
 
-lg<sup>b</sup> n = o(n<sup>a</sup>).  (3.24)
+$$
+\lg ^{b} n = o(n^{a}).\tag{3.24}
+$$
 
 <a id="b62"></a>
 
@@ -307,7 +339,21 @@ where <em>e</em> is the base of the natural logarithm, gives us a tighter upper 
 
 <a id="b70"></a>
 
-n! = o(n<sup>n</sup>),  (3.26)<br>n! = ω(2<sup>n</sup>),  (3.27)<br>lg(n!) = Θ(n lg n),  (3.28)
+$$
+n! = o(n^{n}),\allowbreak \tag{3.26}
+$$
+
+
+
+$$
+n! = \omega (2^{n}),\allowbreak \tag{3.27}
+$$
+
+
+
+$$
+\lg (n!) = \Theta (n \lg  n),\allowbreak \tag{3.28}
+$$
 
 <a id="b71"></a>
 
@@ -355,7 +401,9 @@ We use the notation lg<sup>\*</sup><em>n</em> (read “log star of <em>n</em>”
 
 <a id="b81"></a>
 
-lg<sup>\*</sup><em>n</em> = min {<em>i</em> ≥ 0 : lg<sup>(<em>i</em>)</sup> <em>n</em> ≤ 1}.
+$$
+\lg ^{*}n = \min  \{ i \ge  0 : \lg ^{(i)} n \le  1\} .
+$$
 
 <a id="b82"></a>
 
@@ -363,11 +411,21 @@ The iterated logarithm is a <em>very</em> slowly growing function:
 
 <a id="b83"></a>
 
-lg<sup>\*</sup> 2 = 1,<br>lg<sup>\*</sup> 4 = 2,<br>lg<sup>\*</sup> 16 = 3,
+$$
+\begin{aligned}\lg ^{*} 2 &= 1,\allowbreak\\\lg ^{*} 4 &= 2,\allowbreak\\\lg ^{*} 16 &= 3,\allowbreak\end{aligned}
+$$
 
 <a id="b84"></a>
 
-lg<sup>\*</sup> 65536 = 4,<br>lg<sup>\*</sup> (2<sup>65536</sup>) = 5.
+$$
+\lg ^{*} 65536 = 4,\allowbreak
+$$
+
+
+
+$$
+\lg ^{*} (2^{65536}) = 5.
+$$
 
 <a id="b85"></a>
 
@@ -401,7 +459,9 @@ Fibonacci numbers are related to the <strong><em>golden ratio</em></strong> <em>
 
 <a id="b92"></a>
 
-<em>x</em><sup>2</sup> = <em>x</em> + 1.
+$$
+x^{2} = x + 1.
+$$
 
 <a id="b93"></a>
 
@@ -517,7 +577,9 @@ which is to say that the <em>i</em>th Fibonacci number <em>F</em><sub><em>i</em>
 
 <a id="b116"></a>
 
-F<sub>i</sub> = (ϕ<sup>i</sup> − ϕ̂<sup>i</sup>)/√5,
+$$
+F_{i} = \frac{(\phi ^{i} - \hat{\phi}^{i})}{\sqrt{5}},
+$$
 
 <a id="b117"></a>
 

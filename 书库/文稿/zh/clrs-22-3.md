@@ -84,7 +84,9 @@ Dijkstra 算法总是选择 <em>V</em> − <em>S</em> 中“最轻”或“最�
 
 <a id="b16"></a>
 
-$\delta(s,y)\le\delta(s,u)\le u.d\le y.d\quad\text{且}\quad y.d=\delta(s,y),$
+$$
+\delta(s,y)\le\delta(s,u)\le u.d\le y.d\quad\text{且}\quad y.d=\delta(s,y),
+$$
 
 <a id="b17"></a>
 
@@ -92,7 +94,9 @@ $\delta(s,y)\le\delta(s,u)\le u.d\le y.d\quad\text{且}\quad y.d=\delta(s,y),$
 
 <a id="b18"></a>
 
-δ(<em>s</em>, <em>y</em>) = δ(<em>s</em>, <em>u</em>) = <em>u.d</em> = <em>y.d</em>.
+$$
+δ(s,\allowbreak  y) = δ(s,\allowbreak  u) = u.d = y.d.
+$$
 
 <a id="b19"></a>
 

@@ -117,7 +117,9 @@ $$
 
 <a id="b24"></a>
 
-$\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\cdot\end{aligned}$
+$$
+\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\cdot\end{aligned}
+$$
 
 <a id="b25"></a>
 
@@ -129,23 +131,33 @@ $\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\c
 
 <a id="b27"></a>
 
-<em>L</em><sup>(1)</sup> = <em>L</em><sup>(0)</sup> · <em>W</em> = <em>W</em><sup>1</sup>,
+$$
+L^{(1)} = L^{(0)} \cdot  W = W^{1},\allowbreak
+$$
 
 <a id="b28"></a>
 
-<em>L</em><sup>(2)</sup> = <em>L</em><sup>(1)</sup> · <em>W</em> = <em>W</em><sup>2</sup>,
+$$
+L^{(2)} = L^{(1)} \cdot  W = W^{2},\allowbreak
+$$
 
 <a id="b29"></a>
 
-<em>L</em><sup>(3)</sup> = <em>L</em><sup>(2)</sup> · <em>W</em> = <em>W</em><sup>3</sup>,
+$$
+L^{(3)} = L^{(2)} \cdot  W = W^{3},\allowbreak
+$$
 
 <a id="b30"></a>
 
+$$
 ⋮
+$$
 
 <a id="b31"></a>
 
-<em>L</em><sup>(<em>n</em>−1)</sup> = <em>L</em><sup>(<em>n</em>−2)</sup> · <em>W</em> = <em>W</em><sup><em>n</em>−1</sup>.
+$$
+L^{(n-1)} = L^{(n-2)} \cdot  W = W^{n-1}.
+$$
 
 <a id="b32"></a>
 
@@ -157,7 +169,7 @@ $\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\c
 
 <a id="b34"></a>
 
-![带权有向图，顶点 1 至 5](../../assets/cfig/graph-116.png)$L^{(1)}=\begin{pmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{pmatrix}$$L^{(2)}=\begin{pmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{pmatrix}$$L^{(3)}=\begin{pmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{pmatrix}$$L^{(4)}=\begin{pmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{pmatrix}$
+![带权有向图，顶点 1 至 5](../../assets/cfig/graph-116.png)$L^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$L^{(2)}=\begin{bmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{bmatrix}$$L^{(3)}=\begin{bmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$L^{(4)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$
 
 <a id="b35"></a>
 
@@ -249,7 +261,7 @@ FASTER-APSP(W, n)
 <a id="b50"></a>
 
 $$
-L^{(0)}=\begin{pmatrix}0&\infty&\infty&\cdots&\infty\\\infty&0&\infty&\cdots&\infty\\\infty&\infty&0&\cdots&\infty\\\vdots&\vdots&\vdots&\ddots&\vdots\\\infty&\infty&\infty&\cdots&0\end{pmatrix}
+L^{(0)}=\begin{bmatrix}0&\infty&\infty&\cdots&\infty\\\infty&0&\infty&\cdots&\infty\\\infty&\infty&0&\cdots&\infty\\\vdots&\vdots&\vdots&\ddots&\vdots\\\infty&\infty&\infty&\cdots&0\end{bmatrix}
 $$
 
 <a id="b51"></a>

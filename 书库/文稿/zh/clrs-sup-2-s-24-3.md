@@ -128,7 +128,9 @@ $$
 
 <a id="b29"></a>
 
-<math style="font-family:Cambria Math,math;font-size:1em"><mo stretchy="false" lspace="0" rspace="0">(</mo><msub><mo>∑</mo><mrow><msub><mi>J</mi><mi>i</mi></msub><mo>∈</mo><mi>J</mi></mrow></msub><msub><mi>p</mi><mi>i</mi></msub><mo stretchy="false" lspace="0" rspace="0">)</mo></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">−</mo><mi>c</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>S</mi><mo>,</mo><mi>T</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo>.</mo></math><math style="font-family:Cambria Math,math;font-size:1em"><mo>■</mo></math>
+$$
+({\sum }_{{J}_{i}\in J}{p}_{i})\allowbreak -c(S,\allowbreak T).\allowbreak \blacksquare
+$$
 
 <a id="b30"></a>
 

@@ -20,7 +20,9 @@ $$
 
 <a id="b3"></a>
 
-<em>c</em>(<em>u, w</em>) ≤ <em>c</em>(<em>u, v</em>) + <em>c</em>(<em>v, w</em>).
+$$
+c(u,\allowbreak  w) \le  c(u,\allowbreak  v) + c(v,\allowbreak  w).
+$$
 
 <a id="b4"></a>
 
@@ -94,7 +96,9 @@ APPROX-TSP-TOUR (G, c)
 
 <a id="b20"></a>
 
-c(T) ≤ c(H<sup>\*</sup>).  (35.4)
+$$
+c(T) \le  c(H^{*}).\tag{35.4}
+$$
 
 <a id="b21"></a>
 
@@ -110,7 +114,9 @@ c(T) ≤ c(H<sup>\*</sup>).  (35.4)
 
 <a id="b24"></a>
 
-c(W) = 2c(T).  (35.5)
+$$
+c(W) = 2c(T).\tag{35.5}
+$$
 
 <a id="b25"></a>
 
@@ -118,7 +124,9 @@ c(W) = 2c(T).  (35.5)
 
 <a id="b26"></a>
 
-c(W) ≤ 2c(H<sup>\*</sup>),  (35.6)
+$$
+c(W) \le  2c(H^{*}),\allowbreak \tag{35.6}
+$$
 
 <a id="b27"></a>
 
@@ -138,7 +146,9 @@ c(W) ≤ 2c(H<sup>\*</sup>),  (35.6)
 
 <a id="b31"></a>
 
-c(H) ≤ c(W).  (35.7)
+$$
+c(H) \le  c(W).\tag{35.7}
+$$
 
 <a id="b32"></a>
 
@@ -174,7 +184,9 @@ c(H) ≤ c(W).  (35.7)
 
 <a id="b40"></a>
 
-$E'=\{(u,v):u,v\in V\ \text{且}\ u\ne v\}\,.$
+$$
+E'=\{(u,v):u,v\in V\ \text{且}\ u\ne v\}\,.
+$$
 
 <a id="b41"></a>
 
@@ -196,7 +208,9 @@ $$
 
 <a id="b45"></a>
 
-(<em>ρ</em> |<em>V</em>| + 1) + (|<em>V</em>| − 1) = <em>ρ</em> |<em>V</em>| + |<em>V</em>|<br>&gt; <em>ρ</em> |<em>V</em>|.
+$$
+\begin{aligned}(ρ |V| + 1) + (|V| - 1) &= ρ |V| + |V|\\&> ρ |V|.\end{aligned}
+$$
 
 <a id="b46"></a>
 

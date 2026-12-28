@@ -30,7 +30,11 @@ $$
 
 <a id="b6"></a>
 
-$=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$ (+ distributes over min).
+$$
+=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+ (+ distributes over min).
 
 <a id="b7"></a>
 
@@ -44,16 +48,26 @@ $$
 
 <a id="b9"></a>
 
-$=\min_{1\le p\le n}\left\{\min_{1\le k\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$ (+ distributes over min)
+$$
+=\min_{1\le p\le n}\left\{\min_{1\le k\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+ (+ distributes over min)
 
 <a id="b10"></a>
 
-$=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$ (associativity of min)
+$$
+=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+ (associativity of min)
 
 <a id="b11"></a>
 
-= y<sub>ij</sub>.
+$$
+= y_{ij}.
+$$
 
 <a id="b12"></a>
 
-Since y<sub>ij</sub> = t<sub>ij</sub>, we conclude that (AB)C = A(BC), and so this version of matrix multiplication is associative.
+Since y<sub>ij</sub> = t<sub>ij</sub>, we conclude that (AB)C = A(BC), and so this version of matrix multiplication is associative.<br>Editorial note. The three expansions above reproduce a misprint in the solution. For fixed p,k, the expression being minimized is the single sum $a_{ip}+b_{pk}+c_{kj}$. Interchanging the two minima gives the stated result.

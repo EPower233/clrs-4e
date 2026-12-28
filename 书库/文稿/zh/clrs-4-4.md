@@ -22,7 +22,9 @@
 
 <a id="b4"></a>
 
-T(n) = 3T(n/4) + Θ(n<sup>2</sup>).  (4.13)
+$$
+T(n) = 3T\left(\frac{n}{4}\right) + \Theta (n^{2}).\tag{4.13}
+$$
 
 <a id="b5"></a>
 
@@ -59,7 +61,7 @@ T(n) = 3T(n/4) + Θ(n<sup>2</sup>).  (4.13)
 <a id="b13"></a>
 
 $$
-\begin{aligned}T(n)&=cn^2+\frac3{16}cn^2+\left(\frac3{16}\right)^2cn^2+\cdots+\left(\frac3{16}\right)^{\log_4 n}cn^2+\Theta(n^{\log_4 3})\\&=\sum_{i=0}^{\log_4 n}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-(3/16)}cn^2+\Theta(n^{\log_4 3})\qquad\text{（由第 1142 页的式（A.7））}\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2)\qquad(\Theta(n^{\log_4 3})=O(n^{0.8})=O(n^2))\,.\end{aligned}
+\begin{aligned}T(n)&=cn^2+\frac3{16}cn^2+\left(\frac3{16}\right)^2cn^2+\cdots+\left(\frac3{16}\right)^{\log_4 n}cn^2+\Theta(n^{\log_4 3})\\&=\sum_{i=0}^{\log_4 n}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-\left(\frac{3}{16}\right)}cn^2+\Theta(n^{\log_4 3})\qquad\text{（由第 1142 页的式（A.7））}\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2)\qquad(\Theta(n^{\log_4 3})=O(n^{0.8})=O(n^2))\,.\end{aligned}
 $$
 
 <a id="b14"></a>
@@ -76,11 +78,15 @@ $$
 
 <a id="b17"></a>
 
-<em>T</em> (<em>n</em>) ≤ 3<em>T</em> (<em>n</em>/4) + <em>cn</em><sup>2</sup><br>≤ 3<em>d</em>(<em>n</em>/4)<sup>2</sup> + <em>cn</em><sup>2</sup><br>= $\frac3{16}dn^2+cn^2$
+$$
+\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\end{aligned}
+$$
 
 <a id="b18"></a>
 
-≤ <em>dn</em><sup>2</sup>,
+$$
+\le  dn^{2},\allowbreak
+$$
 
 <a id="b19"></a>
 
@@ -104,15 +110,17 @@ $$
 
 <a id="b24"></a>
 
-T(n) = T(n/3) + T(2n/3) + Θ(n).  (4.14)
+$$
+T(n) = T\left(\frac{n}{3}\right) + T\left(\frac{2n}{3}\right) + \Theta (n).\tag{4.14}
+$$
 
 <a id="b25"></a>
 
-这棵递归树不平衡，从根到不同叶结点的路径长度各不相同。在任意一个结点处，向左走得到的子问题规模是原来的 1/3，向右走得到的子问题规模是原来的 2/3。设 <em>n</em><sub>0</sub> &gt; 0 为隐含的阈值常数，使得 <em>T</em>
+这棵递归树不平衡，从根到不同叶结点的路径长度各不相同。在任意一个结点处，向左走得到的子问题规模是原来的 1/3，向右走得到的子问题规模是原来的 2/3。
 
 <a id="b26"></a>
 
-(<em>n</em>) = Θ(1)（当 0 &lt; <em>n</em> &lt; <em>n</em><sub>0</sub> 时），并用 <em>c</em> 表示在 <em>n</em> ≥ <em>n</em><sub>0</sub> 时 Θ(<em>n</em>) 项所隐含的上界常量。这里其实有两个常量 <em>n</em><sub>0</sub>，其中一个是递归式的阈值，另一个是 Θ 记号的阈值，因此我们取两者中较大的一个作为 <em>n</em><sub>0</sub>。
+设 <em>n</em><sub>0</sub> &gt; 0 为隐含的阈值常数，使得 <em>T</em>(<em>n</em>) = Θ(1)（当 0 &lt; <em>n</em> &lt; <em>n</em><sub>0</sub> 时），并用 <em>c</em> 表示在 <em>n</em> ≥ <em>n</em><sub>0</sub> 时 Θ(<em>n</em>) 项所隐含的上界常量。这里其实有两个常量 <em>n</em><sub>0</sub>，其中一个是递归式的阈值，另一个是 Θ 记号的阈值，因此我们取两者中较大的一个作为 <em>n</em><sub>0</sub>。
 
 <a id="b27"></a>
 
@@ -145,7 +153,7 @@ T(n) = T(n/3) + T(2n/3) + Θ(n).  (4.14)
 <a id="b34"></a>
 
 $$
-L(n)=\begin{cases}1&\text{若 }n<n_0\,,\\L(n/3)+L(2n/3)&\text{若 }n\ge n_0\,.\end{cases}\tag{4.15}
+L(n)=\begin{cases}1&\text{若 }n<n_0\,,\\L\left(\frac{n}{3}\right)+L\left(\frac{2n}{3}\right)&\text{若 }n\ge n_0\,.\end{cases}\tag{4.15}
 $$
 
 <a id="b35"></a>
@@ -154,7 +162,9 @@ $$
 
 <a id="b36"></a>
 
-<em>L</em>(<em>n</em>) = <em>L</em>(<em>n</em>/3) + <em>L</em>(2<em>n</em>/3)<br>≤ <em>dn</em>/3 + 2(<em>dn</em>)/3<br>≤ <em>dn</em>,
+$$
+\begin{aligned}L(n) &= L\left(\frac{n}{3}\right) + L\left(\frac{2n}{3}\right)\\&\le \frac{dn}{3} + 2\frac{(dn)}{3}\\&\le  dn,\allowbreak\end{aligned}
+$$
 
 <a id="b37"></a>
 

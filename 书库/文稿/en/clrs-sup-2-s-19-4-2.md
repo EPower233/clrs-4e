@@ -28,7 +28,9 @@ If x.rank ≠ y.rank, assume without loss of generality that x.rank &lt; y.rank.
 
 <a id="b6"></a>
 
-y.size′ = x.size + y.size
+$$
+y.\mathrm{size}' = x.\mathrm{size} + y.\mathrm{size}
+$$
 
 <a id="b7"></a>
 
@@ -46,7 +48,9 @@ If x.rank = y.rank, then again y becomes the root of the new tree, and
 
 <a id="b10"></a>
 
-y.size′ = x.size + y.size
+$$
+y.\mathrm{size}' = x.\mathrm{size} + y.\mathrm{size}
+$$
 
 <a id="b11"></a>
 

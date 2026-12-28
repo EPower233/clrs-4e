@@ -39,7 +39,7 @@
 <a id="b8"></a>
 
 $$
-M=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}\,.\tag{10.1}
+M=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}\,.\tag{10.1}
 $$
 
 <a id="b9"></a>

@@ -26,7 +26,9 @@ We typically evaluate online algorithms by their <strong><em>competitive ratio</
 
 <a id="b5"></a>
 
-max {<em>A</em>(<em>I</em>)/<em>F</em>(<em>I</em>) : <em>I</em> ∈ <em>U</em>}.
+$$
+\max \{ \frac{A(I)}{F(I)} : I \in U\} .
+$$
 
 <a id="b6"></a>
 
@@ -38,7 +40,9 @@ In the stairs-versus-elevator problem, the only input is the time for the elevat
 
 <a id="b8"></a>
 
-max {k/t(m) : 0 ≤ m ≤ B − 1}.  (27.2)
+$$
+\max \{ \frac{k}{t(m)} : 0 \le m \le B - 1\} .\tag{27.2}
+$$
 
 <a id="b9"></a>
 
@@ -60,7 +64,9 @@ Now let’s consider the opposite approach: “always take the elevator.” If i
 
 <a id="b13"></a>
 
-max {(<em>m</em> + 1)/<em>t</em>(<em>m</em>) : 0 ≤ <em>m</em> ≤ <em>B</em> − 1},
+$$
+\max \{ \frac{(m + 1)}{t(m)} : 0 \le m \le B - 1\} ,
+$$
 
 <a id="b14"></a>
 
@@ -96,7 +102,9 @@ In the second case, <em>h</em>(<em>m</em>) = 2<em>k</em> because you wait for <e
 
 <a id="b21"></a>
 
-max {<em>h</em>(<em>m</em>)/<em>t</em>(<em>m</em>) : 0 ≤ <em>m</em> ≤ <em>B</em> − 1}.
+$$
+\max \{ \frac{h(m)}{t(m)} : 0 \le m \le B - 1\} .
+$$
 
 <a id="b22"></a>
 

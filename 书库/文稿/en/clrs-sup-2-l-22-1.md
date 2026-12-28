@@ -331,7 +331,9 @@ Based on calling `INITIALIZE-SINGLE-SOURCE` once and then calling `RELAX` zero o
 
 <a id="b77"></a>
 
-δ(s, u) + w(u, v). ∎
+$$
+δ(s,\allowbreak  u) + w(u,\allowbreak  v) .  \blacksquare
+$$
 
 <a id="b78"></a>
 
@@ -363,7 +365,9 @@ So,
 
 <a id="b85"></a>
 
-v.d &lt; δ(s, v)
+$$
+v.d < δ(s,\allowbreak  v)
+$$
 
 <a id="b86"></a>
 
@@ -375,7 +379,9 @@ v.d &lt; δ(s, v)
 
 <a id="b88"></a>
 
-⇒ v.d &lt; u.d + w(u, v).
+$$
+⇒ v.d < u.d + w(u,\allowbreak  v).
+$$
 
 <a id="b89"></a>
 
@@ -407,7 +413,9 @@ v.d ≤ u.d + w(u, v) (`RELAX` code)
 
 <a id="b96"></a>
 
-= δ(s, u) + w(u, v)
+$$
+= δ(s,\allowbreak  u) + w(u,\allowbreak  v)
+$$
 
 <a id="b97"></a>
 

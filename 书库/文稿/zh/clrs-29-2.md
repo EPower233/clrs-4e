@@ -46,7 +46,9 @@
 
 <a id="b10"></a>
 
-maximize d<sub>t</sub>  (29.22)
+$$
+\mathrm{maximize}\quad d_{t}\tag{29.22}
+$$
 
 <a id="b11"></a>
 
@@ -54,7 +56,9 @@ maximize d<sub>t</sub>  (29.22)
 
 <a id="b12"></a>
 
-$\begin{aligned}d_v&\le d_u+w(u,v)&&\text{对每条边 }(u,v)\in E\qquad&\text{(29.23)}\\d_s&=0\,.&&\qquad&\text{(29.24)}\end{aligned}$
+$$
+\begin{aligned}d_v&\le d_u+w(u,v)&&\text{对每条边 }(u,v)\in E\qquad&\text{(29.23)}\\d_s&=0\,.&&\qquad&\text{(29.24)}\end{aligned}
+$$
 
 <a id="b13"></a>
 

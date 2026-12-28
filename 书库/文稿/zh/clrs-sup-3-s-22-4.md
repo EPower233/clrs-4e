@@ -32,7 +32,9 @@ c. 要证明 w<sub>i</sub>(u, v) = 2w<sub>i −1</sub>(u, v) 或 w<sub>i</sub>(u
 
 <a id="b7"></a>
 
-w<sub>i</sub>(u, v) = 2w<sub>i −1</sub>(u, v) + 1.
+$$
+w_{i}(u,\allowbreak  v) = 2w_{i -1}(u,\allowbreak  v) + 1 .
+$$
 
 <a id="b8"></a>
 
@@ -56,7 +58,9 @@ w<sub>i</sub>(u, v) 的最大可能值为 2w<sub>i −1</sub>(u, v) + 1。因此
 
 <a id="b13"></a>
 
-2δ<sub>i −1</sub>(s, v) + |V | − 1.
+$$
+2δ_{i -1}(s,\allowbreak  v) + |V | - 1 .
+$$
 
 <a id="b14"></a>
 
@@ -70,7 +74,9 @@ $$
 
 <a id="b16"></a>
 
-≥ 0.
+$$
+\ge  0.
+$$
 
 <a id="b17"></a>
 
@@ -82,7 +88,9 @@ e. 注意，对于任意路径 p: u ⇝ v，计算 ŵ<sub>i</sub>(p) 时，路�
 
 <a id="b19"></a>
 
-<math style="font-family:Cambria Math,math;font-size:1em"><msub><mover accent="true"><mi>w</mi><mo>^</mo></mover><mi>i</mi></msub><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>p</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo>=</mo><msub><mi>w</mi><mi>i</mi></msub><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>p</mi><mo stretchy="false" lspace="0" rspace="0">)</mo></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">+</mo><mn>2</mn><msub><mi>δ</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>s</mi><mo>,</mo><mi>u</mi><mo stretchy="false" lspace="0" rspace="0">)</mo></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">−</mo><mn>2</mn><msub><mi>δ</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>s</mi><mo>,</mo><mi>v</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo>.</mo></math>
+$$
+{\hat{w}}_{i}(p)={w}_{i}(p)\allowbreak +2{δ}_{i-1}(s,\allowbreak u)\allowbreak -2{δ}_{i-1}(s,\allowbreak v).
+$$
 
 <a id="b20"></a>
 
@@ -128,4 +136,6 @@ f. 要在 O(E) 时间内对所有 v ∈ V 由 δ<sub>i −1</sub>(s, v) 计算 �
 
 <a id="b30"></a>
 
-O(Ek) = O(E lg W).
+$$
+O(Ek) = O(E \lg  W) .
+$$

@@ -30,7 +30,11 @@ $$
 
 <a id="b6"></a>
 
-$=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$（+ 对 min 满足分配律）。
+$$
+=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+（+ 对 min 满足分配律）。
 
 <a id="b7"></a>
 
@@ -44,16 +48,26 @@ $$
 
 <a id="b9"></a>
 
-$=\min_{1\le p\le n}\left\{\min_{1\le k\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$（+ 对 min 满足分配律）
+$$
+=\min_{1\le p\le n}\left\{\min_{1\le k\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+（+ 对 min 满足分配律）
 
 <a id="b10"></a>
 
-$=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}$（min 的结合律）
+$$
+=\min_{1\le k\le n}\left\{\min_{1\le p\le n}\{a_{ip}+c_{kj},b_{pk}+c_{kj}\}\right\}
+$$
+
+（min 的结合律）
 
 <a id="b11"></a>
 
-= y<sub>ij</sub>.
+$$
+= y_{ij}.
+$$
 
 <a id="b12"></a>
 
-由于 y<sub>ij</sub> = t<sub>ij</sub>，可得 (AB)C = A(BC)，因此这种矩阵乘法满足结合律。
+由于 y<sub>ij</sub> = t<sub>ij</sub>，可得 (AB)C = A(BC)，因此这种矩阵乘法满足结合律。<br>校注　以上三行展开式照录原解，其中花括号内的两项有误。由最短路径的矩阵乘法定义，固定 p,k 后，取最小值的对象应为 $a_{ip}+b_{pk}+c_{kj}$。交换两个最小值运算的顺序即可得到结论。

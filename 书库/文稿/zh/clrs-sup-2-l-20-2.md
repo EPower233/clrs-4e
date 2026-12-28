@@ -124,7 +124,9 @@ BFS(V, E, s)
 
 <a id="b26"></a>
 
-k k k…k k + 1 k + 1…k + 1
+$$
+k k k\ldots k k + 1 k + 1\ldots k + 1
+$$
 
 <a id="b27"></a>
 

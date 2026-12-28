@@ -157,7 +157,9 @@ Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically positiv
 
 <a id="b33"></a>
 
-(a<sub>1</sub>n)<sup>k<sub>1</sub></sup> lg<sup>k<sub>2</sub></sup>(a<sub>2</sub>n) = Θ(n<sup>k<sub>1</sub></sup> lg<sup>k<sub>2</sub></sup> n).
+$$
+(a_{1}n)^{k_{1}} \lg ^{k_{2}}(a_{2}n) = \Theta (n^{k_{1}} \lg ^{k_{2}} n).
+$$
 
 <a id="b34"></a>
 

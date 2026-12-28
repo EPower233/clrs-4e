@@ -29,4 +29,6 @@ RANDOMLY-PERMUTE(A, n)
 
 <a id="b5"></a>
 
-(n − 1)!/n! = 1/n.
+$$
+\frac{(n - 1)!}{n!} = \frac{1}{n} .
+$$

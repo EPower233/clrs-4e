@@ -12,7 +12,9 @@ The bases cases are for h = 0 and h = 1. A tree with height 0 has only a root, s
 
 <a id="b2"></a>
 
-N(1) = 2 &gt; 1 = F<sub>1</sub>.
+$$
+N(1) = 2 > 1 = F_{1} .
+$$
 
 <a id="b3"></a>
 

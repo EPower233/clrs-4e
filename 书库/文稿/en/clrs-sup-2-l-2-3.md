@@ -350,7 +350,9 @@ On average, the key in A\[i\] is less than half the elements in A\[1: i − 1\] 
 
 <a id="b84"></a>
 
-⇒ t<sub>i</sub> ≈ i/2.
+$$
+⇒ t_{i} ≈ \frac{i}{2} .
+$$
 
 <a id="b85"></a>
 

@@ -26,7 +26,9 @@
 
 <a id="b5"></a>
 
-<em>h</em> : <em>U</em> × {0, 1, …, <em>m</em> − 1} → {0, 1, …, <em>m</em> − 1}.
+$$
+h : U \times  \{ 0,\allowbreak  1,\allowbreak  \ldots ,\allowbreak  m - 1\}  → \{ 0,\allowbreak  1,\allowbreak  \ldots ,\allowbreak  m - 1\} .
+$$
 
 <a id="b6"></a>
 
@@ -87,7 +89,9 @@ HASH-SEARCH(T, k)
 
 <a id="b15"></a>
 
-<em>h</em>(<em>k</em>, <em>i</em>) = (<em>h</em><sub>1</sub>(<em>k</em>) + <em>ih</em><sub>2</sub>(<em>k</em>)) mod <em>m</em>,
+$$
+h(k,\allowbreak  i) = (h_{1}(k) + ih_{2}(k)) \bmod  m,\allowbreak
+$$
 
 <a id="b16"></a>
 
@@ -107,11 +111,15 @@ HASH-SEARCH(T, k)
 
 <a id="b20"></a>
 
-<em>h</em><sub>1</sub>(<em>k</em>) = <em>k</em> mod <em>m</em>,
+$$
+h_{1}(k) = k \bmod  m,\allowbreak
+$$
 
 <a id="b21"></a>
 
-<em>h</em><sub>2</sub>(<em>k</em>) = 1 + (<em>k</em> mod <em>m</em>′),
+$$
+h_{2}(k) = 1 + (k \bmod  m'),\allowbreak
+$$
 
 <a id="b22"></a>
 
@@ -135,7 +143,9 @@ HASH-SEARCH(T, k)
 
 <a id="b27"></a>
 
-h(k, i) = (h<sub>1</sub>(k) + i) mod m  (11.6)
+$$
+h(k,\allowbreak  i) = (h_{1}(k) + i) \bmod  m\tag{11.6}
+$$
 
 <a id="b28"></a>
 
@@ -179,7 +189,9 @@ h(k, i) = (h<sub>1</sub>(k) + i) mod m  (11.6)
 
 <a id="b38"></a>
 
-Pr{<em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−1</sub>} = Pr{<em>A</em><sub>1</sub>} · Pr{<em>A</em><sub>2</sub> | <em>A</em><sub>1</sub>} · Pr {<em>A</em><sub>3</sub> | <em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub>} ⋯
+$$
+\Pr \{ A_{1} \bigcap  A_{2} \bigcap  \cdots  \bigcap  A_{i-1}\}  = \Pr \{ A_{1}\}  \cdot  \Pr \{ A_{2} | A_{1}\}  \cdot  \Pr  \{ A_{3} | A_{1} \bigcap  A_{2}\}  \cdots
+$$
 
 <a id="b39"></a>
 
@@ -201,7 +213,11 @@ $$
 
 <a id="b43"></a>
 
-$\begin{aligned}\mathrm E[X]&=\sum_{i=1}^\infty\Pr\{X\ge i\}\\&=\sum_{i=1}^{n+1}\Pr\{X\ge i\}+\sum_{i>n+1}\Pr\{X\ge i\}\\&\le\sum_{i=1}^\infty\alpha^{i-1}+0\\&=\sum_{i=0}^\infty\alpha^i\\&=\frac1{1-\alpha}&&\text{(由第 1142 页的式（A.7），因为 }0\le\alpha<1)\,.\end{aligned}$ ▪
+$$
+\begin{aligned}\mathrm E[X]&=\sum_{i=1}^\infty\Pr\{X\ge i\}\\&=\sum_{i=1}^{n+1}\Pr\{X\ge i\}+\sum_{i>n+1}\Pr\{X\ge i\}\\&\le\sum_{i=1}^\infty\alpha^{i-1}+0\\&=\sum_{i=0}^\infty\alpha^i\\&=\frac1{1-\alpha}&&\text{(由第 1142 页的式（A.7），因为 }0\le\alpha<1)\,.\end{aligned}
+$$
+
+▪
 
 <a id="b44"></a>
 
@@ -251,7 +267,11 @@ $$
 
 <a id="b55"></a>
 
-$\begin{aligned}\frac1n\sum_{i=0}^{n-1}\frac m{m-i}&=\frac mn\sum_{i=0}^{n-1}\frac1{m-i}\\&=\frac1\alpha\sum_{k=m-n+1}^m\frac1k\\&\le\frac1\alpha\int_{m-n}^m\frac1x\,dx&&\text{（由第 1150 页的不等式（A.19））}\\&=\frac1\alpha(\ln m-\ln(m-n))\\&=\frac1\alpha\ln\frac m{m-n}\\&=\frac1\alpha\ln\frac1{1-\alpha}\,.\end{aligned}$ ▪
+$$
+\begin{aligned}\frac1n\sum_{i=0}^{n-1}\frac m{m-i}&=\frac mn\sum_{i=0}^{n-1}\frac1{m-i}\\&=\frac1\alpha\sum_{k=m-n+1}^m\frac1k\\&\le\frac1\alpha\int_{m-n}^m\frac1x\,dx&&\text{（由第 1150 页的不等式（A.19））}\\&=\frac1\alpha(\ln m-\ln(m-n))\\&=\frac1\alpha\ln\frac m{m-n}\\&=\frac1\alpha\ln\frac1{1-\alpha}\,.\end{aligned}
+$$
+
+▪
 
 <a id="b56"></a>
 

@@ -46,7 +46,9 @@ The best way is to cut it into two 2-inch pieces, getting a revenue of p<sub>2</
 
 <a id="b10"></a>
 
-5 + 5 = 10.
+$$
+5 + 5 = 10 .
+$$
 
 <a id="b11"></a>
 
@@ -95,7 +97,9 @@ That is,
 
 <a id="b20"></a>
 
-r<sub>n</sub> = max {p<sub>n</sub>, r<sub>1</sub> + r<sub>n−1</sub>, r<sub>2</sub> + r<sub>n−2</sub>, …, r<sub>n−1</sub> + r<sub>1</sub>}.
+$$
+r_{n} = \max  \{ p_{n},\allowbreak  r_{1} + r_{n-1},\allowbreak  r_{2} + r_{n-2},\allowbreak  \ldots ,\allowbreak  r_{n-1} + r_{1}\} .
+$$
 
 <a id="b21"></a>
 
@@ -127,7 +131,9 @@ r<sub>n</sub> = max {p<sub>n</sub>, r<sub>1</sub> + r<sub>n−1</sub>, r<sub>2</
 
 <a id="b28"></a>
 
-r<sub>n</sub> = max {p<sub>i</sub> + r<sub>n−i</sub>: 1 ≤ i ≤ n}.
+$$
+r_{n} = \max  \{ p_{i} + r_{n-i}: 1 \le  i \le  n\} .
+$$
 
 <a id="b29"></a>
 

@@ -28,7 +28,9 @@
 
 <a id="b6"></a>
 
-y.size′ = x.size + y.size
+$$
+y.\mathrm{size}' = x.\mathrm{size} + y.\mathrm{size}
+$$
 
 <a id="b7"></a>
 
@@ -46,7 +48,9 @@ $$
 
 <a id="b10"></a>
 
-y.size′ = x.size + y.size
+$$
+y.\mathrm{size}' = x.\mathrm{size} + y.\mathrm{size}
+$$
 
 <a id="b11"></a>
 

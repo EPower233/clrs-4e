@@ -28,7 +28,9 @@ The algorithm works as follows:
 
 <a id="b6"></a>
 
-O(V).
+$$
+O(V) .
+$$
 
 <a id="b7"></a>
 

@@ -20,4 +20,6 @@ The proof of [Theorem 22.6](clrs-22-3.md#b10) fails because with negative edge w
 
 <a id="b4"></a>
 
-u.d ≤ y.d.
+$$
+u.d \le  y.d .
+$$

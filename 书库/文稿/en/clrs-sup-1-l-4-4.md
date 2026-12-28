@@ -12,7 +12,9 @@ Use to generate a guess. Then verify by substitution method.
 
 <a id="b2"></a>
 
-T(n) = 3T(n/4) + Θ(n<sup>2</sup>).
+$$
+T(n) = 3T\left(\frac{n}{4}\right) + \Theta (n^{2}) .
+$$
 
 <a id="b3"></a>
 
@@ -32,7 +34,9 @@ For simplicity, assume that n is a power of 4 and the base case is T(1) = Θ(1).
 
 <a id="b7"></a>
 
-n = 4<sup>i</sup> ⇒ i = log<sub>4</sub> n.
+$$
+n = 4^{i} ⇒ i = \log _{4} n .
+$$
 
 <a id="b8"></a>
 
@@ -45,7 +49,7 @@ Add up costs over all levels to determine cost for the entire tree:
 <a id="b10"></a>
 
 $$
-\begin{aligned}T(n)&=\sum_{i=0}^{\log_4 n}\left(\frac{3}{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac{3}{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-(3/16)}cn^2+\Theta(n^{\log_4 3})\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2).\end{aligned}
+\begin{aligned}T(n)&=\sum_{i=0}^{\log_4 n}\left(\frac{3}{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac{3}{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-\left(\frac{3}{16}\right)}cn^2+\Theta(n^{\log_4 3})\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2).\end{aligned}
 $$
 
 <a id="b11"></a>
@@ -59,7 +63,7 @@ Use substitution method to verify O(n<sup>2</sup>) upper bound. Show that T(n) �
 <a id="b13"></a>
 
 $$
-\begin{aligned}T(n)&\le 3T(n/4)+cn^2\\&\le 3d(n/4)^2+cn^2\\&=\frac{3}{16}dn^2+cn^2\\&\le dn^2,\end{aligned}
+\begin{aligned}T(n)&\le 3T\left(\frac{n}{4}\right)+cn^2\\&\le 3d\left(\frac{n}{4}\right)^2+cn^2\\&=\frac{3}{16}dn^2+cn^2\\&\le dn^2,\end{aligned}
 $$
 
 <a id="b14"></a>
@@ -76,7 +80,9 @@ That gives an upper bound of O(n<sup>2</sup>). The lower bound of Ω(n<sup>2</su
 
 <a id="b17"></a>
 
-T(n) = T(n/3) + T(2n/3) + Θ(n).
+$$
+T(n) = T\left(\frac{n}{3}\right) + T\left(\frac{2n}{3}\right) + \Theta (n) .
+$$
 
 <a id="b18"></a>
 
@@ -84,7 +90,9 @@ For upper bound, rewrite as T(n) ≤ T(n/3) + T(2n/3) + cn; for lower bound, as
 
 <a id="b19"></a>
 
-T(n) ≥ T(n/3) + T(2n/3) + cn.
+$$
+T(n) \ge T\left(\frac{n}{3}\right) + T\left(\frac{2n}{3}\right) + cn .
+$$
 
 <a id="b20"></a>
 
@@ -133,13 +141,13 @@ By summing across each level, the recursion tree shows the cost at each level of
 <a id="b31"></a>
 
 $$
-\begin{aligned}T(n)&\le T(n/3)+T(2n/3)+cn\\&\le d(n/3)\lg(n/3)+d(2n/3)\lg(2n/3)+cn\end{aligned}
+\begin{aligned}T(n)&\le T\left(\frac{n}{3}\right)+T\left(\frac{2n}{3}\right)+cn\\&\le d\left(\frac{n}{3}\right)\lg\left(\frac{n}{3}\right)+d\left(\frac{2n}{3}\right)\lg\left(\frac{2n}{3}\right)+cn\end{aligned}
 $$
 
 <a id="b32"></a>
 
 $$
-\begin{aligned}&=(d(n/3)\lg n-d(n/3)\lg 3)\\&\qquad\quad{}+(d(2n/3)\lg n-d(2n/3)\lg(3/2))+cn\\&=dn\lg n-d((n/3)\lg 3+(2n/3)\lg(3/2))+cn\\&=dn\lg n-d((n/3)\lg 3+(2n/3)\lg 3-(2n/3)\lg 2)+cn\\&=dn\lg n-dn(\lg 3-2/3)+cn\\&\le dn\lg n\qquad\text{if }-dn(\lg 3-2/3)+cn\le 0,\\&\qquad\qquad\qquad\qquad d\ge\frac{c}{\lg 3-2/3}.\end{aligned}
+\begin{aligned}&=\left(d\left(\frac{n}{3}\right)\lg n-d\left(\frac{n}{3}\right)\lg 3\right)\\&\qquad\quad{}+\left(d\left(\frac{2n}{3}\right)\lg n-d\left(\frac{2n}{3}\right)\lg\left(\frac{3}{2}\right)\right)+cn\\&=dn\lg n-d\left(\left(\frac{n}{3}\right)\lg 3+\left(\frac{2n}{3}\right)\lg\left(\frac{3}{2}\right)\right)+cn\\&=dn\lg n-d\left(\left(\frac{n}{3}\right)\lg 3+\left(\frac{2n}{3}\right)\lg 3-\left(\frac{2n}{3}\right)\lg 2\right)+cn\\&=dn\lg n-dn\left(\lg 3-\frac{2}{3}\right)+cn\\&\le dn\lg n\qquad\text{if }-dn\left(\lg 3-\frac{2}{3}\right)+cn\le 0,\\&\qquad\qquad\qquad\qquad d\ge\frac{c}{\lg 3-\frac{2}{3}}.\end{aligned}
 $$
 
 <a id="b33"></a>
@@ -165,7 +173,7 @@ Therefore, T(n) = O(n lg n).
 <a id="b38"></a>
 
 $$
-0<d\le\frac{c}{\lg3-2/3}.
+0<d\le\frac{c}{\lg3-\frac{2}{3}}.
 $$
 
 <a id="b39"></a>

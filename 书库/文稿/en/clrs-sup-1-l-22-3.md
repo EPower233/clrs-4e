@@ -31,7 +31,9 @@ DAG-SHORTEST-PATHS(G, w, s)
 
 <a id="b5"></a>
 
-Θ(V + E).
+$$
+\Theta (V + E) .
+$$
 
 <a id="b6"></a>
 

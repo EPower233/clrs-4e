@@ -46,7 +46,9 @@ $$
 
 <a id="b9"></a>
 
+$$
 = 0.
+$$
 
 <a id="b10"></a>
 
@@ -64,7 +66,9 @@ $$
 
 <a id="b13"></a>
 
-= O(lg n<sub>i</sub>).
+$$
+= O(\lg  n_{i}).
+$$
 
 <a id="b14"></a>
 
@@ -78,7 +82,9 @@ $$
 
 <a id="b16"></a>
 
+$$
 = 0.
+$$
 
 <a id="b17"></a>
 
@@ -96,7 +102,9 @@ $$
 
 <a id="b20"></a>
 
+$$
 = O(1).
+$$
 
 <a id="b21"></a>
 
@@ -122,7 +130,9 @@ Observe that after an `INSERT`, the sum changes only by an amount equal to the d
 
 <a id="b26"></a>
 
-O(lg n<sub>i</sub>) + O(lg n<sub>i</sub>) = O(lg n<sub>i</sub>) = O(lg n).
+$$
+O(\lg  n_{i}) + O(\lg  n_{i}) = O(\lg  n_{i}) = O(\lg  n) .
+$$
 
 <a id="b27"></a>
 

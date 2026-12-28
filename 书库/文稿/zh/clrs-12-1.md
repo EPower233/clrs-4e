@@ -72,7 +72,9 @@ INORDER-TREE-WALK(x)
 
 <a id="b15"></a>
 
-<em>T</em>(<em>n</em>) ≤ <em>T</em>(<em>k</em>) + <em>T</em>(<em>n</em> − <em>k</em> − 1) + <em>d</em><br>≤ ((<em>c</em> + <em>d</em>)<em>k</em> + <em>c</em>) + ((<em>c</em> + <em>d</em>)(<em>n</em> − <em>k</em> − 1) + <em>c</em>) + <em>d</em><br>= (<em>c</em> + <em>d</em>)<em>n</em> + <em>c</em> − (<em>c</em> + <em>d</em>) + <em>c</em> + <em>d</em><br>= (<em>c</em> + <em>d</em>)<em>n</em> + <em>c</em>,
+$$
+\begin{aligned}T(n) &\le  T(k) + T(n - k - 1) + d\\&\le  ((c + d)k + c) + ((c + d)(n - k - 1) + c) + d\\&= (c + d)n + c - (c + d) + c + d\\&= (c + d)n + c,\allowbreak\end{aligned}
+$$
 
 <a id="b16"></a>
 

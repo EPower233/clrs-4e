@@ -76,7 +76,9 @@ SELECT(A, p, r, i)
 
 <a id="b11"></a>
 
-A\[p + 4g + 1\]⟩.
+$$
+A[p + 4g + 1]\rangle .
+$$
 
 <a id="b12"></a>
 
@@ -201,12 +203,14 @@ A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩. (r = p + 5g − 1.)
 <a id="b42"></a>
 
 $$
-\begin{aligned}T(n)&\le c(n/5)+c(7n/10)+\Theta(n)\\&\le9cn/10+\Theta(n)\\&=cn-cn/10+\Theta(n)\end{aligned}
+\begin{aligned}T(n)&\le c\left(\frac{n}{5}\right)+c\left(\frac{7n}{10}\right)+\Theta(n)\\&\le\frac{9cn}{10}+\Theta(n)\\&=cn-\frac{cn}{10}+\Theta(n)\end{aligned}
 $$
 
 <a id="b43"></a>
 
-≤ cn
+$$
+\le  cn
+$$
 
 <a id="b44"></a>
 

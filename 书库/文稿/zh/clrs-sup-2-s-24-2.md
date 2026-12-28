@@ -130,7 +130,9 @@ b. 存在环时，这个算法就不一定正确。
 
 <a id="b31"></a>
 
-E = {(1, 2), (2, 3), (3, 1), (4, 1)}.
+$$
+E = \{ (1,\allowbreak  2),\allowbreak  (2,\allowbreak  3),\allowbreak  (3,\allowbreak  1),\allowbreak  (4,\allowbreak  1)\} .
+$$
 
 <a id="b32"></a>
 
@@ -142,7 +144,9 @@ E = {(1, 2), (2, 3), (3, 1), (4, 1)}.
 
 <a id="b34"></a>
 
-(x<sub>1</sub>, y<sub>2</sub>), (x<sub>2</sub>, y<sub>3</sub>), (x<sub>3</sub>, y<sub>1</sub>), (x<sub>4</sub>, y<sub>1</sub>).
+$$
+(x_{1},\allowbreak  y_{2}),\allowbreak  (x_{2},\allowbreak  y_{3}),\allowbreak  (x_{3},\allowbreak  y_{1}),\allowbreak  (x_{4},\allowbreak  y_{1}).
+$$
 
 <a id="b35"></a>
 

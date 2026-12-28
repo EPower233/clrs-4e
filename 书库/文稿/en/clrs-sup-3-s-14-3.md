@@ -34,7 +34,9 @@ We need to compute b\[n, n\]. In an optimal bitonic tour, one of the points adja
 
 <a id="b7"></a>
 
-b\[n, n\] = b\[n − 1, n\] + |p<sub>n−1</sub>p<sub>n</sub>|.
+$$
+b[n,\allowbreak  n] = b[n - 1,\allowbreak  n] + |p_{n-1}p_{n}|.
+$$
 
 <a id="b8"></a>
 

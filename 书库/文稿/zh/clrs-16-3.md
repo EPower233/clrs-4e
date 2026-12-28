@@ -14,7 +14,9 @@
 
 <a id="b2"></a>
 
-ĉ<sub>i</sub> = c<sub>i</sub> + Φ(D<sub>i</sub>) − Φ(D<sub>i−1</sub>).  (16.2)
+$$
+ĉ_{i} = c_{i} + \Phi (D_{i}) - \Phi (D_{i-1}).\tag{16.2}
+$$
 
 <a id="b3"></a>
 
@@ -52,7 +54,9 @@ $$
 
 <a id="b11"></a>
 
-Φ(<em>D</em><sub><em>i</em></sub>) ≥ 0<br>= Φ(<em>D</em><sub>0</sub>).
+$$
+\begin{aligned}\Phi (D_{i}) &\ge  0\\&= \Phi (D_{0}).\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -64,7 +68,9 @@ $$
 
 <a id="b14"></a>
 
-Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>) = (<em>s</em> + 1) − <em>s</em><br>= 1.
+$$
+\begin{aligned}\Phi (D_{i}) - \Phi (D_{i-1}) &= (s + 1) - s\\&= 1.\end{aligned}
+$$
 
 <a id="b15"></a>
 
@@ -72,7 +78,9 @@ $$
 
 <a id="b16"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>)<br>= 1 + 1<br>= 2.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Phi (D_{i}) - \Phi (D_{i-1})\\&= 1 + 1\\&= 2.\end{aligned}
+$$
 
 <a id="b17"></a>
 
@@ -80,7 +88,9 @@ $$
 
 <a id="b18"></a>
 
-Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>) = −<em>k</em>′.
+$$
+\Phi (D_{i}) - \Phi (D_{i-1}) = -k'.
+$$
 
 <a id="b19"></a>
 
@@ -88,7 +98,9 @@ $$
 
 <a id="b20"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>)<br>= <em>k</em>′ − <em>k</em>′<br>= 0.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Phi (D_{i}) - \Phi (D_{i-1})\\&= k' - k'\\&= 0.\end{aligned}
+$$
 
 <a id="b21"></a>
 
@@ -112,7 +124,9 @@ $$
 
 <a id="b26"></a>
 
-Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>) ≤ (<em>b</em><sub><em>i</em>−1</sub> − <em>t</em><sub><em>i</em></sub> + 1) − <em>b</em><sub><em>i</em>−1</sub><br>= 1 − <em>t</em><sub><em>i</em></sub>.
+$$
+\begin{aligned}\Phi (D_{i}) - \Phi (D_{i-1}) &\le  (b_{i-1} - t_{i} + 1) - b_{i-1}\\&= 1 - t_{i}.\end{aligned}
+$$
 
 <a id="b27"></a>
 
@@ -120,7 +134,9 @@ $$
 
 <a id="b28"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + Φ(<em>D</em><sub><em>i</em></sub>) − Φ(<em>D</em><sub><em>i</em>−1</sub>)<br>≤ (<em>t</em><sub><em>i</em></sub> + 1) + (1 − <em>t</em><sub><em>i</em></sub>)<br>= 2.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Phi (D_{i}) - \Phi (D_{i-1})\\&\le  (t_{i} + 1) + (1 - t_{i})\\&= 2.\end{aligned}
+$$
 
 <a id="b29"></a>
 

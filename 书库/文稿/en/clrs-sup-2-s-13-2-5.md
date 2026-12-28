@@ -16,7 +16,9 @@ To see that the total number of calls of `RIGHT-ROTATE` is O(n<sup>2</sup>), let
 
 <a id="b3"></a>
 
-R(n) ≤ R(k) + R(n − k − 1) + (n − 1).
+$$
+R(n) \le  R(k) + R(n - k - 1) + (n - 1).
+$$
 
 <a id="b4"></a>
 

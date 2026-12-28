@@ -219,7 +219,9 @@ Uses auxiliary hash functions h<sub>1</sub>, h<sub>2</sub> and probe number i:
 
 <a id="b48"></a>
 
-h(k, i) = (h<sub>1</sub>(k) + ih<sub>2</sub>(k)) mod m.
+$$
+h(k,\allowbreak  i) = (h_{1}(k) + ih_{2}(k)) \bmod  m.
+$$
 
 <a id="b49"></a>
 
@@ -343,7 +345,9 @@ X ≥ i if and only if probes 1, 2, …, i − 1 are made and are to occupied sl
 
 <a id="b75"></a>
 
-Pr {X ≥ i} = Pr {A<sub>1</sub> ∩ A<sub>2</sub> ∩ ⋯ ∩ A<sub>i −1</sub>}.
+$$
+\Pr  \{ X \ge  i\}  = \Pr  \{ A_{1} ∩ A_{2} ∩ \cdots  ∩ A_{i -1}\} .
+$$
 
 <a id="b76"></a>
 
@@ -365,7 +369,9 @@ Pr {A<sub>j</sub> | A<sub>1</sub> ∩ A<sub>2</sub> ∩ ⋯ ∩ A<sub>j −1</su
 
 <a id="b80"></a>
 
-⇒ Pr {A<sub>1</sub>} = n/m.
+$$
+⇒ \Pr \{ A_{1}\} = \frac{n}{m} .
+$$
 
 <a id="b81"></a>
 
@@ -459,7 +465,9 @@ By the previous corollary, if k was the (i + 1)st key inserted, then α equaled 
 
 <a id="b102"></a>
 
-1/(1 − i/m) = m/(m − i).
+$$
+\frac{1}{\left(1 - \frac{i}{m}\right)} = \frac{m}{(m - i)} .
+$$
 
 <a id="b103"></a>
 
@@ -474,5 +482,5 @@ $$
 <a id="b105"></a>
 
 $$
-\begin{aligned}&=\frac1\alpha\sum_{k=m-n+1}^{m}\frac1k\\&\le\frac1\alpha\int_{m-n}^{m}(1/x)\,dx\qquad\text{(by inequality (A.19))}\\&=\frac1\alpha\ln\frac m{m-n}\\&=\frac1\alpha\ln\frac{1}{1-\alpha}\qquad\qquad\qquad\qquad\blacksquare\end{aligned}
+\begin{aligned}&=\frac1\alpha\sum_{k=m-n+1}^{m}\frac1k\\&\le\frac1\alpha\int_{m-n}^{m}\left(\frac{1}{x}\right)\,dx\qquad\text{(by inequality (A.19))}\\&=\frac1\alpha\ln\frac m{m-n}\\&=\frac1\alpha\ln\frac{1}{1-\alpha}\qquad\qquad\qquad\qquad\blacksquare\end{aligned}
 $$

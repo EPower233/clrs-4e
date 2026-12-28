@@ -8,4 +8,6 @@ Let the array have n elements. The split is less balanced than 1 − α to α if
 
 <a id="b1"></a>
 
-1 − 2α.
+$$
+1 - 2\alpha .
+$$

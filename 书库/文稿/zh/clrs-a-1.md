@@ -150,7 +150,9 @@ $$
 
 <a id="b31"></a>
 
-ln(n + 1) ≤ H<sub>n</sub> ≤ ln n + 1.  (A.10)
+$$
+\ln (n + 1) \le  H_{n} \le  \ln  n + 1.\tag{A.10}
+$$
 
 <a id="b32"></a>
 

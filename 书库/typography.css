@@ -21,19 +21,27 @@
 }
 
 #flow [data-tex] .katex {
-  font-size: 1.06em;
-  line-height: 1.25;
+  font-size: 1.21em;
+  line-height: 1.2;
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-weight: normal;
   color: inherit;
 }
 
+#flow .katex .mord.text > .cjk_fallback,
+.preview-item .katex .cjk_fallback, .detail-paper .katex .cjk_fallback {
+  font: normal .84em/1.4 var(--reading);
+}
+
 #flow .tex-display[data-math-fit="scaled"] .katex {
-  font-size: calc(1.06em * var(--math-scale, 1));
+  font-size: calc(1.21em * var(--math-scale, 1));
 }
 
 #flow .tex-display {
   display: block;
   width: 100%;
-  margin: 0.55em 0;
+  margin: 0.15em 0;
   padding: 0.25em 0.15em;
   text-align: center;
   overflow-x: auto;
@@ -43,7 +51,7 @@
 }
 
 #flow .tex-display .katex-display {
-  margin: 0.25em 0;
+  margin: 0;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0.15em 0;
@@ -52,7 +60,7 @@
 #flow .tex-display .katex-display > .katex {
   display: block;
   text-align: center;
-  min-width: min-content;
+
 }
 
 #flow .tex-display .katex-display > .katex > .katex-html {
@@ -60,15 +68,39 @@
   position: relative;
 }
 
-#flow .tex-display .katex-display > .katex > .katex-html > .tag {
+#flow .tex-display .katex-display > .katex > .katex-html > :is(.katex-tag,.tag) {
   position: absolute;
   right: 0;
   padding-left: 1em;
 }
 
 /* Give tagged equations breathing room so tag never collides with formula body */
-#flow .tex-display:has(.tag) .katex-display > .katex > .katex-html {
-  padding-right: 3.4em;
+#flow .tex-display:has(.katex-tag,.tag) .katex-display > .katex > .katex-html {
+  padding-inline: 4.3em;
+  min-width: max-content;
+}
+#flow .tex-display[data-tag-below] .katex-display > .katex > .katex-html {
+  padding-inline: 0;
+}
+#flow .tex-display[data-tag-below] .katex-display > .katex > .katex-html > :is(.katex-tag,.tag) {
+  position: static;
+  display: block;
+  text-align: right;
+  padding-left: 0;
+  margin-top: .15em;
+}
+#flow .tex-display + br {
+  display: none;
+}
+#flow .k-math .cell:has(> .tex-display) {
+  overflow: visible;
+}
+#flow .tex-display .katex-display {
+  scrollbar-width: thin;
+}
+#flow .tex-display .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
 }
 
 #flow .k-math .cell {
@@ -79,9 +111,40 @@
   padding: 0.25em 0.1em;
 }
 
+/* On narrow screens break long chains between complete KaTeX groups. */
+#flow .tex-display[data-break-lines] .katex-display > .katex,
+#flow .tex-display[data-break-lines] .katex-display > .katex > .katex-html {
+  min-width: 0;
+  width: 100%;
+  white-space: normal;
+  line-height: 1.6;
+}
+
+[data-mode=bi] #flow .row.paired[data-stack-math] .cells {
+  grid-template-columns: minmax(0,1fr);
+  row-gap: .4em;
+}
+[data-mode=bi] #flow .row.paired[data-stack-math] .cell + .cell {
+  padding-top: .4em;
+  border-top: 1px dashed var(--line);
+}
+#flow .table-view table[data-fit="dense"] {
+  font-size: .85em;
+  width: 100%;
+}
+#flow .table-view table[data-fit="dense"] :is(th,td) {
+  padding: .26em .35em;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#flow .table-view table[data-fit="dense"] td [data-tex] {
+  white-space: normal;
+}
+
 /* Inline math inside tables & headings */
 #flow :is(th, td) [data-tex] .katex {
-  font-size: 1.02em;
+  font-size: 1.14em;
 }
 
 #flow :is(th, td) [data-tex] {
@@ -298,4 +361,26 @@ html.dark #flow .k-figure .cell img.paper.vector-art,
   #flow .table-view > table[data-fit="scaled"] {
     font-size: 9.5pt;
   }
+}
+
+#flow [data-flow-steps] .katex-display {
+  margin: .14em 0;
+  padding-block: .24em;
+}
+#flow [data-flow-steps] .step-note {
+  display: block;
+  text-align: center;
+  font-size: .88em;
+  color: var(--dim);
+  overflow-x: auto;
+}
+#flow [data-flow-steps] .step-note :is(.katex-base,.base,.mord.text) {
+  display: inline;
+  white-space: normal;
+}
+#flow .k-math .cell small {
+  display: block;
+  text-align: start;
+  color: var(--dim);
+  line-height: 1.65;
 }

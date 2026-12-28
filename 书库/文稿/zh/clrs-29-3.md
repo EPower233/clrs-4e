@@ -62,7 +62,9 @@ $$
 
 <a id="b12"></a>
 
-maximize 3x<sub>1</sub> + x<sub>2</sub> + 4x<sub>3</sub>  (29.37)
+$$
+\mathrm{maximize}\quad 3x_{1} + x_{2} + 4x_{3}\tag{29.37}
+$$
 
 <a id="b13"></a>
 
@@ -70,7 +72,27 @@ maximize 3x<sub>1</sub> + x<sub>2</sub> + 4x<sub>3</sub>  (29.37)
 
 <a id="b14"></a>
 
-x<sub>1</sub> + x<sub>2</sub> + 3x<sub>3</sub> ≤ 30  (29.38)<br>2x<sub>1</sub> + 2x<sub>2</sub> + 5x<sub>3</sub> ≤ 24  (29.39)<br>4x<sub>1</sub> + x<sub>2</sub> + 2x<sub>3</sub> ≤ 36  (29.40)<br>x<sub>1</sub>, x<sub>2</sub>, x<sub>3</sub> ≥ 0.  (29.41)
+$$
+x_{1} + x_{2} + 3x_{3} \le  30\tag{29.38}
+$$
+
+
+
+$$
+2x_{1} + 2x_{2} + 5x_{3} \le  24\tag{29.39}
+$$
+
+
+
+$$
+4x_{1} + x_{2} + 2x_{3} \le  36\tag{29.40}
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2},\allowbreak  x_{3} \ge  0.\tag{29.41}
+$$
 
 <a id="b15"></a>
 
@@ -78,7 +100,9 @@ x<sub>1</sub> + x<sub>2</sub> + 3x<sub>3</sub> ≤ 30  (29.38)<br>2x<sub>1</
 
 <a id="b16"></a>
 
-minimize 30y<sub>1</sub> + 24y<sub>2</sub> + 36y<sub>3</sub>  (29.42)
+$$
+\mathrm{minimize}\quad 30y_{1} + 24y_{2} + 36y_{3}\tag{29.42}
+$$
 
 <a id="b17"></a>
 
@@ -86,7 +110,27 @@ minimize 30y<sub>1</sub> + 24y<sub>2</sub> + 36y<sub>3</sub>  (29.42)
 
 <a id="b18"></a>
 
-y<sub>1</sub> + 2y<sub>2</sub> + 4y<sub>3</sub> ≥ 3  (29.43)<br>y<sub>1</sub> + 2y<sub>2</sub> + y<sub>3</sub> ≥ 1  (29.44)<br>3y<sub>1</sub> + 5y<sub>2</sub> + 2y<sub>3</sub> ≥ 4  (29.45)<br>y<sub>1</sub>, y<sub>2</sub>, y<sub>3</sub> ≥ 0.  (29.46)
+$$
+y_{1} + 2y_{2} + 4y_{3} \ge  3\tag{29.43}
+$$
+
+
+
+$$
+y_{1} + 2y_{2} + y_{3} \ge  1\tag{29.44}
+$$
+
+
+
+$$
+3y_{1} + 5y_{2} + 2y_{3} \ge  4\tag{29.45}
+$$
+
+
+
+$$
+y_{1},\allowbreak  y_{2},\allowbreak  y_{3} \ge  0.\tag{29.46}
+$$
 
 <a id="b19"></a>
 
@@ -94,7 +138,9 @@ y<sub>1</sub> + 2y<sub>2</sub> + 4y<sub>3</sub> ≥ 3  (29.43)<br>y<sub>1</s
 
 <a id="b20"></a>
 
-3<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> + 4<em>x</em><sub>3</sub> ≤ 3<em>x</em><sub>1</sub> + 3<em>x</em><sub>2</sub> + 8<em>x</em><sub>3</sub> ≤ 54,
+$$
+3x_{1} + x_{2} + 4x_{3} \le  3x_{1} + 3x_{2} + 8x_{3} \le  54,\allowbreak
+$$
 
 <a id="b21"></a>
 
@@ -110,7 +156,9 @@ y<sub>1</sub> + 2y<sub>2</sub> + 4y<sub>3</sub> ≥ 3  (29.43)<br>y<sub>1</s
 
 <a id="b24"></a>
 
-(<em>y</em><sub>1</sub>+2<em>y</em><sub>2</sub>+4<em>y</em><sub>3</sub>)<em>x</em><sub>1</sub>+(<em>y</em><sub>1</sub>+2<em>y</em><sub>2</sub>+<em>y</em><sub>3</sub>)<em>x</em><sub>2</sub>+(3<em>y</em><sub>1</sub>+5<em>y</em><sub>2</sub>+2<em>y</em><sub>3</sub>)<em>x</em><sub>3</sub> ≤ 30<em>y</em><sub>1</sub>+24<em>y</em><sub>2</sub>+36<em>y</em><sub>3</sub>.
+$$
+(y_{1}+2y_{2}+4y_{3})x_{1}+(y_{1}+2y_{2}+y_{3})x_{2}+(3y_{1}+5y_{2}+2y_{3})x_{3} \le  30y_{1}+24y_{2}+36y_{3}.
+$$
 
 <a id="b25"></a>
 
@@ -118,7 +166,21 @@ y<sub>1</sub> + 2y<sub>2</sub> + 4y<sub>3</sub> ≥ 3  (29.43)<br>y<sub>1</s
 
 <a id="b26"></a>
 
-<em>y</em><sub>1</sub> + 2<em>y</em><sub>2</sub> + 4<em>y</em><sub>3</sub> ≥ 3,<br><em>y</em><sub>1</sub> + 2<em>y</em><sub>2</sub> + <em>y</em><sub>3</sub> ≥ 1,<br>3<em>y</em><sub>1</sub> + 5<em>y</em><sub>2</sub> + 2<em>y</em><sub>3</sub> ≥ 4,
+$$
+y_{1} + 2y_{2} + 4y_{3} \ge  3,\allowbreak
+$$
+
+
+
+$$
+y_{1} + 2y_{2} + y_{3} \ge  1,\allowbreak
+$$
+
+
+
+$$
+3y_{1} + 5y_{2} + 2y_{3} \ge  4,\allowbreak
+$$
 
 <a id="b27"></a>
 
@@ -148,7 +210,11 @@ $$
 
 <a id="b33"></a>
 
-$\begin{aligned}\sum_{j=1}^n c_j\bar{x}_j&\le\sum_{j=1}^n\left(\sum_{i=1}^m a_{ij}\bar{y}_i\right)\bar{x}_j&&\text{(由不等式组 (29.35))}\\&=\sum_{i=1}^m\left(\sum_{j=1}^n a_{ij}\bar{x}_j\right)\bar{y}_i\\&\le\sum_{i=1}^m b_i\bar{y}_i&&\text{(由不等式组 (29.32))}.\end{aligned}$ ▪
+$$
+\begin{aligned}\sum_{j=1}^n c_j\bar{x}_j&\le\sum_{j=1}^n\left(\sum_{i=1}^m a_{ij}\bar{y}_i\right)\bar{x}_j&&\text{(由不等式组 (29.35))}\\&=\sum_{i=1}^m\left(\sum_{j=1}^n a_{ij}\bar{x}_j\right)\bar{y}_i\\&\le\sum_{i=1}^m b_i\bar{y}_i&&\text{(由不等式组 (29.32))}.\end{aligned}
+$$
+
+▪
 
 <a id="b34"></a>
 
@@ -202,7 +268,15 @@ $$
 
 <a id="b46"></a>
 
-Ax ≤ b,  (29.47)<br>c<sup>T</sup>x ≥ μ.  (29.48)
+$$
+Ax \le  b,\allowbreak \tag{29.47}
+$$
+
+
+
+$$
+c^{T}x \ge  μ.\tag{29.48}
+$$
 
 <a id="b47"></a>
 
@@ -211,12 +285,12 @@ Ax ≤ b,  (29.47)<br>c<sup>T</sup>x ≥ μ.  (29.48)
 <a id="b48"></a>
 
 $$
-\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}x\le\begin{pmatrix}b\\-\mu\end{pmatrix}.\tag{29.49}
+\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}x\le\begin{bmatrix}b\\-\mu\end{bmatrix}.\tag{29.49}
 $$
 
 <a id="b49"></a>
 
-这里，$\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}$ 表示一个 (<em>m</em>+1)×<em>n</em> 矩阵，<em>x</em> 是一个 <em>n</em> 维向量，$\begin{pmatrix}b\\-\mu\end{pmatrix}$ 表示一个 (<em>m</em> + 1) 维向量。
+这里，$\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}$ 表示一个 (<em>m</em>+1)×<em>n</em> 矩阵，<em>x</em> 是一个 <em>n</em> 维向量，$\begin{bmatrix}b\\-\mu\end{bmatrix}$ 表示一个 (<em>m</em> + 1) 维向量。
 
 <a id="b50"></a>
 
@@ -224,22 +298,22 @@ $$
 
 <a id="b51"></a>
 
-因此，只剩下证明增广后的原问题有可行解。用反证法，假设增广后的原问题不可行，即不存在满足 $\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}v\le\begin{pmatrix}b\\-\mu\end{pmatrix}$ 的 <em>v</em> ∈ ℝ<sup><em>n</em></sup>。可以对不等式 (29.49) 应用法尔卡斯引理（[引理 29.3](clrs-29-3.md#b40)），其中取
+因此，只剩下证明增广后的原问题有可行解。用反证法，假设增广后的原问题不可行，即不存在满足 $\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}v\le\begin{bmatrix}b\\-\mu\end{bmatrix}$ 的 <em>v</em> ∈ ℝ<sup><em>n</em></sup>。可以对不等式 (29.49) 应用法尔卡斯引理（[引理 29.3](clrs-29-3.md#b40)），其中取
 
 <a id="b52"></a>
 
 $$
-M=\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}\quad\text{和}\quad g=\begin{pmatrix}b\\-\mu\end{pmatrix}.
+M=\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}\quad\text{和}\quad g=\begin{bmatrix}b\\-\mu\end{bmatrix}.
 $$
 
 <a id="b53"></a>
 
-由于增广后的原问题不可行，法尔卡斯引理的条件 1 不成立。因此条件 2 必须成立，也就必定存在 <em>w</em> ∈ ℝ<sup><em>m</em>+1</sup>，使得 <em>w</em> ≥ 0, <em>w</em><sup>T</sup><em>M</em> = 0 且 <em>w</em><sup>T</sup><em>g</em> &lt; 0。将 <em>w</em> 写成 $w=\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}$ 的形式，其中 <span style="text-decoration:overline"><em>y</em></span> ∈ ℝ<sup><em>m</em></sup>，<em>λ</em> ∈ ℝ，且 <span style="text-decoration:overline"><em>y</em></span> ≥ 0，<em>λ</em> ≥ 0。将 <em>w</em>, <em>M</em> 和 <em>g</em> 代入条件 2，得到
+由于增广后的原问题不可行，法尔卡斯引理的条件 1 不成立。因此条件 2 必须成立，也就必定存在 <em>w</em> ∈ ℝ<sup><em>m</em>+1</sup>，使得 <em>w</em> ≥ 0, <em>w</em><sup>T</sup><em>M</em> = 0 且 <em>w</em><sup>T</sup><em>g</em> &lt; 0。将 <em>w</em> 写成 $w=\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}$ 的形式，其中 <span style="text-decoration:overline"><em>y</em></span> ∈ ℝ<sup><em>m</em></sup>，<em>λ</em> ∈ ℝ，且 <span style="text-decoration:overline"><em>y</em></span> ≥ 0，<em>λ</em> ≥ 0。将 <em>w</em>, <em>M</em> 和 <em>g</em> 代入条件 2，得到
 
 <a id="b54"></a>
 
 $$
-\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}^{\mathrm T}\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}=0\quad\text{且}\quad\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}^{\mathrm T}\begin{pmatrix}b\\-\mu\end{pmatrix}<0.
+\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}^{\mathrm T}\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}=0\quad\text{且}\quad\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}^{\mathrm T}\begin{bmatrix}b\\-\mu\end{bmatrix}<0.
 $$
 
 <a id="b55"></a>
@@ -272,7 +346,9 @@ $$
 
 <a id="b61"></a>
 
-$\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\mathrm T}A+\epsilon\bar y^{\mathrm T}A\\&=(y^*)^{\mathrm T}A&&\text{（根据式 (29.51)）}\\&\ge c^{\mathrm T}&&\text{（因为 }y^*\text{ 是可行解），}\end{aligned}$
+$$
+\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\mathrm T}A+\epsilon\bar y^{\mathrm T}A\\&=(y^*)^{\mathrm T}A&&\text{（根据式 (29.51)）}\\&\ge c^{\mathrm T}&&\text{（因为 }y^*\text{ 是可行解），}\end{aligned}
+$$
 
 <a id="b62"></a>
 
@@ -280,7 +356,9 @@ $\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\
 
 <a id="b63"></a>
 
-$\begin{aligned}b^{\mathrm T}y'&=b^{\mathrm T}(y^*+\epsilon\bar y)\\&=b^{\mathrm T}y^*+\epsilon b^{\mathrm T}\bar y\\&<b^{\mathrm T}y^*,\end{aligned}$
+$$
+\begin{aligned}b^{\mathrm T}y'&=b^{\mathrm T}(y^*+\epsilon\bar y)\\&=b^{\mathrm T}y^*+\epsilon b^{\mathrm T}\bar y\\&<b^{\mathrm T}y^*,\end{aligned}
+$$
 
 <a id="b64"></a>
 
@@ -293,7 +371,7 @@ $\begin{aligned}b^{\mathrm T}y'&=b^{\mathrm T}(y^*+\epsilon\bar y)\\&=b^{\mathrm
 <a id="b66"></a>
 
 $$
-(\bar y^{\mathrm T}/\lambda)A-(\lambda/\lambda)c^{\mathrm T}=0\quad\text{且}\quad(\bar y^{\mathrm T}/\lambda)b-(\lambda/\lambda)\mu<0\,.\tag{29.52}
+\left(\frac{\bar y^{\mathrm T}}{\lambda}\right)A-\left(\frac{\lambda}{\lambda}\right)c^{\mathrm T}=0\quad\text{且}\quad\left(\frac{\bar y^{\mathrm T}}{\lambda}\right)b-\left(\frac{\lambda}{\lambda}\right)\mu<0\,.\tag{29.52}
 $$
 
 <a id="b67"></a>
@@ -302,7 +380,9 @@ $$
 
 <a id="b68"></a>
 
-$(y')^{\mathrm T}A=c^{\mathrm T}\quad\text{且}\quad (y')^{\mathrm T}b<\mu\,.$
+$$
+(y')^{\mathrm T}A=c^{\mathrm T}\quad\text{且}\quad (y')^{\mathrm T}b<\mu\,.
+$$
 
 <a id="b69"></a>
 

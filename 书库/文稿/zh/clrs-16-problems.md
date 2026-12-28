@@ -84,7 +84,9 @@ b. 证明在一棵含 <em>n</em> 个结点的 <em>α</em> 平衡二叉搜索树�
 
 <a id="b19"></a>
 
-Δ(<em>x</em>) = |<em>x</em>.<em>left</em>.<em>size</em> − <em>x</em>.<em>right</em>.<em>size</em>|.
+$$
+\Delta (x) = |x.\mathrm{left}.\mathrm{size} - x.\mathrm{right}.\mathrm{size}|.
+$$
 
 <a id="b20"></a>
 

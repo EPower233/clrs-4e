@@ -44,7 +44,9 @@ n 个 n 次复数单位根 ω<sup>0</sup><sub>n</sub>, ω<sup>1</sup><sub>n</sub
 
 <a id="b10"></a>
 
-ω <sup>−1</sup><sub>n</sub> = ω<sup>n−1</sup><sub>n</sub>.
+$$
+\omega  ^{-1}_{n} = \omega ^{n-1}_{n} .
+$$
 
 <a id="b11"></a>
 
@@ -65,7 +67,7 @@ n 个 n 次复数单位根 ω<sup>0</sup><sub>n</sub>, ω<sup>1</sup><sub>n</sub
 <a id="b15"></a>
 
 $$
-\begin{aligned}\omega_{dn}^{dk}&=\left(e^{2\pi i/dn}\right)^{dk}\\&=\left(e^{2\pi i/n}\right)^k\\&=\omega_n^k.\qquad\qquad\blacksquare\end{aligned}
+\begin{aligned}\omega_{dn}^{dk}&=\left(e^{\frac{2\pi i}{dn}}\right)^{dk}\\&=\left(e^{\frac{2\pi i}{n}}\right)^k\\&=\omega_n^k.\qquad\qquad\blacksquare\end{aligned}
 $$
 
 <a id="b16"></a>
@@ -78,11 +80,13 @@ $$
 
 <a id="b18"></a>
 
-> ［证明见[练习 30.2-1](clrs-30-2.md#b91)，用到了消去引理：ω<sup>n/2</sup><sub>n</sub> = ω<sup>2n/2</sup><sub>2n</sub> = ω<sup>n</sup><sub>2n</sub> =
+> 证明见[练习 30.2-1](clrs-30-2.md#b91)，用到了消去引理：
 
 <a id="b19"></a>
 
-ω<sub>2</sub> = e<sup>2πi/2</sup> = e<sup>πi</sup> = −1.\]
+$$
+\begin{aligned}\omega_n^{\frac n2}&=\omega_{2n}^{\frac{2n}2}=\omega_{2n}^n\\&=\omega_2=e^{\frac{2\pi i}2}=e^{\pi i}=-1.\end{aligned}
+$$
 
 <a id="b20"></a>
 
@@ -98,7 +102,9 @@ $$
 
 <a id="b23"></a>
 
-ω<sup>n/2</sup><sub>n</sub> = −1 ⇒ ω<sup>k +n/2</sup><sub>n</sub> = ω<sup>k</sup><sub>n</sub>ω<sup>n/2</sup><sub>n</sub> = −ω<sup>k</sup><sub>n</sub> ⇒ (ω<sup>k +n/2</sup><sub>n</sub>)<sup>2</sup> = (−ω<sup>k</sup><sub>n</sub>)<sup>2</sup> = (ω<sup>k</sup><sub>n</sub>)<sup>2</sup>. ∎
+$$
+\omega ^{\frac{n}{2}}_{n} = -1 ⇒ \omega ^{k +\frac{n}{2}}_{n} = \omega ^{k}_{n}\omega ^{\frac{n}{2}}_{n} = -\omega ^{k}_{n} ⇒ \left(\omega ^{k +\frac{n}{2}}_{n} \right)^{2} = (-\omega ^{k}_{n})^{2} = (\omega ^{k}_{n})^{2} . \blacksquare
+$$
 
 <a id="b24"></a>
 
@@ -120,7 +126,9 @@ $$
 
 <a id="b28"></a>
 
+$$
 = 0.
+$$
 
 <a id="b29"></a>
 
@@ -177,7 +185,7 @@ $$
 <a id="b41"></a>
 
 $$
-\begin{aligned}A^{\mathrm{even}}(x)&=a_0+a_2 x+a_4 x^2+\cdots+a_{n-2}x^{n/2-1},\\A^{\mathrm{odd}}(x)&=a_1+a_3 x+a_5 x^2+\cdots+a_{n-1}x^{n/2-1}.\end{aligned}
+\begin{aligned}A^{\mathrm{even}}(x)&=a_0+a_2 x+a_4 x^2+\cdots+a_{n-2}x^{\frac{n}{2}-1},\\A^{\mathrm{odd}}(x)&=a_1+a_3 x+a_5 x^2+\cdots+a_{n-1}x^{\frac{n}{2}-1}.\end{aligned}
 $$
 
 <a id="b42"></a>
@@ -190,7 +198,9 @@ $$
 
 <a id="b44"></a>
 
-A(x) = A<sup>even</sup>(x<sup>2</sup>) + xA<sup>odd</sup>(x<sup>2</sup>),
+$$
+A(x) = A^{\mathrm{even}}(x^{2}) + xA^{\mathrm{odd}}(x^{2}),\allowbreak
+$$
 
 <a id="b45"></a>
 
@@ -202,7 +212,9 @@ A(x) = A<sup>even</sup>(x<sup>2</sup>) + xA<sup>odd</sup>(x<sup>2</sup>),
 
 <a id="b47"></a>
 
-(ω<sup>0</sup><sub>n</sub>)<sup>2</sup>, (ω<sup>1</sup><sub>n</sub>)<sup>2</sup>, …, (ω<sup>n−1</sup><sub>n</sub>)<sup>2</sup>.
+$$
+(\omega ^{0}_{n})^{2},\allowbreak  (\omega ^{1}_{n})^{2},\allowbreak  \ldots ,\allowbreak  (\omega ^{n-1}_{n})^{2} .
+$$
 
 <a id="b48"></a>
 
@@ -273,7 +285,9 @@ FFT(a, n)
 
 <a id="b61"></a>
 
-⇒ y<sup>even</sup><sub>k</sub> = A<sup>even</sup>(ω<sup>k</sup><sub>n/2</sub>) 且 y<sup>odd</sup><sub>k</sub> = A<sup>odd</sup>(ω<sup>k</sup><sub>n/2</sub>)。
+$$
+\begin{aligned}\Rightarrow\quad y^{\mathrm{even}}_k&=A^{\mathrm{even}}(\omega_{\frac{n}{2}}^k)\\\text{且}\quad y^{\mathrm{odd}}_k&=A^{\mathrm{odd}}(\omega_{\frac{n}{2}}^k).\end{aligned}
+$$
 
 <a id="b62"></a>
 
@@ -285,7 +299,9 @@ FFT(a, n)
 
 <a id="b64"></a>
 
-且 y<sup>odd</sup><sub>k</sub> = A<sup>odd</sup>(ω<sup>k</sup><sub>n/2</sub>) = A<sup>odd</sup>(ω<sup>2k</sup><sub>n</sub>)。
+$$
+\text{且}\quad y^{\mathrm{odd}}_k=A^{\mathrm{odd}}(\omega_{\frac n2}^k)=A^{\mathrm{odd}}(\omega_n^{2k}).
+$$
 
 <a id="b65"></a>
 
@@ -303,7 +319,9 @@ $$
 
 <a id="b68"></a>
 
-y<sub>k +(n/2)</sub> = y<sup>even</sup><sub>k</sub> − ω<sup>k</sup><sub>n</sub>y<sup>odd</sup><sub>k</sub>
+$$
+y_{k +\left(\frac{n}{2}\right)} = y^{\mathrm{even}}_{k} - \omega ^{k}_{n}y^{\mathrm{odd}}_{k}
+$$
 
 <a id="b69"></a>
 
@@ -311,7 +329,9 @@ y<sub>k +(n/2)</sub> = y<sup>even</sup><sub>k</sub> − ω<sup>k</sup><sub>n</su
 
 <a id="b70"></a>
 
-= A<sup>even</sup>(ω<sup>2k</sup><sub>n</sub>) + ω<sup>k +(n/2)</sup><sub>n</sub> A<sup>odd</sup>(ω<sup>2k</sup><sub>n</sub>)
+$$
+= A^{\mathrm{even}}(\omega ^{2k}_{n}) + \omega ^{k +\left(\frac{n}{2}\right)}_{n} A^{\mathrm{odd}}(\omega ^{2k}_{n})
+$$
 
 <a id="b71"></a>
 
@@ -319,7 +339,9 @@ y<sub>k +(n/2)</sub> = y<sup>even</sup><sub>k</sub> − ω<sup>k</sup><sub>n</su
 
 <a id="b72"></a>
 
-= A(ω<sup>k +(n/2)</sup><sub>n</sub>).
+$$
+= A\left(\omega ^{k +\left(\frac{n}{2}\right)}_{n} \right).
+$$
 
 <a id="b73"></a>
 
@@ -348,7 +370,7 @@ y<sub>k +(n/2)</sub> = y<sup>even</sup><sub>k</sub> − ω<sup>k</sup><sub>n</su
 <a id="b79"></a>
 
 $$
-\begin{pmatrix}y_0\\y_1\\y_2\\y_3\\\vdots\\y_{n-1}\end{pmatrix}=\begin{pmatrix}1&1&1&1&\cdots&1\\1&\omega_n&\omega_n^2&\omega_n^3&\cdots&\omega_n^{n-1}\\1&\omega_n^2&\omega_n^4&\omega_n^6&\cdots&\omega_n^{2(n-1)}\\1&\omega_n^3&\omega_n^6&\omega_n^9&\cdots&\omega_n^{3(n-1)}\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots\\1&\omega_n^{n-1}&\omega_n^{2(n-1)}&\omega_n^{3(n-1)}&\cdots&\omega_n^{(n-1)(n-1)}\end{pmatrix}\begin{pmatrix}a_0\\a_1\\a_2\\a_3\\\vdots\\a_{n-1}\end{pmatrix}.
+\begin{bmatrix}y_0\\y_1\\y_2\\y_3\\\vdots\\y_{n-1}\end{bmatrix}=\begin{bmatrix}1&1&1&1&\cdots&1\\1&\omega_n&\omega_n^2&\omega_n^3&\cdots&\omega_n^{n-1}\\1&\omega_n^2&\omega_n^4&\omega_n^6&\cdots&\omega_n^{2(n-1)}\\1&\omega_n^3&\omega_n^6&\omega_n^9&\cdots&\omega_n^{3(n-1)}\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots\\1&\omega_n^{n-1}&\omega_n^{2(n-1)}&\omega_n^{3(n-1)}&\cdots&\omega_n^{(n-1)(n-1)}\end{bmatrix}\begin{bmatrix}a_0\\a_1\\a_2\\a_3\\\vdots\\a_{n-1}\end{bmatrix}.
 $$
 
 <a id="b80"></a>
@@ -378,7 +400,7 @@ V <sup>−1</sup><sub>n</sub> V<sub>n</sub> 的 (k, k′) 元素为
 <a id="b86"></a>
 
 $$
-\begin{aligned}{}[V_n^{-1}V_n]_{kk'}&=\sum_{j=0}^{n-1}(\omega_n^{-jk}/n)(\omega_n^{jk'})\\&=\sum_{j=0}^{n-1}\omega_n^{j(k'-k)}/n.\end{aligned}
+\begin{aligned}{}[V_n^{-1}V_n]_{kk'}&=\sum_{j=0}^{n-1}\left(\frac{\omega_n^{-jk}}{n}\right)(\omega_n^{jk'})\\&=\sum_{j=0}^{n-1}\frac{\omega_n^{j(k'-k)}}{n}.\end{aligned}
 $$
 
 <a id="b87"></a>
@@ -388,13 +410,13 @@ $$
 <a id="b88"></a>
 
 $$
-\sum^{n-1}_{j=0}\omega^{j(k^{\prime}-k)}_{n}/n=\sum^{n-1}_{j=0}\omega^{0}_{n}/n
+\sum^{n-1}_{j=0}\frac{\omega^{j(k^{\prime}-k)}_{n}}{n}=\sum^{n-1}_{j=0}\frac{\omega^{0}_{n}}{n}
 $$
 
 <a id="b89"></a>
 
 $$
-\begin{aligned}&=\sum_{j=0}^{n-1}1/n\\&=n\cdot(1/n)\\&=1.\qquad\qquad\blacksquare\end{aligned}
+\begin{aligned}&=\sum_{j=0}^{n-1}\frac{1}{n}\\&=n\cdot\left(\frac{1}{n}\right)\\&=1.\qquad\qquad\blacksquare\end{aligned}
 $$
 
 <a id="b90"></a>

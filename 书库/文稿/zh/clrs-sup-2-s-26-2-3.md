@@ -30,7 +30,9 @@ MATRIX-MULT-SUBLOOP(A, B, i, j, k, k′)
 
 <a id="b3"></a>
 
-T′<sub>1</sub>(n) = 2T′<sub>1</sub>(n/2) + Θ(1).
+$$
+T'_{1}(n) = 2T'_{1}\left(\frac{n}{2}\right) + \Theta (1).
+$$
 
 <a id="b4"></a>
 
@@ -38,7 +40,9 @@ T′<sub>1</sub>(n) = 2T′<sub>1</sub>(n/2) + Θ(1).
 
 <a id="b5"></a>
 
-T<sub>1</sub>(n) = Θ(n<sup>3</sup>).
+$$
+T_{1}(n) = \Theta (n^{3}) .
+$$
 
 <a id="b6"></a>
 

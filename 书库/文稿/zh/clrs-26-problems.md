@@ -131,11 +131,15 @@ a. 设计并分析一个并行算法 P-REDUCE，利用递归派生实现相同�
 
 <a id="b25"></a>
 
-<em>y</em>\[1\] = <em>x</em>\[1\],<br><em>y</em>\[2\] = <em>x</em>\[1\] ⊗ <em>x</em>\[2\],<br><em>y</em>\[3\] = <em>x</em>\[1\] ⊗ <em>x</em>\[2\] ⊗ <em>x</em>\[3\],
+$$
+\begin{aligned}y[1] &= x[1],\allowbreak\\y[2] &= x[1] ⊗ x[2],\allowbreak\\y[3] &= x[1] ⊗ x[2] ⊗ x[3],\allowbreak\end{aligned}
+$$
 
 <a id="b26"></a>
 
-⋮ <em>y</em>\[<em>n</em>\] = <em>x</em>\[1\] ⊗ <em>x</em>\[2\] ⊗ <em>x</em>\[3\] ⊗ ⋯ ⊗ <em>x</em>\[<em>n</em>\],
+$$
+⋮ y[n] = x[1] ⊗ x[2] ⊗ x[3] ⊗ \cdots  ⊗ x[n],\allowbreak
+$$
 
 <a id="b27"></a>
 
@@ -292,7 +296,7 @@ P-SCAN-DOWN (v, x, t, y, i, j)
 <a id="b50"></a>
 
 $$
-A=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix}.\tag{26.9}
+A=\begin{bmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{bmatrix}.\tag{26.9}
 $$
 
 <a id="b51"></a>

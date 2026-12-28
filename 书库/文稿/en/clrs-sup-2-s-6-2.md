@@ -38,7 +38,9 @@ for any 1 ≤ j ≤ d. Notice that the binary heap procedures are a special case
 
 <a id="b7"></a>
 
-Θ(log<sub>d</sub> n) = Θ(lg n/ lg d).
+$$
+\Theta (\log _{d} n) = \Theta \left(\frac{\lg n}{\lg d}\right) .
+$$
 
 <a id="b8"></a>
 
@@ -70,7 +72,9 @@ The running time of `MAX-HEAP-EXTRACT-MAX` is still the running time for `MAX-HE
 
 <a id="b12"></a>
 
-Θ(lg n/ lg d).
+$$
+\Theta \left(\frac{\lg n}{\lg d}\right) .
+$$
 
 <a id="b13"></a>
 
@@ -78,4 +82,6 @@ The running time of `MAX-HEAP-EXTRACT-MAX` is still the running time for `MAX-HE
 
 <a id="b14"></a>
 
-Θ(log<sub>d</sub> n) = Θ(lg n/ lg d).
+$$
+\Theta (\log _{d} n) = \Theta \left(\frac{\lg n}{\lg d}\right) .
+$$

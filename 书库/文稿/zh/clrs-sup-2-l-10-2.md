@@ -81,7 +81,7 @@ s 最常见的取值是 0 和 1。
 <a id="b19"></a>
 
 $$
-M=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}.\qquad(\ast)
+M=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}.\qquad(\ast)
 $$
 
 <a id="b20"></a>
@@ -161,7 +161,9 @@ $$
 
 <a id="b31"></a>
 
-11, 12, 15, 16⟩.
+$$
+11,\allowbreak  12,\allowbreak  15,\allowbreak  16\rangle .
+$$
 
 <a id="b32"></a>
 

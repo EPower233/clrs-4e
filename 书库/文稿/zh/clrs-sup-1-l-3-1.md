@@ -24,4 +24,6 @@
 
 <a id="b5"></a>
 
-O ≈ ≤ Ω ≈ ≥ Θ ≈ = o ≈ &lt; ω ≈ &gt;
+$$
+O ≈ \le  \Omega  ≈ \ge  \Theta  ≈ = o ≈ < \omega  ≈ >
+$$

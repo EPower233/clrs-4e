@@ -19,7 +19,7 @@ $$
 <a id="b3"></a>
 
 $$
-\begin{aligned}\lg(n!)&=\sum_{k=1}^n\lg k\\ &\ge\sum_{k=\lceil n/2\rceil}^n\lg k\\ &\ge\left\lfloor\frac n2\right\rfloor\lg\left\lceil\frac n2\right\rceil\\ &\ge\left(\frac n2-1\right)\lg\frac n2\\ &=\left(\frac n2-1\right)(\lg n-1)\\ &=\frac{n\lg n}2-\frac n2-\lg n+1\\ &=\Omega(n\lg n).\end{aligned}
+\begin{aligned}\lg(n!)&=\sum_{k=1}^n\lg k\\ &\ge\sum_{k=\left\lceil \frac{n}{2}\right\rceil}^n\lg k\\ &\ge\left\lfloor\frac n2\right\rfloor\lg\left\lceil\frac n2\right\rceil\\ &\ge\left(\frac n2-1\right)\lg\frac n2\\ &=\left(\frac n2-1\right)(\lg n-1)\\ &=\frac{n\lg n}2-\frac n2-\lg n+1\\ &=\Omega(n\lg n).\end{aligned}
 $$
 
 <a id="b4"></a>

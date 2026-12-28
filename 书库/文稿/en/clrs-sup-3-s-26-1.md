@@ -25,7 +25,7 @@ The work of `NESTED-SUM-ARRAYS` is given by the recurrence
 <a id="b3"></a>
 
 $$
-\begin{aligned}T_{1}(n)&=2T_{1}(n/2)+\Theta(1)\\&=\Theta(n),\end{aligned}
+\begin{aligned}T_{1}(n)&=2T_{1}\left(\frac{n}{2}\right)+\Theta(1)\\&=\Theta(n),\end{aligned}
 $$
 
 <a id="b4"></a>
@@ -35,7 +35,7 @@ by case 1 of the master theorem. The span of the procedure is given by the recur
 <a id="b5"></a>
 
 $$
-\begin{aligned}T_{\infty}(n)&=T_{\infty}(n/2)+\Theta(1)\\&=\Theta(\lg n),\end{aligned}
+\begin{aligned}T_{\infty}(n)&=T_{\infty}\left(\frac{n}{2}\right)+\Theta(1)\\&=\Theta(\lg n),\end{aligned}
 $$
 
 <a id="b6"></a>

@@ -52,7 +52,9 @@ Use a priority queue Q:
 
 <a id="b12"></a>
 
-A = {(v, v.π): v ∈ V − {r}}.
+$$
+A = \{ (v,\allowbreak  v.\pi ): v \in  V - \{ r\} \} .
+$$
 
 <a id="b13"></a>
 

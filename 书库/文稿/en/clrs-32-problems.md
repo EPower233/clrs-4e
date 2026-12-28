@@ -71,7 +71,9 @@ A. Construct two texts <em>P</em><sub>1</sub> and <em>P</em><sub>2</sub> made up
 
 <a id="b13"></a>
 
-<em>P</em><sub>1</sub> = (<em>T</em>\[1:3\])(<em>T</em>\[4:6\])(<em>T</em>\[7:9\]) ⋯ (<em>T</em>\[<em>n</em>′:<em>n</em>′ + 2\]),
+$$
+P_{1} = (T[1:3])(T[4:6])(T[7:9]) \cdots  (T[n':n' + 2]),\allowbreak
+$$
 
 <a id="b14"></a>
 
@@ -87,7 +89,9 @@ Similarly, construct
 
 <a id="b17"></a>
 
-<em>P</em><sub>2</sub> = (<em>T</em>\[2:4\])(<em>T</em>\[5:7\])(<em>T</em>\[8:10\]) ⋯ (<em>T</em>\[<em>n</em>″:<em>n</em>″ + 2\]),
+$$
+P_{2} = (T[2:4])(T[5:7])(T[8:10]) \cdots  (T[n'':n'' + 2]),\allowbreak
+$$
 
 <a id="b18"></a>
 
@@ -232,7 +236,7 @@ In order to decompress, the BWT must be invertible. Assuming that the alphabet s
 
 | i | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BWT\[i\] | a | g | t | b | a | a |   | u | r |
+| BWT\[i\] | a | g | t | b | a | a | `$` | u | r |
 | rank\[i\] | 2 | 6 | 8 | 5 | 3 | 4 | 1 | 9 | 7 |
 
 <a id="b51"></a>

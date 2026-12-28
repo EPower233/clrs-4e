@@ -24,7 +24,9 @@ $$
 
 <a id="b4"></a>
 
-<em>f</em>(<em>x</em>) = Pr {<em>X</em> = <em>x</em>}
+$$
+f(x) = \Pr  \{ X = x\}
+$$
 
 <a id="b5"></a>
 
@@ -40,7 +42,9 @@ $$
 
 <a id="b8"></a>
 
-$f(x,y)=\Pr\{X=x\ \text{且}\ Y=y\}$
+$$
+f(x,y)=\Pr\{X=x\ \text{且}\ Y=y\}
+$$
 
 <a id="b9"></a>
 
@@ -102,7 +106,9 @@ $$
 
 <a id="b22"></a>
 
-E\[<em>X</em>\] = 6 · Pr {2 H’s} + 1 · Pr {1 H, 1 T} − 4 · Pr {2 T’s}<br>= 6 · (1/4) + 1 · (1/2) − 4 · (1/4)<br>= 1.
+$$
+\begin{aligned}E[X] &= 6 \cdot  \Pr  \{ 2 H's\}  + 1 \cdot  \Pr  \{ 1 H,\allowbreak  1 T\}  - 4 \cdot  \Pr  \{ 2 T's\}\\&= 6 \cdot \left(\frac{1}{4}\right) + 1 \cdot \left(\frac{1}{2}\right) - 4 \cdot \left(\frac{1}{4}\right)\\&= 1.\end{aligned}
+$$
 
 <a id="b23"></a>
 
@@ -110,7 +116,9 @@ E\[<em>X</em>\] = 6 · Pr {2 H’s} + 1 · Pr {1 H, 1 T} − 4 · Pr {2 T’s}<b
 
 <a id="b24"></a>
 
-E\[X + Y\] = E\[X\] + E\[Y\],  (C.24)
+$$
+E[X + Y] = E[X] + E[Y],\allowbreak \tag{C.24}
+$$
 
 <a id="b25"></a>
 
@@ -132,7 +140,9 @@ $$
 
 <a id="b29"></a>
 
-E\[aX\] = a E\[X\].  (C.25)
+$$
+E[aX] = a E[X].\tag{C.25}
+$$
 
 <a id="b30"></a>
 
@@ -140,7 +150,9 @@ E\[aX\] = a E\[X\].  (C.25)
 
 <a id="b31"></a>
 
-E\[aX + Y\] = a E\[X\] + E\[Y\].  (C.26)
+$$
+E[aX + Y] = a E[X] + E[Y].\tag{C.26}
+$$
 
 <a id="b32"></a>
 
@@ -158,7 +170,9 @@ $$
 
 <a id="b35"></a>
 
-E\[X<sub>1</sub>X<sub>2</sub> ⋯ X<sub>n</sub>\] = E\[X<sub>1</sub>\] E\[X<sub>2</sub>\] ⋯ E\[X<sub>n</sub>\].  (C.27)
+$$
+E[X_{1}X_{2} \cdots  X_{n}] = E[X_{1}] E[X_{2}] \cdots  E[X_{n}].\tag{C.27}
+$$
 
 <a id="b36"></a>
 
@@ -180,7 +194,9 @@ $$
 
 <a id="b40"></a>
 
-f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ) f(y)  (C.29)
+$$
+f(\lambda x + (1 - \lambda )y) \le  \lambda f(x) + (1 - \lambda ) f(y)\tag{C.29}
+$$
 
 <a id="b41"></a>
 
@@ -188,7 +204,9 @@ f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ) f(y)  (C.29)
 
 <a id="b42"></a>
 
-E\[f(X)\] ≥ f(E\[X\]),  (C.30)
+$$
+E[f(X)] \ge  f(E[X]),\allowbreak \tag{C.30}
+$$
 
 <a id="b43"></a>
 
@@ -208,7 +226,33 @@ E\[f(X)\] ≥ f(E\[X\]),  (C.30)
 
 <a id="b47"></a>
 
-Var\[X\] = E\[(X − E\[X\])<sup>2</sup>\]<br>= E\[X<sup>2</sup> − 2X E\[X\] + E<sup>2</sup>\[X\]\]<br>= E\[X<sup>2</sup>\] − 2 E\[X E\[X\]\] + E<sup>2</sup>\[X\]<br>= E\[X<sup>2</sup>\] − 2 E<sup>2</sup>\[X\] + E<sup>2</sup>\[X\]<br>= E\[X<sup>2</sup>\] − E<sup>2</sup>\[X\].  (C.31)
+$$
+\mathrm{Var}[X] = E[(X - E[X])^{2}]
+$$
+
+
+
+$$
+= E[X^{2} - 2X E[X] + E^{2}[X]]
+$$
+
+
+
+$$
+= E[X^{2}] - 2 E[X E[X]] + E^{2}[X]
+$$
+
+
+
+$$
+= E[X^{2}] - 2 E^{2}[X] + E^{2}[X]
+$$
+
+
+
+$$
+= E[X^{2}] - E^{2}[X].\tag{C.31}
+$$
 
 <a id="b48"></a>
 
@@ -216,7 +260,9 @@ Var\[X\] = E\[(X − E\[X\])<sup>2</sup>\]<br>= E\[X<sup>2</sup> − 2X E\[X\] +
 
 <a id="b49"></a>
 
-E\[X<sup>2</sup>\] = Var\[X\] + E<sup>2</sup>\[X\].  (C.32)
+$$
+E[X^{2}] = \mathrm{Var}[X] + E^{2}[X].\tag{C.32}
+$$
 
 <a id="b50"></a>
 
@@ -266,7 +312,9 @@ $$
 
 <a id="b61"></a>
 
-E\[max {<em>X</em>, <em>Y</em>}\] ≤ E\[<em>X</em>\] + E\[<em>Y</em>\].
+$$
+E[\max  \{ X,\allowbreak  Y\} ] \le  E[X] + E[Y].
+$$
 
 <a id="b62"></a>
 
@@ -278,7 +326,9 @@ E\[max {<em>X</em>, <em>Y</em>}\] ≤ E\[<em>X</em>\] + E\[<em>Y</em>\].
 
 <a id="b64"></a>
 
-Pr{X ≥ t} ≤ E\[X\]/t  (C.34)
+$$
+\Pr \{ X \ge t\} \le \frac{E[X]}{t}\tag{C.34}
+$$
 
 <a id="b65"></a>
 
@@ -290,7 +340,9 @@ Pr{X ≥ t} ≤ E\[X\]/t  (C.34)
 
 <a id="b67"></a>
 
-Pr {<em>X</em> ≥ <em>t</em>} ≥ Pr {<em>X</em>′ ≥ <em>t</em>}.
+$$
+\Pr  \{ X \ge  t\}  \ge  \Pr  \{ X' \ge  t\} .
+$$
 
 <a id="b68"></a>
 

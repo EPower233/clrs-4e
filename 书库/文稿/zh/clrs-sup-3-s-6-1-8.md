@@ -12,7 +12,9 @@
 
 <a id="b2"></a>
 
-2(n/2) = n.
+$$
+2\left(\frac{n}{2}\right) = n .
+$$
 
 <a id="b3"></a>
 

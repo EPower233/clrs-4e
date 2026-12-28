@@ -73,7 +73,9 @@ $$
 
 <a id="b13"></a>
 
-E\[n<sub>i</sub><sup>2</sup>\] = 2 − 1/n  (8.3)
+$$
+E[n_{i}^{2}] = 2 - \frac{1}{n}\tag{8.3}
+$$
 
 <a id="b14"></a>
 
@@ -85,7 +87,9 @@ E\[n<sub>i</sub><sup>2</sup>\] = 2 − 1/n  (8.3)
 
 <a id="b16"></a>
 
-E\[n<sub>i</sub><sup>2</sup>\] = Var \[<em>n</em><sub><em>i</em></sub>\] + E<sup>2</sup> \[<em>n</em><sub><em>i</em></sub>\] <br> = (1 – 1/<em>n</em>) + 1<sup>2</sup> <br> = 2 – 1/<em>n</em>，
+$$
+\begin{aligned}\mathrm E[n_i^2]&=\operatorname{Var}[n_i]+\mathrm E^2[n_i]\\&=\left(1-\frac1n\right)+1^2\\&=2-\frac1n,\end{aligned}
+$$
 
 <a id="b17"></a>
 

@@ -102,7 +102,9 @@ Don’t need to sort by finish times.
 
 <a id="b23"></a>
 
-Θ(V + E).
+$$
+\Theta (V + E) .
+$$
 
 <a id="b24"></a>
 

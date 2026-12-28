@@ -93,7 +93,7 @@ Alternatively, the predecessor matrix … can be computed while the algorithm co
 
 <a id="b19"></a>
 
-$D^{(0)}=\begin{pmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{pmatrix}$$\Pi^{(0)}=\begin{pmatrix}\mathrm{NIL}&1&1&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}\\4&\mathrm{NIL}&4&\mathrm{NIL}&\mathrm{NIL}\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{pmatrix}$$D^{(1)}=\begin{pmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&5&-5&0&-2\\\infty&\infty&\infty&6&0\end{pmatrix}$$\Pi^{(1)}=\begin{pmatrix}\mathrm{NIL}&1&1&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}\\4&1&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{pmatrix}$$D^{(2)}=\begin{pmatrix}0&3&8&4&-4\\\infty&0&\infty&1&7\\\infty&4&0&5&11\\2&5&-5&0&-2\\\infty&\infty&\infty&6&0\end{pmatrix}$$\Pi^{(2)}=\begin{pmatrix}\mathrm{NIL}&1&1&2&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&2&2\\4&1&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{pmatrix}$$D^{(3)}=\begin{pmatrix}0&3&8&4&-4\\\infty&0&\infty&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\\infty&\infty&\infty&6&0\end{pmatrix}$$\Pi^{(3)}=\begin{pmatrix}\mathrm{NIL}&1&1&2&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&2&2\\4&3&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{pmatrix}$$D^{(4)}=\begin{pmatrix}0&3&-1&4&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{pmatrix}$$\Pi^{(4)}=\begin{pmatrix}\mathrm{NIL}&1&4&2&1\\4&\mathrm{NIL}&4&2&1\\4&3&\mathrm{NIL}&2&1\\4&3&4&\mathrm{NIL}&1\\4&3&4&5&\mathrm{NIL}\end{pmatrix}$$D^{(5)}=\begin{pmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{pmatrix}$$\Pi^{(5)}=\begin{pmatrix}\mathrm{NIL}&3&4&5&1\\4&\mathrm{NIL}&4&2&1\\4&3&\mathrm{NIL}&2&1\\4&3&4&\mathrm{NIL}&1\\4&3&4&5&\mathrm{NIL}\end{pmatrix}$
+$D^{(0)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$\Pi^{(0)}=\begin{bmatrix}\mathrm{NIL}&1&1&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}\\4&\mathrm{NIL}&4&\mathrm{NIL}&\mathrm{NIL}\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{bmatrix}$$D^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&5&-5&0&-2\\\infty&\infty&\infty&6&0\end{bmatrix}$$\Pi^{(1)}=\begin{bmatrix}\mathrm{NIL}&1&1&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}\\4&1&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{bmatrix}$$D^{(2)}=\begin{bmatrix}0&3&8&4&-4\\\infty&0&\infty&1&7\\\infty&4&0&5&11\\2&5&-5&0&-2\\\infty&\infty&\infty&6&0\end{bmatrix}$$\Pi^{(2)}=\begin{bmatrix}\mathrm{NIL}&1&1&2&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&2&2\\4&1&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{bmatrix}$$D^{(3)}=\begin{bmatrix}0&3&8&4&-4\\\infty&0&\infty&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\\infty&\infty&\infty&6&0\end{bmatrix}$$\Pi^{(3)}=\begin{bmatrix}\mathrm{NIL}&1&1&2&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&2&2\\\mathrm{NIL}&3&\mathrm{NIL}&2&2\\4&3&4&\mathrm{NIL}&1\\\mathrm{NIL}&\mathrm{NIL}&\mathrm{NIL}&5&\mathrm{NIL}\end{bmatrix}$$D^{(4)}=\begin{bmatrix}0&3&-1&4&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$\Pi^{(4)}=\begin{bmatrix}\mathrm{NIL}&1&4&2&1\\4&\mathrm{NIL}&4&2&1\\4&3&\mathrm{NIL}&2&1\\4&3&4&\mathrm{NIL}&1\\4&3&4&5&\mathrm{NIL}\end{bmatrix}$$D^{(5)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$\Pi^{(5)}=\begin{bmatrix}\mathrm{NIL}&3&4&5&1\\4&\mathrm{NIL}&4&2&1\\4&3&\mathrm{NIL}&2&1\\4&3&4&\mathrm{NIL}&1\\4&3&4&5&\mathrm{NIL}\end{bmatrix}$
 
 <a id="b20"></a>
 
@@ -145,7 +145,7 @@ There is another, similar way to compute the transitive closure of <em>G</em> in
 
 <a id="b31"></a>
 
-![Directed graph, vertices 1–4](../../assets/cfig/graph-120.png)$T^{(0)}=\begin{pmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{pmatrix}$$T^{(1)}=\begin{pmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{pmatrix}$$T^{(2)}=\begin{pmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{pmatrix}$$T^{(3)}=\begin{pmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{pmatrix}$$T^{(4)}=\begin{pmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{pmatrix}$
+![Directed graph, vertices 1–4](../../assets/cfig/graph-120.png)$T^{(0)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(1)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(2)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{bmatrix}$$T^{(3)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{bmatrix}$$T^{(4)}=\begin{bmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$
 
 <a id="b32"></a>
 
@@ -159,7 +159,9 @@ $$
 
 <a id="b34"></a>
 
-$\text{and for }k\ge 1,$
+$$
+\text{and for }k\ge 1,
+$$
 
 <a id="b35"></a>
 

@@ -42,4 +42,6 @@ It takes O(m<sup>2</sup>) time to verify that the pattern matches a square of th
 
 <a id="b8"></a>
 
-O(m<sup>2</sup>(n<sup>2</sup> − m<sup>2</sup> + 1)).
+$$
+O(m^{2}(n^{2} - m^{2} + 1)) .
+$$

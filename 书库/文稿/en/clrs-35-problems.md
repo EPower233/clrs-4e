@@ -126,7 +126,9 @@ Given the input to a parallel-machine-scheduling problem, let C<sub>max</sub><su
 
 <a id="b30"></a>
 
-C<sub>max</sub><sup>\*</sup> ≥ max {p<sub>k</sub> : 1 ≤ k ≤ n}.
+$$
+C_{\max }^{*} \ge  \max  \{ p_{k} : 1 \le  k \le  n\} .
+$$
 
 <a id="b31"></a>
 

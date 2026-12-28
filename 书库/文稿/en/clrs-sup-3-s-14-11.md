@@ -20,7 +20,9 @@ The lower and upper bounds for how many machines to manufacture in month k are a
 
 <a id="b4"></a>
 
-L(k, s) = max {d<sub>k</sub> − s, 0}.
+$$
+L(k,\allowbreak  s) = \max  \{ d_{k} - s,\allowbreak  0\} .
+$$
 
 <a id="b5"></a>
 

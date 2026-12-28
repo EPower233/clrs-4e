@@ -25,7 +25,7 @@
 <a id="b5"></a>
 
 $$
-\begin{aligned}&t=\omega y^{\text{odd}}_{k}\\&y_{k}=y^{\text{even}}_{k}+t\\&y_{k+(n/2)}=y^{\text{even}}_{k}-t\end{aligned}
+\begin{aligned}&t=\omega y^{\text{odd}}_{k}\\&y_{k}=y^{\text{even}}_{k}+t\\&y_{k+\left(\frac{n}{2}\right)}=y^{\text{even}}_{k}-t\end{aligned}
 $$
 
 <a id="b6"></a>
@@ -176,7 +176,9 @@ $$
 
 <a id="b42"></a>
 
-Θ(lg n).
+$$
+\Theta (\lg  n) .
+$$
 
 <a id="b43"></a>
 

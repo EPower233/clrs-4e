@@ -37,7 +37,7 @@ Guess same asymptotic upper bound as merge-sort recurrence: T(n) = O(n lg n).
 <a id="b8"></a>
 
 $$
-\begin{aligned}T(n)&\le 2(c\lfloor n/2\rfloor\lg(\lfloor n/2\rfloor))+\Theta(n)\\&\le 2(c(n/2)\lg(n/2))+\Theta(n)\\&=cn\lg(n/2)+\Theta(n)\\&=cn\lg n-cn\lg 2+\Theta(n)\\&=cn\lg n-cn+\Theta(n)\\&\le cn\lg n.\end{aligned}
+\begin{aligned}T(n)&\le 2\left(c\left\lfloor\frac n2\right\rfloor\lg\!\left(\left\lfloor\frac n2\right\rfloor\right)\right)+\Theta(n)\\&\le 2\left(c\left(\frac n2\right)\lg\!\left(\frac n2\right)\right)+\Theta(n)\\&=cn\lg\!\left(\frac n2\right)+\Theta(n)\\&=cn\lg n-cn\lg 2+\Theta(n)\\&=cn\lg n-cn+\Theta(n)\\&\le cn\lg n.\end{aligned}
 $$
 
 <a id="b9"></a>
@@ -74,7 +74,7 @@ No general way to make a good guess. Experience helps. Can also draw out a recur
 
 <a id="b17"></a>
 
-If the recurrence is similar to one you’ve seen before, try guessing a similar solution. <strong><em>Example:</em></strong> T(n) = 2T(n/2 + 17) + Θ(n). This looks a lot like the merge-sort recurrence (n) = 2T(n/2) + Θ(n) except for the added 17. When n is large, the difference between n/2 and n/2+17 is small, since both cut n nearly in half. Guess that the solution to the merge-sort recurrence, T(n) = O(n lg n) works here. (It does.)
+If the recurrence is similar to one you’ve seen before, try guessing a similar solution. <strong><em>Example:</em></strong> T(n) = 2T(n/2 + 17) + Θ(n). This looks a lot like the merge-sort recurrence T(n) = 2T(n/2) + Θ(n) except for the added 17. When n is large, the difference between n/2 and n/2+17 is small, since both cut n nearly in half. Guess that the solution to the merge-sort recurrence, T(n) = O(n lg n) works here. (It does.)
 
 <a id="b18"></a>
 
@@ -123,12 +123,14 @@ T(n) = 2T(n/2) + Θ(n). If we want to show an upper bound of T(n) = 2T(n/2) + O(
 <a id="b29"></a>
 
 $$
-\begin{aligned}T(n)&\le 2T(n/2)+cn\\&=2\left(d\frac n2\lg\frac n2\right)+cn\\&=dn\lg\frac n2+cn\\&=dn\lg n-dn+cn\\&\le dn\lg n\qquad\text{if }-dn+cn\le 0,\end{aligned}
+\begin{aligned}T(n)&\le 2T\left(\frac{n}{2}\right)+cn\\&=2\left(d\frac n2\lg\frac n2\right)+cn\\&=dn\lg\frac n2+cn\\&=dn\lg n-dn+cn\\&\le dn\lg n\qquad\text{if }-dn+cn\le 0,\end{aligned}
 $$
 
 <a id="b30"></a>
 
-d ≥ c
+$$
+d \ge  c
+$$
 
 <a id="b31"></a>
 
@@ -149,12 +151,14 @@ Therefore, T(n) = O(n lg n).
 <a id="b35"></a>
 
 $$
-\begin{aligned}T(n)&\ge 2T(n/2)+cn\\&=2\left(d\frac n2\lg\frac n2\right)+cn\\&=dn\lg\frac n2+cn\\&=dn\lg n-dn+cn\\&\ge dn\lg n\qquad\text{if }-dn+cn\ge 0,\end{aligned}
+\begin{aligned}T(n)&\ge 2T\left(\frac{n}{2}\right)+cn\\&=2\left(d\frac n2\lg\frac n2\right)+cn\\&=dn\lg\frac n2+cn\\&=dn\lg n-dn+cn\\&\ge dn\lg n\qquad\text{if }-dn+cn\ge 0,\end{aligned}
 $$
 
 <a id="b36"></a>
 
-d ≤ c
+$$
+d \le  c
+$$
 
 <a id="b37"></a>
 
@@ -183,7 +187,7 @@ T(n) = 2T(n/2) + Θ(1). Guess that T(n) = O(n), and try to show T(n) ≤ cn for 
 <a id="b43"></a>
 
 $$
-\begin{aligned}T(n)&\le2(c(n/2))+\Theta(1)\\&=cn+\Theta(1).\end{aligned}
+\begin{aligned}T(n)&\le2\left(c\left(\frac{n}{2}\right)\right)+\Theta(1)\\&=cn+\Theta(1).\end{aligned}
 $$
 
 <a id="b44"></a>
@@ -197,7 +201,7 @@ Could try a larger guess, such as T(n) = O(n<sup>2</sup>), but not necessary. We
 <a id="b46"></a>
 
 $$
-\begin{aligned}T(n)&\le 2(c(n/2)-d)+\Theta(1)\\&=cn-2d+\Theta(1)\\&\le cn-d-(d-\Theta(1))\\&\le cn-d\end{aligned}
+\begin{aligned}T(n)&\le 2\left(c\left(\frac{n}{2}\right)-d\right)+\Theta(1)\\&=cn-2d+\Theta(1)\\&\le cn-d-(d-\Theta(1))\\&\le cn-d\end{aligned}
 $$
 
 <a id="b47"></a>
@@ -223,7 +227,7 @@ A false proof for the recurrence T(n) = 2T(⌊n/2⌋) + Θ(n), that T(n) = O(n):
 <a id="b52"></a>
 
 $$
-\begin{aligned}T(n)&\le2\cdot O(\lfloor n/2\rfloor)+\Theta(n)\\&=2\cdot O(n)+\Theta(n)\end{aligned}
+\begin{aligned}T(n)&\le2\cdot O\left(\left\lfloor \frac{n}{2}\right\rfloor\right)+\Theta(n)\\&=2\cdot O(n)+\Theta(n)\end{aligned}
 $$
 
 <a id="b53"></a>
@@ -237,7 +241,7 @@ This “proof” changes the constant in the Θ-notation. Can see this by using 
 <a id="b55"></a>
 
 $$
-\begin{aligned}T(n)&\le2(c\lfloor n/2\rfloor)+\Theta(n)\\&\le cn+\Theta(n),\end{aligned}
+\begin{aligned}T(n)&\le2\left(c\left\lfloor \frac{n}{2}\right\rfloor\right)+\Theta(n)\\&\le cn+\Theta(n),\end{aligned}
 $$
 
 <a id="b56"></a>

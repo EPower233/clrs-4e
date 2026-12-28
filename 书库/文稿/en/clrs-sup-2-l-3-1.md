@@ -24,4 +24,6 @@ Source page 45 · [中文](../zh/clrs-sup-2-l-3-1.md) · [目录](../目录.md)
 
 <a id="b5"></a>
 
-O ≈ ≤ Ω ≈ ≥ Θ ≈ = o ≈ &lt; ω ≈ &gt;
+$$
+O ≈ \le  \Omega  ≈ \ge  \Theta  ≈ = o ≈ < \omega  ≈ >
+$$

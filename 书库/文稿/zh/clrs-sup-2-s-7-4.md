@@ -20,7 +20,9 @@ b. 递归式为 T(n) = 3T(2n/3) + Θ(1)。用主定理求解，其中 a = 3、b 
 
 <a id="b4"></a>
 
-$T(n)=\Theta(n^{\log_{3/2}3})$.
+$$
+T(n)=\Theta\left(n^{\log_{\frac{3}{2}}3}\right) .
+$$
 
 <a id="b5"></a>
 

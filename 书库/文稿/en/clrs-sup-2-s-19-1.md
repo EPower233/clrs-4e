@@ -106,4 +106,6 @@ Thus the number m of overall operations is O(n). The total running time is
 
 <a id="b23"></a>
 
-O(m α(n)) = O(n α(n)).
+$$
+O(m \alpha (n)) = O(n \alpha (n)) .
+$$

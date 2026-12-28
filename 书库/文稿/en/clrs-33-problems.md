@@ -12,7 +12,9 @@ Gradient descent iteratively moves closer to a desired value (the minimum) of a 
 
 <a id="b2"></a>
 
-<em>y</em> = <em>f</em>′(<em>x</em><sup>(<em>t</em>)</sup>)(<em>x</em> – <em>x</em><sup>(<em>t</em>)</sup>) + <em>f</em>(<em>x</em><sup>(<em>t</em>)</sup>).
+$$
+y = f'(x^{(t)})(x - x^{(t)}) + f(x^{(t)}).
+$$
 
 <a id="b3"></a>
 

@@ -16,11 +16,13 @@ To see why T is a <em>minimum</em> spanning tree, consider each edge e ∈ T. At
 
 <a id="b3"></a>
 
-<strong><em>Implementation:</em></strong> Sort the edges by weight in O(E lg E) = O(E lg V) time. Represent T using adjacency lists, so that initially, T is a copy of G. To check whether T − {e} is connected, run breadth-first search and see whether any vertices have an infinite shortest-path distance, taking O(V + E) = O(E) time (O(E) because G being connected implies that |E| ≥ |V | − 1). Sorting happens just once, breadth-first search is run O(E) times, and edges are removed from T at total of O(E) times. Therefore, the total running time is O(E lg V + E<sup>2</sup> +
+<strong><em>Implementation:</em></strong> Sort the edges by weight in O(E lg E) = O(E lg V) time. Represent T using adjacency lists, so that initially, T is a copy of G. To check whether T − {e} is connected, run breadth-first search and see whether any vertices have an infinite shortest-path distance, taking O(V + E) = O(E) time (O(E) because G being connected implies that |E| ≥ |V | − 1). Sorting happens just once, breadth-first search is run O(E) times, and edges are removed from T at total of O(E) times. Therefore, the total running time is
 
 <a id="b4"></a>
 
-E) = O(E<sup>2</sup>).
+$$
+O(E\lg V+E^2+E)=O(E^2).
+$$
 
 <a id="b5"></a>
 
@@ -28,7 +30,9 @@ E) = O(E<sup>2</sup>).
 
 <a id="b6"></a>
 
-{(x, y), (y, z)}.
+$$
+\{ (x,\allowbreak  y),\allowbreak  (y,\allowbreak  z)\} .
+$$
 
 <a id="b7"></a>
 
@@ -60,7 +64,9 @@ After considering the first k edges, T is a minimum spanning forest for the grap
 
 <a id="b14"></a>
 
-(V<sub>k</sub>, E<sub>k</sub>).
+$$
+(V_{k},\allowbreak  E_{k}) .
+$$
 
 <a id="b15"></a>
 

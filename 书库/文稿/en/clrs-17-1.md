@@ -22,7 +22,9 @@ Source pages 633–640 · [中文](../zh/clrs-17-1.md) · [目录](../目录.md)
 
 <a id="b4"></a>
 
-<em>x</em>.<em>size</em> = <em>x</em>.<em>left</em>.<em>size</em> + <em>x</em>.<em>right</em>.<em>size</em> + 1.
+$$
+x.\mathrm{size} = x.\mathrm{left}.\mathrm{size} + x.\mathrm{right}.\mathrm{size} + 1.
+$$
 
 <a id="b5"></a>
 

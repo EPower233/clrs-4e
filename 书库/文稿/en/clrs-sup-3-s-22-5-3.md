@@ -12,4 +12,6 @@ If δ(s, u) = −∞, then δ(s, u) + w(u, v) = −∞, so that there is a path 
 
 <a id="b2"></a>
 
-δ(s, u) + w(u, v).
+$$
+δ(s,\allowbreak  u) + w(u,\allowbreak  v) .
+$$

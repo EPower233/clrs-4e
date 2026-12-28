@@ -94,7 +94,9 @@ Let path p′ be the path s<sup>p</sup>⇝ v → s. Path p′ is a cycle that ha
 
 <a id="b20"></a>
 
-f(v, s) − 1 = 0.
+$$
+f(v,\allowbreak  s) - 1 = 0 .
+$$
 
 <a id="b21"></a>
 

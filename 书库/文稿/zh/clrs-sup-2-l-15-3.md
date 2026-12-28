@@ -226,7 +226,9 @@ FRACTIONAL-KNAPSACK(v, w, W)
 
 <a id="b52"></a>
 
-W = 50.
+$$
+W = 50 .
+$$
 
 <a id="b53"></a>
 

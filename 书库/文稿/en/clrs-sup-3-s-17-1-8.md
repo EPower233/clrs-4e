@@ -20,7 +20,9 @@ For example, chords 4 and 6 intersect because, going counterclockwise starting f
 
 <a id="b4"></a>
 
-a<sub>4</sub> a<sub>6</sub> b<sub>4</sub> b<sub>6</sub>.
+$$
+a_{4} a_{6} b_{4} b_{6} .
+$$
 
 <a id="b5"></a>
 

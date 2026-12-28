@@ -12,7 +12,9 @@ Let T(n) be the best-case time for the procedure `QUICKSORT` on an input of size
 
 <a id="b2"></a>
 
-T(n) = min {T(q) + T(n − q − 1): 0 ≤ q ≤ n − 1} + Θ(n).
+$$
+T(n) = \min  \{ T(q) + T(n - q - 1): 0 \le  q \le  n - 1\}  + \Theta (n).
+$$
 
 <a id="b3"></a>
 
@@ -64,7 +66,9 @@ since we can pick the constant c small enough so that the Θ(n) term dominates t
 
 <a id="b13"></a>
 
-Ω(n lg n).
+$$
+\Omega (n \lg  n) .
+$$
 
 <a id="b14"></a>
 

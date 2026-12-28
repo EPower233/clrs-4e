@@ -84,4 +84,6 @@ The case when s = v is symmetric. We conclude that f′ is a valid flow in G′ 
 
 <a id="b17"></a>
 
-|f′| = |f |.
+$$
+|f'| = |f | .
+$$

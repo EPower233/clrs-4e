@@ -18,7 +18,9 @@ With direct addressing, an element with key <em>k</em> is stored in slot <em>k</
 
 <a id="b3"></a>
 
-<em>h</em> : <em>U</em> → {0, 1, …, <em>m</em> − 1},
+$$
+h : U → \{ 0,\allowbreak  1,\allowbreak  \ldots ,\allowbreak  m - 1\} ,\allowbreak
+$$
 
 <a id="b4"></a>
 
@@ -135,7 +137,9 @@ For <em>j</em> = 0, 1, …, <em>m</em> − 1, denote the length of the list <em>
 
 <a id="b30"></a>
 
-n = n<sub>0</sub> + n<sub>1</sub> + ⋯ + n<sub>m−1</sub>,  (11.1)
+$$
+n = n_{0} + n_{1} + \cdots  + n_{m-1},\allowbreak \tag{11.1}
+$$
 
 <a id="b31"></a>
 
@@ -195,7 +199,9 @@ Next, we define, for each element <em>x</em><sub><em>j</em></sub>, the indicator
 
 <a id="b45"></a>
 
-= $\sum_{q=0}^{m-1}\sum_{i=1}^{j-1} X_{ijq}\,,$,
+$$
+= {\sum_{q=0}^{m-1}\sum_{i=1}^{j-1} X_{ijq}\,,},\allowbreak
+$$
 
 <a id="b46"></a>
 

@@ -40,7 +40,9 @@
 
 <a id="b9"></a>
 
-f′(u, v) = 0.
+$$
+f'(u,\allowbreak  v) = 0 .
+$$
 
 <a id="b10"></a>
 

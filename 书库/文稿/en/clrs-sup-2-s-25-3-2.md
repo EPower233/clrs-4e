@@ -12,4 +12,6 @@ Let M be a maximal matching and M<sup>∗</sup> be a maximum matching. Every edg
 
 <a id="b2"></a>
 
-|M | ≥ |M<sup>∗</sup>| /2.
+$$
+|M | \ge \frac{|M^{∗}|}{2} .
+$$

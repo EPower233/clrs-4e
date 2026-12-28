@@ -28,7 +28,9 @@ Consider a shortest path i<sup>p</sup>⇝ j with all intermediate vertices in {1
 
 <a id="b6"></a>
 
-{1, 2, …, k − 1}.
+$$
+\{ 1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  k - 1\} .
+$$
 
 <a id="b7"></a>
 
@@ -87,7 +89,9 @@ Can drop superscripts. (See [Exercise 23.2-4](clrs-23-2.md#b43) in text.)
 
 <a id="b18"></a>
 
-Θ(n<sup>3</sup>).
+$$
+\Theta (n^{3}) .
+$$
 
 <a id="b19"></a>
 

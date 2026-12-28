@@ -13,7 +13,7 @@
 <a id="b2"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2)+n\\&=2(n/2)\lg(n/2)+n\\&=n(\lg n-1)+n\\&=n\lg n-n+n\\&=n\lg n,\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}\right)+n\\&=2\left(\frac{n}{2}\right)\lg\left(\frac{n}{2}\right)+n\\&=n(\lg n-1)+n\\&=n\lg n-n+n\\&=n\lg n,\end{aligned}
 $$
 
 <a id="b3"></a>

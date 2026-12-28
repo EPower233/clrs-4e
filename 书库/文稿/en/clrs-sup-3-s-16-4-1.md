@@ -8,4 +8,6 @@ Before the first insertion, the table is empty, so that Φ<sub>0</sub> = 0. Afte
 
 <a id="b1"></a>
 
-1 + 1 − 0 = 2.
+$$
+1 + 1 - 0 = 2 .
+$$

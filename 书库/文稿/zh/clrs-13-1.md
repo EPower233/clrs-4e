@@ -86,7 +86,9 @@
 
 <a id="b20"></a>
 
-<em>n</em> ≥ 2<sup><em>h</em>/2</sup> − 1.
+$$
+n \ge 2^{\frac{h}{2}} - 1.
+$$
 
 <a id="b21"></a>
 

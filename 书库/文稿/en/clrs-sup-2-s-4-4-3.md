@@ -9,7 +9,7 @@ To show by substitution that T(n) = Ω(n lg n), we guess that T(n) ≥ dn lg n, 
 <a id="b1"></a>
 
 $$
-\begin{aligned}T(n)&=T(n/3)+T(2n/3)+cn\\&\ge(dn/3)\lg(n/3)+(2dn/3)\lg(2n/3)+cn\\&=(dn/3)\lg n-(dn/3)\lg 3+(2dn/3)\lg n+(2dn/3)\lg(2/3)+cn\\&=dn\lg n-(dn/3)\lg 3+(2dn/3)\lg(2/3)+cn\\&\ge dn\lg n\end{aligned}
+\begin{aligned}T(n)&=T\left(\frac{n}{3}\right)+T\left(\frac{2n}{3}\right)+cn\\&\ge\left(\frac{dn}{3}\right)\lg\left(\frac{n}{3}\right)+\left(\frac{2dn}{3}\right)\lg\left(\frac{2n}{3}\right)+cn\\&=\left(\frac{dn}{3}\right)\lg n-\left(\frac{dn}{3}\right)\lg 3+\left(\frac{2dn}{3}\right)\lg n+\left(\frac{2dn}{3}\right)\lg\left(\frac{2}{3}\right)+cn\\&=dn\lg n-\left(\frac{dn}{3}\right)\lg 3+\left(\frac{2dn}{3}\right)\lg\left(\frac{2}{3}\right)+cn\\&\ge dn\lg n\end{aligned}
 $$
 
 <a id="b2"></a>

@@ -8,7 +8,9 @@ Source pages 507–508 · [中文](../zh/clrs-sup-2-s-20-3-5.md) · [目录](../
 
 <a id="b1"></a>
 
-u.d &lt; v.d &lt; v.f &lt; u.f.
+$$
+u.d < v.d < v.f < u.f .
+$$
 
 <a id="b2"></a>
 

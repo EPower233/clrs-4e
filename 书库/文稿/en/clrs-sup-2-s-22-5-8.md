@@ -8,7 +8,9 @@ Suppose that there is a negative-weight cycle c = ⟨v<sub>0</sub>, v<sub>1</sub
 
 <a id="b1"></a>
 
-(v<sub>0</sub>, v<sub>1</sub>), (v<sub>1</sub>, v<sub>2</sub>), ..., (v<sub>k −1</sub>, v<sub>0</sub>), (v<sub>0</sub>, v<sub>1</sub>), (v<sub>1</sub>, v<sub>2</sub>), ..., (v<sub>k −1</sub>, v<sub>0</sub>), ....
+$$
+(v_{0},\allowbreak  v_{1}) ,  (v_{1},\allowbreak  v_{2}) , ...,  (v_{k -1},\allowbreak  v_{0}) ,  (v_{0},\allowbreak  v_{1}) ,  (v_{1},\allowbreak  v_{2}) , ...,  (v_{k -1},\allowbreak  v_{0}) , ....
+$$
 
 <a id="b2"></a>
 

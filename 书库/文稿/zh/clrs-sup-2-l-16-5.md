@@ -141,7 +141,9 @@ $$
 
 <a id="b30"></a>
 
+$$
 = 3n
+$$
 
 <a id="b31"></a>
 
@@ -218,7 +220,7 @@ $$
 <a id="b49"></a>
 
 $$
-\frac{\mathit{size}}{\mathit{size}/2}=2.
+\frac{\mathit{size}}{\frac{\mathit{size}}{2}}=2.
 $$
 
 <a id="b50"></a>
@@ -227,7 +229,9 @@ $$
 
 <a id="b51"></a>
 
-Φ(T) = 2(T.num − T.size/2).
+$$
+\Phi (T) = 2\left(T.\mathrm{num} - \frac{T.\mathrm{size}}{2}\right).
+$$
 
 <a id="b52"></a>
 
@@ -265,7 +269,9 @@ $$
 
 <a id="b60"></a>
 
-<math style="font-family:Cambria Math,math;font-size:1em"><msub><mi>c</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn></math><math style="font-family:Cambria Math,math;font-size:1em"><mspace width=".22em"></mspace><mtext>且</mtext><mspace width=".15em"></mspace><mi mathvariant="normal">Δ</mi><msub><mi mathvariant="normal">Φ</mi><mi>i</mi></msub><mo>=</mo><mn>2</mn></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">⇒</mo><msub><mover accent="true"><mi>c</mi><mo>^</mo></mover><mi>i</mi></msub><mo>=</mo><msub><mi>c</mi><mi>i</mi></msub><mo>+</mo><mi mathvariant="normal">Δ</mi><msub><mi mathvariant="normal">Φ</mi><mi>i</mi></msub></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn><mo>.</mo></math>
+$$
+{c}_{i}=1\allowbreak \,\text{且}\,\Delta {\Phi }_{i}=2\allowbreak ⇒{\hat{c}}_{i}={c}_{i}+\Delta {\Phi }_{i}\allowbreak =1+2=3.
+$$
 
 <a id="b61"></a>
 
@@ -285,15 +291,21 @@ size<sub>i</sub> = 第 i 次操作后表的容量.
 
 <a id="b65"></a>
 
-Φ<sub>i −1</sub> = 2(size<sub>i −1</sub> − size<sub>i −1</sub>/2)
+$$
+\Phi _{i -1} = 2\left(\mathrm{size}_{i -1} - \frac{\mathrm{size}_{i -1}}{2}\right)
+$$
 
 <a id="b66"></a>
 
-= size<sub>i −1</sub>
+$$
+= \mathrm{size}_{i -1}
+$$
 
 <a id="b67"></a>
 
-= i − 1.
+$$
+= i - 1.
+$$
 
 <a id="b68"></a>
 
@@ -301,7 +313,9 @@ size<sub>i</sub> = 第 i 次操作后表的容量.
 
 <a id="b69"></a>
 
-⇒ ΔΦ<sub>i</sub> = 2 − (i − 1) = 3 − i.
+$$
+⇒ \Delta \Phi _{i} = 2 - (i - 1) = 3 - i .
+$$
 
 <a id="b70"></a>
 
@@ -315,7 +329,9 @@ $$
 
 <a id="b72"></a>
 
-= 3,
+$$
+= 3,\allowbreak
+$$
 
 <a id="b73"></a>
 
@@ -428,7 +444,7 @@ $$
 <a id="b98"></a>
 
 $$
-\frac{\mathit{size}/4}{\mathit{size}/4}=1.
+\frac{\frac{\mathit{size}}{4}}{\frac{\mathit{size}}{4}}=1.
 $$
 
 <a id="b99"></a>
@@ -437,7 +453,9 @@ $$
 
 <a id="b100"></a>
 
-Φ(T) = T.size/2 − T.num.
+$$
+\Phi (T) = \frac{T.\mathrm{size}}{2} - T.\mathrm{num}.
+$$
 
 <a id="b101"></a>
 
@@ -450,7 +468,7 @@ $$
 <a id="b103"></a>
 
 $$
-\Phi(T)=\begin{cases}2(T.\mathit{num}-T.\mathit{size}/2)&\text{若 }\alpha(T)\ge 1/2,\\T.\mathit{size}/2-T.\mathit{num}&\text{若 }\alpha(T)<1/2.\end{cases}
+\Phi(T)=\begin{cases}2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)&\text{若 }\alpha(T)\ge \frac{1}{2},\\\frac{T.\mathit{size}}{2}-T.\mathit{num}&\text{若 }\alpha(T)<\frac{1}{2}.\end{cases}
 $$
 
 <a id="b104"></a>
@@ -499,11 +517,15 @@ $$
 
 <a id="b115"></a>
 
-= size<sub>i −1</sub>/2 − size<sub>i −1</sub>/4
+$$
+= \frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{4}
+$$
 
 <a id="b116"></a>
 
-= size<sub>i −1</sub>/4.
+$$
+= \frac{\mathrm{size}_{i -1}}{4}.
+$$
 
 <a id="b117"></a>
 
@@ -515,7 +537,9 @@ $$
 
 <a id="b119"></a>
 
+$$
 = 1
+$$
 
 <a id="b120"></a>
 
@@ -529,11 +553,15 @@ $$
 
 <a id="b122"></a>
 
-= size<sub>i −1</sub>/4 + (1 − size<sub>i −1</sub>/4)
+$$
+= \frac{\mathrm{size}_{i -1}}{4} + \left(1 - \frac{\mathrm{size}_{i -1}}{4}\right)
+$$
 
 <a id="b123"></a>
 
+$$
 = 1.
+$$
 
 <a id="b124"></a>
 
@@ -545,7 +573,9 @@ $$
 
 <a id="b126"></a>
 
-α<sub>i −1</sub> = 1/2 ⇒ Φ<sub>i −1</sub> = 0.
+$$
+\alpha _{i -1} = \frac{1}{2} ⇒ \Phi _{i -1} = 0 .
+$$
 
 <a id="b127"></a>
 

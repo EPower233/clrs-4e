@@ -197,7 +197,7 @@ Therefore, total # of flips $\displaystyle =\sum_{i=0}^{k-1}\left\lfloor\frac{n}
 <a id="b40"></a>
 
 $$
-\begin{aligned}&<n\sum_{i=0}^\infty\frac1{2^i}\\&=n\cdot\frac1{1-1/2}\\&=2n.\end{aligned}
+\begin{aligned}&<n\sum_{i=0}^\infty\frac1{2^i}\\&=n\cdot\frac1{1-\frac{1}{2}}\\&=2n.\end{aligned}
 $$
 
 <a id="b41"></a>

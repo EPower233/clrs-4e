@@ -20,7 +20,9 @@ In many practical situations, the least costly way to go from a place <em>u</em>
 
 <a id="b3"></a>
 
-<em>c</em>(<em>u, w</em>) ≤ <em>c</em>(<em>u, v</em>) + <em>c</em>(<em>v, w</em>).
+$$
+c(u,\allowbreak  w) \le  c(u,\allowbreak  v) + c(v,\allowbreak  w).
+$$
 
 <a id="b4"></a>
 
@@ -94,7 +96,9 @@ Let <em>H</em><sup>\*</sup> denote an optimal tour for the given set of vertices
 
 <a id="b20"></a>
 
-c(T) ≤ c(H<sup>\*</sup>).  (35.4)
+$$
+c(T) \le  c(H^{*}).\tag{35.4}
+$$
 
 <a id="b21"></a>
 
@@ -110,7 +114,9 @@ Since the full walk traverses every edge of <em>T</em> exactly twice, by extendi
 
 <a id="b24"></a>
 
-c(W) = 2c(T).  (35.5)
+$$
+c(W) = 2c(T).\tag{35.5}
+$$
 
 <a id="b25"></a>
 
@@ -118,7 +124,9 @@ Inequality (35.4) and equation (35.5) imply that
 
 <a id="b26"></a>
 
-c(W) ≤ 2c(H<sup>\*</sup>),  (35.6)
+$$
+c(W) \le  2c(H^{*}),\allowbreak \tag{35.6}
+$$
 
 <a id="b27"></a>
 
@@ -138,7 +146,9 @@ This ordering is the same as that obtained by a preorder walk of the tree <em>T<
 
 <a id="b31"></a>
 
-c(H) ≤ c(W).  (35.7)
+$$
+c(H) \le  c(W).\tag{35.7}
+$$
 
 <a id="b32"></a>
 
@@ -174,7 +184,9 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be an instance of the hamiltonian-cycl
 
 <a id="b40"></a>
 
-$E'=\{(u,v):u,v\in V\ \text{and}\ u\ne v\}\,.$
+$$
+E'=\{(u,v):u,v\in V\ \text{and}\ u\ne v\}\,.
+$$
 
 <a id="b41"></a>
 
@@ -196,7 +208,9 @@ Now consider the traveling-salesperson problem (<em>G</em>′, <em>c</em>). If t
 
 <a id="b45"></a>
 
-(<em>ρ</em> |<em>V</em>| + 1) + (|<em>V</em>| − 1) = <em>ρ</em> |<em>V</em>| + |<em>V</em>|<br>&gt; <em>ρ</em> |<em>V</em>|.
+$$
+\begin{aligned}(ρ |V| + 1) + (|V| - 1) &= ρ |V| + |V|\\&> ρ |V|.\end{aligned}
+$$
 
 <a id="b46"></a>
 

@@ -68,7 +68,9 @@ abc、acb、bac、bca、cab、cba。
 
 <a id="b15"></a>
 
-<em>ab</em>, <em>ac</em>, <em>ad</em>, <em>ba</em>, <em>bc</em>, <em>bd</em>, <em>ca</em>, <em>cb</em>, <em>cd</em>, <em>da</em>, <em>db</em>, <em>dc</em>.
+$$
+ab,\allowbreak  ac,\allowbreak  ad,\allowbreak  ba,\allowbreak  bc,\allowbreak  bd,\allowbreak  ca,\allowbreak  cb,\allowbreak  cd,\allowbreak  da,\allowbreak  db,\allowbreak  dc .
+$$
 
 <a id="b16"></a>
 
@@ -94,7 +96,9 @@ $$
 
 <a id="b21"></a>
 
-<em>ab</em>, <em>ac</em>, <em>ad</em>, <em>bc</em>, <em>bd</em>, <em>cd</em>.
+$$
+ab,\allowbreak  ac,\allowbreak  ad,\allowbreak  bc,\allowbreak  bd,\allowbreak  cd .
+$$
 
 <a id="b22"></a>
 
@@ -216,7 +220,9 @@ $$
 
 <a id="b47"></a>
 
-H(λ) = −λ lg λ − (1 − λ) lg(1 − λ)  (C.8)
+$$
+H(\lambda ) = -\lambda  \lg  \lambda  - (1 - \lambda ) \lg (1 - \lambda )\tag{C.8}
+$$
 
 <a id="b48"></a>
 
@@ -254,7 +260,9 @@ $$
 
 <a id="b56"></a>
 
-$\text{对 }0<k\le n\text{ 成立。}$
+$$
+\text{对 }0<k\le n\text{ 成立。}
+$$
 
 <a id="b57"></a>
 
@@ -268,7 +276,9 @@ $$
 
 <a id="b59"></a>
 
-$\text{对 }0\le k<n\text{ 成立。}$
+$$
+\text{对 }0\le k<n\text{ 成立。}
+$$
 
 <a id="b60"></a>
 
@@ -323,7 +333,7 @@ $$
 <a id="b71"></a>
 
 $$
-\binom{2n}n=\frac{2^{2n}}{\sqrt{\pi n}}(1+O(1/n)).\tag{C.11}
+\binom{2n}n=\frac{2^{2n}}{\sqrt{\pi n}}\left(1+O\left(\frac{1}{n}\right)\right).\tag{C.11}
 $$
 
 <a id="b72"></a>

@@ -36,7 +36,9 @@ A feasible vertex labeling always exists, such as the <strong><em>default vertex
 
 <a id="b8"></a>
 
-$\begin{aligned}l.h&=\max\{w(l,r):r\in R\}&&\text{for all }l\in L,\qquad&\text{(25.1)}\\r.h&=0&&\text{for all }r\in R\,.\qquad&\text{(25.2)}\end{aligned}$
+$$
+\begin{aligned}l.h&=\max\{w(l,r):r\in R\}&&\text{for all }l\in L,\qquad&\text{(25.1)}\\r.h&=0&&\text{for all }r\in R\,.\qquad&\text{(25.2)}\end{aligned}
+$$
 
 <a id="b9"></a>
 
@@ -44,7 +46,9 @@ Given a feasible vertex labeling <em>h</em>, the <strong><em>equality subgraph</
 
 <a id="b10"></a>
 
-<em>E</em><sub><em>h</em></sub> = {(<em>l</em>, <em>r</em>) ∈ <em>E</em> : <em>l</em>.<em>h</em> + <em>r</em>.<em>h</em> = <em>w</em>(<em>l</em>, <em>r</em>)}.
+$$
+E_{h} = \{ (l,\allowbreak  r) \in  E : l.h + r.h = w(l,\allowbreak  r)\} .
+$$
 
 <a id="b11"></a>
 
@@ -300,7 +304,9 @@ We already saw that <em>l</em> ∈ <em>F</em><sub><em>L</em></sub> and <em>r</em
 
 <a id="b69"></a>
 
-<em>l</em>.<em>h</em>′ + <em>r</em>.<em>h</em>′=<em>l</em>.<em>h</em> − <em>δ</em> + <em>r</em>.<em>h</em><br>=<em>l</em>.<em>h</em> − (<em>l</em>.<em>h</em> + <em>r</em>.<em>h</em> − <em>w</em>(<em>l</em>, <em>r</em>)) + <em>r</em>.<em>h</em><br>=<em>w</em>(<em>l</em>, <em>r</em>),
+$$
+\begin{aligned}l.h' + r.h'&=l.h - δ + r.h\\&=l.h - (l.h + r.h - w(l,\allowbreak  r)) + r.h\\&=w(l,\allowbreak  r),\allowbreak\end{aligned}
+$$
 
 <a id="b70"></a>
 

@@ -36,4 +36,6 @@ BEST-CASE-QUICKSORT(A, p, r)
 
 <a id="b6"></a>
 
-T(n) ≤ 2T(n/2) + Θ(n) = O(n lg n).
+$$
+T(n) \le 2T\left(\frac{n}{2}\right) + \Theta (n) = O(n \lg n) .
+$$

@@ -36,7 +36,9 @@ For each vertex <em>r</em> ∈ <em>R</em> − <em>F</em><sub><em>R</em></sub>, d
 
 <a id="b7"></a>
 
-<em>r.σ</em> = min {<em>l</em>.<em>h</em> + <em>r</em>.<em>h</em> − <em>w</em>(<em>l</em>, <em>r</em>) : <em>l</em> ∈ <em>F</em><sub><em>L</em></sub>}.
+$$
+r.\sigma  = \min  \{ l.h + r.h - w(l,\allowbreak  r) : l \in  F_{L}\} .
+$$
 
 <a id="b8"></a>
 
@@ -116,7 +118,9 @@ You are given a complete bipartite graph <em>G</em> = (<em>V</em>, <em>E</em>) w
 
 <a id="b26"></a>
 
-$\begin{aligned}l.h+r.h&\ge w(l,r)&&\text{for all }l\in L\ \text{and}\ r\in R,\qquad&\text{(25.6)}\\l.h+r.h&=w(l,r)&&\text{for all }(l,r)\in M^*\,.\qquad&\text{(25.7)}\end{aligned}$
+$$
+\begin{aligned}l.h+r.h&\ge w(l,r)&&\text{for all }l\in L\ \text{and}\ r\in R,\qquad&\text{(25.6)}\\l.h+r.h&=w(l,r)&&\text{for all }(l,r)\in M^*\,.\qquad&\text{(25.7)}\end{aligned}
+$$
 
 <a id="b27"></a>
 

@@ -110,7 +110,9 @@ Let us examine the <em>i</em>th iteration. Consider a particular <em>i</em>-perm
 
 <a id="b24"></a>
 
-Pr {<em>E</em><sub>2</sub> ∩ <em>E</em><sub>1</sub>} = Pr {<em>E</em><sub>2</sub> | <em>E</em><sub>1</sub>} Pr {<em>E</em><sub>1</sub>}.
+$$
+\Pr  \{ E_{2} ∩ E_{1}\}  = \Pr  \{ E_{2} | E_{1}\}  \Pr  \{ E_{1}\} .
+$$
 
 <a id="b25"></a>
 

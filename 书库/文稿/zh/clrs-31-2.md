@@ -18,7 +18,15 @@
 
 <a id="b3"></a>
 
-a = p<sub>1</sub><sup>e<sub>1</sub></sup> p<sub>2</sub><sup>e<sub>2</sub></sup> ⋯ p<sub>r</sub><sup>e<sub>r</sub></sup>,  (31.11)<br>b = p<sub>1</sub><sup>f<sub>1</sub></sup> p<sub>2</sub><sup>f<sub>2</sub></sup> ⋯ p<sub>r</sub><sup>f<sub>r</sub></sup>,  (31.12)
+$$
+a = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots  p_{r}^{e_{r}},\allowbreak \tag{31.11}
+$$
+
+
+
+$$
+b = p_{1}^{f_{1}} p_{2}^{f_{2}} \cdots  p_{r}^{f_{r}},\allowbreak \tag{31.12}
+$$
 
 <a id="b4"></a>
 
@@ -48,7 +56,9 @@ $$
 
 <a id="b10"></a>
 
-gcd(<em>a</em>, <em>b</em>) = gcd(<em>b</em>, <em>a</em> mod <em>b</em>).
+$$
+\gcd (a,\allowbreak  b) = \gcd (b,\allowbreak  a \bmod  b).
+$$
 
 <a id="b11"></a>
 
@@ -60,7 +70,9 @@ gcd(<em>a</em>, <em>b</em>) = gcd(<em>b</em>, <em>a</em> mod <em>b</em>).
 
 <a id="b13"></a>
 
-gcd(a, b) ∣ gcd(b, a mod b).  (31.14)
+$$
+\gcd (a,\allowbreak  b) ∣ \gcd (b,\allowbreak  a \bmod  b).\tag{31.14}
+$$
 
 <a id="b14"></a>
 
@@ -68,7 +80,9 @@ gcd(a, b) ∣ gcd(b, a mod b).  (31.14)
 
 <a id="b15"></a>
 
-gcd(b, a mod b) ∣ gcd(a, b).  (31.15)
+$$
+\gcd (b,\allowbreak  a \bmod  b) ∣ \gcd (a,\allowbreak  b).\tag{31.15}
+$$
 
 <a id="b16"></a>
 
@@ -97,7 +111,9 @@ EUCLID(a, b)
 
 <a id="b21"></a>
 
-EUCLID(30, 21) = EUCLID(21, 9) <br> = EUCLID(9, 3) <br> = EUCLID(3, 0) <br> = 3。
+$$
+\begin{aligned}\operatorname{EUCLID}(30,21)&=\operatorname{EUCLID}(21,9)\\&=\operatorname{EUCLID}(9,3)\\&=\operatorname{EUCLID}(3,0)\\&=3.\end{aligned}
+$$
 
 <a id="b22"></a>
 
@@ -137,7 +153,9 @@ EUCLID 的正确性由[定理 31.9](clrs-31-2.md#b8) 和以下性质保证：若
 
 <a id="b31"></a>
 
-<em>b</em> + (<em>a</em> mod <em>b</em>) = <em>b</em> + (<em>a</em> – <em>b</em> ⌊<em>a</em>/<em>b</em>⌋)（由式 (3.11) 得）<br> ≤ <em>a</em>，
+$$
+\begin{aligned}b+(a\bmod b)&=b+\left(a-b\left\lfloor\frac ab\right\rfloor\right)\\&\quad\text{(由式 (3.11) 得)}\\&\le a,\end{aligned}
+$$
 
 <a id="b32"></a>
 
@@ -145,7 +163,9 @@ EUCLID 的正确性由[定理 31.9](clrs-31-2.md#b8) 和以下性质保证：若
 
 <a id="b33"></a>
 
-<em>a</em> ≥ <em>b</em> + (<em>a</em> mod <em>b</em>) ≥ <em>F</em><sub><em>k</em>+1</sub> + <em>F</em><sub><em>k</em></sub> = <em>F</em><sub><em>k</em>+2</sub>. ▪
+$$
+a \ge  b + (a \bmod  b) \ge  F_{k+1} + F_{k} = F_{k+2}. \blacksquare
+$$
 
 <a id="b34"></a>
 
@@ -177,7 +197,9 @@ EUCLID 的正确性由[定理 31.9](clrs-31-2.md#b8) 和以下性质保证：若
 
 <a id="b41"></a>
 
-d = gcd(a, b) = ax + by,  (31.16)
+$$
+d = \gcd (a,\allowbreak  b) = ax + by,\allowbreak \tag{31.16}
+$$
 
 <a id="b42"></a>
 
@@ -200,7 +222,9 @@ EXTENDED-EUCLID 过程是 EUCLID 过程的一个变体。第 1 行等价于 EUCL
 
 <a id="b45"></a>
 
-d′ = bx′ + (a mod b)y′.  (31.17)
+$$
+d' = bx' + (a \bmod  b)y'.\tag{31.17}
+$$
 
 <a id="b46"></a>
 
@@ -223,7 +247,9 @@ d′ = bx′ + (a mod b)y′.  (31.17)
 
 <a id="b49"></a>
 
-<em>d</em> = <em>bx</em>′ + (<em>a</em> – <em>b</em> ⌊<em>a</em>/<em>b</em>⌋)<em>y</em>′<br>= <em>ay</em>′ + <em>b</em>(<em>x</em>′ – ⌊<em>a</em>/<em>b</em>⌋ <em>y</em>′).
+$$
+\begin{aligned}d &= bx' + \left(a - b \left\lfloor \frac{a}{b}\right\rfloor \right)y'\\&= ay' + b\left(x' - \left\lfloor \frac{a}{b}\right\rfloor y'\right).\end{aligned}
+$$
 
 <a id="b50"></a>
 
@@ -251,7 +277,9 @@ d′ = bx′ + (a mod b)y′.  (31.17)
 
 <a id="b56"></a>
 
-gcd(a, n) = gcd(a + kn, n).  (31.18)
+$$
+\gcd (a,\allowbreak  n) = \gcd (a + kn,\allowbreak  n).\tag{31.18}
+$$
 
 <a id="b57"></a>
 
@@ -283,7 +311,9 @@ gcd(a, n) = gcd(a + kn, n).  (31.18)
 
 <a id="b64"></a>
 
-gcd(<em>n</em><sub>1</sub><em>n</em><sub>2</sub>, <em>n</em><sub>3</sub><em>n</em><sub>4</sub>) = gcd(<em>n</em><sub>1</sub><em>n</em><sub>3</sub>, <em>n</em><sub>2</sub><em>n</em><sub>4</sub>) = 1.
+$$
+\gcd (n_{1}n_{2},\allowbreak  n_{3}n_{4}) = \gcd (n_{1}n_{3},\allowbreak  n_{2}n_{4}) = 1.
+$$
 
 <a id="b65"></a>
 

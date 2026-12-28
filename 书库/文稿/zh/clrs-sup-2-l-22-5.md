@@ -114,7 +114,9 @@ G = (V, E) 是加权有向图。
 
 <a id="b27"></a>
 
-x = (δ(v<sub>0</sub>, v<sub>1</sub>), δ(v<sub>0</sub>, v<sub>2</sub>), …, δ(v<sub>0</sub>, v<sub>n</sub>))
+$$
+x = (δ(v_{0},\allowbreak  v_{1}),\allowbreak  δ(v_{0},\allowbreak  v_{2}),\allowbreak  \ldots ,\allowbreak  δ(v_{0},\allowbreak  v_{n}))
+$$
 
 <a id="b28"></a>
 
@@ -172,7 +174,9 @@ $$
 
 <a id="b40"></a>
 
-$\vdots$
+$$
+\vdots
+$$
 
 <a id="b41"></a>
 

@@ -8,7 +8,9 @@ We will make use of the optimal substructure property of longest paths in <em>ac
 
 <a id="b1"></a>
 
-u → v<sup>p</sup>′⇝ t.
+$$
+u → v^{p'}⇝ t .
+$$
 
 <a id="b2"></a>
 

@@ -27,12 +27,14 @@ For the `DELETE-LARGER-HALF` operation, we have c<sub>i</sub> = kn<sub>i −1</s
 <a id="b5"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k(n_{i-1}/2)-2kn_{i-1}\end{aligned}
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k\left(\frac{n_{i-1}}{2}\right)-2kn_{i-1}\end{aligned}
 $$
 
 <a id="b6"></a>
 
+$$
 = 0.
+$$
 
 <a id="b7"></a>
 

@@ -4,11 +4,13 @@ Source pages 47–49 · [中文](../zh/clrs-sup-3-s-4-3.md) · [目录](../目�
 
 <a id="b0"></a>
 
-<strong><em>a.</em></strong> Since m = lg n, we also have n = 2<sup>m</sup>. The recurrence becomes T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m). As a recurrence for S(m), it becomes S(m) = 2S(m/2) +
+<strong><em>a.</em></strong> Since m = lg n, we also have n = 2<sup>m</sup>. The recurrence becomes T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m). As a recurrence for S(m), it becomes
 
 <a id="b1"></a>
 
-Θ(m).
+$$
+S(m)=2S\!\left(\frac{m}{2}\right)+\Theta(m).
+$$
 
 <a id="b2"></a>
 

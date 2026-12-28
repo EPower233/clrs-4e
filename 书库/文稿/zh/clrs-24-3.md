@@ -38,7 +38,9 @@
 
 <a id="b8"></a>
 
-$E'=\{(s,u):u\in L\}\cup\{(u,v):u\in L,\ v\in R,\ \text{且}\ (u,v)\in E\}\cup\{(v,t):v\in R\}\,.$
+$$
+E'=\{(s,u):u\in L\}\cup\{(u,v):u\in L,\ v\in R,\ \text{且}\ (u,v)\in E\}\cup\{(v,t):v\in R\}\,.
+$$
 
 <a id="b9"></a>
 
@@ -70,7 +72,9 @@ $E'=\{(s,u):u\in L\}\cup\{(u,v):u\in L,\ v\in R,\ \text{且}\ (u,v)\in E\}\cup\{
 
 <a id="b16"></a>
 
-$M=\{(u,v):u\in L,\ v\in R,\ \text{且}\ f(u,v)>0\}\,.$
+$$
+M=\{(u,v):u\in L,\ v\in R,\ \text{且}\ f(u,v)>0\}\,.
+$$
 
 <a id="b17"></a>
 

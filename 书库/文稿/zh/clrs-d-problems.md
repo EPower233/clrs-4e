@@ -17,7 +17,7 @@ D-1 范德蒙德矩阵
 <a id="b3"></a>
 
 $$
-V(x_0,x_1,\ldots,x_{n-1})=\begin{pmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{pmatrix}
+V(x_0,x_1,\ldots,x_{n-1})=\begin{bmatrix}1&x_0&x_0^2&\cdots&x_0^{n-1}\\1&x_1&x_1^2&\cdots&x_1^{n-1}\\\vdots&\vdots&\vdots&\ddots&\vdots\\1&x_{n-1}&x_{n-1}^2&\cdots&x_{n-1}^{n-1}\end{bmatrix}
 $$
 
 <a id="b4"></a>
@@ -45,7 +45,7 @@ D-2 由 GF<strong>(<em>2</em>)</strong> 上的矩阵向量乘法定义的置换
 <a id="b9"></a>
 
 $$
-\begin{pmatrix}x_0\\x_1\\x_2\\\vdots\\x_{n-1}\end{pmatrix},
+\begin{bmatrix}x_0\\x_1\\x_2\\\vdots\\x_{n-1}\end{bmatrix},
 $$
 
 <a id="b10"></a>
@@ -59,7 +59,7 @@ $$
 <a id="b12"></a>
 
 $$
-A=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+A=\begin{bmatrix}1&0\\1&1\end{bmatrix}
 $$
 
 <a id="b13"></a>
@@ -69,7 +69,7 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}\pi_A(3)&=\begin{pmatrix}1&0\\1&1\end{pmatrix}\begin{pmatrix}1\\1\end{pmatrix}\\&=\begin{pmatrix}1\cdot1+0\cdot1\\1\cdot1+1\cdot1\end{pmatrix}\\&=\begin{pmatrix}1\\0\end{pmatrix},\end{aligned}
+\begin{aligned}\pi_A(3)&=\begin{bmatrix}1&0\\1&1\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}\\&=\begin{bmatrix}1\cdot1+0\cdot1\\1\cdot1+1\cdot1\end{bmatrix}\\&=\begin{bmatrix}1\\0\end{bmatrix},\end{aligned}
 $$
 
 <a id="b15"></a>
@@ -98,7 +98,9 @@ a. 若 <em>r</em> 是矩阵 <em>A</em> 的秩，证明 |<em>R</em>(<em>A</em>)| 
 
 <a id="b21"></a>
 
-<em>P</em> (<em>A</em>, <em>y</em>) = {<em>x</em> : <em>Ax</em> = <em>y</em>},
+$$
+P (A,\allowbreak  y) = \{ x : Ax = y\} ,\allowbreak
+$$
 
 <a id="b22"></a>
 
@@ -123,7 +125,7 @@ c. 设 <em>r</em> 为 <em>A</em> 左下角 (<em>n</em> − <em>m</em>) × <em>m<
 <a id="b27"></a>
 
 $$
-A=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+A=\begin{bmatrix}1&0\\1&1\end{bmatrix}
 $$
 
 <a id="b28"></a>
@@ -133,7 +135,7 @@ $$
 <a id="b29"></a>
 
 $$
-c=\begin{pmatrix}0\\1\end{pmatrix},
+c=\begin{bmatrix}0\\1\end{bmatrix},
 $$
 
 <a id="b30"></a>

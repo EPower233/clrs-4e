@@ -14,7 +14,9 @@ As in breadth-first search, whenever depth-first search discovers a vertex <em>v
 
 <a id="b2"></a>
 
-$E_\pi=\{(v.\pi,v):v\in V\ \text{and}\ v.\pi\ne\mathrm{NIL}\}\,.$
+$$
+E_\pi=\{(v.\pi,v):v\in V\ \text{and}\ v.\pi\ne\mathrm{NIL}\}\,.
+$$
 
 <a id="b3"></a>
 
@@ -34,7 +36,9 @@ The procedure [DFS](clrs-20-3.md#b9) records when it discovers vertex <em>u</em>
 
 <a id="b7"></a>
 
-u.d &lt; u.f.  (20.4)
+$$
+u.d < u.f.\tag{20.4}
+$$
 
 <a id="b8"></a>
 

@@ -48,7 +48,9 @@ A <strong><em>path cover</em></strong> of a directed graph <em>G</em> = (<em>V</
 
 <a id="b10"></a>
 
-<em>V</em>′ = {<em>x</em><sub>0</sub>, <em>x</em><sub>1</sub>, …, <em>x</em><sub><em>n</em></sub>} ∪ {<em>y</em><sub>0</sub>, <em>y</em><sub>1</sub>, …, <em>y</em><sub><em>n</em></sub>},<br><em>E</em>′ = {(<em>x</em><sub>0</sub>, <em>x</em><sub><em>i</em></sub>) : <em>i</em> ∈ <em>V</em> } ∪ {(<em>y</em><sub><em>i</em></sub>, <em>y</em><sub>0</sub>) : <em>i</em> ∈ <em>V</em> } ∪ {(<em>x</em><sub><em>i</em></sub>, <em>y</em><sub><em>j</em></sub>) : (<em>i</em>, <em>j</em>) ∈ <em>E</em>},
+$$
+\begin{aligned}V' &= \{ x_{0},\allowbreak  x_{1},\allowbreak  \ldots ,\allowbreak  x_{n}\}  ∪ \{ y_{0},\allowbreak  y_{1},\allowbreak  \ldots ,\allowbreak  y_{n}\} ,\allowbreak\\E' &= \{ (x_{0},\allowbreak  x_{i}) : i \in  V \}  ∪ \{ (y_{i},\allowbreak  y_{0}) : i \in  V \}  ∪ \{ (x_{i},\allowbreak  y_{j}) : (i,\allowbreak  j) \in  E\} ,\allowbreak\end{aligned}
+$$
 
 <a id="b11"></a>
 

@@ -58,7 +58,9 @@ If <em>p</em> is prime, then
 
 <a id="b12"></a>
 
-a<sup>p−1</sup> = 1 (mod p) for all a ∈ ℤ<sub>p</sub><sup>\*</sup>.
+$$
+a^{p-1} = 1\quad (\bmod  p) \mathrm{for} \mathrm{all} a \in  \mathbb{Z} _{p}^{*}.
+$$
 
 <a id="b13"></a>
 
@@ -118,7 +120,9 @@ If <em>p</em> is an odd prime and <em>e</em> ≥ 1, then the equation
 
 <a id="b27"></a>
 
-x<sup>2</sup> = 1 (mod p<sup>e</sup>)  (31.33)
+$$
+x^{2} = 1\quad (\bmod  p^{e})\tag{31.33}
+$$
 
 <a id="b28"></a>
 
@@ -130,7 +134,9 @@ has only two solutions, namely <em>x</em> = 1 and <em>x</em> = −1.
 
 <a id="b30"></a>
 
-<em>p</em><sup><em>e</em></sup> | (<em>x</em> − 1)(<em>x</em> + 1).
+$$
+p^{e} | (x - 1)(x + 1) .
+$$
 
 <a id="b31"></a>
 
@@ -167,7 +173,7 @@ Repeated squaring is based on the following formula to compute <em>a</em><sup><e
 <a id="b39"></a>
 
 $$
-a^b=\begin{cases}1&\text{if }b=0,\\(a^{b/2})^2&\text{if }b>0\text{ and }b\text{ is even},\\a\cdot a^{b-1}&\text{if }b>0\text{ and }b\text{ is odd}.\end{cases}\tag{31.34}
+a^b=\begin{cases}1&\text{if }b=0,\\(a^{\frac{b}{2}})^2&\text{if }b>0\text{ and }b\text{ is even},\\a\cdot a^{b-1}&\text{if }b>0\text{ and }b\text{ is odd}.\end{cases}\tag{31.34}
 $$
 
 <a id="b40"></a>

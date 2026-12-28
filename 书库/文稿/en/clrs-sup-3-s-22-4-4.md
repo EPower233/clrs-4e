@@ -12,7 +12,9 @@ Let δ(u) be the shortest-path weight from s to u. Then we want to find δ(t).
 
 <a id="b2"></a>
 
+$$
 δ(s) = 0
+$$
 
 <a id="b3"></a>
 

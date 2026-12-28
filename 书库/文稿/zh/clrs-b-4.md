@@ -62,7 +62,9 @@
 
 <a id="b14"></a>
 
-<em>E</em>′ = {(<em>u</em>, <em>v</em>) ∈ <em>E</em> : <em>u, v</em> ∈ <em>V</em>′}.
+$$
+E' = \{ (u,\allowbreak  v) \in  E : u,\allowbreak  v \in  V'\} .
+$$
 
 <a id="b15"></a>
 

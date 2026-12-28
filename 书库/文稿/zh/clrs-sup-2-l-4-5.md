@@ -8,7 +8,9 @@
 
 <a id="b1"></a>
 
-T(n) = aT(n/b) + f(n),
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n),
+$$
 
 <a id="b2"></a>
 
@@ -24,7 +26,9 @@ T(n) = aT(n/b) + f(n),
 
 <a id="b5"></a>
 
-T(n) = a′T(⌊n/b⌋) + a′′T(⌈n/b⌉) + f(n),
+$$
+T(n) = a'T\left(\left\lfloor \frac{n}{b}\right\rfloor \right) + a''T\left(\left\lceil \frac{n}{b}\right\rceil \right) + f(n),
+$$
 
 <a id="b6"></a>
 
@@ -40,7 +44,9 @@ T(n) = a′T(⌊n/b⌋) + a′′T(⌈n/b⌉) + f(n),
 
 <a id="b9"></a>
 
-T(n) = aT(n/b) + f(n),
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n),
+$$
 
 <a id="b10"></a>
 
@@ -124,7 +130,9 @@ T(n) = aT(n/b) + f(n),
 
 <a id="b30"></a>
 
-当 c = 5/8 &lt; 1 时，有 af(n/b) = 5(n/2)<sup>3</sup> = 5n<sup>3</sup>/8 ≤ cn<sup>3</sup>
+$$
+\begin{aligned}af\left(\frac nb\right)&=5\left(\frac n2\right)^3=\frac{5n^3}{8}\le cn^3,\\&\quad c=\frac58<1.\end{aligned}
+$$
 
 <a id="b31"></a>
 

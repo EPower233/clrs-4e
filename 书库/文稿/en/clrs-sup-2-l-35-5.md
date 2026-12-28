@@ -105,7 +105,7 @@ Let Y be the number of satisfied clauses overall, so that Y = Y<sub>1</sub> + Y<
 <a id="b25"></a>
 
 $$
-\begin{aligned}\mathrm E[Y]&=\mathrm E\left[\sum_{i=1}^{m}Y_i\right]\\&=\sum_{i=1}^{m}\mathrm E[Y_i]\qquad\text{(by linearity of expectation)}\\&=\sum_{i=1}^{m}7/8\\&=7m/8.\end{aligned}
+\begin{aligned}\mathrm E[Y]&=\mathrm E\left[\sum_{i=1}^{m}Y_i\right]\\&=\sum_{i=1}^{m}\mathrm E[Y_i]\qquad\text{(by linearity of expectation)}\\&=\sum_{i=1}^{m}\frac{7}{8}\\&=\frac{7m}{8}.\end{aligned}
 $$
 
 <a id="b26"></a>
@@ -279,7 +279,7 @@ Need to show that `APPROX-MIN-WEIGHT-VC` is a 2-approximation algorithm.
 <a id="b65"></a>
 
 $$
-\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge1/2}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge1/2}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}
+\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge\frac{1}{2}}w(v)\,\bar x(v)\\&\ge\sum_{v\in V:\bar x(v)\ge\frac{1}{2}}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}
 $$
 
 <a id="b66"></a>
@@ -288,7 +288,9 @@ Combining inequalities z<sup>∗</sup> ≤ w(C<sup>∗</sup>) and and z<sup>∗<
 
 <a id="b67"></a>
 
-w(C) ≤ 2z<sup>∗</sup> ≤ 2w(C<sup>∗</sup>),
+$$
+w(C) \le  2z^{∗} \le  2w(C^{∗}),\allowbreak
+$$
 
 <a id="b68"></a>
 

@@ -70,7 +70,9 @@ Suppose that you are given <em>n</em> currencies <em>c</em><sub>1</sub>, <em>c</
 
 <a id="b15"></a>
 
-<em>R</em>\[<em>i</em><sub>1</sub>, <em>i</em><sub>2</sub>\] · <em>R</em>\[<em>i</em><sub>2</sub>, <em>i</em><sub>3</sub>\] … <em>R</em>\[<em>i</em><sub><em>k</em>−1</sub>, <em>i</em><sub><em>k</em></sub>\] · <em>R</em>\[<em>i</em><sub><em>k</em></sub>, <em>i</em><sub>1</sub>\] &gt; 1.
+$$
+R[i_{1},\allowbreak  i_{2}] \cdot  R[i_{2},\allowbreak  i_{3}] \ldots  R[i_{k-1},\allowbreak  i_{k}] \cdot  R[i_{k},\allowbreak  i_{1}] > 1.
+$$
 
 <a id="b16"></a>
 
@@ -116,7 +118,9 @@ Now focus on computing δ<sub>i</sub> from δ<sub><em>i</em>−1</sub>.
 
 <a id="b26"></a>
 
-2δ<sub><em>i</em>−1</sub>(<em>s</em>, <em>v</em>) ≤ δ<sub><em>i</em></sub>(<em>s</em>, <em>v</em>) ≤ 2δ<sub><em>i</em>−1</sub>(<em>s</em>, <em>v</em>) + |<em>V</em>| − 1
+$$
+2δ_{i-1}(s,\allowbreak  v) \le  δ_{i}(s,\allowbreak  v) \le  2δ_{i-1}(s,\allowbreak  v) + |V| - 1
+$$
 
 <a id="b27"></a>
 
@@ -128,7 +132,9 @@ for all <em>v</em> ∈ <em>V</em>.
 
 <a id="b29"></a>
 
-<em>ŵ</em><sub><em>i</em></sub>(<em>u</em>, <em>v</em>) = <em>w</em><sub><em>i</em></sub>(<em>u</em>, <em>v</em>) + 2δ<sub><em>i</em>−1</sub>(<em>s</em>, <em>u</em>) − 2δ<sub><em>i</em>−1</sub>(<em>s</em>, <em>v</em>).
+$$
+ŵ_{i}(u,\allowbreak  v) = w_{i}(u,\allowbreak  v) + 2δ_{i-1}(s,\allowbreak  u) - 2δ_{i-1}(s,\allowbreak  v).
+$$
 
 <a id="b30"></a>
 

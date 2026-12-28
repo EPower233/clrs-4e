@@ -90,7 +90,9 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b21"></a>
 
-<em>ϕ</em> = ((<em>x</em><sub>1</sub> → <em>x</em><sub>2</sub>) ∨ ¬((¬<em>x</em><sub>1</sub> ↔ <em>x</em><sub>3</sub>) ∨ <em>x</em><sub>4</sub>)) ∧ ¬<em>x</em><sub>2</sub>
+$$
+\phi  = ((x_{1} → x_{2}) ∨ ¬((¬x_{1} ↔ x_{3}) ∨ x_{4})) ∧ ¬x_{2}
+$$
 
 <a id="b22"></a>
 
@@ -98,7 +100,27 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b23"></a>
 
-ϕ = ((0 → 0) ∨ ¬((¬0 ↔ 1) ∨ 1)) ∧ ¬0  (34.2)<br>= (1 ∨ ¬(1 ∨ 1)) ∧ 1<br>= (1 ∨ 0) ∧ 1<br>= 1,
+$$
+\phi  = ((0 → 0) ∨ ¬((¬0 ↔ 1) ∨ 1)) ∧ ¬0\tag{34.2}
+$$
+
+
+
+$$
+= (1 ∨ ¬(1 ∨ 1)) ∧ 1
+$$
+
+
+
+$$
+= (1 ∨ 0) ∧ 1
+$$
+
+
+
+$$
+= 1,\allowbreak
+$$
 
 <a id="b24"></a>
 
@@ -150,7 +172,9 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b36"></a>
 
-<em>ϕ = x</em><sub><em>10</em></sub>∧(<em>x</em><sub>4</sub> ↔ ¬<em>x</em><sub>3</sub>) ∧(<em>x</em><sub>5</sub> ↔ (<em>x</em><sub>1</sub> ∨ <em>x</em><sub>2</sub>)) ∧(<em>x</em><sub>6</sub> ↔ ¬<em>x</em><sub>4</sub>) ∧(<em>x</em><sub>7</sub> ↔ (<em>x</em><sub>1</sub> ∧ <em>x</em><sub>2</sub> ∧ <em>x</em><sub>4</sub>)) ∧(<em>x</em><sub>8</sub> ↔ (<em>x</em><sub>5</sub> ∨ <em>x</em><sub>6</sub>)) ∧(<em>x</em><sub>9</sub> ↔ (<em>x</em><sub>6</sub> ∨ <em>x</em><sub>7</sub>)) ∧(<em>x</em><sub>10</sub> ↔ (<em>x</em><sub>7</sub> ∧ <em>x</em><sub>8</sub> ∧ <em>x</em><sub>9</sub>)).
+$$
+\phi  = x_{10}∧(x_{4} ↔ ¬x_{3}) ∧(x_{5} ↔ (x_{1} ∨ x_{2})) ∧(x_{6} ↔ ¬x_{4}) ∧(x_{7} ↔ (x_{1} ∧ x_{2} ∧ x_{4})) ∧(x_{8} ↔ (x_{5} ∨ x_{6})) ∧(x_{9} ↔ (x_{6} ∨ x_{7})) ∧(x_{10} ↔ (x_{7} ∧ x_{8} ∧ x_{9})).
+$$
 
 <a id="b37"></a>
 
@@ -178,7 +202,9 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b43"></a>
 
-(<em>x</em><sub>1</sub> ∨ ¬<em>x</em><sub>1</sub> ∨ ¬<em>x</em><sub>2</sub>) ∧ (<em>x</em><sub>3</sub> ∨ <em>x</em><sub>2</sub> ∨ <em>x</em><sub>4</sub>) ∧ (¬<em>x</em><sub>1</sub> ∨ ¬<em>x</em><sub>3</sub> ∨ ¬<em>x</em><sub>4</sub>)
+$$
+(x_{1} ∨ ¬x_{1} ∨ ¬x_{2}) ∧ (x_{3} ∨ x_{2} ∨ x_{4}) ∧ (¬x_{1} ∨ ¬x_{3} ∨ ¬x_{4})
+$$
 
 <a id="b44"></a>
 
@@ -218,7 +244,9 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b53"></a>
 
-ϕ = ((x<sub>1</sub> → x<sub>2</sub>) ∨ ¬((¬x<sub>1</sub> ↔ x<sub>3</sub>) ∨ x<sub>4</sub>)) ∧ ¬x<sub>2</sub>.  (34.3)
+$$
+\phi  = ((x_{1} → x_{2}) ∨ ¬((¬x_{1} ↔ x_{3}) ∨ x_{4})) ∧ ¬x_{2}.\tag{34.3}
+$$
 
 <a id="b54"></a>
 
@@ -232,7 +260,9 @@ SAT = {〈<em>ϕ</em>〉 : <em>ϕ</em> 是一个可满足的布尔公式}。
 
 <a id="b56"></a>
 
-$\begin{aligned}\phi'={}&y_1\\&\land(y_1\leftrightarrow (y_2\land\neg x_2))\\&\land(y_2\leftrightarrow (y_3\lor y_4))\\&\land(y_3\leftrightarrow (x_1\to x_2))\\&\land(y_4\leftrightarrow \neg y_5)\\&\land(y_5\leftrightarrow (y_6\lor x_4))\\&\land(y_6\leftrightarrow (\neg x_1\leftrightarrow x_3))\,.\end{aligned}$
+$$
+\begin{aligned}\phi'={}&y_1\\&\land(y_1\leftrightarrow (y_2\land\neg x_2))\\&\land(y_2\leftrightarrow (y_3\lor y_4))\\&\land(y_3\leftrightarrow (x_1\to x_2))\\&\land(y_4\leftrightarrow \neg y_5)\\&\land(y_5\leftrightarrow (y_6\lor x_4))\\&\land(y_6\leftrightarrow (\neg x_1\leftrightarrow x_3))\,.\end{aligned}
+$$
 
 <a id="b57"></a>
 
@@ -269,7 +299,9 @@ $\begin{aligned}\phi'={}&y_1\\&\land(y_1\leftrightarrow (y_2\land\neg x_2))\\&\l
 
 <a id="b63"></a>
 
-(<em>y</em><sub>1</sub> ∧ <em>y</em><sub>2</sub> ∧ <em>x</em><sub>2</sub>) ∨ (<em>y</em><sub>1</sub> ∧ ¬<em>y</em><sub>2</sub> ∧ <em>x</em><sub>2</sub>) ∨ (<em>y</em><sub>1</sub> ∧ ¬<em>y</em><sub>2</sub> ∧ ¬<em>x</em><sub>2</sub>) ∨ (¬<em>y</em><sub>1</sub> ∧ <em>y</em><sub>2</sub> ∧ ¬<em>x</em><sub>2</sub>).
+$$
+(y_{1} ∧ y_{2} ∧ x_{2}) ∨ (y_{1} ∧ ¬y_{2} ∧ x_{2}) ∨ (y_{1} ∧ ¬y_{2} ∧ ¬x_{2}) ∨ (¬y_{1} ∧ y_{2} ∧ ¬x_{2}) .
+$$
 
 <a id="b64"></a>
 
@@ -277,7 +309,15 @@ $\begin{aligned}\phi'={}&y_1\\&\land(y_1\leftrightarrow (y_2\land\neg x_2))\\&\l
 
 <a id="b65"></a>
 
-ϕ″<sub>1</sub> = (¬y<sub>1</sub> ∨ ¬y<sub>2</sub> ∨ ¬x<sub>2</sub>) ∧ (¬y<sub>1</sub> ∨ y<sub>2</sub> ∨ ¬x<sub>2</sub>)<br>∧ (¬y<sub>1</sub> ∨ y<sub>2</sub> ∨ x<sub>2</sub>) ∧ (y<sub>1</sub> ∨ ¬y<sub>2</sub> ∨ x<sub>2</sub>),
+$$
+\phi ''_{1} = (¬y_{1} ∨ ¬y_{2} ∨ ¬x_{2}) ∧ (¬y_{1} ∨ y_{2} ∨ ¬x_{2})
+$$
+
+
+
+$$
+∧ (¬y_{1} ∨ y_{2} ∨ x_{2}) ∧ (y_{1} ∨ ¬y_{2} ∨ x_{2}),\allowbreak
+$$
 
 <a id="b66"></a>
 

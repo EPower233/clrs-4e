@@ -52,11 +52,13 @@ The number of comparisons in each step is as follows:
 
 <a id="b12"></a>
 
-Thus, when i &lt; n/2, the total number of comparisons is ⌊n/2⌋ + U<sub>i</sub>(⌈n/2⌉) +
+Thus, when i &lt; n/2, the total number of comparisons is
 
 <a id="b13"></a>
 
-S(2i).
+$$
+\left\lfloor\frac n2\right\rfloor+U_i\!\left(\left\lceil\frac n2\right\rceil\right)+S(2i).
+$$
 
 <a id="b14"></a>
 
@@ -65,28 +67,38 @@ S(2i).
 <a id="b15"></a>
 
 $$
-\begin{aligned}U_{i}(n)&=\lfloor n/2\rfloor+U_{i}(\lceil n/2\rceil)+S(2i)\\&\le\lfloor n/2\rfloor+\lceil n/2\rceil+cS(2i)\lg\lceil n/2\rceil-cS(2i)\lg i\end{aligned}
+\begin{aligned}U_{i}(n)&=\left\lfloor \frac{n}{2}\right\rfloor+U_{i}\left(\left\lceil \frac{n}{2}\right\rceil\right)+S(2i)\\&\le\left\lfloor \frac{n}{2}\right\rfloor+\left\lceil \frac{n}{2}\right\rceil+cS(2i)\lg\left\lceil \frac{n}{2}\right\rceil-cS(2i)\lg i\end{aligned}
 $$
 
 <a id="b16"></a>
 
-− d(lg lg ⌈n/2⌉)S(2i)
+$$
+- d\left(\lg \lg \left\lceil \frac{n}{2}\right\rceil \right)S(2i)
+$$
 
 <a id="b17"></a>
 
-= n + cS(2i) lg ⌈n/2⌉ − cS(2i) lg i − d(lg lg ⌈n/2⌉)S(2i)
+$$
+= n + cS(2i) \lg \left\lceil \frac{n}{2}\right\rceil - cS(2i) \lg i - d\left(\lg \lg \left\lceil \frac{n}{2}\right\rceil \right)S(2i)
+$$
 
 <a id="b18"></a>
 
-≤ n + cS(2i) lg(n/2 + 1) − cS(2i) lg i − d(lg lg(n/2))S(2i)
+$$
+\le n + cS(2i) \lg \left(\frac{n}{2} + 1\right) - cS(2i) \lg i - d\left(\lg \lg \left(\frac{n}{2}\right)\right)S(2i)
+$$
 
 <a id="b19"></a>
 
-= n + cS(2i) lg(n/2 + 1) − cS(2i) lg i − d(lg(lg n − 1))S(2i)
+$$
+= n + cS(2i) \lg \left(\frac{n}{2} + 1\right) - cS(2i) \lg i - d(\lg (\lg n - 1))S(2i)
+$$
 
 <a id="b20"></a>
 
-≤ n + cS(2i) lg n − cS(2i) lg i − d(lg lg n)S(2i)
+$$
+\le  n + cS(2i) \lg  n - cS(2i) \lg  i - d(\lg  \lg  n)S(2i)
+$$
 
 <a id="b21"></a>
 
@@ -94,20 +106,26 @@ if cS(2i) lg(n/2 + 1) − d(lg(lg n − 1))S(2i) ≤ cS(2i) lg n − d(lg lg n)S
 
 <a id="b22"></a>
 
-cS(2i) lg(n/2 + 1) − d(lg(lg n − 1))S(2i) ≤ cS(2i) lg n − d(lg lg n)S(2i)
+$$
+cS(2i) \lg \left(\frac{n}{2} + 1\right) - d(\lg (\lg n - 1))S(2i) \le cS(2i) \lg n - d(\lg \lg n)S(2i)
+$$
 
 <a id="b23"></a>
 
-c lg(n/2 + 1) − d(lg(lg n − 1)) ≤ c lg n − d(lg lg n)
+$$
+c \lg \left(\frac{n}{2} + 1\right) - d(\lg (\lg n - 1)) \le c \lg n - d(\lg \lg n)
+$$
 
 <a id="b24"></a>
 
-c(lg(n/2 + 1) − lg n) ≤ d(lg(lg n − 1) − lg lg n)
+$$
+c\left(\lg \left(\frac{n}{2} + 1\right) - \lg n\right) \le d(\lg (\lg n - 1) - \lg \lg n)
+$$
 
 <a id="b25"></a>
 
 $$
-\begin{aligned}c\left(\lg\frac{n/2+1}{n}\right)&\le d\lg\frac{\lg n-1}{\lg n}\\c\left(\lg\left(\frac{1}{2}+\frac{1}{n}\right)\right)&\le d\lg\frac{\lg n-1}{\lg n}\end{aligned}
+\begin{aligned}c\left(\lg\frac{\frac{n}{2}+1}{n}\right)&\le d\lg\frac{\lg n-1}{\lg n}\\c\left(\lg\left(\frac{1}{2}+\frac{1}{n}\right)\right)&\le d\lg\frac{\lg n-1}{\lg n}\end{aligned}
 $$
 
 <a id="b26"></a>
@@ -121,7 +139,7 @@ Observe that 1/2 + 1/n decreases as n increases, but (lg n − 1)/ lg n increase
 <a id="b28"></a>
 
 $$
-\begin{aligned}U_{i}(n)&=n+O(S(2i)\lg(n/i))\\&=n+O(O(1)\cdot O(\lg n))\\&=n+O(\lg n).\end{aligned}
+\begin{aligned}U_{i}(n)&=n+O\left(S(2i)\lg\left(\frac{n}{i}\right)\right)\\&=n+O(O(1)\cdot O(\lg n))\\&=n+O(\lg n).\end{aligned}
 $$
 
 <a id="b29"></a>
@@ -131,7 +149,7 @@ $$
 <a id="b30"></a>
 
 $$
-\begin{aligned}U_{i}(n)&=n+O(S(2i)\lg(n/i))\\&=n+O(S(2n/k)\lg(n/(n/k))\\&=n+O(S(2n/k)\lg k).\end{aligned}
+\begin{aligned}U_{i}(n)&=n+O\left(S(2i)\lg\left(\frac{n}{i}\right)\right)\\&=n+O\left(S\left(\frac{2n}{k}\right)\lg\left(\frac{n}{\left(\frac{n}{k}\right)}\right)\right)\\&=n+O\left(S\left(\frac{2n}{k}\right)\lg k\right).\end{aligned}
 $$
 
 <a id="b31"></a>
@@ -141,5 +159,5 @@ If k = 2, then n = 2i and lg k = 1. We have
 <a id="b32"></a>
 
 $$
-\begin{aligned}U_i(n)&=S(n)\\ &=n+(S(n)-n)\\ &\le n+(S(2i)-n)\\ &=n+(S(2n/k)-n)\\ &=n+(S(2n/k)\lg k-n)\\ &=n+O(S(2n/k)\lg k).\end{aligned}
+\begin{aligned}U_i(n)&=S(n)\\ &=n+(S(n)-n)\\ &\le n+(S(2i)-n)\\ &=n+\left(S\left(\frac{2n}{k}\right)-n\right)\\ &=n+\left(S\left(\frac{2n}{k}\right)\lg k-n\right)\\ &=n+O\left(S\left(\frac{2n}{k}\right)\lg k\right).\end{aligned}
 $$

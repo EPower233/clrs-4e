@@ -33,12 +33,14 @@ Thus,
 <a id="b7"></a>
 
 $$
-\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^n X_i\right]\\&=\sum_{i=1}^n\mathrm E[X_i]\qquad\text{(linearity of expectation)}\\&=\sum_{i=1}^n1/n\end{aligned}
+\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^n X_i\right]\\&=\sum_{i=1}^n\mathrm E[X_i]\qquad\text{(linearity of expectation)}\\&=\sum_{i=1}^n\frac{1}{n}\end{aligned}
 $$
 
 <a id="b8"></a>
 
-= 1,
+$$
+= 1,\allowbreak
+$$
 
 <a id="b9"></a>
 

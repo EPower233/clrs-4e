@@ -34,7 +34,9 @@ $$
 
 <a id="b7"></a>
 
-d(k) ≥ min {d(i) + d(k − i) + k: 1 ≤ i ≤ k − 1}.
+$$
+d(k) \ge  \min  \{ d(i) + d(k - i) + k: 1 \le  i \le  k - 1\} .
+$$
 
 <a id="b8"></a>
 
@@ -42,7 +44,9 @@ d(k) ≥ min {d(i) + d(k − i) + k: 1 ≤ i ≤ k − 1}.
 
 <a id="b9"></a>
 
+$$
 d(k)
+$$
 
 <a id="b10"></a>
 
@@ -62,7 +66,9 @@ d(k)
 
 <a id="b14"></a>
 
+$$
 d(k)
+$$
 
 <a id="b15"></a>
 
@@ -97,7 +103,7 @@ is 0 at i = k/2. To verify that this is indeed a minimum (not a maximum), check 
 <a id="b22"></a>
 
 $$
-\begin{aligned}f_k''(i)&=\frac d{di}\left(\frac{\ln i-\ln(k-i)}{\ln 2}\right)\\ &=\frac1{\ln 2}\left(\frac1i+\frac1{k-i}\right).\\[4pt] f_k''(k/2)&=\frac1{\ln 2}\left(\frac2k+\frac2k\right)\\ &=\frac1{\ln 2}\cdot\frac4k\end{aligned}
+\begin{aligned}f_k''(i)&=\frac d{di}\left(\frac{\ln i-\ln(k-i)}{\ln 2}\right)\\ &=\frac1{\ln 2}\left(\frac1i+\frac1{k-i}\right).\\[4pt] f_k''\left(\frac{k}{2}\right)&=\frac1{\ln 2}\left(\frac2k+\frac2k\right)\\ &=\frac1{\ln 2}\cdot\frac4k\end{aligned}
 $$
 
 <a id="b23"></a>
@@ -130,7 +136,9 @@ and so d(k) = Ω(k lg k).
 
 <a id="b29"></a>
 
-D(T<sub>A</sub>) ≥ d(n!) = Ω(n! lg(n!)).
+$$
+D(T_{A}) \ge  d(n!) = \Omega (n! \lg (n!)).
+$$
 
 <a id="b30"></a>
 

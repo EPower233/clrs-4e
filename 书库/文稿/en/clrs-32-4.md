@@ -30,7 +30,9 @@ More generally, suppose that you know that <em>P</em>\[:<em>q</em>\] ⊐ <em>T</
 
 <a id="b6"></a>
 
-P\[1 : k\] = T\[s′ + 1 : s′ + k\],  (32.6)
+$$
+P[1 : k] = T[s' + 1 : s' + k],\allowbreak \tag{32.6}
+$$
 
 <a id="b7"></a>
 
@@ -52,7 +54,9 @@ Let’s look at the precomputed information a little more formally. For a given 
 
 <a id="b11"></a>
 
-$\pi[q]=\max\{k:k<q\ \text{and}\ P[{:}k]\sqsupset P[{:}q]\}\,.$
+$$
+\pi[q]=\max\{k:k<q\ \text{and}\ P[{:}k]\sqsupset P[{:}q]\}\,.
+$$
 
 <a id="b12"></a>
 
@@ -170,7 +174,9 @@ We’ll see a little later that the prefix function <em>π</em> helps to simulat
 
 <a id="b28"></a>
 
-$\pi^*[q]=\{\pi[q],\pi^{(2)}[q],\pi^{(3)}[q],\ldots,\pi^{(t)}[q]\},$
+$$
+\pi^*[q]=\{\pi[q],\pi^{(2)}[q],\pi^{(3)}[q],\ldots,\pi^{(t)}[q]\},
+$$
 
 <a id="b29"></a>
 
@@ -190,7 +196,9 @@ Let <em>P</em> be a pattern of length <em>m</em> with prefix function <em>π</em
 
 <a id="b33"></a>
 
-i ∈ π<sup>\*</sup>\[q\] implies P\[: i\] ⊐ P\[: q\].  (32.7)
+$$
+i \in  \pi ^{*}[q] \mathrm{implies} P[: i] ⊐ P[: q].\tag{32.7}
+$$
 
 <a id="b34"></a>
 
@@ -254,7 +262,9 @@ If, instead, <em>E</em><sub><em>q</em>–1</sub> is nonempty, then for each <em>
 
 <a id="b48"></a>
 
-π\[q\] ≥ 1 + max E<sub>q−1</sub>.  (32.8)
+$$
+\pi [q] \ge  1 + \max  E_{q-1}.\tag{32.8}
+$$
 
 <a id="b49"></a>
 
@@ -262,7 +272,9 @@ Note that <em>π</em>\[<em>q</em>\] &gt; 0. Let <em>r</em> = <em>π</em>\[<em>q<
 
 <a id="b50"></a>
 
-π\[q\] ≤ 1 + max E<sub>q−1</sub>.  (32.9)
+$$
+\pi [q] \le  1 + \max  E_{q-1}.\tag{32.9}
+$$
 
 <a id="b51"></a>
 
@@ -322,7 +334,9 @@ Considering <em>q</em> to be the state number at the start of the <strong>for</s
 
 <a id="b65"></a>
 
-<em>q</em>′ + 1 = <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>T</em>\[<em>i</em>\])<br>= <em>σ</em>(<em>T</em>\[:<em>i</em> – 1\]<em>T</em>\[<em>i</em>\])<br>= <em>σ</em>(<em>T</em>\[:<em>i</em>\])
+$$
+\begin{aligned}q' + 1 &= \sigma (P[:q]T[i])\\&= \sigma (T[:i - 1]T[i])\\&= \sigma (T[:i])\end{aligned}
+$$
 
 <a id="b66"></a>
 

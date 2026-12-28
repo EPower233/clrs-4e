@@ -42,7 +42,9 @@ Johnson 算法采用重新赋权技术，具体做法如下。如果图 <em>G</e
 
 <a id="b9"></a>
 
-ŵ(u, v) = w(u, v) + h(u) − h(v).  (23.10)
+$$
+ŵ(u,\allowbreak  v) = w(u,\allowbreak  v) + h(u) - h(v).\tag{23.10}
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +56,9 @@ Johnson 算法采用重新赋权技术，具体做法如下。如果图 <em>G</e
 
 <a id="b12"></a>
 
-ŵ(p) = w(p) + h(v<sub>0</sub>) − h(v<sub>k</sub>).  (23.11)
+$$
+ŵ(p) = w(p) + h(v_{0}) - h(v_{k}).\tag{23.11}
+$$
 
 <a id="b13"></a>
 
@@ -78,7 +82,9 @@ $$
 
 <a id="b17"></a>
 
-<em>ŵ</em>(<em>c</em>) = <em>w</em>(<em>c</em>) + <em>h</em>(<em>v</em><sub>0</sub>) + <em>h</em>(<em>v</em><sub><em>k</em></sub>)<br>= <em>w</em>(<em>c</em>),
+$$
+\begin{aligned}ŵ(c) &= w(c) + h(v_{0}) + h(v_{k})\\&= w(c),\allowbreak\end{aligned}
+$$
 
 <a id="b18"></a>
 

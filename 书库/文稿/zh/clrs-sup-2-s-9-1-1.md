@@ -20,7 +20,9 @@
 
 <a id="b4"></a>
 
-n − 1 + ⌈lg n⌉ − 1 = n + ⌈lg n⌉ − 2
+$$
+n - 1 + \lceil \lg  n\rceil  - 1 = n + \lceil \lg  n\rceil  - 2
+$$
 
 <a id="b5"></a>
 

@@ -85,7 +85,9 @@ $$
 
 <a id="b17"></a>
 
-x\[2\] ⊗ ⋯ ⊗ x\[i − 1\].
+$$
+x[2] ⊗ \cdots  ⊗ x[i - 1] .
+$$
 
 <a id="b18"></a>
 
@@ -97,7 +99,9 @@ e. 设 PSU<sub>1</sub>(n) 和 PSU<sub>∞</sub>(n) 分别表示 `P-SCAN-UP` 的�
 
 <a id="b20"></a>
 
-PSU<sub>1</sub>(n) = 2PSU<sub>1</sub>(n/2) + Θ(1),
+$$
+\mathrm{PSU}_{1}(n) = 2\mathrm{PSU}_{1}\left(\frac{n}{2}\right) + \Theta (1),
+$$
 
 <a id="b21"></a>
 
@@ -105,7 +109,9 @@ PSU<sub>1</sub>(n) = 2PSU<sub>1</sub>(n/2) + Θ(1),
 
 <a id="b22"></a>
 
-PSU<sub>∞</sub>(n) = PSU<sub>∞</sub>(n/2) + Θ(1).
+$$
+\mathrm{PSU}_{\infty }(n) = \mathrm{PSU}_{\infty }\left(\frac{n}{2}\right) + \Theta (1).
+$$
 
 <a id="b23"></a>
 
@@ -122,7 +128,7 @@ PSU<sub>∞</sub>(n) = PSU<sub>∞</sub>(n/2) + Θ(1).
 <a id="b26"></a>
 
 $$
-\begin{aligned}PSD_{1}(n)&=2PSD_{1}(n/2)+\Theta(1),\\PSD_{\infty}(n)&=PSD_{\infty}(n/2)+\Theta(1)\end{aligned}
+\begin{aligned}PSD_{1}(n)&=2PSD_{1}\left(\frac{n}{2}\right)+\Theta(1),\\PSD_{\infty}(n)&=PSD_{\infty}\left(\frac{n}{2}\right)+\Theta(1)\end{aligned}
 $$
 
 <a id="b27"></a>

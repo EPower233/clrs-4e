@@ -76,7 +76,9 @@ Initialize A: O(1) First <strong>for</strong> loop: |V | `MAKE-SETs` Sort E: O(E
 
 <a id="b15"></a>
 
-O((V + E) α(V)) + O(E lg E).
+$$
+O((V + E) \alpha (V)) + O(E \lg  E).
+$$
 
 <a id="b16"></a>
 

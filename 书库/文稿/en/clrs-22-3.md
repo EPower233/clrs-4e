@@ -84,7 +84,9 @@ Since <em>x</em> ∈ <em>S</em>, the inductive hypothesis implies that <em>x</em
 
 <a id="b16"></a>
 
-$\delta(s,y)\le\delta(s,u)\le u.d\le y.d\quad\text{and}\quad y.d=\delta(s,y),$
+$$
+\delta(s,y)\le\delta(s,u)\le u.d\le y.d\quad\text{and}\quad y.d=\delta(s,y),
+$$
 
 <a id="b17"></a>
 
@@ -92,7 +94,9 @@ so that
 
 <a id="b18"></a>
 
-δ(<em>s</em>, <em>y</em>) = δ(<em>s</em>, <em>u</em>) = <em>u.d</em> = <em>y.d</em>.
+$$
+δ(s,\allowbreak  y) = δ(s,\allowbreak  u) = u.d = y.d.
+$$
 
 <a id="b19"></a>
 

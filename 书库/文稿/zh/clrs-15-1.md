@@ -10,7 +10,9 @@
 
 <a id="b1"></a>
 
-f<sub>1</sub> ≤ f<sub>2</sub> ≤ f<sub>3</sub> ≤ ⋯ ≤ f<sub>n−1</sub> ≤ f<sub>n</sub>.  (15.1)
+$$
+f_{1} \le  f_{2} \le  f_{3} \le  \cdots  \le  f_{n-1} \le  f_{n}.\tag{15.1}
+$$
 
 <a id="b2"></a>
 
@@ -49,7 +51,9 @@ f<sub>1</sub> ≤ f<sub>2</sub> ≤ f<sub>3</sub> ≤ ⋯ ≤ f<sub>n−1</sub> 
 
 <a id="b10"></a>
 
-<em>c</em>\[<em>i</em>, <em>j</em>\] = <em>c</em>\[<em>i</em>, <em>k</em>\] + <em>c</em>\[<em>k</em>, <em>j</em>\] + 1.
+$$
+c[i,\allowbreak  j] = c[i,\allowbreak  k] + c[k,\allowbreak  j] + 1.
+$$
 
 <a id="b11"></a>
 
@@ -176,7 +180,9 @@ GREEDY-ACTIVITY-SELECTOR (s, f, n)
 
 <a id="b37"></a>
 
-f<sub>k</sub> = max {f<sub>i</sub> : a<sub>i</sub> ∈ A}.  (15.3)
+$$
+f_{k} = \max  \{ f_{i} : a_{i} \in  A\} .\tag{15.3}
+$$
 
 <a id="b38"></a>
 

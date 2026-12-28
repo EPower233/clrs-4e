@@ -36,4 +36,6 @@ Although the exercise does not ask you to solve this recurrence, its solution is
 
 <a id="b5"></a>
 
-T(n) = Θ(n<sup>2</sup>).
+$$
+T(n) = \Theta (n^{2}) .
+$$

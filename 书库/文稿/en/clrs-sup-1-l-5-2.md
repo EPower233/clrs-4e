@@ -115,7 +115,7 @@ E \[X<sub>1</sub>\], E \[X<sub>2</sub>\], …, E \[X<sub>n</sub>\].
 <a id="b27"></a>
 
 $$
-\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^{n}X_i\right]\\&=\sum_{i=1}^{n}\mathrm E[X_i]\\&=\sum_{i=1}^{n}1/2\\&=n/2.\end{aligned}
+\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^{n}X_i\right]\\&=\sum_{i=1}^{n}\mathrm E[X_i]\\&=\sum_{i=1}^{n}\frac{1}{2}\\&=\frac{n}{2}.\end{aligned}
 $$
 
 <a id="b28"></a>
@@ -164,7 +164,9 @@ Need to determine Pr {candidate i is hired}.
 
 <a id="b39"></a>
 
-1, 2, …, i − 1.
+$$
+1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  i - 1 .
+$$
 
 <a id="b40"></a>
 
@@ -185,7 +187,7 @@ Now compute E \[X\]:
 <a id="b44"></a>
 
 $$
-\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^{n}X_i\right]\\&=\sum_{i=1}^{n}\mathrm E[X_i]\\&=\sum_{i=1}^{n}1/i\end{aligned}
+\begin{aligned}\mathrm E[X]&=\mathrm E\left[\sum_{i=1}^{n}X_i\right]\\&=\sum_{i=1}^{n}\mathrm E[X_i]\\&=\sum_{i=1}^{n}\frac{1}{i}\end{aligned}
 $$
 
 <a id="b45"></a>

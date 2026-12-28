@@ -129,7 +129,7 @@
 <a id="b31"></a>
 
 $$
-\begin{aligned}h&\ge\lg(n/e)^{n}\\&=n\lg(n/e)\\&=n\lg n-n\lg e\end{aligned}
+\begin{aligned}h&\ge\lg\left(\frac{n}{e}\right)^{n}\\&=n\lg\left(\frac{n}{e}\right)\\&=n\lg n-n\lg e\end{aligned}
 $$
 
 <a id="b32"></a>

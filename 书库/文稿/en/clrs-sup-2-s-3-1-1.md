@@ -13,5 +13,5 @@ If the input size n is not an exact multiple of 3, then divide the array A so th
 <a id="b2"></a>
 
 $$
-\begin{aligned}&=n^{2}/9-2n/3+1\\&=\Omega(n^{2}).\end{aligned}
+\begin{aligned}&=\frac{n^{2}}{9}-\frac{2n}{3}+1\\&=\Omega(n^{2}).\end{aligned}
 $$

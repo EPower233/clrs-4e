@@ -63,7 +63,7 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2)+\Theta(n)\\&=\Theta(n\lg n).\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}\right)+\Theta(n)\\&=\Theta(n\lg n).\end{aligned}
 $$
 
 <a id="b15"></a>
@@ -85,7 +85,7 @@ $$
 <a id="b19"></a>
 
 $$
-\begin{aligned}T(n)&\le T(9n/10)+T(n/10)+\Theta(n)\\&=O(n\lg n).\end{aligned}
+\begin{aligned}T(n)&\le T\left(\frac{9n}{10}\right)+T\left(\frac{n}{10}\right)+\Theta(n)\\&=O(n\lg n).\end{aligned}
 $$
 
 <a id="b20"></a>
@@ -110,7 +110,9 @@ $$
 
 <a id="b25"></a>
 
-Θ(lg n).
+$$
+\Theta (\lg  n) .
+$$
 
 <a id="b26"></a>
 

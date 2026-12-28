@@ -20,7 +20,9 @@
 
 <a id="b4"></a>
 
-<strong>x</strong> = (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, …, <em>x</em><sub><em>d</em></sub>).
+$$
+\mathbf{x} = (x_{1},\allowbreak  x_{2},\allowbreak  \ldots ,\allowbreak  x_{d}).
+$$
 
 <a id="b5"></a>
 
@@ -70,7 +72,9 @@ $$
 
 <a id="b16"></a>
 
-<em>S</em> = <em>S</em><sup>(1)</sup> ⋃ <em>S</em><sup>(2)</sup> ⋃ ⋯ ⋃ <em>S</em><sup>(<em>k</em>)</sup>.
+$$
+S = S^{(1)} \bigcup  S^{(2)} \bigcup  \cdots  \bigcup  S^{(k)}.
+$$
 
 <a id="b17"></a>
 
@@ -82,7 +86,9 @@ $$
 
 <a id="b19"></a>
 
-<em>C</em> = 〈<strong>c</strong><sup><strong>(1)</strong></sup>, <strong>c</strong><sup><strong>(2)</strong></sup>, …, <strong>c</strong><sup><strong>(<em>k</em>)</strong></sup>〉,
+$$
+C = \langle \mathbf{c}^{\mathbf{(1)}},\allowbreak  \mathbf{c}^{\mathbf{(2)}},\allowbreak  \ldots ,\allowbreak  \mathbf{c}^{\mathbf{(k)}}\rangle ,\allowbreak
+$$
 
 <a id="b20"></a>
 

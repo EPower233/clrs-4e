@@ -96,7 +96,9 @@ $$
 
 <a id="b20"></a>
 
-c(u, v).
+$$
+c(u,\allowbreak  v) .
+$$
 
 <a id="b21"></a>
 

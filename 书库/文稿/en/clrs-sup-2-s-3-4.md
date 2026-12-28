@@ -26,7 +26,9 @@ $$
 
 <a id="b5"></a>
 
-= d lg g(n),
+$$
+= d \lg  g(n),\allowbreak
+$$
 
 <a id="b6"></a>
 
@@ -64,4 +66,6 @@ for the constant c′ = 1 + c. Therefore, f(n) + g(n) = O(f(n)), so that
 
 <a id="b14"></a>
 
-f(n) + g(n) = Θ(f(n)).
+$$
+f(n) + g(n) = \Theta (f(n)) .
+$$

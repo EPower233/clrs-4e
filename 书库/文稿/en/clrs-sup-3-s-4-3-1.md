@@ -8,7 +8,9 @@ Source pages 37–39 · [中文](../zh/clrs-sup-3-s-4-3-1.md) · [目录](../目
 
 <a id="b1"></a>
 
-T(n) = T(n − 1) + n
+$$
+T(n) = T(n - 1) + n
+$$
 
 <a id="b2"></a>
 
@@ -31,7 +33,7 @@ For the boundary condition, we set T(1) = 1, and so T(1) = 1 ≤ c ⋅ 1<sup>2</
 <a id="b6"></a>
 
 $$
-\begin{aligned}T(n)&=T(n/2)+c\\&=c\lg(n/2)+c\\&=c\lg n-c+c\\&=c\lg n.\end{aligned}
+\begin{aligned}T(n)&=T\left(\frac{n}{2}\right)+c\\&=c\lg\left(\frac{n}{2}\right)+c\\&=c\lg n-c+c\\&=c\lg n.\end{aligned}
 $$
 
 <a id="b7"></a>
@@ -45,7 +47,7 @@ For the boundary condition, choose T(2) = c.
 <a id="b9"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2)+n\\&=2((n/2)\lg(n/2))+n\\&=n\lg(n/2)+n\\&=n\lg n-n+n\\&=n\lg n.\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}\right)+n\\&=2\left(\left(\frac{n}{2}\right)\lg\left(\frac{n}{2}\right)\right)+n\\&=n\lg\left(\frac{n}{2}\right)+n\\&=n\lg n-n+n\\&=n\lg n.\end{aligned}
 $$
 
 <a id="b10"></a>
@@ -59,7 +61,7 @@ For the boundary condition, choose T(2) = 2.
 <a id="b12"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2+17)+n\\&=2(c(n/2+17)\lg(n/2+17))+n\\&=cn\lg(n/2+17)+34c\lg(n/2+17)+n\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}+17\right)+n\\&=2\left(c\left(\frac{n}{2}+17\right)\lg\left(\frac{n}{2}+17\right)\right)+n\\&=cn\lg\left(\frac{n}{2}+17\right)+34c\lg\left(\frac{n}{2}+17\right)+n\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -69,16 +71,18 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}&=cn\lg n-cn\lg(4/3)+34c\lg n+n\\&=cn\lg n+(34c\lg n-n(c\lg(4/3)-1))\\&\le cn\lg n\end{aligned}
+\begin{aligned}&=cn\lg n-cn\lg\left(\frac{4}{3}\right)+34c\lg n+n\\&=cn\lg n+\left(34c\lg n-n\left(c\lg\left(\frac{4}{3}\right)-1\right)\right)\\&\le cn\lg n\end{aligned}
 $$
 
 <a id="b15"></a>
 
-if 34c lg n ≤ n(c lg(4/3) − 1). If we choose c = 20, then this inequality holds for all n ≥ 917. (Notice that for there to be an n<sub>0</sub> such that the inequality holds for all n ≥ n<sub>0</sub>, we must choose c such that c lg(4/3) − 1 &gt; 0, or c &gt;
+if 34c lg n ≤ n(c lg(4/3) − 1). If we choose c = 20, then this inequality holds for all n ≥ 917. Notice that for there to be an n<sub>0</sub> such that the inequality holds for all n ≥ n<sub>0</sub>, we must choose c such that c lg(4/3) − 1 &gt; 0, or
 
 <a id="b16"></a>
 
-1/ lg(4/3) ≈ 3.476.)
+$$
+c>\frac{1}{\lg\!\left(\frac43\right)}\approx3.476.
+$$
 
 <a id="b17"></a>
 
@@ -87,16 +91,20 @@ if 34c lg n ≤ n(c lg(4/3) − 1). If we choose c = 20, then this inequality ho
 <a id="b18"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/3)+cn\\&\le2dn/3+cn\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\end{aligned}
 $$
 
 <a id="b19"></a>
 
-= n(2d/3 + c)
+$$
+= n\left(\frac{2d}{3} + c\right)
+$$
 
 <a id="b20"></a>
 
-≤ dn
+$$
+\le  dn
+$$
 
 <a id="b21"></a>
 
@@ -113,7 +121,7 @@ For the upper bound, we have
 <a id="b24"></a>
 
 $$
-\begin{aligned}T(n)&\le 4T(n/2)+cn\\&=4(d(n/2)^2-d'n/2)+cn\\&=dn^2-2d'n+cn\\&\le dn^2-d'n\end{aligned}
+\begin{aligned}T(n)&\le 4T\left(\frac{n}{2}\right)+cn\\&=4\left(d\left(\frac{n}{2}\right)^2-\frac{d'n}{2}\right)+cn\\&=dn^2-2d'n+cn\\&\le dn^2-d'n\end{aligned}
 $$
 
 <a id="b25"></a>

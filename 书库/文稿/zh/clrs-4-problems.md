@@ -96,7 +96,9 @@ c. [第 4.1 节](clrs-4-1.md)的 MATRIX-MULTIPLY-RECURSIVE 过程。
 
 <a id="b22"></a>
 
-T(n) = 2T(√n) + Θ(lg n)  (4.25)
+$$
+T(n) = 2T(\sqrt{n}) + \Theta (\lg  n)\tag{4.25}
+$$
 
 <a id="b23"></a>
 
@@ -293,7 +295,9 @@ d. 说明如何再进行 Θ(<em>n</em>) 次两两测试，找出所有好芯片�
 
 <a id="b67"></a>
 
-<em>A</em>\[<em>i</em>, <em>j</em>\] + <em>A</em>\[<em>k, l</em>\] ≤ <em>A</em>\[<em>i, l</em>\] + <em>A</em>\[<em>k</em>, <em>j</em>\].
+$$
+A[i,\allowbreak  j] + A[k,\allowbreak  l] \le  A[i,\allowbreak  l] + A[k,\allowbreak  j].
+$$
 
 <a id="b68"></a>
 
@@ -317,7 +321,9 @@ a. 证明一个数组是蒙日数组，当且仅当对所有 <em>i</em> = 1, 2�
 
 <a id="b71"></a>
 
-<em>A</em>\[<em>i</em>, <em>j</em>\] + <em>A</em>\[<em>i</em> + 1, <em>j</em> + 1\] ≤ <em>A</em>\[<em>i</em>, <em>j</em> + 1\] + <em>A</em>\[<em>i</em> + 1, <em>j</em>\].
+$$
+A[i,\allowbreak  j] + A[i + 1,\allowbreak  j + 1] \le  A[i,\allowbreak  j + 1] + A[i + 1,\allowbreak  j].
+$$
 
 <a id="b72"></a>
 

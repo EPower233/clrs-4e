@@ -58,7 +58,9 @@ a<sup>ϕ(n)</sup> = 1 (mod n) for all a ∈ ℤ<sub>n</sub><sup>\*</sup>. ▪
 
 <a id="b12"></a>
 
-a<sup>p−1</sup> = 1 (mod p) for all a ∈ ℤ<sub>p</sub><sup>\*</sup>.
+$$
+a^{p-1} = 1\quad (\bmod  p) \mathrm{for} \mathrm{all} a \in  \mathbb{Z} _{p}^{*}.
+$$
 
 <a id="b13"></a>
 
@@ -118,7 +120,9 @@ a<sup>p−1</sup> = 1 (mod p) for all a ∈ ℤ<sub>p</sub><sup>\*</sup>.
 
 <a id="b27"></a>
 
-x<sup>2</sup> = 1 (mod p<sup>e</sup>)  (31.33)
+$$
+x^{2} = 1\quad (\bmod  p^{e})\tag{31.33}
+$$
 
 <a id="b28"></a>
 
@@ -130,7 +134,9 @@ x<sup>2</sup> = 1 (mod p<sup>e</sup>)  (31.33)
 
 <a id="b30"></a>
 
-<em>p</em><sup><em>e</em></sup> | (<em>x</em> − 1)(<em>x</em> + 1).
+$$
+p^{e} | (x - 1)(x + 1) .
+$$
 
 <a id="b31"></a>
 
@@ -167,7 +173,7 @@ x<sup>2</sup> = 1 (mod p<sup>e</sup>)  (31.33)
 <a id="b39"></a>
 
 $$
-a^b=\begin{cases}1&\text{若 }b=0,\\(a^{b/2})^2&\text{若 }b>0\text{ 且 }b\text{ 为偶数},\\a\cdot a^{b-1}&\text{若 }b>0\text{ 且 }b\text{ 为奇数}.\end{cases}\tag{31.34}
+a^b=\begin{cases}1&\text{若 }b=0,\\(a^{\frac{b}{2}})^2&\text{若 }b>0\text{ 且 }b\text{ 为偶数},\\a\cdot a^{b-1}&\text{若 }b>0\text{ 且 }b\text{ 为奇数}.\end{cases}\tag{31.34}
 $$
 
 <a id="b40"></a>

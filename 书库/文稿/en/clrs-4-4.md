@@ -22,7 +22,9 @@ Let’s see how a recursion tree can provide a good guess for an upper-bound sol
 
 <a id="b4"></a>
 
-T(n) = 3T(n/4) + Θ(n<sup>2</sup>).  (4.13)
+$$
+T(n) = 3T\left(\frac{n}{4}\right) + \Theta (n^{2}).\tag{4.13}
+$$
 
 <a id="b5"></a>
 
@@ -59,7 +61,7 @@ Now we add up the costs over all levels to determine the cost for the entire tre
 <a id="b13"></a>
 
 $$
-\begin{aligned}T(n)&=cn^2+\frac3{16}cn^2+\left(\frac3{16}\right)^2cn^2+\cdots+\left(\frac3{16}\right)^{\log_4 n}cn^2+\Theta(n^{\log_4 3})\\&=\sum_{i=0}^{\log_4 n}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-(3/16)}cn^2+\Theta(n^{\log_4 3})\qquad\text{(by equation (A.7) on page 1142)}\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2)\qquad(\Theta(n^{\log_4 3})=O(n^{0.8})=O(n^2))\,.\end{aligned}
+\begin{aligned}T(n)&=cn^2+\frac3{16}cn^2+\left(\frac3{16}\right)^2cn^2+\cdots+\left(\frac3{16}\right)^{\log_4 n}cn^2+\Theta(n^{\log_4 3})\\&=\sum_{i=0}^{\log_4 n}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&<\sum_{i=0}^{\infty}\left(\frac3{16}\right)^i cn^2+\Theta(n^{\log_4 3})\\&=\frac{1}{1-\left(\frac{3}{16}\right)}cn^2+\Theta(n^{\log_4 3})\qquad\text{(by equation (A.7) on page 1142)}\\&=\frac{16}{13}cn^2+\Theta(n^{\log_4 3})\\&=O(n^2)\qquad(\Theta(n^{\log_4 3})=O(n^{0.8})=O(n^2))\,.\end{aligned}
 $$
 
 <a id="b14"></a>
@@ -76,11 +78,15 @@ Let’s now use the substitution method to verify that our guess is correct, nam
 
 <a id="b17"></a>
 
-<em>T</em> (<em>n</em>) ≤ 3<em>T</em> (<em>n</em>/4) + <em>cn</em><sup>2</sup><br>≤ 3<em>d</em>(<em>n</em>/4)<sup>2</sup> + <em>cn</em><sup>2</sup><br>= $\frac3{16}dn^2+cn^2$
+$$
+\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\end{aligned}
+$$
 
 <a id="b18"></a>
 
-≤ <em>dn</em><sup>2</sup>,
+$$
+\le  dn^{2},\allowbreak
+$$
 
 <a id="b19"></a>
 
@@ -104,15 +110,17 @@ Let’s find an asymptotic upper bound for another, more irregular, example. [Fi
 
 <a id="b24"></a>
 
-T(n) = T(n/3) + T(2n/3) + Θ(n).  (4.14)
+$$
+T(n) = T\left(\frac{n}{3}\right) + T\left(\frac{2n}{3}\right) + \Theta (n).\tag{4.14}
+$$
 
 <a id="b25"></a>
 
-This recursion tree is unbalanced, with different root-to-leaf paths having different lengths. Going left at any node produces a subproblem of one-third the size, and going right produces a subproblem of two-thirds the size. Let <em>n</em><sub>0</sub> &gt; 0 be the implicit threshold constant such that <em>T</em>
+This recursion tree is unbalanced, with different root-to-leaf paths having different lengths. Going left at any node produces a subproblem of one-third the size, and going right produces a subproblem of two-thirds the size.
 
 <a id="b26"></a>
 
-(<em>n</em>) = Θ(1) for 0 &lt; <em>n</em> &lt; <em>n</em><sub>0</sub>, and let <em>c</em> represent the upper-bound constant hidden by the Θ(<em>n</em>) term for <em>n</em> ≥ <em>n</em><sub>0</sub>. There are actually two <em>n</em><sub>0</sub> constants here—one for the threshold in the recurrence, and the other for the threshold in the Θ-notation, so we’ll let <em>n</em><sub>0</sub> be the larger of the two constants.
+Let <em>n</em><sub>0</sub> &gt; 0 be the implicit threshold constant such that <em>T</em>(<em>n</em>) = Θ(1) for 0 &lt; <em>n</em> &lt; <em>n</em><sub>0</sub>, and let <em>c</em> represent the upper-bound constant hidden by the Θ(<em>n</em>) term for <em>n</em> ≥ <em>n</em><sub>0</sub>. There are actually two <em>n</em><sub>0</sub> constants here—one for the threshold in the recurrence, and the other for the threshold in the Θ-notation, so we’ll let <em>n</em><sub>0</sub> be the larger of the two constants.
 
 <a id="b27"></a>
 
@@ -145,7 +153,7 @@ To figure out how many leaves there really are, let’s write a recurrence <em>L
 <a id="b34"></a>
 
 $$
-L(n)=\begin{cases}1&\text{if }n<n_0\,,\\L(n/3)+L(2n/3)&\text{if }n\ge n_0\,.\end{cases}\tag{4.15}
+L(n)=\begin{cases}1&\text{if }n<n_0\,,\\L\left(\frac{n}{3}\right)+L\left(\frac{2n}{3}\right)&\text{if }n\ge n_0\,.\end{cases}\tag{4.15}
 $$
 
 <a id="b35"></a>
@@ -154,7 +162,9 @@ This recurrence is similar to recurrence (4.14), but it’s missing the Θ(<em>n
 
 <a id="b36"></a>
 
-<em>L</em>(<em>n</em>) = <em>L</em>(<em>n</em>/3) + <em>L</em>(2<em>n</em>/3)<br>≤ <em>dn</em>/3 + 2(<em>dn</em>)/3<br>≤ <em>dn</em>,
+$$
+\begin{aligned}L(n) &= L\left(\frac{n}{3}\right) + L\left(\frac{2n}{3}\right)\\&\le \frac{dn}{3} + 2\frac{(dn)}{3}\\&\le  dn,\allowbreak\end{aligned}
+$$
 
 <a id="b37"></a>
 

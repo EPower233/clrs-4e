@@ -9,7 +9,7 @@ Source pages 246–248 · [中文](../zh/clrs-sup-3-s-16-2.md) · [目录](../�
 <a id="b1"></a>
 
 $$
-\begin{aligned}T(n)&=\Theta(\lg 2^{k-1}+\lg 2^{k-2}+\cdots+\lg 2^1+\lg 2^0)\\ &=\Theta((k-1)+(k-2)+\cdots+1+0)\\ &=\Theta(k(k-1)/2)\\ &=\Theta(\lceil\lg(n+1)\rceil\,(\lceil\lg(n+1)\rceil-1)/2)\\ &=\Theta\left(\lg^2 n\right).\end{aligned}
+\begin{aligned}T(n)&=\Theta(\lg 2^{k-1}+\lg 2^{k-2}+\cdots+\lg 2^1+\lg 2^0)\\ &=\Theta((k-1)+(k-2)+\cdots+1+0)\\ &=\Theta\left(\frac{k(k-1)}{2}\right)\\ &=\Theta\left(\frac{\lceil\lg(n+1)\rceil\,(\lceil\lg(n+1)\rceil-1)}{2}\right)\\ &=\Theta\left(\lg^2 n\right).\end{aligned}
 $$
 
 <a id="b2"></a>

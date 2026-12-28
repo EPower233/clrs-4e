@@ -12,7 +12,9 @@ The all-pairs shortest-paths algorithm in [Section 23.1](clrs-23-1.md) computes
 
 <a id="b2"></a>
 
-L<sup>(n−1)</sup> = W<sup>n−1</sup> = L<sup>(0)</sup> ⋅ W<sup>n−1</sup>,
+$$
+L^{(n-1)} = W^{n-1} = L^{(0)} \cdot  W^{n-1},\allowbreak
+$$
 
 <a id="b3"></a>
 

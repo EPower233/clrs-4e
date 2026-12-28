@@ -30,11 +30,13 @@
 
 <a id="b6"></a>
 
-T(n) = 2T(⌊n/2⌋) + Θ(n).  (4.11)
+$$
+T(n) = 2T\!\left(\left\lfloor\frac{n}{2}\right\rfloor\right)+\Theta(n).\tag{4.11}
+$$
 
 <a id="b7"></a>
 
-这个递归式与第 41 页归并排序的递归式 (2.3) 相似，只是多了向下取整函数，以保证 <em>T</em> (<em>n</em>) 定义在整数上。我们猜测它的渐近上界也相同，即 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>)，并用代入法来证明这个猜测。
+这个递归式与第 41 页归并排序的递归式 [(2.3)](clrs-2-3.md#b41) 相似，只是多了向下取整函数，以保证 <em>T</em> (<em>n</em>) 定义在整数上。我们猜测它的渐近上界也相同，即 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>)，并用代入法来证明这个猜测。
 
 <a id="b8"></a>
 
@@ -42,11 +44,13 @@ T(n) = 2T(⌊n/2⌋) + Θ(n).  (4.11)
 
 <a id="b9"></a>
 
-按照归纳假设，这个界对所有大于或等于 <em>n</em><sub>0</sub> 且小于 <em>n</em> 的数成立。因此，特别地，若 <em>n</em> ≥ 2<em>n</em><sub>0</sub>，这个界就对 ⌊<em>n</em>/2⌋ 成立，从而得到 <em>T</em> (⌊<em>n</em>/2 ⌋) ≤ <em>c</em> ⌊<em>n</em>/2⌋ lg(⌊<em>n</em>/2⌋)。代入递归式 (4.11)（这也正是“代入”法名称的由来），得到
+按照归纳假设，这个界对所有大于或等于 <em>n</em><sub>0</sub> 且小于 <em>n</em> 的数成立。因此，特别地，若 <em>n</em> ≥ 2<em>n</em><sub>0</sub>，这个界就对 ⌊<em>n</em>/2⌋ 成立，从而得到 <em>T</em> (⌊<em>n</em>/2 ⌋) ≤ <em>c</em> ⌊<em>n</em>/2⌋ lg(⌊<em>n</em>/2⌋)。代入递归式 [(4.11)](clrs-4-3.md#b6)（这也正是“代入”法名称的由来），得到
 
 <a id="b10"></a>
 
-<em>T</em> (<em>n</em>) ≤ 2(<em>c</em> ⌊<em>n</em>/2⌋ lg(⌊<em>n</em>/2⌋)) + Θ(<em>n</em>)<br>≤ 2(<em>c</em>(<em>n</em>/2) lg(<em>n</em>/2)) + Θ(<em>n</em>)<br>= <em>cn</em> lg(<em>n</em>/2) + Θ(<em>n</em>)<br>= <em>cn</em> lg <em>n</em> – <em>cn</em> lg 2 + Θ(<em>n</em>)<br>= <em>cn</em> lg <em>n</em> – <em>cn</em> + Θ(<em>n</em>)<br>≤ <em>cn</em> lg <em>n</em>,
+$$
+\begin{aligned}T(n)&\le 2\left(c\left\lfloor\frac n2\right\rfloor\lg\!\left(\left\lfloor\frac n2\right\rfloor\right)\right)+\Theta(n)\\&\le 2\left(c\left(\frac n2\right)\lg\!\left(\frac n2\right)\right)+\Theta(n)\\&=cn\lg\!\left(\frac n2\right)+\Theta(n)\\&=cn\lg n-cn\lg 2+\Theta(n)\\&=cn\lg n-cn+\Theta(n)\\&\le cn\lg n,\end{aligned}
+$$
 
 <a id="b11"></a>
 
@@ -54,11 +58,11 @@ T(n) = 2T(⌊n/2⌋) + Θ(n).  (4.11)
 
 <a id="b12"></a>
 
-我们已经证明归纳假设在归纳情形下成立，但还需证明它在归纳的基本情形下成立，即当 <em>n</em><sub>0</sub> ≤ <em>n</em> &lt; 2<em>n</em><sub>0</sub> 时有 <em>T</em> (<em>n</em>) ≤ <em>cn</em> lg <em>n</em>。只要 <em>n</em><sub>0</sub> &gt; 1（这是对 <em>n</em><sub>0</sub> 的一个新约束），就有 lg <em>n</em> &gt; 0，从而有 <em>n</em> lg <em>n</em> &gt; 0。因此，取 <em>n</em><sub>0</sub> = 2。由于递归式 (4.11) 没有明确给出基本情形，按照我们的约定，<em>T</em> (<em>n</em>) 是算法递归式，这意味着 <em>T</em> (2) 和 <em>T</em> (3) 都是常数（如果它们描述的是实际程序在规模为 2 或 3 的输入上的最坏情况运行时间，理应如此）。取 <em>c</em> = max {<em>T</em> (2), <em>T</em> (3)}，便有 <em>T</em> (2) ≤ <em>c</em> &lt; (2 lg 2)<em>c</em> 和 <em>T</em> (3) ≤ <em>c</em> &lt; (3 lg 3)<em>c</em>，从而证明归纳假设在基本情形下成立。
+我们已经证明归纳假设在归纳情形下成立，但还需证明它在归纳的基本情形下成立，即当 <em>n</em><sub>0</sub> ≤ <em>n</em> &lt; 2<em>n</em><sub>0</sub> 时有 <em>T</em> (<em>n</em>) ≤ <em>cn</em> lg <em>n</em>。只要 <em>n</em><sub>0</sub> &gt; 1（这是对 <em>n</em><sub>0</sub> 的一个新约束），就有 lg <em>n</em> &gt; 0，从而有 <em>n</em> lg <em>n</em> &gt; 0。因此，取 <em>n</em><sub>0</sub> = 2。由于递归式 [(4.11)](clrs-4-3.md#b6) 没有明确给出基本情形，按照我们的约定，<em>T</em> (<em>n</em>) 是算法递归式，这意味着 <em>T</em> (2) 和 <em>T</em> (3) 都是常数（如果它们描述的是实际程序在规模为 2 或 3 的输入上的最坏情况运行时间，理应如此）。取 <em>c</em> = max {<em>T</em> (2), <em>T</em> (3)}，便有 <em>T</em> (2) ≤ <em>c</em> &lt; (2 lg 2)<em>c</em> 和 <em>T</em> (3) ≤ <em>c</em> &lt; (3 lg 3)<em>c</em>，从而证明归纳假设在基本情形下成立。
 
 <a id="b13"></a>
 
-因此，对所有 <em>n</em> ≥ 2 都有 <em>T</em> (<em>n</em>) ≤ <em>cn</em> lg <em>n</em>，这就意味着递归式 (4.11) 的解为 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>)。
+因此，对所有 <em>n</em> ≥ 2 都有 <em>T</em> (<em>n</em>) ≤ <em>cn</em> lg <em>n</em>，这就意味着递归式 [(4.11)](clrs-4-3.md#b6) 的解为 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>)。
 
 <a id="b14"></a>
 
@@ -78,15 +82,17 @@ T(n) = 2T(⌊n/2⌋) + Θ(n).  (4.11)
 
 <a id="b18"></a>
 
-<em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2 + 17) + Θ(<em>n</em>),
+$$
+T(n)=2T\!\left(\frac n2+17\right)+\Theta(n),
+$$
 
 <a id="b19"></a>
 
-这个递归式定义在实数上。它看起来有些像归并排序的递归式 (2.3)，但由于右边 <em>T</em> 的自变量中多加了一个“17”，因而更复杂。不过，凭直觉，这个额外的项不应对递归式的解产生实质性影响。当 <em>n</em> 很大时，<em>n</em>/2 和 <em>n</em>/2 + 17 的相对差异并不大，两者都将 <em>n</em> 大致减半。因此，猜测 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>) 是合理的，你可以用代入法验证这一猜测是正确的（见[练习 4.3-1](clrs-4-3.md#b44)）。
+这个递归式定义在实数上。它看起来有些像归并排序的递归式 [(2.3)](clrs-2-3.md#b41)，但由于右边 <em>T</em> 的自变量中多加了一个“17”，因而更复杂。不过，凭直觉，这个额外的项不应对递归式的解产生实质性影响。当 <em>n</em> 很大时，<em>n</em>/2 和 <em>n</em>/2 + 17 的相对差异并不大，两者都将 <em>n</em> 大致减半。因此，猜测 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em> lg <em>n</em>) 是合理的，你可以用代入法验证这一猜测是正确的（见[练习 4.3-1](clrs-4-3.md#b44)）。
 
 <a id="b20"></a>
 
-另一种作出恰当猜测的方法是先确定递归式较宽松的上、下界，再逐步缩小不确定的范围。例如，由于递归式 (4.11) 含有 Θ(<em>n</em>) 这一项，你可以先从下界 <em>T</em> (<em>n</em>) = Ω(<em>n</em>) 入手，并证明一个初步的上界 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em><sup>2</sup>)。然后，一方面尝试降低上界，另一方面尝试提高下界，直到两者趋向正确的渐近紧确解，本例中即 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)。
+另一种作出恰当猜测的方法是先确定递归式较宽松的上、下界，再逐步缩小不确定的范围。例如，由于递归式 [(4.11)](clrs-4-3.md#b6) 含有 Θ(<em>n</em>) 这一项，你可以先从下界 <em>T</em> (<em>n</em>) = Ω(<em>n</em>) 入手，并证明一个初步的上界 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em><sup>2</sup>)。然后，一方面尝试降低上界，另一方面尝试提高下界，直到两者趋向正确的渐近紧确解，本例中即 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)。
 
 <a id="b21"></a>
 
@@ -102,7 +108,9 @@ T(n) = 2T(⌊n/2⌋) + Θ(n).  (4.11)
 
 <a id="b24"></a>
 
-T(n) = 2T(n/2) + Θ(1)  (4.12)
+$$
+T(n)=2T\!\left(\frac n2\right)+\Theta(1)\tag{4.12}
+$$
 
 <a id="b25"></a>
 
@@ -110,7 +118,9 @@ T(n) = 2T(n/2) + Θ(1)  (4.12)
 
 <a id="b26"></a>
 
-<em>T</em> (<em>n</em>) ≤ 2(<em>c</em>(<em>n</em>/2)) + Θ(1)<br>= <em>cn</em> + Θ(1),
+$$
+\begin{aligned}T(n)&\le 2\left(c\left(\frac n2\right)\right)+\Theta(1)\\&=cn+\Theta(1),\end{aligned}
+$$
 
 <a id="b27"></a>
 
@@ -122,7 +132,9 @@ T(n) = 2T(n/2) + Θ(1)  (4.12)
 
 <a id="b29"></a>
 
-<em>T</em> (<em>n</em>) ≤ 2(<em>c</em>(<em>n</em>/2) – <em>d</em>) + Θ(1)<br>= <em>cn</em> – 2<em>d</em> + Θ(1)<br>≤ <em>cn</em> – <em>d</em> – (<em>d</em> – Θ(1))<br>≤ <em>cn</em> – <em>d</em>
+$$
+\begin{aligned}T(n)&\le 2\left(c\left(\frac n2\right)-d\right)+\Theta(1)\\&=cn-2d+\Theta(1)\\&\le cn-d-(d-\Theta(1))\\&\le cn-d\end{aligned}
+$$
 
 <a id="b30"></a>
 
@@ -130,7 +142,7 @@ T(n) = 2T(n/2) + Θ(1)  (4.12)
 
 <a id="b31"></a>
 
-你或许会觉得减去低阶项的想法有违直觉。毕竟，如果推导不下去，难道不该把猜测的界增大吗？未必！当递归式中含有多次递归调用时（递归式 (4.12) 含有两次），如果给猜测的式子加上一个低阶项，那么每次递归调用都会使这个低阶项加上一次。这样做会让你离归纳假设更远。反过来，如果从猜测的式子中减去一个低阶项，那么每次递归调用都可以减去一次这个低阶项。在上面的例子中，由于 <em>T</em> (<em>n</em>/2) 的系数为 2，我们减去了两次常数 <em>d</em>。最后得到不等式 <em>T</em> (<em>n</em>) ≤ <em>cn</em> – <em>d</em> – (<em>d</em> – Θ(1))，于是很容易就为 <em>d</em> 找到了合适的值。
+你或许会觉得减去低阶项的想法有违直觉。毕竟，如果推导不下去，难道不该把猜测的界增大吗？未必！当递归式中含有多次递归调用时（递归式 [(4.12)](clrs-4-3.md#b24) 含有两次），如果给猜测的式子加上一个低阶项，那么每次递归调用都会使这个低阶项加上一次。这样做会让你离归纳假设更远。反过来，如果从猜测的式子中减去一个低阶项，那么每次递归调用都可以减去一次这个低阶项。在上面的例子中，由于 <em>T</em> (<em>n</em>/2) 的系数为 2，我们减去了两次常数 <em>d</em>。最后得到不等式 <em>T</em> (<em>n</em>) ≤ <em>cn</em> – <em>d</em> – (<em>d</em> – Θ(1))，于是很容易就为 <em>d</em> 找到了合适的值。
 
 <a id="b32"></a>
 
@@ -138,19 +150,21 @@ T(n) = 2T(n/2) + Θ(1)  (4.12)
 
 <a id="b33"></a>
 
-用代入法时，应避免在归纳假设中使用渐近记号，因为这样很容易出错。例如，对于递归式 (4.11)，如果我们贸然把 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>) 作为归纳假设，就能错误地“证明”<em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)：
+用代入法时，应避免在归纳假设中使用渐近记号，因为这样很容易出错。例如，对于递归式 [(4.11)](clrs-4-3.md#b6)，如果我们贸然把 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>) 作为归纳假设，就能错误地“证明”<em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)：
 
 <a id="b34"></a>
 
-<em>T</em> (<em>n</em>) ≤ 2 · <em>O</em>(⌊<em>n</em>/2⌋) + Θ(<em>n</em>) <br> = 2 · <em>O</em>(<em>n</em>) + Θ(<em>n</em>) <br> = <em>O</em>(<em>n</em>)。⟸ 错误！
+$$
+\begin{aligned}T(n)&\le 2\cdot O\!\left(\left\lfloor\frac n2\right\rfloor\right)+\Theta(n)\\&=2\cdot O(n)+\Theta(n)\\&=O(n).\quad\Longleftarrow\ \text{错误！}\end{aligned}
+$$
 
 <a id="b35"></a>
 
-这种推理的问题在于，<em>O</em> 记号所隐藏的常数发生了变化。只要显式写出常数，再把“证明”重复一遍，就能揭露其中的谬误。作为归纳假设，设 <em>T</em>
+这种推理的问题在于，<em>O</em> 记号所隐藏的常数发生了变化。只要显式写出常数，再把“证明”重复一遍，就能揭露其中的谬误。
 
 <a id="b36"></a>
 
-(<em>n</em>) ≤ <em>cn</em> 对所有 <em>n</em> ≥ <em>n</em><sub>0</sub> 都成立，其中 <em>c</em>, <em>n</em><sub>0</sub> &gt; 0 是常数。重复上述不等式链的前两步，得到 <em>T</em> (<em>n</em>) ≤ 2(<em>c</em> ⌊<em>n</em>/2⌋) + Θ(<em>n</em>) ≤ <em>cn</em> + Θ(<em>n</em>)。
+作为归纳假设，设 <em>T</em>(<em>n</em>) ≤ <em>cn</em> 对所有 <em>n</em> ≥ <em>n</em><sub>0</sub> 都成立，其中 <em>c</em>, <em>n</em><sub>0</sub> &gt; 0 是常数。重复上述不等式链的前两步，得到 <em>T</em> (<em>n</em>) ≤ 2(<em>c</em> ⌊<em>n</em>/2⌋) + Θ(<em>n</em>) ≤ <em>cn</em> + Θ(<em>n</em>)。
 
 <a id="b37"></a>
 
@@ -162,19 +176,21 @@ T(n) = 2T(n/2) + Θ(1)  (4.12)
 
 <a id="b39"></a>
 
-下面是另一个错误运用代入法的例子，试图证明递归式 (4.11) 的解为 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。我们猜测 <em>T</em> (<em>n</em>) ≤ <em>cn</em>，然后作如下推导：
+下面是另一个错误运用代入法的例子，试图证明递归式 [(4.11)](clrs-4-3.md#b6) 的解为 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。我们猜测 <em>T</em> (<em>n</em>) ≤ <em>cn</em>，然后作如下推导：
 
 <a id="b40"></a>
 
-<em>T</em> (<em>n</em>) ≤ 2(<em>c</em> ⌊<em>n</em>/2⌋) + Θ(<em>n</em>) <br> ≤ <em>cn</em> + Θ(<em>n</em>) <br> = <em>O</em>(<em>n</em>), ⟸ 错误！
+$$
+\begin{aligned}T(n)&\le 2\left(c\left\lfloor\frac n2\right\rfloor\right)+\Theta(n)\\&\le cn+\Theta(n)\\&=O(n),\quad\Longleftarrow\ \text{错误！}\end{aligned}
+$$
 
 <a id="b41"></a>
 
-理由是 <em>c</em> 为正常数。错误源于没有分清我们的目标（证明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)）和归纳假设（要证明 <em>T</em> (<em>n</em>) ≤ <em>cn</em>）之间的区别。使用代入法时，或者说在任何归纳证明中，都必须严格证明归纳假设所陈述的命题。在本例中，我们必须明确证明 <em>T</em>
+理由是 <em>c</em> 为正常数。错误源于没有分清我们的目标（证明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)）和归纳假设（要证明 <em>T</em> (<em>n</em>) ≤ <em>cn</em>）之间的区别。使用代入法时，或者说在任何归纳证明中，都必须严格证明归纳假设所陈述的命题。
 
 <a id="b42"></a>
 
-(<em>n</em>) ≤ <em>cn</em>，才能说明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。
+在本例中，我们必须明确证明 <em>T</em>(<em>n</em>) ≤ <em>cn</em>，才能说明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。
 
 <a id="b43"></a>
 

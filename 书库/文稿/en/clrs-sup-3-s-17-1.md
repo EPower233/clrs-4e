@@ -28,7 +28,9 @@ We can compute these attributes in a bottom-up fashion to satisfy the requiremen
 
 <a id="b6"></a>
 
-x.v = x.left.v + p(x) + x.right.v,
+$$
+x.v = x.\mathrm{left}.v + p(x) + x.\mathrm{right}.v,\allowbreak
+$$
 
 <a id="b7"></a>
 

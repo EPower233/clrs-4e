@@ -130,7 +130,9 @@ Consider a graph G with 4 vertices, consisting of a directed triangle and an edg
 
 <a id="b31"></a>
 
-E = {(1, 2), (2, 3), (3, 1), (4, 1)}.
+$$
+E = \{ (1,\allowbreak  2),\allowbreak  (2,\allowbreak  3),\allowbreak  (3,\allowbreak  1),\allowbreak  (4,\allowbreak  1)\} .
+$$
 
 <a id="b32"></a>
 
@@ -142,7 +144,9 @@ In the bipartite graph G′, the edges (x<sub>i</sub>, y<sub>j</sub>) are
 
 <a id="b34"></a>
 
-(x<sub>1</sub>, y<sub>2</sub>), (x<sub>2</sub>, y<sub>3</sub>), (x<sub>3</sub>, y<sub>1</sub>), (x<sub>4</sub>, y<sub>1</sub>).
+$$
+(x_{1},\allowbreak  y_{2}),\allowbreak  (x_{2},\allowbreak  y_{3}),\allowbreak  (x_{3},\allowbreak  y_{1}),\allowbreak  (x_{4},\allowbreak  y_{1}).
+$$
 
 <a id="b35"></a>
 

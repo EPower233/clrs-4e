@@ -107,5 +107,5 @@ as n approaches ∞, we find that E \[X\] approaches
 <a id="b21"></a>
 
 $$
-\frac{n/e}{1-1/n}=\frac{n^2}{e(n-1)}.
+\frac{\frac{n}{e}}{1-\frac{1}{n}}=\frac{n^2}{e(n-1)}.
 $$

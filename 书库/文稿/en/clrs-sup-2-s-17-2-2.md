@@ -136,7 +136,9 @@ For `RB-DELETE-FIXUP`, there are four cases to examine.
 
 <a id="b33"></a>
 
+$$
 x.p.bh = x.bh + 1 x.p.p.bh = x.p.bh + 1
+$$
 
 <a id="b34"></a>
 

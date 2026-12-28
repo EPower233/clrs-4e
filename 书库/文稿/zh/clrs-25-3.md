@@ -36,7 +36,9 @@
 
 <a id="b8"></a>
 
-$\begin{aligned}l.h&=\max\{w(l,r):r\in R\}&&\text{对所有 }l\in L,\qquad&\text{(25.1)}\\r.h&=0&&\text{对所有 }r\in R\,.\qquad&\text{(25.2)}\end{aligned}$
+$$
+\begin{aligned}l.h&=\max\{w(l,r):r\in R\}&&\text{对所有 }l\in L,\qquad&\text{(25.1)}\\r.h&=0&&\text{对所有 }r\in R\,.\qquad&\text{(25.2)}\end{aligned}
+$$
 
 <a id="b9"></a>
 
@@ -44,7 +46,9 @@ $\begin{aligned}l.h&=\max\{w(l,r):r\in R\}&&\text{对所有 }l\in L,\qquad&\text
 
 <a id="b10"></a>
 
-<em>E</em><sub><em>h</em></sub> = {(<em>l</em>, <em>r</em>) ∈ <em>E</em> : <em>l</em>.<em>h</em> + <em>r</em>.<em>h</em> = <em>w</em>(<em>l</em>, <em>r</em>)}.
+$$
+E_{h} = \{ (l,\allowbreak  r) \in  E : l.h + r.h = w(l,\allowbreak  r)\} .
+$$
 
 <a id="b11"></a>
 
@@ -300,7 +304,9 @@ $$
 
 <a id="b69"></a>
 
-<em>l</em>.<em>h</em>′ + <em>r</em>.<em>h</em>′=<em>l</em>.<em>h</em> − <em>δ</em> + <em>r</em>.<em>h</em><br>=<em>l</em>.<em>h</em> − (<em>l</em>.<em>h</em> + <em>r</em>.<em>h</em> − <em>w</em>(<em>l</em>, <em>r</em>)) + <em>r</em>.<em>h</em><br>=<em>w</em>(<em>l</em>, <em>r</em>),
+$$
+\begin{aligned}l.h' + r.h'&=l.h - δ + r.h\\&=l.h - (l.h + r.h - w(l,\allowbreak  r)) + r.h\\&=w(l,\allowbreak  r),\allowbreak\end{aligned}
+$$
 
 <a id="b70"></a>
 

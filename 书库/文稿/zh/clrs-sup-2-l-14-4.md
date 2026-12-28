@@ -214,7 +214,9 @@ PRINT-LCS(b, X, i, j)
 
 <a id="b45"></a>
 
-Θ(mn)
+$$
+\Theta (mn)
+$$
 
 <a id="b46"></a>
 

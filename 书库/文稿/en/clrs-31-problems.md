@@ -60,7 +60,7 @@ This problem compares the efficiency of three methods for computing the <em>n</e
 
 <a id="b14"></a>
 
-<strong><em>c.</em></strong> Show how to compute <em>F</em><sub><em>n</em></sub> in <em>O</em>(lg <em>n</em>) time using only integer addition and multiplication. (<em>Hint:</em> Consider the matrix $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ and its powers.)
+<strong><em>c.</em></strong> Show how to compute <em>F</em><sub><em>n</em></sub> in <em>O</em>(lg <em>n</em>) time using only integer addition and multiplication. (<em>Hint:</em> Consider the matrix $\begin{bmatrix}0&1\\1&1\end{bmatrix}$ and its powers.)
 
 <a id="b15"></a>
 
@@ -85,7 +85,7 @@ Let <em>p</em> be an odd prime. A number a ∈ ℤ<sub>p</sub><sup>\*</sup> is a
 <a id="b20"></a>
 
 $$
-\left(\frac{a}{p}\right)=a^{(p-1)/2}\pmod p.
+\left(\frac{a}{p}\right)=a^{\frac{(p-1)}{2}}\pmod p.
 $$
 
 <a id="b21"></a>

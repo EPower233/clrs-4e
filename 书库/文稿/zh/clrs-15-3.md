@@ -209,15 +209,17 @@ $$
 
 <a id="b46"></a>
 
-证明　先考察式 (15.4) 中的各项代价，说明如何用树 <em>T</em>′ 的代价 <em>B</em>(<em>T</em>′) 表示树 <em>T</em> 的代价 <em>B</em>(<em>T</em>)。对每个字符 <em>c</em> ∈ <em>C</em> − {<em>x</em>, <em>y</em>}，都有 <em>d</em><sub><em>T</em></sub> (<em>c</em>) = <em>d</em><sub><em>T′</em></sub> (<em>c</em>)，因而 <em>c</em>.freq · d<sub><em>T</em></sub> (<em>c</em>) = <em>c</em>.freq · <em>d</em><sub><em>T′</em></sub> (<em>c</em>)。由于 <em>d</em><sub><em>T</em></sub> (<em>x</em>) = <em>d</em><sub><em>T</em></sub>
+证明　先考察式 (15.4) 中的各项代价，说明如何用树 <em>T</em>′ 的代价 <em>B</em>(<em>T</em>′) 表示树 <em>T</em> 的代价 <em>B</em>(<em>T</em>)。对每个字符 <em>c</em> ∈ <em>C</em> − {<em>x</em>, <em>y</em>}，都有 <em>d</em><sub><em>T</em></sub> (<em>c</em>) = <em>d</em><sub><em>T′</em></sub> (<em>c</em>)，因而 <em>c</em>.freq · d<sub><em>T</em></sub> (<em>c</em>) = <em>c</em>.freq · <em>d</em><sub><em>T′</em></sub> (<em>c</em>)。
 
 <a id="b47"></a>
 
-(<em>y</em>) = <em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1，可得
+由于 <em>d</em><sub><em>T</em></sub> (<em>x</em>) = <em>d</em><sub><em>T</em></sub>(<em>y</em>) = <em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1，可得
 
 <a id="b48"></a>
 
-<em>x</em>.freq · <em>d</em><sub><em>T</em></sub> (<em>x</em>) + <em>y</em>.freq · <em>d</em><sub><em>T</em></sub> (<em>y</em>) = (<em>x</em>.freq + <em>y</em>.freq)(<em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1) <br> = <em>z</em>.freq · <em>d</em><sub><em>T′</em></sub>(<em>z</em>)+ (<em>x</em>.freq + <em>y</em>.freq)，
+$$
+\begin{aligned}&x.\mathit{freq}\cdot d_T(x)+y.\mathit{freq}\cdot d_T(y)\\&\quad=(x.\mathit{freq}+y.\mathit{freq})(d_{T^{\prime}}(z)+1)\\&\quad=z.\mathit{freq}\cdot d_{T^{\prime}}(z)+(x.\mathit{freq}+y.\mathit{freq}),\end{aligned}
+$$
 
 <a id="b49"></a>
 
@@ -241,7 +243,9 @@ $$
 
 <a id="b54"></a>
 
-<em>B</em>(<em>T</em>‴) = <em>B</em>(<em>T</em>″) − <em>x</em>.freq − <em>y</em>.freq<br> &lt; <em>B</em>(<em>T</em>) − <em>x</em>.freq − <em>y</em>.freq<br> = <em>B</em>(<em>T</em>′)，
+$$
+\begin{aligned}B(T''')&=B(T'')-x.\mathit{freq}-y.\mathit{freq}\\&<B(T)-x.\mathit{freq}-y.\mathit{freq}\\&=B(T'),\end{aligned}
+$$
 
 <a id="b55"></a>
 

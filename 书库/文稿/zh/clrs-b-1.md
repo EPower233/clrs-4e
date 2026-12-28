@@ -46,7 +46,9 @@
 
 <a id="b10"></a>
 
-$A\cap B=\{x:x\in A\ \text{且}\ x\in B\}\,.$
+$$
+A\cap B=\{x:x\in A\ \text{且}\ x\in B\}\,.
+$$
 
 <a id="b11"></a>
 
@@ -54,7 +56,9 @@ $A\cap B=\{x:x\in A\ \text{且}\ x\in B\}\,.$
 
 <a id="b12"></a>
 
-$A\cup B=\{x:x\in A\ \text{或}\ x\in B\}\,.$
+$$
+A\cup B=\{x:x\in A\ \text{或}\ x\in B\}\,.
+$$
 
 <a id="b13"></a>
 
@@ -62,7 +66,9 @@ $A\cup B=\{x:x\in A\ \text{或}\ x\in B\}\,.$
 
 <a id="b14"></a>
 
-$A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
+$$
+A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.
+$$
 
 <a id="b15"></a>
 
@@ -74,7 +80,9 @@ $A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
 
 <a id="b17"></a>
 
-<em>A</em> ∩ Ø = Ø,<br><em>A</em> ∪ Ø = <em>A.</em>
+$$
+\begin{aligned}A ∩ Ø &= Ø,\allowbreak\\A ∪ Ø &= A.\end{aligned}
+$$
 
 <a id="b18"></a>
 
@@ -82,7 +90,9 @@ $A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
 
 <a id="b19"></a>
 
-<em>A</em> ∩ <em>A</em> = <em>A</em>,<br><em>A</em> ∪ <em>A</em> = <em>A.</em>
+$$
+\begin{aligned}A ∩ A &= A,\allowbreak\\A ∪ A &= A.\end{aligned}
+$$
 
 <a id="b20"></a>
 
@@ -90,7 +100,9 @@ $A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
 
 <a id="b21"></a>
 
-<em>A</em> ∩ <em>B</em> = <em>B</em> ∩ <em>A</em>,<br><em>A</em> ∪ <em>B</em> = <em>B</em> ∪ <em>A</em>.
+$$
+\begin{aligned}A ∩ B &= B ∩ A,\allowbreak\\A ∪ B &= B ∪ A.\end{aligned}
+$$
 
 <a id="b22"></a>
 
@@ -106,7 +118,9 @@ $A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
 
 <a id="b25"></a>
 
-<em>A</em> ∩ (<em>B</em> ∩ <em>C</em>) = (<em>A</em> ∩ <em>B</em>) ∩ <em>C</em>,<br><em>A</em> ∪ (<em>B</em> ∪ <em>C</em>) = (<em>A</em> ∪ <em>B</em>) ∪ <em>C.</em>
+$$
+\begin{aligned}A ∩ (B ∩ C) &= (A ∩ B) ∩ C,\allowbreak\\A ∪ (B ∪ C) &= (A ∪ B) ∪ C.\end{aligned}
+$$
 
 <a id="b26"></a>
 
@@ -114,7 +128,15 @@ $A-B=\{x:x\in A\ \text{且}\ x\notin B\}\,.$
 
 <a id="b27"></a>
 
-A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C),<br>A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).  (B.1)
+$$
+A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C),\allowbreak
+$$
+
+
+
+$$
+A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).\tag{B.1}
+$$
 
 <a id="b28"></a>
 
@@ -122,7 +144,9 @@ A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C),<br>A ∪ (B ∩ C) = (A ∪ B) ∩ (A
 
 <a id="b29"></a>
 
-<em>A</em> ∩ (<em>A</em> ∪ <em>B</em>) = <em>A</em>,<br><em>A</em> ∪ (<em>A</em> ∩ <em>B</em>) = <em>A.</em>
+$$
+\begin{aligned}A ∩ (A ∪ B) &= A,\allowbreak\\A ∪ (A ∩ B) &= A.\end{aligned}
+$$
 
 <a id="b30"></a>
 
@@ -130,7 +154,15 @@ A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C),<br>A ∪ (B ∩ C) = (A ∪ B) ∩ (A
 
 <a id="b31"></a>
 
-A − (B ∩ C) = (A − B) ∪ (A − C),<br>A − (B ∪ C) = (A − B) ∩ (A − C).  (B.2)
+$$
+A - (B ∩ C) = (A - B) ∪ (A - C),\allowbreak
+$$
+
+
+
+$$
+A - (B ∪ C) = (A - B) ∩ (A - C).\tag{B.2}
+$$
 
 <a id="b32"></a>
 
@@ -142,7 +174,9 @@ A − (B ∩ C) = (A − B) ∪ (A − C),<br>A − (B ∪ C) = (A − B) ∩ (A
 
 <a id="b34"></a>
 
-$\overline{\overline A}$ = <em>A</em>,<br><em>A</em> ∩ <em>Ā</em> = Ø,<br><em>A</em> ∪ <em>Ā</em> = <em>U</em>.
+$$
+\begin{aligned}{\overline{\overline A}} &= A,\allowbreak\\A ∩ Ā &= Ø,\allowbreak\\A ∪ Ā &= U.\end{aligned}
+$$
 
 <a id="b35"></a>
 
@@ -150,11 +184,15 @@ $\overline{\overline A}$ = <em>A</em>,<br><em>A</em> ∩ <em>Ā</em> = Ø,<br><e
 
 <a id="b36"></a>
 
-<span style="text-decoration:overline"><em>B</em> ∩ <em>C</em></span> = <span style="text-decoration:overline"><em>B</em></span> ∪ <span style="text-decoration:overline"><em>C</em></span>,
+$$
+\overline{B ∩ C} = \overline{B} ∪ \overline{C},\allowbreak
+$$
 
 <a id="b37"></a>
 
-<span style="text-decoration:overline"><em>B</em> ∪ <em>C</em></span> = <span style="text-decoration:overline"><em>B</em></span> ∩ <span style="text-decoration:overline"><em>C</em></span>.
+$$
+\overline{B ∪ C} = \overline{B} ∩ \overline{C}.
+$$
 
 <a id="b38"></a>
 
@@ -188,7 +226,9 @@ $$
 
 <a id="b45"></a>
 
-|A ∪ B| = |A| + |B| − |A ∩ B|,  (B.3)
+$$
+|A ∪ B| = |A| + |B| - |A ∩ B|,\allowbreak \tag{B.3}
+$$
 
 <a id="b46"></a>
 
@@ -196,7 +236,9 @@ $$
 
 <a id="b47"></a>
 
-|<em>A</em> ∪ <em>B</em>| ≤ |<em>A</em>| + |<em>B</em>|.
+$$
+|A ∪ B| \le  |A| + |B|.
+$$
 
 <a id="b48"></a>
 
@@ -220,7 +262,9 @@ $$
 
 <a id="b53"></a>
 
-$A\times B=\{(a,b):a\in A\ \text{且}\ b\in B\}\,.$
+$$
+A\times B=\{(a,b):a\in A\ \text{且}\ b\in B\}\,.
+$$
 
 <a id="b54"></a>
 
@@ -228,7 +272,9 @@ $A\times B=\{(a,b):a\in A\ \text{且}\ b\in B\}\,.$
 
 <a id="b55"></a>
 
-|A × B| = |A| · |B|.  (B.4)
+$$
+|A \times  B| = |A| \cdot  |B|.\tag{B.4}
+$$
 
 <a id="b56"></a>
 
@@ -240,7 +286,9 @@ $A\times B=\{(a,b):a\in A\ \text{且}\ b\in B\}\,.$
 
 <a id="b58"></a>
 
-|<em>A</em><sub>1</sub> × <em>A</em><sub>2</sub> × … × <em>A</em><sub><em>n</em></sub>| = |<em>A</em><sub>1</sub>| · |<em>A</em><sub>2</sub>| · |<em>A</em><sub><em>n</em></sub>|
+$$
+|A_{1} \times  A_{2} \times  \ldots  \times  A_{n}| = |A_{1}| \cdot  |A_{2}| \cdot  |A_{n}|
+$$
 
 <a id="b59"></a>
 
@@ -280,11 +328,15 @@ $$
 
 <a id="b67"></a>
 
-<span style="text-decoration:overline"><em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ … ∩ <em>A</em><sub><em>n</em></sub></span> = <span style="text-decoration:overline"><em>A</em><sub>1</sub></span> ∪ <span style="text-decoration:overline"><em>A</em><sub>2</sub></span> ∪ … ∪ <span style="text-decoration:overline"><em>A</em><sub><em>n</em></sub></span>,
+$$
+\overline{A_{1} ∩ A_{2} ∩ \ldots  ∩ A_{n}} = \overline{A_{1}} ∪ \overline{A_{2}} ∪ \ldots  ∪ \overline{A_{n}},\allowbreak
+$$
 
 <a id="b68"></a>
 
-<span style="text-decoration:overline"><em>A</em><sub>1</sub> ∪ <em>A</em><sub>2</sub> ∪ … ∪ <em>A</em><sub><em>n</em></sub></span> = <span style="text-decoration:overline"><em>A</em><sub>1</sub></span> ∩ <span style="text-decoration:overline"><em>A</em><sub>2</sub></span> ∩ … ∩ <span style="text-decoration:overline"><em>A</em><sub><em>n</em></sub></span><em>.</em>
+$$
+\overline{A_{1} ∪ A_{2} ∪ \ldots  ∪ A_{n}} = \overline{A_{1}} ∩ \overline{A_{2}} ∩ \ldots  ∩ \overline{A_{n}}.
+$$
 
 <a id="b69"></a>
 
@@ -296,11 +348,15 @@ $$
 
 <a id="b71"></a>
 
+$$
 ⋮
+$$
 
 <a id="b72"></a>
 
-\+ (−1)<sup><em>n</em>−1</sup> |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ … ∩ <em>A</em><sub><em>n</em></sub>|.
+$$
++ (-1)^{n-1} |A_{1} ∩ A_{2} ∩ \ldots  ∩ A_{n}|.
+$$
 
 <a id="b73"></a>
 

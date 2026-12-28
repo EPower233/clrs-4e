@@ -38,7 +38,9 @@ The Ford-Fulkerson method provides a basis for finding a maximum matching in an 
 
 <a id="b8"></a>
 
-$E'=\{(s,u):u\in L\}\cup\{(u,v):u\in L,\ v\in R,\ \text{and}\ (u,v)\in E\}\cup\{(v,t):v\in R\}\,.$
+$$
+E'=\{(s,u):u\in L\}\cup\{(u,v):u\in L,\ v\in R,\ \text{and}\ (u,v)\in E\}\cup\{(v,t):v\in R\}\,.
+$$
 
 <a id="b9"></a>
 
@@ -70,7 +72,9 @@ To prove the converse, let <em>f</em> be an integer-valued flow in <em>G</em>′
 
 <a id="b16"></a>
 
-$M=\{(u,v):u\in L,\ v\in R,\ \text{and}\ f(u,v)>0\}\,.$
+$$
+M=\{(u,v):u\in L,\ v\in R,\ \text{and}\ f(u,v)>0\}\,.
+$$
 
 <a id="b17"></a>
 

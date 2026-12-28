@@ -96,7 +96,9 @@ $$
 
 <a id="b22"></a>
 
-$1.\quad L\in\mathrm{NP}\text{，且}$
+$$
+1.\quad L\in\mathrm{NP}\text{，且}
+$$
 
 <a id="b23"></a>
 

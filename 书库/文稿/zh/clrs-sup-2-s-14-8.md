@@ -98,7 +98,9 @@ COMPRESS-IMAGE(d, m, n)
 
 <a id="b15"></a>
 
-j = 1, 2, …, n.
+$$
+j = 1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  n .
+$$
 
 <a id="b16"></a>
 

@@ -68,7 +68,9 @@ The next part of the algorithm implements the following idea, illustrated in [Fi
 
 <a id="b9"></a>
 
-〈<em>A</em>\[<em>p</em>\], <em>A</em>\[<em>p</em> + <em>g</em>\], <em>A</em>\[<em>p</em> + 2<em>g</em>\], <em>A</em>\[<em>p</em> + 3<em>g</em>\], <em>A</em>\[<em>p</em> + 4<em>g</em>\]〉,
+$$
+\langle A[p],\allowbreak  A[p + g],\allowbreak  A[p + 2g],\allowbreak  A[p + 3g],\allowbreak  A[p + 4g]\rangle ,
+$$
 
 <a id="b10"></a>
 
@@ -80,7 +82,9 @@ and so forth until the last, which is
 
 <a id="b12"></a>
 
-〈<em>A</em>\[<em>p</em> + <em>g</em> – 1\], <em>A</em>\[<em>p</em> + 2<em>g</em> – 1\], <em>A</em>\[<em>p</em> + 3<em>g</em> – 1\], <em>A</em>\[<em>p</em> + 4<em>g</em> – 1\], <em>A</em>\[<em>r</em>\]〉.
+$$
+\langle A[p + g - 1],\allowbreak  A[p + 2g - 1],\allowbreak  A[p + 3g - 1],\allowbreak  A[p + 4g - 1],\allowbreak  A[r]\rangle .
+$$
 
 <a id="b13"></a>
 
@@ -88,7 +92,9 @@ and so forth until the last, which is
 
 <a id="b14"></a>
 
-A\[<em>j</em>\] ≤ <em>A</em>\[<em>j</em> + <em>g</em>\] ≤ <em>A</em>\[<em>j</em> + 2<em>g</em>\] ≤ <em>A</em>\[<em>j</em> + 3<em>g</em>\] ≤ <em>A</em>\[<em>j</em> + 4<em>g</em>\].
+$$
+A[j] \le  A[j + g] \le  A[j + 2g] \le  A[j + 3g] \le  A[j + 4g].
+$$
 
 <a id="b15"></a>
 
@@ -144,7 +150,9 @@ All of which leads to the following recurrence for the worst-case running time o
 
 <a id="b28"></a>
 
-T(n) ≤ T(n/5) + T(7n/10) + Θ(n).  (9.1)
+$$
+T(n) \le T\left(\frac{n}{5}\right) + T\left(\frac{7n}{10}\right) + \Theta (n).\tag{9.1}
+$$
 
 <a id="b29"></a>
 
@@ -152,7 +160,9 @@ We can show that <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>) by substitutio
 
 <a id="b30"></a>
 
-<em>T</em> (<em>n</em>) ≤ <em>c</em>(<em>n</em>/5) + <em>c</em>(7<em>n</em>/10) + Θ(<em>n</em>)<br>≤ 9<em>cn</em>/10 + Θ(<em>n</em>)<br>= <em>cn</em> – <em>cn</em>/10 + Θ(<em>n</em>)<br>≤ <em>cn</em>
+$$
+\begin{aligned}T (n) &\le c\left(\frac{n}{5}\right) + c\left(\frac{7n}{10}\right) + \Theta (n)\\&\le \frac{9cn}{10} + \Theta (n)\\&= cn - \frac{cn}{10} + \Theta (n)\\&\le  cn\end{aligned}
+$$
 
 <a id="b31"></a>
 

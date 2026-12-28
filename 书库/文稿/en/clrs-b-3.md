@@ -14,7 +14,9 @@ Intuitively, the function <em>f</em> assigns an element of <em>B</em> to each el
 
 <a id="b2"></a>
 
-$f=\{(a,b):a,b\in\mathbb N\ \text{and}\ b=a\bmod 2\}$
+$$
+f=\{(a,b):a,b\in\mathbb N\ \text{and}\ b=a\bmod 2\}
+$$
 
 <a id="b3"></a>
 
@@ -30,11 +32,11 @@ is not a function, since (1, 3) and (1, 5) are both in <em>g</em>, and thus for 
 
 <a id="b6"></a>
 
-Given a function <em>f</em> : <em>A</em> → <em>B</em>, if <em>b</em> = <em>f</em> (<em>a</em>), we say that <em>a</em> is the <strong><em>argument</em></strong> of <em>f</em> and that <em>b</em> is the <strong><em>value</em></strong> of <em>f</em> at <em>a</em>. We can define a function by stating its value for every element of its domain. For example, we might define <em>f</em>
+Given a function <em>f</em> : <em>A</em> → <em>B</em>, if <em>b</em> = <em>f</em> (<em>a</em>), we say that <em>a</em> is the <strong><em>argument</em></strong> of <em>f</em> and that <em>b</em> is the <strong><em>value</em></strong> of <em>f</em> at <em>a</em>. We can define a function by stating its value for every element of its domain.
 
 <a id="b7"></a>
 
-(<em>n</em>) = 2<em>n</em> for <em>n</em> ∈ ℕ, which means <em>f</em> = {(<em>n</em>, 2<em>n</em>) : <em>n</em> ∈ ℕ}. Two functions <em>f</em> and <em>g</em> are <strong><em>equal</em></strong> if they have the same domain and codomain and if <em>f</em> (<em>a</em>) = <em>g</em>(<em>a</em>) for all <em>a</em> in the domain.
+For example, we might define <em>f</em>(<em>n</em>) = 2<em>n</em> for <em>n</em> ∈ ℕ, which means <em>f</em> = {(<em>n</em>, 2<em>n</em>) : <em>n</em> ∈ ℕ}. Two functions <em>f</em> and <em>g</em> are <strong><em>equal</em></strong> if they have the same domain and codomain and if <em>f</em> (<em>a</em>) = <em>g</em>(<em>a</em>) for all <em>a</em> in the domain.
 
 <a id="b8"></a>
 
@@ -70,7 +72,9 @@ A function <em>f</em> : <em>A</em> → <em>B</em> is a <strong><em>bijection</em
 
 <a id="b16"></a>
 
-0→ 0, 1→ −1, 2→ 1, 3→ −2, 4→ 2, ⋮
+$$
+0→ 0,\allowbreak  1→ -1,\allowbreak  2→ 1,\allowbreak  3→ -2,\allowbreak  4→ 2,\allowbreak  ⋮
+$$
 
 <a id="b17"></a>
 

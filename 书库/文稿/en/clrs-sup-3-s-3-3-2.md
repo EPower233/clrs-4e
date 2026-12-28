@@ -8,7 +8,9 @@ Equation (3.3) gives ⌊αn⌋ = − ⌈−αn⌉, so that ⌊αn⌋ + ⌈−αn
 
 <a id="b1"></a>
 
-⌊αn⌋ + ⌈(1 − α)n⌉ = ⌊αn⌋ + ⌈n − αn⌉
+$$
+\lfloor \alpha n\rfloor  + \lceil (1 - \alpha )n\rceil  = \lfloor \alpha n\rfloor  + \lceil n - \alpha n\rceil
+$$
 
 <a id="b2"></a>
 

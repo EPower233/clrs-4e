@@ -43,7 +43,7 @@ If <em>A</em> is a symmetric positive-definite matrix, then every leading submat
 <a id="b9"></a>
 
 $$
-A=\begin{pmatrix}A_k&B^{\mathrm T}\\B&C\end{pmatrix}\tag{28.16}
+A=\begin{bmatrix}A_k&B^{\mathrm T}\\B&C\end{bmatrix}\tag{28.16}
 $$
 
 <a id="b10"></a>
@@ -53,7 +53,7 @@ for submatrices <em>B</em> (which is (<em>n</em>−<em>k</em>)×<em>k</em>) and 
 <a id="b11"></a>
 
 $$
-\begin{aligned}x^{\mathrm T}Ax&=\begin{pmatrix}x_k^{\mathrm T}&0\end{pmatrix}\begin{pmatrix}A_k&B^{\mathrm T}\\B&C\end{pmatrix}\begin{pmatrix}x_k\\0\end{pmatrix}\\&=\begin{pmatrix}x_k^{\mathrm T}&0\end{pmatrix}\begin{pmatrix}A_k x_k\\Bx_k\end{pmatrix}\\&=x_k^{\mathrm T}A_k x_k\\&\le0,\end{aligned}
+\begin{aligned}x^{\mathrm T}Ax&=\begin{bmatrix}x_k^{\mathrm T}&0\end{bmatrix}\begin{bmatrix}A_k&B^{\mathrm T}\\B&C\end{bmatrix}\begin{bmatrix}x_k\\0\end{bmatrix}\\&=\begin{bmatrix}x_k^{\mathrm T}&0\end{bmatrix}\begin{bmatrix}A_k x_k\\Bx_k\end{bmatrix}\\&=x_k^{\mathrm T}A_k x_k\\&\le0,\end{aligned}
 $$
 
 <a id="b12"></a>
@@ -66,7 +66,9 @@ We now turn to some essential properties of the Schur complement. Let <em>A</em>
 
 <a id="b14"></a>
 
-S = C − BA<sub>k</sub><sup>−1</sup>B<sup>T</sup>.  (28.17)
+$$
+S = C - BA_{k}^{-1}B^{T}.\tag{28.17}
+$$
 
 <a id="b15"></a>
 
@@ -95,7 +97,7 @@ It remains to show that <em>S</em> is positive-definite. Consider the partition 
 <a id="b21"></a>
 
 $$
-\begin{aligned}x^{\mathrm T}Ax&=\begin{pmatrix}y^{\mathrm T}&z^{\mathrm T}\end{pmatrix}\begin{pmatrix}A_k&B^{\mathrm T}\\B&C\end{pmatrix}\begin{pmatrix}y\\z\end{pmatrix}\\&=\begin{pmatrix}y^{\mathrm T}&z^{\mathrm T}\end{pmatrix}\begin{pmatrix}A_k y+B^{\mathrm T}z\\By+Cz\end{pmatrix}\\&=y^{\mathrm T}A_k y+y^{\mathrm T}B^{\mathrm T}z+z^{\mathrm T}By+z^{\mathrm T}Cz\\&=(y+A_k^{-1}B^{\mathrm T}z)^{\mathrm T}A_k(y+A_k^{-1}B^{\mathrm T}z)+z^{\mathrm T}(C-BA_k^{-1}B^{\mathrm T})z,\end{aligned}\tag{28.18}
+\begin{aligned}x^{\mathrm T}Ax&=\begin{bmatrix}y^{\mathrm T}&z^{\mathrm T}\end{bmatrix}\begin{bmatrix}A_k&B^{\mathrm T}\\B&C\end{bmatrix}\begin{bmatrix}y\\z\end{bmatrix}\\&=\begin{bmatrix}y^{\mathrm T}&z^{\mathrm T}\end{bmatrix}\begin{bmatrix}A_k y+B^{\mathrm T}z\\By+Cz\end{bmatrix}\\&=y^{\mathrm T}A_k y+y^{\mathrm T}B^{\mathrm T}z+z^{\mathrm T}By+z^{\mathrm T}Cz\\&=(y+A_k^{-1}B^{\mathrm T}z)^{\mathrm T}A_k(y+A_k^{-1}B^{\mathrm T}z)+z^{\mathrm T}(C-BA_k^{-1}B^{\mathrm T})z,\end{aligned}\tag{28.18}
 $$
 
 <a id="b22"></a>
@@ -146,7 +148,9 @@ where you know that the <em>y</em><sub><em>i</em></sub> are subject to measureme
 
 <a id="b33"></a>
 
-η<sub>i</sub> = F(x<sub>i</sub>) − y<sub>i</sub>  (28.19)
+$$
+η_{i} = F(x_{i}) - y_{i}\tag{28.19}
+$$
 
 <a id="b34"></a>
 
@@ -164,7 +168,9 @@ where the number <em>n</em> of summands and the specific <strong><em>basis funct
 
 <a id="b37"></a>
 
-<em>F</em>(<em>x</em>) = <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup> + ⋯ + <em>c</em><sub><em>n</em></sub><em>x</em><sup><em>n</em>−1</sup>
+$$
+F(x) = c_{1} + c_{2}x + c_{3}x^{2} + \cdots  + c_{n}x^{n-1}
+$$
 
 <a id="b38"></a>
 
@@ -181,7 +187,7 @@ Let
 <a id="b41"></a>
 
 $$
-A=\begin{pmatrix}f_1(x_1)&f_2(x_1)&\ldots&f_n(x_1)\\f_1(x_2)&f_2(x_2)&\ldots&f_n(x_2)\\\vdots&\vdots&\ddots&\vdots\\f_1(x_m)&f_2(x_m)&\ldots&f_n(x_m)\end{pmatrix}
+A=\begin{bmatrix}f_1(x_1)&f_2(x_1)&\ldots&f_n(x_1)\\f_1(x_2)&f_2(x_2)&\ldots&f_n(x_2)\\\vdots&\vdots&\ddots&\vdots\\f_1(x_m)&f_2(x_m)&\ldots&f_n(x_m)\end{bmatrix}
 $$
 
 <a id="b42"></a>
@@ -191,7 +197,7 @@ denote the matrix of values of the basis functions at the given points, that is,
 <a id="b43"></a>
 
 $$
-\begin{aligned}Ac&=\begin{pmatrix}f_1(x_1)&f_2(x_1)&\ldots&f_n(x_1)\\f_1(x_2)&f_2(x_2)&\ldots&f_n(x_2)\\\vdots&\vdots&\ddots&\vdots\\f_1(x_m)&f_2(x_m)&\ldots&f_n(x_m)\end{pmatrix}\begin{pmatrix}c_1\\c_2\\\vdots\\c_n\end{pmatrix}\\&=\begin{pmatrix}F(x_1)\\F(x_2)\\\vdots\\F(x_m)\end{pmatrix}\end{aligned}
+\begin{aligned}Ac&=\begin{bmatrix}f_1(x_1)&f_2(x_1)&\ldots&f_n(x_1)\\f_1(x_2)&f_2(x_2)&\ldots&f_n(x_2)\\\vdots&\vdots&\ddots&\vdots\\f_1(x_m)&f_2(x_m)&\ldots&f_n(x_m)\end{bmatrix}\begin{bmatrix}c_1\\c_2\\\vdots\\c_n\end{bmatrix}\\&=\begin{bmatrix}F(x_1)\\F(x_2)\\\vdots\\F(x_m)\end{bmatrix}\end{aligned}
 $$
 
 <a id="b44"></a>
@@ -200,7 +206,9 @@ is the <em>m</em>-vector of “predicted values” for <em>y</em>. Thus,
 
 <a id="b45"></a>
 
-<em>η</em> = <em>Ac</em> − <em>y</em>
+$$
+η = Ac - y
+$$
 
 <a id="b46"></a>
 
@@ -213,7 +221,7 @@ To minimize approximation errors, let’s minimize the norm of the error vector 
 <a id="b48"></a>
 
 $$
-\lVert\eta\rVert=\left(\sum_{i=1}^m\eta_i^2\right)^{1/2}.
+\lVert\eta\rVert=\left(\sum_{i=1}^m\eta_i^2\right)^{\frac{1}{2}}.
 $$
 
 <a id="b49"></a>
@@ -242,7 +250,9 @@ The <em>n</em> equations (28.20) for <em>k</em> = 1, 2, … , <em>n</em> are equ
 
 <a id="b54"></a>
 
-(<em>Ac</em> − <em>y</em>)<sup>T</sup> <em>A</em> = 0
+$$
+(Ac - y)^{T} A = 0
+$$
 
 <a id="b55"></a>
 
@@ -250,7 +260,9 @@ or, equivalently (using [Exercise D.1-2](clrs-d-1.md#b65) on page 1219), to
 
 <a id="b56"></a>
 
-<em>A</em><sup>T</sup>(<em>Ac</em> − <em>y</em>) = 0,
+$$
+A^{T}(Ac - y) = 0,\allowbreak
+$$
 
 <a id="b57"></a>
 
@@ -258,7 +270,9 @@ which implies
 
 <a id="b58"></a>
 
-A<sup>T</sup>Ac = A<sup>T</sup>y.  (28.21)
+$$
+A^{T}Ac = A^{T}y.\tag{28.21}
+$$
 
 <a id="b59"></a>
 
@@ -266,7 +280,15 @@ In statistics, equation (28.21) is called the <strong><em>normal equation</em></
 
 <a id="b60"></a>
 
-c = ((A<sup>T</sup>A)<sup>−1</sup>A<sup>T</sup>) y<br>= A<sup>+</sup>y,  (28.22)
+$$
+c = ((A^{T}A)^{-1}A^{T}) y
+$$
+
+
+
+$$
+= A^{+}y,\allowbreak \tag{28.22}
+$$
 
 <a id="b61"></a>
 
@@ -278,7 +300,33 @@ As an example of producing a least-squares fit, suppose that you have five data 
 
 <a id="b63"></a>
 
-(<em>x</em><sub>1</sub>, <em>y</em><sub>1</sub>) = (−1, 2),<br>(<em>x</em><sub>2</sub>, <em>y</em><sub>2</sub>) = (1, 1),<br>(<em>x</em><sub>3</sub>, <em>y</em><sub>3</sub>) = (2, 1),<br>(<em>x</em><sub>4</sub>, <em>y</em><sub>4</sub>) = (3, 0),<br>(<em>x</em><sub>5</sub>, <em>y</em><sub>5</sub>) = (5, 3),
+$$
+(x_{1},\allowbreak  y_{1}) = (-1,\allowbreak  2),\allowbreak
+$$
+
+
+
+$$
+(x_{2},\allowbreak  y_{2}) = (1,\allowbreak  1),\allowbreak
+$$
+
+
+
+$$
+(x_{3},\allowbreak  y_{3}) = (2,\allowbreak  1),\allowbreak
+$$
+
+
+
+$$
+(x_{4},\allowbreak  y_{4}) = (3,\allowbreak  0),\allowbreak
+$$
+
+
+
+$$
+(x_{5},\allowbreak  y_{5}) = (5,\allowbreak  3),\allowbreak
+$$
 
 <a id="b64"></a>
 
@@ -286,7 +334,9 @@ shown as orange dots in [Figure 28.3](clrs-28-3.md#b69), and you want to fit the
 
 <a id="b65"></a>
 
-<em>F</em>(<em>x</em>) = <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup>.
+$$
+F(x) = c_{1} + c_{2}x + c_{3}x^{2}.
+$$
 
 <a id="b66"></a>
 
@@ -295,7 +345,7 @@ Start with the matrix of basis-function values
 <a id="b67"></a>
 
 $$
-A=\begin{pmatrix}1&x_1&x_1^2\\1&x_2&x_2^2\\1&x_3&x_3^2\\1&x_4&x_4^2\\1&x_5&x_5^2\end{pmatrix}=\begin{pmatrix}1&-1&1\\1&1&1\\1&2&4\\1&3&9\\1&5&25\end{pmatrix},
+A=\begin{bmatrix}1&x_1&x_1^2\\1&x_2&x_2^2\\1&x_3&x_3^2\\1&x_4&x_4^2\\1&x_5&x_5^2\end{bmatrix}=\begin{bmatrix}1&-1&1\\1&1&1\\1&2&4\\1&3&9\\1&5&25\end{bmatrix},
 $$
 
 <a id="b68"></a>
@@ -313,7 +363,7 @@ whose pseudoinverse is
 <a id="b71"></a>
 
 $$
-A^+=\begin{pmatrix}0.500&0.300&0.200&0.100&-0.100\\-0.388&0.093&0.190&0.193&-0.088\\0.060&-0.036&-0.048&-0.036&0.060\end{pmatrix}.
+A^+=\begin{bmatrix}0.500&0.300&0.200&0.100&-0.100\\-0.388&0.093&0.190&0.193&-0.088\\0.060&-0.036&-0.048&-0.036&0.060\end{bmatrix}.
 $$
 
 <a id="b72"></a>
@@ -323,7 +373,7 @@ Multiplying <em>y</em> by <em>A</em><sup>+</sup> gives the coefficient vector
 <a id="b73"></a>
 
 $$
-c=\begin{pmatrix}1.200\\-0.757\\0.214\end{pmatrix},
+c=\begin{bmatrix}1.200\\-0.757\\0.214\end{bmatrix},
 $$
 
 <a id="b74"></a>
@@ -332,7 +382,9 @@ which corresponds to the quadratic polynomial
 
 <a id="b75"></a>
 
-<em>F</em>(<em>x</em>) = 1.200 − 0.757<em>x</em> + 0.214<em>x</em><sup>2</sup>
+$$
+F(x) = 1.200 - 0.757x + 0.214x^{2}
+$$
 
 <a id="b76"></a>
 
@@ -364,7 +416,7 @@ We close this section with an example in [Figure 28.4](clrs-28-3.md#b78), illust
 
 <a id="b83"></a>
 
-<strong>28.3-2</strong> Let $A=\begin{pmatrix}a&b\\b&c\end{pmatrix}$ be a 2 × 2 symmetric positive-definite matrix. Prove that its determinant <em>ac</em> − <em>b</em><sup>2</sup> is positive by “completing the square” in a manner similar to that used in the proof of [Lemma 28.5](clrs-28-3.md#b17).
+<strong>28.3-2</strong> Let $A=\begin{bmatrix}a&b\\b&c\end{bmatrix}$ be a 2 × 2 symmetric positive-definite matrix. Prove that its determinant <em>ac</em> − <em>b</em><sup>2</sup> is positive by “completing the square” in a manner similar to that used in the proof of [Lemma 28.5](clrs-28-3.md#b17).
 
 <a id="b84"></a>
 
@@ -384,7 +436,9 @@ We close this section with an example in [Figure 28.4](clrs-28-3.md#b78), illust
 
 <a id="b88"></a>
 
-<em>F</em>(<em>x</em>) = <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> lg <em>x</em> + <em>c</em><sub>3</sub><em>e</em><sup><em>x</em></sup>
+$$
+F(x) = c_{1} + c_{2}x \lg  x + c_{3}e^{x}
+$$
 
 <a id="b89"></a>
 
@@ -392,7 +446,9 @@ that is the best least-squares fit to the data points
 
 <a id="b90"></a>
 
-(1, 1), (2, 1), (3, 3), (4, 8).
+$$
+(1,\allowbreak  1),\allowbreak  (2,\allowbreak  1),\allowbreak  (3,\allowbreak  3),\allowbreak  (4,\allowbreak  8) .
+$$
 
 <a id="b91"></a>
 
@@ -400,4 +456,6 @@ that is the best least-squares fit to the data points
 
 <a id="b92"></a>
 
-<em>AA</em><sup>+</sup><em>A</em> = <em>A</em>,<br><em>A</em><sup>+</sup><em>AA</em><sup>+</sup> = <em>A</em><sup>+</sup>,<br>(<em>AA</em><sup>+</sup>)<sup>T</sup> = <em>AA</em><sup>+</sup>,<br>(<em>A</em><sup>+</sup><em>A</em>)<sup>T</sup> = <em>A</em><sup>+</sup><em>A</em>.
+$$
+\begin{aligned}AA^{+}A &= A,\allowbreak\\A^{+}AA^{+} &= A^{+},\allowbreak\\(AA^{+})^{T} &= AA^{+},\allowbreak\\(A^{+}A)^{T} &= A^{+}A.\end{aligned}
+$$

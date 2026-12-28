@@ -62,7 +62,9 @@ Mechanically, to form the dual, change the maximization to a minimization, excha
 
 <a id="b12"></a>
 
-maximize 3x<sub>1</sub> + x<sub>2</sub> + 4x<sub>3</sub>  (29.37)
+$$
+\mathrm{maximize}\quad 3x_{1} + x_{2} + 4x_{3}\tag{29.37}
+$$
 
 <a id="b13"></a>
 
@@ -70,7 +72,27 @@ subject to
 
 <a id="b14"></a>
 
-x<sub>1</sub> + x<sub>2</sub> + 3x<sub>3</sub> ≤ 30  (29.38)<br>2x<sub>1</sub> + 2x<sub>2</sub> + 5x<sub>3</sub> ≤ 24  (29.39)<br>4x<sub>1</sub> + x<sub>2</sub> + 2x<sub>3</sub> ≤ 36  (29.40)<br>x<sub>1</sub>, x<sub>2</sub>, x<sub>3</sub> ≥ 0.  (29.41)
+$$
+x_{1} + x_{2} + 3x_{3} \le  30\tag{29.38}
+$$
+
+
+
+$$
+2x_{1} + 2x_{2} + 5x_{3} \le  24\tag{29.39}
+$$
+
+
+
+$$
+4x_{1} + x_{2} + 2x_{3} \le  36\tag{29.40}
+$$
+
+
+
+$$
+x_{1},\allowbreak  x_{2},\allowbreak  x_{3} \ge  0.\tag{29.41}
+$$
 
 <a id="b15"></a>
 
@@ -78,7 +100,9 @@ Its dual is
 
 <a id="b16"></a>
 
-minimize 30y<sub>1</sub> + 24y<sub>2</sub> + 36y<sub>3</sub>  (29.42)
+$$
+\mathrm{minimize}\quad 30y_{1} + 24y_{2} + 36y_{3}\tag{29.42}
+$$
 
 <a id="b17"></a>
 
@@ -86,7 +110,27 @@ subject to
 
 <a id="b18"></a>
 
-y<sub>1</sub> + 2y<sub>2</sub> + 4y<sub>3</sub> ≥ 3  (29.43)<br>y<sub>1</sub> + 2y<sub>2</sub> + y<sub>3</sub> ≥ 1  (29.44)<br>3y<sub>1</sub> + 5y<sub>2</sub> + 2y<sub>3</sub> ≥ 4  (29.45)<br>y<sub>1</sub>, y<sub>2</sub>, y<sub>3</sub> ≥ 0.  (29.46)
+$$
+y_{1} + 2y_{2} + 4y_{3} \ge  3\tag{29.43}
+$$
+
+
+
+$$
+y_{1} + 2y_{2} + y_{3} \ge  1\tag{29.44}
+$$
+
+
+
+$$
+3y_{1} + 5y_{2} + 2y_{3} \ge  4\tag{29.45}
+$$
+
+
+
+$$
+y_{1},\allowbreak  y_{2},\allowbreak  y_{3} \ge  0.\tag{29.46}
+$$
 
 <a id="b19"></a>
 
@@ -94,7 +138,9 @@ Although forming the dual can be considered a mechanical operation, there is an 
 
 <a id="b20"></a>
 
-3<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> + 4<em>x</em><sub>3</sub> ≤ 3<em>x</em><sub>1</sub> + 3<em>x</em><sub>2</sub> + 8<em>x</em><sub>3</sub> ≤ 54,
+$$
+3x_{1} + x_{2} + 4x_{3} \le  3x_{1} + 3x_{2} + 8x_{3} \le  54,\allowbreak
+$$
 
 <a id="b21"></a>
 
@@ -110,7 +156,9 @@ In general, for any nonnegative multipliers <em>y</em><sub>1</sub>, <em>y</em><s
 
 <a id="b24"></a>
 
-(<em>y</em><sub>1</sub>+2<em>y</em><sub>2</sub>+4<em>y</em><sub>3</sub>)<em>x</em><sub>1</sub>+(<em>y</em><sub>1</sub>+2<em>y</em><sub>2</sub>+<em>y</em><sub>3</sub>)<em>x</em><sub>2</sub>+(3<em>y</em><sub>1</sub>+5<em>y</em><sub>2</sub>+2<em>y</em><sub>3</sub>)<em>x</em><sub>3</sub> ≤ 30<em>y</em><sub>1</sub>+24<em>y</em><sub>2</sub>+36<em>y</em><sub>3</sub>.
+$$
+(y_{1}+2y_{2}+4y_{3})x_{1}+(y_{1}+2y_{2}+y_{3})x_{2}+(3y_{1}+5y_{2}+2y_{3})x_{3} \le  30y_{1}+24y_{2}+36y_{3}.
+$$
 
 <a id="b25"></a>
 
@@ -118,7 +166,21 @@ Now, as long as this constraint has coefficients of <em>x</em><sub>1</sub>, <em>
 
 <a id="b26"></a>
 
-<em>y</em><sub>1</sub> + 2<em>y</em><sub>2</sub> + 4<em>y</em><sub>3</sub> ≥ 3,<br><em>y</em><sub>1</sub> + 2<em>y</em><sub>2</sub> + <em>y</em><sub>3</sub> ≥ 1,<br>3<em>y</em><sub>1</sub> + 5<em>y</em><sub>2</sub> + 2<em>y</em><sub>3</sub> ≥ 4,
+$$
+y_{1} + 2y_{2} + 4y_{3} \ge  3,\allowbreak
+$$
+
+
+
+$$
+y_{1} + 2y_{2} + y_{3} \ge  1,\allowbreak
+$$
+
+
+
+$$
+3y_{1} + 5y_{2} + 2y_{3} \ge  4,\allowbreak
+$$
 
 <a id="b27"></a>
 
@@ -148,7 +210,11 @@ $$
 
 <a id="b33"></a>
 
-$\begin{aligned}\sum_{j=1}^n c_j\bar{x}_j&\le\sum_{j=1}^n\left(\sum_{i=1}^m a_{ij}\bar{y}_i\right)\bar{x}_j&&\text{(by inequalities (29.35))}\\&=\sum_{i=1}^m\left(\sum_{j=1}^n a_{ij}\bar{x}_j\right)\bar{y}_i\\&\le\sum_{i=1}^m b_i\bar{y}_i&&\text{(by inequalities (29.32))}.\end{aligned}$ ▪
+$$
+\begin{aligned}\sum_{j=1}^n c_j\bar{x}_j&\le\sum_{j=1}^n\left(\sum_{i=1}^m a_{ij}\bar{y}_i\right)\bar{x}_j&&\text{(by inequalities (29.35))}\\&=\sum_{i=1}^m\left(\sum_{j=1}^n a_{ij}\bar{x}_j\right)\bar{y}_i\\&\le\sum_{i=1}^m b_i\bar{y}_i&&\text{(by inequalities (29.32))}.\end{aligned}
+$$
+
+▪
 
 <a id="b34"></a>
 
@@ -202,7 +268,15 @@ Given the primal linear program in (29.31)–(29.33) and its corresponding dual 
 
 <a id="b46"></a>
 
-Ax ≤ b,  (29.47)<br>c<sup>T</sup>x ≥ μ.  (29.48)
+$$
+Ax \le  b,\allowbreak \tag{29.47}
+$$
+
+
+
+$$
+c^{T}x \ge  μ.\tag{29.48}
+$$
 
 <a id="b47"></a>
 
@@ -211,12 +285,12 @@ We can multiply (29.48) through by −1 and rewrite (29.47)–(29.48) as
 <a id="b48"></a>
 
 $$
-\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}x\le\begin{pmatrix}b\\-\mu\end{pmatrix}.\tag{29.49}
+\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}x\le\begin{bmatrix}b\\-\mu\end{bmatrix}.\tag{29.49}
 $$
 
 <a id="b49"></a>
 
-Here, $\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}$ denotes an (<em>m</em>+1)×<em>n</em> matrix, <em>x</em> is an <em>n</em>-vector, and $\begin{pmatrix}b\\-\mu\end{pmatrix}$ denotes an (<em>m</em> + 1)-vector.
+Here, $\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}$ denotes an (<em>m</em>+1)×<em>n</em> matrix, <em>x</em> is an <em>n</em>-vector, and $\begin{bmatrix}b\\-\mu\end{bmatrix}$ denotes an (<em>m</em> + 1)-vector.
 
 <a id="b50"></a>
 
@@ -224,22 +298,22 @@ We claim that if there is a feasible solution <span style="text-decoration:overl
 
 <a id="b51"></a>
 
-It therefore remains to show that the augmented primal has a feasible solution. Suppose, for the purpose of contradiction, that the augmented primal is infeasible, which means that there is no <em>v</em> ∈ ℝ<sup><em>n</em></sup> such that $\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}v\le\begin{pmatrix}b\\-\mu\end{pmatrix}$. We can apply Farkas’s lemma, [Lemma 29.3](clrs-29-3.md#b40), to inequalty (29.49) with
+It therefore remains to show that the augmented primal has a feasible solution. Suppose, for the purpose of contradiction, that the augmented primal is infeasible, which means that there is no <em>v</em> ∈ ℝ<sup><em>n</em></sup> such that $\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}v\le\begin{bmatrix}b\\-\mu\end{bmatrix}$. We can apply Farkas’s lemma, [Lemma 29.3](clrs-29-3.md#b40), to inequalty (29.49) with
 
 <a id="b52"></a>
 
 $$
-M=\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}\quad\text{and}\quad g=\begin{pmatrix}b\\-\mu\end{pmatrix}.
+M=\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}\quad\text{and}\quad g=\begin{bmatrix}b\\-\mu\end{bmatrix}.
 $$
 
 <a id="b53"></a>
 
-Because the augmented primal is infeasible, condition 1 of Farkas’s lemma does not hold. Therefore, condition 2 must apply, so that there must exist a <em>w</em> ∈ ℝ<sup><em>m</em>+1</sup> such that <em>w</em> ≥ 0, <em>w</em><sup>T</sup><em>M</em> = 0, and <em>w</em><sup>T</sup><em>g</em> &lt; 0. Let’s write <em>w</em> as $w=\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}$ for some <span style="text-decoration:overline"><em>y</em></span> ∈ ℝ<sup><em>m</em></sup> and <em>λ</em> ∈ ℝ, where <span style="text-decoration:overline"><em>y</em></span> ≥ 0 and <em>λ</em> ≥ 0. Substituting for <em>w</em>, <em>M</em>, and <em>g</em> in condition 2 gives
+Because the augmented primal is infeasible, condition 1 of Farkas’s lemma does not hold. Therefore, condition 2 must apply, so that there must exist a <em>w</em> ∈ ℝ<sup><em>m</em>+1</sup> such that <em>w</em> ≥ 0, <em>w</em><sup>T</sup><em>M</em> = 0, and <em>w</em><sup>T</sup><em>g</em> &lt; 0. Let’s write <em>w</em> as $w=\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}$ for some <span style="text-decoration:overline"><em>y</em></span> ∈ ℝ<sup><em>m</em></sup> and <em>λ</em> ∈ ℝ, where <span style="text-decoration:overline"><em>y</em></span> ≥ 0 and <em>λ</em> ≥ 0. Substituting for <em>w</em>, <em>M</em>, and <em>g</em> in condition 2 gives
 
 <a id="b54"></a>
 
 $$
-\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}^{\mathrm T}\begin{pmatrix}A\\-c^{\mathrm T}\end{pmatrix}=0\quad\text{and}\quad\begin{pmatrix}\bar{y}\\\lambda\end{pmatrix}^{\mathrm T}\begin{pmatrix}b\\-\mu\end{pmatrix}<0.
+\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}^{\mathrm T}\begin{bmatrix}A\\-c^{\mathrm T}\end{bmatrix}=0\quad\text{and}\quad\begin{bmatrix}\bar{y}\\\lambda\end{bmatrix}^{\mathrm T}\begin{bmatrix}b\\-\mu\end{bmatrix}<0.
 $$
 
 <a id="b55"></a>
@@ -272,7 +346,9 @@ We’ll now construct a dual feasible solution <em>y</em>′ with an objective v
 
 <a id="b61"></a>
 
-$\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\mathrm T}A+\epsilon\bar y^{\mathrm T}A\\&=(y^*)^{\mathrm T}A&&\text{(by (29.51))}\\&\ge c^{\mathrm T}&&\text{(because }y^*\text{ is feasible)},\end{aligned}$
+$$
+\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\mathrm T}A+\epsilon\bar y^{\mathrm T}A\\&=(y^*)^{\mathrm T}A&&\text{(by (29.51))}\\&\ge c^{\mathrm T}&&\text{(because }y^*\text{ is feasible)},\end{aligned}
+$$
 
 <a id="b62"></a>
 
@@ -280,7 +356,9 @@ $\begin{aligned}(y')^{\mathrm T}A&=(y^*+\epsilon\bar y)^{\mathrm T}A\\&=(y^*)^{\
 
 <a id="b63"></a>
 
-$\begin{aligned}b^{\mathrm T}y'&=b^{\mathrm T}(y^*+\epsilon\bar y)\\&=b^{\mathrm T}y^*+\epsilon b^{\mathrm T}\bar y\\&<b^{\mathrm T}y^*,\end{aligned}$
+$$
+\begin{aligned}b^{\mathrm T}y'&=b^{\mathrm T}(y^*+\epsilon\bar y)\\&=b^{\mathrm T}y^*+\epsilon b^{\mathrm T}\bar y\\&<b^{\mathrm T}y^*,\end{aligned}
+$$
 
 <a id="b64"></a>
 
@@ -293,7 +371,7 @@ We now consider the second case, where <em>λ</em> &gt; 0. In this case, we can 
 <a id="b66"></a>
 
 $$
-(\bar y^{\mathrm T}/\lambda)A-(\lambda/\lambda)c^{\mathrm T}=0\quad\text{and}\quad(\bar y^{\mathrm T}/\lambda)b-(\lambda/\lambda)\mu<0\,.\tag{29.52}
+\left(\frac{\bar y^{\mathrm T}}{\lambda}\right)A-\left(\frac{\lambda}{\lambda}\right)c^{\mathrm T}=0\quad\text{and}\quad\left(\frac{\bar y^{\mathrm T}}{\lambda}\right)b-\left(\frac{\lambda}{\lambda}\right)\mu<0\,.\tag{29.52}
 $$
 
 <a id="b67"></a>
@@ -302,7 +380,9 @@ Now set <em>y</em>′ = <span style="text-decoration:overline"><em>y</em></span>
 
 <a id="b68"></a>
 
-$(y')^{\mathrm T}A=c^{\mathrm T}\quad\text{and}\quad (y')^{\mathrm T}b<\mu\,.$
+$$
+(y')^{\mathrm T}A=c^{\mathrm T}\quad\text{and}\quad (y')^{\mathrm T}b<\mu\,.
+$$
 
 <a id="b69"></a>
 

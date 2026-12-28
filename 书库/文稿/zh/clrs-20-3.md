@@ -14,7 +14,9 @@
 
 <a id="b2"></a>
 
-$E_\pi=\{(v.\pi,v):v\in V\ \text{且}\ v.\pi\ne\mathrm{NIL}\}\,.$
+$$
+E_\pi=\{(v.\pi,v):v\in V\ \text{且}\ v.\pi\ne\mathrm{NIL}\}\,.
+$$
 
 <a id="b3"></a>
 
@@ -34,7 +36,9 @@ $E_\pi=\{(v.\pi,v):v\in V\ \text{且}\ v.\pi\ne\mathrm{NIL}\}\,.$
 
 <a id="b7"></a>
 
-u.d &lt; u.f.  (20.4)
+$$
+u.d < u.f.\tag{20.4}
+$$
 
 <a id="b8"></a>
 

@@ -8,4 +8,6 @@ The three multiplications needed are ac, bd, and (a + b)(c + d) = ac + ad + bc +
 
 <a id="b1"></a>
 
-ad + bc.
+$$
+ad + bc .
+$$

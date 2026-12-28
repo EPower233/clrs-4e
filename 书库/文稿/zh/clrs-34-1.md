@@ -102,7 +102,9 @@
 
 <a id="b24"></a>
 
-$L=\{x_1x_2:x_1\in L_1\ \text{且}\ x_2\in L_2\}\,.$
+$$
+L=\{x_1x_2:x_1\in L_1\ \text{且}\ x_2\in L_2\}\,.
+$$
 
 <a id="b25"></a>
 
@@ -110,7 +112,9 @@ $L=\{x_1x_2:x_1\in L_1\ \text{且}\ x_2\in L_2\}\,.$
 
 <a id="b26"></a>
 
-$L^*=\{\varepsilon\}\cup L\cup L^2\cup L^3\cup\cdots,$
+$$
+L^*=\{\varepsilon\}\cup L\cup L^2\cup L^3\cup\cdots,
+$$
 
 <a id="b27"></a>
 
@@ -122,7 +126,9 @@ $L^*=\{\varepsilon\}\cup L\cup L^2\cup L^3\cup\cdots,$
 
 <a id="b29"></a>
 
-$L=\{x\in\Sigma^*:Q(x)=1\}\,.$
+$$
+L=\{x\in\Sigma^*:Q(x)=1\}\,.
+$$
 
 <a id="b30"></a>
 

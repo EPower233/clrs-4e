@@ -38,7 +38,9 @@ Let <em>T</em><sub>1</sub>(<em>n</em>) be the (worst-case) work of P-NAIVE-MERGE
 
 <a id="b5"></a>
 
-<em>T</em><sub>∞</sub>(<em>n</em>) = <em>T</em><sub>∞</sub>(<em>n</em>/2) + Θ(<em>n</em>)<br>= Θ(<em>n</em>),
+$$
+\begin{aligned}T_{\infty }(n) &= T_{\infty }\left(\frac{n}{2}\right) + \Theta (n)\\&= \Theta (n),\allowbreak\end{aligned}
+$$
 
 <a id="b6"></a>
 
@@ -167,7 +169,9 @@ Because the two recursive spawns operate logically in parallel, only one of them
 
 <a id="b29"></a>
 
-<em>n</em><sub>1</sub>/2 + <em>n</em><sub>2</sub> = (2<em>n</em><sub>1</sub> + 4<em>n</em><sub>2</sub>)/4<br>≤ (3<em>n</em><sub>1</sub> + 3<em>n</em><sub>2</sub>)/4 (since <em>n</em><sub>2</sub> ≤ <em>n</em><sub>1</sub>)<br>= 3<em>n</em>/4,
+$$
+\begin{aligned}\frac{n_1}2+n_2&=\frac{2n_1+4n_2}4\\&\le\frac{3n_1+3n_2}4\quad(\text{since }n_2\le n_1)\\&=\frac{3n}4,\end{aligned}
+$$
 
 <a id="b30"></a>
 
@@ -179,7 +183,9 @@ The worst-case span of P-MERGE-AUX can therefore be described by the following r
 
 <a id="b32"></a>
 
-T<sub>∞</sub>(n) = T<sub>∞</sub>(3n/4) + Θ(lg n) :  (26.7)
+$$
+T_{\infty }(n) = T_{\infty }\left(\frac{3n}{4}\right) + \Theta (\lg n) :\tag{26.7}
+$$
 
 <a id="b33"></a>
 
@@ -191,7 +197,9 @@ Now let’s verify that the work <em>T</em><sub>1</sub>(<em>n</em>) of P-MERGE-A
 
 <a id="b35"></a>
 
-T<sub>1</sub>(n) = T<sub>1</sub>(αn) + T<sub>1</sub>((1 − α)n) + Θ(lg n),  (26.8)
+$$
+T_{1}(n) = T_{1}(\alpha n) + T_{1}((1 - \alpha )n) + \Theta (\lg  n),\allowbreak \tag{26.8}
+$$
 
 <a id="b36"></a>
 
@@ -219,7 +227,9 @@ The “heavy lifting” is done. Now that we have determined the work and span o
 
 <a id="b42"></a>
 
-<em>T</em><sub>1</sub>(<em>n</em>) = 2<em>T</em><sub>1</sub>(<em>n</em>/2) + Θ(<em>n</em>)
+$$
+T_{1}(n) = 2T_{1}\left(\frac{n}{2}\right) + \Theta (n)
+$$
 
 <a id="b43"></a>
 
@@ -227,7 +237,9 @@ for the work of P-MERGE-SORT, and we obtain the recurrence
 
 <a id="b44"></a>
 
-<em>T</em><sub>∞</sub>(<em>n</em>) = <em>T</em><sub>∞</sub>(<em>n</em>/2) + Θ(lg<sup>2</sup> <em>n</em>)
+$$
+T_{\infty }(n) = T_{\infty }\left(\frac{n}{2}\right) + \Theta (\lg ^{2} n)
+$$
 
 <a id="b45"></a>
 
@@ -239,7 +251,9 @@ Parallel merging gives P-MERGE-SORT a parallelism advantage over P-NAIVE-MERGE-S
 
 <a id="b47"></a>
 
-<em>T</em><sub>1</sub>(<em>n</em>)/<em>T</em><sub>∞</sub>(<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)/Θ(lg<sup>3</sup> <em>n</em>)<br>= Θ(<em>n</em>/lg<sup>2</sup> <em>n</em>),
+$$
+\begin{aligned}\frac{T_{1}(n)}{T_{\infty }(n)} &= \frac{\Theta (n \lg n)}{\Theta (\lg ^{3} n)}\\&= \Theta \left(\frac{n}{\lg ^{2} n}\right),\end{aligned}
+$$
 
 <a id="b48"></a>
 

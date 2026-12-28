@@ -8,7 +8,9 @@ Source pages 266–267 · [中文](../zh/clrs-sup-2-s-11-1.md) · [目录](../�
 
 <a id="b1"></a>
 
-Pr {X ≥ p + 1} ≤ (1/2)<sup>(p+1)−1</sup> = 2<sup>−p</sup>.
+$$
+\Pr \{ X \ge p + 1\} \le \left(\frac{1}{2}\right)^{(p+1)-1} = 2^{-p} .
+$$
 
 <a id="b2"></a>
 
@@ -16,7 +18,9 @@ Pr {X ≥ p + 1} ≤ (1/2)<sup>(p+1)−1</sup> = 2<sup>−p</sup>.
 
 <a id="b3"></a>
 
-(2<sup>lg n</sup>)<sup>−2</sup> = n<sup>−2</sup> = 1/n<sup>2</sup>.
+$$
+(2^{\lg n})^{-2} = n^{-2} = \frac{1}{n^{2}} .
+$$
 
 <a id="b4"></a>
 
@@ -24,7 +28,9 @@ We must deal with the possibility that 2 lg n is not an integer, however. Then t
 
 <a id="b5"></a>
 
-2<sup>−⌊2lg n⌋</sup> &lt; 2<sup>−(2lg n−1)</sup> = 2/n<sup>2</sup> = O(1/n<sup>2</sup>).
+$$
+2^{-\lfloor 2\lg n\rfloor } < 2^{-(2\lg n-1)} = \frac{2}{n^{2}} = O\left(\frac{1}{n^{2}}\right) .
+$$
 
 <a id="b6"></a>
 
@@ -33,7 +39,7 @@ We must deal with the possibility that 2 lg n is not an integer, however. Then t
 <a id="b7"></a>
 
 $$
-\begin{aligned}\Pr\{A\}&\le\Pr\{A_{1}\}+\Pr\{A_{2}\}+\cdots+\Pr\{A_{n}\}\\&\le n\cdot O(1/n^{2})\\&=O(1/n).\end{aligned}
+\begin{aligned}\Pr\{A\}&\le\Pr\{A_{1}\}+\Pr\{A_{2}\}+\cdots+\Pr\{A_{n}\}\\&\le n\cdot O\left(\frac{1}{n^{2}}\right)\\&=O\left(\frac{1}{n}\right).\end{aligned}
 $$
 
 <a id="b8"></a>
@@ -52,7 +58,9 @@ Since X takes on exactly one value, we have that <math style="font-family:Cambri
 
 <a id="b11"></a>
 
-<math style="font-family:Cambria Math,math;font-size:1em"><mi mathvariant="normal">Pr</mi><mo stretchy="false" lspace="0" rspace="0">{</mo><mi>X</mi><mo>≤</mo><mo stretchy="false" lspace="0" rspace="0">⌈</mo><mn>2</mn><mspace width=".15em"></mspace><mi mathvariant="normal">lg</mi><mspace width=".15em"></mspace><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">⌉</mo><mo stretchy="false" lspace="0" rspace="0">}</mo><mo>≤</mo><mn>1</mn></math><math style="font-family:Cambria Math,math;font-size:1em"><mspace width=".22em"></mspace><mtext>and</mtext><mspace width=".15em"></mspace><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mo stretchy="false" lspace="0" rspace="0">⌈</mo><mn>2</mn><mspace width=".15em"></mspace><mi mathvariant="normal">lg</mi><mspace width=".15em"></mspace><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">⌉</mo><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup></math><math style="font-family:Cambria Math,math;font-size:1em"><mi mathvariant="normal">Pr</mi><mo stretchy="false" lspace="0" rspace="0">{</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" lspace="0" rspace="0">}</mo></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">≤</mo><mi mathvariant="normal">Pr</mi><mo stretchy="false" lspace="0" rspace="0">{</mo><mi>X</mi><mo>&gt;</mo><mn>2</mn><mspace width=".15em"></mspace><mi mathvariant="normal">lg</mi><mspace width=".15em"></mspace><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">}</mo><mo>=</mo></math>
+$$
+\Pr \{ X\le \lceil 2\,\lg \,n\rceil \} \le 1\allowbreak \,\text{and}\,{\sum }_{k=\lceil 2\,\lg \,n\rceil +1}^{n}\allowbreak \Pr \{ X=k\} \allowbreak \le \Pr \{ X>2\,\lg \,n\} =
+$$
 
 <a id="b12"></a>
 
@@ -61,5 +69,5 @@ O(1/n), by part (c). Therefore,
 <a id="b13"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X]&\le\lceil2\lg n\rceil\cdot1+n\cdot O(1/n)\\&=\lceil2\lg n\rceil+O(1)\\&=O(\lg n).\end{aligned}
+\begin{aligned}\mathrm{E}[X]&\le\lceil2\lg n\rceil\cdot1+n\cdot O\left(\frac{1}{n}\right)\\&=\lceil2\lg n\rceil+O(1)\\&=O(\lg n).\end{aligned}
 $$

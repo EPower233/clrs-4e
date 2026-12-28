@@ -20,7 +20,9 @@ b. 若直接将两个表的归并过程扩展为一次归并所有表，则需 �
 
 <a id="b4"></a>
 
-Θ(n lg(n/k)).
+$$
+\Theta \left(n \lg \left(\frac{n}{k}\right)\right) .
+$$
 
 <a id="b5"></a>
 

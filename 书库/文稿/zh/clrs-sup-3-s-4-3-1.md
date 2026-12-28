@@ -8,7 +8,9 @@ a. 我们猜测，存在某个常数 c &gt; 0，使得 T(n) ≤ cn<sup>2</sup>�
 
 <a id="b1"></a>
 
-T(n) = T(n − 1) + n
+$$
+T(n) = T(n - 1) + n
+$$
 
 <a id="b2"></a>
 
@@ -31,7 +33,7 @@ b. 我们猜测 T(n) = c lg n，其中 c 是 Θ(1) 项中的常数。有
 <a id="b6"></a>
 
 $$
-\begin{aligned}T(n)&=T(n/2)+c\\&=c\lg(n/2)+c\\&=c\lg n-c+c\\&=c\lg n.\end{aligned}
+\begin{aligned}T(n)&=T\left(\frac{n}{2}\right)+c\\&=c\lg\left(\frac{n}{2}\right)+c\\&=c\lg n-c+c\\&=c\lg n.\end{aligned}
 $$
 
 <a id="b7"></a>
@@ -45,7 +47,7 @@ c. 我们猜测 T(n) = n lg n。有
 <a id="b9"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2)+n\\&=2((n/2)\lg(n/2))+n\\&=n\lg(n/2)+n\\&=n\lg n-n+n\\&=n\lg n.\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}\right)+n\\&=2\left(\left(\frac{n}{2}\right)\lg\left(\frac{n}{2}\right)\right)+n\\&=n\lg\left(\frac{n}{2}\right)+n\\&=n\lg n-n+n\\&=n\lg n.\end{aligned}
 $$
 
 <a id="b10"></a>
@@ -59,7 +61,7 @@ d. 下面将证明，当 c = 20 且 n ≥ 917 时，有 T(n) ≤ cn lg n。（c 
 <a id="b12"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/2+17)+n\\&=2(c(n/2+17)\lg(n/2+17))+n\\&=cn\lg(n/2+17)+34c\lg(n/2+17)+n\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{2}+17\right)+n\\&=2\left(c\left(\frac{n}{2}+17\right)\lg\left(\frac{n}{2}+17\right)\right)+n\\&=cn\lg\left(\frac{n}{2}+17\right)+34c\lg\left(\frac{n}{2}+17\right)+n\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -69,16 +71,18 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}&=cn\lg n-cn\lg(4/3)+34c\lg n+n\\&=cn\lg n+(34c\lg n-n(c\lg(4/3)-1))\\&\le cn\lg n\end{aligned}
+\begin{aligned}&=cn\lg n-cn\lg\left(\frac{4}{3}\right)+34c\lg n+n\\&=cn\lg n+\left(34c\lg n-n\left(c\lg\left(\frac{4}{3}\right)-1\right)\right)\\&\le cn\lg n\end{aligned}
 $$
 
 <a id="b15"></a>
 
-条件是 34c lg n ≤ n(c lg(4/3) − 1)。若选取 c = 20，则该不等式对所有 n ≥ 917 成立。（注意，要使某个 n<sub>0</sub> 存在，使得对所有 n ≥ n<sub>0</sub> 都有这个不等式成立，就必须选择 c 使得 c lg(4/3) − 1 &gt; 0，即 c &gt;
+条件是 34c lg n ≤ n(c lg(4/3) − 1)。若选取 c = 20，则该不等式对所有 n ≥ 917 成立。注意，要使某个 n<sub>0</sub> 存在，使得对所有 n ≥ n<sub>0</sub> 都有这个不等式成立，就必须选择 c 使得 c lg(4/3) − 1 &gt; 0，即
 
 <a id="b16"></a>
 
-1/ lg(4/3) ≈ 3.476.)
+$$
+c>\frac{1}{\lg\!\left(\frac43\right)}\approx3.476.
+$$
 
 <a id="b17"></a>
 
@@ -87,16 +91,20 @@ e. 设 c 是 Θ(n) 项中的常数。我们只需证明上界 O(n)，因为下�
 <a id="b18"></a>
 
 $$
-\begin{aligned}T(n)&=2T(n/3)+cn\\&\le2dn/3+cn\end{aligned}
+\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\end{aligned}
 $$
 
 <a id="b19"></a>
 
-= n(2d/3 + c)
+$$
+= n\left(\frac{2d}{3} + c\right)
+$$
 
 <a id="b20"></a>
 
-≤ dn
+$$
+\le  dn
+$$
 
 <a id="b21"></a>
 
@@ -113,7 +121,7 @@ f. 设 c 是 Θ(n) 项中的常数。我们猜测 T(n) = dn<sup>2</sup> − d′
 <a id="b24"></a>
 
 $$
-\begin{aligned}T(n)&\le 4T(n/2)+cn\\&=4(d(n/2)^2-d'n/2)+cn\\&=dn^2-2d'n+cn\\&\le dn^2-d'n\end{aligned}
+\begin{aligned}T(n)&\le 4T\left(\frac{n}{2}\right)+cn\\&=4\left(d\left(\frac{n}{2}\right)^2-\frac{d'n}{2}\right)+cn\\&=dn^2-2d'n+cn\\&\le dn^2-d'n\end{aligned}
 $$
 
 <a id="b25"></a>

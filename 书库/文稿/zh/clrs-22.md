@@ -134,11 +134,15 @@ $$
 
 <a id="b31"></a>
 
-<em>V</em><sub>π</sub> = {<em>v</em> ∈ <em>V</em> : <em>v</em>.π ≠ NIL} ∪ {<em>s</em>},
+$$
+V_{\pi } = \{ v \in  V : v.\pi  \ne  \mathrm{NIL}\}  ∪ \{ s\} ,\allowbreak
+$$
 
 <a id="b32"></a>
 
-<em>E</em><sub>π</sub> = {(<em>v</em>.π, <em>v</em>) ∈ <em>E</em> : <em>v</em> ∈ <em>V</em><sub>π</sub> − {<em>s</em>}}.
+$$
+E_{\pi } = \{ (v.\pi ,\allowbreak  v) \in  E : v \in  V_{\pi } - \{ s\} \} .
+$$
 
 <a id="b33"></a>
 

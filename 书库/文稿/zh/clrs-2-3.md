@@ -159,7 +159,7 @@ MERGE-SORT(A, p, r)
 <a id="b28"></a>
 
 $$
-T(n)=\begin{cases}\Theta(1)&\text{若 }n<n_0\,,\\D(n)+aT(n/b)+C(n)&\text{其他情况}\,.\end{cases}
+T(n)=\begin{cases}\Theta(1)&\text{若 }n<n_0\,,\\D(n)+aT\left(\frac{n}{b}\right)+C(n)&\text{其他情况}\,.\end{cases}
 $$
 
 <a id="b29"></a>
@@ -180,11 +180,11 @@ $$
 
 <a id="b33"></a>
 
-我们还约定省略递归式的基本情形，[第 4 章](clrs-4.md)也会更详细地讨论这一点。原因在于，基本情形几乎总是 <em>T</em>
+我们还约定省略递归式的基本情形，[第 4 章](clrs-4.md)也会更详细地讨论这一点。
 
 <a id="b34"></a>
 
-(<em>n</em>) = Θ(1)，其成立条件为对某个常量 <em>n</em><sub>0</sub> &gt; 0 有 <em>n</em> &lt; <em>n</em><sub>0</sub>。这是因为算法在规模为常量的输入上的运行时间是常量。采用这个约定，可以省去许多不必要的书写。
+原因在于，基本情形几乎总是 <em>T</em>(<em>n</em>) = Θ(1)，其成立条件为对某个常量 <em>n</em><sub>0</sub> &gt; 0 有 <em>n</em> &lt; <em>n</em><sub>0</sub>。这是因为算法在规模为常量的输入上的运行时间是常量。采用这个约定，可以省去许多不必要的书写。
 
 <a id="b35"></a>
 
@@ -213,7 +213,7 @@ $$
 <a id="b41"></a>
 
 $$
-T(n)=2T(n/2)+\Theta(n)\,.\tag{2.3}
+T(n)=2T\left(\frac{n}{2}\right)+\Theta(n)\,.\tag{2.3}
 $$
 
 <a id="b42"></a>
@@ -227,7 +227,7 @@ $$
 <a id="b44"></a>
 
 $$
-T(n)=\begin{cases}c_1&\text{若 }n=1\,,\\2T(n/2)+c_2n&\text{若 }n>1\,,\end{cases}\tag{2.4}
+T(n)=\begin{cases}c_1&\text{若 }n=1\,,\\2T\left(\frac{n}{2}\right)+c_2n&\text{若 }n>1\,,\end{cases}\tag{2.4}
 $$
 
 <a id="b45"></a>
@@ -287,12 +287,14 @@ $$
 <a id="b57"></a>
 
 $$
-T(n)=\begin{cases}2&\text{若 }n=2\,,\\2T(n/2)+n&\text{若 }n>2\end{cases}
+T(n)=\begin{cases}2&\text{若 }n=2\,,\\2T\left(\frac{n}{2}\right)+n&\text{若 }n>2\end{cases}
 $$
 
 <a id="b58"></a>
 
-$\text{的解为 }T(n)=n\lg n\text{。}$
+$$
+\text{的解为 }T(n)=n\lg n\text{。}
+$$
 
 <a id="b59"></a>
 

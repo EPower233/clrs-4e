@@ -66,7 +66,9 @@ The integers partition into <em>n</em> equivalence classes according to their re
 
 <a id="b15"></a>
 
-\[<em>a</em>\]<sub><em>n</em></sub> = {<em>a</em> + <em>kn</em> : <em>k</em> ∈ ℤ}.
+$$
+[a]_{n} = \{ a + kn : k \in  \mathbb{Z} \} .
+$$
 
 <a id="b16"></a>
 
@@ -74,7 +76,9 @@ For example, [\[3\]](clrs-bibliography.md#b2)<sub>7</sub> = {…, –11, –4, 3
 
 <a id="b17"></a>
 
-ℤ<sub>n</sub> = {\[a\]<sub>n</sub> : 0 ≤ a ≤ n − 1}.  (31.1)
+$$
+\mathbb{Z} _{n} = \{ [a]_{n} : 0 \le  a \le  n - 1\} .\tag{31.1}
+$$
 
 <a id="b18"></a>
 
@@ -82,7 +86,9 @@ When you see the definition
 
 <a id="b19"></a>
 
-ℤ<sub>n</sub> = {0, 1, …, n − 1},  (31.2)
+$$
+\mathbb{Z} _{n} = \{ 0,\allowbreak  1,\allowbreak  \ldots ,\allowbreak  n - 1\} ,\allowbreak \tag{31.2}
+$$
 
 <a id="b20"></a>
 
@@ -102,7 +108,9 @@ An important property of common divisors is that
 
 <a id="b24"></a>
 
-if d ∣ a and d ∣ b, then d ∣ (a + b) and d ∣ (a − b).  (31.3)
+$$
+if d ∣ a \mathrm{and} d ∣ b,\allowbreak  \mathrm{then} d ∣ (a + b) \mathrm{and} d ∣ (a - b).\tag{31.3}
+$$
 
 <a id="b25"></a>
 
@@ -110,7 +118,9 @@ More generally, for any integers <em>x</em> and <em>y</em>,
 
 <a id="b26"></a>
 
-if d ∣ a and d ∣ b, then d ∣ (ax + by).  (31.4)
+$$
+if d ∣ a \mathrm{and} d ∣ b,\allowbreak  \mathrm{then} d ∣ (ax + by).\tag{31.4}
+$$
 
 <a id="b27"></a>
 
@@ -118,7 +128,9 @@ Also, if <em>a</em> | <em>b</em>, then either |<em>a</em>| ≤ |<em>b</em>| or <
 
 <a id="b28"></a>
 
-if a ∣ b and b ∣ a, then a = ±b.  (31.5)
+$$
+if a ∣ b \mathrm{and} b ∣ a,\allowbreak  \mathrm{then} a = ±b.\tag{31.5}
+$$
 
 <a id="b29"></a>
 
@@ -130,7 +142,33 @@ The <strong><em>greatest common divisor</em></strong> of two integers <em>a</em>
 
 <a id="b31"></a>
 
-gcd(a, b) = gcd(b, a),  (31.6)<br>gcd(a, b) = gcd(−a, b),  (31.7)<br>gcd(a, b) = gcd(|a|, |b|),  (31.8)<br>gcd(a, 0) = |a|,  (31.9)<br>gcd(a, ka) = |a| for any k ∈ ℤ.  (31.10)
+$$
+\gcd (a,\allowbreak  b) = \gcd (b,\allowbreak  a),\allowbreak \tag{31.6}
+$$
+
+
+
+$$
+\gcd (a,\allowbreak  b) = \gcd (-a,\allowbreak  b),\allowbreak \tag{31.7}
+$$
+
+
+
+$$
+\gcd (a,\allowbreak  b) = \gcd (|a|,\allowbreak  |b|),\allowbreak \tag{31.8}
+$$
+
+
+
+$$
+\gcd (a,\allowbreak  0) = |a|,\allowbreak \tag{31.9}
+$$
+
+
+
+$$
+\gcd (a,\allowbreak  ka) = |a|\quad \mathrm{for} \mathrm{any} k \in  \mathbb{Z} .\tag{31.10}
+$$
 
 <a id="b32"></a>
 
@@ -150,7 +188,9 @@ If <em>a</em> and <em>b</em> are any integers, not both zero, then gcd(<em>a</em
 
 <a id="b36"></a>
 
-<em>a</em> mod <em>s</em> = <em>a</em> – <em>qs</em><br>= <em>a</em> – <em>q</em>(<em>ax</em> + <em>by</em>)<br>= <em>a</em> (1 – <em>qx</em>) + <em>b</em> (–<em>qy</em>),
+$$
+\begin{aligned}a \bmod  s &= a - qs\\&= a - q(ax + by)\\&= a (1 - qx) + b (-qy),\allowbreak\end{aligned}
+$$
 
 <a id="b37"></a>
 
@@ -182,7 +222,9 @@ For all integers <em>a</em> and <em>b</em> and any nonnegative integer <em>n</em
 
 <a id="b44"></a>
 
-gcd(<em>an</em>, <em>bn</em>) = <em>n</em> gcd(<em>a</em>, <em>b</em>).
+$$
+\gcd (an,\allowbreak  bn) = n \gcd (a,\allowbreak  b).
+$$
 
 <a id="b45"></a>
 
@@ -222,7 +264,9 @@ For any integers <em>a</em>, <em>b</em>, and <em>p</em>, we have gcd(<em>ab</em>
 
 <a id="b54"></a>
 
-<em>ax</em> + <em>py</em> = 1,<br><em>bx</em>′ + <em>py</em>′ = 1.
+$$
+\begin{aligned}ax + py &= 1,\allowbreak\\bx' + py' &= 1.\end{aligned}
+$$
 
 <a id="b55"></a>
 
@@ -286,7 +330,9 @@ There is exactly one way to write any composite integer <em>a</em> as a product 
 
 <a id="b70"></a>
 
-a = p<sub>1</sub><sup>e<sub>1</sub></sup> p<sub>2</sub><sup>e<sub>2</sub></sup> ⋯ p<sub>r</sub><sup>e<sub>r</sub></sup>,
+$$
+a = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots  p_{r}^{e_{r}},\allowbreak
+$$
 
 <a id="b71"></a>
 
@@ -326,7 +372,9 @@ As an example, the unique prime factorization of the number 6000 is 2<sup>4</sup
 
 <a id="b80"></a>
 
-(<em>a</em> + <em>b</em>)<sup><em>p</em></sup> = <em>a</em><sup><em>p</em></sup> + <em>b</em><sup><em>p</em></sup> (mod <em>p</em>).
+$$
+(a + b)^{p} = a^{p} + b^{p} (\bmod  p).
+$$
 
 <a id="b81"></a>
 
@@ -334,7 +382,9 @@ As an example, the unique prime factorization of the number 6000 is 2<sup>4</sup
 
 <a id="b82"></a>
 
-(<em>x</em> mod <em>b</em>) mod <em>a</em> = <em>x</em> mod <em>a</em>
+$$
+(x \bmod  b) \bmod  a = x \bmod  a
+$$
 
 <a id="b83"></a>
 
@@ -358,7 +408,9 @@ for any <em>x</em>. Prove, under the same assumptions, that
 
 <a id="b88"></a>
 
-gcd(<em>a</em>, gcd(<em>b</em>, <em>c</em>)) = gcd(gcd(<em>a</em>, <em>b</em>), <em>c</em>).
+$$
+\gcd (a,\allowbreak  \gcd (b,\allowbreak  c)) = \gcd (\gcd (a,\allowbreak  b),\allowbreak  c).
+$$
 
 <a id="b89"></a>
 

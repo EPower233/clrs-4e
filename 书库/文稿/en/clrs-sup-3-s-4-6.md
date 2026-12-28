@@ -48,7 +48,9 @@ We first prove that |R| ≤ ⌈n/2⌉. Since |C | is equal to n if n is even and
 
 <a id="b11"></a>
 
-|R| ≤ |C | /2 + 1 = (n − 1)/2 + 1 = ⌈n/2⌉.
+$$
+|R| \le \frac{|C |}{2} + 1 = \frac{(n - 1)}{2} + 1 = \left\lceil \frac{n}{2}\right\rceil .
+$$
 
 <a id="b12"></a>
 

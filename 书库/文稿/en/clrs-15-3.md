@@ -209,15 +209,17 @@ Let <em>C</em> be a given alphabet with frequency <em>c</em>.<em>freq</em> defin
 
 <a id="b46"></a>
 
-<strong><em>Proof</em></strong> We first show how to express the cost <em>B</em>(<em>T</em>) of tree <em>T</em> in terms of the cost <em>B</em>(<em>T</em>′) of tree <em>T</em>′, by considering the component costs in equation (15.4). For each character <em>c</em> ∈ <em>C</em> − {<em>x</em>, <em>y</em>}, we have that <em>d</em><sub><em>T</em></sub> (<em>c</em>) = <em>d</em><sub><em>T′</em></sub> (<em>c</em>), and hence <em>c</em>.<em>freq · d</em><sub><em>T</em></sub> (<em>c</em>) = <em>c</em>.<em>freq</em> · <em>d</em><sub><em>T′</em></sub> (<em>c</em>). Since <em>d</em><sub><em>T</em></sub> (<em>x</em>) = <em>d</em><sub><em>T</em></sub>
+<strong><em>Proof</em></strong> We first show how to express the cost <em>B</em>(<em>T</em>) of tree <em>T</em> in terms of the cost <em>B</em>(<em>T</em>′) of tree <em>T</em>′, by considering the component costs in equation (15.4). For each character <em>c</em> ∈ <em>C</em> − {<em>x</em>, <em>y</em>}, we have that <em>d</em><sub><em>T</em></sub> (<em>c</em>) = <em>d</em><sub><em>T′</em></sub> (<em>c</em>), and hence <em>c</em>.<em>freq · d</em><sub><em>T</em></sub> (<em>c</em>) = <em>c</em>.<em>freq</em> · <em>d</em><sub><em>T′</em></sub> (<em>c</em>).
 
 <a id="b47"></a>
 
-(<em>y</em>) = <em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1, we have
+Since <em>d</em><sub><em>T</em></sub> (<em>x</em>) = <em>d</em><sub><em>T</em></sub>(<em>y</em>) = <em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1, we have
 
 <a id="b48"></a>
 
-<em>x</em>.<em>freq</em> · <em>d</em><sub><em>T</em></sub> (<em>x</em>) + <em>y</em>.<em>freq</em> · <em>d</em><sub><em>T</em></sub> (<em>y</em>) = (<em>x</em>.<em>freq</em> + <em>y</em>.<em>freq</em>)(<em>d</em><sub><em>T′</em></sub> (<em>z</em>) + 1)<br>= <em>z</em>.<em>freq</em> · <em>d</em><sub><em>T′</em></sub>(<em>z</em>)+ (<em>x</em>.<em>freq</em> + <em>y</em>.<em>freq</em>),
+$$
+\begin{aligned}&x.\mathit{freq}\cdot d_T(x)+y.\mathit{freq}\cdot d_T(y)\\&\quad=(x.\mathit{freq}+y.\mathit{freq})(d_{T^{\prime}}(z)+1)\\&\quad=z.\mathit{freq}\cdot d_{T^{\prime}}(z)+(x.\mathit{freq}+y.\mathit{freq}),\end{aligned}
+$$
 
 <a id="b49"></a>
 
@@ -241,7 +243,9 @@ We now prove the lemma by contradiction. Suppose that <em>T</em> does not repres
 
 <a id="b54"></a>
 
-<em>B</em>(<em>T</em>‴) = <em>B</em>(<em>T</em>″) − <em>x</em>.<em>freq</em> − <em>y</em>.<em>freq</em><br>&lt; <em>B</em>(<em>T</em>) − <em>x</em>.<em>freq</em> − <em>y</em>.<em>freq</em><br>= <em>B</em>(<em>T</em>′),
+$$
+\begin{aligned}B(T''')&=B(T'')-x.\mathit{freq}-y.\mathit{freq}\\&<B(T)-x.\mathit{freq}-y.\mathit{freq}\\&=B(T'),\end{aligned}
+$$
 
 <a id="b55"></a>
 

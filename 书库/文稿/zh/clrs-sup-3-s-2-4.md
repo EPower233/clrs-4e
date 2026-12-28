@@ -103,4 +103,6 @@ COUNT-INVERSIONS(A, p, r)
 
 <a id="b15"></a>
 
-Θ(n lg n).
+$$
+\Theta (n \lg  n) .
+$$

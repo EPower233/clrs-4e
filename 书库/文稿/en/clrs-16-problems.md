@@ -84,7 +84,9 @@ We’ll analyze this rebuilding scheme using the potential method. For a node <e
 
 <a id="b19"></a>
 
-Δ(<em>x</em>) = |<em>x</em>.<em>left</em>.<em>size</em> − <em>x</em>.<em>right</em>.<em>size</em>|.
+$$
+\Delta (x) = |x.\mathrm{left}.\mathrm{size} - x.\mathrm{right}.\mathrm{size}|.
+$$
 
 <a id="b20"></a>
 

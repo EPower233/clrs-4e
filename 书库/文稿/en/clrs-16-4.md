@@ -108,7 +108,7 @@ Now, let’s see how to use the potential method. We’ll use it again in [Secti
 <a id="b21"></a>
 
 $$
-\frac{T.\mathit{size}}{T.\mathit{size}/2}=2\,,
+\frac{T.\mathit{size}}{\frac{T.\mathit{size}}{2}}=2\,,
 $$
 
 <a id="b22"></a>
@@ -117,7 +117,9 @@ until the table expands. You can see that the potential function
 
 <a id="b23"></a>
 
-Φ(T) = 2(T.num − T.size/2)  (16.4)
+$$
+\Phi (T) = 2\left(T.\mathrm{num} - \frac{T.\mathrm{size}}{2}\right)\tag{16.4}
+$$
 
 <a id="b24"></a>
 
@@ -133,7 +135,9 @@ To analyze the amortized costs of table operations, it is convenient to think in
 
 <a id="b27"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= 1 + 2<br>= 3.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= 1 + 2\\&= 3.\end{aligned}
+$$
 
 <a id="b28"></a>
 
@@ -141,7 +145,9 @@ Now, consider the change in potential when the table does expand during the <em>
 
 <a id="b29"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= <em>i</em> + (3 − <em>i</em>)<br>= 3.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= i + (3 - i)\\&= 3.\end{aligned}
+$$
 
 <a id="b30"></a>
 
@@ -222,7 +228,7 @@ What about when the load factor is less than 1/2, that is, when 1/4 ≤ <em>α</
 <a id="b49"></a>
 
 $$
-\frac{T.\mathit{size}/4}{T.\mathit{size}/4}=1\,.
+\frac{\frac{T.\mathit{size}}{4}}{\frac{T.\mathit{size}}{4}}=1\,.
 $$
 
 <a id="b50"></a>
@@ -244,7 +250,7 @@ Putting the two cases together, we get the potential function
 <a id="b54"></a>
 
 $$
-\Phi(T)=\begin{cases}2(T.\mathit{num}-T.\mathit{size}/2)&\text{if }\alpha(T)\ge 1/2\,,\\T.\mathit{size}/2-T.\mathit{num}&\text{if }\alpha(T)<1/2\,.\end{cases}\tag{16.5}
+\Phi(T)=\begin{cases}2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)&\text{if }\alpha(T)\ge \frac{1}{2}\,,\\\frac{T.\mathit{size}}{2}-T.\mathit{num}&\text{if }\alpha(T)<\frac{1}{2}\,.\end{cases}\tag{16.5}
 $$
 
 <a id="b55"></a>
@@ -282,7 +288,7 @@ In each of these cases, the actual cost <em>c</em><sub><em>i</em></sub> of the <
 <a id="b63"></a>
 
 $$
-\Phi_i=\begin{cases}2(\mathit{num}_i-\mathit{size}_i/2)&\text{if }\alpha_i\ge1/2\,,\\\mathit{size}_i/2-\mathit{num}_i&\text{if }\alpha_i<1/2\,,\end{cases}
+\Phi_i=\begin{cases}2\left(\mathit{num}_i-\frac{\mathit{size}_i}{2}\right)&\text{if }\alpha_i\ge\frac{1}{2}\,,\\\frac{\mathit{size}_i}{2}-\mathit{num}_i&\text{if }\alpha_i<\frac{1}{2}\,,\end{cases}
 $$
 
 <a id="b64"></a>
@@ -307,7 +313,9 @@ When the <em>i</em>th operation is a deletion that causes the table to contract,
 
 <a id="b69"></a>
 
-Φ<sub><em>i</em>−1</sub> = <em>size</em><sub><em>i</em>−1</sub>/2 − <em>num</em><sub><em>i</em>−1</sub><br>= <em>size</em><sub><em>i</em>−1</sub>/2 − <em>size</em><sub><em>i</em>−1</sub>/4<br>= <em>size</em><sub><em>i</em>−1</sub>/4,
+$$
+\begin{aligned}\Phi_{i-1}&=\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\\&=\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}4\\&=\frac{\mathit{size}_{i-1}}4,\end{aligned}
+$$
 
 <a id="b70"></a>
 
@@ -315,7 +323,9 @@ which also equals the actual cost <em>c</em><sub><em>i</em></sub> of deleting on
 
 <a id="b71"></a>
 
-Φ<sub><em>i</em></sub> = <em>size</em><sub><em>i</em></sub>/2 − <em>num</em><sub><em>i</em></sub><br>= 1,
+$$
+\begin{aligned}\Phi_i&=\frac{\mathit{size}_i}2-\mathit{num}_i\\&=1,\end{aligned}
+$$
 
 <a id="b72"></a>
 
@@ -323,7 +333,9 @@ giving ΔΦ<sub><em>i</em></sub> = 1 − <em>size</em><sub><em>i</em>−1</sub>/
 
 <a id="b73"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= <em>size</em><sub><em>i</em>−1</sub>/4 + (1 − <em>size</em><sub><em>i</em>−1</sub>/4)<br>= 1.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= \frac{\mathrm{size}_{i-1}}{4} + \left(1 - \frac{\mathrm{size}_{i-1}}{4}\right)\\&= 1 .\end{aligned}
+$$
 
 <a id="b74"></a>
 

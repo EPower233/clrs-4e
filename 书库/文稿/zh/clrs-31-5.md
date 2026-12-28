@@ -22,7 +22,9 @@
 
 <a id="b4"></a>
 
-a ↔ (a<sub>1</sub>, a<sub>2</sub>, …, a<sub>k</sub>),  (31.27)
+$$
+a ↔ (a_{1},\allowbreak  a_{2},\allowbreak  \ldots ,\allowbreak  a_{k}),\allowbreak \tag{31.27}
+$$
 
 <a id="b5"></a>
 
@@ -30,7 +32,9 @@ a ↔ (a<sub>1</sub>, a<sub>2</sub>, …, a<sub>k</sub>),  (31.27)
 
 <a id="b6"></a>
 
-<em>a</em><sub><em>i</em></sub> = <em>a</em> mod <em>n</em><sub><em>i</em></sub>
+$$
+a_{i} = a \bmod  n_{i}
+$$
 
 <a id="b7"></a>
 
@@ -38,7 +42,9 @@ a ↔ (a<sub>1</sub>, a<sub>2</sub>, …, a<sub>k</sub>),  (31.27)
 
 <a id="b8"></a>
 
-<em>a</em>↔(<em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, …, <em>a</em><sub><em>k</em></sub>), <em>b</em>↔(<em>b</em><sub>1</sub>, <em>b</em><sub>2</sub>, …, <em>b</em><sub><em>k</em></sub>),
+$$
+a↔(a_{1},\allowbreak  a_{2},\allowbreak  \ldots ,\allowbreak  a_{k}),\allowbreak  b↔(b_{1},\allowbreak  b_{2},\allowbreak  \ldots ,\allowbreak  b_{k}) ,
+$$
 
 <a id="b9"></a>
 
@@ -46,7 +52,21 @@ a ↔ (a<sub>1</sub>, a<sub>2</sub>, …, a<sub>k</sub>),  (31.27)
 
 <a id="b10"></a>
 
-(a + b) mod n ↔ ((a<sub>1</sub> + b<sub>1</sub>) mod n<sub>1</sub>, …, (a<sub>k</sub> + b<sub>k</sub>) mod n<sub>k</sub>),  (31.28)<br>(a − b) mod n ↔ ((a<sub>1</sub> − b<sub>1</sub>) mod n<sub>1</sub>, …, (a<sub>k</sub> − b<sub>k</sub>) mod n<sub>k</sub>),  (31.29)<br>(ab) mod n ↔ (a<sub>1</sub>b<sub>1</sub> mod n<sub>1</sub>, …, a<sub>k</sub>b<sub>k</sub> mod n<sub>k</sub>).  (31.30)
+$$
+(a + b) \bmod  n ↔ ((a_{1} + b_{1}) \bmod  n_{1},\allowbreak  \ldots ,\allowbreak  (a_{k} + b_{k}) \bmod  n_{k}),\allowbreak \tag{31.28}
+$$
+
+
+
+$$
+(a - b) \bmod  n ↔ ((a_{1} - b_{1}) \bmod  n_{1},\allowbreak  \ldots ,\allowbreak  (a_{k} - b_{k}) \bmod  n_{k}),\allowbreak \tag{31.29}
+$$
+
+
+
+$$
+(ab) \bmod  n ↔ (a_{1}b_{1} \bmod  n_{1},\allowbreak  \ldots ,\allowbreak  a_{k}b_{k} \bmod  n_{k}).\tag{31.30}
+$$
 
 <a id="b11"></a>
 
@@ -58,7 +78,9 @@ a ↔ (a<sub>1</sub>, a<sub>2</sub>, …, a<sub>k</sub>),  (31.27)
 
 <a id="b13"></a>
 
-c<sub>i</sub> = m<sub>i</sub>(m<sub>i</sub><sup>−1</sup> mod n<sub>i</sub>)  (31.31)
+$$
+c_{i} = m_{i}(m_{i}^{-1} \bmod  n_{i})\tag{31.31}
+$$
 
 <a id="b14"></a>
 
@@ -66,7 +88,9 @@ c<sub>i</sub> = m<sub>i</sub>(m<sub>i</sub><sup>−1</sup> mod n<sub>i</sub>) 
 
 <a id="b15"></a>
 
-a = (a<sub>1</sub>c<sub>1</sub> + a<sub>2</sub>c<sub>2</sub> + ⋯ + a<sub>k</sub>c<sub>k</sub>) (mod n).  (31.32)
+$$
+a = (a_{1}c_{1} + a_{2}c_{2} + \cdots  + a_{k}c_{k})\quad (\bmod  n).\tag{31.32}
+$$
 
 <a id="b16"></a>
 
@@ -74,7 +98,9 @@ a = (a<sub>1</sub>c<sub>1</sub> + a<sub>2</sub>c<sub>2</sub> + ⋯ + a<sub>k</su
 
 <a id="b17"></a>
 
-<em>c</em><sub><em>i</em></sub> ↔ (0, 0, …, 0, 1, 0, …, 0),
+$$
+c_{i} ↔ (0,\allowbreak  0,\allowbreak  \ldots ,\allowbreak  0,\allowbreak  1,\allowbreak  0,\allowbreak  \ldots ,\allowbreak  0) ,
+$$
 
 <a id="b18"></a>
 
@@ -82,7 +108,9 @@ a = (a<sub>1</sub>c<sub>1</sub> + a<sub>2</sub>c<sub>2</sub> + ⋯ + a<sub>k</su
 
 <a id="b19"></a>
 
-a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</sub>(m<sub>i</sub><sup>−1</sup> mod n<sub>i</sub>) (mod n<sub>i</sub>)<br>= a<sub>i</sub> (mod n<sub>i</sub>),
+$$
+\begin{aligned}a &= a_{i}c_{i}\quad (\bmod  n_{i})\\&= a_{i}m_{i}(m_{i}^{-1} \bmod  n_{i})\quad (\bmod  n_{i})\\&= a_{i}\quad (\bmod  n_{i}),\allowbreak\end{aligned}
+$$
 
 <a id="b20"></a>
 
@@ -102,7 +130,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b24"></a>
 
-<em>x</em> = <em>a</em><sub><em>i</em></sub> (mod <em>n</em><sub><em>i</em></sub>),
+$$
+x = a_{i} (\bmod  n_{i}),\allowbreak
+$$
 
 <a id="b25"></a>
 
@@ -122,7 +152,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b29"></a>
 
-<em>x</em> = <em>a</em> (mod <em>n</em>). ▪
+$$
+x = a (\bmod  n). \blacksquare
+$$
 
 <a id="b30"></a>
 
@@ -130,7 +162,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b31"></a>
 
-<em>a</em> = 2 (mod 5),<br><em>a</em> = 3 (mod 13),
+$$
+\begin{aligned}a &= 2 (\bmod  5),\allowbreak\\a &= 3 (\bmod  13),\allowbreak\end{aligned}
+$$
 
 <a id="b32"></a>
 
@@ -138,7 +172,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b33"></a>
 
-<em>c</em><sub>1</sub> = 13 · (2 mod 5) = 26,<br><em>c</em><sub>2</sub> = 5 · (8 mod 13) = 40,
+$$
+\begin{aligned}c_{1} &= 13 \cdot  (2 \bmod  5) = 26,\allowbreak\\c_{2} &= 5 \cdot  (8 \bmod  13) = 40,\allowbreak\end{aligned}
+$$
 
 <a id="b34"></a>
 
@@ -146,7 +182,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b35"></a>
 
-<em>a</em> = 2 · 26 + 3 · 40 (mod 65)<br>= 52 + 120 (mod 65)<br>= 42 (mod 65).
+$$
+\begin{aligned}a &= 2 \cdot  26 + 3 \cdot  40 (\bmod  65)\\&= 52 + 120 (\bmod  65)\\&= 42 (\bmod  65).\end{aligned}
+$$
 
 <a id="b36"></a>
 
@@ -188,7 +226,9 @@ a = a<sub>i</sub>c<sub>i</sub> (mod n<sub>i</sub>)<br>= a<sub>i</sub>m<sub>i</
 
 <a id="b44"></a>
 
-(a<sup>−1</sup> mod n) ↔ ((a<sub>1</sub><sup>−1</sup> mod n<sub>1</sub>), (a<sub>2</sub><sup>−1</sup> mod n<sub>2</sub>), …, (a<sub>k</sub><sup>−1</sup> mod n<sub>k</sub>)).
+$$
+(a^{-1} \bmod  n) ↔ ((a_{1}^{-1} \bmod  n_{1}),\allowbreak  (a_{2}^{-1} \bmod  n_{2}),\allowbreak  \ldots ,\allowbreak  (a_{k}^{-1} \bmod  n_{k})).
+$$
 
 <a id="b45"></a>
 

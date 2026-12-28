@@ -56,7 +56,9 @@ The equality subgraph for a vertex labeling h is G<sub>h</sub> = (V, E<sub>h</su
 
 <a id="b13"></a>
 
-E<sub>h</sub> = {(l, r) ∈ E: l.h + r.h = w(l, r)}.
+$$
+E_{h} = \{ (l,\allowbreak  r) \in  E: l.h + r.h = w(l,\allowbreak  r)\} .
+$$
 
 <a id="b14"></a>
 
@@ -338,7 +340,9 @@ h′ has the following properties:
 
 <a id="b79"></a>
 
-⇒ l.h′ + r.h′ = l.h − δ + r.h.
+$$
+⇒ l.h' + r.h' = l.h - δ + r.h .
+$$
 
 <a id="b80"></a>
 
@@ -374,7 +378,9 @@ If l ∈ L − F<sub>L</sub> and r ∈ R − F<sub>R</sub>, then l.h′ = l.h an
 
 <a id="b87"></a>
 
-⇒ l.h′ + r.h′ = l.h + r.h.
+$$
+⇒ l.h' + r.h' = l.h + r.h .
+$$
 
 <a id="b88"></a>
 
@@ -392,7 +398,9 @@ $$
 
 <a id="b91"></a>
 
-⇒ (l, r) ∈ E<sub>h</sub>′.
+$$
+⇒ (l,\allowbreak  r) \in  E_{h}' .
+$$
 
 <a id="b92"></a>
 

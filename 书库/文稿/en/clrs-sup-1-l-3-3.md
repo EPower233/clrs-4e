@@ -36,7 +36,9 @@ Examples of functions in O(n<sup>2</sup>):
 
 <a id="b8"></a>
 
-n<sup>2</sup>
+$$
+n^{2}
+$$
 
 <a id="b9"></a>
 
@@ -51,12 +53,14 @@ Also, n
 <a id="b11"></a>
 
 $$
-\begin{aligned}&n/1000\\&n^{1.99999}\end{aligned}
+\begin{aligned}&\frac{n}{1000}\\&n^{1.99999}\end{aligned}
 $$
 
 <a id="b12"></a>
 
-n<sup>2</sup>/ lg lg lg n
+$$
+\frac{n^{2}}{\lg \lg \lg n}
+$$
 
 <a id="b13"></a>
 
@@ -88,7 +92,9 @@ Examples of functions in Ω(n<sup>2</sup>):
 
 <a id="b20"></a>
 
-n<sup>2</sup>
+$$
+n^{2}
+$$
 
 <a id="b21"></a>
 
@@ -102,11 +108,15 @@ Also, n<sup>3</sup>
 
 <a id="b23"></a>
 
-n<sup>2.00001</sup>
+$$
+n^{2.00001}
+$$
 
 <a id="b24"></a>
 
-n<sup>2</sup> lg lg lg n $2^{2^{n}}$
+$$
+n^{2} \lg  \lg  \lg  n   2^{2^{n}}
+$$
 
 <a id="b25"></a>
 
@@ -285,7 +295,7 @@ o(g(n)) = {f(n): for all constants c &gt; 0, there exists a constant n<sub>0</su
 <a id="b68"></a>
 
 $$
-\begin{aligned}&\text{Another view, probably easier to use: }\lim_{n\to\infty}\frac{f(n)}{g(n)}=0.\\&n^{1.9999}=o(n^2)\\&n^2/\lg n=o(n^2)\end{aligned}
+\begin{aligned}&\text{Another view, probably easier to use: }\lim_{n\to\infty}\frac{f(n)}{g(n)}=0.\\&n^{1.9999}=o(n^2)\\&\frac{n^2}{\lg n}=o(n^2)\end{aligned}
 $$
 
 <a id="b69"></a>
@@ -294,7 +304,9 @@ n<sup>2</sup> ≠ o(n<sup>2</sup>) (just like $2\not<2$)
 
 <a id="b70"></a>
 
-n<sup>2</sup>/1000 ≠ o(n<sup>2</sup>)
+$$
+\frac{n^{2}}{1000} \ne o(n^{2})
+$$
 
 <a id="b71"></a>
 
@@ -340,7 +352,9 @@ Same for O, Ω, o, and ω.
 
 <a id="b81"></a>
 
-f(n) = Θ(f(n)).
+$$
+f(n) = \Theta (f(n)) .
+$$
 
 <a id="b82"></a>
 

@@ -88,7 +88,9 @@ $$
 
 <a id="b19"></a>
 
-= w<sub>ij</sub>.
+$$
+= w_{ij}.
+$$
 
 <a id="b20"></a>
 
@@ -96,7 +98,9 @@ All simple shortest paths contain ≤ n − 1 edges
 
 <a id="b21"></a>
 
-⇒ δ(i, j) = l<sup>(n−1)</sup><sub>ij</sub> = l<sup>(n)</sup><sub>ij</sub> = l<sup>(n+1)</sup><sub>ij</sub> = ⋯
+$$
+⇒ δ(i,\allowbreak  j) = l^{(n-1)}_{ij}   = l^{(n)}_{ij} = l^{(n+1)}_{ij}   = \cdots
+$$
 
 <a id="b22"></a>
 
@@ -238,4 +242,6 @@ OK to overshoot, since products don’t change after L<sup>(n−1)</sup>.
 
 <a id="b47"></a>
 
-Θ(n<sup>3</sup> lg n).
+$$
+\Theta (n^{3} \lg  n) .
+$$

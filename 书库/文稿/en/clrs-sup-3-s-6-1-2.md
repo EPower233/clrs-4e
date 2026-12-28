@@ -12,7 +12,9 @@ Given an n-element heap of height h, we know from [Exercise 6.1-1](clrs-6-1.md#b
 
 <a id="b2"></a>
 
-2<sup>h</sup> ≤ n ≤ 2<sup>h+1</sup> − 1 &lt; 2<sup>h+1</sup>.
+$$
+2^{h} \le  n \le  2^{h+1} - 1 < 2^{h+1}.
+$$
 
 <a id="b3"></a>
 

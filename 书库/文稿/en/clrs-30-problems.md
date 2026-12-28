@@ -34,7 +34,9 @@ $$
 
 <a id="b7"></a>
 
-$\text{for }0\le k_1<n_1,\ 0\le k_2<n_2,\ \ldots,\ 0\le k_d<n_d\,.$
+$$
+\text{for }0\le k_1<n_1,\ 0\le k_2<n_2,\ \ldots,\ 0\le k_d<n_d\,.
+$$
 
 <a id="b8"></a>
 
@@ -101,7 +103,7 @@ where <em>f</em>(<em>j</em>) = <em>a</em><sub><em>j</em></sub> · <em>j</em>! an
 <a id="b22"></a>
 
 $$
-g(l)=\begin{cases}x_0^{-l}/(-l)!&\text{if }-(n-1)\le l\le0,\\0&\text{if }1\le l\le n-1.\end{cases}
+g(l)=\begin{cases}\frac{x_0^{-l}}{(-l)!}&\text{if }-(n-1)\le l\le0,\\0&\text{if }1\le l\le n-1.\end{cases}
 $$
 
 <a id="b23"></a>
@@ -122,7 +124,9 @@ To do so, assume that you can compute the polynomial remainder when one such pol
 
 <a id="b27"></a>
 
-(3<em>x</em><sup>3</sup> + <em>x</em><sup>2</sup> − 3<em>x</em> + 1) mod (<em>x</em><sup>2</sup> + <em>x</em> + 2) = −7<em>x</em> + 5.
+$$
+(3x^{3} + x^{2} - 3x + 1) \bmod  (x^{2} + x + 2) = -7x + 5.
+$$
 
 <a id="b28"></a>
 

@@ -55,7 +55,9 @@ APPROX-VERTEX-COVER 返回的顶点集合 <em>C</em> 是一个顶点覆盖，因
 
 <a id="b10"></a>
 
-|C<sup>\*</sup>| ≥ |A|  (35.2)
+$$
+|C^{*}| \ge  |A|\tag{35.2}
+$$
 
 <a id="b11"></a>
 
@@ -63,7 +65,9 @@ APPROX-VERTEX-COVER 返回的顶点集合 <em>C</em> 是一个顶点覆盖，因
 
 <a id="b12"></a>
 
-|C| = 2 |A|.  (35.3)
+$$
+|C| = 2 |A|.\tag{35.3}
+$$
 
 <a id="b13"></a>
 
@@ -71,7 +75,9 @@ APPROX-VERTEX-COVER 返回的顶点集合 <em>C</em> 是一个顶点覆盖，因
 
 <a id="b14"></a>
 
-$\begin{aligned}|C|&=2|A|\\&\le 2|C^*|,\end{aligned}$
+$$
+\begin{aligned}|C|&=2|A|\\&\le 2|C^*|,\end{aligned}
+$$
 
 <a id="b15"></a>
 

@@ -8,4 +8,6 @@ To the end of `LEFT-ROTATE`, add the following two lines:
 
 <a id="b1"></a>
 
-x.max = max {x.int.high, x.left.max, x.right.max} y.max = max {y.int.high, x.max, y.right.max}
+$$
+x.\max  = \max  \{ x.\mathrm{int}.\mathrm{high},\allowbreak  x.\mathrm{left}.\max ,\allowbreak  x.\mathrm{right}.\max \}  y.\max  = \max  \{ y.\mathrm{int}.\mathrm{high},\allowbreak  x.\max ,\allowbreak  y.\mathrm{right}.\max \}
+$$

@@ -8,7 +8,9 @@
 
 <a id="b1"></a>
 
-c′(u, v) = c(u, v) + δ.
+$$
+c'(u,\allowbreak  v) = c(u,\allowbreak  v) + δ.
+$$
 
 <a id="b2"></a>
 
@@ -20,7 +22,9 @@ c′(u, v) = c(u, v) + δ.
 
 <a id="b4"></a>
 
-c(S, T) ≤ c′(S, T) ≤ c(S, T) + |E| ⋅ δ.
+$$
+c(S,\allowbreak  T) \le  c'(S,\allowbreak  T) \le  c(S,\allowbreak  T) + |E| \cdot  δ.
+$$
 
 <a id="b5"></a>
 
@@ -29,7 +33,7 @@ c(S, T) ≤ c′(S, T) ≤ c(S, T) + |E| ⋅ δ.
 <a id="b6"></a>
 
 $$
-\begin{aligned}c^{\prime}(S,T)&\le c(S,T)+|E|\cdot\delta\\&=c(S,T)+m/2\end{aligned}
+\begin{aligned}c^{\prime}(S,T)&\le c(S,T)+|E|\cdot\delta\\&=c(S,T)+\frac{m}{2}\end{aligned}
 $$
 
 <a id="b7"></a>
@@ -38,7 +42,9 @@ $$
 
 <a id="b8"></a>
 
-≤ c′(X, Y).
+$$
+\le  c'(X,\allowbreak  Y).
+$$
 
 <a id="b9"></a>
 
@@ -46,4 +52,6 @@ $$
 
 <a id="b10"></a>
 
-c′(u, v) = 2 |E| ⋅ c(u, v) + 1.
+$$
+c'(u,\allowbreak  v) = 2 |E| \cdot  c(u,\allowbreak  v) + 1.
+$$

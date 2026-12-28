@@ -32,7 +32,9 @@ The preorder ordering is the correct order because:
 
 <a id="b7"></a>
 
-Θ(n).
+$$
+\Theta (n) .
+$$
 
 <a id="b8"></a>
 

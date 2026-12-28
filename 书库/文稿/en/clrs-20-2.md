@@ -132,7 +132,9 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a directed or undirected graph, and
 
 <a id="b26"></a>
 
-δ(<em>s</em>, <em>v</em>) ≤ δ(<em>s</em>, <em>u</em>) + 1.
+$$
+δ(s,\allowbreak  v) \le  δ(s,\allowbreak  u) + 1.
+$$
 
 <a id="b27"></a>
 
@@ -166,7 +168,9 @@ For the inductive step, consider a white vertex <em>v</em> that is discovered du
 
 <a id="b34"></a>
 
-<em>v.d</em> = <em>u.d</em> + 1<br>≥ δ(<em>s</em>, <em>u</em>) + 1<br>≥ δ(<em>s</em>, <em>v</em>).
+$$
+\begin{aligned}v.d &= u.d + 1\\&\ge  δ(s,\allowbreak  u) + 1\\&\ge  δ(s,\allowbreak  v).\end{aligned}
+$$
 
 <a id="b35"></a>
 
@@ -230,7 +234,9 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a directed or undirected graph, and
 
 <a id="b50"></a>
 
-v.d &gt; δ(s, v) = δ(s, u) + 1 = u.d + 1.  (20.1)
+$$
+v.d > δ(s,\allowbreak  v) = δ(s,\allowbreak  u) + 1 = u.d + 1.\tag{20.1}
+$$
 
 <a id="b51"></a>
 
@@ -250,7 +256,9 @@ The blue edges in [Figure 20.3](clrs-20-2.md#b18) show the breadth-first tree bu
 
 <a id="b55"></a>
 
-V<sub>π</sub> = {v ∈ V : v.π ≠ NIL} ∪ {s}  (20.2)
+$$
+V_{\pi } = \{ v \in  V : v.\pi  \ne  \mathrm{NIL}\}  ∪ \{ s\} \tag{20.2}
+$$
 
 <a id="b56"></a>
 
@@ -258,7 +266,9 @@ and
 
 <a id="b57"></a>
 
-E<sub>π</sub> = {(v.π, v) : v ∈ V<sub>π</sub> − {s}}.  (20.3)
+$$
+E_{\pi } = \{ (v.\pi ,\allowbreak  v) : v \in  V_{\pi } - \{ s\} \} .\tag{20.3}
+$$
 
 <a id="b58"></a>
 

@@ -166,7 +166,9 @@ For both cases, we rely on the interval trichotomy. Let’s start with the case 
 
 <a id="b38"></a>
 
-<em>i</em>′.<em>high</em> ≤ <em>x</em>.<em>left</em>.<em>max</em><br>&lt; <em>i</em>.<em>low</em>.
+$$
+\begin{aligned}i' . \mathrm{high} &\le  x . \mathrm{left} . \max\\&< i . \mathrm{low} .\end{aligned}
+$$
 
 <a id="b39"></a>
 
@@ -186,7 +188,9 @@ Now we examine the case in which the search goes left. If the left subtree of no
 
 <a id="b43"></a>
 
-<em>i</em>′.<em>high</em> = <em>x</em>.<em>left</em>.<em>max</em><br>≥ <em>i</em>.<em>low</em>,
+$$
+\begin{aligned}i' . \mathrm{high} &= x . \mathrm{left} . \max\\&\ge  i . \mathrm{low} ,\end{aligned}
+$$
 
 <a id="b44"></a>
 
@@ -194,7 +198,9 @@ as illustrated in [Figure 17.5](clrs-17-3.md#b40)(b). Since <em>i</em>′ is in 
 
 <a id="b45"></a>
 
-<em>i</em>.<em>high</em> &lt; <em>i</em>′.<em>low</em><br>≤ <em>x</em>.<em>int</em>.<em>low</em><br>≤ <em>i</em>″.<em>low</em>.
+$$
+\begin{aligned}i.\mathit{high}&<i'.\mathit{low}\\&\le x.\mathit{int}.\mathit{low}\\&\le i''.\mathit{low}.\end{aligned}
+$$
 
 <a id="b46"></a>
 

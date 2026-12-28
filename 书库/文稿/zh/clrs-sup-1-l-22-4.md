@@ -142,7 +142,9 @@ DIJKSTRA(G, w, s)
 
 <a id="b31"></a>
 
-δ(s, u) = u.d = y.d.
+$$
+δ(s,\allowbreak  u) = u.d = y.d .
+$$
 
 <a id="b32"></a>
 

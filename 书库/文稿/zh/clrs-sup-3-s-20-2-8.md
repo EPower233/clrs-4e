@@ -16,7 +16,9 @@
 
 <a id="b3"></a>
 
-δ(y, v) = δ(u, v).
+$$
+δ(y,\allowbreak  v) = δ(u,\allowbreak  v) .
+$$
 
 <a id="b4"></a>
 
@@ -52,7 +54,9 @@
 
 <a id="b12"></a>
 
-δ(u, v).
+$$
+δ(u,\allowbreak  v) .
+$$
 
 <a id="b13"></a>
 
@@ -68,7 +72,9 @@
 
 <a id="b16"></a>
 
-δ(y, v) = δ(v, y) = δ(v, w) + δ(w, y) = δ(v, w) + δ(w, u) = δ(v, u) =
+$$
+δ(y,\allowbreak  v) = δ(v,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  u) = δ(v,\allowbreak  u) =
+$$
 
 <a id="b17"></a>
 

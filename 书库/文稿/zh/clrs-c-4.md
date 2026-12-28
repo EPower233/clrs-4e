@@ -26,7 +26,9 @@
 
 <a id="b5"></a>
 
-Pr{X = k} = q<sup>k−1</sup> p,  (C.35)
+$$
+\Pr \{ X = k\}  = q^{k-1} p,\allowbreak \tag{C.35}
+$$
 
 <a id="b6"></a>
 
@@ -39,7 +41,7 @@ Pr{X = k} = q<sup>k−1</sup> p,  (C.35)
 <a id="b8"></a>
 
 $$
-\begin{aligned}\mathrm E\,[X]&=\sum_{k=1}^\infty kq^{k-1}p\\&=\frac pq\sum_{k=0}^\infty kq^k\\&=\frac pq\cdot\frac q{(1-q)^2}&&\text{(由第 1142 页式（A.11）)}\\&=\frac pq\cdot\frac q{p^2}\\&=1/p.\end{aligned}\tag{C.36}
+\begin{aligned}\mathrm E\,[X]&=\sum_{k=1}^\infty kq^{k-1}p\\&=\frac pq\sum_{k=0}^\infty kq^k\\&=\frac pq\cdot\frac q{(1-q)^2}&&\text{(由第 1142 页式（A.11）)}\\&=\frac pq\cdot\frac q{p^2}\\&=\frac{1}{p}.\end{aligned}\tag{C.36}
 $$
 
 <a id="b9"></a>
@@ -48,7 +50,9 @@ $$
 
 <a id="b10"></a>
 
-Var\[X\] = q/p<sup>2</sup>.  (C.37)
+$$
+\mathrm{Var}[X] = \frac{q}{p^{2}}.\tag{C.37}
+$$
 
 <a id="b11"></a>
 
@@ -126,7 +130,9 @@ $$
 
 <a id="b27"></a>
 
-Var\[X<sub>i</sub>\] = p − p<sup>2</sup> = p(1 − p) = pq.  (C.43)
+$$
+\mathrm{Var}[X_{i}] = p - p^{2} = p(1 - p) = pq.\tag{C.43}
+$$
 
 <a id="b28"></a>
 
@@ -176,7 +182,11 @@ $$
 
 <a id="b38"></a>
 
-$\begin{aligned}b(k;n,p)&=\binom nk p^k q^{n-k}\\&\le\left(\frac nk\right)^k\left(\frac n{n-k}\right)^{n-k}p^k q^{n-k}&&\text{(由第 1182 页不等式（C.7）)}\\&=\left(\frac{np}k\right)^k\left(\frac{nq}{n-k}\right)^{n-k}.\end{aligned}$ ▪
+$$
+\begin{aligned}b(k;n,p)&=\binom nk p^k q^{n-k}\\&\le\left(\frac nk\right)^k\left(\frac n{n-k}\right)^{n-k}p^k q^{n-k}&&\text{(由第 1182 页不等式（C.7）)}\\&=\left(\frac{np}k\right)^k\left(\frac{nq}{n-k}\right)^{n-k}.\end{aligned}
+$$
+
+▪
 
 <a id="b39"></a>
 
@@ -222,7 +232,9 @@ $$
 
 <a id="b49"></a>
 
-<em>b</em>(<em>k</em>; <em>n</em>, 1/2) ≤ 2<sup><em>n H</em>(<em>k</em>/<em>n</em>)−<em>n</em></sup>,
+$$
+b\left(k; n, \frac{1}{2}\right) \le 2^{n H\left(\frac{k}{n}\right)-n},
+$$
 
 <a id="b50"></a>
 
@@ -244,7 +256,9 @@ $$
 
 <a id="b54"></a>
 
-Pr {<em>X</em>′ ≥ <em>k</em>} ≥ Pr {<em>X</em> ≥ <em>k</em>}.
+$$
+\Pr  \{ X' \ge  k\}  \ge  \Pr  \{ X \ge  k\} .
+$$
 
 <a id="b55"></a>
 

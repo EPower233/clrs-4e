@@ -12,4 +12,6 @@
 
 <a id="b2"></a>
 
-δ(s, u) + w(u, v).
+$$
+δ(s,\allowbreak  u) + w(u,\allowbreak  v) .
+$$

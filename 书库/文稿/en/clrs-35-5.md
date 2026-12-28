@@ -34,7 +34,9 @@ If <em>L</em> is a list of positive integers and <em>x</em> is another positive 
 
 <a id="b7"></a>
 
-<em>S</em> + <em>x</em> = {<em>s</em> + <em>x</em> : <em>s</em> ∈ <em>S</em>}.
+$$
+S + x = \{ s + x : s \in  S\} .
+$$
 
 <a id="b8"></a>
 
@@ -57,7 +59,9 @@ To see how EXACT-SUBSET-SUM works, let <em>P</em><sub><em>i</em></sub> denote th
 
 <a id="b11"></a>
 
-<em>P</em><sub>1</sub> = {0, 1},<br><em>P</em><sub>2</sub> = {0, 1, 4, 5},<br><em>P</em><sub>3</sub> = {0, 1, 4, 5, 6, 9, 10}.
+$$
+\begin{aligned}P_{1} &= \{ 0,\allowbreak  1\} ,\allowbreak\\P_{2} &= \{ 0,\allowbreak  1,\allowbreak  4,\allowbreak  5\} ,\allowbreak\\P_{3} &= \{ 0,\allowbreak  1,\allowbreak  4,\allowbreak  5,\allowbreak  6,\allowbreak  9,\allowbreak  10\} .\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -65,7 +69,9 @@ Given the identity
 
 <a id="b13"></a>
 
-P<sub>i</sub> = P<sub>i−1</sub> ∪ (P<sub>i−1</sub> + x<sub>i</sub>),  (35.21)
+$$
+P_{i} = P_{i-1} ∪ (P_{i-1} + x_{i}),\allowbreak \tag{35.21}
+$$
 
 <a id="b14"></a>
 
@@ -89,7 +95,9 @@ You can think of such a <em>z</em> as “representing” <em>y</em> in the new l
 
 <a id="b19"></a>
 
-<em>L</em> = 〈10, 11, 12, 15, 20, 21, 22, 23, 24, 29〉.
+$$
+L = \langle 10,\allowbreak  11,\allowbreak  12,\allowbreak  15,\allowbreak  20,\allowbreak  21,\allowbreak  22,\allowbreak  23,\allowbreak  24,\allowbreak  29\rangle .
+$$
 
 <a id="b20"></a>
 
@@ -97,7 +105,9 @@ Then trimming <em>L</em> results in
 
 <a id="b21"></a>
 
-<em>L</em>′ = 〈10, 12, 15, 20, 23, 29〉,
+$$
+L' = \langle 10,\allowbreak  12,\allowbreak  15,\allowbreak  20,\allowbreak  23,\allowbreak  29\rangle ,\allowbreak
+$$
 
 <a id="b22"></a>
 
@@ -131,7 +141,9 @@ Given the procedure TRIM, the procedure [APPROX-SUBSET-SUM](clrs-35-5.md#b30) im
 
 <a id="b27"></a>
 
-0 &lt; ϵ &lt; 1.  (35.23)
+$$
+0 < \epsilon  < 1.\tag{35.23}
+$$
 
 <a id="b28"></a>
 
@@ -206,7 +218,9 @@ As [Exercise 35.5-2](clrs-35-5.md#b62) asks you to show, for every element <em>y
 
 <a id="b43"></a>
 
-<math displaystyle="true"><mfrac><mi>y</mi><mrow><msup><mrow><mo stretchy="false" lspace="0" rspace="0">(</mo><mn>1</mn><mo>+</mo><mi>ϵ</mi><mo lspace="0" rspace="0">/</mo><mn>2</mn><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mi>i</mi></msup></mrow></mfrac></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">≤</mo><mi>z</mi><mo>≤</mo><mi>y</mi><mo lspace="0" rspace="0">.</mo></math>(35.24)
+$$
+\frac{y}{\left(1+\frac{\epsilon}{2n}\right)^i}\le z\le y.\tag{35.24}
+$$
 
 <a id="b44"></a>
 
@@ -215,7 +229,7 @@ Inequality (35.24) must hold for <em>y</em><sup>\*</sup> ∈ <em>P</em><sub><em>
 <a id="b45"></a>
 
 $$
-\frac{y^*}{(1+\epsilon/2n)^n}\le z\le y^*,
+\frac{y^*}{\left(1+\frac{\epsilon}{2n}\right)^n}\le z\le y^*,
 $$
 
 <a id="b46"></a>
@@ -244,7 +258,9 @@ Now we show that <em>y</em><sup>\*</sup>/<em>z</em><sup>\*</sup> ≤ 1 + <em>ϵ<
 
 <a id="b51"></a>
 
-(ϵ/2)<sup>2</sup> ≤ ϵ/2.  (35.27)
+$$
+\left(\frac{\epsilon}{2}\right)^{2} \le \frac{\epsilon}{2}.\tag{35.27}
+$$
 
 <a id="b52"></a>
 
@@ -263,7 +279,7 @@ Therefore, the function (1 + <em>ϵ</em>/2<em>n</em>)<sup><em>n</em></sup> incre
 <a id="b55"></a>
 
 $$
-\begin{aligned}\left(1+\frac{\epsilon}{2n}\right)^n&\le e^{\epsilon/2}\\&\le 1+\epsilon/2+(\epsilon/2)^2&&\text{(by inequality (3.15) on page 66)}\\&\le 1+\epsilon&&\text{(by inequality (35.27))}.\end{aligned}\tag{35.29}
+\begin{aligned}\left(1+\frac{\epsilon}{2n}\right)^n&\le e^{\frac{\epsilon}{2}}\\&\le 1+\frac{\epsilon}{2}+\left(\frac{\epsilon}{2}\right)^2&&\text{(by inequality (3.15) on page 66)}\\&\le 1+\epsilon&&\text{(by inequality (35.27))}.\end{aligned}\tag{35.29}
 $$
 
 <a id="b56"></a>
@@ -277,7 +293,7 @@ To show that APPROX-SUBSET-SUM is a fully polynomial-time approximation scheme, 
 <a id="b58"></a>
 
 $$
-\begin{aligned}\log_{1+\epsilon/2n}t+2&=\frac{\ln t}{\ln(1+\epsilon/2n)}+2\\&\le\frac{2n(1+\epsilon/2n)\ln t}{\epsilon}+2&&\text{(by inequality (3.23) on page 67)}\\&<\frac{3n\ln t}{\epsilon}+2&&\text{(by inequality (35.23), }0<\epsilon<1\text{)}.\end{aligned}
+\begin{aligned}\log_{1+\frac{\epsilon}{2n}}t+2&=\frac{\ln t}{\ln\left(1+\frac{\epsilon}{2n}\right)}+2\\&\le\frac{2n\left(1+\frac{\epsilon}{2n}\right)\ln t}{\epsilon}+2&&\text{(by inequality (3.23) on page 67)}\\&<\frac{3n\ln t}{\epsilon}+2&&\text{(by inequality (35.23), }0<\epsilon<1\text{)}.\end{aligned}
 $$
 
 <a id="b59"></a>

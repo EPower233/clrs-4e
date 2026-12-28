@@ -131,7 +131,9 @@ c<sub>i</sub> ≤ t<sub>i</sub> + 1（将 t<sub>i</sub> 位清零，置为 1 的
 
 <a id="b29"></a>
 
-b<sub>i −1</sub> = t<sub>i</sub> = k ⇒ b<sub>i</sub> = b<sub>i −1</sub> − t<sub>i</sub>.
+$$
+b_{i -1} = t_{i} = k ⇒ b_{i} = b_{i -1} - t_{i} .
+$$
 
 <a id="b30"></a>
 
@@ -139,7 +141,9 @@ b<sub>i −1</sub> = t<sub>i</sub> = k ⇒ b<sub>i</sub> = b<sub>i −1</sub> �
 
 <a id="b31"></a>
 
-b<sub>i</sub> = b<sub>i −1</sub> − t<sub>i</sub> + 1.
+$$
+b_{i} = b_{i -1} - t_{i} + 1 .
+$$
 
 <a id="b32"></a>
 
@@ -157,7 +161,9 @@ $$
 
 <a id="b35"></a>
 
+$$
 = 2.
+$$
 
 <a id="b36"></a>
 

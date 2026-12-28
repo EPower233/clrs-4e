@@ -10,7 +10,9 @@
 
 <a id="b1"></a>
 
-T(n) = aT(n/b) + f(n),  (4.16)
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n), \tag{4.16}
+$$
 
 <a id="b2"></a>
 
@@ -46,7 +48,9 @@ T(n) = aT(n/b) + f(n),  (4.16)
 
 <a id="b10"></a>
 
-T(n) = aT(n/b) + f(n),  (4.17)
+$$
+T(n) = aT\left(\frac{n}{b}\right) + f(n), \tag{4.17}
+$$
 
 <a id="b11"></a>
 

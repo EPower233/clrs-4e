@@ -96,12 +96,12 @@ for all i &gt; 0. Thus, rounding $\varphi^i/\sqrt{5}$ to the nearest integer giv
 
 <a id="b18"></a>
 
-<strong><em>e.</em></strong> We start by showing that F<sub>i +2</sub> ≥ φ<sup>i</sup> for i = 0, 1, 2: F<sub>2</sub> = 1 = φ<sup>0</sup>, F<sub>3</sub> = 2 &gt; φ = 1.61803…, and $F_4=3>(3+\sqrt{5})/2=\varphi^2$ (because $\varphi^2=(3+\sqrt{5})/2$
+<strong><em>e.</em></strong> We start by showing that F<sub>i +2</sub> ≥ φ<sup>i</sup> for i = 0, 1, 2: F<sub>2</sub> = 1 = φ<sup>0</sup>, F<sub>3</sub> = 2 &gt; φ = 1.61803…, and $F_4=3>(3+\sqrt{5})/2=\varphi^2$ because
 
 <a id="b19"></a>
 
 $$
-\text{and }2<\sqrt{5}<3).
+\varphi^2=\frac{3+\sqrt5}{2},\qquad 2<\sqrt5<3.
 $$
 
 <a id="b20"></a>
@@ -156,7 +156,9 @@ $$
 
 <a id="b30"></a>
 
-= 1,
+$$
+= 1,\allowbreak
+$$
 
 <a id="b31"></a>
 

@@ -60,7 +60,9 @@ Running time of each step:
 
 <a id="b14"></a>
 
-O(V + E).
+$$
+O(V + E) .
+$$
 
 <a id="b15"></a>
 

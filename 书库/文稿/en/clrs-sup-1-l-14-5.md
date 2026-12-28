@@ -196,7 +196,9 @@ Use optimal substructure to construct an optimal solution to the problem from op
 
 <a id="b43"></a>
 
-k<sub>r +1</sub>, …, k<sub>j</sub>,
+$$
+k_{r +1},\allowbreak  \ldots ,\allowbreak  k_{j} ,
+$$
 
 <a id="b44"></a>
 
@@ -270,7 +272,9 @@ If k<sub>r</sub> is the root of an optimal BST for k<sub>i</sub>, …, k<sub>j</
 
 <a id="b61"></a>
 
-e\[i, j\] = p<sub>r</sub> + (e\[i, r − 1\] + w(i, r − 1)) + (e\[r + 1, j\] + w(r + 1, j)).
+$$
+e[i,\allowbreak  j] = p_{r} + (e[i,\allowbreak  r - 1] + w(i,\allowbreak  r - 1)) + (e[r + 1,\allowbreak  j] + w(r + 1,\allowbreak  j)).
+$$
 
 <a id="b62"></a>
 
@@ -322,7 +326,9 @@ can store can store
 
 <a id="b73"></a>
 
-e\[n + 1, n\] e\[1, 0\]
+$$
+e[n + 1,\allowbreak  n] e[1,\allowbreak  0]
+$$
 
 <a id="b74"></a>
 

@@ -121,7 +121,9 @@ MAX-HEAP-MAXIMUM(A)
 
 <a id="b28"></a>
 
-Θ(1).
+$$
+\Theta (1) .
+$$
 
 <a id="b29"></a>
 
@@ -176,7 +178,9 @@ MAX-HEAP-EXTRACT-MAX(A)
 
 <a id="b40"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b41"></a>
 
@@ -258,7 +262,9 @@ MAX-HEAP-INCREASE-KEY(A, x, k)
 
 <a id="b58"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b59"></a>
 
@@ -328,7 +334,9 @@ MAX-HEAP-INSERT(A, x, n)
 
 <a id="b73"></a>
 
-O(lg n).
+$$
+O(\lg  n) .
+$$
 
 <a id="b74"></a>
 

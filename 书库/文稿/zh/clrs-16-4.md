@@ -108,7 +108,7 @@ $$
 <a id="b21"></a>
 
 $$
-\frac{T.\mathit{size}}{T.\mathit{size}/2}=2\,,
+\frac{T.\mathit{size}}{\frac{T.\mathit{size}}{2}}=2\,,
 $$
 
 <a id="b22"></a>
@@ -117,7 +117,9 @@ $$
 
 <a id="b23"></a>
 
-Φ(T) = 2(T.num − T.size/2)  (16.4)
+$$
+\Phi (T) = 2\left(T.\mathrm{num} - \frac{T.\mathrm{size}}{2}\right)\tag{16.4}
+$$
 
 <a id="b24"></a>
 
@@ -133,7 +135,9 @@ $$
 
 <a id="b27"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= 1 + 2<br>= 3.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= 1 + 2\\&= 3.\end{aligned}
+$$
 
 <a id="b28"></a>
 
@@ -141,7 +145,9 @@ $$
 
 <a id="b29"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= <em>i</em> + (3 − <em>i</em>)<br>= 3.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= i + (3 - i)\\&= 3.\end{aligned}
+$$
 
 <a id="b30"></a>
 
@@ -222,7 +228,7 @@ $$
 <a id="b49"></a>
 
 $$
-\frac{T.\mathit{size}/4}{T.\mathit{size}/4}=1\,.
+\frac{\frac{T.\mathit{size}}{4}}{\frac{T.\mathit{size}}{4}}=1\,.
 $$
 
 <a id="b50"></a>
@@ -244,7 +250,7 @@ $$
 <a id="b54"></a>
 
 $$
-\Phi(T)=\begin{cases}2(T.\mathit{num}-T.\mathit{size}/2)&\text{若 }\alpha(T)\ge 1/2\,,\\T.\mathit{size}/2-T.\mathit{num}&\text{若 }\alpha(T)<1/2\,.\end{cases}\tag{16.5}
+\Phi(T)=\begin{cases}2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)&\text{若 }\alpha(T)\ge \frac{1}{2}\,,\\\frac{T.\mathit{size}}{2}-T.\mathit{num}&\text{若 }\alpha(T)<\frac{1}{2}\,.\end{cases}\tag{16.5}
 $$
 
 <a id="b55"></a>
@@ -282,7 +288,7 @@ $$
 <a id="b63"></a>
 
 $$
-\Phi_i=\begin{cases}2(\mathit{num}_i-\mathit{size}_i/2)&\text{若 }\alpha_i\ge1/2\,,\\\mathit{size}_i/2-\mathit{num}_i&\text{若 }\alpha_i<1/2\,,\end{cases}
+\Phi_i=\begin{cases}2\left(\mathit{num}_i-\frac{\mathit{size}_i}{2}\right)&\text{若 }\alpha_i\ge\frac{1}{2}\,,\\\frac{\mathit{size}_i}{2}-\mathit{num}_i&\text{若 }\alpha_i<\frac{1}{2}\,,\end{cases}
 $$
 
 <a id="b64"></a>
@@ -307,7 +313,9 @@ $$
 
 <a id="b69"></a>
 
-Φ<sub><em>i</em>−1</sub> = <em>size</em><sub><em>i</em>−1</sub>/2 − num<sub><em>i</em>−1</sub> <br> = <em>size</em><sub><em>i</em>−1</sub>/2 − <em>size</em><sub><em>i</em>−1</sub>/4 <br> = <em>size</em><sub><em>i</em>−1</sub>/4，
+$$
+\begin{aligned}\Phi_{i-1}&=\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\\&=\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}4\\&=\frac{\mathit{size}_{i-1}}4,\end{aligned}
+$$
 
 <a id="b70"></a>
 
@@ -315,7 +323,9 @@ $$
 
 <a id="b71"></a>
 
-Φ<sub><em>i</em></sub> = <em>size</em><sub><em>i</em></sub>/2 − num<sub><em>i</em></sub> <br> = 1，
+$$
+\begin{aligned}\Phi_i&=\frac{\mathit{size}_i}2-\mathit{num}_i\\&=1,\end{aligned}
+$$
 
 <a id="b72"></a>
 
@@ -323,7 +333,9 @@ $$
 
 <a id="b73"></a>
 
-<em>ĉ</em><sub><em>i</em></sub> = <em>c</em><sub><em>i</em></sub> + ΔΦ<sub><em>i</em></sub><br>= <em>size</em><sub><em>i</em>−1</sub>/4 + (1 − <em>size</em><sub><em>i</em>−1</sub>/4)<br>= 1.
+$$
+\begin{aligned}ĉ_{i} &= c_{i} + \Delta \Phi _{i}\\&= \frac{\mathrm{size}_{i-1}}{4} + \left(1 - \frac{\mathrm{size}_{i-1}}{4}\right)\\&= 1 .\end{aligned}
+$$
 
 <a id="b74"></a>
 

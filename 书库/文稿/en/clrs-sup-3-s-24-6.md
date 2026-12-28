@@ -62,7 +62,7 @@ DIJKSTRA(G, w, s)
 <a id="b8"></a>
 
 $$
-\begin{aligned}|f^{\ast}|-|f_{i+1}|&\le(|f^{\ast}|-|f_{i}|)-(|f^{\ast}|-|f_{i}|)/|E|\\&=(|f^{\ast}|-|f_{i}|)(1-1/|E|).\end{aligned}
+\begin{aligned}|f^{\ast}|-|f_{i+1}|&\le(|f^{\ast}|-|f_{i}|)-\frac{(|f^{\ast}|-|f_{i}|)}{|E|}\\&=(|f^{\ast}|-|f_{i}|)\left(1-\frac{1}{|E|}\right).\end{aligned}
 $$
 
 <a id="b9"></a>
@@ -71,7 +71,9 @@ Let r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|, so that r<sub>i +1</s
 
 <a id="b10"></a>
 
-|f<sup>∗</sup>|(1 − 1/ |E|)<sup>i</sup>.
+$$
+|f^{∗}|\left(1 - \frac{1}{|E|}\right)^{i} .
+$$
 
 <a id="b11"></a>
 
@@ -80,7 +82,7 @@ Let r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|, so that r<sub>i +1</s
 <a id="b12"></a>
 
 $$
-\begin{aligned}|f^{\ast}|-|f_{i}|&\le |f^{\ast}|(1-1/|E|)^{i}\\&<|f^{\ast}|(e^{-1/|E|})^{i}\\&=|f^{\ast}|e^{-i/|E|}.\end{aligned}
+\begin{aligned}|f^{\ast}|-|f_{i}|&\le |f^{\ast}|\left(1-\frac{1}{|E|}\right)^{i}\\&<|f^{\ast}|\left(e^{-\frac{1}{|E|}}\right)^{i}\\&=|f^{\ast}|e^{-\frac{i}{|E|}}.\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -90,12 +92,14 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-|E|\ln |f^{\ast}|/|E|}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot1/|f^{\ast}|\end{aligned}
+\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-\frac{|E|\ln |f^{\ast}|}{|E|}}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot\frac{1}{|f^{\ast}|}\end{aligned}
 $$
 
 <a id="b15"></a>
 
+$$
 = 1.
+$$
 
 <a id="b16"></a>
 

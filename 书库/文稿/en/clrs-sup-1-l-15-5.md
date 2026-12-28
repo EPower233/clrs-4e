@@ -88,7 +88,9 @@ Let S be an optimal solution to (C, i). Let C′ be the contents of the cache af
 
 <a id="b21"></a>
 
-C′ ≠ C.
+$$
+C' \ne  C .
+$$
 
 <a id="b22"></a>
 

@@ -53,7 +53,7 @@ so that <em>Y</em><sub><em>i</em></sub> = 1 as long as at least one of the liter
 <a id="b11"></a>
 
 $$
-\begin{aligned}\mathrm E\,[Y]&=\mathrm E\left[\sum_{i=1}^mY_i\right]\\&=\sum_{i=1}^m\mathrm E\,[Y_i]&&\text{(by linearity of expectation)}\\&=\sum_{i=1}^m 7/8\\&=7m/8.\end{aligned}
+\begin{aligned}\mathrm E\,[Y]&=\mathrm E\left[\sum_{i=1}^mY_i\right]\\&=\sum_{i=1}^m\mathrm E\,[Y_i]&&\text{(by linearity of expectation)}\\&=\sum_{i=1}^m \frac{7}{8}\\&=\frac{7m}{8}.\end{aligned}
 $$
 
 <a id="b12"></a>
@@ -86,7 +86,9 @@ subject to
 
 <a id="b19"></a>
 
-$\begin{aligned}x(u)+x(v)&\ge 1&&\text{for each }(u,v)\in E\qquad&\text{(35.13)}\\x(v)&\in\{0,1\}&&\text{for each }v\in V\,.\qquad&\text{(35.14)}\end{aligned}$
+$$
+\begin{aligned}x(u)+x(v)&\ge 1&&\text{for each }(u,v)\in E\qquad&\text{(35.13)}\\x(v)&\in\{0,1\}&&\text{for each }v\in V\,.\qquad&\text{(35.14)}\end{aligned}
+$$
 
 <a id="b20"></a>
 
@@ -104,7 +106,9 @@ subject to
 
 <a id="b23"></a>
 
-$\begin{aligned}x(u)+x(v)&\ge 1&&\text{for each }(u,v)\in E\qquad&\text{(35.16)}\\x(v)&\le 1&&\text{for each }v\in V\qquad&\text{(35.17)}\\x(v)&\ge 0&&\text{for each }v\in V\,.\qquad&\text{(35.18)}\end{aligned}$
+$$
+\begin{aligned}x(u)+x(v)&\ge 1&&\text{for each }(u,v)\in E\qquad&\text{(35.16)}\\x(v)&\le 1&&\text{for each }v\in V\qquad&\text{(35.17)}\\x(v)&\ge 0&&\text{for each }v\in V\,.\qquad&\text{(35.18)}\end{aligned}
+$$
 
 <a id="b24"></a>
 
@@ -144,7 +148,9 @@ It remains to show that APPROX-MIN-WEIGHT-VC is a 2-approximation algorithm. Let
 
 <a id="b31"></a>
 
-z<sup>\*</sup> ≤ w(C<sup>\*</sup>).  (35.19)
+$$
+z^{*} \le  w(C^{*}).\tag{35.19}
+$$
 
 <a id="b32"></a>
 
@@ -157,7 +163,7 @@ Now we consider the weight of the cover. We have
 <a id="b34"></a>
 
 $$
-\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar{x}(v)\\&\ge\sum_{v\in V:\,\bar{x}(v)\ge1/2}w(v)\,\bar{x}(v)\\&\ge\sum_{v\in V:\,\bar{x}(v)\ge1/2}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}\tag{35.20}
+\begin{aligned}z^*&=\sum_{v\in V}w(v)\,\bar{x}(v)\\&\ge\sum_{v\in V:\,\bar{x}(v)\ge\frac{1}{2}}w(v)\,\bar{x}(v)\\&\ge\sum_{v\in V:\,\bar{x}(v)\ge\frac{1}{2}}w(v)\cdot\frac12\\&=\sum_{v\in C}w(v)\cdot\frac12\\&=\frac12\sum_{v\in C}w(v)\\&=\frac12 w(C).\end{aligned}\tag{35.20}
 $$
 
 <a id="b35"></a>
@@ -166,7 +172,9 @@ Combining inequalities (35.19) and (35.20) gives
 
 <a id="b36"></a>
 
-$w(C)\le 2z^*\le 2w(C^*),$
+$$
+w(C)\le 2z^*\le 2w(C^*),
+$$
 
 <a id="b37"></a>
 

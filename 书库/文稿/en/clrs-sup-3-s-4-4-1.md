@@ -19,7 +19,7 @@ The recursion tree has a single node at each level, contributing (n/2<sup>k</sup
 <a id="b3"></a>
 
 $$
-\begin{aligned}\sum_{k=0}^{\lg n}\frac{n^3}{8^k}&<n^3\sum_{k=0}^{\infty}(1/8)^k\\&=n^3\cdot\frac{1}{1-1/8}\\&=(8/7)n^3\\&=O(n^3).\end{aligned}
+\begin{aligned}\sum_{k=0}^{\lg n}\frac{n^3}{8^k}&<n^3\sum_{k=0}^{\infty}\left(\frac{1}{8}\right)^k\\&=n^3\cdot\frac{1}{1-\frac{1}{8}}\\&=\left(\frac{8}{7}\right)n^3\\&=O(n^3).\end{aligned}
 $$
 
 <a id="b4"></a>
@@ -29,7 +29,7 @@ Now, we prove that T(n) = O(n<sup>3</sup>) with the substitution method. We need
 <a id="b5"></a>
 
 $$
-\begin{aligned}T(n)&=T(n/2)+n^3\\&\le c(n/2)^3+n^3\\&=cn^3/8+n^3\\&=n^3(c/8+1),\end{aligned}
+\begin{aligned}T(n)&=T\left(\frac{n}{2}\right)+n^3\\&\le c\left(\frac{n}{2}\right)^3+n^3\\&=\frac{cn^3}{8}+n^3\\&=n^3\left(\frac{c}{8}+1\right),\end{aligned}
 $$
 
 <a id="b6"></a>
@@ -51,7 +51,7 @@ The number of nodes increases by a factor of 4 as we go down each level in the r
 <a id="b10"></a>
 
 $$
-\begin{aligned}\sum_{k=0}^{\log_3 n-1}\left(\frac43\right)^k n+\Theta(n^{\log_3 4})&=n\cdot\frac{(4/3)^{\log_3 n}-1}{(4/3)-1}+\Theta(n^{\log_3 4})\\&<3n(4/3)^{\log_3 n}+\Theta(n^{\log_3 4})\\&=3n(4^{\log_3 n})(1/3)^{\log_3 n}+\Theta(n^{\log_3 4})\\&=3n(n^{\log_3 4})(3^{-\log_3 n})+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4+1}n^{-\log_3 3}+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4+1}n^{-1}+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4}+\Theta(n^{\log_3 4})\\&=\Theta(n^{\log_3 4}).\end{aligned}
+\begin{aligned}\sum_{k=0}^{\log_3 n-1}\left(\frac43\right)^k n+\Theta(n^{\log_3 4})&=n\cdot\frac{\left(\frac{4}{3}\right)^{\log_3 n}-1}{\left(\frac{4}{3}\right)-1}+\Theta(n^{\log_3 4})\\&<3n\left(\frac{4}{3}\right)^{\log_3 n}+\Theta(n^{\log_3 4})\\&=3n(4^{\log_3 n})\left(\frac{1}{3}\right)^{\log_3 n}+\Theta(n^{\log_3 4})\\&=3n(n^{\log_3 4})(3^{-\log_3 n})+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4+1}n^{-\log_3 3}+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4+1}n^{-1}+\Theta(n^{\log_3 4})\\&=3n^{\log_3 4}+\Theta(n^{\log_3 4})\\&=\Theta(n^{\log_3 4}).\end{aligned}
 $$
 
 <a id="b11"></a>
@@ -61,7 +61,7 @@ Now, we prove that $T(n)=O(n^{\log_{3}4})$ with the substitution method. We gues
 <a id="b12"></a>
 
 $$
-\begin{aligned}T(n)&=4T(n/3)+n\\&\le4((n/3)^{\log_3 4}-cn/3)+n\\&=4n^{\log_3 4}(1/3)^{\log_3 4}-(4/3)cn+n\\&=4n^{\log_3 4}(3^{-\log_3 4})-(4/3)cn+n\\&=4n^{\log_3 4}(4^{-\log_3 3})-(4/3)cn+n\\&=4n^{\log_3 4}(4^{-1})-(4/3)cn+n\\&\le n^{\log_3 4}-cn\end{aligned}
+\begin{aligned}T(n)&=4T\left(\frac{n}{3}\right)+n\\&\le4\left(\left(\frac{n}{3}\right)^{\log_3 4}-\frac{cn}{3}\right)+n\\&=4n^{\log_3 4}\left(\frac{1}{3}\right)^{\log_3 4}-\left(\frac{4}{3}\right)cn+n\\&=4n^{\log_3 4}(3^{-\log_3 4})-\left(\frac{4}{3}\right)cn+n\\&=4n^{\log_3 4}(4^{-\log_3 3})-\left(\frac{4}{3}\right)cn+n\\&=4n^{\log_3 4}(4^{-1})-\left(\frac{4}{3}\right)cn+n\\&\le n^{\log_3 4}-cn\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -95,7 +95,7 @@ Now, we prove that T(n) = O(n<sup>2</sup>) with the substitution method. We gues
 <a id="b19"></a>
 
 $$
-\begin{aligned}T(n)&=4T(n/2)+n\\&\le 4((n/2)^2-cn/2)+n\\&=n^2-2cn+n\\&\le n^2-cn\end{aligned}
+\begin{aligned}T(n)&=4T\left(\frac{n}{2}\right)+n\\&\le 4\left(\left(\frac{n}{2}\right)^2-\frac{cn}{2}\right)+n\\&=n^2-2cn+n\\&\le n^2-cn\end{aligned}
 $$
 
 <a id="b20"></a>

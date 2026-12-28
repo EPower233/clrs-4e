@@ -28,7 +28,9 @@ We will prove that a worst-case split at every level produces a worst-case runni
 
 <a id="b6"></a>
 
-T(n) = max {T(q) + T(n − q − 1)): 0 ≤ q ≤ n − 1} + Θ(n).
+$$
+T(n) = \max  \{ T(q) + T(n - q - 1): 0 \le  q \le  n - 1\}  + \Theta (n).
+$$
 
 <a id="b7"></a>
 
@@ -198,7 +200,9 @@ Now all we have to do is find the probability that two elements are compared.
 
 <a id="b46"></a>
 
-1/(j − i + 1).
+$$
+\frac{1}{(j - i + 1)} .
+$$
 
 <a id="b47"></a>
 

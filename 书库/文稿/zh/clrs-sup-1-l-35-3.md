@@ -28,7 +28,9 @@
 
 <a id="b6"></a>
 
-c(u, w) ≤ c(u, v) + c(v, w)
+$$
+c(u,\allowbreak  w) \le  c(u,\allowbreak  v) + c(v,\allowbreak  w)
+$$
 
 <a id="b7"></a>
 
@@ -103,7 +105,9 @@ APPROX-TSP(G, c)
 
 <a id="b23"></a>
 
-c(T) ≤ c(T<sup>∗</sup>) ≤ c(H<sup>∗</sup>).
+$$
+c(T) \le  c(T^{∗}) \le  c(H^{∗}).
+$$
 
 <a id="b24"></a>
 
@@ -111,7 +115,9 @@ c(T) ≤ c(T<sup>∗</sup>) ≤ c(H<sup>∗</sup>).
 
 <a id="b25"></a>
 
-a, b, c, b, h, b, a, d, e, f, e, g, e, d, a.
+$$
+a,\allowbreak  b,\allowbreak  c,\allowbreak  b,\allowbreak  h,\allowbreak  b,\allowbreak  a,\allowbreak  d,\allowbreak  e,\allowbreak  f,\allowbreak  e,\allowbreak  g,\allowbreak  e,\allowbreak  d,\allowbreak  a.
+$$
 
 <a id="b26"></a>
 
@@ -119,7 +125,9 @@ a, b, c, b, h, b, a, d, e, f, e, g, e, d, a.
 
 <a id="b27"></a>
 
-c(W) = 2c(T) ≤ 2c(H<sup>∗</sup>).
+$$
+c(W) = 2c(T) \le  2c(H^{∗}).
+$$
 
 <a id="b28"></a>
 
@@ -199,7 +207,9 @@ $$
 
 <a id="b46"></a>
 
-(ρ |V | + 1) + (|V | − 1) = ρ |V | + |V |.
+$$
+(ρ |V | + 1) + (|V | - 1) = ρ |V | + |V |.
+$$
 
 <a id="b47"></a>
 

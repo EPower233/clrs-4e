@@ -81,7 +81,7 @@ Two common ways to store a matrix:
 <a id="b19"></a>
 
 $$
-M=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}.\qquad(\ast)
+M=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}.\qquad(\ast)
 $$
 
 <a id="b20"></a>
@@ -161,7 +161,9 @@ and store the matrix in a single array in the order ⟨1, 2, 5, 6, 3, 4, 7, 8, 9
 
 <a id="b31"></a>
 
-11, 12, 15, 16⟩.
+$$
+11,\allowbreak  12,\allowbreak  15,\allowbreak  16\rangle .
+$$
 
 <a id="b32"></a>
 

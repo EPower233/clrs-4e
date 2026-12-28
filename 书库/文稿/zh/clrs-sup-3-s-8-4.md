@@ -32,7 +32,9 @@ b. 为解决这个问题，算法必须进行一系列比较，直到获得足�
 
 <a id="b7"></a>
 
-3<sup>h</sup> ≥ n! ≥ (n/e)<sup>n</sup> ⇒ h ≥ n log<sub>3</sub> n − n log<sub>3</sub> e = Ω(n lg n).
+$$
+3^{h} \ge n! \ge \left(\frac{n}{e}\right)^{n} ⇒ h \ge n \log _{3} n - n \log _{3} e = \Omega (n \lg n).
+$$
 
 <a id="b8"></a>
 

@@ -44,7 +44,9 @@ $\displaystyle =\sum_{v\in V}f(u,v)$（因为 f 满足流量守恒）
 
 <a id="b9"></a>
 
-= f′(u<sub>1</sub>, u<sub>2</sub>)
+$$
+= f'(u_{1},\allowbreak  u_{2})
+$$
 
 <a id="b10"></a>
 
@@ -70,7 +72,9 @@ $$
 
 <a id="b15"></a>
 
-u<sub>2</sub> ≠ t<sub>2</sub>,
+$$
+u_{2} \ne  t_{2} ,
+$$
 
 <a id="b16"></a>
 

@@ -16,7 +16,9 @@
 
 <a id="b3"></a>
 
-401, 398, 397.
+$$
+401,\allowbreak  398,\allowbreak  397 .
+$$
 
 <a id="b4"></a>
 
@@ -24,7 +26,9 @@
 
 <a id="b5"></a>
 
-924, 911, 898.
+$$
+924,\allowbreak  911,\allowbreak  898 .
+$$
 
 <a id="b6"></a>
 
@@ -32,4 +36,6 @@
 
 <a id="b7"></a>
 
-399, 387, 382, 381.
+$$
+399,\allowbreak  387,\allowbreak  382,\allowbreak  381 .
+$$

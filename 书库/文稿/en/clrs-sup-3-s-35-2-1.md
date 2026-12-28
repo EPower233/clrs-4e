@@ -12,4 +12,6 @@ Assume for sake of contradiction that there is an edge (x, y) with c(x, y) &lt; 
 
 <a id="b2"></a>
 
-c(u, v) ≥ 0.
+$$
+c(u,\allowbreak  v) \ge  0 .
+$$

@@ -8,11 +8,15 @@ We are given that x.freq ≤ y.freq are the two lowest frequencies in order, and
 
 <a id="b1"></a>
 
-b.freq = x.freq
+$$
+b.\mathrm{freq} = x.\mathrm{freq}
+$$
 
 <a id="b2"></a>
 
-⇒ a.freq ≤ x.freq
+$$
+⇒ a.\mathrm{freq} \le  x.\mathrm{freq}
+$$
 
 <a id="b3"></a>
 
@@ -24,11 +28,15 @@ and since y.freq ≤ b.freq,
 
 <a id="b5"></a>
 
-b.freq = x.freq
+$$
+b.\mathrm{freq} = x.\mathrm{freq}
+$$
 
 <a id="b6"></a>
 
-⇒ y.freq ≤ x.freq
+$$
+⇒ y.\mathrm{freq} \le  x.\mathrm{freq}
+$$
 
 <a id="b7"></a>
 

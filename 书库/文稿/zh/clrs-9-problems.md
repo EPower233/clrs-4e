@@ -137,7 +137,7 @@ a. 描述一种算法，经 <em>U</em><sub><em>i</em></sub>(<em>n</em>) 次比�
 <a id="b27"></a>
 
 $$
-U_i(n)=\begin{cases}S(n)&\text{若 }i\ge n/2\,,\\\lfloor n/2\rfloor+U_i(\lceil n/2\rceil)+S(2i)&\text{其他情况}\,.\end{cases}
+U_i(n)=\begin{cases}S(n)&\text{若 }i\ge \frac{n}{2}\,,\\\left\lfloor \frac{n}{2}\right\rfloor+U_i\left(\left\lceil \frac{n}{2}\right\rceil\right)+S(2i)&\text{其他情况}\,.\end{cases}
 $$
 
 <a id="b28"></a>

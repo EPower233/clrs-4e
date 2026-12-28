@@ -82,7 +82,9 @@ In the procedure MST-PRIM below, the connected graph <em>G</em> and the root <em
 
 <a id="b16"></a>
 
-<em>A</em> = {(<em>v</em>, <em>v</em>.π) : <em>v</em> ∈ <em>V</em> – {<em>r</em>} – <em>Q</em>},
+$$
+A = \{ (v,\allowbreak  v.\pi ) : v \in  V - \{ r\}  - Q\} ,\allowbreak
+$$
 
 <a id="b17"></a>
 
@@ -90,7 +92,9 @@ where we interpret the vertices in <em>Q</em> as forming a set. When the algorit
 
 <a id="b18"></a>
 
-<em>A</em> = {(<em>v</em>, <em>v</em>.π) : <em>v</em> ∈ <em>V</em> – {<em>r</em>}}.
+$$
+A = \{ (v,\allowbreak  v.\pi ) : v \in  V - \{ r\} \} .
+$$
 
 <a id="b19"></a>
 
@@ -122,7 +126,9 @@ MST-PRIM(G, w, r)
 
 <a id="b22"></a>
 
-1\. <em>A</em> = {(<em>v</em>, <em>v</em>.π) : <em>v</em> ∈ <em>V</em> – {r} – <em>Q</em>}.
+$$
+1. A = \{ (v,\allowbreak  v.\pi ) : v \in  V - \{ r\}  - Q\} .
+$$
 
 <a id="b23"></a>
 

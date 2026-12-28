@@ -102,11 +102,15 @@ $$
 
 <a id="b19"></a>
 
-w<sub>i</sub><sup>(t)</sup> = (1 − γ)<sup>m<sub>i</sub><sup>(t)</sup></sup>  (33.6)
+$$
+w_{i}^{(t)} = (1 - \gamma )^{m_{i}^{(t)}}\tag{33.6}
+$$
 
 <a id="b20"></a>
 
-$\text{对 }t=1,2,\ldots,T\text{ 成立。}$
+$$
+\text{对 }t=1,2,\ldots,T\text{ 成立。}
+$$
 
 <a id="b21"></a>
 
@@ -118,7 +122,9 @@ $\text{对 }t=1,2,\ldots,T\text{ 成立。}$
 
 <a id="b23"></a>
 
-upweight<sup>(t)</sup> ≥ W(t)/2.  (33.7)
+$$
+\mathrm{upweight}^{(t)} \ge \frac{W(t)}{2}.\tag{33.7}
+$$
 
 <a id="b24"></a>
 
@@ -127,7 +133,7 @@ upweight<sup>(t)</sup> ≥ W(t)/2.  (33.7)
 <a id="b25"></a>
 
 $$
-\begin{aligned}W(t+1)&=\mathit{upweight}^{(t)}(1-\gamma)+\mathit{downweight}^{(t)}\\&=\mathit{upweight}^{(t)}+\mathit{downweight}^{(t)}-\gamma\cdot\mathit{upweight}^{(t)}\\&=W(t)-\gamma\cdot\mathit{upweight}^{(t)}\\&\le W(t)-\gamma\frac{W(t)}2\qquad\text{(由不等式 (33.7))}\\&=W(t)(1-\gamma/2).\end{aligned}
+\begin{aligned}W(t+1)&=\mathit{upweight}^{(t)}(1-\gamma)+\mathit{downweight}^{(t)}\\&=\mathit{upweight}^{(t)}+\mathit{downweight}^{(t)}-\gamma\cdot\mathit{upweight}^{(t)}\\&=W(t)-\gamma\cdot\mathit{upweight}^{(t)}\\&\le W(t)-\gamma\frac{W(t)}2\qquad\text{(由不等式 (33.7))}\\&=W(t)\left(1-\frac{\gamma}{2}\right).\end{aligned}
 $$
 
 <a id="b26"></a>
@@ -136,7 +142,9 @@ $$
 
 <a id="b27"></a>
 
-W(t + 1) ≤ (1 − γ/2)W(t).  (33.8)
+$$
+W(t + 1) \le \left(1 - \frac{\gamma}{2}\right)W(t).\tag{33.8}
+$$
 
 <a id="b28"></a>
 
@@ -144,7 +152,9 @@ W(t + 1) ≤ (1 − γ/2)W(t).  (33.8)
 
 <a id="b29"></a>
 
-W(t + 1) ≤ W(t).  (33.9)
+$$
+W(t + 1) \le  W(t).\tag{33.9}
+$$
 
 <a id="b30"></a>
 
@@ -152,7 +162,9 @@ W(t + 1) ≤ W(t).  (33.9)
 
 <a id="b31"></a>
 
-W(T′) ≤ n(1 − γ/2)<sup>m<sup>(T′)</sup></sup>.  (33.10)
+$$
+W(T') \le n\left(1 - \frac{\gamma}{2}\right)^{m^{(T')}}.\tag{33.10}
+$$
 
 <a id="b32"></a>
 
@@ -160,7 +172,9 @@ W(T′) ≤ n(1 − γ/2)<sup>m<sup>(T′)</sup></sup>.  (33.10)
 
 <a id="b33"></a>
 
-W(T′) ≥ w<sub>i</sub><sup>(T′)</sup> = (1 − γ)<sup>m<sub>i</sub><sup>(T′)</sup></sup>.  (33.11)
+$$
+W(T') \ge  w_{i}^{(T')} = (1 - \gamma )^{m_{i}^{(T')}}.\tag{33.11}
+$$
 
 <a id="b34"></a>
 
@@ -168,7 +182,9 @@ W(T′) ≥ w<sub>i</sub><sup>(T′)</sup> = (1 − γ)<sup>m<sub>i</sub><sup>(T
 
 <a id="b35"></a>
 
-(1 − γ)<sup>m<sub>i</sub><sup>(T′)</sup></sup> ≤ n(1 − γ/2)<sup>m<sup>(T′)</sup></sup>.
+$$
+(1 - \gamma )^{m_{i}^{(T')}} \le n\left(1 - \frac{\gamma}{2}\right)^{m^{(T')}}.
+$$
 
 <a id="b36"></a>
 
@@ -176,7 +192,9 @@ W(T′) ≥ w<sub>i</sub><sup>(T′)</sup> = (1 − γ)<sup>m<sub>i</sub><sup>(T
 
 <a id="b37"></a>
 
-m<sub>i</sub><sup>(T′)</sup> ln(1 − γ) ≤ m<sup>(T′)</sup> ln(1 − γ/2) + ln n.  (33.12)
+$$
+m_{i}^{(T')} \ln (1 - \gamma ) \le m^{(T')} \ln \left(1 - \frac{\gamma}{2}\right) + \ln n.\tag{33.12}
+$$
 
 <a id="b38"></a>
 
@@ -194,7 +212,9 @@ $$
 
 <a id="b41"></a>
 
-ln(1 − γ/2) ≤ −γ/2.  (33.14)
+$$
+\ln \left(1 - \frac{\gamma}{2}\right) \le -\frac{\gamma}{2}.\tag{33.14}
+$$
 
 <a id="b42"></a>
 
@@ -202,7 +222,9 @@ ln(1 − γ/2) ≤ −γ/2.  (33.14)
 
 <a id="b43"></a>
 
-−γ − γ<sup>2</sup> ≤ ln(1 − γ).  (33.15)
+$$
+-\gamma  - \gamma ^{2} \le  \ln (1 - \gamma ).\tag{33.15}
+$$
 
 <a id="b44"></a>
 
@@ -211,7 +233,7 @@ ln(1 − γ/2) ≤ −γ/2.  (33.14)
 <a id="b45"></a>
 
 $$
-\begin{aligned}m_i^{(T')}(-\gamma-\gamma^2)&\le m_i^{(T')}\ln(1-\gamma)&&\text{(由不等式 (33.15))}\\&\le m^{(T')}\ln(1-\gamma/2)+\ln n&&\text{(由不等式 (33.12)}\\&\le m^{(T')}(-\gamma/2)+\ln n&&\text{(由不等式 (33.14))},\end{aligned}
+\begin{aligned}m_i^{(T')}(-\gamma-\gamma^2)&\le m_i^{(T')}\ln(1-\gamma)&&\text{(由不等式 (33.15))}\\&\le m^{(T')}\ln\left(1-\frac{\gamma}{2}\right)+\ln n&&\text{(由不等式 (33.12))}\\&\le m^{(T')}\left(-\frac{\gamma}{2}\right)+\ln n&&\text{(由不等式 (33.14))},\end{aligned}
 $$
 
 <a id="b46"></a>
@@ -220,7 +242,9 @@ $$
 
 <a id="b47"></a>
 
-m<sub>i</sub><sup>(T′)</sup>(−γ − γ<sup>2</sup>) ≤ m<sup>(T′)</sup>(−γ/2) + ln n.  (33.16)
+$$
+m_{i}^{(T')}(-\gamma - \gamma ^{2}) \le m^{(T')}\left(-\frac{\gamma}{2}\right) + \ln n.\tag{33.16}
+$$
 
 <a id="b48"></a>
 
@@ -244,7 +268,7 @@ $$
 m^{(T)}\le2(1+\gamma)m^*+\frac{2\ln n}{\gamma}.\tag{33.17}
 $$
 
- ▪
+▪
 
 <a id="b53"></a>
 
@@ -253,7 +277,7 @@ $$
 <a id="b54"></a>
 
 $$
-\begin{aligned}m^{(T)}&\le2\left(1+\sqrt{\frac{\ln n}{m^*}}\right)m^*+\frac{2\ln n}{\sqrt{\ln n/m^*}}\\&=2m^*+2\sqrt{m^*\ln n}+2\sqrt{m^*\ln n}\\&=2m^*+4\sqrt{m^*\ln n},\end{aligned}
+\begin{aligned}m^{(T)}&\le2\left(1+\sqrt{\frac{\ln n}{m^*}}\right)m^*+\frac{2\ln n}{\sqrt{\frac{\ln n}{m^*}}}\\&=2m^*+2\sqrt{m^*\ln n}+2\sqrt{m^*\ln n}\\&=2m^*+4\sqrt{m^*\ln n},\end{aligned}
 $$
 
 <a id="b55"></a>

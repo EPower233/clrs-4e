@@ -44,7 +44,9 @@ Since, not counting the ∅ metacharacters, the nonempty suffixes of P correspon
 
 <a id="b10"></a>
 
-r<sub>j +1</sub> ≠ □.
+$$
+r_{j +1} \ne  \square .
+$$
 
 <a id="b11"></a>
 

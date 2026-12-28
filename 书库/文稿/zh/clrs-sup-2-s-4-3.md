@@ -4,11 +4,13 @@
 
 <a id="b0"></a>
 
-a. 由于 m = lg n，故也有 n = 2<sup>m</sup>。递归式变为 T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m)。写成关于 S(m) 的递归式，得到 S(m) = 2S(m/2) +
+a. 由于 m = lg n，故也有 n = 2<sup>m</sup>。递归式变为 T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m)。写成关于 S(m) 的递归式，得到
 
 <a id="b1"></a>
 
-Θ(m).
+$$
+S(m)=2S\!\left(\frac{m}{2}\right)+\Theta(m).
+$$
 
 <a id="b2"></a>
 

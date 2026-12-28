@@ -88,7 +88,9 @@ c. 给定一个标准形式的原线性规划，用 <em>P</em> 表示原线性�
 
 <a id="b20"></a>
 
-<em>IP</em> ≤ <em>P</em> = <em>D</em> ≤ <em>ID</em>.
+$$
+IP \le  P = D \le  ID.
+$$
 
 <a id="b21"></a>
 

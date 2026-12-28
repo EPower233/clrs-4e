@@ -19,7 +19,7 @@ A <strong><em>matrix</em></strong> is a rectangular array of numbers. For exampl
 <a id="b3"></a>
 
 $$
-\begin{aligned}A&=\begin{pmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\end{pmatrix}\\&=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}\end{aligned}\tag{D.1}
+\begin{aligned}A&=\begin{bmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\end{bmatrix}\\&=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}\end{aligned}\tag{D.1}
 $$
 
 <a id="b4"></a>
@@ -33,7 +33,7 @@ The <strong><em>transpose</em></strong> of a matrix <em>A</em> is the matrix <em
 <a id="b6"></a>
 
 $$
-A^{\mathrm T}=\begin{pmatrix}1&4\\2&5\\3&6\end{pmatrix}.
+A^{\mathrm T}=\begin{bmatrix}1&4\\2&5\\3&6\end{bmatrix}.
 $$
 
 <a id="b7"></a>
@@ -43,7 +43,7 @@ A <strong><em>vector</em></strong> is a one-dimensional array of numbers. For ex
 <a id="b8"></a>
 
 $$
-x=\begin{pmatrix}2\\3\\5\end{pmatrix}
+x=\begin{bmatrix}2\\3\\5\end{bmatrix}
 $$
 
 <a id="b9"></a>
@@ -52,7 +52,9 @@ is a vector of size 3. We sometimes call a vector of length <em>n</em> an <stron
 
 <a id="b10"></a>
 
-<em>x</em><sup>T</sup> = ( 2 3 5 ).
+$$
+x^{T} = ( 2 3 5 ).
+$$
 
 <a id="b11"></a>
 
@@ -77,7 +79,7 @@ A <strong><em>zero matrix</em></strong> is a matrix all of whose entries are 0. 
 <a id="b16"></a>
 
 $$
-\operatorname{diag}(a_{11},a_{22},\ldots,a_{nn})=\begin{pmatrix}a_{11}&0&\ldots&0\\0&a_{22}&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&a_{nn}\end{pmatrix}.
+\operatorname{diag}(a_{11},a_{22},\ldots,a_{nn})=\begin{bmatrix}a_{11}&0&\ldots&0\\0&a_{22}&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&a_{nn}\end{bmatrix}.
 $$
 
 <a id="b17"></a>
@@ -87,7 +89,7 @@ $$
 <a id="b18"></a>
 
 $$
-\begin{aligned}I_n&=\operatorname{diag}(1,1,\ldots,1)\\&=\begin{pmatrix}1&0&\ldots&0\\0&1&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&1\end{pmatrix}.\end{aligned}
+\begin{aligned}I_n&=\operatorname{diag}(1,1,\ldots,1)\\&=\begin{bmatrix}1&0&\ldots&0\\0&1&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&1\end{bmatrix}.\end{aligned}
 $$
 
 <a id="b19"></a>
@@ -101,7 +103,7 @@ When <em>I</em> appears without a subscript, its size derives from the context. 
 <a id="b21"></a>
 
 $$
-T=\begin{pmatrix}t_{11}&t_{12}&0&0&\ldots&0&0&0\\t_{21}&t_{22}&t_{23}&0&\ldots&0&0&0\\0&t_{32}&t_{33}&t_{34}&\ldots&0&0&0\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\0&0&0&0&\ldots&t_{n-2,n-2}&t_{n-2,n-1}&0\\0&0&0&0&\ldots&t_{n-1,n-2}&t_{n-1,n-1}&t_{n-1,n}\\0&0&0&0&\ldots&0&t_{n,n-1}&t_{nn}\end{pmatrix}.
+T=\begin{bmatrix}t_{11}&t_{12}&0&0&\ldots&0&0&0\\t_{21}&t_{22}&t_{23}&0&\ldots&0&0&0\\0&t_{32}&t_{33}&t_{34}&\ldots&0&0&0\\\vdots&\vdots&\vdots&\vdots&\ddots&\vdots&\vdots&\vdots\\0&0&0&0&\ldots&t_{n-2,n-2}&t_{n-2,n-1}&0\\0&0&0&0&\ldots&t_{n-1,n-2}&t_{n-1,n-1}&t_{n-1,n}\\0&0&0&0&\ldots&0&t_{n,n-1}&t_{nn}\end{bmatrix}.
 $$
 
 <a id="b22"></a>
@@ -111,7 +113,7 @@ $$
 <a id="b23"></a>
 
 $$
-U=\begin{pmatrix}u_{11}&u_{12}&\ldots&u_{1n}\\0&u_{22}&\ldots&u_{2n}\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&u_{nn}\end{pmatrix}.
+U=\begin{bmatrix}u_{11}&u_{12}&\ldots&u_{1n}\\0&u_{22}&\ldots&u_{2n}\\\vdots&\vdots&\ddots&\vdots\\0&0&\ldots&u_{nn}\end{bmatrix}.
 $$
 
 <a id="b24"></a>
@@ -125,7 +127,7 @@ An upper-triangular matrix is <strong><em>unit upper-triangular</em></strong> if
 <a id="b26"></a>
 
 $$
-L=\begin{pmatrix}l_{11}&0&\ldots&0\\l_{21}&l_{22}&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\l_{n1}&l_{n2}&\ldots&l_{nn}\end{pmatrix}.
+L=\begin{bmatrix}l_{11}&0&\ldots&0\\l_{21}&l_{22}&\ldots&0\\\vdots&\vdots&\ddots&\vdots\\l_{n1}&l_{n2}&\ldots&l_{nn}\end{bmatrix}.
 $$
 
 <a id="b27"></a>
@@ -139,7 +141,7 @@ A lower-triangular matrix is <strong><em>unit lower-triangular</em></strong> if 
 <a id="b29"></a>
 
 $$
-P=\begin{pmatrix}0&1&0&0&0\\0&0&0&1&0\\1&0&0&0&0\\0&0&0&0&1\\0&0&1&0&0\end{pmatrix}.
+P=\begin{bmatrix}0&1&0&0&0\\0&0&0&1&0\\1&0&0&0&0\\0&0&0&0&1\\0&0&1&0&0\end{bmatrix}.
 $$
 
 <a id="b30"></a>
@@ -153,7 +155,7 @@ Such a matrix is called a permutation matrix because multiplying a vector <em>x<
 <a id="b32"></a>
 
 $$
-\begin{pmatrix}1&2&3\\2&6&4\\3&4&5\end{pmatrix}
+\begin{bmatrix}1&2&3\\2&6&4\\3&4&5\end{bmatrix}
 $$
 
 <a id="b33"></a>
@@ -174,7 +176,9 @@ We define <strong><em>matrix addition</em></strong> as follows. If <em>A</em> = 
 
 <a id="b37"></a>
 
-<em>c</em><sub><em>ij</em></sub> = <em>a</em><sub><em>ij</em></sub> + <em>b</em><sub><em>ij</em></sub>
+$$
+c_{ij} = a_{ij} + b_{ij}
+$$
 
 <a id="b38"></a>
 
@@ -182,7 +186,9 @@ for <em>i</em> = 1, 2, … , <em>m</em> and <em>j</em> = 1, 2, … , <em>n</em>.
 
 <a id="b39"></a>
 
-<em>A</em> + 0 = <em>A</em> = 0 + <em>A</em>.
+$$
+A + 0 = A = 0 + A.
+$$
 
 <a id="b40"></a>
 
@@ -190,7 +196,9 @@ If is <em>λ</em> a scalar number and <em>A</em> = (<em>a</em><sub><em>ij</em></
 
 <a id="b41"></a>
 
-<em>A</em> + (−<em>A</em>) = 0 = (−<em>A</em>) + <em>A</em>.
+$$
+A + (-A) = 0 = (-A) + A.
+$$
 
 <a id="b42"></a>
 
@@ -216,7 +224,9 @@ Matrices have many (but not all) of the algebraic properties typical of numbers.
 
 <a id="b47"></a>
 
-<em>I</em><sub><em>m</em></sub><em>A</em> = <em>AI</em><sub><em>n</em></sub> = <em>A</em>
+$$
+I_{m}A = AI_{n} = A
+$$
 
 <a id="b48"></a>
 
@@ -224,7 +234,9 @@ for any <em>m</em> × <em>n</em> matrix <em>A</em>. Multiplying by a zero matrix
 
 <a id="b49"></a>
 
-<em>A</em> · 0 = 0.
+$$
+A \cdot  0 = 0.
+$$
 
 <a id="b50"></a>
 
@@ -232,7 +244,9 @@ Matrix multiplication is associative:
 
 <a id="b51"></a>
 
-<em>A</em>(<em>BC</em>) = (<em>AB</em>)<em>C</em>
+$$
+A(BC) = (AB)C
+$$
 
 <a id="b52"></a>
 
@@ -240,11 +254,13 @@ for compatible matrices <em>A</em>, <em>B</em>, and <em>C</em>. Matrix multiplic
 
 <a id="b53"></a>
 
-<em>A</em>(<em>B</em> + <em>C</em>) = <em>AB</em> + <em>AC</em>,<br>(<em>B</em> + <em>C</em>)<em>D</em> = <em>BD</em> + <em>CD</em>.
+$$
+\begin{aligned}A(B + C) &= AB + AC,\allowbreak\\(B + C)D &= BD + CD.\end{aligned}
+$$
 
 <a id="b54"></a>
 
-For <em>n</em> &gt; 1, multiplication of <em>n</em> × <em>n</em> matrices is not commutative. For example, if $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ and $B=\begin{pmatrix}0&0\\1&0\end{pmatrix}$, then $AB=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ and $BA=\begin{pmatrix}0&0\\0&1\end{pmatrix}$.
+For <em>n</em> &gt; 1, multiplication of <em>n</em> × <em>n</em> matrices is not commutative. For example, if $A=\begin{bmatrix}0&1\\0&0\end{bmatrix}$ and $B=\begin{bmatrix}0&0\\1&0\end{bmatrix}$, then $AB=\begin{bmatrix}1&0\\0&0\end{bmatrix}$ and $BA=\begin{bmatrix}0&0\\0&1\end{bmatrix}$.
 
 <a id="b55"></a>
 
@@ -262,7 +278,9 @@ is a scalar number (actually a 1 × 1 matrix) called the <strong><em>inner produ
 
 <a id="b58"></a>
 
-‖x‖ = (x<sub>1</sub><sup>2</sup> + x<sub>2</sub><sup>2</sup> + ⋯ + x<sub>n</sub><sup>2</sup>)<sup>1/2</sup><br>= (x<sup>T</sup>x)<sup>1/2</sup>.
+$$
+\begin{aligned}\Vert x\Vert &= (x_{1}^{2} + x_{2}^{2} + \cdots + x_{n}^{2})^{\frac{1}{2}}\\&= (x^{T}x)^{\frac{1}{2}}.\end{aligned}
+$$
 
 <a id="b59"></a>
 
@@ -270,7 +288,9 @@ Thus, the norm of <em>x</em> is its length in <em>n</em>-dimensional euclidean s
 
 <a id="b60"></a>
 
-<math displaystyle="true"><mo stretchy="false" lspace="0" rspace="0">(</mo><msup><mrow><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>a</mi><msub><mi>x</mi><mn>1</mn></msub><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mn>2</mn></msup></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">+</mo><msup><mrow><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>a</mi><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mo lspace="0" rspace="0">⋯</mo></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">+</mo><msup><mrow><mo stretchy="false" lspace="0" rspace="0">(</mo><mi>a</mi><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mn>2</mn></msup><msup><mrow><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mrow><mn>1</mn><mo lspace="0" rspace="0">/</mo><mn>2</mn></mrow></msup></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">=</mo><mo stretchy="false" lspace="0" rspace="0">|</mo><mi>a</mi><mo stretchy="false" lspace="0" rspace="0">|</mo><mo stretchy="false" lspace="0" rspace="0">(</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">+</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo lspace="0" rspace="0">⋯</mo></math> <math displaystyle="true"><mo lspace="0" rspace=".22em">+</mo><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><msup><mrow><mo stretchy="false" lspace="0" rspace="0">)</mo></mrow><mrow><mn>1</mn><mo lspace="0" rspace="0">/</mo><mn>2</mn></mrow></msup></math>
+$$
+\left((ax_1)^2+(ax_2)^2+\cdots+(ax_n)^2\right)^{\frac12}=|a|\left(x_1^2+x_2^2+\cdots+x_n^2\right)^{\frac12}
+$$
 
 <a id="b61"></a>
 
@@ -278,7 +298,9 @@ is that for any real number <em>a</em> and <em>n</em>-vector <em>x</em>,
 
 <a id="b62"></a>
 
-‖ax‖ = |a| ‖x‖.  (D.3)
+$$
+\Vert ax\Vert  = |a| \Vert x\Vert .\tag{D.3}
+$$
 
 <a id="b63"></a>
 

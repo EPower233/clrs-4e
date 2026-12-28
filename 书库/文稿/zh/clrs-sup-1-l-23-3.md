@@ -28,7 +28,9 @@ v<sub>1</sub> 或 v<sub>l</sub>。
 
 <a id="b6"></a>
 
-{1, 2, …, k − 1}.
+$$
+\{ 1,\allowbreak  2,\allowbreak  \ldots ,\allowbreak  k - 1\} .
+$$
 
 <a id="b7"></a>
 
@@ -87,7 +89,9 @@ FLOYD-WARSHALL(W, n)
 
 <a id="b18"></a>
 
-Θ(n<sup>3</sup>).
+$$
+\Theta (n^{3}) .
+$$
 
 <a id="b19"></a>
 

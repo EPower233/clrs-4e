@@ -10,7 +10,9 @@ Our next example of dynamic programming is an algorithm that solves the problem 
 
 <a id="b1"></a>
 
-A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub>.  (14.5)
+$$
+A_{1}A_{2} \cdots  A_{n}.\tag{14.5}
+$$
 
 <a id="b2"></a>
 
@@ -22,7 +24,9 @@ You can evaluate the expression (14.5) using the algorithm for multiplying pairs
 
 <a id="b4"></a>
 
-(<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub>(<em>A</em><sub>3</sub><em>A</em><sub>4</sub>))), (<em>A</em><sub>1</sub>((<em>A</em><sub>2</sub><em>A</em><sub>3</sub>)<em>A</em><sub>4</sub>)), ((<em>A</em><sub>1</sub><em>A</em><sub>2</sub>)(<em>A</em><sub>3</sub><em>A</em><sub>4</sub>)), ((<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub><em>A</em><sub>3</sub>))<em>A</em><sub>4</sub>), (((<em>A</em><sub>1</sub><em>A</em><sub>2</sub>)<em>A</em><sub>3</sub>)<em>A</em><sub>4</sub>).
+$$
+(A_{1}(A_{2}(A_{3}A_{4}))),\allowbreak  (A_{1}((A_{2}A_{3})A_{4})),\allowbreak  ((A_{1}A_{2})(A_{3}A_{4})),\allowbreak  ((A_{1}(A_{2}A_{3}))A_{4}),\allowbreak  (((A_{1}A_{2})A_{3})A_{4}) .
+$$
 
 <a id="b5"></a>
 
@@ -130,7 +134,9 @@ We can define <em>m</em>\[<em>i</em>, <em>j</em>\] recursively as follows. If <e
 
 <a id="b29"></a>
 
-<em>m</em>\[<em>i</em>, <em>j</em>\] = <em>m</em>\[<em>i</em>, <em>k</em>\] + <em>m</em>\[<em>k</em> + 1, <em>j</em>\] + <em>p</em><sub><em>i</em>−1</sub> <em>p</em><sub><em>k</em></sub> <em>p</em><sub><em>j</em></sub>.
+$$
+m[i,\allowbreak  j] = m[i,\allowbreak  k] + m[k + 1,\allowbreak  j] + p_{i-1} p_{k} p_{j}.
+$$
 
 <a id="b30"></a>
 

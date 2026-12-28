@@ -42,7 +42,9 @@ MAX-HEAPIFY(A, i)
 
 <a id="b6"></a>
 
-T(n) ≤ T(2n/3) + Θ(1).  (6.1)
+$$
+T(n) \le T\left(\frac{2n}{3}\right) + \Theta (1).\tag{6.1}
+$$
 
 <a id="b7"></a>
 

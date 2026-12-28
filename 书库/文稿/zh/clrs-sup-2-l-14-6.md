@@ -100,7 +100,9 @@
 
 <a id="b24"></a>
 
-A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>j</sub>.
+$$
+A_{1}A_{2} \cdots  A_{j} .
+$$
 
 <a id="b25"></a>
 
@@ -404,7 +406,9 @@ x<sub>i −1</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩。
 
 <a id="b100"></a>
 
+$$
 q → s → t → r → q → s → t
+$$
 
 <a id="b101"></a>
 

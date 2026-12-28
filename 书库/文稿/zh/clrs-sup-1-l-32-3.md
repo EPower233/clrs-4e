@@ -46,7 +46,9 @@ p = `COMPUTE-REP`(P, m) t<sub>0</sub> = `COMPUTE-REP`(T, m)
 
 <a id="b9"></a>
 
-t<sub>s +1</sub> = 10 ⋅ (t<sub>s</sub> − T\[s + 1\] ⋅ 10<sup>m−1</sup>) + T\[s + m + 1\],
+$$
+t_{s +1} = 10 \cdot  (t_{s} - T[s + 1] \cdot  10^{m-1}) + T[s + m + 1],\allowbreak
+$$
 
 <a id="b10"></a>
 
@@ -98,7 +100,9 @@ p = `COMPUTE-REP-MOD-Q`(P, m, d, q) t<sub>0</sub> = `COMPUTE-REP-MOD-Q`(T, m, d,
 
 <a id="b20"></a>
 
-t<sub>s +1</sub> = (d ⋅ (t<sub>s</sub> − T\[s + 1\] ⋅ h) + T\[s + m + 1\]) mod q,
+$$
+t_{s +1} = (d \cdot  (t_{s} - T[s + 1] \cdot  h) + T[s + m + 1]) \bmod  q,\allowbreak
+$$
 
 <a id="b21"></a>
 

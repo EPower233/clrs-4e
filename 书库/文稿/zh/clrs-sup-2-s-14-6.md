@@ -26,7 +26,9 @@ $$
 
 <a id="b5"></a>
 
-$\displaystyle x.\mathit{excluded}=\sum_{r\in x.\mathit{reports}}\max\{r.\mathit{excluded},r.\mathit{included}\}.$
+$$
+\displaystyle x.\mathit{excluded}=\sum_{r\in x.\mathit{reports}}\max\{r.\mathit{excluded},r.\mathit{included}\}.
+$$
 
 <a id="b6"></a>
 

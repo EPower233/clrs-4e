@@ -50,7 +50,9 @@
 
 <a id="b11"></a>
 
-<em>a</em> + <em>b</em> = <em>a</em>′ + <em>b</em>′ (mod <em>n</em>),<br><em>ab</em> = <em>a</em>′<em>b</em>′ (mod <em>n</em>).
+$$
+\begin{aligned}a + b &= a' + b' (\bmod  n),\allowbreak\\ab &= a'b' (\bmod  n).\end{aligned}
+$$
 
 <a id="b12"></a>
 
@@ -58,7 +60,15 @@
 
 <a id="b13"></a>
 
-\[a\]<sub>n</sub> +<sub>n</sub> \[b\]<sub>n</sub> = \[a + b\]<sub>n</sub>,  (31.19)<br>\[a\]<sub>n</sub> ·<sub>n</sub> \[b\]<sub>n</sub> = \[ab\]<sub>n</sub>.
+$$
+[a]_{n} +_{n} [b]_{n} = [a + b]_{n},\allowbreak \tag{31.19}
+$$
+
+
+
+$$
+[a]_{n} \cdot _{n} [b]_{n} = [ab]_{n}.
+$$
 
 <a id="b14"></a>
 
@@ -114,11 +124,15 @@
 
 <a id="b21"></a>
 
-(\[<em>a</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>b</em>\]<sub><em>n</em></sub>) +<sub><em>n</em></sub> \[<em>c</em>\]<sub><em>n</em></sub> = \[<em>a</em> + <em>b</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>c</em>\]<sub><em>n</em></sub><br>= \[(<em>a</em> + <em>b</em>) + <em>c</em>\]<sub><em>n</em></sub><br>= \[<em>a</em> + (<em>b</em> + <em>c</em>)\]<sub><em>n</em></sub><br>= \[<em>a</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>b</em> + <em>c</em>\]<sub><em>n</em></sub><br>= \[<em>a</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> (\[<em>b</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>c</em>\]<sub><em>n</em></sub>),
+$$
+\begin{aligned}([a]_{n} +_{n} [b]_{n}) +_{n} [c]_{n} &= [a + b]_{n} +_{n} [c]_{n}\\&= [(a + b) + c]_{n}\\&= [a + (b + c)]_{n}\\&= [a]_{n} +_{n} [b + c]_{n}\\&= [a]_{n} +_{n} ([b]_{n} +_{n} [c]_{n}),\allowbreak\end{aligned}
+$$
 
 <a id="b22"></a>
 
-\[<em>a</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>b</em>\]<sub><em>n</em></sub> = \[<em>a</em> + <em>b</em>\]<sub><em>n</em></sub><br>= \[<em>b</em> + <em>a</em>\]<sub><em>n</em></sub><br>= \[<em>b</em>\]<sub><em>n</em></sub> +<sub><em>n</em></sub> \[<em>a</em>\]<sub><em>n</em></sub>.
+$$
+\begin{aligned}[a]_{n} +_{n} [b]_{n} &= [a + b]_{n}\\&= [b + a]_{n}\\&= [b]_{n} +_{n} [a]_{n}.\end{aligned}
+$$
 
 <a id="b23"></a>
 
@@ -130,7 +144,9 @@
 
 <a id="b25"></a>
 
-ℤ<sub>n</sub><sup>\*</sup> = {\[a\]<sub>n</sub> ∈ ℤ<sub>n</sub> : gcd(a, n) = 1}.
+$$
+\mathbb{Z} _{n}^{*} = \{ [a]_{n} \in  \mathbb{Z} _{n} : \gcd (a,\allowbreak  n) = 1\} .
+$$
 
 <a id="b26"></a>
 
@@ -138,7 +154,9 @@
 
 <a id="b27"></a>
 
-ℤ<sub>15</sub><sup>\*</sup> = {1, 2, 4, 7, 8, 11, 13, 14},
+$$
+\mathbb{Z} _{15}^{*} = \{ 1,\allowbreak  2,\allowbreak  4,\allowbreak  7,\allowbreak  8,\allowbreak  11,\allowbreak  13,\allowbreak  14\} ,\allowbreak
+$$
 
 <a id="b28"></a>
 
@@ -158,7 +176,9 @@
 
 <a id="b32"></a>
 
-ax + ny = 1,  (31.20)
+$$
+ax + ny = 1,\allowbreak \tag{31.20}
+$$
 
 <a id="b33"></a>
 
@@ -178,7 +198,9 @@ ax + ny = 1,  (31.20)
 
 <a id="b37"></a>
 
-<em>ax</em> = <em>b</em> (mod <em>n</em>)
+$$
+ax = b (\bmod  n)
+$$
 
 <a id="b38"></a>
 
@@ -186,7 +208,9 @@ ax + ny = 1,  (31.20)
 
 <a id="b39"></a>
 
-\[<em>a</em>\]<sub><em>n</em></sub> ·<sub><em>n</em></sub> \[<em>x</em>\]<sub><em>n</em></sub> = \[<em>b</em>\]<sub><em>n</em></sub>.
+$$
+[a]_{n} \cdot _{n} [x]_{n} = [b]_{n}.
+$$
 
 <a id="b40"></a>
 
@@ -233,7 +257,7 @@ $$
 <a id="b49"></a>
 
 $$
-\phi(n)>\frac{n}{e^\gamma\ln\ln n+3/\ln\ln n}\tag{31.23}
+\phi(n)>\frac{n}{e^\gamma\ln\ln n+\frac{3}{\ln\ln n}}\tag{31.23}
 $$
 
 <a id="b50"></a>
@@ -253,7 +277,7 @@ $$
 <a id="b53"></a>
 
 $$
-\liminf_{n\to\infty}\frac{\phi(n)}{n/\ln\ln n}=e^{-\gamma}.\tag{31.25}
+\liminf_{n\to\infty}\frac{\phi(n)}{\frac{n}{\ln\ln n}}=e^{-\gamma}.\tag{31.25}
 $$
 
 <a id="b54"></a>
@@ -320,7 +344,9 @@ $$
 
 <a id="b69"></a>
 
-<em>a</em><sup>(1)</sup>, <em>a</em><sup>(2)</sup>, <em>a</em><sup>(3)</sup>, … = 2, 4, 0, 2, 4, 0, 2, 4, 0, ….
+$$
+a^{(1)},\allowbreak  a^{(2)},\allowbreak  a^{(3)},\allowbreak  \ldots  = 2,\allowbreak  4,\allowbreak  0,\allowbreak  2,\allowbreak  4,\allowbreak  0,\allowbreak  2,\allowbreak  4,\allowbreak  0,\allowbreak  \ldots .
+$$
 
 <a id="b70"></a>
 
@@ -328,7 +354,9 @@ $$
 
 <a id="b71"></a>
 
-〈<em>a</em>〉 = {<em>a</em><sup>(<em>k</em>)</sup> : <em>k</em> ≥ 1}.
+$$
+\langle a\rangle  = \{ a^{(k)} : k \ge  1\} .
+$$
 
 <a id="b72"></a>
 
@@ -336,7 +364,9 @@ $$
 
 <a id="b73"></a>
 
-<em>a</em><sup>(<em>i</em>)</sup> ⊕ <em>a</em><sup>(<em>j</em>)</sup> = <em>a</em><sup>(<em>i</em>+<em>j</em>)</sup>,
+$$
+a^{(i)} ⊕ a^{(j)} = a^{(i+j)},\allowbreak
+$$
 
 <a id="b74"></a>
 
@@ -344,7 +374,21 @@ $$
 
 <a id="b75"></a>
 
-〈0〉 = {0},<br>〈1〉 = {0, 1, 2, 3, 4, 5},<br>〈2〉 = {0, 2, 4}.
+$$
+\langle 0\rangle  = \{ 0\} ,\allowbreak
+$$
+
+
+
+$$
+\langle 1\rangle  = \{ 0,\allowbreak  1,\allowbreak  2,\allowbreak  3,\allowbreak  4,\allowbreak  5\} ,\allowbreak
+$$
+
+
+
+$$
+\langle 2\rangle  = \{ 0,\allowbreak  2,\allowbreak  4\} .
+$$
 
 <a id="b76"></a>
 
@@ -352,7 +396,21 @@ $$
 
 <a id="b77"></a>
 
-〈1〉 = {1},<br>〈2〉 = {1, 2, 4},<br>〈3〉 = {1, 2, 3, 4, 5, 6}.
+$$
+\langle 1\rangle  = \{ 1\} ,\allowbreak
+$$
+
+
+
+$$
+\langle 2\rangle  = \{ 1,\allowbreak  2,\allowbreak  4\} ,\allowbreak
+$$
+
+
+
+$$
+\langle 3\rangle  = \{ 1,\allowbreak  2,\allowbreak  3,\allowbreak  4,\allowbreak  5,\allowbreak  6\} .
+$$
 
 <a id="b78"></a>
 
@@ -392,7 +450,9 @@ $$
 
 <a id="b87"></a>
 
-<em>a</em><sup>(|<em>S</em>|)</sup> = <em>e</em>.
+$$
+a^{(|S|)} = e.
+$$
 
 <a id="b88"></a>
 
@@ -420,7 +480,9 @@ $$
 
 <a id="b94"></a>
 
-<em>ϕ</em>(<em>p</em><sup><em>e</em></sup>) = <em>p</em><sup><em>e</em>–1</sup>(<em>p</em> – 1).
+$$
+\phi (p^{e}) = p^{e-1}(p - 1).
+$$
 
 <a id="b95"></a>
 

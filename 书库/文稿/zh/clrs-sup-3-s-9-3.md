@@ -28,7 +28,9 @@ $$
 
 <a id="b5"></a>
 
-w<sub>i</sub> = 1/n，其中 i = 1, 2, …, n。
+$$
+w_i=\frac1n,\qquad i=1,2,\ldots,n.
+$$
 
 <a id="b6"></a>
 
@@ -48,7 +50,9 @@ c. 要在最坏情况下用 Θ(n) 时间求出加权中位数，可采用[第 9.
 
 <a id="b10"></a>
 
-X = {x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub>}:
+$$
+X = \{ x_{1},\allowbreak  x_{2},\allowbreak  \ldots ,\allowbreak  x_{n}\} :
+$$
 
 <a id="b11"></a>
 
@@ -102,7 +106,9 @@ $$
 
 <a id="b18"></a>
 
-|y − x<sub>i</sub>| − |x − x<sub>i</sub>| ≥ −(y − x) = x − y.
+$$
+|y - x_{i}| - |x - x_{i}| \ge  -(y - x) = x - y .
+$$
 
 <a id="b19"></a>
 
@@ -130,7 +136,9 @@ $$
 
 <a id="b24"></a>
 
-≥ 0.
+$$
+\ge  0.
+$$
 
 <a id="b25"></a>
 
@@ -146,7 +154,9 @@ $$
 
 <a id="b28"></a>
 
-|y − x<sub>i</sub>| − |x − x<sub>i</sub>| ≥ −(x − y) = y − x.
+$$
+|y - x_{i}| - |x - x_{i}| \ge  -(x - y) = y - x .
+$$
 
 <a id="b29"></a>
 
@@ -174,7 +184,9 @@ $$
 
 <a id="b34"></a>
 
-≥ 0.
+$$
+\ge  0.
+$$
 
 <a id="b35"></a>
 

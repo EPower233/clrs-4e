@@ -62,7 +62,9 @@ $$
 
 <a id="b12"></a>
 
-E<sub>f</sub> = {(u, v) ∈ V × V : c<sub>f</sub>(u, v) &gt; 0}.  (24.3)
+$$
+E_{f} = \{ (u,\allowbreak  v) \in  V \times  V : c_{f}(u,\allowbreak  v) > 0\} .\tag{24.3}
+$$
 
 <a id="b13"></a>
 
@@ -78,7 +80,9 @@ E<sub>f</sub> = {(u, v) ∈ V × V : c<sub>f</sub>(u, v) &gt; 0}.  (24.3)
 
 <a id="b16"></a>
 
-|<em>E</em><sub><em>f</em></sub>| ≤ 2 |<em>E</em>|.
+$$
+|E_{f}| \le  2 |E|.
+$$
 
 <a id="b17"></a>
 
@@ -182,7 +186,9 @@ $$
 
 <a id="b40"></a>
 
-$c_f(p)=\min\{c_f(u,v):(u,v)\ \text{属于}\ p\}\,.$
+$$
+c_f(p)=\min\{c_f(u,v):(u,v)\ \text{属于}\ p\}\,.
+$$
 
 <a id="b41"></a>
 
@@ -260,7 +266,9 @@ Ford-Fulkerson 方法反复沿增广路径对流进行增广，直到找到最�
 
 <a id="b59"></a>
 
-<em>f</em> (<em>v</em><sub>1</sub>, <em>v</em><sub>3</sub>) + <em>f</em> (<em>v</em><sub>2</sub>, <em>v</em><sub>4</sub>) − <em>f</em> (<em>v</em><sub>3</sub>, <em>v</em><sub>2</sub>) = 12 + 11 − 4<br>= 19,
+$$
+\begin{aligned}f (v_{1},\allowbreak  v_{3}) + f (v_{2},\allowbreak  v_{4}) - f (v_{3},\allowbreak  v_{2}) &= 12 + 11 - 4\\&= 19,\allowbreak\end{aligned}
+$$
 
 <a id="b60"></a>
 
@@ -276,7 +284,9 @@ Ford-Fulkerson 方法反复沿增广路径对流进行增广，直到找到最�
 
 <a id="b63"></a>
 
-<em>c</em>(<em>v</em><sub>1</sub>, <em>v</em><sub>3</sub>) + <em>c</em>(<em>v</em><sub>2</sub>, <em>v</em><sub>4</sub>) = 12 + 14<br>= 26.
+$$
+\begin{aligned}c(v_{1},\allowbreak  v_{3}) + c(v_{2},\allowbreak  v_{4}) &= 12 + 14\\&= 26.\end{aligned}
+$$
 
 <a id="b64"></a>
 
@@ -334,7 +344,11 @@ $$
 
 <a id="b76"></a>
 
-$\begin{aligned}|f|&=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)\\&=f(S,T).\end{aligned}$ ▪
+$$
+\begin{aligned}|f|&=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)\\&=f(S,T).\end{aligned}
+$$
+
+▪
 
 <a id="b77"></a>
 
@@ -354,7 +368,11 @@ $\begin{aligned}|f|&=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}
 
 <a id="b81"></a>
 
-$\begin{aligned}|f|&=f(S,T)\\&=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)\\&\le\sum_{u\in S}\sum_{v\in T}f(u,v)\\&\le\sum_{u\in S}\sum_{v\in T}c(u,v)\\&=c(S,T).\end{aligned}$ ▪
+$$
+\begin{aligned}|f|&=f(S,T)\\&=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)\\&\le\sum_{u\in S}\sum_{v\in T}f(u,v)\\&\le\sum_{u\in S}\sum_{v\in T}c(u,v)\\&=c(S,T).\end{aligned}
+$$
+
+▪
 
 <a id="b82"></a>
 
@@ -499,7 +517,9 @@ FORD-FULKERSON 的运行时间取决于第 3 行选取的增广路径 <em>p</em>
 
 <a id="b114"></a>
 
-δ<sub>f′</sub>(s, u) = δ<sub>f′</sub>(s, v) − 1.  (24.11)
+$$
+δ_{f'}(s,\allowbreak  u) = δ_{f'}(s,\allowbreak  v) - 1.\tag{24.11}
+$$
 
 <a id="b115"></a>
 
@@ -507,7 +527,9 @@ FORD-FULKERSON 的运行时间取决于第 3 行选取的增广路径 <em>p</em>
 
 <a id="b116"></a>
 
-δ<sub>f′</sub>(s, u) ≥ δ<sub>f</sub>(s, u).  (24.12)
+$$
+δ_{f'}(s,\allowbreak  u) \ge  δ_{f}(s,\allowbreak  u).\tag{24.12}
+$$
 
 <a id="b117"></a>
 
@@ -555,7 +577,9 @@ FORD-FULKERSON 的运行时间取决于第 3 行选取的增广路径 <em>p</em>
 
 <a id="b128"></a>
 
-<em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) = <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) + 1.
+$$
+δ_{f} (s,\allowbreak  v) = δ_{f} (s,\allowbreak  u) + 1.
+$$
 
 <a id="b129"></a>
 
@@ -563,7 +587,9 @@ FORD-FULKERSON 的运行时间取决于第 3 行选取的增广路径 <em>p</em>
 
 <a id="b130"></a>
 
-<em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>u</em>) = <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>v</em>) + 1.
+$$
+δ_{f'} (s,\allowbreak  u) = δ_{f'} (s,\allowbreak  v) + 1.
+$$
 
 <a id="b131"></a>
 
@@ -571,7 +597,9 @@ FORD-FULKERSON 的运行时间取决于第 3 行选取的增广路径 <em>p</em>
 
 <a id="b132"></a>
 
-<em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>u</em>) = <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>v</em>) + 1<br>≥ <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) + 1<br>= <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) + 2.
+$$
+\begin{aligned}δ_{f'} (s,\allowbreak  u) &= δ_{f'} (s,\allowbreak  v) + 1\\&\ge  δ_{f} (s,\allowbreak  v) + 1\\&= δ_{f} (s,\allowbreak  u) + 2.\end{aligned}
+$$
 
 <a id="b133"></a>
 

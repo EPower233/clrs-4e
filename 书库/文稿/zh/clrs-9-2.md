@@ -95,7 +95,7 @@ RANDOMIZED-SELECT(A, p, r, i)
 <a id="b16"></a>
 
 $$
-\begin{aligned}\frac{2(\lceil n/4\rceil-1)}n&\le\frac{2((n/4+1)-1)}n&&\text{（由第 64 页的不等式（3.2））}\\&=\frac{n/2}n\\&=1/2\,.\end{aligned}
+\begin{aligned}\frac{2\left(\left\lceil \frac{n}{4}\right\rceil-1\right)}n&\le\frac{2\left(\left(\frac{n}{4}+1\right)-1\right)}n&&\text{（由第 64 页的不等式（3.2））}\\&=\frac{\frac{n}{2}}n\\&=\frac{1}{2}\,.\end{aligned}
 $$
 
 <a id="b17"></a>
@@ -138,7 +138,9 @@ $$
 
 <a id="b26"></a>
 
-<em>X</em><sub><em>k</em></sub> = <em>h</em><sub><em>k</em> + 1</sub> – <em>h</em><sub><em>k</em></sub>
+$$
+X_{k} = h_{k + 1} - h_{k}
+$$
 
 <a id="b27"></a>
 

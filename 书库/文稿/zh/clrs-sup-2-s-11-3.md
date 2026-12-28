@@ -46,7 +46,9 @@ $$
 
 <a id="b9"></a>
 
-= Pr {A<sub>1</sub> ∪ A<sub>2</sub> ∪ ⋯ ∪ A<sub>n</sub>}
+$$
+= \Pr  \{ A_{1} ∪ A_{2} ∪ \cdots  ∪ A_{n}\}
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +56,9 @@ $$
 
 <a id="b11"></a>
 
-= nQ<sub>k</sub>.
+$$
+= nQ_{k}.
+$$
 
 <a id="b12"></a>
 
@@ -69,7 +73,7 @@ $$
 <a id="b14"></a>
 
 $$
-\begin{aligned}&\le\frac{n!}{n^kk!(n-k)!}&&((1-1/n)^{n-k}<1)\\&<\frac{1}{k!}&&(n!/(n-k)!<n^k)\\&<\frac{e^k}{k^k}&&(k!>(k/e)^k).\end{aligned}
+\begin{aligned}&\le\frac{n!}{n^kk!(n-k)!}&&\left(\left(1-\frac{1}{n}\right)^{n-k}<1\right)\\&<\frac{1}{k!}&&\left(\frac{n!}{(n-k)!}<n^k\right)\\&<\frac{e^k}{k^k}&&\left(k!>\left(\frac{k}{e}\right)^k\right).\end{aligned}
 $$
 
 <a id="b15"></a>
@@ -144,12 +148,14 @@ $$
 
 <a id="b31"></a>
 
-Q<sub>k</sub> &lt; e<sup>k</sup>/k<sup>k</sup>
+$$
+Q_{k} < \frac{e^{k}}{k^{k}}
+$$
 
 <a id="b32"></a>
 
 $$
-\begin{aligned}&\le e^{k_0}/k^{k_0}\\&=Q_{k_0}\\&<1/n^3\\\text{其中 }k&\ge k_0.\end{aligned}
+\begin{aligned}&\le \frac{e^{k_0}}{k^{k_0}}\\&=Q_{k_0}\\&<\frac{1}{n^3}\\\text{其中 }k&\ge k_0.\end{aligned}
 $$
 
 > 校注　上文给出的是 Qₖ 的上界。对 k ≥ k₀ &gt; e，应写成 Qₖ &lt; (e/k)^k ≤ (e/k₀)^k₀ &lt; 1/n³。这里不能把上界等同于 Qₖ₀。
@@ -175,7 +181,7 @@ $$
 <a id="b37"></a>
 
 $$
-\begin{aligned}\Pr\{M>k_0\}&=\sum_{k=k_0+1}^n\Pr\{M=k\}\\ &=\sum_{k=k_0+1}^n P_k\\ &<\sum_{k=k_0+1}^n1/n^2\qquad\text{（由第（d）问）}\\ &<n\cdot(1/n^2)\\ &=1/n.\end{aligned}
+\begin{aligned}\Pr\{M>k_0\}&=\sum_{k=k_0+1}^n\Pr\{M=k\}\\ &=\sum_{k=k_0+1}^n P_k\\ &<\sum_{k=k_0+1}^n\frac{1}{n^2}\qquad\text{（由第（d）问）}\\ &<n\cdot\left(\frac{1}{n^2}\right)\\ &=\frac{1}{n}.\end{aligned}
 $$
 
 <a id="b38"></a>
@@ -185,9 +191,11 @@ $$
 <a id="b39"></a>
 
 $$
-\begin{aligned}\mathrm{E}[M]&\le k_{0}\cdot1+n\cdot(1/n)\\&=k_{0}+1\end{aligned}
+\begin{aligned}\mathrm{E}[M]&\le k_{0}\cdot1+n\cdot\left(\frac{1}{n}\right)\\&=k_{0}+1\end{aligned}
 $$
 
 <a id="b40"></a>
 
-= O(lg n/ lg lg n).
+$$
+= O\left(\frac{\lg n}{\lg \lg n}\right).
+$$

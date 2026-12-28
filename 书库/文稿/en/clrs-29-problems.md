@@ -88,7 +88,9 @@ An <strong><em>integer linear-programming problem</em></strong> is a linear-prog
 
 <a id="b20"></a>
 
-<em>IP</em> ≤ <em>P</em> = <em>D</em> ≤ <em>ID</em>.
+$$
+IP \le  P = D \le  ID.
+$$
 
 <a id="b21"></a>
 

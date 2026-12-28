@@ -36,11 +36,15 @@ The operations on the dictionary work as follows:
 
 <a id="b8"></a>
 
-S\[T\[k\]\] = S\[S.top\] S′\[T\[k\]\] = S′\[S.top\]
+$$
+S[T[k]] = S[S.\mathrm{top}] S'[T[k]] = S'[S.\mathrm{top}]
+$$
 
 <a id="b9"></a>
 
-T\[S\[T\[k\]\]\] = T\[k\]
+$$
+T[S[T[k]]] = T[k]
+$$
 
 <a id="b10"></a>
 

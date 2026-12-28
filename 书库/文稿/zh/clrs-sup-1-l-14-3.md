@@ -20,7 +20,9 @@
 
 <a id="b4"></a>
 
-10 × 50.
+$$
+10 \times  50 .
+$$
 
 <a id="b5"></a>
 
@@ -40,7 +42,9 @@
 
 <a id="b9"></a>
 
-⟨p<sub>0</sub>, p<sub>1</sub>, p<sub>2</sub>, …, p<sub>n</sub>⟩.
+$$
+\langle p_{0},\allowbreak  p_{1},\allowbreak  p_{2},\allowbreak  \ldots ,\allowbreak  p_{n}\rangle .
+$$
 
 <a id="b10"></a>
 
@@ -56,7 +60,9 @@
 
 <a id="b13"></a>
 
-P(1) = 1.
+$$
+P(1) = 1 .
+$$
 
 <a id="b14"></a>
 

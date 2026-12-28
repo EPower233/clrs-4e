@@ -100,7 +100,9 @@ FIFO 和 LRU 的竞争比要好得多，为 Θ(<em>k</em>)。竞争比为 Θ(<em
 
 <a id="b24"></a>
 
-1, 2, 1, 5, 4, 4, 1, 2, 4, 2, 3, 4, 5, 2, 2, 1, 2, 2.  (27.10)
+$$
+1,\allowbreak  2,\allowbreak  1,\allowbreak  5,\allowbreak  4,\allowbreak  4,\allowbreak  1,\allowbreak  2,\allowbreak  4,\allowbreak  2,\allowbreak  3,\allowbreak  4,\allowbreak  5,\allowbreak  2,\allowbreak  2,\allowbreak  1,\allowbreak  2,\allowbreak  2.\tag{27.10}
+$$
 
 <a id="b25"></a>
 
@@ -108,7 +110,9 @@ FIFO 和 LRU 的竞争比要好得多，为 Θ(<em>k</em>)。竞争比为 Θ(<em
 
 <a id="b26"></a>
 
-1, 2, 1, 5  4, 4, 1, 2, 4, 2  3, 4, 5  2, 2, 1, 2, 2.  (27.11)
+$$
+1,\allowbreak  2,\allowbreak  1,\allowbreak  5\quad \quad 4,\allowbreak  4,\allowbreak  1,\allowbreak  2,\allowbreak  4,\allowbreak  2\quad \quad 3,\allowbreak  4,\allowbreak  5\quad \quad 2,\allowbreak  2,\allowbreak  1,\allowbreak  2,\allowbreak  2.\tag{27.11}
+$$
 
 <a id="b27"></a>
 
@@ -145,7 +149,7 @@ FIFO 和 LRU 的竞争比要好得多，为 Θ(<em>k</em>)。竞争比为 Θ(<em
 <a id="b35"></a>
 
 $$
-\frac{n}{k+n/k}=\frac{nk}{n+k^2}.
+\frac{n}{k+\frac{n}{k}}=\frac{nk}{n+k^2}.
 $$
 
 <a id="b36"></a>
@@ -219,7 +223,9 @@ RANDOMIZED-MARKING(b)
 
 <a id="b50"></a>
 
-E\[A(I)\] ≤ cF(I),  (27.12)
+$$
+E[A(I)] \le  cF(I),\allowbreak \tag{27.12}
+$$
 
 <a id="b51"></a>
 
@@ -399,7 +405,9 @@ $$
 
 <a id="b91"></a>
 
-m<sub>i−1</sub> + m<sub>i</sub> ≥ r<sub>i</sub>.  (27.18)
+$$
+m_{i-1} + m_{i} \ge  r_{i}.\tag{27.18}
+$$
 
 <a id="b92"></a>
 
@@ -421,7 +429,11 @@ $$
 
 <a id="b96"></a>
 
-$\begin{aligned}\frac{H_k\sum_{i=1}^p r_i}{\frac12\sum_{i=1}^p r_i}&=2H_k\\&=2\ln k+O(1)\quad\text{(由第 1142 页的式 (A.9))}\\&=O(\lg k).\end{aligned}$ ▪
+$$
+\begin{aligned}\frac{H_k\sum_{i=1}^p r_i}{\frac12\sum_{i=1}^p r_i}&=2H_k\\&=2\ln k+O(1)\quad\text{(由第 1142 页的式 (A.9))}\\&=O(\lg k).\end{aligned}
+$$
+
+▪
 
 <a id="b97"></a>
 

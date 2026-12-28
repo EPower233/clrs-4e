@@ -75,11 +75,18 @@
     return boxes.length ? lineAt(boxes, y, 30) : rect(display)
   }
 
-  function locate(x, y) {
+  function locate(x, y, bridge = true) {
     const hit = document.elementFromPoint(x, y)
     const cell = hit?.closest('#flow .cell, #article .titleblock h1')
-    if (!cell || hit.closest('button, dialog, .block-tools, .marginal') ||
+    if (!hit || hit.closest('button, dialog, .block-tools, .marginal') ||
         document.querySelector('dialog[open], body.show-ol, .VPSidebar.open')) return
+    if (!cell) {
+      if (!bridge || !hit.closest('#flow')) return
+      const a = locate(x, y - 18, false), b = locate(x, y + 18, false)
+      if (!a || !b || a.pane !== b.pane || b.top - a.bottom > 22 ||
+          Math.abs(a.left - b.left) > 28 || Math.abs(a.right - b.right) > 28) return
+      return y < (a.bottom + b.top) / 2 ? a : b
+    }
     const column = rect(cell)
     const row = hit.closest('tr')?.getBoundingClientRect()
     const display = hit.closest('.tex-display') || hit.closest('.katex-display')
@@ -113,11 +120,12 @@
     return { left, right, top, bottom, pane: cell.lang }
   }
 
-  let point, previous, frame = 0
+  let point, previous, frame = 0, wheelUntil = 0
   function clear() {
     cancelAnimationFrame(frame)
     frame = 0
     point = previous = undefined
+    wheelUntil = 0
     light.hidden = true
     light.removeAttribute('data-glide')
   }
@@ -147,8 +155,7 @@
     if (point && !frame) frame = requestAnimationFrame(paint)
   }
   function realign() {
-    // A scroll or resize supersedes a queued mouse frame and cancels any
-    // transition already in flight. Re-hit-test even for a stationary cursor.
+    // Snap on layout changes and non-wheel jumps only.
     previous = undefined
     light.removeAttribute('data-glide')
     schedule()
@@ -159,7 +166,16 @@
     point = { x: event.clientX, y: event.clientY }
     schedule()
   }, { passive: true })
-  document.addEventListener('scroll', realign, { capture: true, passive: true })
+  document.addEventListener('wheel', event => {
+    if (mode === 'off' || event.ctrlKey || !event.deltaY) return
+    point = { x: event.clientX, y: event.clientY }
+    wheelUntil = performance.now() + 260
+    schedule()
+  }, { capture: true, passive: true })
+  document.addEventListener('scroll', () => {
+    if (performance.now() < wheelUntil) schedule()
+    else realign()
+  }, { capture: true, passive: true })
   for (const event of ['pointerleave', 'pointercancel', 'pointerdown', 'keydown', 'visibilitychange']) {
     document.addEventListener(event, clear, { passive: true })
   }

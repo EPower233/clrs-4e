@@ -33,7 +33,9 @@ Reasons:
 
 <a id="b5"></a>
 
-n ≥ n<sub>0</sub>.
+$$
+n \ge  n_{0} .
+$$
 
 <a id="b6"></a>
 

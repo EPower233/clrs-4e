@@ -30,7 +30,9 @@ Knuth、Morris 和 Pratt 设计了一种线性时间的字符串匹配算法，�
 
 <a id="b6"></a>
 
-P\[1 : k\] = T\[s′ + 1 : s′ + k\],  (32.6)
+$$
+P[1 : k] = T[s' + 1 : s' + k],\allowbreak \tag{32.6}
+$$
 
 <a id="b7"></a>
 
@@ -52,7 +54,9 @@ P\[1 : k\] = T\[s′ + 1 : s′ + k\],  (32.6)
 
 <a id="b11"></a>
 
-$\pi[q]=\max\{k:k<q\ \text{且}\ P[{:}k]\sqsupset P[{:}q]\}\,.$
+$$
+\pi[q]=\max\{k:k<q\ \text{且}\ P[{:}k]\sqsupset P[{:}q]\}\,.
+$$
 
 <a id="b12"></a>
 
@@ -170,7 +174,9 @@ COMPUTE-PREFIX-FUNCTION(P, m)
 
 <a id="b28"></a>
 
-$\pi^*[q]=\{\pi[q],\pi^{(2)}[q],\pi^{(3)}[q],\ldots,\pi^{(t)}[q]\},$
+$$
+\pi^*[q]=\{\pi[q],\pi^{(2)}[q],\pi^{(3)}[q],\ldots,\pi^{(t)}[q]\},
+$$
 
 <a id="b29"></a>
 
@@ -190,7 +196,9 @@ $\pi^*[q]=\{\pi[q],\pi^{(2)}[q],\pi^{(3)}[q],\ldots,\pi^{(t)}[q]\},$
 
 <a id="b33"></a>
 
-i ∈ π<sup>\*</sup>\[q\] implies P\[: i\] ⊐ P\[: q\].  (32.7)
+$$
+i \in  \pi ^{*}[q] \mathrm{implies} P[: i] ⊐ P[: q].\tag{32.7}
+$$
 
 <a id="b34"></a>
 
@@ -254,7 +262,9 @@ $$
 
 <a id="b48"></a>
 
-π\[q\] ≥ 1 + max E<sub>q−1</sub>.  (32.8)
+$$
+\pi [q] \ge  1 + \max  E_{q-1}.\tag{32.8}
+$$
 
 <a id="b49"></a>
 
@@ -262,7 +272,9 @@ $$
 
 <a id="b50"></a>
 
-π\[q\] ≤ 1 + max E<sub>q−1</sub>.  (32.9)
+$$
+\pi [q] \le  1 + \max  E_{q-1}.\tag{32.9}
+$$
 
 <a id="b51"></a>
 
@@ -322,7 +334,9 @@ $$
 
 <a id="b65"></a>
 
-<em>q</em>′ + 1 = <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>T</em>\[<em>i</em>\])<br>= <em>σ</em>(<em>T</em>\[:<em>i</em> – 1\]<em>T</em>\[<em>i</em>\])<br>= <em>σ</em>(<em>T</em>\[:<em>i</em>\])
+$$
+\begin{aligned}q' + 1 &= \sigma (P[:q]T[i])\\&= \sigma (T[:i - 1]T[i])\\&= \sigma (T[:i])\end{aligned}
+$$
 
 <a id="b66"></a>
 

@@ -20,7 +20,9 @@ So now we need merely argue that sorting the first two-thirds, sorting the last 
 
 <a id="b4"></a>
 
-$T(n)=\Theta(n^{\log_{3/2}3})$.
+$$
+T(n)=\Theta\left(n^{\log_{\frac{3}{2}}3}\right) .
+$$
 
 <a id="b5"></a>
 

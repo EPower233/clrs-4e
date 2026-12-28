@@ -24,4 +24,6 @@ Of the three methods that Pan discovered, the middle one—multiplying 70 × 70 
 
 <a id="b5"></a>
 
-Ω(n<sup>2.8</sup>).
+$$
+\Omega (n^{2.8}) .
+$$

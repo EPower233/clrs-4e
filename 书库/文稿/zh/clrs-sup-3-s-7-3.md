@@ -61,7 +61,7 @@ d. 按提示拆分求和式，得到
 <a id="b12"></a>
 
 $$
-\begin{aligned}\sum_{q=1}^{n-1}q\lg q&=\sum_{q=1}^{\lceil n/2\rceil-1}q\lg q+\sum_{q=\lceil n/2\rceil}^{n-1}q\lg q\\ &\le\lg(n/2)\sum_{q=1}^{\lceil n/2\rceil-1}q+\lg n\sum_{q=\lceil n/2\rceil}^{n-1}q\\ &=(\lg n-1)\sum_{q=1}^{\lceil n/2\rceil-1}q+\lg n\sum_{q=\lceil n/2\rceil}^{n-1}q\\ &=\lg n\sum_{q=1}^{n-1}q-\sum_{q=1}^{\lceil n/2\rceil-1}q\\ &\le\frac12n(n-1)\lg n-\frac12\left(\frac n2-1\right)\frac n2\\ &\le\frac12 n^2\lg n-\frac18n^2\end{aligned}
+\begin{aligned}\sum_{q=1}^{n-1}q\lg q&=\sum_{q=1}^{\left\lceil \frac{n}{2}\right\rceil-1}q\lg q+\sum_{q=\left\lceil \frac{n}{2}\right\rceil}^{n-1}q\lg q\\ &\le\lg\left(\frac{n}{2}\right)\sum_{q=1}^{\left\lceil \frac{n}{2}\right\rceil-1}q+\lg n\sum_{q=\left\lceil \frac{n}{2}\right\rceil}^{n-1}q\\ &=(\lg n-1)\sum_{q=1}^{\left\lceil \frac{n}{2}\right\rceil-1}q+\lg n\sum_{q=\left\lceil \frac{n}{2}\right\rceil}^{n-1}q\\ &=\lg n\sum_{q=1}^{n-1}q-\sum_{q=1}^{\left\lceil \frac{n}{2}\right\rceil-1}q\\ &\le\frac12n(n-1)\lg n-\frac12\left(\frac n2-1\right)\frac n2\\ &\le\frac12 n^2\lg n-\frac18n^2\end{aligned}
 $$
 
 <a id="b13"></a>
