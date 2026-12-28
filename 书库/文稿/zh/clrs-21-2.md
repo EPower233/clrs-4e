@@ -2,7 +2,7 @@
 
 原版第 769–778 页 · [English](../en/clrs-21-2.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 23.2 Kruskal算法和Prim算法](../../references/clrs.pdf#page=380)
+参校 · 中文第 3 版 · 23.2 Kruskal算法和Prim算法 · 第 380 页
 
 <a id="b0"></a>
 

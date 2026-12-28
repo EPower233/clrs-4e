@@ -2,7 +2,7 @@
 
 原版第 876–897 页 · [English](../en/clrs-24-2.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 26.2 Ford-Fulkerson方法](../../references/clrs.pdf#page=432)
+参校 · 中文第 3 版 · 26.2 Ford-Fulkerson方法 · 第 432 页
 
 <a id="b0"></a>
 

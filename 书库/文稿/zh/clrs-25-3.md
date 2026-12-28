@@ -234,7 +234,9 @@ GREEDY-BIPARTITE-MATCHING (G)
 
 <a id="b54"></a>
 
-$\delta=\min\{l.h+r.h-w(l,r):l\in F_L\ \text{且}\ r\in R-F_R\},\tag{25.4}$
+$$
+\delta=\min\{l.h+r.h-w(l,r):l\in F_L\ \text{且}\ r\in R-F_R\},\tag{25.4}
+$$
 
 <a id="b55"></a>
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1385" height="1364" viewBox="0 0 1385 1364" role="img" aria-labelledby="title desc">
 <title id="title">Figure 2.3 · MERGE(A, 9, 12, 16)</title>
-<desc id="desc">L = 2, 4, 6, 7. R = 1, 2, 3, 5. (a) k=9, i=0, j=0. A[9…16] = 2, 4, 6, 7, 1, 2, 3, 5. (b) k=10, i=0, j=1. A[9…16] = 1, 4, 6, 7, 1, 2, 3, 5. (c) k=11, i=1, j=1. A[9…16] = 1, 2, 6, 7, 1, 2, 3, 5. The original prints R[0] in blue. (d) k=12, i=1, j=2. A[9…16] = 1, 2, 2, 7, 1, 2, 3, 5. (e) k=13, i=1, j=3. A[9…16] = 1, 2, 2, 3, 1, 2, 3, 5. (f) k=14, i=2, j=3. A[9…16] = 1, 2, 2, 3, 4, 2, 3, 5. (g) k=15, i=2, j=4. A[9…16] = 1, 2, 2, 3, 4, 5, 3, 5. (h) k=17, i=4, j=4. A[9…16] = 1, 2, 2, 3, 4, 5, 6, 7.</desc>
+<desc id="desc">L = 2, 4, 6, 7. R = 1, 2, 3, 5. (a) k=9, i=0, j=0. A[9…16] = 2, 4, 6, 7, 1, 2, 3, 5. (b) k=10, i=0, j=1. A[9…16] = 1, 4, 6, 7, 1, 2, 3, 5. (c) k=11, i=1, j=1. A[9…16] = 1, 2, 6, 7, 1, 2, 3, 5. R[0] is shown as consumed (blue in the source). (d) k=12, i=1, j=2. A[9…16] = 1, 2, 2, 7, 1, 2, 3, 5. (e) k=13, i=1, j=3. A[9…16] = 1, 2, 2, 3, 1, 2, 3, 5. (f) k=14, i=2, j=3. A[9…16] = 1, 2, 2, 3, 4, 2, 3, 5. (g) k=15, i=2, j=4. A[9…16] = 1, 2, 2, 3, 4, 5, 3, 5. (h) k=17, i=4, j=4. A[9…16] = 1, 2, 2, 3, 4, 5, 6, 7.</desc>
 <style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#171a20}
 .array,.index,.number,.pointer,.panel-id,.label{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .array,.pointer{font-style:italic;font-size:32px}
@@ -218,14 +218,14 @@
 </g>
 <!-- R grid bounds x=426..634, y=205..257 -->
 <g class="row" data-row="R" data-origin="0" data-x="426" data-y="205" data-cell="52">
-<rect class="cell" x="426" y="205" width="52" height="52" fill="#abdff7" data-index="0" data-state="B"/>
+<rect class="cell" x="426" y="205" width="52" height="52" fill="#c08c7a" data-index="0" data-state="D"/>
 <rect class="cell" x="478" y="205" width="52" height="52" fill="#fce3b3" data-index="1" data-state="T"/>
 <rect class="cell" x="530" y="205" width="52" height="52" fill="#fce3b3" data-index="2" data-state="T"/>
 <rect class="cell" x="582" y="205" width="52" height="52" fill="#fce3b3" data-index="3" data-state="T"/>
 <path class="grid" d="M426 205H634 M426 257H634 M426 205V257 M478 205V257 M530 205V257 M582 205V257 M634 205V257"/>
 <text x="396" y="242" class="array" >R</text>
 <text x="452" y="190" class="index" >0</text>
-<text x="452" y="243" class="number" data-index="0">1</text>
+<text x="452" y="243" class="number used" data-index="0">1</text>
 <text x="504" y="190" class="index" >1</text>
 <text x="504" y="243" class="number" data-index="1">2</text>
 <text x="556" y="190" class="index" >2</text>

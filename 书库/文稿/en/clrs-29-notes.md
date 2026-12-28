@@ -28,4 +28,4 @@ The simplex algorithm is known to run efficiently in certain special cases. Part
 
 <a id="b6"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1104) An intuitive definition of a convex region is that it fulfills the requirement that for any two points in the region, all points on a line segment between them are also in the region.
+> [<sup>1</sup>](clrs-29-1.md#b28) An intuitive definition of a convex region is that it fulfills the requirement that for any two points in the region, all points on a line segment between them are also in the region.

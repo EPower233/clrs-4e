@@ -24,16 +24,16 @@ Although the standard Fourier transform assumes that the input represents points
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1137) Interpolation is a notoriously tricky problem from the point of view of numerical stability. Although the approaches described here are mathematically correct, small differences in the inputs or round-off errors during computation can cause large differences in the result.
+> [<sup>1</sup>](clrs-30-1.md#b26) Interpolation is a notoriously tricky problem from the point of view of numerical stability. Although the approaches described here are mathematically correct, small differences in the inputs or round-off errors during computation can cause large differences in the result.
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1143) Many other authors define <em>ω</em><sub><em>n</em></sub> differently: <em>ω</em><sub><em>n</em></sub> = <em>e</em><sup>−2<em>πi</em>/<em>n</em></sup>. This alternative definition tends to be used for signal-processing applications. The underlying mathematics is substantially the same with either definition of <em>ω</em><sub><em>n</em></sub>.
+> [<sup>2</sup>](clrs-30-2.md#b10) Many other authors define <em>ω</em><sub><em>n</em></sub> differently: <em>ω</em><sub><em>n</em></sub> = <em>e</em><sup>−2<em>πi</em>/<em>n</em></sup>. This alternative definition tends to be used for signal-processing applications. The underlying mathematics is substantially the same with either definition of <em>ω</em><sub><em>n</em></sub>.
 
 <a id="b7"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1145) The length <em>n</em> is actually what [Section 30.1](clrs-30-1.md) referred to as 2<em>n</em>, since the degree-bound of the given polynomials doubles prior to evaluation. In the context of polynomial multiplication, therefore, we are actually working with complex (2<em>n</em>)th roots of unity.
+> [<sup>3</sup>](clrs-30-2.md#b38) The length <em>n</em> is actually what [Section 30.1](clrs-30-1.md) referred to as 2<em>n</em>, since the degree-bound of the given polynomials doubles prior to evaluation. In the context of polynomial multiplication, therefore, we are actually working with complex (2<em>n</em>)th roots of unity.
 
 <a id="b8"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=1147) The downside of iteratively updating <em>ω</em> is that round-off errors can accumulate, especially for larger input sizes. Several techniques to limit the magnitude of FFT round-off errors have been proposed, but are beyond the scope of this book. If several FFTs are going to be run on inputs of the same size, then it might be worthwhile to directly precompute a table of all <em>n</em>/2 values of ω<sub>n</sub><sup>k</sup>.
+> [<sup>4</sup>](clrs-30-2.md#b56) The downside of iteratively updating <em>ω</em> is that round-off errors can accumulate, especially for larger input sizes. Several techniques to limit the magnitude of FFT round-off errors have been proposed, but are beyond the scope of this book. If several FFTs are going to be run on inputs of the same size, then it might be worthwhile to directly precompute a table of all <em>n</em>/2 values of ω<sub>n</sub><sup>k</sup>.

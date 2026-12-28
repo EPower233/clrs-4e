@@ -24,8 +24,8 @@ The stable-marriage problem was first defined and analyzed by Gale and Shapley [
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=927) The definition of a complete bipartite graph differs from the definition of complete graph given on page 1167 because in a bipartite graph, there are no edges between vertices in <em>L</em> and no edges between vertices in <em>R</em>.
+> [<sup>1</sup>](clrs-25-2.md#b0) The definition of a complete bipartite graph differs from the definition of complete graph given on page 1167 because in a bipartite graph, there are no edges between vertices in <em>L</em> and no edges between vertices in <em>R</em>.
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=927) Although marriage norms are changing, it’s traditional to view the stable-marriage problem through the lens of heterosexual marriage.
+> [<sup>2</sup>](clrs-25-2.md#b2) Although marriage norms are changing, it’s traditional to view the stable-marriage problem through the lens of heterosexual marriage.

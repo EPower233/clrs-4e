@@ -4,11 +4,11 @@
 
 <a id="b0"></a>
 
-TABLE-DELETE, [467](../../original/0.pdf#page=617)
+TABLE-DELETE, [467](clrs-16-4.md#b43)
 
 <a id="b1"></a>
 
-TABLE-INSERT, [462](../../original/0.pdf#page=610)
+TABLE-INSERT, [462](clrs-16-4.md#b7)
 
 <a id="b2"></a>
 
@@ -16,31 +16,31 @@ TABLE-INSERT, [462](../../original/0.pdf#page=610)
 
 <a id="b3"></a>
 
-二项分布的尾部，[1203](../../original/0.pdf#page=1543)–[1210](../../original/0.pdf#page=1551)
+二项分布的尾部，[1203](clrs-c-4.md#b48)–[1210](clrs-c-5.md#b64)
 
 <a id="b4"></a>
 
-链表的表尾，[259](../../original/0.pdf#page=352)
+链表的表尾，[259](clrs-10-1.md#b44)
 
 <a id="b5"></a>
 
-队列的队尾，[256](../../original/0.pdf#page=349)
+队列的队尾，[256](clrs-10-1.md#b31)
 
 <a id="b6"></a>
 
-尾递归，[202](../../original/0.pdf#page=280) 思考题，[422](../../original/0.pdf#page=558)
+尾递归，[202](clrs-7-problems.md#b39) 思考题，[422](clrs-15-1.md#b25)
 
 <a id="b7"></a>
 
-目标值，[1092](../../original/0.pdf#page=1406)
+目标值，[1092](clrs-34-5.md#b94)
 
 <a id="b8"></a>
 
-Tarjan 离线最近公共祖先算法，[543](../../original/0.pdf#page=711) 思考题
+Tarjan 离线最近公共祖先算法，[543](clrs-19-problems.md#b23) 思考题
 
 <a id="b9"></a>
 
-任务并行性，[749](../../original/0.pdf#page=970)
+任务并行性，[749](clrs-26.md#b1)
 
 <a id="b10"></a>
 
@@ -48,35 +48,35 @@ Tarjan 离线最近公共祖先算法，[543](../../original/0.pdf#page=711) 思
 
 <a id="b11"></a>
 
-任务并行库，[750](../../original/0.pdf#page=971)
+任务并行库，[750](clrs-26.md#b14)
 
 <a id="b12"></a>
 
-任务并行调度，[759](../../original/0.pdf#page=982)–[761](../../original/0.pdf#page=986)，[769](../../original/0.pdf#page=996) 练习
+任务并行调度，[759](clrs-26-1.md#b44)–[761](clrs-26-1.md#b66)，[769](clrs-26-1.md#b121) 练习
 
 <a id="b13"></a>
 
-任务调度，[446](../../original/0.pdf#page=590) 思考题，[816](../../original/0.pdf#page=1056) 思考题
+任务调度，[446](clrs-15-4.md#b46) 思考题，[816](clrs-27-problems.md#b1) 思考题
 
 <a id="b14"></a>
 
-永真式，[1060](../../original/0.pdf#page=1365) 练习
+永真式，[1060](clrs-34-2.md#b32) 练习
 
 <a id="b15"></a>
 
-泰勒级数，[329](../../original/0.pdf#page=439) 思考题
+泰勒级数，[329](clrs-12-problems.md#b21) 思考题
 
 <a id="b16"></a>
 
-伸缩级数，[1143](../../original/0.pdf#page=1472)
+伸缩级数，[1143](clrs-a-1.md#b35)
 
 <a id="b17"></a>
 
-伸缩和，[1143](../../original/0.pdf#page=1472)
+伸缩和，[1143](clrs-a-1.md#b40)
 
 <a id="b18"></a>
 
-循环不变式的终止条件，[20](../../original/0.pdf#page=47)
+循环不变式的终止条件，[20](clrs-2-1.md#b9)
 
 <a id="b19"></a>
 
@@ -84,67 +84,67 @@ Tarjan 离线最近公共祖先算法，[543](../../original/0.pdf#page=711) 思
 
 <a id="b20"></a>
 
-素性测试，[942](../../original/0.pdf#page=1214)–[953](../../original/0.pdf#page=1228)，[956](../../original/0.pdf#page=1232)
+素性测试，[942](clrs-31-7.md#b58)–[953](clrs-31-8.md#b91)，[956](clrs-31-notes.md#b1)
 
 <a id="b21"></a>
 
-伪素性测试，[944](../../original/0.pdf#page=1216)–[945](../../original/0.pdf#page=1218)
+伪素性测试，[944](clrs-31-8.md#b5)–[945](clrs-31-8.md#b20)
 
 <a id="b22"></a>
 
-文本，[957](../../original/0.pdf#page=1234)
+文本，[957](clrs-32.md#b0)
 
 <a id="b23"></a>
 
-西塔记号 (Θ)，[33](../../original/0.pdf#page=62)，[51](../../original/0.pdf#page=87)，[54](../../original/0.pdf#page=91) 图，[56](../../original/0.pdf#page=93)
+西塔记号 (Θ)，[33](clrs-2-2.md#b34)，[51](clrs-3-1.md#b6)，[54](clrs-3-1.md#b25) 图，[56](clrs-3-2.md#b11)
 
 <a id="b24"></a>
 
-线程，[748](../../original/0.pdf#page=969)
+线程，[748](clrs-26.md#b2)
 
 <a id="b25"></a>
 
-Threading Building Blocks，[750](../../original/0.pdf#page=971)
+Threading Building Blocks，[750](clrs-26.md#b14)
 
 <a id="b26"></a>
 
-线程并行性，[748](../../original/0.pdf#page=969)
+线程并行性，[748](clrs-26.md#b2)
 
 <a id="b27"></a>
 
-3-CNF, [1076](../../original/0.pdf#page=1385)
+3-CNF, [1076](clrs-34-4.md#b34)
 
 <a id="b28"></a>
 
-3-CNF-SAT, [1076](../../original/0.pdf#page=1385)
+3-CNF-SAT, [1076](clrs-34-4.md#b34)
 
 <a id="b29"></a>
 
-3-CNF 可满足性，[1076](../../original/0.pdf#page=1385)–[1079](../../original/0.pdf#page=1389)
+3-CNF 可满足性，[1076](clrs-34-4.md#b39)–[1079](clrs-34-4.md#b61)
 
 <a id="b30"></a>
 
-近似算法，[1120](../../original/0.pdf#page=1443)–[1121](../../original/0.pdf#page=1444)
+近似算法，[1120](clrs-35-4.md#b0)–[1121](clrs-35-4.md#b15)
 
 <a id="b31"></a>
 
-与 2-CNF 可满足性，[1043](../../original/0.pdf#page=1344)
+与 2-CNF 可满足性，[1043](clrs-34.md#b3)
 
 <a id="b32"></a>
 
-3-COLOR，[1100](../../original/0.pdf#page=1416) 思考题
+3-COLOR，[1100](clrs-34-problems.md#b17) 思考题
 
 <a id="b33"></a>
 
-3 元合取范式，[1076](../../original/0.pdf#page=1385)
+3 元合取范式，[1076](clrs-34-4.md#b41)
 
 <a id="b34"></a>
 
-阈值常数，[77](../../original/0.pdf#page=120)
+阈值常数，[77](clrs-4.md#b12)
 
 <a id="b35"></a>
 
-紧确界，[56](../../original/0.pdf#page=93)
+紧确界，[56](clrs-3-2.md#b20)
 
 <a id="b36"></a>
 
@@ -152,63 +152,63 @@ Threading Building Blocks，[750](../../original/0.pdf#page=971)
 
 <a id="b37"></a>
 
-时域，[877](../../original/0.pdf#page=1132)
+时域，[877](clrs-30.md#b1)
 
 <a id="b38"></a>
 
-时间与存储空间的权衡，[367](../../original/0.pdf#page=487)
+时间与存储空间的权衡，[367](clrs-14-1.md#b37)
 
 <a id="b39"></a>
 
-时间戳，[564](../../original/0.pdf#page=736)，[571](../../original/0.pdf#page=744) 练习
+时间戳，[564](clrs-20-3.md#b5)，[571](clrs-20-3.md#b49) 练习
 
 <a id="b40"></a>
 
-<em>T</em>\[<em>i</em> :\]（文本的后缀），[986](../../original/0.pdf#page=1270)
+<em>T</em>\[<em>i</em> :\]（文本的后缀），[986](clrs-32-4.md#b72)
 
 <a id="b41"></a>
 
-<em>T</em>\[: <em>k</em>\]（文本的前缀），[959](../../original/0.pdf#page=1236)
+<em>T</em>\[: <em>k</em>\]（文本的前缀），[959](clrs-32.md#b8)
 
 <a id="b42"></a>
 
-伪代码中的 <strong>to</strong>，[22](../../original/0.pdf#page=49)
+伪代码中的 <strong>to</strong>，[22](clrs-2-1.md#b23)
 
 <a id="b43"></a>
 
-动态规划的自顶向下方法，[368](../../original/0.pdf#page=488)
+动态规划的自顶向下方法，[368](clrs-14-1.md#b34)
 
 <a id="b44"></a>
 
-栈顶，[254](../../original/0.pdf#page=346)
+栈顶，[254](clrs-10-1.md#b10)
 
 <a id="b45"></a>
 
-拓扑排序，[573](../../original/0.pdf#page=746)–[576](../../original/0.pdf#page=750)
+拓扑排序，[573](clrs-20-4.md#b0)–[576](clrs-20-4.md#b21)
 
 <a id="b46"></a>
 
-用于计算有向无环图中的单源最短路径，[616](../../original/0.pdf#page=799)
+用于计算有向无环图中的单源最短路径，[616](clrs-22-1.md#b25)
 
 <a id="b47"></a>
 
-TOPOLOGICAL-SORT, [573](../../original/0.pdf#page=746)
+TOPOLOGICAL-SORT, [573](clrs-20-3.md#b68)
 
 <a id="b48"></a>
 
-全序，[1160](../../original/0.pdf#page=1492)
+全序，[1160](clrs-b-2.md#b16)
 
 <a id="b49"></a>
 
-总路径长度，[328](../../original/0.pdf#page=438) 思考题
+总路径长度，[328](clrs-12-problems.md#b17) 思考题
 
 <a id="b50"></a>
 
-全预序，[1160](../../original/0.pdf#page=1492)
+全预序，[1160](clrs-b-2.md#b16)
 
 <a id="b51"></a>
 
-完全关系，[1160](../../original/0.pdf#page=1492)
+完全关系，[1160](clrs-b-2.md#b16)
 
 <a id="b52"></a>
 
@@ -216,75 +216,75 @@ TOPOLOGICAL-SORT, [573](../../original/0.pdf#page=746)
 
 <a id="b53"></a>
 
-双调巡回路线，[407](../../original/0.pdf#page=539) 思考题
+双调巡回路线，[407](clrs-14-problems.md#b5) 思考题
 
 <a id="b54"></a>
 
-欧拉回路，[583](../../original/0.pdf#page=759) 思考题，[1043](../../original/0.pdf#page=1344)
+欧拉回路，[583](clrs-20-problems.md#b20) 思考题，[1043](clrs-34.md#b4)
 
 <a id="b55"></a>
 
-图的巡回路线，[1090](../../original/0.pdf#page=1403)
+图的巡回路线，[1090](clrs-34-5.md#b71)
 
 <a id="b56"></a>
 
-执行轨迹，[754](../../original/0.pdf#page=976)–[756](../../original/0.pdf#page=979)
+执行轨迹，[754](clrs-26-1.md#b25)–[756](clrs-26-1.md#b31)
 
 <a id="b57"></a>
 
-串并联组合，[762](../../original/0.pdf#page=987) 图
+串并联组合，[762](clrs-26-1.md#b77) 图
 
 <a id="b58"></a>
 
-磁盘驱动器中的磁道，[498](../../original/0.pdf#page=656)
+磁盘驱动器中的磁道，[498](clrs-18.md#b3)
 
 <a id="b59"></a>
 
-易解性，[1042](../../original/0.pdf#page=1343)
+易解性，[1042](clrs-34.md#b0)
 
 <a id="b60"></a>
 
-尾随指针，[321](../../original/0.pdf#page=429)
+尾随指针，[321](clrs-12-3.md#b4)
 
 <a id="b61"></a>
 
-训练数据，[1003](../../original/0.pdf#page=1293)
+训练数据，[1003](clrs-33.md#b3)
 
 <a id="b62"></a>
 
-训练阶段，[1003](../../original/0.pdf#page=1293)
+训练阶段，[1003](clrs-33.md#b3)
 
 <a id="b63"></a>
 
-转移函数，[967](../../original/0.pdf#page=1246)，[973](../../original/0.pdf#page=1254)–[974](../../original/0.pdf#page=1255)
+转移函数，[967](clrs-32-3.md#b8)，[973](clrs-32-3.md#b54)–[974](clrs-32-3.md#b54)
 
 <a id="b64"></a>
 
-传递闭包，[659](../../original/0.pdf#page=853)–[661](../../original/0.pdf#page=856)
+传递闭包，[659](clrs-23-2.md#b26)–[661](clrs-23-2.md#b38)
 
 <a id="b65"></a>
 
-与布尔矩阵乘法，[838](../../original/0.pdf#page=1083) 练习
+与布尔矩阵乘法，[838](clrs-28-2.md#b57) 练习
 
 <a id="b66"></a>
 
-动态图的传递闭包，[667](../../original/0.pdf#page=864) 思考题，[669](../../original/0.pdf#page=866)
+动态图的传递闭包，[667](clrs-23-3.md#b29) 思考题，[669](clrs-23-problems.md#b9)
 
 <a id="b67"></a>
 
-TRANSITIVE-CLOSURE, [660](../../original/0.pdf#page=855)
+TRANSITIVE-CLOSURE, [660](clrs-23-2.md#b30)
 
 <a id="b68"></a>
 
-传递关系，[1159](../../original/0.pdf#page=1491)
+传递关系，[1159](clrs-b-2.md#b1)
 
 <a id="b69"></a>
 
-渐近记号的传递性，[61](../../original/0.pdf#page=100)
+渐近记号的传递性，[61](clrs-3-2.md#b58)
 
 <a id="b70"></a>
 
-TRANSPLANT, [324](../../original/0.pdf#page=433), [346](../../original/0.pdf#page=461)
+TRANSPLANT, [324](clrs-12-3.md#b16), [346](clrs-13-3.md#b47)
 
 <a id="b71"></a>
 
@@ -292,19 +292,19 @@ TRANSPLANT, [324](../../original/0.pdf#page=433), [346](../../original/0.pdf#pag
 
 <a id="b72"></a>
 
-共轭转置，[838](../../original/0.pdf#page=1083) 练习
+共轭转置，[838](clrs-28-2.md#b64) 练习
 
 <a id="b73"></a>
 
-有向图的转置，[553](../../original/0.pdf#page=722) 练习
+有向图的转置，[553](clrs-20-1.md#b19) 练习
 
 <a id="b74"></a>
 
-矩阵的转置，[1214](../../original/0.pdf#page=1557)
+矩阵的转置，[1214](clrs-d-1.md#b5)
 
 <a id="b75"></a>
 
-渐近记号的转置对称性，[62](../../original/0.pdf#page=101)
+渐近记号的转置对称性，[62](clrs-3-2.md#b70)
 
 <a id="b76"></a>
 
@@ -312,47 +312,47 @@ TRANSPLANT, [324](../../original/0.pdf#page=433), [346](../../original/0.pdf#pag
 
 <a id="b77"></a>
 
-旅行商问题的近似算法，[1109](../../original/0.pdf#page=1429)–[1115](../../original/0.pdf#page=1436)
+旅行商问题的近似算法，[1109](clrs-35-2.md#b6)–[1115](clrs-35-2.md#b48)
 
 <a id="b78"></a>
 
-双调欧几里得旅行商问题，[407](../../original/0.pdf#page=539) 思考题
+双调欧几里得旅行商问题，[407](clrs-14-problems.md#b5) 思考题
 
 <a id="b79"></a>
 
-瓶颈旅行商问题，[1115](../../original/0.pdf#page=1436) 练习
+瓶颈旅行商问题，[1115](clrs-35-2.md#b53) 练习
 
 <a id="b80"></a>
 
-旅行商问题的 NP 完全性，[1090](../../original/0.pdf#page=1403)–[1092](../../original/0.pdf#page=1406)
+旅行商问题的 NP 完全性，[1090](clrs-34-5.md#b71)–[1092](clrs-34-5.md#b90)
 
 <a id="b81"></a>
 
-满足三角不等式的情形，[1110](../../original/0.pdf#page=1430)–[1113](../../original/0.pdf#page=1434)
+满足三角不等式的情形，[1110](clrs-35-2.md#b6)–[1113](clrs-35-2.md#b27)
 
 <a id="b82"></a>
 
-不要求满足三角不等式的情形，[1113](../../original/0.pdf#page=1434)–[1114](../../original/0.pdf#page=1435)
+不要求满足三角不等式的情形，[1113](clrs-35-2.md#b27)–[1114](clrs-35-2.md#b37)
 
 <a id="b83"></a>
 
-树的遍历，[314](../../original/0.pdf#page=420)，[320](../../original/0.pdf#page=428) 练习，[1112](../../original/0.pdf#page=1433)
+树的遍历，[314](clrs-12-1.md#b1)，[320](clrs-12-2.md#b22) 练习，[1112](clrs-35-2.md#b14)
 
 <a id="b84"></a>
 
-树堆，[358](../../original/0.pdf#page=475)
+树堆，[358](clrs-13-problems.md#b14)
 
 <a id="b85"></a>
 
-树，[1169](../../original/0.pdf#page=1503)–[1176](../../original/0.pdf#page=1511)
+树，[1169](clrs-b-5.md#b2)–[1176](clrs-b-5.md#b51)
 
 <a id="b86"></a>
 
-AA 树，[358](../../original/0.pdf#page=475)
+AA 树，[358](clrs-13-notes.md#b1)
 
 <a id="b87"></a>
 
-AVL 树，[357](../../original/0.pdf#page=474) 思考题，[358](../../original/0.pdf#page=475)
+AVL 树，[357](clrs-13-problems.md#b7) 思考题，[358](clrs-13-problems.md#b14)
 
 <a id="b88"></a>
 
@@ -360,67 +360,67 @@ AVL 树，[357](../../original/0.pdf#page=474) 思考题，[358](../../original/
 
 <a id="b89"></a>
 
-树的二分，[1177](../../original/0.pdf#page=1512) 思考题
+树的二分，[1177](clrs-b-problems.md#b8) 思考题
 
 <a id="b90"></a>
 
-广度优先树，[555](../../original/0.pdf#page=725)，[561](../../original/0.pdf#page=732)
+广度优先树，[555](clrs-20-2.md#b3)，[561](clrs-20-2.md#b46)
 
 <a id="b91"></a>
 
-B 树，[497](../../original/0.pdf#page=655)–[519](../../original/0.pdf#page=681)
+B 树，[497](clrs-18.md#b0)–[519](clrs-18-problems.md#b12)
 
 <a id="b92"></a>
 
-决策树，[206](../../original/0.pdf#page=285)–[207](../../original/0.pdf#page=286)，[219](../../original/0.pdf#page=301) 思考题
+决策树，[206](clrs-8-1.md#b3)–[207](clrs-8-1.md#b5)，[219](clrs-8-problems.md#b1) 思考题
 
 <a id="b93"></a>
 
-深度优先树，[564](../../original/0.pdf#page=736)
+深度优先树，[564](clrs-20-3.md#b0)
 
 <a id="b94"></a>
 
-树的直径，[563](../../original/0.pdf#page=735) 练习
+树的直径，[563](clrs-20-2.md#b73) 练习
 
 <a id="b95"></a>
 
-动态树，[478](../../original/0.pdf#page=631)
+动态树，[478](clrs-part-v.md#b6)
 
 <a id="b96"></a>
 
-无根树，[1167](../../original/0.pdf#page=1500)，[1169](../../original/0.pdf#page=1503)–[1171](../../original/0.pdf#page=1505)
+无根树，[1167](clrs-b-4.md#b19)，[1169](clrs-b-5.md#b1)–[1171](clrs-b-5.md#b18)
 
 <a id="b97"></a>
 
-树的完整遍历，[1112](../../original/0.pdf#page=1433)
+树的完整遍历，[1112](clrs-35-2.md#b21)
 
 <a id="b98"></a>
 
-融合树，[226](../../original/0.pdf#page=310)，[478](../../original/0.pdf#page=631)
+融合树，[226](clrs-8-notes.md#b3)，[478](clrs-part-v.md#b9)
 
 <a id="b99"></a>
 
-堆，[161](../../original/0.pdf#page=229)–[181](../../original/0.pdf#page=253)
+堆，[161](clrs-6-1.md#b0)–[181](clrs-6-notes.md#b0)
 
 <a id="b100"></a>
 
-高度平衡树，[357](../../original/0.pdf#page=474) 思考题
+高度平衡树，[357](clrs-13-problems.md#b21) 思考题
 
 <a id="b101"></a>
 
-树的高度，[1173](../../original/0.pdf#page=1507)
+树的高度，[1173](clrs-b-5.md#b28)
 
 <a id="b102"></a>
 
-区间树，[489](../../original/0.pdf#page=644)–[495](../../original/0.pdf#page=651)
+区间树，[489](clrs-17-3.md#b1)–[495](clrs-17-3.md#b42)
 
 <a id="b103"></a>
 
-<em>k</em> 邻树，[358](../../original/0.pdf#page=475)
+<em>k</em> 邻树，[358](clrs-13-problems.md#b14)
 
 <a id="b104"></a>
 
-左倾红黑二叉搜索树，[358](../../original/0.pdf#page=475)
+左倾红黑二叉搜索树，[358](clrs-13-notes.md#b2)
 
 <a id="b105"></a>
 
@@ -428,19 +428,19 @@ B 树，[497](../../original/0.pdf#page=655)–[519](../../original/0.pdf#page=6
 
 <a id="b106"></a>
 
-最优二叉搜索树，[400](../../original/0.pdf#page=529)–[407](../../original/0.pdf#page=539)
+最优二叉搜索树，[400](clrs-14-5.md#b1)–[407](clrs-14-5.md#b45)
 
 <a id="b107"></a>
 
-顺序统计树，[480](../../original/0.pdf#page=633)–[486](../../original/0.pdf#page=640)
+顺序统计树，[480](clrs-17-1.md#b0)–[486](clrs-17-1.md#b41)
 
 <a id="b108"></a>
 
-语法分析树，[1077](../../original/0.pdf#page=1387)
+语法分析树，[1077](clrs-34-4.md#b52)
 
 <a id="b109"></a>
 
-递归树，[42](../../original/0.pdf#page=74)，[95](../../original/0.pdf#page=144)–[101](../../original/0.pdf#page=152)
+递归树，[42](clrs-2-3.md#b46)，[95](clrs-4-4.md#b0)–[101](clrs-4-4.md#b39)
 
 <a id="b110"></a>
 
@@ -448,11 +448,11 @@ B 树，[497](../../original/0.pdf#page=655)–[519](../../original/0.pdf#page=6
 
 <a id="b111"></a>
 
-有根树，[265](../../original/0.pdf#page=359)–[268](../../original/0.pdf#page=363)，[1171](../../original/0.pdf#page=1505)
+有根树，[265](clrs-10-3.md#b0)–[268](clrs-10-3.md#b21)，[1171](clrs-b-5.md#b22)
 
 <a id="b112"></a>
 
-替罪羊树，[358](../../original/0.pdf#page=475)
+替罪羊树，[358](clrs-13-problems.md#b14)
 
 <a id="b113"></a>
 
@@ -460,7 +460,7 @@ B 树，[497](../../original/0.pdf#page=655)–[519](../../original/0.pdf#page=6
 
 <a id="b114"></a>
 
-最短路径树，[608](../../original/0.pdf#page=790)–[609](../../original/0.pdf#page=791)，[635](../../original/0.pdf#page=823)–[638](../../original/0.pdf#page=827)
+最短路径树，[608](clrs-22.md#b27)–[609](clrs-22.md#b33)，[635](clrs-22-5.md#b33)–[638](clrs-22-5.md#b55)
 
 <a id="b115"></a>
 
@@ -468,164 +468,164 @@ B 树，[497](../../original/0.pdf#page=655)–[519](../../original/0.pdf#page=6
 
 <a id="b116"></a>
 
-伸展树，[359](../../original/0.pdf#page=477)，[478](../../original/0.pdf#page=631)
+伸展树，[359](clrs-13-notes.md#b4)，[478](clrs-part-v.md#b7)
 
 <a id="b117"></a>
 
-树堆，[358](../../original/0.pdf#page=475)
+树堆，[358](clrs-13-problems.md#b14)
 
 <a id="b118"></a>
 
-2-3, [358](../../original/0.pdf#page=475), [519](../../original/0.pdf#page=681)
+2-3, [358](clrs-13-problems.md#b14), [519](clrs-18-problems.md#b10)
 
 <a id="b119"></a>
 
-2-3-4 树，[502](../../original/0.pdf#page=661)，[518](../../original/0.pdf#page=680) 思考题
+2-3-4 树，[502](clrs-18-1.md#b13)，[518](clrs-18-problems.md#b11) 思考题
 
 <a id="b120"></a>
 
-van Emde Boas 树，[478](../../original/0.pdf#page=631)
+van Emde Boas 树，[478](clrs-part-v.md#b9)
 
 <a id="b121"></a>
 
-树的遍历，[314](../../original/0.pdf#page=420)，[320](../../original/0.pdf#page=428) 练习，[1112](../../original/0.pdf#page=1433)
+树的遍历，[314](clrs-12-1.md#b1)，[320](clrs-12-2.md#b36) 练习，[1112](clrs-35-2.md#b14)
 
 <a id="b122"></a>
 
-权重平衡树，[358](../../original/0.pdf#page=475)
+权重平衡树，[358](clrs-13-problems.md#b14)
 
 <a id="b123"></a>
 
-TREE-DELETE，[325](../../original/0.pdf#page=434)，[326](../../original/0.pdf#page=435) 练习，[346](../../original/0.pdf#page=461)–[347](../../original/0.pdf#page=462)
+TREE-DELETE，[325](clrs-12-3.md#b24)，[326](clrs-12-3.md#b25) 练习，[346](clrs-13-4.md#b1)–[347](clrs-13-4.md#b1)
 
 <a id="b124"></a>
 
-树边，[561](../../original/0.pdf#page=732)，[564](../../original/0.pdf#page=736)，[569](../../original/0.pdf#page=742)
+树边，[561](clrs-20-2.md#b45)，[564](clrs-20-3.md#b0)，[569](clrs-20-3.md#b39)
 
 <a id="b125"></a>
 
-TREE-INSERT, [321](../../original/0.pdf#page=429), [338](../../original/0.pdf#page=451)
+TREE-INSERT, [321](clrs-12-2.md#b34), [338](clrs-13-2.md#b13)
 
 <a id="b126"></a>
 
-TREE-MAXIMUM, [318](../../original/0.pdf#page=426)
+TREE-MAXIMUM, [318](clrs-12-2.md#b10)
 
 <a id="b127"></a>
 
-TREE-MINIMUM, [318](../../original/0.pdf#page=426)
+TREE-MINIMUM, [318](clrs-12-2.md#b10)
 
 <a id="b128"></a>
 
-TREE-PREDECESSOR, [319](../../original/0.pdf#page=427)
+TREE-PREDECESSOR, [319](clrs-12-2.md#b16)
 
 <a id="b129"></a>
 
-TREE-SEARCH, [316](../../original/0.pdf#page=423)
+TREE-SEARCH, [316](clrs-12-1.md#b20)
 
 <a id="b130"></a>
 
-TREE-SUCCESSOR, [319](../../original/0.pdf#page=427)
+TREE-SUCCESSOR, [319](clrs-12-2.md#b16)
 
 <a id="b131"></a>
 
-树的遍历，[314](../../original/0.pdf#page=420)，[320](../../original/0.pdf#page=428) 练习，[1112](../../original/0.pdf#page=1433)
+树的遍历，[314](clrs-12-1.md#b6)，[320](clrs-12-2.md#b36) 练习，[1112](clrs-35-2.md#b14)
 
 <a id="b132"></a>
 
-TRE-QUICKSORT，[202](../../original/0.pdf#page=280) 思考题
+TRE-QUICKSORT，[202](clrs-7-problems.md#b39) 思考题
 
 <a id="b133"></a>
 
-试除法，[943](../../original/0.pdf#page=1215)
+试除法，[943](clrs-31-8.md#b10)
 
 <a id="b134"></a>
 
-三角不等式，[1110](../../original/0.pdf#page=1430)
+三角不等式，[1110](clrs-35-2.md#b2)
 
 <a id="b135"></a>
 
-最短路径的三角不等式，[611](../../original/0.pdf#page=793)，[633](../../original/0.pdf#page=820)
+最短路径的三角不等式，[611](clrs-22.md#b47)，[633](clrs-22-4.md#b54)
 
 <a id="b136"></a>
 
-三角矩阵，[1216](../../original/0.pdf#page=1559)
+三角矩阵，[1216](clrs-d-1.md#b22)
 
 <a id="b137"></a>
 
-区间的三分性，[490](../../original/0.pdf#page=645)
+区间的三分性，[490](clrs-17-3.md#b0)
 
 <a id="b138"></a>
 
-实数的三分性，[62](../../original/0.pdf#page=101)
+实数的三分性，[62](clrs-3-2.md#b70)
 
 <a id="b139"></a>
 
-三对角线性方程组，[847](../../original/0.pdf#page=1094) 思考题
+三对角线性方程组，[847](clrs-28-3.md#b92) 思考题
 
 <a id="b140"></a>
 
-三对角矩阵，[1216](../../original/0.pdf#page=1559)
+三对角矩阵，[1216](clrs-d-1.md#b20)
 
 <a id="b141"></a>
 
-字典树（基数树），[327](../../original/0.pdf#page=436) 思考题
+字典树（基数树），[327](clrs-12-3.md#b34) 思考题
 
 <a id="b142"></a>
 
-TRIM, [1127](../../original/0.pdf#page=1452)
+TRIM, [1127](clrs-35-5.md#b17)
 
 <a id="b143"></a>
 
-修剪列表，[1126](../../original/0.pdf#page=1451)
+修剪列表，[1126](clrs-35-5.md#b16)
 
 <a id="b144"></a>
 
-平凡因数，[904](../../original/0.pdf#page=1165)
+平凡因数，[904](clrs-31.md#b1)
 
 <a id="b145"></a>
 
-热带半环，[651](../../original/0.pdf#page=844) 注
+热带半环，[651](clrs-23-1.md#b21) 注
 
 <a id="b146"></a>
 
-真值赋值，[1066](../../original/0.pdf#page=1372)，[1073](../../original/0.pdf#page=1381)
+真值赋值，[1066](clrs-34-3.md#b46)，[1073](clrs-34-4.md#b17)
 
 <a id="b147"></a>
 
-真值表，[1065](../../original/0.pdf#page=1371)
+真值表，[1065](clrs-34-3.md#b37)
 
 <a id="b148"></a>
 
-TSP, [1091](../../original/0.pdf#page=1404)
+TSP, [1091](clrs-34-5.md#b76)
 
 <a id="b149"></a>
 
-元组，[1157](../../original/0.pdf#page=1488)
+元组，[1157](clrs-b-1.md#b61)
 
 <a id="b150"></a>
 
-旋转因子，[891](../../original/0.pdf#page=1148)
+旋转因子，[891](clrs-30-2.md#b58)
 
 <a id="b151"></a>
 
-2-CNF-SAT，[1080](../../original/0.pdf#page=1390) 练习
+2-CNF-SAT，[1080](clrs-34-4.md#b81) 练习
 
 <a id="b152"></a>
 
-2-CNF 可满足性，[1080](../../original/0.pdf#page=1390) 练习
+2-CNF 可满足性，[1080](clrs-34-4.md#b71) 练习
 
 <a id="b153"></a>
 
-与 3-CNF 可满足性，[1043](../../original/0.pdf#page=1344)
+与 3-CNF 可满足性，[1043](clrs-34.md#b3)
 
 <a id="b154"></a>
 
-两遍扫描法，[529](../../original/0.pdf#page=694)
+两遍扫描法，[529](clrs-19-3.md#b13)
 
 <a id="b155"></a>
 
-2-3-4 树，[502](../../original/0.pdf#page=661)，[518](../../original/0.pdf#page=680) 思考题
+2-3-4 树，[502](clrs-18-1.md#b13)，[518](clrs-18-problems.md#b13) 思考题
 
 <a id="b156"></a>
 
-2-3 树，[358](../../original/0.pdf#page=475)，[519](../../original/0.pdf#page=681)
+2-3 树，[358](clrs-13-notes.md#b0)，[519](clrs-18-problems.md#b10)

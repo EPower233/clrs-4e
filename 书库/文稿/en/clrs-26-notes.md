@@ -24,8 +24,8 @@ Several of the parallel algorithms in this chapter appeared in unpublished lectu
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=975) In mathematics, a projection is an idempotent function, that is, a function <em>f</em> such that <em>f</em> ○ <em>f</em> = <em>f</em>. In this case, the function <em>f</em> maps the set 𝒫 of fork-join programs to the set 𝒫<sub><em>S</em></sub> ⊂ 𝒫 of serial programs, which are themselves fork-join programs with no parallelism. For a fork-join program <em>x</em> ∈ 𝒫, since we have <em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>), the serial projection, as we have defined it, is indeed a mathematical projection.
+> [<sup>1</sup>](clrs-26-1.md#b18) In mathematics, a projection is an idempotent function, that is, a function <em>f</em> such that <em>f</em> ○ <em>f</em> = <em>f</em>. In this case, the function <em>f</em> maps the set 𝒫 of fork-join programs to the set 𝒫<sub><em>S</em></sub> ⊂ 𝒫 of serial programs, which are themselves fork-join programs with no parallelism. For a fork-join program <em>x</em> ∈ 𝒫, since we have <em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>), the serial projection, as we have defined it, is indeed a mathematical projection.
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=976) Also called a <strong><em>computation dag</em></strong> in the literature.
+> [<sup>2</sup>](clrs-26-1.md#b25) Also called a <strong><em>computation dag</em></strong> in the literature.

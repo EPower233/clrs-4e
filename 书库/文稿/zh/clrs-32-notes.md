@@ -12,16 +12,16 @@ Aho、Hopcroft 和 Ullman [\[5\]](clrs-bibliography.md#b4) 讨论了字符串匹
 
 <a id="b2"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1235) 对于后缀数组，预处理时间 <em>O</em>(<em>n</em> lg <em>n</em>) 来自[第 32.5 节](clrs-32-5.md)介绍的算法。使用[思考题 32-2](clrs-32-problems.md#b6) 中的算法，可以将其降至 Θ(<em>n</em>)。匹配时间中的因子 <em>k</em> 表示模式在文本中出现的次数。
+> [<sup>1</sup>](clrs-32.md#b6) 对于后缀数组，预处理时间 <em>O</em>(<em>n</em> lg <em>n</em>) 来自[第 32.5 节](clrs-32-5.md)介绍的算法。使用[思考题 32-2](clrs-32-problems.md#b6) 中的算法，可以将其降至 Θ(<em>n</em>)。匹配时间中的因子 <em>k</em> 表示模式在文本中出现的次数。
 
 <a id="b3"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1241) 这里写成 Θ(<em>n</em> – <em>m</em> + 1) 而非 Θ(<em>n</em> – <em>m</em>)，是因为 <em>s</em> 有 <em>n</em> − <em>m</em> + 1 个不同的取值。从渐近意义上看，“+1”很重要，因为当 <em>m</em> = <em>n</em> 时，计算唯一的 <em>t</em><sub><em>s</em></sub> 值所需的时间是 Θ(1)，而非 Θ(0)。
+> [<sup>2</sup>](clrs-32-2.md#b3) 这里写成 Θ(<em>n</em> – <em>m</em> + 1) 而非 Θ(<em>n</em> – <em>m</em>)，是因为 <em>s</em> 有 <em>n</em> − <em>m</em> + 1 个不同的取值。从渐近意义上看，“+1”很重要，因为当 <em>m</em> = <em>n</em> 时，计算唯一的 <em>t</em><sub><em>s</em></sub> 值所需的时间是 Θ(1)，而非 Θ(0)。
 
 <a id="b4"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1271) 非正式地说，字典序就是所用字符集中的“字母顺序”。第 327 页的[思考题 12-2](clrs-12-problems.md#b7) 给出了字典序的一个更精确定义。
+> [<sup>3</sup>](clrs-32-5.md#b3) 非正式地说，字典序就是所用字符集中的“字母顺序”。第 327 页的[思考题 12-2](clrs-12-problems.md#b7) 给出了字典序的一个更精确定义。
 
 <a id="b5"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=1277) 为什么总说“长度至多为”？因为给定 <em>l</em> 的值后，从位置 <em>i</em> 开始、长度为 <em>l</em> 的子串是 <em>T</em>\[<em>i</em>:<em>i</em> + <em>l</em> – 1\]。若 <em>i</em> + <em>l</em> − 1 &gt; <em>n</em>，则子串截断于文本末尾。
+> [<sup>4</sup>](clrs-32-5.md#b26) 为什么总说“长度至多为”？因为给定 <em>l</em> 的值后，从位置 <em>i</em> 开始、长度为 <em>l</em> 的子串是 <em>T</em>\[<em>i</em>:<em>i</em> + <em>l</em> – 1\]。若 <em>i</em> + <em>l</em> − 1 &gt; <em>n</em>，则子串截断于文本末尾。

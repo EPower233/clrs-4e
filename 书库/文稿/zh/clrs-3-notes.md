@@ -16,4 +16,4 @@ Knuth [\[259\]](clrs-bibliography-251.md#b8) 将 <em>O</em> 记号的起源追�
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=92) 在集合记号中，冒号表示“使得”。
+> [<sup>1</sup>](clrs-3-2.md#b6) 在集合记号中，冒号表示“使得”。

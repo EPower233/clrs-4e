@@ -2,7 +2,7 @@
 
 原版第 1366–1381 页 · [中文](../zh/clrs-34-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 34.3 NP完全性与可归约性](../../references/clrs.pdf#page=640)
+参校 · 中文第 3 版 · 34.3 NP完全性与可归约性 · 第 640 页
 
 <a id="b0"></a>
 
@@ -38,7 +38,9 @@ Returning to our formal-language framework for decision problems, we say that a 
 
 <a id="b8"></a>
 
-$x\in L_1\quad\text{if and only if}\quad f(x)\in L_2\,.\tag{34.1}$
+$$
+x\in L_1\quad\text{if and only if}\quad f(x)\in L_2\,.\tag{34.1}
+$$
 
 <a id="b9"></a>
 
@@ -193,7 +195,7 @@ The boolean combinational elements appearing in the circuit-satisfiability probl
 
 <a id="b40"></a>
 
-The operation of each gate, or of any boolean combinational element, is defined by a [<strong><em>truth table</em></strong>](../../original/0.pdf#page=1371), shown under each gate in [Figure 34.7](clrs-34-3.md#b36). A truth table gives the outputs of the combinational element for each possible setting of the inputs. For example, the truth table for the OR gate says that when the inputs are <em>x</em> = 0 and <em>y</em> = 1, the output value is <em>z</em> = 1. The symbol ¬ denotes the NOT function, ∧ denotes the AND function, and ∨ denotes the OR function. Thus, for example, 0 ∨ 1 = 1.
+The operation of each gate, or of any boolean combinational element, is defined by a [<strong><em>truth table</em></strong>](clrs-34-3.md#b32), shown under each gate in [Figure 34.7](clrs-34-3.md#b36). A truth table gives the outputs of the combinational element for each possible setting of the inputs. For example, the truth table for the OR gate says that when the inputs are <em>x</em> = 0 and <em>y</em> = 1, the output value is <em>z</em> = 1. The symbol ¬ denotes the NOT function, ∧ denotes the AND function, and ∨ denotes the OR function. Thus, for example, 0 ∨ 1 = 1.
 
 <a id="b41"></a>
 

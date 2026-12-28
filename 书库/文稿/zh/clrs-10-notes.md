@@ -16,4 +16,4 @@ Aho、Hopcroft 和 Ullman [\[6\]](clrs-bibliography.md#b5) 以及 Knuth [\[259\]
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=364) 由于这里定义的可合并堆支持 MINIMUM 和 EXTRACT-MIN，也可以称之为可合并最小堆。如果改为支持 MAXIMUM 和 EXTRACT-MAX，它就是可合并最大堆。
+> [<sup>1</sup>](clrs-10-problems.md#b4) 由于这里定义的可合并堆支持 MINIMUM 和 EXTRACT-MIN，也可以称之为可合并最小堆。如果改为支持 MAXIMUM 和 EXTRACT-MAX，它就是可合并最大堆。

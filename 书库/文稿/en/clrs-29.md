@@ -2,7 +2,7 @@
 
 原版第 1098–1101 页 · [中文](../zh/clrs-29.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 第29章 线性规划](../../references/clrs.pdf#page=509)
+参校 · 中文第 3 版 · 第29章 线性规划 · 第 509 页
 
 <a id="b0"></a>
 
@@ -103,7 +103,9 @@ Although negative advertising often occurs in political campaigns, there is no s
 
 <a id="b23"></a>
 
-$x_1\ge 0,\ x_2\ge 0,\ x_3\ge 0,\ \text{and}\ x_4\ge 0\,.\tag{29.5}$
+$$
+x_1\ge 0,\ x_2\ge 0,\ x_3\ge 0,\ \text{and}\ x_4\ge 0\,.\tag{29.5}
+$$
 
 <a id="b24"></a>
 

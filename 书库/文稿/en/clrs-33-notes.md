@@ -36,8 +36,8 @@ Another case in which gradient descent can be shown to perform better than the a
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1321) Although the curve in [Figure 33.4](clrs-33-3.md#b17) looks concave, according to the definition of convexity that we’ll see below, the function <em>f</em> in the figure is convex.
+> [<sup>1</sup>](clrs-33-3.md#b12) Although the curve in [Figure 33.4](clrs-33-3.md#b17) looks concave, according to the definition of convexity that we’ll see below, the function <em>f</em> in the figure is convex.
 
 <a id="b8"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1322) A function <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ is closed if, for each <em>α</em> ∈ ℝ, the set {<strong>x</strong> ∈ dom(<em>f</em>) : <em>f</em>(<strong>x</strong>) ≤ <em>α</em>} is closed, where dom(<em>f</em>) is the domain of <em>f</em>.
+> [<sup>2</sup>](clrs-33-3.md#b16) A function <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ is closed if, for each <em>α</em> ∈ ℝ, the set {<strong>x</strong> ∈ dom(<em>f</em>) : <em>f</em>(<strong>x</strong>) ≤ <em>α</em>} is closed, where dom(<em>f</em>) is the domain of <em>f</em>.

@@ -2,7 +2,7 @@
 
 原版第 1240–1247 页 · [English](../en/clrs-32-2.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 32.2 Rabin-Karp算法](../../references/clrs.pdf#page=594)
+参校 · 中文第 3 版 · 32.2 Rabin-Karp算法 · 第 594 页
 
 <a id="b0"></a>
 

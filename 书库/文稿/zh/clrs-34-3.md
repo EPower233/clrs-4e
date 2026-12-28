@@ -2,7 +2,7 @@
 
 原版第 1366–1381 页 · [English](../en/clrs-34-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 34.3 NP完全性与可归约性](../../references/clrs.pdf#page=640)
+参校 · 中文第 3 版 · 34.3 NP完全性与可归约性 · 第 640 页
 
 <a id="b0"></a>
 
@@ -38,7 +38,9 @@
 
 <a id="b8"></a>
 
-$x\in L_1\quad\text{当且仅当}\quad f(x)\in L_2\,.\tag{34.1}$
+$$
+x\in L_1\quad\text{当且仅当}\quad f(x)\in L_2\,.\tag{34.1}
+$$
 
 <a id="b9"></a>
 

@@ -24,4 +24,4 @@ Many other variants of heaps have been proposed. Brodal [\[72\]](clrs-bibliograp
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=245) In Python, dictionaries are implemented with hash tables.
+> [<sup>1</sup>](clrs-6-5.md#b10) In Python, dictionaries are implemented with hash tables.

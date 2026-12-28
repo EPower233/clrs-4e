@@ -20,8 +20,8 @@ Lawler [\[276\]](clrs-bibliography-251.md#b25) 以及 Papadimitriou 和 Steiglit
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=556) 有时我们把集合 <em>S</em><sub><em>k</em></sub> 称为子问题，而不只把它们称为活动集合。根据上下文可以看出，<em>S</em><sub><em>k</em></sub> 指的是一个活动集合，还是以该集合为输入的子问题。
+> [<sup>1</sup>](clrs-15-1.md#b18) 有时我们把集合 <em>S</em><sub><em>k</em></sub> 称为子问题，而不只把它们称为活动集合。根据上下文可以看出，<em>S</em><sub><em>k</em></sub> 指的是一个活动集合，还是以该集合为输入的子问题。
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=558) 由于伪代码把 <em>s</em> 和 <em>f</em> 作为数组来处理，因此用方括号而非下角标来标明元素的下标。
+> [<sup>2</sup>](clrs-15-1.md#b26) 由于伪代码把 <em>s</em> 和 <em>f</em> 作为数组来处理，因此用方括号而非下角标来标明元素的下标。

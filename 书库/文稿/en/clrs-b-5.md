@@ -2,7 +2,7 @@
 
 原版第 1503–1511 页 · [中文](../zh/clrs-b-5.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · B.5 树](../../references/clrs.pdf#page=701)
+参校 · 中文第 3 版 · B.5 树 · 第 701 页
 
 <a id="b0"></a>
 
@@ -14,7 +14,7 @@ As with graphs, there are many related, but slightly different, notions of trees
 
 <a id="b2"></a>
 
-As defined in [Section B.4](clrs-b-4.md), a <strong><em>free tree</em></strong> is a connected, acyclic, undirected graph. We often omit the adjective “free” when we say that a graph is a tree. If an undirected graph is acyclic but possibly disconnected, it is a [<strong><em>forest</em></strong>](../../original/0.pdf#page=1504). Many algorithms that work for trees also work for forests. [Figure B.4](clrs-b-5.md#b5)(a) shows a free tree, and [Figure B.4](clrs-b-5.md#b5)(b) shows a forest. The forest in [Figure B.4](clrs-b-5.md#b5)(b) is not a tree because it is not connected. The graph in [Figure B.4](clrs-b-5.md#b5)(c) is connected but neither a tree nor a forest, because it contains a cycle.
+As defined in [Section B.4](clrs-b-4.md), a <strong><em>free tree</em></strong> is a connected, acyclic, undirected graph. We often omit the adjective “free” when we say that a graph is a tree. If an undirected graph is acyclic but possibly disconnected, it is a [<strong><em>forest</em></strong>](clrs-b-5.md#b5). Many algorithms that work for trees also work for forests. [Figure B.4](clrs-b-5.md#b5)(a) shows a free tree, and [Figure B.4](clrs-b-5.md#b5)(b) shows a forest. The forest in [Figure B.4](clrs-b-5.md#b5)(b) is not a tree because it is not connected. The graph in [Figure B.4](clrs-b-5.md#b5)(c) is connected but neither a tree nor a forest, because it contains a cycle.
 
 <a id="b3"></a>
 
@@ -98,7 +98,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be an undirected graph. The following 
 
 <a id="b23"></a>
 
-A <strong><em>rooted tree</em></strong> is a free tree in which one of the vertices is distinguished from the others. We call the distinguished vertex the <strong><em>root</em></strong> of the tree. We often refer to a vertex of a rooted tree as a [<strong><em>node</em></strong>](../../original/0.pdf#page=1507)<sup>5</sup> of the tree. [Figure B.6](clrs-b-5.md#b24)(a) shows a rooted tree on a set of 12 nodes with root 7.
+A <strong><em>rooted tree</em></strong> is a free tree in which one of the vertices is distinguished from the others. We call the distinguished vertex the <strong><em>root</em></strong> of the tree. We often refer to a vertex of a rooted tree as a [<strong><em>node</em></strong>](clrs-b-5.md#b24)<sup>5</sup> of the tree. [Figure B.6](clrs-b-5.md#b24)(a) shows a rooted tree on a set of 12 nodes with root 7.
 
 <a id="b24"></a>
 

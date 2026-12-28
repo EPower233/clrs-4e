@@ -36,4 +36,4 @@ Johnson [\[236\]](clrs-bibliography-201.md#b35) 的工作中隐含了求解 MAX-
 
 <a id="b8"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1424) 当近似比与 <em>n</em> 无关时，我们使用“近似比为 <em>ρ</em>”和“<em>ρ</em> 近似算法”这两种说法，以表明它不依赖于 <em>n</em>。
+> [<sup>1</sup>](clrs-35.md#b5) 当近似比与 <em>n</em> 无关时，我们使用“近似比为 <em>ρ</em>”和“<em>ρ</em> 近似算法”这两种说法，以表明它不依赖于 <em>n</em>。

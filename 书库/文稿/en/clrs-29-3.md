@@ -2,7 +2,7 @@
 
 原版第 1118–1127 页 · [中文](../zh/clrs-29-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 29.4 对偶性](../../references/clrs.pdf#page=530)
+参校 · 中文第 3 版 · 29.4 对偶性 · 第 530 页
 
 <a id="b0"></a>
 
@@ -248,7 +248,9 @@ Unpacking the matrix notation gives
 
 <a id="b56"></a>
 
-$\bar y^{\mathrm T}A-\lambda c^{\mathrm T}=0\quad\text{and}\quad\bar y^{\mathrm T}b-\lambda\mu<0\,.\tag{29.50}$
+$$
+\bar y^{\mathrm T}A-\lambda c^{\mathrm T}=0\quad\text{and}\quad\bar y^{\mathrm T}b-\lambda\mu<0\,.\tag{29.50}
+$$
 
 <a id="b57"></a>
 
@@ -260,7 +262,9 @@ The first case is when <em>λ</em> = 0. In this case, (29.50) simplifies to
 
 <a id="b59"></a>
 
-$\bar y^{\mathrm T}A=0\quad\text{and}\quad\bar y^{\mathrm T}b<0\,.\tag{29.51}$
+$$
+\bar y^{\mathrm T}A=0\quad\text{and}\quad\bar y^{\mathrm T}b<0\,.\tag{29.51}
+$$
 
 <a id="b60"></a>
 
@@ -288,7 +292,9 @@ We now consider the second case, where <em>λ</em> &gt; 0. In this case, we can 
 
 <a id="b66"></a>
 
-$(\bar y^{\mathrm T}/\lambda)A-(\lambda/\lambda)c^{\mathrm T}=0\quad\text{and}\quad(\bar y^{\mathrm T}/\lambda)b-(\lambda/\lambda)\mu<0\,.\tag{29.52}$
+$$
+(\bar y^{\mathrm T}/\lambda)A-(\lambda/\lambda)c^{\mathrm T}=0\quad\text{and}\quad(\bar y^{\mathrm T}/\lambda)b-(\lambda/\lambda)\mu<0\,.\tag{29.52}
+$$
 
 <a id="b67"></a>
 

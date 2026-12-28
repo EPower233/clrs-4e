@@ -4,43 +4,43 @@
 
 <a id="b0"></a>
 
-ℕ（自然数集），[1153](../../original/0.pdf#page=1484)
+ℕ（自然数集），[1153](clrs-b-1.md#b5)
 
 <a id="b1"></a>
 
-朴素字符串匹配算法，[960](../../original/0.pdf#page=1237)–[962](../../original/0.pdf#page=1240)
+朴素字符串匹配算法，[960](clrs-32.md#b13)–[962](clrs-32-1.md#b13)
 
 <a id="b2"></a>
 
-NAIVE-STRING-MATCHER, [960](../../original/0.pdf#page=1237)
+NAIVE-STRING-MATCHER, [960](clrs-32.md#b13)
 
 <a id="b3"></a>
 
-美国全国住院医师匹配计划，[704](../../original/0.pdf#page=911)，[722](../../original/0.pdf#page=934) 练习
+美国全国住院医师匹配计划，[704](clrs-25.md#b2)，[722](clrs-25-2.md#b58) 练习
 
 <a id="b4"></a>
 
-自然三次样条，[847](../../original/0.pdf#page=1094) 思考题
+自然三次样条，[847](clrs-28-problems.md#b18) 思考题
 
 <a id="b5"></a>
 
-自然对数 (ln)，[66](../../original/0.pdf#page=106)
+自然对数 (ln)，[66](clrs-3-3.md#b28)
 
 <a id="b6"></a>
 
-自然数 (ℕ)，[1153](../../original/0.pdf#page=1484)
+自然数 (ℕ)，[1153](clrs-b-1.md#b5)
 
 <a id="b7"></a>
 
-把键解释为自然数，[283](../../original/0.pdf#page=381)–[284](../../original/0.pdf#page=382)
+把键解释为自然数，[283](clrs-11-3.md#b2)–[284](clrs-11-3.md#b11)
 
 <a id="b8"></a>
 
-最近中心规则，[1008](../../original/0.pdf#page=1299)
+最近中心规则，[1008](clrs-33-1.md#b20)
 
 <a id="b9"></a>
 
-矩阵的负矩阵，[1217](../../original/0.pdf#page=1560)
+矩阵的负矩阵，[1217](clrs-d-1.md#b40)
 
 <a id="b10"></a>
 
@@ -48,35 +48,35 @@ NAIVE-STRING-MATCHER, [960](../../original/0.pdf#page=1237)
 
 <a id="b11"></a>
 
-与差分约束，[629](../../original/0.pdf#page=815)
+与差分约束，[629](clrs-22-4.md#b18)
 
 <a id="b12"></a>
 
-与松弛，[639](../../original/0.pdf#page=828) 练习
+与松弛，[639](clrs-22-5.md#b61) 练习
 
 <a id="b13"></a>
 
-与最短路径，[606](../../original/0.pdf#page=787)–[607](../../original/0.pdf#page=788)，[614](../../original/0.pdf#page=796)–[615](../../original/0.pdf#page=798)，[655](../../original/0.pdf#page=848) 练习，[662](../../original/0.pdf#page=857) 练习
+与最短路径，[606](clrs-22.md#b13)–[607](clrs-22.md#b20)，[614](clrs-22-1.md#b4)–[615](clrs-22-1.md#b16)，[655](clrs-23-1.md#b48) 练习，[662](clrs-23-2.md#b43) 练习
 
 <a id="b14"></a>
 
-负权边，[606](../../original/0.pdf#page=787)–[607](../../original/0.pdf#page=788)
+负权边，[606](clrs-22.md#b19)–[607](clrs-22.md#b24)
 
 <a id="b15"></a>
 
-邻居，[1167](../../original/0.pdf#page=1500)
+邻居，[1167](clrs-b-4.md#b16)
 
 <a id="b16"></a>
 
-邻域，[715](../../original/0.pdf#page=925) 练习
+邻域，[715](clrs-25-1.md#b80) 练习
 
 <a id="b17"></a>
 
-嵌套箱子，[640](../../original/0.pdf#page=829) 思考题
+嵌套箱子，[640](clrs-22-problems.md#b6) 思考题
 
 <a id="b18"></a>
 
-流过割的净流量，[682](../../original/0.pdf#page=883)
+流过割的净流量，[682](clrs-24-2.md#b38)
 
 <a id="b19"></a>
 
@@ -88,27 +88,27 @@ NAIVE-STRING-MATCHER, [960](../../original/0.pdf#page=1237)
 
 <a id="b21"></a>
 
-残余网络，[677](../../original/0.pdf#page=877)–[681](../../original/0.pdf#page=882)
+残余网络，[677](clrs-24-2.md#b1)–[681](clrs-24-2.md#b38)
 
 <a id="b22"></a>
 
-排序网络，[789](../../original/0.pdf#page=1022)
+排序网络，[789](clrs-26-problems.md#b53)
 
 <a id="b23"></a>
 
-新请求，[810](../../original/0.pdf#page=1048)
+新请求，[810](clrs-27-3.md#b68)
 
 <a id="b24"></a>
 
-牛顿法，[1038](../../original/0.pdf#page=1337) 思考题
+牛顿法，[1038](clrs-33-problems.md#b0) 思考题
 
 <a id="b25"></a>
 
-NIL, [23](../../original/0.pdf#page=50)
+NIL, [23](clrs-2-1.md#b30)
 
 <a id="b26"></a>
 
-结点，[1172](../../original/0.pdf#page=1506)
+结点，[1172](clrs-b-5.md#b25)
 
 <a id="b27"></a>
 
@@ -116,11 +116,11 @@ NIL, [23](../../original/0.pdf#page=50)
 
 <a id="b28"></a>
 
-非确定性算法，[765](../../original/0.pdf#page=991)
+非确定性算法，[765](clrs-26-1.md#b93)
 
 <a id="b29"></a>
 
-非确定性多项式时间，[1058](../../original/0.pdf#page=1362) 注
+非确定性多项式时间，[1058](clrs-34-2.md#b6) 注
 
 <a id="b30"></a>
 
@@ -128,212 +128,212 @@ NIL, [23](../../original/0.pdf#page=50)
 
 <a id="b31"></a>
 
-非空后缀，[997](../../original/0.pdf#page=1284) 思考题
+非空后缀，[997](clrs-32-problems.md#b3) 思考题
 
 <a id="b32"></a>
 
-非哈密顿图，[1056](../../original/0.pdf#page=1360)
+非哈密顿图，[1056](clrs-34-1.md#b50)
 
 <a id="b33"></a>
 
-非实例，[1051](../../original/0.pdf#page=1353) 注
+非实例，[1051](clrs-34-1.md#b12) 注
 
 <a id="b34"></a>
 
-不可逆矩阵，[1220](../../original/0.pdf#page=1563)
+不可逆矩阵，[1220](clrs-d-1.md#b59)
 
 <a id="b35"></a>
 
-非负性约束，[854](../../original/0.pdf#page=1102)
+非负性约束，[854](clrs-29-1.md#b0)
 
 <a id="b36"></a>
 
-非无知对手，[807](../../original/0.pdf#page=1044)
+非无知对手，[807](clrs-27-3.md#b43)
 
 <a id="b37"></a>
 
-不可重叠的字符串模式，[974](../../original/0.pdf#page=1255) 练习
+不可重叠的字符串模式，[974](clrs-32-3.md#b51) 练习
 
 <a id="b38"></a>
 
-非样本位置，[997](../../original/0.pdf#page=1284) 思考题
+非样本位置，[997](clrs-32-problems.md#b3) 思考题
 
 <a id="b39"></a>
 
-非样本后缀，[997](../../original/0.pdf#page=1284) 思考题
+非样本后缀，[997](clrs-32-problems.md#b3) 思考题
 
 <a id="b40"></a>
 
-非奇异矩阵，[1220](../../original/0.pdf#page=1563)
+非奇异矩阵，[1220](clrs-d-2.md#b6)
 
 <a id="b41"></a>
 
-非平凡幂，[910](../../original/0.pdf#page=1172) 练习
+非平凡幂，[910](clrs-31-1.md#b85) 练习
 
 <a id="b42"></a>
 
-模 <em>n</em> 下 1 的非平凡平方根，[934](../../original/0.pdf#page=1203)
+模 <em>n</em> 下 1 的非平凡平方根，[934](clrs-31-6.md#b32)
 
 <a id="b43"></a>
 
-无路径性质，[611](../../original/0.pdf#page=793)，[634](../../original/0.pdf#page=821)
+无路径性质，[611](clrs-22.md#b52)，[634](clrs-22-5.md#b18)
 
 <a id="b44"></a>
 
-正规方程，[843](../../original/0.pdf#page=1089)
+正规方程，[843](clrs-28-3.md#b59)
 
 <a id="b45"></a>
 
-向量的范数 (∥ ∥)，[1219](../../original/0.pdf#page=1562)
+向量的范数 (∥ ∥)，[1219](clrs-d-1.md#b46)
 
 <a id="b46"></a>
 
-非函数 (¬)，[1065](../../original/0.pdf#page=1371)
+非函数 (¬)，[1065](clrs-34-3.md#b40)
 
 <a id="b47"></a>
 
-不属于集合 (∉)，[1153](../../original/0.pdf#page=1484)
+不属于集合 (∉)，[1153](clrs-b.md#b0)
 
 <a id="b48"></a>
 
-不同余 (≠ (mod <em>n</em>))，[64](../../original/0.pdf#page=104)
+不同余 (≠ (mod <em>n</em>))，[64](clrs-3-3.md#b2)
 
 <a id="b49"></a>
 
-非门，[1065](../../original/0.pdf#page=1371)
+非门，[1065](clrs-34-3.md#b37)
 
 <a id="b50"></a>
 
-NP（复杂性类），[1043](../../original/0.pdf#page=1344)，[1058](../../original/0.pdf#page=1362)，[1060](../../original/0.pdf#page=1365) 练习
+NP（复杂性类），[1043](clrs-34.md#b3)，[1058](clrs-34-2.md#b6)，[1060](clrs-34-2.md#b23) 练习
 
 <a id="b51"></a>
 
-NPC（复杂性类），[1044](../../original/0.pdf#page=1345)，[1063](../../original/0.pdf#page=1369)
+NPC（复杂性类），[1044](clrs-34.md#b7)，[1063](clrs-34-3.md#b13)
 
 <a id="b52"></a>
 
-NP 完全，[1044](../../original/0.pdf#page=1345)，[1063](../../original/0.pdf#page=1369)
+NP 完全，[1044](clrs-34.md#b7)，[1063](clrs-34-3.md#b20)
 
 <a id="b53"></a>
 
-NP 完全性，[9](../../original/0.pdf#page=33)–[10](../../original/0.pdf#page=34)，[1042](../../original/0.pdf#page=1343)–[1103](../../original/0.pdf#page=1420)
+NP 完全性，[9](clrs-1-1.md#b22)–[10](clrs-1-1.md#b27)，[1042](clrs-34.md#b6)–[1103](clrs-34-notes.md#b0)
 
 <a id="b54"></a>
 
-电路可满足性问题，[1064](../../original/0.pdf#page=1370)–[1071](../../original/0.pdf#page=1379)
+电路可满足性问题，[1064](clrs-34-3.md#b21)–[1071](clrs-34-3.md#b72)
 
 <a id="b55"></a>
 
-团问题，[1081](../../original/0.pdf#page=1392)–[1084](../../original/0.pdf#page=1396)
+团问题，[1081](clrs-34-5.md#b0)–[1084](clrs-34-5.md#b37)
 
 <a id="b56"></a>
 
-公式可满足性问题，[1073](../../original/0.pdf#page=1381)–[1076](../../original/0.pdf#page=1385)
+公式可满足性问题，[1073](clrs-34-3.md#b88)–[1076](clrs-34-4.md#b34)
 
 <a id="b57"></a>
 
-图着色问题，[1100](../../original/0.pdf#page=1416) 思考题
+图着色问题，[1100](clrs-34-problems.md#b1) 思考题
 
 <a id="b58"></a>
 
-半 3-CNF 可满足性问题，[1099](../../original/0.pdf#page=1415) 练习
+半 3-CNF 可满足性问题，[1099](clrs-34-5.md#b140) 练习
 
 <a id="b59"></a>
 
-哈密顿环问题，[1085](../../original/0.pdf#page=1397)–[1090](../../original/0.pdf#page=1403)
+哈密顿环问题，[1085](clrs-34-5.md#b32)–[1090](clrs-34-5.md#b71)
 
 <a id="b60"></a>
 
-哈密顿路径问题，[1098](../../original/0.pdf#page=1414) 练习
+哈密顿路径问题，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b61"></a>
 
-独立集问题，[1099](../../original/0.pdf#page=1415) 思考题
+独立集问题，[1099](clrs-34-5.md#b140) 思考题
 
 <a id="b62"></a>
 
-整数线性规划，[1098](../../original/0.pdf#page=1414) 练习
+整数线性规划，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b63"></a>
 
-最长简单环问题，[1098](../../original/0.pdf#page=1414) 练习
+最长简单环问题，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b64"></a>
 
-证明语言的 NP 完全性，[1072](../../original/0.pdf#page=1380)–[1073](../../original/0.pdf#page=1381)
+证明语言的 NP 完全性，[1072](clrs-34-3.md#b79)–[1073](clrs-34-3.md#b88)
 
 <a id="b65"></a>
 
-证明 NP 完全性的归约策略，[1095](../../original/0.pdf#page=1410)–[1098](../../original/0.pdf#page=1414)
+证明 NP 完全性的归约策略，[1095](clrs-34-5.md#b113)–[1098](clrs-34-5.md#b133)
 
 <a id="b66"></a>
 
-带收益和截止时间的调度问题，[1102](../../original/0.pdf#page=1419) 思考题
+带收益和截止时间的调度问题，[1102](clrs-34-problems.md#b23) 思考题
 
 <a id="b67"></a>
 
-集合覆盖问题，[1119](../../original/0.pdf#page=1442) 练习
+集合覆盖问题，[1119](clrs-35-3.md#b33) 练习
 
 <a id="b68"></a>
 
-集合划分问题，[1098](../../original/0.pdf#page=1414) 练习
+集合划分问题，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b69"></a>
 
-子图同构问题，[1098](../../original/0.pdf#page=1414) 练习
+子图同构问题，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b70"></a>
 
-子集和问题，[1092](../../original/0.pdf#page=1406)–[1095](../../original/0.pdf#page=1410)
+子集和问题，[1092](clrs-34-5.md#b101)–[1095](clrs-34-5.md#b113)
 
 <a id="b71"></a>
 
-3-CNF 可满足性问题，[1076](../../original/0.pdf#page=1385)–[1079](../../original/0.pdf#page=1389)
+3-CNF 可满足性问题，[1076](clrs-34-4.md#b34)–[1079](clrs-34-4.md#b61)
 
 <a id="b72"></a>
 
-旅行商问题，[1090](../../original/0.pdf#page=1403)–[1092](../../original/0.pdf#page=1406)
+旅行商问题，[1090](clrs-34-5.md#b71)–[1092](clrs-34-5.md#b81)
 
 <a id="b73"></a>
 
-顶点覆盖问题，[1084](../../original/0.pdf#page=1396)–[1085](../../original/0.pdf#page=1397)
+顶点覆盖问题，[1084](clrs-34-5.md#b37)–[1085](clrs-34-5.md#b37)
 
 <a id="b74"></a>
 
-0-1 整数规划，[1098](../../original/0.pdf#page=1414) 练习
+0-1 整数规划，[1098](clrs-34-5.md#b133) 练习
 
 <a id="b75"></a>
 
-NP 难，[1063](../../original/0.pdf#page=1369)
+NP 难，[1063](clrs-34-3.md#b24)
 
 <a id="b76"></a>
 
-<em>n</em> 元集，[1156](../../original/0.pdf#page=1487)
+<em>n</em> 元集，[1156](clrs-b-1.md#b49)
 
 <a id="b77"></a>
 
-<em>n</em> 元组，[1157](../../original/0.pdf#page=1488)
+<em>n</em> 元组，[1157](clrs-b-1.md#b61)
 
 <a id="b78"></a>
 
-不可能事件，[1185](../../original/0.pdf#page=1522)
+不可能事件，[1185](clrs-c-2.md#b3)
 
 <a id="b79"></a>
 
-空树，[1173](../../original/0.pdf#page=1507)
+空树，[1173](clrs-b-5.md#b34)
 
 <a id="b80"></a>
 
-零向量，[1221](../../original/0.pdf#page=1565)
+零向量，[1221](clrs-d-2.md#b14)
 
 <a id="b81"></a>
 
-数域筛法，[956](../../original/0.pdf#page=1232)
+数域筛法，[956](clrs-31-notes.md#b6)
 
 <a id="b82"></a>
 
-数值稳定性，[819](../../original/0.pdf#page=1060)，[821](../../original/0.pdf#page=1062)
+数值稳定性，[819](clrs-28.md#b2)，[821](clrs-28-1.md#b11)
 
 <a id="b83"></a>
 
-<em>n</em> 维向量，[1215](../../original/0.pdf#page=1558)
+<em>n</em> 维向量，[1215](clrs-d-1.md#b9)

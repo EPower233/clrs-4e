@@ -12,4 +12,4 @@ Potential functions are also useful for proving lower bounds for certain types o
 
 <a id="b2"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=609) In some situations, such as an open-address hash table, it’s better to consider a table to be full if its load factor equals some constant strictly less than 1. (See [Exercise 16.4-2](clrs-16-4.md#b79).)
+> [<sup>1</sup>](clrs-16-4.md#b5) In some situations, such as an open-address hash table, it’s better to consider a table to be full if its load factor equals some constant strictly less than 1. (See [Exercise 16.4-2](clrs-16-4.md#b79).)

@@ -32,4 +32,4 @@ In practice, push-relabel algorithms currently dominate algorithms based on augm
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=888) Recall from [Section 20.1](clrs-20-1.md) that we represent an attribute <em>f</em> for edge (<em>u</em>, <em>v</em>) with the same style of notation—(<em>u</em>, <em>v</em>).<em>f</em>—that we use for an attribute of any other object.
+> [<sup>1</sup>](clrs-24-2.md#b96) Recall from [Section 20.1](clrs-20-1.md) that we represent an attribute <em>f</em> for edge (<em>u</em>, <em>v</em>) with the same style of notation—(<em>u</em>, <em>v</em>).<em>f</em>—that we use for an attribute of any other object.

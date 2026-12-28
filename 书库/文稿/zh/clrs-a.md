@@ -2,7 +2,7 @@
 
 原版第 1469 页 · [English](../en/clrs-a.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 附录A 求和](../../references/clrs.pdf#page=686)
+参校 · 中文第 3 版 · 附录A 求和 · 第 686 页
 
 <a id="b0"></a>
 

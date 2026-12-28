@@ -32,10 +32,10 @@ Aho、Hopcroft 和 Ullman [\[5\]](clrs-bibliography.md#b4) 定义了一种称为
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=838) 据美国交通部联邦公路管理局引用的一份报告称，“一条合理的经验法则是，每 1,000 人设置一个有交通信号灯的交叉路口。”
+> [<sup>1</sup>](clrs-23.md#b0) 据美国交通部联邦公路管理局引用的一份报告称，“一条合理的经验法则是，每 1,000 人设置一个有交通信号灯的交叉路口。”
 
 <a id="b8"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=844) 代数半环含有两种运算，满足交换律且单位元为 <em>I</em><sub>⊕</sub> 的运算 ⊕，以及单位元为 <em>I</em><sub>⊕</sub> 的运算 ⊕。其中 ⊕ 对 ⊕ 满足左右分配律，并且对所有 <em>x</em> 都有 <em>I</em><sub>⊕</sub>⊕<em>x</em> = <em>x</em>⊕<em>I</em><sub>⊕</sub> = <em>I</em><sub>⊕</sub>。标准矩阵乘法（如 MATRIX-MULTIPLY 中所用的乘法）采用的半环中，+ 充当 ⊕, ⊕ 充当 ⊕, 0 充当 <em>I</em><sub>⊕</sub>，1 充当 <em>I</em><sub>⊕</sub>。过程 EXTEND-SHORTEST-PATHS 使用另一个称为热带半环的半环，其中 min 充当 ⊕, + 充当 ⊕, ∞ 充当 <em>I</em><sub>⊕</sub>，0 充当 <em>I</em><sub>⊕</sub>。
+> [<sup>2</sup>](clrs-23-1.md#b25) 代数半环含有两种运算，满足交换律且单位元为 <em>I</em><sub>⊕</sub> 的运算 ⊕，以及单位元为 <em>I</em><sub>⊕</sub> 的运算 ⊕。其中 ⊕ 对 ⊕ 满足左右分配律，并且对所有 <em>x</em> 都有 <em>I</em><sub>⊕</sub>⊕<em>x</em> = <em>x</em>⊕<em>I</em><sub>⊕</sub> = <em>I</em><sub>⊕</sub>。标准矩阵乘法（如 MATRIX-MULTIPLY 中所用的乘法）采用的半环中，+ 充当 ⊕, ⊕ 充当 ⊕, 0 充当 <em>I</em><sub>⊕</sub>，1 充当 <em>I</em><sub>⊕</sub>。过程 EXTEND-SHORTEST-PATHS 使用另一个称为热带半环的半环，其中 min 充当 ⊕, + 充当 ⊕, ∞ 充当 <em>I</em><sub>⊕</sub>，0 充当 <em>I</em><sub>⊕</sub>。
 
 > 校注　原页将两种运算都印成了 ⊕。若分别记作 ⊕ 和 ⊗，则 ⊗ 对 ⊕ 满足左右分配律，且 ⊕ 的单位元 e 满足 e ⊗ x = x ⊗ e = e。标准矩阵乘法的两种运算分别是 + 和 ×，单位元分别为 0 和 1。热带半环的两种运算分别是 min 和 +，单位元分别为 ∞ 和 0。

@@ -32,4 +32,4 @@ Goldberg 和 Rao [\[187\]](clrs-bibliography-151.md#b36) 提出的另一种高�
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=888) 回忆[第 20.1 节](clrs-20-1.md)，我们用 (<em>u</em>, <em>v</em>).<em>f</em> 表示边 (<em>u</em>, <em>v</em>) 的属性 <em>f</em>，这与表示其他任何对象的属性所用的记号形式相同。
+> [<sup>1</sup>](clrs-24-2.md#b96) 回忆[第 20.1 节](clrs-20-1.md)，我们用 (<em>u</em>, <em>v</em>).<em>f</em> 表示边 (<em>u</em>, <em>v</em>) 的属性 <em>f</em>，这与表示其他任何对象的属性所用的记号形式相同。

@@ -24,4 +24,4 @@ The columnsort algorithm in [Problem 8-7](clrs-8-problems.md#b45) is by Leighton
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=295) The choice of <em>r</em> = ⌊lg <em>n</em>⌋ assumes that <em>n</em> &gt; 1. If <em>n</em> ≤ 1, there is nothing to sort.
+> [<sup>1</sup>](clrs-8-3.md#b18) The choice of <em>r</em> = ⌊lg <em>n</em>⌋ assumes that <em>n</em> &gt; 1. If <em>n</em> ≤ 1, there is nothing to sort.

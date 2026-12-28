@@ -234,7 +234,9 @@ To update the feasible vertex labeling, the Hungarian algorithm first computes t
 
 <a id="b54"></a>
 
-$\delta=\min\{l.h+r.h-w(l,r):l\in F_L\ \text{and}\ r\in R-F_R\},\tag{25.4}$
+$$
+\delta=\min\{l.h+r.h-w(l,r):l\in F_L\ \text{and}\ r\in R-F_R\},\tag{25.4}
+$$
 
 <a id="b55"></a>
 

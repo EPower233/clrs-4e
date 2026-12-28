@@ -132,7 +132,7 @@
 
 <a id="b32"></a>
 
-\[383\] Arch D. Robison and Charles E. Leiserson. Cilk Plus. In Pavan Balaji, editor, <em>Programming Models for Parallel Computing</em>, [chapter 13](../../original/0.pdf#page=442), pages 323–352. The MIT Press, 2015.
+\[383\] Arch D. Robison and Charles E. Leiserson. Cilk Plus. In Pavan Balaji, editor, <em>Programming Models for Parallel Computing</em>, [chapter 13](clrs-13.md#b0), pages 323–352. The MIT Press, 2015.
 
 <a id="b33"></a>
 

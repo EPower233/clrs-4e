@@ -4,4 +4,4 @@
 
 <a id="b0"></a>
 
-X[10](../../original/0.pdf#page=34), [750](../../original/0.pdf#page=971)
+X[10](clrs-1-1.md#b27), [750](clrs-26.md#b7)

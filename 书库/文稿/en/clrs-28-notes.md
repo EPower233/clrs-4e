@@ -24,4 +24,4 @@ Strang [\[423\]](clrs-bibliography-401.md#b22) has an excellent presentation of 
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1092) The year in which <em>Introduction to Algorithms</em> was first published.
+> [<sup>1</sup>](clrs-28-3.md#b79) The year in which <em>Introduction to Algorithms</em> was first published.

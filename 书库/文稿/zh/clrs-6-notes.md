@@ -24,4 +24,4 @@ Williams [\[456\]](clrs-bibliography-451.md#b5) 发明了堆排序算法，还�
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=245) 在 Python 中，字典用散列表实现。
+> [<sup>1</sup>](clrs-6-5.md#b10) 在 Python 中，字典用散列表实现。

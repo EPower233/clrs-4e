@@ -289,4 +289,4 @@ Julie Sussman，P.P.A.，再一次救了我们的急，在时间极为紧迫的�
 
 <a id="b70"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=13) 若想了解算法如何在诸多方面影响我们的日常生活，请参阅 Fry 的著作 \[[162](../../original/0.pdf#page=1582)\]。
+> [<sup>1</sup>](clrs-preface.md#b0) 若想了解算法如何在诸多方面影响我们的日常生活，请参阅 Fry 的著作 \[[162](clrs-bibliography-151.md#b11)\]。

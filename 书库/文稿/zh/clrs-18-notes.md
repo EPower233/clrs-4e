@@ -16,12 +16,12 @@ Bender、Demaine 和 Farach-Colton [\[47\]](clrs-bibliography.md#b46) 研究了�
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=656) 标明磁盘容量时，1 太字节是 1 万亿字节，而非 2<sub>40</sub> 字节。
+> [<sup>1</sup>](clrs-18.md#b7) 标明磁盘容量时，1 太字节是 1 万亿字节，而非 2<sub>40</sub> 字节。
 
 <a id="b4"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=658) 固态硬盘（SSD）的时延也比主存大，也按块访问数据。
+> [<sup>2</sup>](clrs-18.md#b12) 固态硬盘（SSD）的时延也比主存大，也按块访问数据。
 
 <a id="b5"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=662) B 树的另一种常见变体称为 <strong><em>B</em></strong><sup><strong>\*</strong></sup> 树，要求每个内部结点的占用率至少为 2/3，而普通 B 树只要求至少半满。
+> [<sup>3</sup>](clrs-18-1.md#b12) B 树的另一种常见变体称为 <strong><em>B</em></strong><sup><strong>\*</strong></sup> 树，要求每个内部结点的占用率至少为 2/3，而普通 B 树只要求至少半满。

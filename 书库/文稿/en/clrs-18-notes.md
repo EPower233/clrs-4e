@@ -16,12 +16,12 @@ Bender, Demaine, and Farach-Colton [\[47\]](clrs-bibliography.md#b46) studied ho
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=656) When specifying disk capacities, one terabyte is one trillion bytes, rather than 2<sub>40</sub> bytes.
+> [<sup>1</sup>](clrs-18.md#b7) When specifying disk capacities, one terabyte is one trillion bytes, rather than 2<sub>40</sub> bytes.
 
 <a id="b4"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=658) SSDs also exhibit greater latency than main memory and access data in blocks.
+> [<sup>2</sup>](clrs-18.md#b12) SSDs also exhibit greater latency than main memory and access data in blocks.
 
 <a id="b5"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=662) Another common variant on a B-tree, known as a <strong><em>B</em></strong><sup><strong>\*</strong></sup><strong>-<em>tree</em></strong>, requires each internal node to be at least 2/3 full, rather than at least half full, as a B-tree requires.
+> [<sup>3</sup>](clrs-18-1.md#b12) Another common variant on a B-tree, known as a <strong><em>B</em></strong><sup><strong>\*</strong></sup><strong>-<em>tree</em></strong>, requires each internal node to be at least 2/3 full, rather than at least half full, as a B-tree requires.

@@ -24,12 +24,12 @@ For massive data sets, the input data might be too large to store. <strong><em>S
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1032) The path-compression heuristic in [Section 19.3](clrs-19-3.md) resembles MOVE-TO-FRONT, although it would be more accurately expressed as “move-to-next-to-front.” Unlike MOVE-TO-FRONT in a doubly linked list, path compression can relocate multiple elements to become “next-to-front.”
+> [<sup>1</sup>](clrs-27-2.md#b6) The path-compression heuristic in [Section 19.3](clrs-19-3.md) resembles MOVE-TO-FRONT, although it would be more accurately expressed as “move-to-next-to-front.” Unlike MOVE-TO-FRONT in a doubly linked list, path compression can relocate multiple elements to become “next-to-front.”
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1055) This book is heavy. We do not recommend that you carry it on a long hike.
+> [<sup>2</sup>](clrs-27-problems.md#b1) This book is heavy. We do not recommend that you carry it on a long hike.
 
 <a id="b7"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1056) In case you’re wondering what this problem has to do with cows, some papers about it frame the problem as a cow looking for a field in which to graze.
+> [<sup>3</sup>](clrs-27-problems.md#b1) In case you’re wondering what this problem has to do with cows, some papers about it frame the problem as a cow looking for a field in which to graze.

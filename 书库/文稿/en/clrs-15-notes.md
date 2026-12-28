@@ -20,8 +20,8 @@ The furthest-in-future strategy was proposed by Belady [\[41\]](clrs-bibliograph
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=556) We sometimes refer to the sets <em>S</em><sub><em>k</em></sub> as subproblems rather than as just sets of activities. The context will make it clear whether we are referring to <em>S</em><sub><em>k</em></sub> as a set of activities or as a subproblem whose input is that set.
+> [<sup>1</sup>](clrs-15-1.md#b18) We sometimes refer to the sets <em>S</em><sub><em>k</em></sub> as subproblems rather than as just sets of activities. The context will make it clear whether we are referring to <em>S</em><sub><em>k</em></sub> as a set of activities or as a subproblem whose input is that set.
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=558) Because the pseudocode takes <em>s</em> and <em>f</em> as arrays, it indexes into them with square brackets rather than with subscripts.
+> [<sup>2</sup>](clrs-15-1.md#b26) Because the pseudocode takes <em>s</em> and <em>f</em> as arrays, it indexes into them with square brackets rather than with subscripts.

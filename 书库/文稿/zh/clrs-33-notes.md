@@ -36,8 +36,8 @@ Arora、Hazan 和 Kale [\[25\]](clrs-bibliography.md#b24) 对乘法权重方法�
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1321) 尽管[图 33.4](clrs-33-3.md#b17) 中的曲线看上去是凹的，但按照下文将要给出的凸性定义，图中的函数 <em>f</em> 是凸的。
+> [<sup>1</sup>](clrs-33-3.md#b12) 尽管[图 33.4](clrs-33-3.md#b17) 中的曲线看上去是凹的，但按照下文将要给出的凸性定义，图中的函数 <em>f</em> 是凸的。
 
 <a id="b8"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1322) 如果对每个 <em>α</em> ∈ ℝ，集合 {<strong>x</strong> ∈ dom(<em>f</em>) : <em>f</em>(<strong>x</strong>) ≤ <em>α</em>} 都是闭集，就称函数 <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ 是闭函数，其中 dom(<em>f</em>) 为 <em>f</em> 的定义域。
+> [<sup>2</sup>](clrs-33-3.md#b16) 如果对每个 <em>α</em> ∈ ℝ，集合 {<strong>x</strong> ∈ dom(<em>f</em>) : <em>f</em>(<strong>x</strong>) ≤ <em>α</em>} 都是闭集，就称函数 <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ 是闭函数，其中 dom(<em>f</em>) 为 <em>f</em> 的定义域。

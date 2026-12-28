@@ -32,4 +32,4 @@ Leighton [\[287\]](clrs-bibliography-251.md#b36) 研究了分治递归式中的�
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=160) 这一术语并不要求 <em>T</em> (<em>n</em>) 或 <em>f</em> (<em>n</em>) 连续，只表示 <em>T</em> (<em>n</em>) 的定义域取自实数集，而非整数集。
+> [<sup>1</sup>](clrs-4-6.md#b0) 这一术语并不要求 <em>T</em> (<em>n</em>) 或 <em>f</em> (<em>n</em>) 连续，只表示 <em>T</em> (<em>n</em>) 的定义域取自实数集，而非整数集。

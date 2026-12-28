@@ -289,4 +289,4 @@ Finally, we thank our wives—Wendy Leiserson, Gail Rivest, Rebecca Ivry, and th
 
 <a id="b70"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=13) To understand many of the ways in which algorithms influence our daily lives, see the book by Fry \[[162](../../original/0.pdf#page=1582)\].
+> [<sup>1</sup>](clrs-preface.md#b0) To understand many of the ways in which algorithms influence our daily lives, see the book by Fry \[[162](clrs-bibliography-151.md#b11)\].

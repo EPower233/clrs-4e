@@ -20,8 +20,8 @@ The wee hash function is based on the RC6 encryption algorithm [\[379\]](clrs-bi
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=372) The definition of “average-case” requires care—are we assuming an input distribution over the keys, or are we randomizing the choice of hash function itself? We’ll consider both approaches, but with an emphasis on the use of a randomly chosen hash function.
+> [<sup>1</sup>](clrs-11-2.md#b1) The definition of “average-case” requires care—are we assuming an input distribution over the keys, or are we randomizing the choice of hash function itself? We’ll consider both approaches, but with an emphasis on the use of a randomly chosen hash function.
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=387) In the literature, a (<em>c</em>/<em>m</em>)-universal hash function is sometimes called <em>c</em>-universal or <em>c</em>-approximately universal. We’ll stick with the notation (<em>c</em>/<em>m</em>)-universal.
+> [<sup>2</sup>](clrs-11-3.md#b52) In the literature, a (<em>c</em>/<em>m</em>)-universal hash function is sometimes called <em>c</em>-universal or <em>c</em>-approximately universal. We’ll stick with the notation (<em>c</em>/<em>m</em>)-universal.

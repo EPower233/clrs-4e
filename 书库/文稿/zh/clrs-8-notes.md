@@ -24,4 +24,4 @@ Munro 和 Raman [\[338\]](clrs-bibliography-301.md#b37) 给出了一种稳定的
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=295) 选取 <em>r</em> = ⌊lg <em>n</em>⌋ 的前提是 <em>n</em> &gt; 1。如果 <em>n</em> ≤ 1，就没有什么需要排序了。
+> [<sup>1</sup>](clrs-8-3.md#b18) 选取 <em>r</em> = ⌊lg <em>n</em>⌋ 的前提是 <em>n</em> &gt; 1。如果 <em>n</em> ≤ 1，就没有什么需要排序了。

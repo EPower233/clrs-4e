@@ -12,16 +12,16 @@ The suffix-array algorithm in [Section 32.5](clrs-32-5.md) is by Manber and Myer
 
 <a id="b2"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1235) For suffix arrays, the preprocessing time of <em>O</em>(<em>n</em> lg <em>n</em>) comes from the algorithm presented in [Section 32.5](clrs-32-5.md). It can be reduced to Θ(<em>n</em>) by using the algorithm in [Problem 32-2](clrs-32-problems.md#b6). The factor <em>k</em> in the matching time denotes the number of occurrences of the pattern in the text.
+> [<sup>1</sup>](clrs-32.md#b6) For suffix arrays, the preprocessing time of <em>O</em>(<em>n</em> lg <em>n</em>) comes from the algorithm presented in [Section 32.5](clrs-32-5.md). It can be reduced to Θ(<em>n</em>) by using the algorithm in [Problem 32-2](clrs-32-problems.md#b6). The factor <em>k</em> in the matching time denotes the number of occurrences of the pattern in the text.
 
 <a id="b3"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1241) We write Θ(<em>n</em> – <em>m</em> + 1) instead of Θ(<em>n</em> – <em>m</em>) because <em>s</em> takes on <em>n</em> − <em>m</em> + 1 different values. The “+1” is significant in an asymptotic sense because when <em>m</em> = <em>n</em>, computing the lone <em>t</em><sub><em>s</em></sub> value takes Θ(1) time, not Θ(0) time.
+> [<sup>2</sup>](clrs-32-2.md#b3) We write Θ(<em>n</em> – <em>m</em> + 1) instead of Θ(<em>n</em> – <em>m</em>) because <em>s</em> takes on <em>n</em> − <em>m</em> + 1 different values. The “+1” is significant in an asymptotic sense because when <em>m</em> = <em>n</em>, computing the lone <em>t</em><sub><em>s</em></sub> value takes Θ(1) time, not Θ(0) time.
 
 <a id="b4"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1271) Informally, lexicographic order is “alphabetical order” in the underlying character set. A more precise definition of lexicographic order appears in [Problem 12-2](clrs-12-problems.md#b7) on page 327.
+> [<sup>3</sup>](clrs-32-5.md#b3) Informally, lexicographic order is “alphabetical order” in the underlying character set. A more precise definition of lexicographic order appears in [Problem 12-2](clrs-12-problems.md#b7) on page 327.
 
 <a id="b5"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=1277) Why keep saying “length at most”? Because for a given value of <em>l</em>, a substring of length <em>l</em> starting at position <em>i</em> is <em>T</em>\[<em>i</em>:<em>i</em> + <em>l</em> – 1\]. If <em>i</em> + <em>l</em> − 1 &gt; <em>n</em>, then the substring cuts off at the end of the text.
+> [<sup>4</sup>](clrs-32-5.md#b26) Why keep saying “length at most”? Because for a given value of <em>l</em>, a substring of length <em>l</em> starting at position <em>i</em> is <em>T</em>\[<em>i</em>:<em>i</em> + <em>l</em> – 1\]. If <em>i</em> + <em>l</em> − 1 &gt; <em>n</em>, then the substring cuts off at the end of the text.

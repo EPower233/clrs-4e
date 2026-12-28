@@ -16,4 +16,4 @@ Pointer-based data structures also seem to be a folk invention. According to Knu
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=364) Because we have defined a mergeable heap to support MINIMUM and EXTRACT-MIN, we can also refer to it as a <strong><em>mergeable min-heap</em></strong>. Alternatively, if it supports MAXIMUM and EXTRACT-MAX, it is a <strong><em>mergeable max-heap</em></strong>.
+> [<sup>1</sup>](clrs-10-problems.md#b4) Because we have defined a mergeable heap to support MINIMUM and EXTRACT-MIN, we can also refer to it as a <strong><em>mergeable min-heap</em></strong>. Alternatively, if it supports MAXIMUM and EXTRACT-MAX, it is a <strong><em>mergeable max-heap</em></strong>.

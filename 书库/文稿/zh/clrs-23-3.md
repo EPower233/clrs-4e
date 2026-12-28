@@ -2,7 +2,7 @@
 
 原版第 858–864 页 · [English](../en/clrs-23-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 25.3 用于稀疏图的Johnson算法](../../references/clrs.pdf#page=423)
+参校 · 中文第 3 版 · 25.3 用于稀疏图的Johnson算法 · 第 423 页
 
 <a id="b0"></a>
 

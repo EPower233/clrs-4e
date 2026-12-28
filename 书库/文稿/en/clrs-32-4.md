@@ -2,7 +2,7 @@
 
 原版第 1257–1270 页 · [中文](../zh/clrs-32-4.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 32.4 Knuth-Morris-Pratt算法](../../references/clrs.pdf#page=602)
+参校 · 中文第 3 版 · 32.4 Knuth-Morris-Pratt算法 · 第 602 页
 
 <a id="b0"></a>
 

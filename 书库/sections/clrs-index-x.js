@@ -1,1 +1,1 @@
-Reader.load("clrs-index-x",[{"p":1677,"k":"biblio","e":"X<a href=\"#source/0/34\" data-page=\"0:34\">10</a>, <a href=\"#source/0/971\" data-page=\"0:971\">750</a>"}]);
+Reader.load("clrs-index-x",[{"p":1677,"k":"biblio","e":"X<a href=\"#read/clrs-1-1/27\" title=\"Source p. 34\">10</a>, <a href=\"#read/clrs-26/7\" title=\"Source p. 971\">750</a>"}]);

@@ -28,44 +28,44 @@ An early paper on variable-length binary encodings by Gilbert and Moore [\[181\]
 
 <a id="b6"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=483) If pieces are required to be cut in order of monotonically increasing size, there are fewer ways to consider. For <em>n</em> = 4, only 5 such ways are possible: parts (a), (b), (c), (e), and (h) in [Figure 14.2](clrs-14-1.md#b8). The number of ways is called the [<strong><em>partition function</em></strong>](../../original/0.pdf#page=483), which is approximately equal to $e^{\pi\sqrt{2n/3}}/4n\sqrt3$. This quantity is less than 2<sup><em>n</em>−1</sup>, but still much greater than any polynomial in <em>n</em>. We won’t pursue this line of inquiry further, however.
+> [<sup>1</sup>](clrs-14-1.md#b4) If pieces are required to be cut in order of monotonically increasing size, there are fewer ways to consider. For <em>n</em> = 4, only 5 such ways are possible: parts (a), (b), (c), (e), and (h) in [Figure 14.2](clrs-14-1.md#b8). The number of ways is called the [<strong><em>partition function</em></strong>](clrs-14-1.md#b2), which is approximately equal to $e^{\pi\sqrt{2n/3}}/4n\sqrt3$. This quantity is less than 2<sup><em>n</em>−1</sup>, but still much greater than any polynomial in <em>n</em>. We won’t pursue this line of inquiry further, however.
 
 <a id="b7"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=488) The technical term “memoization” is not a misspelling of “memorization.” The word “memoization” comes from “memo,” since the technique consists of recording a value to be looked up later.
+> [<sup>2</sup>](clrs-14-1.md#b37) The technical term “memoization” is not a misspelling of “memorization.” The word “memoization” comes from “memo,” since the technique consists of recording a value to be looked up later.
 
 <a id="b8"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=495) None of the three methods from [Sections 4.1](clrs-4-1.md) and [Section 4.2](clrs-4-2.md) can be used directly, because they apply only to square matrices.
+> [<sup>3</sup>](clrs-14-2.md#b2) None of the three methods from [Sections 4.1](clrs-4-1.md) and [Section 4.2](clrs-4-2.md) can be used directly, because they apply only to square matrices.
 
 <a id="b9"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=501) The $\binom n2$ term counts all pairs in which <em>i</em> &lt; <em>j</em>. Because <em>i</em> and <em>j</em> may be equal, we need to add in the <em>n</em> term.
+> [<sup>4</sup>](clrs-14-2.md#b35) The $\binom n2$ term counts all pairs in which <em>i</em> &lt; <em>j</em>. Because <em>i</em> and <em>j</em> may be equal, we need to add in the <em>n</em> term.
 
 <a id="b10"></a>
 
-> [<sup>5</sup>](../../original/0.pdf#page=510) We use the term “unweighted” to distinguish this problem from that of finding shortest paths with weighted edges, which we shall see in Chapters 22 and [23](../../original/0.pdf#page=838). You can use the breadth-first search technique of [Chapter 20](clrs-20.md) to solve the unweighted problem.
+> [<sup>5</sup>](clrs-14-3.md#b21) We use the term “unweighted” to distinguish this problem from that of finding shortest paths with weighted edges, which we shall see in Chapters 22 and [23](clrs-23.md#b0). You can use the breadth-first search technique of [Chapter 20](clrs-20.md) to solve the unweighted problem.
 
 <a id="b11"></a>
 
-> [<sup>6</sup>](../../original/0.pdf#page=513) It may seem strange that dynamic programming relies on subproblems being both independent and overlapping. Although these requirements may sound contradictory, they describe two different notions, rather than two points on the same axis. Two subproblems of the same problem are independent if they do not share resources. Two subproblems are overlapping if they are really the same subproblem that occurs as a subproblem of different problems.
+> [<sup>6</sup>](clrs-14-3.md#b32) It may seem strange that dynamic programming relies on subproblems being both independent and overlapping. Although these requirements may sound contradictory, they describe two different notions, rather than two points on the same axis. Two subproblems of the same problem are independent if they do not share resources. Two subproblems are overlapping if they are really the same subproblem that occurs as a subproblem of different problems.
 
 <a id="b12"></a>
 
-> [<sup>7</sup>](../../original/0.pdf#page=517) This approach presupposes that you know the set of all possible subproblem parameters and that you have established the relationship between table positions and subproblems. Another, more general, approach is to memoize by using hashing with the subproblem parameters as keys.
+> [<sup>7</sup>](clrs-14-3.md#b51) This approach presupposes that you know the set of all possible subproblem parameters and that you have established the relationship between table positions and subproblems. Another, more general, approach is to memoize by using hashing with the subproblem parameters as keys.
 
 <a id="b13"></a>
 
-> [<sup>8</sup>](../../original/0.pdf#page=529) If the subject of the text is ancient Rome, you might want <em>naumachia</em> to appear near the root.
+> [<sup>8</sup>](clrs-14-5.md#b0) If the subject of the text is ancient Rome, you might want <em>naumachia</em> to appear near the root.
 
 <a id="b14"></a>
 
-> [<sup>9</sup>](../../original/0.pdf#page=529) Yes, <em>naumachia</em> has a Latvian counterpart: <em>nomačija</em>.
+> [<sup>9</sup>](clrs-14-5.md#b0) Yes, <em>naumachia</em> has a Latvian counterpart: <em>nomačija</em>.
 
 <a id="b15"></a>
 
-> [<sup>10</sup>](../../original/0.pdf#page=548) Although there are nine positions on a baseball team, <em>N</em> is not necessarily equal to 9 because some general managers have particular ways of thinking about positions. For example, a general manager might consider right-handed pitchers and left-handed pitchers to be separate “positions,” as well as starting pitchers, long relief pitchers (relief pitchers who can pitch several innings), and short relief pitchers (relief pitchers who normally pitch at most only one inning).
+> [<sup>10</sup>](clrs-14-problems.md#b61) Although there are nine positions on a baseball team, <em>N</em> is not necessarily equal to 9 because some general managers have particular ways of thinking about positions. For example, a general manager might consider right-handed pitchers and left-handed pitchers to be separate “positions,” as well as starting pitchers, long relief pitchers (relief pitchers who can pitch several innings), and short relief pitchers (relief pitchers who normally pitch at most only one inning).
 
 <a id="b16"></a>
 
-> [<sup>11</sup>](../../original/0.pdf#page=549) <strong><em>Sabermetrics</em></strong> is the application of statistical analysis to baseball records. It provides several ways to compare the relative values of individual players.
+> [<sup>11</sup>](clrs-14-problems.md#b62) <strong><em>Sabermetrics</em></strong> is the application of statistical analysis to baseball records. It provides several ways to compare the relative values of individual players.

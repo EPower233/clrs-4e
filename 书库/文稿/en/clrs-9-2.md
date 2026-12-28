@@ -2,7 +2,7 @@
 
 原版第 315–324 页 · [中文](../zh/clrs-9-2.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 9.2 期望为线性时间的选择算法](../../references/clrs.pdf#page=134)
+参校 · 中文第 3 版 · 9.2 期望为线性时间的选择算法 · 第 134 页
 
 <a id="b0"></a>
 
@@ -70,7 +70,7 @@ To make the above argument rigorous, we start by defining the random variable <e
 
 <a id="b10"></a>
 
-Let’s call the <em>j</em> th partitioning [<strong><em>helpful</em></strong>](../../original/0.pdf#page=317) if |<em>A</em><sup>(<em>j</em>)</sup>| ≤ (3/4)|<em>A</em><sup>(<em>j</em>–1)</sup>|. [Figure 9.1](clrs-9-2.md#b4) shows the sets <em>A</em><sup>(<em>j</em>)</sup> and whether partitionings are helpful for an example array. A helpful partitioning corresponds to a successful Bernoulli trial. The following lemma shows that a partitioning is at least as likely to be helpful as not.
+Let’s call the <em>j</em> th partitioning [<strong><em>helpful</em></strong>](clrs-9-2.md#b3) if |<em>A</em><sup>(<em>j</em>)</sup>| ≤ (3/4)|<em>A</em><sup>(<em>j</em>–1)</sup>|. [Figure 9.1](clrs-9-2.md#b4) shows the sets <em>A</em><sup>(<em>j</em>)</sup> and whether partitionings are helpful for an example array. A helpful partitioning corresponds to a successful Bernoulli trial. The following lemma shows that a partitioning is at least as likely to be helpful as not.
 
 <a id="b11"></a>
 

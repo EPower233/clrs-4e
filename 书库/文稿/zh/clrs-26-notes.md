@@ -24,8 +24,8 @@ Lee [\[281\]](clrs-bibliography-251.md#b30) 以及 Bocchino、Adve、Adve 和 Sn
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=975) 在数学中，投影是一种幂等函数，即满足 <em>f</em> ○ <em>f</em> = <em>f</em> 的函数 <em>f</em>。这里，函数 <em>f</em> 将分叉–汇合程序的集合 𝒫 映射到串行程序的集合 𝒫<sub><em>S</em></sub> ⊂ 𝒫，这些串行程序本身也是没有并行性的分叉–汇合程序。对于分叉–汇合程序 <em>x</em> ∈ 𝒫，由于 <em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>)，因此我们所定义的串行投影确实是数学意义上的投影。
+> [<sup>1</sup>](clrs-26-1.md#b18) 在数学中，投影是一种幂等函数，即满足 <em>f</em> ○ <em>f</em> = <em>f</em> 的函数 <em>f</em>。这里，函数 <em>f</em> 将分叉–汇合程序的集合 𝒫 映射到串行程序的集合 𝒫<sub><em>S</em></sub> ⊂ 𝒫，这些串行程序本身也是没有并行性的分叉–汇合程序。对于分叉–汇合程序 <em>x</em> ∈ 𝒫，由于 <em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>)，因此我们所定义的串行投影确实是数学意义上的投影。
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=976) 在文献中也称为计算有向无环图。
+> [<sup>2</sup>](clrs-26-1.md#b25) 在文献中也称为计算有向无环图。

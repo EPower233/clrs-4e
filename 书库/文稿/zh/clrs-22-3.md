@@ -2,7 +2,7 @@
 
 原版第 804–812 页 · [English](../en/clrs-22-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 24.3 Dijkstra算法](../../references/clrs.pdf#page=397)
+参校 · 中文第 3 版 · 24.3 Dijkstra算法 · 第 397 页
 
 <a id="b0"></a>
 

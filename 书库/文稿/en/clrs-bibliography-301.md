@@ -140,7 +140,7 @@
 
 <a id="b34"></a>
 
-\[335\] Rajeev Motwani, Joseph (Seffi) Naor, and Prabhakar Raghavan. Randomized approximation algorithms in combinatorial optimization. In Dorit Hochbaum, editor, <em>Approximation Algorithms for NP-Hard Problems</em>, [chapter 11](../../original/0.pdf#page=368), pages 447–481. PWS Publishing Company, 1997.
+\[335\] Rajeev Motwani, Joseph (Seffi) Naor, and Prabhakar Raghavan. Randomized approximation algorithms in combinatorial optimization. In Dorit Hochbaum, editor, <em>Approximation Algorithms for NP-Hard Problems</em>, [chapter 11](clrs-11.md#b0), pages 447–481. PWS Publishing Company, 1997.
 
 <a id="b35"></a>
 

@@ -28,8 +28,8 @@ Skip lists [\[369\]](clrs-bibliography-351.md#b18) provide an alternative to bal
 
 <a id="b6"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=453) Although we try to avoid gendered language in this book, the English language lacks a gender-neutral word for a parent’s sibling.
+> [<sup>1</sup>](clrs-13-3.md#b5) Although we try to avoid gendered language in this book, the English language lacks a gender-neutral word for a parent’s sibling.
 
 <a id="b7"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=467) If property 5 holds, we can assume that paths from the roots of <em>γ</em>, <em>δ</em>, <em>ϵ</em>, and <em>ζ</em> down to leaves contain one more black than do paths from the roots of <em>α</em> and <em>β</em> down to leaves.
+> [<sup>2</sup>](clrs-13-4.md#b24) If property 5 holds, we can assume that paths from the roots of <em>γ</em>, <em>δ</em>, <em>ϵ</em>, and <em>ζ</em> down to leaves contain one more black than do paths from the roots of <em>α</em> and <em>β</em> down to leaves.

@@ -32,4 +32,4 @@ The issue of floors and ceilings in divide-and-conquer recurrences, including a 
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=160) This terminology does not mean that either <em>T</em> (<em>n</em>) or <em>f</em> (<em>n</em>) need be continuous, only that the domain of <em>T</em> (<em>n</em>) is the real numbers, as opposed to integers.
+> [<sup>1</sup>](clrs-4-6.md#b0) This terminology does not mean that either <em>T</em> (<em>n</em>) or <em>f</em> (<em>n</em>) need be continuous, only that the domain of <em>T</em> (<em>n</em>) is the real numbers, as opposed to integers.

@@ -4,19 +4,19 @@
 
 <a id="b0"></a>
 
-Java 的分叉–汇合框架，[750](../../original/0.pdf#page=971)
+Java 的分叉–汇合框架，[750](clrs-26.md#b14)
 
 <a id="b1"></a>
 
-詹森不等式，[1194](../../original/0.pdf#page=1532)
+詹森不等式，[1194](clrs-c-3.md#b41)
 
 <a id="b2"></a>
 
-JOHNSON, [666](../../original/0.pdf#page=862)
+JOHNSON, [666](clrs-23-3.md#b24)
 
 <a id="b3"></a>
 
-Johnson 算法，[662](../../original/0.pdf#page=857)–[667](../../original/0.pdf#page=864)
+Johnson 算法，[662](clrs-23-3.md#b0)–[667](clrs-23-3.md#b30)
 
 <a id="b4"></a>
 
@@ -24,16 +24,16 @@ Johnson 算法，[662](../../original/0.pdf#page=857)–[667](../../original/0.p
 
 <a id="b5"></a>
 
-红黑树的连接，[356](../../original/0.pdf#page=473) 思考题
+红黑树的连接，[356](clrs-13-problems.md#b0) 思考题
 
 <a id="b6"></a>
 
-2-3-4 树的连接，[518](../../original/0.pdf#page=680) 思考题
+2-3-4 树的连接，[518](clrs-18-problems.md#b2) 思考题
 
 <a id="b7"></a>
 
-联合概率密度函数，[1191](../../original/0.pdf#page=1529)
+联合概率密度函数，[1191](clrs-c-3.md#b9)
 
 <a id="b8"></a>
 
-约瑟夫置换，[496](../../original/0.pdf#page=652) 思考题
+约瑟夫置换，[496](clrs-17-problems.md#b4) 思考题

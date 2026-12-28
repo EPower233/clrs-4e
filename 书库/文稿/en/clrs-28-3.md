@@ -2,7 +2,7 @@
 
 原版第 1084–1094 页 · [中文](../zh/clrs-28-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 28.3 对称正定矩阵和最小二乘逼近](../../references/clrs.pdf#page=503)
+参校 · 中文第 3 版 · 28.3 对称正定矩阵和最小二乘逼近 · 第 503 页
 
 <a id="b0"></a>
 
@@ -348,7 +348,7 @@ As a practical matter, you would typically solve the normal equation (28.21) by 
 
 <a id="b79"></a>
 
-<strong>[Figure 28.4](clrs-28-3.md#b78)</strong> A least-squares fit of a curve of the form <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup> + <em>c</em><sub>4</sub> sin(2<em>πx</em>) + <em>c</em><sub>5</sub> cos(2<em>πx</em>) for the carbon-dioxide concentrations measured in Mauna Loa, Hawaii from 1990[<sup>1</sup>](../../original/0.pdf#page=1097) to 2019, where <em>x</em> is the number of years elapsed since 1990. This curve is the famous “Keeling curve,” illustrating curve-fitting to nonpolynomial formulas. The sine and cosine terms allow modeling of seasonal variations in CO<sub>2</sub> concentrations. The red curve shows the measured CO<sub>2</sub> concentrations. The best fit, shown in black, has the form 352.83 + 1.39<em>x</em> + 0.02<em>x</em><sup>2</sup> + 2.83 sin(2<em>πx</em>) − 0.94 cos(2<em>πx</em>).
+<strong>[Figure 28.4](clrs-28-3.md#b78)</strong> A least-squares fit of a curve of the form <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup> + <em>c</em><sub>4</sub> sin(2<em>πx</em>) + <em>c</em><sub>5</sub> cos(2<em>πx</em>) for the carbon-dioxide concentrations measured in Mauna Loa, Hawaii from 1990[<sup>1</sup>](clrs-28-notes.md#b3) to 2019, where <em>x</em> is the number of years elapsed since 1990. This curve is the famous “Keeling curve,” illustrating curve-fitting to nonpolynomial formulas. The sine and cosine terms allow modeling of seasonal variations in CO<sub>2</sub> concentrations. The red curve shows the measured CO<sub>2</sub> concentrations. The best fit, shown in black, has the form 352.83 + 1.39<em>x</em> + 0.02<em>x</em><sup>2</sup> + 2.83 sin(2<em>πx</em>) − 0.94 cos(2<em>πx</em>).
 
 <a id="b80"></a>
 

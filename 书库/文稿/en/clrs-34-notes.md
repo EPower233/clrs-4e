@@ -16,48 +16,48 @@ Work in complexity theory has shed light on the complexity of computing approxim
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1343) For the Halting Problem and other unsolvable problems, there are proofs that no algorithm can exist that, for every input, eventually produces the correct answer. A procedure attempting to solve an unsolvable problem might always produce an answer but is sometimes incorrect, or all the answers it produces might be correct but for some inputs it never produces an answer.
+> [<sup>1</sup>](clrs-34.md#b0) For the Halting Problem and other unsolvable problems, there are proofs that no algorithm can exist that, for every input, eventually produces the correct answer. A procedure attempting to solve an unsolvable problem might always produce an answer but is sometimes incorrect, or all the answers it produces might be correct but for some inputs it never produces an answer.
 
 <a id="b4"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1351) See the books by Hopcroft and Ullman \[[228](../../original/0.pdf#page=1585)\], Lewis and Papadimitriou \[[299](../../original/0.pdf#page=1589)\], or Sipser \[[413](../../original/0.pdf#page=1595)\] for a thorough treatment of the Turing-machine model.
+> [<sup>2</sup>](clrs-34-1.md#b3) See the books by Hopcroft and Ullman \[[228](clrs-bibliography-201.md#b27)\], Lewis and Papadimitriou \[[299](clrs-bibliography-251.md#b48)\], or Sipser \[[413](clrs-bibliography-401.md#b12)\] for a thorough treatment of the Turing-machine model.
 
 <a id="b5"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1352) The codomain of <em>e</em> need not be <em>binary</em> strings: any set of strings over a finite alphabet having at least two symbols will do.
+> [<sup>3</sup>](clrs-34-1.md#b9) The codomain of <em>e</em> need not be <em>binary</em> strings: any set of strings over a finite alphabet having at least two symbols will do.
 
 <a id="b6"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=1352) We assume that the algorithm’s output is separate from its input. Because it takes at least one time step to produce each bit of the output and the algorithm takes <em>O</em>(<em>T</em> (<em>n</em>)) time steps, the size of the output is <em>O</em>(<em>T</em> (<em>n</em>)).
+> [<sup>4</sup>](clrs-34-1.md#b10) We assume that the algorithm’s output is separate from its input. Because it takes at least one time step to produce each bit of the output and the algorithm takes <em>O</em>(<em>T</em> (<em>n</em>)) time steps, the size of the output is <em>O</em>(<em>T</em> (<em>n</em>)).
 
 <a id="b7"></a>
 
-> [<sup>5</sup>](../../original/0.pdf#page=1353) The notation {0, 1}<sup>\*</sup> denotes the set of all strings composed of symbols from the set {0, 1}.
+> [<sup>5</sup>](clrs-34-1.md#b12) The notation {0, 1}<sup>\*</sup> denotes the set of all strings composed of symbols from the set {0, 1}.
 
 <a id="b8"></a>
 
-> [<sup>6</sup>](../../original/0.pdf#page=1354) Technically, we also require the functions <em>f</em><sub>12</sub> and <em>f</em><sub>21</sub> to “map noninstances to noninstances.” A <strong><em>noninstance</em></strong> of an encoding <em>e</em> is a string <em>x</em> ∈ {0, 1}<sup>\*</sup> such that there is no instance <em>i</em> for which <em>e</em>(<em>i</em>) = <em>x</em>. We require that <em>f</em><sub>12</sub>(<em>x</em>) = <em>y</em> for every noninstance <em>x</em> of encoding <em>e</em><sub>1</sub>, where <em>y</em> is some noninstance of <em>e</em><sub>2</sub>, and that <em>f</em><sub>21</sub>(<em>x</em>′) = <em>y</em>′ for every noninstance <em>x</em>′ of <em>e</em><sub>2</sub>, where <em>y</em>′ is some noninstance of <em>e</em><sub>1</sub>.
+> [<sup>6</sup>](clrs-34-1.md#b15) Technically, we also require the functions <em>f</em><sub>12</sub> and <em>f</em><sub>21</sub> to “map noninstances to noninstances.” A <strong><em>noninstance</em></strong> of an encoding <em>e</em> is a string <em>x</em> ∈ {0, 1}<sup>\*</sup> such that there is no instance <em>i</em> for which <em>e</em>(<em>i</em>) = <em>x</em>. We require that <em>f</em><sub>12</sub>(<em>x</em>) = <em>y</em> for every noninstance <em>x</em> of encoding <em>e</em><sub>1</sub>, where <em>y</em> is some noninstance of <em>e</em><sub>2</sub>, and that <em>f</em><sub>21</sub>(<em>x</em>′) = <em>y</em>′ for every noninstance <em>x</em>′ of <em>e</em><sub>2</sub>, where <em>y</em>′ is some noninstance of <em>e</em><sub>1</sub>.
 
 <a id="b9"></a>
 
-> [<sup>7</sup>](../../original/0.pdf#page=1358) For more on complexity classes, see the seminal paper by Hartmanis and Stearns \[[210](../../original/0.pdf#page=1584)\].
+> [<sup>7</sup>](clrs-34-1.md#b37) For more on complexity classes, see the seminal paper by Hartmanis and Stearns \[[210](clrs-bibliography-201.md#b9)\].
 
 <a id="b10"></a>
 
-> [<sup>8</sup>](../../original/0.pdf#page=1360) In a letter dated 17 October 1856 to his friend John T. Graves, Hamilton \[[206](../../original/0.pdf#page=1584), p. 624\] wrote, “I have found that some young persons have been much amused by trying a new mathematical game which the Icosion furnishes, one person sticking five pins in any five consecutive points … and the other player then aiming to insert, which by the theory in this letter can always be done, fifteen other pins, in cyclical succession, so as to cover all the other points, and to end in immediate proximity to the pin wherewith his antagonist had begun.”
+> [<sup>8</sup>](clrs-34-2.md#b2) In a letter dated 17 October 1856 to his friend John T. Graves, Hamilton \[[206](clrs-bibliography-201.md#b5), p. 624\] wrote, “I have found that some young persons have been much amused by trying a new mathematical game which the Icosion furnishes, one person sticking five pins in any five consecutive points … and the other player then aiming to insert, which by the theory in this letter can always be done, fifteen other pins, in cyclical succession, so as to cover all the other points, and to end in immediate proximity to the pin wherewith his antagonist had begun.”
 
 <a id="b11"></a>
 
-> [<sup>9</sup>](../../original/0.pdf#page=1363) The name “NP” stands for “nondeterministic polynomial time.” The class NP was originally studied in the context of nondeterminism, but this book uses the somewhat simpler yet equivalent notion of verification. Hopcroft and Ullman \[[228](../../original/0.pdf#page=1585)\] give a good presentation of NP-completeness in terms of nondeterministic models of computation.
+> [<sup>9</sup>](clrs-34-2.md#b14) The name “NP” stands for “nondeterministic polynomial time.” The class NP was originally studied in the context of nondeterminism, but this book uses the somewhat simpler yet equivalent notion of verification. Hopcroft and Ullman \[[228](clrs-bibliography-201.md#b27)\] give a good presentation of NP-completeness in terms of nondeterministic models of computation.
 
 <a id="b12"></a>
 
-> [<sup>10</sup>](../../original/0.pdf#page=1374) On the other hand, if the size of the circuit <em>C</em> is Θ(2<sup><em>k</em></sup>), then an algorithm whose running time is <em>O</em>(2<sup><em>k</em></sup>) has a running time that is polynomial in the circuit size. Even if P ≠ NP, this situation would not contradict the NP-completeness of the problem. The existence of a polynomial-time algorithm for a special case does not imply that there is a polynomial-time algorithm for all cases.
+> [<sup>10</sup>](clrs-34-3.md#b50) On the other hand, if the size of the circuit <em>C</em> is Θ(2<sup><em>k</em></sup>), then an algorithm whose running time is <em>O</em>(2<sup><em>k</em></sup>) has a running time that is polynomial in the circuit size. Even if P ≠ NP, this situation would not contradict the NP-completeness of the problem. The existence of a polynomial-time algorithm for a special case does not imply that there is a polynomial-time algorithm for all cases.
 
 <a id="b13"></a>
 
-> [<sup>11</sup>](../../original/0.pdf#page=1402) Technically, a cycle is defined as a sequence of vertices rather than edges (see [Section B.4](clrs-b-4.md)). In the interest of clarity, we abuse notation here and define the hamiltonian cycle by its edges.
+> [<sup>11</sup>](clrs-34-5.md#b70) Technically, a cycle is defined as a sequence of vertices rather than edges (see [Section B.4](clrs-b-4.md)). In the interest of clarity, we abuse notation here and define the hamiltonian cycle by its edges.
 
 <a id="b14"></a>
 
-> [<sup>12</sup>](../../original/0.pdf#page=1409) In fact, any base <em>b</em> ≥ 7 works. The instance at the beginning of this subsection is the set <em>S</em> and target <em>t</em> in [Figure 34.19](clrs-34-5.md#b103) interpreted in base 7, with <em>S</em> listed in sorted order.
+> [<sup>12</sup>](clrs-34-5.md#b111) In fact, any base <em>b</em> ≥ 7 works. The instance at the beginning of this subsection is the set <em>S</em> and target <em>t</em> in [Figure 34.19](clrs-34-5.md#b103) interpreted in base 7, with <em>S</em> listed in sorted order.

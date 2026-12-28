@@ -36,4 +36,4 @@ As mentioned in the chapter notes for [Chapter 34](clrs-34.md), results in proba
 
 <a id="b8"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1424) When the approximation ratio is independent of <em>n</em>, we use the terms “approximation ratio of <em>ρ</em>” and “<em>ρ</em>-approximation algorithm,” indicating no dependence on <em>n</em>.
+> [<sup>1</sup>](clrs-35.md#b5) When the approximation ratio is independent of <em>n</em>, we use the terms “approximation ratio of <em>ρ</em>” and “<em>ρ</em>-approximation algorithm,” indicating no dependence on <em>n</em>.

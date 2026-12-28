@@ -54,7 +54,9 @@ a. 用 <em>A</em><sup>′</sup> 表示执行 BUBBLESORT(<em>A</em>, <em>n</em>) 
 
 <a id="b10"></a>
 
-$A'[1]\le A'[2]\le\cdots\le A'[n]\,.\tag{2.5}$
+$$
+A'[1]\le A'[2]\le\cdots\le A'[n]\,.\tag{2.5}
+$$
 
 <a id="b11"></a>
 
@@ -99,7 +101,7 @@ $$
 <a id="b20"></a>
 
 $$
-P(x)=a_0+x(a_1+x(a_2+\cdots+x(a_{n-1}+xa_n)\cdots)).
+P(x)=a_0+x\Bigl(a_1+x\bigl(a_2+\cdots+x(a_{n-1}+xa_n)\cdots\bigr)\Bigr).
 $$
 
 <a id="b21"></a>

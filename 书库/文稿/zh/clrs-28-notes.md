@@ -24,4 +24,4 @@ Strang [\[423\]](clrs-bibliography-401.md#b22) 对对称正定矩阵乃至整个
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1092) 《算法导论》首次出版的年份。
+> [<sup>1</sup>](clrs-28-3.md#b79) 《算法导论》首次出版的年份。

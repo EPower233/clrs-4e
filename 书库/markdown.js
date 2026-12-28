@@ -15,7 +15,7 @@ function mdEscape(s,cell=false){
 }
 function pagePath(el,local){
  const data=el.getAttribute('data-page')
- if(data){const [d,p]=data.split(':');return mdPath('书库/original/'+d+'.pdf#page='+p,local)}
+ if(data||/^#source\//.test(el.getAttribute('href')||''))return null
  return mdPath(el.getAttribute('href'),local)
 }
 function fixMarkdownCopy(el,local){
@@ -29,7 +29,11 @@ function fixMarkdownCopy(el,local){
    tag.removeAttribute('height');tag.removeAttribute('decoding')
    tag.style.removeProperty('aspect-ratio');tag.style.maxWidth='100%'
   }
-  if(t==='A')tag.setAttribute('href',pagePath(tag,local))
+  if(t==='A'){
+   const href=pagePath(tag,local)
+   if(href)tag.setAttribute('href',href)
+   else tag.removeAttribute('href')
+  }
   if(t==='SPAN'&&tag.dataset.tex){
   tag.textContent='$'+tag.dataset.tex+'$'
   tag.removeAttribute('data-tex');tag.removeAttribute('data-display');tag.removeAttribute('data-narrow')
@@ -70,7 +74,10 @@ function markdownNode(el,inCell=false,local=false){
   }
   case 'BR':return '<br>'
   case 'math':case 'MATH':return mdRaw(el,local,inCell)
-  case 'A':return '['+inner()+']('+pagePath(el,local)+')'
+  case 'A':{
+   const href=pagePath(el,local)
+   return href?'['+inner()+']('+href+')':inner()
+  }
   case 'CODE':return el.querySelector('sup,sub,img,u,br')||/^\s|\s$/.test(el.textContent)?mdRaw(el,local,inCell):mdCode(el.textContent,inCell)
   case 'STRONG':case 'B':return '<strong>'+inner()+'</strong>'
   case 'EM':case 'I':return '<em>'+inner()+'</em>'
@@ -79,7 +86,7 @@ function markdownNode(el,inCell=false,local=false){
   case 'SPAN':
    if(el.dataset.tex){
     const raw=el.dataset.tex
-    if(el.dataset.display==='1'&&!inCell)return '\n\n$$\n'+raw+'\n$$\n\n'
+    if((el.dataset.display==='1'||/\\tag\*?\s*\{/.test(raw))&&!inCell)return '\n\n$$\n'+raw+'\n$$\n\n'
     return '$'+(inCell?raw.replaceAll('|','\\|'):raw)+'$'
    }
    if(el.classList.contains('overline'))return '<span style="text-decoration:overline">'+inner()+'</span>'
@@ -146,14 +153,15 @@ function readingOrder(s,rows){
 }
 function mdDocument(s,rows,lang='bi',local=false){
  const title=lang==='en'?s.e:lang==='bi'&&s.t!==s.e?s.t+' · '+s.e:s.t
- const resources=`[PDF ${s.p}${s.p===s.z?'':'–'+s.z}](${mdPath('书库/original/'+s.d+'.pdf#page='+s.p,local)})`
+ const pages=s.p===s.z?String(s.p):s.p+'–'+s.z
+ const resources=lang==='en'?(s.p===s.z?'Source page ':'Source pages ')+pages:'原版第 '+pages+' 页'
  const pair=local?' · ['+(lang==='zh'?'English':'中文')+'](../'+(lang==='zh'?'en':'zh')+'/'+s.id+'.md) · [目录](../目录.md)':''
  const parts=['# '+mdEscape(title),resources+pair]
  const routePrefix=local?'../../../双语书架.html':new URL(location.pathname,location.href).href.split('#')[0]
  if(rows.some(x=>x.e.includes('data-gap=')))parts.push('> '+(lang==='en'?'[…] marks a gap in the source file. Dotted text is an editorial reading based on another passage.':'〔…〕表示原件缺口。点线内容是按同册文字或图表校补的读法。')+' ['+(lang==='en'?'Check in the reader':'在阅读版中核对依据')+']('+routePrefix+jump(s.id)+')')
  const order=readingOrder(s,rows)
  const key=s.k.split('-')[0],edition=window.SHELF?.versions?.[key]?.edition
- if(s.ref&&edition)parts.push('['+mdEscape('参校 · 中文第 '+edition+' 版 · '+s.ref[1])+']('+mdPath('书库/references/'+key+'.pdf#page='+s.ref[0],local)+')')
+ if(s.ref&&edition)parts.push(mdEscape('参校 · 中文第 '+edition+' 版 · '+s.ref[1]+' · 第 '+s.ref[0]+' 页'))
  for(const i of order){
   const b=rows[i],body=mdRow(b,lang,local)
   let v=body
@@ -167,7 +175,7 @@ function mdDocument(s,rows,lang='bi',local=false){
   }
   if(b.note)parts.push('> 校注　'+mdEscape(b.note))
   for(const [p,body] of b.comparison||[]){
-   parts.push('> [中文第 '+edition+' 版第 '+p+' 页]('+mdPath('书库/references/'+key+'.pdf#page='+p,local)+')　'+mdEscape(body))
+   parts.push('> 中文第 '+edition+' 版第 '+p+' 页　'+mdEscape(body))
   }
   if(b.l?.length)parts.push(b.l.map(([label,id,n])=>'['+mdEscape(label)+']('+mdPath(jump(id,n),local)+')').join(' · '))
  }

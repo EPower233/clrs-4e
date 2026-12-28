@@ -50,8 +50,8 @@ It is still unknown exactly how many comparisons are needed to determine the med
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=312) As in the footnote on page 182, you can enforce the assumption that the numbers are distinct by converting each input value <em>A</em>\[<em>i</em>\] to an ordered pair (<em>A</em>\[<em>i</em>\], <em>i</em>) with (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>) if either <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\] or <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] and <em>i</em> &lt; <em>j</em>.
+> [<sup>1</sup>](clrs-9.md#b2) As in the footnote on page 182, you can enforce the assumption that the numbers are distinct by converting each input value <em>A</em>\[<em>i</em>\] to an ordered pair (<em>A</em>\[<em>i</em>\], <em>i</em>) with (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>) if either <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\] or <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] and <em>i</em> &lt; <em>j</em>.
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=329) We could also use the Akra-Bazzi method from [Section 4.7](clrs-4-7.md), which involves calculus, to solve this recurrence. Indeed, a similar recurrence (4.24) on page 117 was used to illustrate that method.
+> [<sup>2</sup>](clrs-9-3.md#b29) We could also use the Akra-Bazzi method from [Section 4.7](clrs-4-7.md), which involves calculus, to solve this recurrence. Indeed, a similar recurrence (4.24) on page 117 was used to illustrate that method.

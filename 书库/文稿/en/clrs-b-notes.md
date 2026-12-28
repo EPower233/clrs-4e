@@ -12,24 +12,24 @@ The book by Harary [\[208\]](clrs-bibliography-201.md#b7) provides a useful comp
 
 <a id="b2"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=1484) A variation of a set, which can contain the same object more than once, is called a <strong><em>multiset</em></strong>.
+> [<sup>1</sup>](clrs-b-1.md#b0) A variation of a set, which can contain the same object more than once, is called a <strong><em>multiset</em></strong>.
 
 <a id="b3"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=1485) Some authors start the natural numbers with 1 instead of 0. The modern trend seems to be to start with 0.
+> [<sup>2</sup>](clrs-b-1.md#b5) Some authors start the natural numbers with 1 instead of 0. The modern trend seems to be to start with 0.
 
 <a id="b4"></a>
 
-> [<sup>3</sup>](../../original/0.pdf#page=1492) To be precise, in order for the “fit inside” relation to be a partial order, we need to view a box as fitting inside itself.
+> [<sup>3</sup>](clrs-b-2.md#b15) To be precise, in order for the “fit inside” relation to be a partial order, we need to view a box as fitting inside itself.
 
 <a id="b5"></a>
 
-> [<sup>4</sup>](../../original/0.pdf#page=1499) Some authors refer to what we call a path as a “walk” and to what we call a simple path as just a “path.”
+> [<sup>4</sup>](clrs-b-4.md#b8) Some authors refer to what we call a path as a “walk” and to what we call a simple path as just a “path.”
 
 <a id="b6"></a>
 
-> [<sup>5</sup>](../../original/0.pdf#page=1506) The term “node” is often used in the graph theory literature as a synonym for “vertex.” We reserve the term “node” to mean a vertex of a rooted tree.
+> [<sup>5</sup>](clrs-b-5.md#b23) The term “node” is often used in the graph theory literature as a synonym for “vertex.” We reserve the term “node” to mean a vertex of a rooted tree.
 
 <a id="b7"></a>
 
-> [<sup>6</sup>](../../original/0.pdf#page=1507) The degree of a node depends on whether we consider <em>T</em> to be a rooted tree or a free tree. The degree of a vertex in a free tree is, as in any undirected graph, the number of adjacent vertices. In a rooted tree, however, the degree is the number of children—the parent of a node does not count toward its degree.
+> [<sup>6</sup>](clrs-b-5.md#b28) The degree of a node depends on whether we consider <em>T</em> to be a rooted tree or a free tree. The degree of a vertex in a free tree is, as in any undirected graph, the number of adjacent vertices. In a rooted tree, however, the degree is the number of children—the parent of a node does not count toward its degree.

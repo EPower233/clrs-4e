@@ -8,8 +8,8 @@ There are many excellent texts on the general topic of algorithms, including tho
 
 <a id="b1"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=29) Sometimes, when the problem context is known, problem instances are themselves simply called “problems.”
+> [<sup>1</sup>](clrs-1-1.md#b5) Sometimes, when the problem context is known, problem instances are themselves simply called “problems.”
 
 <a id="b2"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=35) To be precise, only decision problems—those with a “yes/no” answer—can be NP-complete. The decision version of the traveling salesperson problem asks whether there exists an order of stops whose distance totals at most a given amount.
+> [<sup>2</sup>](clrs-1-1.md#b32) To be precise, only decision problems—those with a “yes/no” answer—can be NP-complete. The decision version of the traveling salesperson problem asks whether there exists an order of stops whose distance totals at most a given amount.

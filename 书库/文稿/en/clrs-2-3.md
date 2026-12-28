@@ -2,7 +2,7 @@
 
 原版第 64–78 页 · [中文](../zh/clrs-2-3.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 2.3 设计算法](../../references/clrs.pdf#page=30)
+参校 · 中文第 3 版 · 2.3 设计算法 · 第 30 页
 
 <a id="b0"></a>
 
@@ -117,7 +117,7 @@ Lines 8–18, illustrated in [Figure 2.3](clrs-2-3.md#b19), perform the basic st
 
 <strong>[Figure 2.3](clrs-2-3.md#b19)</strong> The operation of the <strong>while</strong> loop in lines 8–18 in the call MERGE(<em>A</em>, 9, 12, 16), when the subarray <em>A</em>\[9 : 16\] contains the values 〈2, 4, 6, 7, 1, 2, 3, 5〉. After allocating and copying into the arrays <em>L</em> and <em>R</em>, the array <em>L</em> contains 〈2, 4, 6, 7〉, and the array <em>R</em> contains 〈1, 2, 3, 5〉. Tan positions in <em>A</em> contain their final values, and tan positions in <em>L</em> and <em>R</em> contain values that have yet to be copied back into <em>A</em>. Taken together, the tan positions always comprise the values originally in <em>A</em>\[9 : 16\]. Blue positions in <em>A</em> contain values that will be copied over, and dark positions in <em>L</em> and <em>R</em> contain values that have already been copied back into <em>A</em>. <strong>(a)–(g)</strong> The arrays <em>A</em>, <em>L</em>, and <em>R</em>, and their respective indices <em>k</em>, <em>i</em>, and <em>j</em> prior to each iteration of the loop of lines 12–18. At the point in part (g), all values in <em>R</em> have been copied back into <em>A</em> (indicated by <em>j</em> equaling the length of <em>R</em>), and so the <strong>while</strong> loop in lines 12–18 terminates. <strong>(h)</strong> The arrays and indices at termination. The <strong>while</strong> loops of lines 20–23 and 24–27 copied back into <em>A</em> the remaining values in <em>L</em> and <em>R</em>, which are the largest values originally in <em>A</em>\[9 : 16\]. Here, lines 20– 23 copied <em>L</em>\[2 : 3\] into <em>A</em>\[15 : 16\], and because all values in <em>R</em> had already been copied back into <em>A</em>, the <strong>while</strong> loop of lines 24–27 iterated 0 times. At this point, the subarray in <em>A</em>\[9 : 16\] is sorted.
 
-> 校注　图 2.3(c) 沿用原页的蓝色。此时 R\[0\] 中的 1 已写回 A\[9\]，j 已移到 1。按图注的配色约定，R\[0\] 应与 (b)、(d) 中的同一格一样用深色表示。
+> 校注　原书图 2.3(c) 将 R\[0\] 标为蓝色。此时 R\[0\] 的值 1 已写回 A\[9\]，j 已移到 1。这里按图例改为深色，与 (b)、(d) 保持一致。
 
 <a id="b21"></a>
 
@@ -212,7 +212,9 @@ When we add the functions <em>D</em>(<em>n</em>) and <em>C</em>(<em>n</em>) for 
 
 <a id="b41"></a>
 
-$T(n)=2T(n/2)+\Theta(n)\,.\tag{2.3}$
+$$
+T(n)=2T(n/2)+\Theta(n)\,.\tag{2.3}
+$$
 
 <a id="b42"></a>
 

@@ -2,7 +2,7 @@
 
 原版第 794–800 页 · [English](../en/clrs-22-1.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 24.1 Bellman-Ford算法](../../references/clrs.pdf#page=393)
+参校 · 中文第 3 版 · 24.1 Bellman-Ford算法 · 第 393 页
 
 <a id="b0"></a>
 

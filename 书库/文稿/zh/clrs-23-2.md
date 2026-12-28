@@ -2,7 +2,7 @@
 
 原版第 849–858 页 · [English](../en/clrs-23-2.md) · [目录](../目录.md)
 
-[参校 · 中文第 3 版 · 25.2 Floyd-Warshall算法](../../references/clrs.pdf#page=418)
+参校 · 中文第 3 版 · 25.2 Floyd-Warshall算法 · 第 418 页
 
 <a id="b0"></a>
 

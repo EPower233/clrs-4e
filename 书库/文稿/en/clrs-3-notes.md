@@ -16,4 +16,4 @@ Equation (3.29) is due to Robbins [\[381\]](clrs-bibliography-351.md#b30). Other
 
 <a id="b3"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=92) Within set notation, a colon means “such that.”
+> [<sup>1</sup>](clrs-3-2.md#b6) Within set notation, a colon means “such that.”

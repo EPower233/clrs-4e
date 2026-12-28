@@ -4,8 +4,8 @@
 
 <a id="b0"></a>
 
-Yen 对 Bellman–Ford 算法的改进，[640](../../original/0.pdf#page=829) 思考题
+Yen 对 Bellman–Ford 算法的改进，[640](clrs-22-5.md#b68) 思考题
 
 <a id="b1"></a>
 
-杨氏矩阵，[179](../../original/0.pdf#page=251) 思考题
+杨氏矩阵，[179](clrs-6-problems.md#b13) 思考题

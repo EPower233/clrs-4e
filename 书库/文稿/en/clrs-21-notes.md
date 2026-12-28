@@ -28,4 +28,4 @@ Fredman and Willard [\[158\]](clrs-bibliography-151.md#b7) showed how to find a 
 
 <a id="b6"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=762) The phrase “minimum spanning tree” is a shortened form of the phrase “minimum-weight spanning tree.” There is no point in minimizing the number of edges in <em>T</em>, since all spanning trees have exactly |<em>V</em>| − 1 edges by [Theorem B.2](clrs-b-5.md#b4) on page 1169.
+> [<sup>1</sup>](clrs-21.md#b3) The phrase “minimum spanning tree” is a shortened form of the phrase “minimum-weight spanning tree.” There is no point in minimizing the number of edges in <em>T</em>, since all spanning trees have exactly |<em>V</em>| − 1 edges by [Theorem B.2](clrs-b-5.md#b4) on page 1169.

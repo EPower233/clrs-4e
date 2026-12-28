@@ -50,8 +50,8 @@ SELECT3(A, p, r, i)
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=312) 与第 182 页的脚注一样，可将每个输入值 <em>A</em>\[<em>i</em>\] 转换为有序对 (<em>A</em>\[<em>i</em>\], <em>i</em>)，以保证各数互不相同。规定若 <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\]，或者 <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] 且 <em>i</em> &lt; <em>j</em>，则 (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>)。
+> [<sup>1</sup>](clrs-9.md#b2) 与第 182 页的脚注一样，可将每个输入值 <em>A</em>\[<em>i</em>\] 转换为有序对 (<em>A</em>\[<em>i</em>\], <em>i</em>)，以保证各数互不相同。规定若 <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\]，或者 <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] 且 <em>i</em> &lt; <em>j</em>，则 (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>)。
 
 <a id="b5"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=329) 我们也可以用[第 4.7 节](clrs-4-7.md)中涉及微积分的 Akra-Bazzi 方法求解这个递归式。事实上，第 117 页就用一个类似的递归式 (4.24) 说明了这种方法。
+> [<sup>2</sup>](clrs-9-3.md#b29) 我们也可以用[第 4.7 节](clrs-4-7.md)中涉及微积分的 Akra-Bazzi 方法求解这个递归式。事实上，第 117 页就用一个类似的递归式 (4.24) 说明了这种方法。

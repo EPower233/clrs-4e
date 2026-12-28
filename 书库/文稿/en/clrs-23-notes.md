@@ -32,10 +32,10 @@ Aho, Hopcroft, and Ullman [\[5\]](clrs-bibliography.md#b4) defined an algebraic 
 
 <a id="b7"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=838) According to a report cited by U.S. Department of Transportation Federal Highway Administration, “a reasonable ‘rule of thumb’ is one signalized intersection per 1,000 population.”
+> [<sup>1</sup>](clrs-23.md#b0) According to a report cited by U.S. Department of Transportation Federal Highway Administration, “a reasonable ‘rule of thumb’ is one signalized intersection per 1,000 population.”
 
 <a id="b8"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=844) An algebraic <strong><em>semiring</em></strong> contains operations ⊕, which is commutative with identity <em>I</em><sub>⊕</sub>, and ⊕, with identity <em>I</em><sub>⊕</sub>, where ⊕ distributes over ⊕ on both the left and right, and where <em>I</em><sub>⊕</sub>⊕<em>x</em> = <em>x</em>⊕<em>I</em><sub>⊕</sub> = <em>I</em><sub>⊕</sub> for all <em>x</em>. Standard matrix multiplication, as in MATRIX-MULTIPLY, uses the semiring with + for ⊕, ⊕ for ⊕, 0 for <em>I</em><sub>⊕</sub>, and 1 for <em>I</em><sub>⊕</sub>. The procedure EXTEND-SHORTEST-PATHS uses another semiring, known as the <strong><em>tropical semiring</em></strong>, with min for ⊕, + for ⊕, ∞ for <em>I</em><sub>⊕</sub>, and 0 for <em>I</em><sub>⊕</sub>.
+> [<sup>2</sup>](clrs-23-1.md#b25) An algebraic <strong><em>semiring</em></strong> contains operations ⊕, which is commutative with identity <em>I</em><sub>⊕</sub>, and ⊕, with identity <em>I</em><sub>⊕</sub>, where ⊕ distributes over ⊕ on both the left and right, and where <em>I</em><sub>⊕</sub>⊕<em>x</em> = <em>x</em>⊕<em>I</em><sub>⊕</sub> = <em>I</em><sub>⊕</sub> for all <em>x</em>. Standard matrix multiplication, as in MATRIX-MULTIPLY, uses the semiring with + for ⊕, ⊕ for ⊕, 0 for <em>I</em><sub>⊕</sub>, and 1 for <em>I</em><sub>⊕</sub>. The procedure EXTEND-SHORTEST-PATHS uses another semiring, known as the <strong><em>tropical semiring</em></strong>, with min for ⊕, + for ⊕, ∞ for <em>I</em><sub>⊕</sub>, and 0 for <em>I</em><sub>⊕</sub>.
 
 > 校注　原页将两种运算都印成了 ⊕。若分别记作 ⊕ 和 ⊗，则 ⊗ 对 ⊕ 满足左右分配律，且 ⊕ 的单位元 e 满足 e ⊗ x = x ⊗ e = e。标准矩阵乘法的两种运算分别是 + 和 ×，单位元分别为 0 和 1。热带半环的两种运算分别是 min 和 +，单位元分别为 ∞ 和 0。

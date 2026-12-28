@@ -24,8 +24,8 @@ Cherkassky、Goldberg 和 Radzik [\[89\]](clrs-bibliography-51.md#b38) 进行了
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=792) 用“松弛”一词来指收紧上界的操作，似乎有些奇怪。这一用法有其历史渊源。一次松弛操作的结果可以看作是放松了约束 <em>v</em>.<em>d</em> ≤ <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)。根据三角不等式（第 633 页的[引理 22.10](clrs-22-5.md#b3)），若 <em>u</em>.<em>d</em> = δ(<em>s</em>, <em>u</em>) 且 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>)，就必须满足这一约束。也就是说，若 <em>v</em>.<em>d</em> ≤ <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)，就没有满足该约束的“压力”了，因而约束得到了“松弛”。
+> [<sup>1</sup>](clrs-22.md#b47) 用“松弛”一词来指收紧上界的操作，似乎有些奇怪。这一用法有其历史渊源。一次松弛操作的结果可以看作是放松了约束 <em>v</em>.<em>d</em> ≤ <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)。根据三角不等式（第 633 页的[引理 22.10](clrs-22-5.md#b3)），若 <em>u</em>.<em>d</em> = δ(<em>s</em>, <em>u</em>) 且 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>)，就必须满足这一约束。也就是说，若 <em>v</em>.<em>d</em> ≤ <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)，就没有满足该约束的“压力”了，因而约束得到了“松弛”。
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=801) “PERT”是“计划评审技术”英文名称的首字母缩写。
+> [<sup>2</sup>](clrs-22-2.md#b8) “PERT”是“计划评审技术”英文名称的首字母缩写。

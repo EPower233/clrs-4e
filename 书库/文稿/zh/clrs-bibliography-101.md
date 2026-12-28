@@ -40,7 +40,7 @@
 
 <a id="b9"></a>
 
-\[110\] Camil Demetrescu, David Eppstein, Zvi Galik, and Giuseppe F. Italiano. Dynamic graph algorithms. In Mikhail J. Attalah and Marina Blanton, editors, <em>Algorithms and Theory of Computation Handbook</em>, [chapter 9](../../original/0.pdf#page=312), pages 9-1–9-28. Chapman &amp; Hall/CRC, second edition, 2009.
+\[110\] Camil Demetrescu, David Eppstein, Zvi Galik, and Giuseppe F. Italiano. Dynamic graph algorithms. In Mikhail J. Attalah and Marina Blanton, editors, <em>Algorithms and Theory of Computation Handbook</em>, [chapter 9](clrs-9.md#b0), pages 9-1–9-28. Chapman &amp; Hall/CRC, second edition, 2009.
 
 <a id="b10"></a>
 

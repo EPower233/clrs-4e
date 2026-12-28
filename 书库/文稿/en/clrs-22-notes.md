@@ -24,8 +24,8 @@ Cherkassky, Goldberg, and Radzik [\[89\]](clrs-bibliography-51.md#b38) conducted
 
 <a id="b5"></a>
 
-> [<sup>1</sup>](../../original/0.pdf#page=792) It may seem strange that the term “relaxation” is used for an operation that tightens an upper bound. The use of the term is historical. The outcome of a relaxation step can be viewed as a relaxation of the constraint <em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>), which, by the triangle inequality ([Lemma 22.10](clrs-22-5.md#b3) on page 633), must be satisfied if <em>u</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>u</em>) and <em>v</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>v</em>). That is, if <em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>), there is no “pressure” to satisfy this constraint, so the constraint is “relaxed.”
+> [<sup>1</sup>](clrs-22.md#b47) It may seem strange that the term “relaxation” is used for an operation that tightens an upper bound. The use of the term is historical. The outcome of a relaxation step can be viewed as a relaxation of the constraint <em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>), which, by the triangle inequality ([Lemma 22.10](clrs-22-5.md#b3) on page 633), must be satisfied if <em>u</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>u</em>) and <em>v</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>v</em>). That is, if <em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>), there is no “pressure” to satisfy this constraint, so the constraint is “relaxed.”
 
 <a id="b6"></a>
 
-> [<sup>2</sup>](../../original/0.pdf#page=801) “PERT” is an acronym for “program evaluation and review technique.”
+> [<sup>2</sup>](clrs-22-2.md#b8) “PERT” is an acronym for “program evaluation and review technique.”

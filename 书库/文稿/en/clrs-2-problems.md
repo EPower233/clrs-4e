@@ -54,7 +54,9 @@ BUBBLESORT(A, n)
 
 <a id="b10"></a>
 
-$A'[1]\le A'[2]\le\cdots\le A'[n]\,.\tag{2.5}$
+$$
+A'[1]\le A'[2]\le\cdots\le A'[n]\,.\tag{2.5}
+$$
 
 <a id="b11"></a>
 
@@ -84,7 +86,7 @@ The next two parts prove inequality (2.5).
 
 <a id="b17"></a>
 
-You are given the coefficents <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub> of a polynomial
+You are given the coefficients <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub> of a polynomial
 
 <a id="b18"></a>
 
@@ -99,7 +101,7 @@ and you want to evaluate this polynomial for a given value of <em>x</em>. <stron
 <a id="b20"></a>
 
 $$
-P(x)=a_0+x(a_1+x(a_2+\cdots+x(a_{n-1}+xa_n)\cdots)).
+P(x)=a_0+x\Bigl(a_1+x\bigl(a_2+\cdots+x(a_{n-1}+xa_n)\cdots\bigr)\Bigr).
 $$
 
 <a id="b21"></a>
