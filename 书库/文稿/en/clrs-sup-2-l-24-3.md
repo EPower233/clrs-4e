@@ -1,6 +1,6 @@
 # The Ford-Fulkerson method
 
-原版第 603–608 页 · [中文](../zh/clrs-sup-2-l-24-3.md) · [目录](../目录.md)
+Source pages 603–608 · [中文](../zh/clrs-sup-2-l-24-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

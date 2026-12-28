@@ -49,7 +49,7 @@ EXACT-SUBSET-SUM (S, n, t)
 
 <a id="b9"></a>
 
-EXACT-SUBSET-SUM 调用辅助过程 MERGE-LISTS(<em>L</em>, <em>L</em>′)，该过程将两个已排序的输入列表 <em>L</em> 和 <em>L</em>′ 归并，去掉重复值后返回排好序的列表。与第 36 页归并排序中使用的 MERGE 过程一样，MERGE-LISTS 的运行时间为 <em>O</em>(|<em>L</em>| + |<em>L</em>′|)。这里省略 MERGE-LISTS 的伪代码。
+EXACT-SUBSET-SUM 调用辅助过程 MERGE-LISTS(<em>L</em>, <em>L</em>′)，该过程将两个已排序的输入列表 <em>L</em> 和 <em>L</em>′ 归并，去掉重复值后返回排好序的列表。与归并排序中使用的 [MERGE](clrs-2-3.md#b17) 过程一样，MERGE-LISTS 的运行时间为 <em>O</em>(|<em>L</em>| + |<em>L</em>′|)。这里省略 MERGE-LISTS 的伪代码。
 
 <a id="b10"></a>
 
@@ -127,7 +127,7 @@ TRIM (L, δ)
 
 <a id="b26"></a>
 
-借助过程 TRIM，下一页的过程 APPROX-SUBSET-SUM 实现了这一近似方案。它的输入是由 <em>n</em> 个整数（顺序任意）组成的集合 <em>S</em> = {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>}、集合大小 <em>n</em> = |<em>S</em>|、目标整数 <em>t</em> 和近似参数 <em>ϵ</em>，其中
+借助过程 TRIM，过程 [APPROX-SUBSET-SUM](clrs-35-5.md#b30) 实现了这一近似方案。它的输入是由 <em>n</em> 个整数（顺序任意）组成的集合 <em>S</em> = {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>}、集合大小 <em>n</em> = |<em>S</em>|、目标整数 <em>t</em> 和近似参数 <em>ϵ</em>，其中
 
 <a id="b27"></a>
 

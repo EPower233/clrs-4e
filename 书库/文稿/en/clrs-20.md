@@ -1,6 +1,6 @@
 # 20 Elementary Graph Algorithms
 
-原版第 718 页 · [中文](../zh/clrs-20.md) · [目录](../目录.md)
+Source page 718 · [中文](../zh/clrs-20.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第22章 基本的图算法 · 第 355 页
 

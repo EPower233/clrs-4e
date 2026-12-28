@@ -1,6 +1,6 @@
 # D.1 Matrices and matrix operations
 
-原版第 1557–1563 页 · [中文](../zh/clrs-d-1.md) · [目录](../目录.md)
+Source pages 1557–1563 · [中文](../zh/clrs-d-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · D.1 矩阵与矩阵运算 · 第 723 页
 
@@ -208,7 +208,7 @@ $$
 
 <a id="b45"></a>
 
-for <em>i</em> = 1, 2, … , <em>m</em> and <em>j</em> = 1, 2, … , <em>p</em>. The procedure RECTANGULAR-MATRIX-MULTIPLY on page 374 implements matrix multiplication in the straightforward manner based on equation (D.2), assuming that <em>C</em> is initialized to 0, using <em>pqr</em> multiplications and <em>p</em>(<em>q</em> − 1)<em>r</em> additions for a running time of Θ(<em>pqr</em>). If the matrices are <em>n</em>×<em>n</em> square matrices, so that <em>n</em> = <em>p</em> = <em>q</em> = <em>r</em>, the pseudocode reduces to MATRIX-MULTIPLY on page 81, whose running time is Θ(<em>n</em><sup>3</sup>). ([Section 4.2](clrs-4-2.md) describes an asymptotically faster Θ(<em>n</em><sup>lg7</sup>)-time algorithm due to V. Strassen.)
+for <em>i</em> = 1, 2, … , <em>m</em> and <em>j</em> = 1, 2, … , <em>p</em>. The procedure [RECTANGULAR-MATRIX-MULTIPLY](clrs-14-2.md#b6) implements matrix multiplication in the straightforward manner based on equation (D.2), assuming that <em>C</em> is initialized to 0, using <em>pqr</em> multiplications and <em>p</em>(<em>q</em> − 1)<em>r</em> additions for a running time of Θ(<em>pqr</em>). If the matrices are <em>n</em>×<em>n</em> square matrices, so that <em>n</em> = <em>p</em> = <em>q</em> = <em>r</em>, the pseudocode reduces to [MATRIX-MULTIPLY](clrs-4-1.md#b4), whose running time is Θ(<em>n</em><sup>3</sup>). ([Section 4.2](clrs-4-2.md) describes an asymptotically faster Θ(<em>n</em><sup>lg7</sup>)-time algorithm due to V. Strassen.)
 
 <a id="b46"></a>
 

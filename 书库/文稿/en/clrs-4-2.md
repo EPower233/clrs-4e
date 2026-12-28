@@ -1,6 +1,6 @@
 # 4.2 Strassen’s algorithm for matrix multiplication
 
-原版第 131–137 页 · [中文](../zh/clrs-4-2.md) · [目录](../目录.md)
+Source pages 131–137 · [中文](../zh/clrs-4-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 4.2 矩阵乘法的Strassen算法 · 第 57 页
 

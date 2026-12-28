@@ -64,7 +64,7 @@
 
 <a id="b15"></a>
 
-INCREASE-KEY, [173](clrs-6-5.md#b0)
+INCREASE-KEY, [173](clrs-6-5.md#b5)
 
 <a id="b16"></a>
 
@@ -72,7 +72,7 @@ INCREASE-KEY, [173](clrs-6-5.md#b0)
 
 <a id="b17"></a>
 
-INCREMENT, [451](clrs-16-1.md#b9)
+INCREMENT, [451](clrs-16-1.md#b15)
 
 <a id="b18"></a>
 
@@ -232,7 +232,7 @@ INCREMENT, [451](clrs-16-1.md#b9)
 
 <a id="b57"></a>
 
-INITIALIZE-SINGLE-SOURCE, [609](clrs-22.md#b33)
+INITIALIZE-SINGLE-SOURCE, [609](clrs-22.md#b41)
 
 <a id="b58"></a>
 
@@ -248,7 +248,7 @@ INITIALIZE-SINGLE-SOURCE, [609](clrs-22.md#b33)
 
 <a id="b61"></a>
 
-INORDER-TREE-WALK, [314](clrs-12-1.md#b1)
+INORDER-TREE-WALK, [314](clrs-12-1.md#b6)
 
 <a id="b62"></a>
 
@@ -400,7 +400,7 @@ INSERT，[173](clrs-6-5.md#b2)，[250](clrs-part-iii.md#b11)，[460](clrs-16-3.m
 
 <a id="b99"></a>
 
-INSERTION-SORT, [19](clrs-2-1.md#b5), [30](clrs-2-2.md#b12), [51](clrs-3-1.md#b6)
+INSERTION-SORT, [19](clrs-2-1.md#b5), [30](clrs-2-2.md#b13), [51](clrs-3-1.md#b12)
 
 <a id="b100"></a>
 
@@ -512,7 +512,7 @@ INTERVAL-INSERT，[490](clrs-17-3.md#b10)，[496](clrs-17-problems.md#b3) 思考
 
 <a id="b127"></a>
 
-INTERVAL-SEARCH, [490](clrs-17-3.md#b0), [492](clrs-17-3.md#b21)
+INTERVAL-SEARCH, [490](clrs-17-3.md#b12), [492](clrs-17-3.md#b25)
 
 <a id="b128"></a>
 
@@ -608,7 +608,7 @@ INTERVAL-SEARCH-EXACTLY，[495](clrs-17-3.md#b52) 练习
 
 <a id="b151"></a>
 
-ITERATIVE-TREE-SEARCH, [316](clrs-12-1.md#b20)
+ITERATIVE-TREE-SEARCH, [316](clrs-12-2.md#b4)
 
 <a id="b152"></a>
 

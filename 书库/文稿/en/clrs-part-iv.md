@@ -1,6 +1,6 @@
 # Introduction
 
-原版第 479–480 页 · [中文](../zh/clrs-part-iv.md) · [目录](../目录.md)
+Source pages 479–480 · [中文](../zh/clrs-part-iv.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

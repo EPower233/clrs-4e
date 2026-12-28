@@ -1,6 +1,6 @@
 # Randomization and linear programming
 
-原版第 726–729 页 · [中文](../zh/clrs-sup-2-l-35-5.md) · [目录](../目录.md)
+Source pages 726–729 · [中文](../zh/clrs-sup-2-l-35-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 219–221 页 · [中文](../zh/clrs-5-problems.md) · [目录](../目录.md)
+Source pages 219–221 · [中文](../zh/clrs-5-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Red-black trees
 
-原版第 293–295 页 · [中文](../zh/clrs-sup-2-l-13-2.md) · [目录](../目录.md)
+Source pages 293–295 · [中文](../zh/clrs-sup-2-l-13-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1161–1163 页 · [中文](../zh/clrs-30-notes.md) · [目录](../目录.md)
+Source pages 1161–1163 · [中文](../zh/clrs-30-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

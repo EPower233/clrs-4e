@@ -416,7 +416,7 @@ $$
 
 <a id="b96"></a>
 
-Ford-Fulkerson 方法每次迭代都找出某条增广路径 <em>p</em>，并利用 <em>p</em> 修改流 <em>f</em>。正如[引理 24.2](clrs-24-2.md#b42) 和[推论 24.3](clrs-24-2.md#b47) 所表明的，用 <em>f</em> ↑ <em>f</em><sub><em>p</em></sub> 替换 <em>f</em> 就会得到一个新流，其值为 |<em>f</em>| + |<em>f</em><sub><em>p</em></sub>|。下一页的 FORD-FULKERSON 过程通过更新每条边 (<em>u</em>, <em>v</em>) ∈ <em>E</em> 的流属性 (<em>u</em>, <em>v</em>).<em>f</em> 来实现这一方法。<sup>1</sup>它隐含地假设，若 (<em>u</em>, <em>v</em>) ∉ <em>E</em>，则 (<em>u</em>, <em>v</em>).<em>f</em> = 0。该过程还假设流网络给出了各条边的容量 <em>c</em>(<em>u</em>, <em>v</em>)，且若 (<em>u</em>, <em>v</em>) ∉ <em>E</em>，则 <em>c</em>(<em>u</em>, <em>v</em>) = 0。过程按公式 (24.2) 计算剩余容量 <em>c</em><sub><em>f</em></sub> (<em>u</em>, <em>v</em>)。代码中的表达式 <em>c</em><sub><em>f</em></sub> (<em>p</em>) 只是一个临时变量，用来存放路径 <em>p</em> 的剩余容量。
+Ford-Fulkerson 方法每次迭代都找出某条增广路径 <em>p</em>，并利用 <em>p</em> 修改流 <em>f</em>。正如[引理 24.2](clrs-24-2.md#b42) 和[推论 24.3](clrs-24-2.md#b47) 所表明的，用 <em>f</em> ↑ <em>f</em><sub><em>p</em></sub> 替换 <em>f</em> 就会得到一个新流，其值为 |<em>f</em>| + |<em>f</em><sub><em>p</em></sub>|。[FORD-FULKERSON](clrs-24-2.md#b97) 过程通过更新每条边 (<em>u</em>, <em>v</em>) ∈ <em>E</em> 的流属性 (<em>u</em>, <em>v</em>).<em>f</em> 来实现这一方法。[<sup>1</sup>](clrs-24-notes.md#b7)它隐含地假设，若 (<em>u</em>, <em>v</em>) ∉ <em>E</em>，则 (<em>u</em>, <em>v</em>).<em>f</em> = 0。该过程还假设流网络给出了各条边的容量 <em>c</em>(<em>u</em>, <em>v</em>)，且若 (<em>u</em>, <em>v</em>) ∉ <em>E</em>，则 <em>c</em>(<em>u</em>, <em>v</em>) = 0。过程按公式 (24.2) 计算剩余容量 <em>c</em><sub><em>f</em></sub> (<em>u</em>, <em>v</em>)。代码中的表达式 <em>c</em><sub><em>f</em></sub> (<em>p</em>) 只是一个临时变量，用来存放路径 <em>p</em> 的剩余容量。
 
 <a id="b97"></a>
 

@@ -148,7 +148,7 @@ T(n) ≤ T(n/5) + T(7n/10) + Θ(n).  (9.1)
 
 <a id="b29"></a>
 
-我们可以用代入法证明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。<sup>2</sup>具体而言，我们将证明，存在足够大的常数 <em>c</em> &gt; 0，使得对所有 <em>n</em> &gt; 0 都有 <em>T</em> (<em>n</em>) ≤ <em>cn</em>。将这一归纳假设代入递归式 (9.1) 的右端，并假设 <em>n</em> ≥ 5，得到
+我们可以用代入法证明 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>)。[<sup>2</sup>](clrs-9-notes.md#b5)具体而言，我们将证明，存在足够大的常数 <em>c</em> &gt; 0，使得对所有 <em>n</em> &gt; 0 都有 <em>T</em> (<em>n</em>) ≤ <em>cn</em>。将这一归纳假设代入递归式 (9.1) 的右端，并假设 <em>n</em> ≥ 5，得到
 
 <a id="b30"></a>
 

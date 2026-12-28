@@ -1,6 +1,6 @@
 # 11.1 Direct-address tables
 
-原版第 369–371 页 · [中文](../zh/clrs-11-1.md) · [目录](../目录.md)
+Source pages 369–371 · [中文](../zh/clrs-11-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 11.1 直接寻址表 · 第 156 页
 
@@ -14,7 +14,7 @@ To represent the dynamic set, you can use an array, or <strong><em>direct-addres
 
 <a id="b2"></a>
 
-The dictionary operations DIRECT-ADDRESS-SEARCH, DIRECT-ADDRESS-INSERT, and DIRECT-ADDRESS-DELETE on the following page are trivial to implement. Each takes only <em>O</em>(1) time.
+The dictionary operations [DIRECT-ADDRESS-SEARCH](clrs-11-1.md#b6), [DIRECT-ADDRESS-INSERT](clrs-11-1.md#b7), and [DIRECT-ADDRESS-DELETE](clrs-11-1.md#b8) are trivial to implement. Each takes only <em>O</em>(1) time.
 
 <a id="b3"></a>
 

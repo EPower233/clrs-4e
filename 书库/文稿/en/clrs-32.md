@@ -1,6 +1,6 @@
 # 32 String Matching
 
-原版第 1234–1237 页 · [中文](../zh/clrs-32.md) · [目录](../目录.md)
+Source pages 1234–1237 · [中文](../zh/clrs-32.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第32章 字符串匹配 · 第 591 页
 
@@ -36,7 +36,7 @@ Except for the naive brute-force algorithm in [Section 32.1](clrs-32-1.md), each
 | Rabin-Karp | Θ(<em>m</em>) | <em>O</em>((<em>n</em> – <em>m</em> + 1)<em>m</em>) |
 | Finite automaton | <em>O</em>(<em>m</em> \|Σ\|) | Θ(<em>n</em>) |
 | Knuth-Morris-Pratt | Θ(<em>m</em>) | Θ(<em>n</em>) |
-| Suffix array<sup>1</sup> | <em>O</em>(<em>n</em> lg <em>n</em>) | <em>O</em>(<em>m</em> lg <em>n</em> + <em>km</em>) |
+| Suffix array[<sup>1</sup>](clrs-32-notes.md#b2) | <em>O</em>(<em>n</em> lg <em>n</em>) | <em>O</em>(<em>m</em> lg <em>n</em> + <em>km</em>) |
 
 <a id="b7"></a>
 

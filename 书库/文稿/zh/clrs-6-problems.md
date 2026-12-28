@@ -10,7 +10,7 @@
 
 <a id="b1"></a>
 
-建堆的一种方法是反复调用 MAX-HEAP-INSERT，将元素逐一插入堆中。考虑对页的过程 BUILD-MAX-HEAP′。该过程假设插入的对象就是堆元素本身。
+建堆的一种方法是反复调用 MAX-HEAP-INSERT，将元素逐一插入堆中。考虑过程 [BUILD-MAX-HEAP′](clrs-6-problems.md#b2)。该过程假设插入的对象就是堆元素本身。
 
 <a id="b2"></a>
 

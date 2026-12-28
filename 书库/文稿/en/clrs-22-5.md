@@ -1,6 +1,6 @@
 # 22.5 Proofs of shortest-paths properties
 
-原版第 820–829 页 · [中文](../zh/clrs-22-5.md) · [目录](../目录.md)
+Source pages 820–829 · [中文](../zh/clrs-22-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 24.5 最短路径性质的证明 · 第 405 页
 

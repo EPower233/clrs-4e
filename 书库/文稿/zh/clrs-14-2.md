@@ -14,7 +14,7 @@ A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub>.  (14.5)
 
 <a id="b2"></a>
 
-使用的是下面即将介绍的矩形矩阵相乘的标准算法<sup>3</sup>，同时要使标量乘法的次数最少。
+使用的是下面即将介绍的矩形矩阵相乘的标准算法[<sup>3</sup>](clrs-14-notes.md#b8)，同时要使标量乘法的次数最少。
 
 <a id="b3"></a>
 
@@ -26,7 +26,7 @@ A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub>.  (14.5)
 
 <a id="b5"></a>
 
-矩阵链的加括号方式会显著影响计算乘积的代价。先考虑两个矩形矩阵相乘的代价。标准算法由过程 RECTANGULAR-MATRIX-MULTIPLY 给出，它是第 81 页方阵乘法过程 MATRIX-MULTIPLY 的推广。给定三个矩阵 <em>A</em> = (<em>a</em><sub><em>ij</em></sub>), <em>B</em> = (<em>b</em><sub><em>ij</em></sub>) 和 <em>C</em> = (<em>c</em><sub><em>ij</em></sub>)，其中 <em>A</em> 的维数为 <em>p</em> × <em>q</em>, <em>B</em> 的维数为 <em>q</em> × <em>r</em>，<em>C</em> 的维数为 <em>p</em> × <em>r</em>，过程 RECTANGULAR-MATRIX-MULTIPLY 计算 <em>C</em> = <em>C</em> + <em>A</em> ·<em>B</em>。
+矩阵链的加括号方式会显著影响计算乘积的代价。先考虑两个矩形矩阵相乘的代价。标准算法由过程 RECTANGULAR-MATRIX-MULTIPLY 给出，它是方阵乘法过程 [MATRIX-MULTIPLY](clrs-4-1.md#b4) 的推广。给定三个矩阵 <em>A</em> = (<em>a</em><sub><em>ij</em></sub>), <em>B</em> = (<em>b</em><sub><em>ij</em></sub>) 和 <em>C</em> = (<em>c</em><sub><em>ij</em></sub>)，其中 <em>A</em> 的维数为 <em>p</em> × <em>q</em>, <em>B</em> 的维数为 <em>q</em> × <em>r</em>，<em>C</em> 的维数为 <em>p</em> × <em>r</em>，过程 RECTANGULAR-MATRIX-MULTIPLY 计算 <em>C</em> = <em>C</em> + <em>A</em> ·<em>B</em>。
 
 <a id="b6"></a>
 
@@ -156,7 +156,7 @@ $$
 
 <a id="b35"></a>
 
-幸运的是，不同的子问题并不多。每一对满足 1 ≤ <em>i</em> ≤ <em>j</em> ≤ <em>n</em> 的 <em>i</em> 和 <em>j</em> 只对应一个子问题，因此总共只有 $\binom n2+n=\Theta(n^2)$ 个子问题。<sup>4</sup> 在递归树的不同分支中，递归算法可能多次遇到同一个子问题。子问题重叠这一性质是适用动态规划的第二个标志（第一个标志是最优子结构）。
+幸运的是，不同的子问题并不多。每一对满足 1 ≤ <em>i</em> ≤ <em>j</em> ≤ <em>n</em> 的 <em>i</em> 和 <em>j</em> 只对应一个子问题，因此总共只有 $\binom n2+n=\Theta(n^2)$ 个子问题。[<sup>4</sup>](clrs-14-notes.md#b9) 在递归树的不同分支中，递归算法可能多次遇到同一个子问题。子问题重叠这一性质是适用动态规划的第二个标志（第一个标志是最优子结构）。
 
 <a id="b36"></a>
 
@@ -231,7 +231,7 @@ $$
 
 <a id="b48"></a>
 
-虽然 MATRIX-CHAIN-ORDER 确定了计算矩阵链乘积所需的最少标量乘法次数，却没有直接指出这些矩阵应如何相乘。表 <em>s</em>\[1 : <em>n</em> − 1, 2 : <em>n</em>\] 提供了所需的信息。每个表项 <em>s</em>\[<em>i</em>, <em>j</em>\] 都记录了 <em>k</em> 的一个值，使得 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的某个最优加括号方案在 <em>A</em><sub><em>k</em></sub> 和 <em>A</em><sub><em>k</em>+1</sub> 之间将乘积分开。按最优方式计算 <em>A</em><sub>1:<em>n</em></sub> 时，最后一次矩阵乘法为 <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub><em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>。表 <em>s</em> 也包含递归确定较早各次矩阵乘法所需的信息。<em>s</em>\[1, <em>s</em>\[1, <em>n</em>\]\] 确定计算 <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub> 时的最后一次矩阵乘法，<em>s</em>\[<em>s</em>\[1,<em>n</em>\] + 1, <em>n</em>\] 则确定计算 <em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub> 时的最后一次矩阵乘法。给定由 MATRIX-CHAIN-ORDER 计算出的表 <em>s</em> 和下标 <em>i</em>、<em>j</em>，对页的递归过程 PRINT-OPTIMAL-PARENS 打印矩阵链乘积 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的一个最优加括号方案。初始调用 PRINT-OPTIMAL-PARENS(<em>s</em>, 1, <em>n</em>) 打印整个矩阵链乘积 <em>A</em><sub>1</sub><em>A</em><sub>2</sub> ⋯ <em>A</em><sub><em>n</em></sub> 的一个最优加括号方案。在[图 14.5](clrs-14-2.md#b42) 的例子中，调用 PRINT-OPTIMAL-PARENS(<em>s</em>, 1, 6) 打印出最优加括号方案 ((<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub><em>A</em><sub>3</sub>))((<em>A</em><sub>4</sub><em>A</em><sub>5</sub>)<em>A</em><sub>6</sub>))。
+虽然 MATRIX-CHAIN-ORDER 确定了计算矩阵链乘积所需的最少标量乘法次数，却没有直接指出这些矩阵应如何相乘。表 <em>s</em>\[1 : <em>n</em> − 1, 2 : <em>n</em>\] 提供了所需的信息。每个表项 <em>s</em>\[<em>i</em>, <em>j</em>\] 都记录了 <em>k</em> 的一个值，使得 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的某个最优加括号方案在 <em>A</em><sub><em>k</em></sub> 和 <em>A</em><sub><em>k</em>+1</sub> 之间将乘积分开。按最优方式计算 <em>A</em><sub>1:<em>n</em></sub> 时，最后一次矩阵乘法为 <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub><em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>。表 <em>s</em> 也包含递归确定较早各次矩阵乘法所需的信息。<em>s</em>\[1, <em>s</em>\[1, <em>n</em>\]\] 确定计算 <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub> 时的最后一次矩阵乘法，<em>s</em>\[<em>s</em>\[1,<em>n</em>\] + 1, <em>n</em>\] 则确定计算 <em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub> 时的最后一次矩阵乘法。给定由 MATRIX-CHAIN-ORDER 计算出的表 <em>s</em> 和下标 <em>i</em>、<em>j</em>，递归过程 [PRINT-OPTIMAL-PARENS](clrs-14-2.md#b49) 打印矩阵链乘积 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的一个最优加括号方案。初始调用 PRINT-OPTIMAL-PARENS(<em>s</em>, 1, <em>n</em>) 打印整个矩阵链乘积 <em>A</em><sub>1</sub><em>A</em><sub>2</sub> ⋯ <em>A</em><sub><em>n</em></sub> 的一个最优加括号方案。在[图 14.5](clrs-14-2.md#b42) 的例子中，调用 PRINT-OPTIMAL-PARENS(<em>s</em>, 1, 6) 打印出最优加括号方案 ((<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub><em>A</em><sub>3</sub>))((<em>A</em><sub>4</sub><em>A</em><sub>5</sub>)<em>A</em><sub>6</sub>))。
 
 <a id="b49"></a>
 

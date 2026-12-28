@@ -1,6 +1,6 @@
 # Chapter 12 overview
 
-原版第 129 页 · [中文](../zh/clrs-sup-1-l-12-1.md) · [目录](../目录.md)
+Source page 129 · [中文](../zh/clrs-sup-1-l-12-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

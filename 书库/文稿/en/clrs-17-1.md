@@ -1,6 +1,6 @@
 # 17.1 Dynamic order statistics
 
-原版第 633–640 页 · [中文](../zh/clrs-17-1.md) · [目录](../目录.md)
+Source pages 633–640 · [中文](../zh/clrs-17-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 14.1 动态顺序统计 · 第 207 页
 
@@ -38,7 +38,7 @@ When equal keys are present, the above notion of rank is not well defined. We re
 
 <a id="b8"></a>
 
-Before we show how to maintain the size information during insertion and deletion, let’s see how to implement two order-statistic queries that use this additional information. We begin with an operation that retrieves the element with a given rank. The procedure OS-SELECT(<em>x</em>, <em>i</em>) on the following page returns a pointer to the node containing the <em>i</em>th smallest key in the subtree rooted at <em>x</em>. To find the node with the <em>i</em>th smallest key in an order-statistic tree <em>T</em>, call OS-SELECT(<em>T</em>.<em>root</em>, <em>i</em>).
+Before we show how to maintain the size information during insertion and deletion, let’s see how to implement two order-statistic queries that use this additional information. We begin with an operation that retrieves the element with a given rank. The procedure [OS-SELECT](clrs-17-1.md#b10)(<em>x</em>, <em>i</em>) returns a pointer to the node containing the <em>i</em>th smallest key in the subtree rooted at <em>x</em>. To find the node with the <em>i</em>th smallest key in an order-statistic tree <em>T</em>, call OS-SELECT(<em>T</em>.<em>root</em>, <em>i</em>).
 
 <a id="b9"></a>
 
@@ -70,7 +70,7 @@ Because each recursive call goes down one level in the order-statistic tree, the
 
 <a id="b14"></a>
 
-Given a pointer to a node <em>x</em> in an order-statistic tree <em>T</em>, the procedure OS-RANK on the facing page returns the position of <em>x</em> in the linear order determined by an inorder tree walk of <em>T</em>.
+Given a pointer to a node <em>x</em> in an order-statistic tree <em>T</em>, the procedure [OS-RANK](clrs-17-1.md#b15) returns the position of <em>x</em> in the linear order determined by an inorder tree walk of <em>T</em>.
 
 <a id="b15"></a>
 
@@ -148,7 +148,7 @@ To maintain the subtree sizes in the first phase, simply increment <em>x</em>.<e
 
 <a id="b30"></a>
 
-In the second phase, the only structural changes to the underlying red-black tree are caused by rotations, of which there are at most two. Moreover, a rotation is a local operation: only two nodes have their <em>size</em> attributes invalidated. The link around which the rotation is performed is incident on these two nodes. Referring to the code for LEFT-ROTATE(<em>T</em>, <em>x</em>) on page 336, add the following lines:
+In the second phase, the only structural changes to the underlying red-black tree are caused by rotations, of which there are at most two. Moreover, a rotation is a local operation: only two nodes have their <em>size</em> attributes invalidated. The link around which the rotation is performed is incident on these two nodes. Referring to the code for [LEFT-ROTATE](clrs-13-2.md#b5)(<em>T</em>, <em>x</em>), add the following lines:
 
 <a id="b31"></a>
 

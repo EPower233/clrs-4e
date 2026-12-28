@@ -1,6 +1,6 @@
 # Copyright and publication details
 
-原版第 4 页 · [中文](../zh/clrs-copyright.md) · [目录](../目录.md)
+Source page 4 · [中文](../zh/clrs-copyright.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

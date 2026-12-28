@@ -1,6 +1,6 @@
 # Problems
 
-原版第 590–591 页 · [中文](../zh/clrs-15-problems.md) · [目录](../目录.md)
+Source pages 590–591 · [中文](../zh/clrs-15-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Potential method
 
-原版第 193–194 页 · [中文](../zh/clrs-sup-1-l-16-4.md) · [目录](../目录.md)
+Source pages 193–194 · [中文](../zh/clrs-sup-1-l-16-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

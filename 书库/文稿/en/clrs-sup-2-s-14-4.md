@@ -1,6 +1,6 @@
 # Solution to Problem 14-4
 
-原版第 365–367 页 · [中文](../zh/clrs-sup-2-s-14-4.md) · [目录](../目录.md)
+Source pages 365–367 · [中文](../zh/clrs-sup-2-s-14-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

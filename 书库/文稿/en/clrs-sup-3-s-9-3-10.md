@@ -1,6 +1,6 @@
 # Solution to Exercise 9.3-10
 
-原版第 119–120 页 · [中文](../zh/clrs-sup-3-s-9-3-10.md) · [目录](../目录.md)
+Source pages 119–120 · [中文](../zh/clrs-sup-3-s-9-3-10.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

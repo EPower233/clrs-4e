@@ -160,7 +160,7 @@ PERMUTE-WITHOUT-IDENTITY(A, n)
 
 <a id="b34"></a>
 
-<strong>5.3-3</strong> 考虑对页的 PERMUTE-WITH-ALL 过程。它将元素 <em>A</em>\[<em>i</em>\] 与整个数组中随机选出的一个元素交换，而非只从子数组 <em>A</em>\[<em>i</em> : <em>n</em>\] 中随机选取交换对象。PERMUTE-WITH-ALL 能生成均匀随机排列吗？为什么？
+<strong>5.3-3</strong> 考虑 [PERMUTE-WITH-ALL](clrs-5-3.md#b35) 过程。它将元素 <em>A</em>\[<em>i</em>\] 与整个数组中随机选出的一个元素交换，而非只从子数组 <em>A</em>\[<em>i</em> : <em>n</em>\] 中随机选取交换对象。PERMUTE-WITH-ALL 能生成均匀随机排列吗？为什么？
 
 [答案](clrs-sup-3-s-5-3-3.md#b0) · [手册](clrs-sup-2-s-5-3-3.md#b0)
 
@@ -213,4 +213,4 @@ RANDOM-SAMPLE(m, n)
 
 <a id="b40"></a>
 
-证明上一页的 RANDOM-SAMPLE 过程返回的是 {1, 2, 3, … , <em>n</em>} 的一个随机 <em>m</em> 元子集 <em>S</em>，每个 <em>m</em> 元子集被返回的可能性都相同，而它只需调用 RANDOM 共 <em>m</em> 次。
+证明 [RANDOM-SAMPLE](clrs-5-3.md#b39) 过程返回的是 {1, 2, 3, … , <em>n</em>} 的一个随机 <em>m</em> 元子集 <em>S</em>，每个 <em>m</em> 元子集被返回的可能性都相同，而它只需调用 RANDOM 共 <em>m</em> 次。

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 436–440 页 · [中文](../zh/clrs-12-problems.md) · [目录](../目录.md)
+Source pages 436–440 · [中文](../zh/clrs-12-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

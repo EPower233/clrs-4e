@@ -1,6 +1,6 @@
 # Solution to Problem 19-2
 
-原版第 273–275 页 · [中文](../zh/clrs-sup-3-s-19-2.md) · [目录](../目录.md)
+Source pages 273–275 · [中文](../zh/clrs-sup-3-s-19-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

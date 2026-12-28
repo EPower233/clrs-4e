@@ -1,6 +1,6 @@
 # Solution to Exercise 30.3-3
 
-原版第 396 页 · [中文](../zh/clrs-sup-3-s-30-3-3.md) · [目录](../目录.md)
+Source page 396 · [中文](../zh/clrs-sup-3-s-30-3-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

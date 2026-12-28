@@ -20,7 +20,7 @@ RABIN-KARP-MATCHER, [966](clrs-32-2.md#b21)
 
 <a id="b4"></a>
 
-RACE-EXAMPLE, [766](clrs-26-1.md#b99)
+RACE-EXAMPLE, [766](clrs-26-1.md#b100)
 
 <a id="b5"></a>
 
@@ -144,15 +144,15 @@ Miller–Rabin 素性测试，[945](clrs-31-8.md#b26)–[953](clrs-31-8.md#b91)
 
 <a id="b35"></a>
 
-RANDOMIZED-HIRE-ASSISTANT, [135](clrs-5-3.md#b0)
+RANDOMIZED-HIRE-ASSISTANT, [135](clrs-5-3.md#b4)
 
 <a id="b36"></a>
 
-RANDOMIZED-MARKING, [808](clrs-27-3.md#b45)
+RANDOMIZED-MARKING, [808](clrs-27-3.md#b46)
 
 <a id="b37"></a>
 
-RANDOMIZED-PARTITION, [192](clrs-7-2.md#b30)
+RANDOMIZED-PARTITION, [192](clrs-7-3.md#b2)
 
 <a id="b38"></a>
 
@@ -160,7 +160,7 @@ RANDOMIZED-PARTITION′，[200](clrs-7-problems.md#b19) 思考题
 
 <a id="b39"></a>
 
-RANDOMIZED-QUICKSORT, [192](clrs-7-2.md#b30)
+RANDOMIZED-QUICKSORT, [192](clrs-7-3.md#b2)
 
 <a id="b40"></a>
 
@@ -172,7 +172,7 @@ RANDOMIZED-QUICKSORT, [192](clrs-7-2.md#b30)
 
 <a id="b42"></a>
 
-RANDOMIZED-SELECT, [230](clrs-9-1.md#b11)
+RANDOMIZED-SELECT, [230](clrs-9-2.md#b0)
 
 <a id="b43"></a>
 
@@ -276,11 +276,11 @@ RB-ENUMERATE，[355](clrs-13-4.md#b49) 练习
 
 <a id="b68"></a>
 
-RB-INSERT, [338](clrs-13-2.md#b13)
+RB-INSERT, [338](clrs-13-3.md#b0)
 
 <a id="b69"></a>
 
-RB-INSERT-FIXUP, [339](clrs-13-2.md#b13)
+RB-INSERT-FIXUP, [339](clrs-13-3.md#b0)
 
 <a id="b70"></a>
 
@@ -288,7 +288,7 @@ RB-JOIN，[356](clrs-13-problems.md#b14) 思考题
 
 <a id="b71"></a>
 
-RB-TRANSPLANT, [347](clrs-13-4.md#b0)
+RB-TRANSPLANT, [347](clrs-13-4.md#b1)
 
 <a id="b72"></a>
 
@@ -316,7 +316,7 @@ RC6, [304](clrs-11-5.md#b17)
 
 <a id="b78"></a>
 
-RECTANGULAR-MATRIX-MULTIPLY, [374](clrs-14-1.md#b69)
+RECTANGULAR-MATRIX-MULTIPLY, [374](clrs-14-2.md#b5)
 
 <a id="b79"></a>
 
@@ -388,7 +388,7 @@ Akra–Bazzi 递归式，[115](clrs-4-7.md#b0)–[119](clrs-4-7.md#b30)
 
 <a id="b96"></a>
 
-RECURSIVE-ACTIVITY-SELECTOR, [422](clrs-15-1.md#b25)
+RECURSIVE-ACTIVITY-SELECTOR, [422](clrs-15-1.md#b26)
 
 <a id="b97"></a>
 
@@ -588,7 +588,7 @@ REDUCE，[784](clrs-26-problems.md#b21) 思考题
 
 <a id="b146"></a>
 
-RELAX, [610](clrs-22.md#b42)
+RELAX, [610](clrs-22.md#b43)
 
 <a id="b147"></a>
 
@@ -708,7 +708,7 @@ RIGHT, [162](clrs-6-1.md#b0)
 
 <a id="b176"></a>
 
-RIGHT-ROTATE, [336](clrs-13-2.md#b0)
+RIGHT-ROTATE, [336](clrs-13-2.md#b2)
 
 <a id="b177"></a>
 

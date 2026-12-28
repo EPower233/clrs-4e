@@ -304,7 +304,7 @@ Akra–Bazzi 递归式，[115](clrs-4-6.md#b73)–[119](clrs-4-7.md#b30)
 
 <a id="b75"></a>
 
-ALLOCATE-NODE, [506](clrs-18-2.md#b7)
+ALLOCATE-NODE, [506](clrs-18-2.md#b11)
 
 <a id="b76"></a>
 
@@ -572,11 +572,11 @@ APPROX-SUBSET-SUM, [1128](clrs-35-5.md#b26)
 
 <a id="b142"></a>
 
-APPROX-TSP-TOUR, [1111](clrs-35-2.md#b12)
+APPROX-TSP-TOUR, [1111](clrs-35-2.md#b13)
 
 <a id="b143"></a>
 
-APPROX-VERTEX-COVER, [1107](clrs-35.md#b12)
+APPROX-VERTEX-COVER, [1107](clrs-35-1.md#b2)
 
 <a id="b144"></a>
 

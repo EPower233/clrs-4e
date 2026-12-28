@@ -1,6 +1,6 @@
 # 31.5 The Chinese remainder theorem
 
-原版第 1196–1201 页 · [中文](../zh/clrs-31-5.md) · [目录](../目录.md)
+Source pages 1196–1201 · [中文](../zh/clrs-31-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 31.5 中国余数定理 · 第 570 页
 

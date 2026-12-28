@@ -1,6 +1,6 @@
 # Problems
 
-原版第 175–181 页 · [中文](../zh/clrs-4-problems.md) · [目录](../目录.md)
+Source pages 175–181 · [中文](../zh/clrs-4-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

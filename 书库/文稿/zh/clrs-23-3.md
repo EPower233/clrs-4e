@@ -102,7 +102,7 @@ $$
 
 <a id="b23"></a>
 
-Johnson 算法以 Bellman-Ford 算法（[第 22.1 节](clrs-22-1.md)）和 Dijkstra 算法（[第 22.3 节](clrs-22-3.md)）为子程序，计算所有顶点对之间的最短路径。伪代码见第 666 页的 JOHNSON 过程。它隐含地假设边存储在邻接表中。算法要么返回通常的 |<em>V</em>| × |<em>V</em>| 矩阵 <em>D</em> = (<em>d</em><sub><em>ij</em></sub>)，其中 <em>d</em><sub><em>ij</em></sub> = δ(<em>i</em>, <em>j</em>)，要么报告输入图含有负权环。与大多数求解所有顶点对之间最短路径的算法一样，它假设顶点从 1 到 |<em>V</em>| 编号。
+Johnson 算法以 Bellman-Ford 算法（[第 22.1 节](clrs-22-1.md)）和 Dijkstra 算法（[第 22.3 节](clrs-22-3.md)）为子程序，计算所有顶点对之间的最短路径。伪代码见 [JOHNSON](clrs-23-3.md#b26) 过程。它隐含地假设边存储在邻接表中。算法要么返回通常的 |<em>V</em>| × |<em>V</em>| 矩阵 <em>D</em> = (<em>d</em><sub><em>ij</em></sub>)，其中 <em>d</em><sub><em>ij</em></sub> = δ(<em>i</em>, <em>j</em>)，要么报告输入图含有负权环。与大多数求解所有顶点对之间最短路径的算法一样，它假设顶点从 1 到 |<em>V</em>| 编号。
 
 <a id="b24"></a>
 

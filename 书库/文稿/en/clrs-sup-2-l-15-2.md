@@ -1,6 +1,6 @@
 # Activity selection
 
-原版第 383–387 页 · [中文](../zh/clrs-sup-2-l-15-2.md) · [目录](../目录.md)
+Source pages 383–387 · [中文](../zh/clrs-sup-2-l-15-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

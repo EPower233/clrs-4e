@@ -1,6 +1,6 @@
 # 26.2 Parallel matrix multiplication
 
-原版第 998–1004 页 · [中文](../zh/clrs-26-2.md) · [目录](../目录.md)
+Source pages 998–1004 · [中文](../zh/clrs-26-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 27.2 多线程矩阵乘法 · 第 479 页
 
@@ -14,7 +14,7 @@ In this section, we’ll explore how to parallelize the three matrix-multiplicat
 
 <a id="b2"></a>
 
-The first algorithm we’ll study is P-MATRIX-MULTIPLY, which simply parallelizes the two outer loops in the procedure MATRIX-MULTIPLY on page 81.
+The first algorithm we’ll study is P-MATRIX-MULTIPLY, which simply parallelizes the two outer loops in the procedure [MATRIX-MULTIPLY](clrs-4-1.md#b4).
 
 <a id="b3"></a>
 
@@ -40,11 +40,11 @@ Let’s analyze P-MATRIX-MULTIPLY. Since the serial projection of the algorithm 
 
 <a id="b7"></a>
 
-The serial MATRIX-MULTIPLY-RECURSIVE procedure on page 83 takes as input three <em>n</em> × <em>n</em> matrices <em>A</em>, <em>B</em>, and <em>C</em> and performs the matrix calculation <em>C</em> = <em>C</em> + <em>A</em> · <em>B</em> by recursively performing eight multiplications of <em>n</em>/2 × <em>n</em>/2 submatrices of <em>A</em> and <em>B</em>. The P-MATRIX-MULTIPLY-RECURSIVE procedure on the following page implements the same divide-and-conquer strategy, but it uses spawning to perform the eight multiplications in parallel. To avoid determinacy races in updating the elements of <em>C</em>, it creates a temporary matrix <em>D</em> to store four of the submatrix products. At the end, it adds <em>C</em> and <em>D</em> together to produce the final result. ([Problem 26-2](clrs-26-problems.md#b9) asks you to eliminate the temporary matrix <em>D</em> at the expense of some parallelism.)
+The serial [MATRIX-MULTIPLY-RECURSIVE](clrs-4-1.md#b21) procedure takes as input three <em>n</em> × <em>n</em> matrices <em>A</em>, <em>B</em>, and <em>C</em> and performs the matrix calculation <em>C</em> = <em>C</em> + <em>A</em> · <em>B</em> by recursively performing eight multiplications of <em>n</em>/2 × <em>n</em>/2 submatrices of <em>A</em> and <em>B</em>. The [P-MATRIX-MULTIPLY-RECURSIVE](clrs-26-2.md#b9) procedure implements the same divide-and-conquer strategy, but it uses spawning to perform the eight multiplications in parallel. To avoid determinacy races in updating the elements of <em>C</em>, it creates a temporary matrix <em>D</em> to store four of the submatrix products. At the end, it adds <em>C</em> and <em>D</em> together to produce the final result. ([Problem 26-2](clrs-26-problems.md#b9) asks you to eliminate the temporary matrix <em>D</em> at the expense of some parallelism.)
 
 <a id="b8"></a>
 
-Lines 2–3 of P-MATRIX-MULTIPLY-RECURSIVE handle the base case of multiplying 1 × 1 matrices. The remainder of the procedure deals with the recursive case. Line 4 allocates a temporary matrix <em>D</em>, and lines 5–7 zero it. Line 8 partitions each of the four matrices <em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em> into <em>n</em>/2 × <em>n</em>/2 submatrices. (As with MATRIX-MULTIPLY-RECURSIVE on page 83, we’re glossing over the subtle issue of how to use index calculations to represent submatrix sections of a matrix.) The spawned recursive call in line 9 sets <em>C</em><sub>11</sub> = <em>C</em><sub>11</sub> + <em>A</em><sub>11</sub> · <em>B</em><sub>11</sub>, so that <em>C</em><sub>11</sub> accumulates the first of the two terms in equation (4.5) on page 82. Similarly, lines 10–12 cause each of <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub>, and <em>C</em><sub>22</sub> in parallel to accumulate the first of the two terms in equations (4.6)–(4.8), respectively. Line 13 sets the submatrix <em>D</em><sub>11</sub> to the submatrix product <em>A</em><sub>12</sub> · <em>B</em><sub>21</sub>, so that <em>D</em><sub>11</sub> equals the second of the two terms in equation (4.5). Lines 14–16 set each of <em>D</em><sub>12</sub>, <em>D</em><sub>21</sub>, and <em>D</em><sub>22</sub> in parallel to the second of the two terms in equations (4.6)–(4.8), respectively. The <strong>sync</strong> statement in line 17 ensures that all the spawned submatrix products in lines 9–16 have been computed, after which the doubly nested <strong>parallel for</strong> loops in lines 18–20 add the elements of <em>D</em> to the corresponding elements of <em>C</em>.
+Lines 2–3 of P-MATRIX-MULTIPLY-RECURSIVE handle the base case of multiplying 1 × 1 matrices. The remainder of the procedure deals with the recursive case. Line 4 allocates a temporary matrix <em>D</em>, and lines 5–7 zero it. Line 8 partitions each of the four matrices <em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em> into <em>n</em>/2 × <em>n</em>/2 submatrices. (As with [MATRIX-MULTIPLY-RECURSIVE](clrs-4-1.md#b21), we’re glossing over the subtle issue of how to use index calculations to represent submatrix sections of a matrix.) The spawned recursive call in line 9 sets <em>C</em><sub>11</sub> = <em>C</em><sub>11</sub> + <em>A</em><sub>11</sub> · <em>B</em><sub>11</sub>, so that <em>C</em><sub>11</sub> accumulates the first of the two terms in equation (4.5) on page 82. Similarly, lines 10–12 cause each of <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub>, and <em>C</em><sub>22</sub> in parallel to accumulate the first of the two terms in equations (4.6)–(4.8), respectively. Line 13 sets the submatrix <em>D</em><sub>11</sub> to the submatrix product <em>A</em><sub>12</sub> · <em>B</em><sub>21</sub>, so that <em>D</em><sub>11</sub> equals the second of the two terms in equation (4.5). Lines 14–16 set each of <em>D</em><sub>12</sub>, <em>D</em><sub>21</sub>, and <em>D</em><sub>22</sub> in parallel to the second of the two terms in equations (4.6)–(4.8), respectively. The <strong>sync</strong> statement in line 17 ensures that all the spawned submatrix products in lines 9–16 have been computed, after which the doubly nested <strong>parallel for</strong> loops in lines 18–20 add the elements of <em>D</em> to the corresponding elements of <em>C</em>.
 
 <a id="b9"></a>
 
@@ -82,7 +82,7 @@ Let’s analyze the P-MATRIX-MULTIPLY-RECURSIVE procedure. We start by analyzing
 
 <a id="b12"></a>
 
-by case 1 of the master theorem ([Theorem 4.1](clrs-4-5.md#b8)). Not surprisingly, the work of this parallel algorithm is asymptotically the same as the running time of the procedure MATRIX-MULTIPLY on page 81, with its triply nested loops.
+by case 1 of the master theorem ([Theorem 4.1](clrs-4-5.md#b8)). Not surprisingly, the work of this parallel algorithm is asymptotically the same as the running time of the procedure [MATRIX-MULTIPLY](clrs-4-1.md#b4), with its triply nested loops.
 
 <a id="b13"></a>
 

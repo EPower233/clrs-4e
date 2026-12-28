@@ -1,6 +1,6 @@
 # 34.5 NP-complete problems
 
-原版第 1391–1415 页 · [中文](../zh/clrs-34-5.md) · [目录](../目录.md)
+Source pages 1391–1415 · [中文](../zh/clrs-34-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 34.5 NP完全问题 · 第 652 页
 
@@ -288,7 +288,7 @@ Now we show that the transformation from graph <em>G</em> to <em>G</em>′ is a 
 
 <a id="b70"></a>
 
-Suppose that <em>G</em> = (<em>V</em>, <em>E</em>) has a vertex cover <em>V</em><sup>\*</sup> ⊆ <em>V</em>, where |<em>V</em><sup>\*</sup>| = <em>k</em>. Let <em>V</em><sup>\*</sup> = {<em>u</em><sub>1</sub>, <em>u</em><sub>2</sub>, … , <em>u</em><sub><em>k</em></sub>}. As [Figure 34.17](clrs-34-5.md#b59) shows, we can construct a hamiltonian cycle in <em>G</em>′ by including the following edges<sup>11</sup> for each vertex <em>u</em><sub><em>j</em></sub> ∈ <em>V</em><sup>\*</sup>. Start by including edges {(\[u<sub>j</sub>, u<sub>j</sub><sup>(i)</sup>, 6\], \[u<sub>j</sub>, u<sub>j</sub><sup>(i+1)</sup>, 1\]) : 1 ≤ i ≤ degree(u<sub>j</sub>) − 1}, which connect all gadgets corresponding to edges incident on <em>u</em><sub><em>j</em></sub>. Also include the edges within these gadgets as [Figures 34.16(b)–(d)](clrs-34-5.md#b46) show, depending on whether the edge is covered by one or two vertices in <em>V</em><sup>\*</sup>. The hamiltonian cycle also includes the edges
+Suppose that <em>G</em> = (<em>V</em>, <em>E</em>) has a vertex cover <em>V</em><sup>\*</sup> ⊆ <em>V</em>, where |<em>V</em><sup>\*</sup>| = <em>k</em>. Let <em>V</em><sup>\*</sup> = {<em>u</em><sub>1</sub>, <em>u</em><sub>2</sub>, … , <em>u</em><sub><em>k</em></sub>}. As [Figure 34.17](clrs-34-5.md#b59) shows, we can construct a hamiltonian cycle in <em>G</em>′ by including the following edges[<sup>11</sup>](clrs-34-notes.md#b13) for each vertex <em>u</em><sub><em>j</em></sub> ∈ <em>V</em><sup>\*</sup>. Start by including edges {(\[u<sub>j</sub>, u<sub>j</sub><sup>(i)</sup>, 6\], \[u<sub>j</sub>, u<sub>j</sub><sup>(i+1)</sup>, 1\]) : 1 ≤ i ≤ degree(u<sub>j</sub>) − 1}, which connect all gadgets corresponding to edges incident on <em>u</em><sub><em>j</em></sub>. Also include the edges within these gadgets as [Figures 34.16(b)–(d)](clrs-34-5.md#b46) show, depending on whether the edge is covered by one or two vertices in <em>V</em><sup>\*</sup>. The hamiltonian cycle also includes the edges
 
 <a id="b71"></a>
 
@@ -456,7 +456,7 @@ Simple inspection of [Figure 34.19](clrs-34-5.md#b103) demonstrates that all <em
 
 <a id="b111"></a>
 
-The greatest sum of digits in any one digit position is 6, which occurs in the digits labeled by clauses (three 1s from the <em>v</em><sub><em>i</em></sub> and v′<sub>i</sub> values, plus 1 and 2 from the <em>s</em><sub><em>j</em></sub> and s′<sub>j</sub> values). Interpreting these numbers in base 10, therefore, no carries can occur from lower digits to higher digits.<sup>12</sup>
+The greatest sum of digits in any one digit position is 6, which occurs in the digits labeled by clauses (three 1s from the <em>v</em><sub><em>i</em></sub> and v′<sub>i</sub> values, plus 1 and 2 from the <em>s</em><sub><em>j</em></sub> and s′<sub>j</sub> values). Interpreting these numbers in base 10, therefore, no carries can occur from lower digits to higher digits.[<sup>12</sup>](clrs-34-notes.md#b14)
 
 <a id="b112"></a>
 

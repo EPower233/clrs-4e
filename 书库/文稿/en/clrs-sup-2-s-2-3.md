@@ -1,6 +1,6 @@
 # Solution to Problem 2-3
 
-原版第 41–42 页 · [中文](../zh/clrs-sup-2-s-2-3.md) · [目录](../目录.md)
+Source pages 41–42 · [中文](../zh/clrs-sup-2-s-2-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

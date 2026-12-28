@@ -1,6 +1,6 @@
 # References 51–100
 
-原版第 1576–1578 页 · [中文](../zh/clrs-bibliography-51.md) · [目录](../目录.md)
+Source pages 1576–1578 · [中文](../zh/clrs-bibliography-51.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

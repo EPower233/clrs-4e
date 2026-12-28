@@ -1,6 +1,6 @@
 # 32.3 String matching with finite automata
 
-原版第 1247–1257 页 · [中文](../zh/clrs-32-3.md) · [目录](../目录.md)
+Source pages 1247–1257 · [中文](../zh/clrs-32-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 32.3 利用有限自动机进行字符串匹配 · 第 597 页
 
@@ -245,7 +245,7 @@ By [Theorem 32.4](clrs-32-3.md#b46), if the machine enters state <em>q</em> on l
 
 <a id="b55"></a>
 
-The procedure COMPUTE-TRANSITION-FUNCTION on the following page computes the transition function <em>δ</em> from a given pattern <em>P</em>\[1:<em>m</em>\]. It computes <em>δ</em>(<em>q</em>, <em>a</em>) in a straightforward manner according to its definition in equation (32.4). The nested loops beginning on lines 1 and 2 consider all states <em>q</em> and all characters <em>a</em>, and lines 3–6 set <em>δ</em>(<em>q</em>, <em>a</em>) to be the largest <em>k</em> such that <em>P</em>\[:<em>k</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em>. The code starts with the largest conceivable value of <em>k</em>, which is <em>q</em>+1, unless <em>q</em> = <em>m</em>, in which case <em>k</em> cannot be larger than <em>m</em>. It then decreases <em>k</em> until <em>P</em>\[:<em>k</em>\] is a suffix of <em>P</em>\[:<em>q</em>\]<em>a</em>, which must eventually occur, since <em>P</em>\[:0\] = <em>ε</em> is a suffix of every string.
+The procedure [COMPUTE-TRANSITION-FUNCTION](clrs-32-3.md#b56) computes the transition function <em>δ</em> from a given pattern <em>P</em>\[1:<em>m</em>\]. It computes <em>δ</em>(<em>q</em>, <em>a</em>) in a straightforward manner according to its definition in equation (32.4). The nested loops beginning on lines 1 and 2 consider all states <em>q</em> and all characters <em>a</em>, and lines 3–6 set <em>δ</em>(<em>q</em>, <em>a</em>) to be the largest <em>k</em> such that <em>P</em>\[:<em>k</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em>. The code starts with the largest conceivable value of <em>k</em>, which is <em>q</em>+1, unless <em>q</em> = <em>m</em>, in which case <em>k</em> cannot be larger than <em>m</em>. It then decreases <em>k</em> until <em>P</em>\[:<em>k</em>\] is a suffix of <em>P</em>\[:<em>q</em>\]<em>a</em>, which must eventually occur, since <em>P</em>\[:0\] = <em>ε</em> is a suffix of every string.
 
 <a id="b56"></a>
 

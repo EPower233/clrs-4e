@@ -1,6 +1,6 @@
 # Solution to Problem 22-1
 
-原版第 331–332 页 · [中文](../zh/clrs-sup-3-s-22-1.md) · [目录](../目录.md)
+Source pages 331–332 · [中文](../zh/clrs-sup-3-s-22-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

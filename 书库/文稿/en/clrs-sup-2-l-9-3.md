@@ -1,6 +1,6 @@
 # Selection in expected linear time
 
-原版第 196–199 页 · [中文](../zh/clrs-sup-2-l-9-3.md) · [目录](../目录.md)
+Source pages 196–199 · [中文](../zh/clrs-sup-2-l-9-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

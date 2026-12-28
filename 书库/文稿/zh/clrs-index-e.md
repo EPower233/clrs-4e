@@ -244,7 +244,7 @@ ENQUEUE, [257](clrs-10-1.md#b32)
 
 <a id="b60"></a>
 
-EUCLID, [912](clrs-31-2.md#b12)
+EUCLID, [912](clrs-31-2.md#b17)
 
 <a id="b61"></a>
 
@@ -296,7 +296,7 @@ EUCLID, [912](clrs-31-2.md#b12)
 
 <a id="b73"></a>
 
-EXACT-SUBSET-SUM, [1125](clrs-35-4.md#b41)
+EXACT-SUBSET-SUM, [1125](clrs-35-5.md#b5)
 
 <a id="b74"></a>
 
@@ -376,11 +376,11 @@ EXTENDED-BOTTOM-UP-CUT-ROD, [372](clrs-14-1.md#b58)
 
 <a id="b93"></a>
 
-EXTENDED-EUCLID, [914](clrs-31-2.md#b30)
+EXTENDED-EUCLID, [914](clrs-31-2.md#b42)
 
 <a id="b94"></a>
 
-EXTEND-SHORTEST-PATHS, [650](clrs-23-1.md#b14)
+EXTEND-SHORTEST-PATHS, [650](clrs-23-1.md#b19)
 
 <a id="b95"></a>
 
@@ -412,8 +412,8 @@ EXTEND-SHORTEST-PATHS, [650](clrs-23-1.md#b14)
 
 <a id="b102"></a>
 
-EXTRACT-MAX, [173](clrs-6-5.md#b0)–[174](clrs-6-5.md#b8)
+EXTRACT-MAX, [173](clrs-6-5.md#b4)–[174](clrs-6-5.md#b12)
 
 <a id="b103"></a>
 
-EXTRACT-MIN, [173](clrs-6-5.md#b0)
+EXTRACT-MIN, [173](clrs-6-5.md#b7)

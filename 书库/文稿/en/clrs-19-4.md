@@ -1,6 +1,6 @@
 # ★ 19.4 Analysis of union by rank with path compression
 
-原版第 697–709 页 · [中文](../zh/clrs-19-4.md) · [目录](../目录.md)
+Source pages 697–709 · [中文](../zh/clrs-19-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 21.4 带路径压缩的按秩合并的分析 · 第 345 页
 
@@ -132,7 +132,7 @@ For all nodes <em>x</em>, we have <em>x</em>.<em>rank</em> ≤ <em>x</em>.<em>p<
 
 <a id="b30"></a>
 
-<strong><em>Proof</em></strong> The proof is a straightforward induction on the number of operations, using the implementations of MAKE-SET, UNION, and FIND-SET that appear on page 530, and is left as [Exercise 19.4-1](clrs-19-4.md#b119). ▪
+<strong><em>Proof</em></strong> The proof is a straightforward induction on the number of operations, using the implementations of [MAKE-SET](clrs-19-3.md#b14), [UNION](clrs-19-3.md#b15), and [FIND-SET](clrs-19-3.md#b17), and is left as [Exercise 19.4-1](clrs-19-4.md#b119). ▪
 
 <a id="b31"></a>
 

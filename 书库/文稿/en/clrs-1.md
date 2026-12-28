@@ -1,6 +1,6 @@
 # 1 The Role of Algorithms in Computing
 
-原版第 28 页 · [中文](../zh/clrs-1.md) · [目录](../目录.md)
+Source page 28 · [中文](../zh/clrs-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第1章 算法在计算中的作用 · 第 17 页
 

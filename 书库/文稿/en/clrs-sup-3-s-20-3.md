@@ -1,6 +1,6 @@
 # Solution to Problem 20-3
 
-原版第 300–303 页 · [中文](../zh/clrs-sup-3-s-20-3.md) · [目录](../目录.md)
+Source pages 300–303 · [中文](../zh/clrs-sup-3-s-20-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

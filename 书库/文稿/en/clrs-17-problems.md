@@ -1,6 +1,6 @@
 # Problems
 
-原版第 653 页 · [中文](../zh/clrs-17-problems.md) · [目录](../目录.md)
+Source page 653 · [中文](../zh/clrs-17-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Solution to Problem 15-2
 
-原版第 234–235 页 · [中文](../zh/clrs-sup-3-s-15-2.md) · [目录](../目录.md)
+Source pages 234–235 · [中文](../zh/clrs-sup-3-s-15-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

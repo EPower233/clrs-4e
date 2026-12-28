@@ -1,6 +1,6 @@
 # 25 Matchings in Bipartite Graphs
 
-原版第 911–912 页 · [中文](../zh/clrs-25.md) · [目录](../目录.md)
+Source pages 911–912 · [中文](../zh/clrs-25.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

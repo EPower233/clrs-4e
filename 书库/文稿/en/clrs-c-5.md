@@ -1,6 +1,6 @@
 # ★ C.5 The tails of the binomial distribution
 
-原版第 1543–1552 页 · [中文](../zh/clrs-c-5.md) · [目录](../目录.md)
+Source pages 1543–1552 · [中文](../zh/clrs-c-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · C.5 二项分布的尾部 · 第 719 页
 

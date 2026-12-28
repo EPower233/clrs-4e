@@ -1,6 +1,6 @@
 # Preface
 
-原版第 7–9 页 · [中文](../zh/clrs-sup-3-preface.md) · [目录](../目录.md)
+Source pages 7–9 · [中文](../zh/clrs-sup-3-preface.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

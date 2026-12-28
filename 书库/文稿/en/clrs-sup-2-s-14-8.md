@@ -1,6 +1,6 @@
 # Solution to Problem 14-8
 
-原版第 372–375 页 · [中文](../zh/clrs-sup-2-s-14-8.md) · [目录](../目录.md)
+Source pages 372–375 · [中文](../zh/clrs-sup-2-s-14-8.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # 31.7 The RSA public-key cryptosystem
 
-原版第 1206–1215 页 · [中文](../zh/clrs-31-7.md) · [目录](../目录.md)
+Source pages 1206–1215 · [中文](../zh/clrs-31-7.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 31.7 RSA公钥加密系统 · 第 575 页
 

@@ -1,6 +1,6 @@
 # 30.1 Representing polynomials
 
-原版第 1134–1142 页 · [中文](../zh/clrs-30-1.md) · [目录](../目录.md)
+Source pages 1134–1142 · [中文](../zh/clrs-30-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 30.1 多项式的表示 · 第 542 页
 
@@ -118,7 +118,7 @@ You might want to verify that the right-hand side of equation (30.5) is a polyno
 
 <a id="b26"></a>
 
-Thus, <em>n</em>-point evaluation and interpolation are well-defined inverse operations that transform between the coefficient representation of a polynomial and a point-value representation.<sup>1</sup> The algorithms described above for these problems take Θ(<em>n</em><sup>2</sup>) time.
+Thus, <em>n</em>-point evaluation and interpolation are well-defined inverse operations that transform between the coefficient representation of a polynomial and a point-value representation.[<sup>1</sup>](clrs-30-notes.md#b5) The algorithms described above for these problems take Θ(<em>n</em><sup>2</sup>) time.
 
 <a id="b27"></a>
 

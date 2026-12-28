@@ -1,6 +1,6 @@
 # 12 Binary Search Trees
 
-原版第 418 页 · [中文](../zh/clrs-12.md) · [目录](../目录.md)
+Source page 418 · [中文](../zh/clrs-12.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第12章 二叉搜索树 · 第 175 页
 

@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 253–254 页 · [中文](../zh/clrs-6-notes.md) · [目录](../目录.md)
+Source pages 253–254 · [中文](../zh/clrs-6-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

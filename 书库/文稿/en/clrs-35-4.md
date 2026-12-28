@@ -1,6 +1,6 @@
 # 35.4 Randomization and linear programming
 
-原版第 1443–1449 页 · [中文](../zh/clrs-35-4.md) · [目录](../目录.md)
+Source pages 1443–1449 · [中文](../zh/clrs-35-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 35.4 随机化和线性规划 · 第 675 页
 
@@ -112,7 +112,7 @@ We refer to this linear program as the <strong><em>linear-programming relaxation
 
 <a id="b25"></a>
 
-The procedure APPROX-MIN-WEIGHT-VC on the facing page starts with a solution to the linear-programming relaxation and uses it to construct an approximate solution to the minimum-weight vertex-cover problem. The procedure works as follows. Line 1 initializes the vertex cover to be empty. Line 2 formulates the linear-programming relaxation in lines (35.15)–(35.18) and then solves this linear program. An optimal solution gives each vertex <em>v</em> an associated value <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>), where 0 ≤ <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≤ 1. The procedure uses this value to guide the choice of which vertices to add to the vertex cover <em>C</em> in lines 3–5: the vertex cover <em>C</em> includes vertex <em>v</em> if and only if <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≥ 1/2. In effect, the procedure “rounds” each fractional variable in the solution to the linear-programming relaxation to either 0 or 1 in order to obtain a solution to the 0-1 integer program in lines (35.12)–(35.14). Finally, line 6 returns the vertex cover <em>C</em>.
+The procedure [APPROX-MIN-WEIGHT-VC](clrs-35-4.md#b28) starts with a solution to the linear-programming relaxation and uses it to construct an approximate solution to the minimum-weight vertex-cover problem. The procedure works as follows. Line 1 initializes the vertex cover to be empty. Line 2 formulates the linear-programming relaxation in lines (35.15)–(35.18) and then solves this linear program. An optimal solution gives each vertex <em>v</em> an associated value <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>), where 0 ≤ <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≤ 1. The procedure uses this value to guide the choice of which vertices to add to the vertex cover <em>C</em> in lines 3–5: the vertex cover <em>C</em> includes vertex <em>v</em> if and only if <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≥ 1/2. In effect, the procedure “rounds” each fractional variable in the solution to the linear-programming relaxation to either 0 or 1 in order to obtain a solution to the 0-1 integer program in lines (35.12)–(35.14). Finally, line 6 returns the vertex cover <em>C</em>.
 
 <a id="b26"></a>
 

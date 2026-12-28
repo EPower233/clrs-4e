@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 181–183 页 · [中文](../zh/clrs-4-notes.md) · [目录](../目录.md)
+Source pages 181–183 · [中文](../zh/clrs-4-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

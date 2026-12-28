@@ -1,6 +1,6 @@
 # Direct-address tables
 
-原版第 110 页 · [中文](../zh/clrs-sup-1-l-11-2.md) · [目录](../目录.md)
+Source page 110 · [中文](../zh/clrs-sup-1-l-11-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

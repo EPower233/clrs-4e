@@ -1,6 +1,6 @@
 # The subset-sum problem
 
-原版第 729–734 页 · [中文](../zh/clrs-sup-2-l-35-6.md) · [目录](../目录.md)
+Source pages 729–734 · [中文](../zh/clrs-sup-2-l-35-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

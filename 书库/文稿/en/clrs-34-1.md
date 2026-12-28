@@ -1,6 +1,6 @@
 # 34.1 Polynomial time
 
-原版第 1350–1360 页 · [中文](../zh/clrs-34-1.md) · [目录](../目录.md)
+Source pages 1350–1360 · [中文](../zh/clrs-34-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 34.1 多项式时间 · 第 633 页
 
@@ -18,7 +18,7 @@ Recall that we generally regard problems that have polynomial-time solutions as 
 
 <a id="b3"></a>
 
-2\. For many reasonable models of computation, a problem that can be solved in polynomial time in one model can be solved in polynomial time in another. For example, the class of problems solvable in polynomial time by the serial random-access machine used throughout most of this book is the same as the class of problems solvable in polynomial time on abstract Turing machines.<sup>2</sup> It is also the same as the class of problems solvable in polynomial time on a parallel computer when the number of processors grows polynomially with the input size.
+2\. For many reasonable models of computation, a problem that can be solved in polynomial time in one model can be solved in polynomial time in another. For example, the class of problems solvable in polynomial time by the serial random-access machine used throughout most of this book is the same as the class of problems solvable in polynomial time on abstract Turing machines.[<sup>2</sup>](clrs-34-notes.md#b4) It is also the same as the class of problems solvable in polynomial time on a parallel computer when the number of processors grows polynomially with the input size.
 
 <a id="b4"></a>
 
@@ -42,11 +42,11 @@ This formulation of an abstract problem is more general than necessary for our p
 
 <a id="b9"></a>
 
-In order for a computer program to solve an abstract problem, its problem instances must appear in a way that the program understands. An <strong><em>encoding</em></strong> of a set <em>S</em> of abstract objects is a mapping <em>e</em> from <em>S</em> to the set of binary strings.<sup>3</sup> For example, we are all familiar with encoding the natural numbers ℕ = {0, 1, 2, 3, 4,…} as the strings {0, 1, 10, 11, 100, …}. Using this encoding, <em>e</em>(17) = 10001. If you have looked at computer representations of keyboard characters, you probably have seen the ASCII code, where, for example, the encoding of `A` is 01000001. You can encode a compound object as a binary string by combining the representations of its constituent parts. Polygons, graphs, functions, ordered pairs, programs—all can be encoded as binary strings.
+In order for a computer program to solve an abstract problem, its problem instances must appear in a way that the program understands. An <strong><em>encoding</em></strong> of a set <em>S</em> of abstract objects is a mapping <em>e</em> from <em>S</em> to the set of binary strings.[<sup>3</sup>](clrs-34-notes.md#b5) For example, we are all familiar with encoding the natural numbers ℕ = {0, 1, 2, 3, 4,…} as the strings {0, 1, 10, 11, 100, …}. Using this encoding, <em>e</em>(17) = 10001. If you have looked at computer representations of keyboard characters, you probably have seen the ASCII code, where, for example, the encoding of `A` is 01000001. You can encode a compound object as a binary string by combining the representations of its constituent parts. Polygons, graphs, functions, ordered pairs, programs—all can be encoded as binary strings.
 
 <a id="b10"></a>
 
-Thus, a computer algorithm that “solves” some abstract decision problem actually takes an encoding of a problem instance as input. The <strong><em>size</em></strong> of an instance <em>i</em> is just the length of its string, which we denote by |<em>i</em>|. We call a problem whose instance set is the set of binary strings a <strong><em>concrete problem</em></strong>. We say that an algorithm <strong><em>solves</em></strong> a concrete problem in <em>O</em>(<em>T</em> (<em>n</em>)) time if, when it is provided a problem instance <em>i</em> of length <em>n</em> = |<em>i</em>|, the algorithm can produce the solution in <em>O</em>(<em>T</em> (<em>n</em>)) time.<sup>4</sup> A concrete problem is <strong><em>polynomial-time solvable</em></strong>, therefore, if there exists an algorithm to solve it in <em>O</em>(<em>n</em><sup><em>k</em></sup>) time for some constant <em>k</em>.
+Thus, a computer algorithm that “solves” some abstract decision problem actually takes an encoding of a problem instance as input. The <strong><em>size</em></strong> of an instance <em>i</em> is just the length of its string, which we denote by |<em>i</em>|. We call a problem whose instance set is the set of binary strings a <strong><em>concrete problem</em></strong>. We say that an algorithm <strong><em>solves</em></strong> a concrete problem in <em>O</em>(<em>T</em> (<em>n</em>)) time if, when it is provided a problem instance <em>i</em> of length <em>n</em> = |<em>i</em>|, the algorithm can produce the solution in <em>O</em>(<em>T</em> (<em>n</em>)) time.[<sup>4</sup>](clrs-34-notes.md#b6) A concrete problem is <strong><em>polynomial-time solvable</em></strong>, therefore, if there exists an algorithm to solve it in <em>O</em>(<em>n</em><sup><em>k</em></sup>) time for some constant <em>k</em>.
 
 <a id="b11"></a>
 
@@ -54,7 +54,7 @@ We can now formally define the <strong><em>complexity class</em> P</strong> as t
 
 <a id="b12"></a>
 
-Encodings map abstract problems to concrete problems. Given an abstract decision problem <em>Q</em> mapping an instance set <em>I</em> to {0, 1}, an encoding <em>e</em> : <em>I</em> → {0, 1}<sup>\*</sup> can induce a related concrete decision problem, which we denote by <em>e</em>(<em>Q</em>).<sup>5</sup> If the solution to an abstract-problem instance <em>i</em> ∈ <em>I</em> is <em>Q</em>(<em>i</em>) ∈ {0, 1}, then the solution to the concrete-problem instance <em>e</em>(<em>i</em>) ∈ {0, 1}<sup>\*</sup> is also <em>Q</em>(<em>i</em>). As a technicality, some binary strings might represent no meaningful abstract-problem instance. For convenience, assume that any such string maps arbitrarily to 0. Thus, the concrete problem produces the same solutions as the abstract problem on binary-string instances that represent the encodings of abstract-problem instances.
+Encodings map abstract problems to concrete problems. Given an abstract decision problem <em>Q</em> mapping an instance set <em>I</em> to {0, 1}, an encoding <em>e</em> : <em>I</em> → {0, 1}<sup>\*</sup> can induce a related concrete decision problem, which we denote by <em>e</em>(<em>Q</em>).[<sup>5</sup>](clrs-34-notes.md#b7) If the solution to an abstract-problem instance <em>i</em> ∈ <em>I</em> is <em>Q</em>(<em>i</em>) ∈ {0, 1}, then the solution to the concrete-problem instance <em>e</em>(<em>i</em>) ∈ {0, 1}<sup>\*</sup> is also <em>Q</em>(<em>i</em>). As a technicality, some binary strings might represent no meaningful abstract-problem instance. For convenience, assume that any such string maps arbitrarily to 0. Thus, the concrete problem produces the same solutions as the abstract problem on binary-string instances that represent the encodings of abstract-problem instances.
 
 <a id="b13"></a>
 
@@ -66,7 +66,7 @@ The encoding of an abstract problem matters quite a bit to how we understand pol
 
 <a id="b15"></a>
 
-We say that a function <em>f</em> : {0, 1}<sup>\*</sup> → {0, 1}<sup>\*</sup> is <strong><em>polynomial-time computable</em></strong> if there exists a polynomial-time algorithm <em>A</em> that, given any input <em>x</em> ∈ {0, 1}<sup>\*</sup>, produces as output <em>f</em> (<em>x</em>). For some set <em>I</em> of problem instances, we say that two encodings <em>e</em><sub>1</sub> and <em>e</em><sub>2</sub> are <strong><em>polynomially related</em></strong> if there exist two polynomial-time computable functions <em>f</em><sub>12</sub> and <em>f</em><sub>21</sub> such that for any <em>i</em> ∈ <em>I</em>, we have <em>f</em><sub>12</sub>(<em>e</em><sub>1</sub>(<em>i</em>)) = <em>e</em><sub>2</sub>(<em>i</em>) and <em>f</em><sub>21</sub>(<em>e</em><sub>2</sub>(<em>i</em>)) = <em>e</em><sub>1</sub>(<em>i</em>).<sup>6</sup> That is, a polynomial-time algorithm can compute the encoding <em>e</em><sub>2</sub>(<em>i</em>) from the encoding <em>e</em><sub>1</sub>(<em>i</em>), and vice versa. If two encodings <em>e</em><sub>1</sub> and <em>e</em><sub>2</sub> of an abstract problem are polynomially related, whether the problem is polynomial-time solvable or not is independent of which encoding we use, as the following lemma shows.
+We say that a function <em>f</em> : {0, 1}<sup>\*</sup> → {0, 1}<sup>\*</sup> is <strong><em>polynomial-time computable</em></strong> if there exists a polynomial-time algorithm <em>A</em> that, given any input <em>x</em> ∈ {0, 1}<sup>\*</sup>, produces as output <em>f</em> (<em>x</em>). For some set <em>I</em> of problem instances, we say that two encodings <em>e</em><sub>1</sub> and <em>e</em><sub>2</sub> are <strong><em>polynomially related</em></strong> if there exist two polynomial-time computable functions <em>f</em><sub>12</sub> and <em>f</em><sub>21</sub> such that for any <em>i</em> ∈ <em>I</em>, we have <em>f</em><sub>12</sub>(<em>e</em><sub>1</sub>(<em>i</em>)) = <em>e</em><sub>2</sub>(<em>i</em>) and <em>f</em><sub>21</sub>(<em>e</em><sub>2</sub>(<em>i</em>)) = <em>e</em><sub>1</sub>(<em>i</em>).[<sup>6</sup>](clrs-34-notes.md#b8) That is, a polynomial-time algorithm can compute the encoding <em>e</em><sub>2</sub>(<em>i</em>) from the encoding <em>e</em><sub>1</sub>(<em>i</em>), and vice versa. If two encodings <em>e</em><sub>1</sub> and <em>e</em><sub>2</sub> of an abstract problem are polynomially related, whether the problem is polynomial-time solvable or not is independent of which encoding we use, as the following lemma shows.
 
 <a id="b16"></a>
 
@@ -154,7 +154,7 @@ As an example, the language PATH can be accepted in polynomial time. One polynom
 
 <a id="b37"></a>
 
-We can informally define a <strong><em>complexity class</em></strong> as a set of languages, membership in which is determined by a <strong><em>complexity measure</em></strong>, such as running time, of an algorithm that determines whether a given string <em>x</em> belongs to language <em>L</em>. The actual definition of a complexity class is somewhat more technical.<sup>7</sup>
+We can informally define a <strong><em>complexity class</em></strong> as a set of languages, membership in which is determined by a <strong><em>complexity measure</em></strong>, such as running time, of an algorithm that determines whether a given string <em>x</em> belongs to language <em>L</em>. The actual definition of a complexity class is somewhat more technical.[<sup>7</sup>](clrs-34-notes.md#b9)
 
 <a id="b38"></a>
 

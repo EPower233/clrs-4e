@@ -1,6 +1,6 @@
 # Solution to Exercise 11.1-4
 
-原版第 261 页 · [中文](../zh/clrs-sup-2-s-11-1-4.md) · [目录](../目录.md)
+Source page 261 · [中文](../zh/clrs-sup-2-s-11-1-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

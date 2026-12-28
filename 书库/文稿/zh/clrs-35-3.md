@@ -52,7 +52,7 @@ $$
 
 <a id="b10"></a>
 
-对页的过程 GREEDY-SET-COVER 采用的贪心方法是，在每个阶段选取集合 <em>S</em>，使其覆盖的尚未被覆盖的元素尽可能多。在[图 35.3](clrs-35-3.md#b11) 的例子中，GREEDY-SET-COVER 依次把集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub> 和 <em>S</em><sub>5</sub> 加入 𝒞，最后再加入 <em>S</em><sub>3</sub> 或 <em>S</em><sub>6</sub>。
+过程 [GREEDY-SET-COVER](clrs-35-3.md#b13) 采用的贪心方法是，在每个阶段选取集合 <em>S</em>，使其覆盖的尚未被覆盖的元素尽可能多。在[图 35.3](clrs-35-3.md#b11) 的例子中，GREEDY-SET-COVER 依次把集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub> 和 <em>S</em><sub>5</sub> 加入 𝒞，最后再加入 <em>S</em><sub>3</sub> 或 <em>S</em><sub>6</sub>。
 
 <a id="b11"></a>
 

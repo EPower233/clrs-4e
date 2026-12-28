@@ -1,6 +1,6 @@
 # A Summations
 
-原版第 1469 页 · [中文](../zh/clrs-a.md) · [目录](../目录.md)
+Source page 1469 · [中文](../zh/clrs-a.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 附录A 求和 · 第 686 页
 

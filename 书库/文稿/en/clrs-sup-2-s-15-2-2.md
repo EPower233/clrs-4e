@@ -1,6 +1,6 @@
 # Solution to Exercise 15.2-2
 
-原版第 403–404 页 · [中文](../zh/clrs-sup-2-s-15-2-2.md) · [目录](../目录.md)
+Source pages 403–404 · [中文](../zh/clrs-sup-2-s-15-2-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

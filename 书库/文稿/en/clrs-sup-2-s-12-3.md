@@ -1,6 +1,6 @@
 # Solution to Problem 12-3
 
-原版第 290–292 页 · [中文](../zh/clrs-sup-2-s-12-3.md) · [目录](../目录.md)
+Source pages 290–292 · [中文](../zh/clrs-sup-2-s-12-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

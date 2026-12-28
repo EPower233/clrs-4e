@@ -1,6 +1,6 @@
 # 15.4 Offline caching
 
-原版第 581–590 页 · [中文](../zh/clrs-15-4.md) · [目录](../目录.md)
+Source pages 581–590 · [中文](../zh/clrs-15-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

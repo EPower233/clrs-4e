@@ -1,6 +1,6 @@
 # 21 Minimum Spanning Trees
 
-原版第 762–763 页 · [中文](../zh/clrs-21.md) · [目录](../目录.md)
+Source pages 762–763 · [中文](../zh/clrs-21.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第23章 最小生成树 · 第 376 页
 
@@ -20,7 +20,7 @@ $$
 
 <a id="b3"></a>
 
-is minimized. Since <em>T</em> is acyclic and connects all of the vertices, it must form a tree, which we call a <strong><em>spanning tree</em></strong> since it “spans” the graph <em>G</em>. We call the problem of determining the tree <em>T</em> the <strong><em>minimum-spanning-tree problem</em></strong>.<sup>1</sup> [Figure 21.1](clrs-21.md#b5) shows an example of a connected graph and a minimum spanning tree.
+is minimized. Since <em>T</em> is acyclic and connects all of the vertices, it must form a tree, which we call a <strong><em>spanning tree</em></strong> since it “spans” the graph <em>G</em>. We call the problem of determining the tree <em>T</em> the <strong><em>minimum-spanning-tree problem</em></strong>.[<sup>1</sup>](clrs-21-notes.md#b6) [Figure 21.1](clrs-21.md#b5) shows an example of a connected graph and a minimum spanning tree.
 
 <a id="b4"></a>
 

@@ -41,7 +41,7 @@ QUICKSORT(A, p, r)
 
 <a id="b7"></a>
 
-算法的关键是下一页的 PARTITION 过程。它原址重排子数组 <em>A</em>\[<em>p</em> : <em>r</em>\]，返回划分后两部分之间分界点的下标。
+算法的关键是 [PARTITION](clrs-7-1.md#b9) 过程。它原址重排子数组 <em>A</em>\[<em>p</em> : <em>r</em>\]，返回划分后两部分之间分界点的下标。
 
 <a id="b8"></a>
 

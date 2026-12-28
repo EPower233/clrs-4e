@@ -1,6 +1,6 @@
 # 8.4 Bucket sort
 
-原版第 297–301 页 · [中文](../zh/clrs-8-4.md) · [目录](../目录.md)
+Source pages 297–301 · [中文](../zh/clrs-8-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 8.4 桶排序 · 第 126 页
 
@@ -14,7 +14,7 @@ Bucket sort divides the interval \[0, 1) into <em>n</em> equal-sized subinterval
 
 <a id="b2"></a>
 
-The BUCKET-SORT procedure on the next page assumes that the input is an array <em>A</em>\[1 : <em>n</em>\] and that each element <em>A</em>\[<em>i</em>\] in the array satisfies 0 ≤ <em>A</em>\[<em>i</em>\] &lt; 1. The code requires an auxiliary array <em>B</em>\[0 : <em>n</em> – 1\] of linked lists (buckets) and assumes that there is a mechanism for maintaining such lists. ([Section 10.2](clrs-10-2.md) describes how to implement basic operations on linked lists.) [Figure 8.4](clrs-8-4.md#b3) shows the operation of bucket sort on an input array of 10 numbers.
+The [BUCKET-SORT](clrs-8-4.md#b5) procedure assumes that the input is an array <em>A</em>\[1 : <em>n</em>\] and that each element <em>A</em>\[<em>i</em>\] in the array satisfies 0 ≤ <em>A</em>\[<em>i</em>\] &lt; 1. The code requires an auxiliary array <em>B</em>\[0 : <em>n</em> – 1\] of linked lists (buckets) and assumes that there is a mechanism for maintaining such lists. ([Section 10.2](clrs-10-2.md) describes how to implement basic operations on linked lists.) [Figure 8.4](clrs-8-4.md#b3) shows the operation of bucket sort on an input array of 10 numbers.
 
 <a id="b3"></a>
 

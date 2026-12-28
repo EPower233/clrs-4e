@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 654 页 · [中文](../zh/clrs-17-notes.md) · [目录](../目录.md)
+Source page 654 · [中文](../zh/clrs-17-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

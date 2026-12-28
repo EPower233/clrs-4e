@@ -1,6 +1,6 @@
 # Priority queues
 
-原版第 69–72 页 · [中文](../zh/clrs-sup-1-l-6-6.md) · [目录](../目录.md)
+Source pages 69–72 · [中文](../zh/clrs-sup-1-l-6-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

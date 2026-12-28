@@ -1,6 +1,6 @@
 # Solution to Problem 32-2
 
-原版第 714–715 页 · [中文](../zh/clrs-sup-2-s-32-2.md) · [目录](../目录.md)
+Source pages 714–715 · [中文](../zh/clrs-sup-2-s-32-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

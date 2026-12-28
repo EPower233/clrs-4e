@@ -1,6 +1,6 @@
 # Problems
 
-原版第 679–681 页 · [中文](../zh/clrs-18-problems.md) · [目录](../目录.md)
+Source pages 679–681 · [中文](../zh/clrs-18-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

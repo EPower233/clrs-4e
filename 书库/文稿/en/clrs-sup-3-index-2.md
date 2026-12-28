@@ -1,6 +1,6 @@
 # Exercise 6.1-4 – Exercise 12.1-3
 
-原版第 412 页 · [中文](../zh/clrs-sup-3-index-2.md) · [目录](../目录.md)
+Source page 412 · [中文](../zh/clrs-sup-3-index-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

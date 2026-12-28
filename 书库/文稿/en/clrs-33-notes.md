@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1340–1342 页 · [中文](../zh/clrs-33-notes.md) · [目录](../目录.md)
+Source pages 1340–1342 · [中文](../zh/clrs-33-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # 11.4 Open addressing
 
-原版第 394–404 页 · [中文](../zh/clrs-11-4.md) · [目录](../目录.md)
+Source pages 394–404 · [中文](../zh/clrs-11-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 11.4 开放寻址法 · 第 165 页
 
@@ -30,7 +30,7 @@ To perform insertion using open addressing, successively examine, or <strong><em
 
 <a id="b6"></a>
 
-Open addressing requires that for every key <em>k</em>, the <strong><em>probe sequence</em></strong> 〈<em>h</em>(<em>k</em>, 0), <em>h</em>(<em>k</em>, 1), …, <em>h</em>(<em>k</em>, <em>m</em> − 1)〉 be a permutation of 〈0, 1, …, <em>m</em> − 1〉, so that every hash-table position is eventually considered as a slot for a new key as the table fills up. The HASH-INSERT procedure on the following page assumes that the elements in the hash table <em>T</em> are keys with no satellite information: the key <em>k</em> is identical to the element containing key <em>k</em>. Each slot contains either a key or NIL (if the slot is empty). The HASH-INSERT procedure takes as input a hash table <em>T</em> and a key <em>k</em> that is assumed to be not already present in the hash table. It either returns the slot number where it stores key <em>k</em> or flags an error because the hash table is already full.
+Open addressing requires that for every key <em>k</em>, the <strong><em>probe sequence</em></strong> 〈<em>h</em>(<em>k</em>, 0), <em>h</em>(<em>k</em>, 1), …, <em>h</em>(<em>k</em>, <em>m</em> − 1)〉 be a permutation of 〈0, 1, …, <em>m</em> − 1〉, so that every hash-table position is eventually considered as a slot for a new key as the table fills up. The [HASH-INSERT](clrs-11-4.md#b7) procedure assumes that the elements in the hash table <em>T</em> are keys with no satellite information: the key <em>k</em> is identical to the element containing key <em>k</em>. Each slot contains either a key or NIL (if the slot is empty). The HASH-INSERT procedure takes as input a hash table <em>T</em> and a key <em>k</em> that is assumed to be not already present in the hash table. It either returns the slot number where it stores key <em>k</em> or flags an error because the hash table is already full.
 
 <a id="b7"></a>
 

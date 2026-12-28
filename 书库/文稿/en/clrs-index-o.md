@@ -1,6 +1,6 @@
 # Index · O
 
-原版第 1648–1650 页 · [中文](../zh/clrs-index-o.md) · [目录](../目录.md)
+Source pages 1648–1650 · [中文](../zh/clrs-index-o.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

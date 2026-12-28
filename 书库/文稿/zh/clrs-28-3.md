@@ -348,7 +348,7 @@ $$
 
 <a id="b79"></a>
 
-<strong>[图 28.4](clrs-28-3.md#b78)</strong> 用形如 <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup> + <em>c</em><sub>4</sub> sin(2<em>πx</em>) + <em>c</em><sub>5</sub> cos(2<em>πx</em>) 的曲线，对 1990 年[<sup>1</sup>](clrs-28-notes.md#b3)至 2019 年在夏威夷冒纳罗亚山测得的二氧化碳浓度进行最小二乘拟合，其中 <em>x</em> 表示从 1990 年起经过的年数。这条曲线就是著名的“基林曲线”，展示了如何使用非多项式公式进行曲线拟合。正弦项和余弦项可以模拟 CO<sub>2</sub> 浓度的季节性变化。红色曲线表示实测的 CO<sub>2</sub> 浓度。用黑色表示的最佳拟合曲线的表达式为 352.83 + 1.39<em>x</em> + 0.02<em>x</em><sup>2</sup> + 2.83 sin(2<em>πx</em>) − 0.94 cos(2<em>πx</em>)。
+<strong>[图 28.4](clrs-28-3.md#b78)</strong> 用形如 <em>c</em><sub>1</sub> + <em>c</em><sub>2</sub><em>x</em> + <em>c</em><sub>3</sub><em>x</em><sup>2</sup> + <em>c</em><sub>4</sub> sin(2<em>πx</em>) + <em>c</em><sub>5</sub> cos(2<em>πx</em>) 的曲线，对 1990 年[<sup>1</sup>](clrs-28-notes.md#b5)至 2019 年在夏威夷冒纳罗亚山测得的二氧化碳浓度进行最小二乘拟合，其中 <em>x</em> 表示从 1990 年起经过的年数。这条曲线就是著名的“基林曲线”，展示了如何使用非多项式公式进行曲线拟合。正弦项和余弦项可以模拟 CO<sub>2</sub> 浓度的季节性变化。红色曲线表示实测的 CO<sub>2</sub> 浓度。用黑色表示的最佳拟合曲线的表达式为 352.83 + 1.39<em>x</em> + 0.02<em>x</em><sup>2</sup> + 2.83 sin(2<em>πx</em>) − 0.94 cos(2<em>πx</em>)。
 
 <a id="b80"></a>
 

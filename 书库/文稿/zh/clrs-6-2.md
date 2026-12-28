@@ -6,7 +6,7 @@
 
 <a id="b0"></a>
 
-对页的过程 MAX-HEAPIFY 用于维护最大堆性质。它的输入是一个带有 heap-<em>size</em> 属性的数组 <em>A</em> 和该数组的一个下标 <em>i</em>。调用 MAX-HEAPIFY 时，假定以 LEFT(<em>i</em>) 和 RIGHT(<em>i</em>) 为根的二叉树都是最大堆，但 <em>A</em>\[<em>i</em>\] 可能小于其子结点的值，从而违反最大堆性质。MAX-HEAPIFY 让 <em>A</em>\[<em>i</em>\] 的值在最大堆中“下沉”，使以下标 <em>i</em> 所指结点为根的子树满足最大堆性质。
+过程 [MAX-HEAPIFY](clrs-6-2.md#b4) 用于维护最大堆性质。它的输入是一个带有 heap-<em>size</em> 属性的数组 <em>A</em> 和该数组的一个下标 <em>i</em>。调用 MAX-HEAPIFY 时，假定以 LEFT(<em>i</em>) 和 RIGHT(<em>i</em>) 为根的二叉树都是最大堆，但 <em>A</em>\[<em>i</em>\] 可能小于其子结点的值，从而违反最大堆性质。MAX-HEAPIFY 让 <em>A</em>\[<em>i</em>\] 的值在最大堆中“下沉”，使以下标 <em>i</em> 所指结点为根的子树满足最大堆性质。
 
 <a id="b1"></a>
 

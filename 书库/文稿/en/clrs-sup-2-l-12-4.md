@@ -1,6 +1,6 @@
 # Insertion and deletion
 
-原版第 275–279 页 · [中文](../zh/clrs-sup-2-l-12-4.md) · [目录](../目录.md)
+Source pages 275–279 · [中文](../zh/clrs-sup-2-l-12-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

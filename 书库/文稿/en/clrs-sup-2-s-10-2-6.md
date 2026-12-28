@@ -1,6 +1,6 @@
 # Solution to Exercise 10.2-6
 
-原版第 233–235 页 · [中文](../zh/clrs-sup-2-s-10-2-6.md) · [目录](../目录.md)
+Source pages 233–235 · [中文](../zh/clrs-sup-2-s-10-2-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

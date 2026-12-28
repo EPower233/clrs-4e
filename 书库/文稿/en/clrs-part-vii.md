@@ -1,6 +1,6 @@
 # Introduction
 
-原版第 965–968 页 · [中文](../zh/clrs-part-vii.md) · [目录](../目录.md)
+Source pages 965–968 · [中文](../zh/clrs-part-vii.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

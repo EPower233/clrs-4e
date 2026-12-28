@@ -1,6 +1,6 @@
 # Interval trees
 
-原版第 207–210 页 · [中文](../zh/clrs-sup-1-l-17-4.md) · [目录](../目录.md)
+Source pages 207–210 · [中文](../zh/clrs-sup-1-l-17-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

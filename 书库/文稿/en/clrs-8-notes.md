@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 310–311 页 · [中文](../zh/clrs-8-notes.md) · [目录](../目录.md)
+Source pages 310–311 · [中文](../zh/clrs-8-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

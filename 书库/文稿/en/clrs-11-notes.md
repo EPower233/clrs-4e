@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 416–417 页 · [中文](../zh/clrs-11-notes.md) · [目录](../目录.md)
+Source pages 416–417 · [中文](../zh/clrs-11-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

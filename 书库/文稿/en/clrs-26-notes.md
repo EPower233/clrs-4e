@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1023–1024 页 · [中文](../zh/clrs-26-notes.md) · [目录](../目录.md)
+Source pages 1023–1024 · [中文](../zh/clrs-26-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

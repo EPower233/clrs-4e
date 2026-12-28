@@ -1,6 +1,6 @@
 # 14.1 Rod cutting
 
-原版第 482–495 页 · [中文](../zh/clrs-14-1.md) · [目录](../目录.md)
+Source pages 482–495 · [中文](../zh/clrs-14-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 15.1 钢条切割 · 第 218 页
 
@@ -22,7 +22,7 @@ Consider the case when <em>n</em> = 4. [Figure 14.2](clrs-14-1.md#b8) shows all 
 
 <a id="b4"></a>
 
-Serling Enterprises can cut up a rod of length <em>n</em> in 2<sup><em>n</em>−1</sup> different ways, since they have an independent option of cutting, or not cutting, at distance <em>i</em> inches from the left end, for <em>i</em> = 1, 2, …, <em>n</em> − 1.<sup>1</sup> We denote a decomposition into pieces using ordinary additive notation, so that 7 = 2 + 2 + 3 indicates that a rod of length 7 is cut into three pieces—two of length 2 and one of length 3. If an optimal solution cuts the rod into <em>k</em> pieces, for some 1 ≤ <em>k</em> ≤ <em>n</em>, then an optimal decomposition
+Serling Enterprises can cut up a rod of length <em>n</em> in 2<sup><em>n</em>−1</sup> different ways, since they have an independent option of cutting, or not cutting, at distance <em>i</em> inches from the left end, for <em>i</em> = 1, 2, …, <em>n</em> − 1.[<sup>1</sup>](clrs-14-notes.md#b6) We denote a decomposition into pieces using ordinary additive notation, so that 7 = 2 + 2 + 3 indicates that a rod of length 7 is cut into three pieces—two of length 2 and one of length 3. If an optimal solution cuts the rod into <em>k</em> pieces, for some 1 ≤ <em>k</em> ≤ <em>n</em>, then an optimal decomposition
 
 <a id="b5"></a>
 
@@ -107,7 +107,7 @@ In this formulation, an optimal solution embodies the solution to only <em>one</
 
 <a id="b22"></a>
 
-The CUT-ROD procedure on the following page implements the computation implicit in equation (14.2) in a straightforward, top-down, recursive manner. It takes as input an array <em>p</em>\[1 : <em>n</em>\] of prices and an integer <em>n</em>, and it returns the maximum revenue possible for a rod of length <em>n</em>. For length <em>n</em> = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue <em>q</em> to −∞, so that the <strong>for</strong> loop in lines 4–5 correctly computes <em>q</em> = max {<em>p</em><sub><em>i</em></sub> + CUT-ROD(<em>p</em>, <em>n</em> − <em>i</em>) : 1 ≤ <em>i</em> ≤ <em>n</em>}. Line 6 then returns this value. A simple induction on <em>n</em> proves that this answer is equal to the desired answer <em>r</em><sub><em>n</em></sub>, using equation (14.2).
+The [CUT-ROD](clrs-14-1.md#b23) procedure implements the computation implicit in equation (14.2) in a straightforward, top-down, recursive manner. It takes as input an array <em>p</em>\[1 : <em>n</em>\] of prices and an integer <em>n</em>, and it returns the maximum revenue possible for a rod of length <em>n</em>. For length <em>n</em> = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue <em>q</em> to −∞, so that the <strong>for</strong> loop in lines 4–5 correctly computes <em>q</em> = max {<em>p</em><sub><em>i</em></sub> + CUT-ROD(<em>p</em>, <em>n</em> − <em>i</em>) : 1 ≤ <em>i</em> ≤ <em>n</em>}. Line 6 then returns this value. A simple induction on <em>n</em> proves that this answer is equal to the desired answer <em>r</em><sub><em>n</em></sub>, using equation (14.2).
 
 <a id="b23"></a>
 
@@ -185,7 +185,7 @@ There are usually two equivalent ways to implement a dynamic-programming approac
 
 <a id="b39"></a>
 
-The first approach is <strong><em>top-down</em></strong> with <strong><em>memoization</em></strong>.<sup>2</sup> In this approach, you write the procedure recursively in a natural manner, but modified to save the result of each subproblem (usually in an array or hash table). The procedure now first checks to see whether it has previously solved this subproblem. If so, it returns the saved value, saving further computation at this level. If not, the procedure computes the value in the usual manner but also saves it. We say that the recursive procedure has been <strong><em>memoized</em></strong>: it “remembers” what results it has computed previously.
+The first approach is <strong><em>top-down</em></strong> with <strong><em>memoization</em></strong>.[<sup>2</sup>](clrs-14-notes.md#b7) In this approach, you write the procedure recursively in a natural manner, but modified to save the result of each subproblem (usually in an array or hash table). The procedure now first checks to see whether it has previously solved this subproblem. If so, it returns the saved value, saving further computation at this level. If not, the procedure computes the value in the usual manner but also saves it. We say that the recursive procedure has been <strong><em>memoized</em></strong>: it “remembers” what results it has computed previously.
 
 <a id="b40"></a>
 
@@ -197,11 +197,11 @@ These two approaches yield algorithms with the same asymptotic running time, exc
 
 <a id="b42"></a>
 
-The procedures MEMOIZED-CUT-ROD and MEMOIZED-CUT-ROD-AUX on the facing page demonstrate how to memoize the top-down CUT-ROD procedure. The main procedure MEMOIZED-CUT-ROD initializes a new auxiliary array <em>r</em>\[0 : <em>n</em>\] with the value −∞ which, since known revenue values are always nonnegative, is a convenient choice for denoting “unknown.” MEMOIZED-CUT-ROD then calls its helper procedure, MEMOIZED-CUT-ROD-AUX, which is just the memoized version of the exponential-time procedure, CUT-ROD. It first checks in line 1 to see whether the desired value is already known and, if it is, then line 2 returns it. Otherwise, lines 3–7 compute the desired value <em>q</em> in the usual manner, line 8 saves it in <em>r</em>\[<em>n</em>\], and line 9 returns it.
+The procedures [MEMOIZED-CUT-ROD](clrs-14-1.md#b44) and [MEMOIZED-CUT-ROD-AUX](clrs-14-1.md#b45) demonstrate how to memoize the top-down CUT-ROD procedure. The main procedure MEMOIZED-CUT-ROD initializes a new auxiliary array <em>r</em>\[0 : <em>n</em>\] with the value −∞ which, since known revenue values are always nonnegative, is a convenient choice for denoting “unknown.” MEMOIZED-CUT-ROD then calls its helper procedure, MEMOIZED-CUT-ROD-AUX, which is just the memoized version of the exponential-time procedure, CUT-ROD. It first checks in line 1 to see whether the desired value is already known and, if it is, then line 2 returns it. Otherwise, lines 3–7 compute the desired value <em>q</em> in the usual manner, line 8 saves it in <em>r</em>\[<em>n</em>\], and line 9 returns it.
 
 <a id="b43"></a>
 
-The bottom-up version, BOTTOM-UP-CUT-ROD on the next page, is even simpler. Using the bottom-up dynamic-programming approach, BOTTOM-UP-CUT-ROD takes advantage of the natural ordering of the subproblems: a subproblem of size <em>i</em> is “smaller” than a subproblem of size <em>j</em> if <em>i</em> &lt; <em>j</em>. Thus, the procedure solves subproblems of sizes <em>j</em> = 0, 1, …, <em>n</em>, in that order.
+The bottom-up version, [BOTTOM-UP-CUT-ROD](clrs-14-1.md#b46), is even simpler. Using the bottom-up dynamic-programming approach, BOTTOM-UP-CUT-ROD takes advantage of the natural ordering of the subproblems: a subproblem of size <em>i</em> is “smaller” than a subproblem of size <em>j</em> if <em>i</em> &lt; <em>j</em>. Thus, the procedure solves subproblems of sizes <em>j</em> = 0, 1, …, <em>n</em>, in that order.
 
 <a id="b44"></a>
 
@@ -288,11 +288,11 @@ The procedures MEMOIZED-CUT-ROD and BOTTOM-UP-CUT-ROD return the <em>value</em> 
 
 <a id="b58"></a>
 
-Let’s see how to extend the dynamic-programming approach to record not only the optimal <em>value</em> computed for each subproblem, but also a <em>choice</em> that led to the optimal value. With this information, you can readily print an optimal solution. The procedure EXTENDED-BOTTOM-UP-CUT-ROD on the next page computes, for each rod size <em>j</em>, not only the maximum revenue <em>r</em><sub><em>j</em></sub>, but also <em>s</em><sub><em>j</em></sub>, the optimal size of the first piece to cut off. It’s similar to BOTTOM-UP-CUT-ROD, except that it creates the array <em>s</em> in line 1, and it updates <em>s</em>\[<em>j</em>\] in line 8 to hold the optimal size <em>i</em> of the first piece to cut off when solving a subproblem of size <em>j</em>.
+Let’s see how to extend the dynamic-programming approach to record not only the optimal <em>value</em> computed for each subproblem, but also a <em>choice</em> that led to the optimal value. With this information, you can readily print an optimal solution. The procedure [EXTENDED-BOTTOM-UP-CUT-ROD](clrs-14-1.md#b62) computes, for each rod size <em>j</em>, not only the maximum revenue <em>r</em><sub><em>j</em></sub>, but also <em>s</em><sub><em>j</em></sub>, the optimal size of the first piece to cut off. It’s similar to BOTTOM-UP-CUT-ROD, except that it creates the array <em>s</em> in line 1, and it updates <em>s</em>\[<em>j</em>\] in line 8 to hold the optimal size <em>i</em> of the first piece to cut off when solving a subproblem of size <em>j</em>.
 
 <a id="b59"></a>
 
-The procedure PRINT-CUT-ROD-SOLUTION on the following page takes as input an array <em>p</em>\[1 : <em>n</em>\] of prices and a rod size <em>n</em>. It calls EXTENDED-BOTTOM-UP-CUT-ROD to compute the array <em>s</em>\[1 : <em>n</em>\] of optimal first-piece sizes. Then it prints out the complete list of piece sizes in an optimal decomposition of a rod of length <em>n</em>. For the sample price chart appearing in [Figure 14.1](clrs-14-1.md#b6), the call EXTENDED-BOTTOM-UP-CUT-ROD(<em>p</em>, 10) returns the following arrays:
+The procedure [PRINT-CUT-ROD-SOLUTION](clrs-14-1.md#b63) takes as input an array <em>p</em>\[1 : <em>n</em>\] of prices and a rod size <em>n</em>. It calls EXTENDED-BOTTOM-UP-CUT-ROD to compute the array <em>s</em>\[1 : <em>n</em>\] of optimal first-piece sizes. Then it prints out the complete list of piece sizes in an optimal decomposition of a rod of length <em>n</em>. For the sample price chart appearing in [Figure 14.1](clrs-14-1.md#b6), the call EXTENDED-BOTTOM-UP-CUT-ROD(<em>p</em>, 10) returns the following arrays:
 
 <a id="b60"></a>
 

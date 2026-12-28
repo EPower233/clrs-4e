@@ -1,6 +1,6 @@
 # Huffman codes
 
-原版第 182–186 页 · [中文](../zh/clrs-sup-1-l-15-4.md) · [目录](../目录.md)
+Source pages 182–186 · [中文](../zh/clrs-sup-1-l-15-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

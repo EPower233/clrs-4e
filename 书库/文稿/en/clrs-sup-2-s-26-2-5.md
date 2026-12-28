@@ -1,6 +1,6 @@
 # Solution to Exercise 26.2-5
 
-原版第 668–669 页 · [中文](../zh/clrs-sup-2-s-26-2-5.md) · [目录](../目录.md)
+Source pages 668–669 · [中文](../zh/clrs-sup-2-s-26-2-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

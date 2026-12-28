@@ -1,6 +1,6 @@
 # 10.1 Simple array-based data structures: arrays, matrices, stacks, queues
 
-原版第 344–352 页 · [中文](../zh/clrs-10-1.md) · [目录](../目录.md)
+Source pages 344–352 · [中文](../zh/clrs-10-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 10.1 栈和队列 · 第 143 页
 

@@ -1,6 +1,6 @@
 # References 301–350
 
-原版第 1589–1592 页 · [中文](../zh/clrs-bibliography-301.md) · [目录](../目录.md)
+Source pages 1589–1592 · [中文](../zh/clrs-bibliography-301.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

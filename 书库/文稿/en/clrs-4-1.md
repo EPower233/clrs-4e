@@ -1,6 +1,6 @@
 # 4.1 Multiplying square matrices
 
-原版第 125–131 页 · [中文](../zh/clrs-4-1.md) · [目录](../目录.md)
+Source pages 125–131 · [中文](../zh/clrs-4-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

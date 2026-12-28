@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-对页的 COUNTING-SORT 过程以数组 <em>A</em>\[1 : <em>n</em>\]、该数组的规模 <em>n</em> 和 <em>A</em> 中非负整数值的上限 <em>k</em> 为输入。它用数组 <em>B</em>\[1 : <em>n</em>\] 返回排好序的结果，并用数组 <em>C</em> \[0 : <em>k</em>\] 作为临时工作存储区。
+[COUNTING-SORT](clrs-8-2.md#b3) 过程以数组 <em>A</em>\[1 : <em>n</em>\]、该数组的规模 <em>n</em> 和 <em>A</em> 中非负整数值的上限 <em>k</em> 为输入。它用数组 <em>B</em>\[1 : <em>n</em>\] 返回排好序的结果，并用数组 <em>C</em> \[0 : <em>k</em>\] 作为临时工作存储区。
 
 <a id="b3"></a>
 

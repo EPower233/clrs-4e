@@ -1,6 +1,6 @@
 # Chapter 8 overview
 
-原版第 81 页 · [中文](../zh/clrs-sup-1-l-8-1.md) · [目录](../目录.md)
+Source page 81 · [中文](../zh/clrs-sup-1-l-8-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # A.2 Bounding summations
 
-原版第 1475–1483 页 · [中文](../zh/clrs-a-2.md) · [目录](../目录.md)
+Source pages 1475–1483 · [中文](../zh/clrs-a-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · A.2 确定求和时间的界 · 第 688 页
 

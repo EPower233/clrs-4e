@@ -1,6 +1,6 @@
 # 5.2 Indicator random variables
 
-原版第 189–194 页 · [中文](../zh/clrs-5-2.md) · [目录](../目录.md)
+Source pages 189–194 · [中文](../zh/clrs-5-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 5.2 指示器随机变量 · 第 81 页
 

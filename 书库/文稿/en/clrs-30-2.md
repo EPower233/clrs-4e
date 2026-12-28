@@ -1,6 +1,6 @@
 # 30.2 The DFT and FFT
 
-原版第 1142–1152 页 · [中文](../zh/clrs-30-2.md) · [目录](../目录.md)
+Source pages 1142–1152 · [中文](../zh/clrs-30-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 30.2 DFT与FFT · 第 545 页
 
@@ -46,7 +46,7 @@ There are exactly <em>n</em> complex <em>n</em>th roots of unity: <em>e</em><sup
 
 <a id="b10"></a>
 
-is the <strong><em>principal nth root of unity</em></strong>.<sup>2</sup> All other complex <em>n</em>th roots of unity are powers of <em>ω</em><sub><em>n</em></sub>.
+is the <strong><em>principal nth root of unity</em></strong>.[<sup>2</sup>](clrs-30-notes.md#b6) All other complex <em>n</em>th roots of unity are powers of <em>ω</em><sub><em>n</em></sub>.
 
 <a id="b11"></a>
 
@@ -166,7 +166,7 @@ $$
 
 <a id="b38"></a>
 
-of degree-bound <em>n</em> at ω<sub>n</sub><sup>0</sup>, ω<sub>n</sub><sup>1</sup>, ω<sub>n</sub><sup>2</sup>, …, ω<sub>n</sub><sup>n−1</sup> (that is, at the <em>n</em> complex <em>n</em>th roots of unity).<sup>3</sup> The polynomial <em>A</em> is given in coefficient form: <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em>−1</sub>). Let us define the results <em>y</em><sub><em>k</em></sub>, for <em>k</em> = 0, 1, … , <em>n</em> − 1, by
+of degree-bound <em>n</em> at ω<sub>n</sub><sup>0</sup>, ω<sub>n</sub><sup>1</sup>, ω<sub>n</sub><sup>2</sup>, …, ω<sub>n</sub><sup>n−1</sup> (that is, at the <em>n</em> complex <em>n</em>th roots of unity).[<sup>3</sup>](clrs-30-notes.md#b7) The polynomial <em>A</em> is given in coefficient form: <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em>−1</sub>). Let us define the results <em>y</em><sub><em>k</em></sub>, for <em>k</em> = 0, 1, … , <em>n</em> − 1, by
 
 <a id="b39"></a>
 
@@ -228,7 +228,7 @@ and then
 
 <a id="b53"></a>
 
-By the halving lemma, the list of values (30.10) consists not of <em>n</em> distinct values but only of the <em>n</em>/2 complex (<em>n</em>/2)th roots of unity, with each root occurring exactly twice. Therefore, the FFT recursively evaluates the polynomials <em>A</em><sup>even</sup> and <em>A</em><sup>odd</sup> of degree-bound <em>n</em>/2 at the <em>n</em>/2 complex (<em>n</em>/2)th roots of unity. These subproblems have exactly the same form as the original problem, but are half the size, dividing an <em>n</em>-element DFT<sub><em>n</em></sub> computation into two <em>n</em>/2-element DFT<sub><em>n</em>/2</sub> computations. This decomposition is the basis for the FFT procedure on the next page, which computes the DFT of an <em>n</em>-element vector <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, … , <em>a</em><sub><em>n</em>−1</sub>), where <em>n</em> is an exact power of 2.
+By the halving lemma, the list of values (30.10) consists not of <em>n</em> distinct values but only of the <em>n</em>/2 complex (<em>n</em>/2)th roots of unity, with each root occurring exactly twice. Therefore, the FFT recursively evaluates the polynomials <em>A</em><sup>even</sup> and <em>A</em><sup>odd</sup> of degree-bound <em>n</em>/2 at the <em>n</em>/2 complex (<em>n</em>/2)th roots of unity. These subproblems have exactly the same form as the original problem, but are half the size, dividing an <em>n</em>-element DFT<sub><em>n</em></sub> computation into two <em>n</em>/2-element DFT<sub><em>n</em>/2</sub> computations. This decomposition is the basis for the [FFT](clrs-30-2.md#b57) procedure, which computes the DFT of an <em>n</em>-element vector <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, … , <em>a</em><sub><em>n</em>−1</sub>), where <em>n</em> is an exact power of 2.
 
 <a id="b54"></a>
 
@@ -240,7 +240,7 @@ The FFT procedure works as follows. Lines 1–2 represent the base case of the r
 
 <a id="b56"></a>
 
-Lines 5–6 define the coefficient vectors for the polynomials <em>A</em><sup>even</sup> and <em>A</em><sup>odd</sup>. Lines 3, 4, and 12 guarantee that <em>ω</em> is updated properly so that whenever lines 10–11 are executed, ω = ω<sub>n</sub><sup>k</sup>. (Keeping a running value of <em>ω</em> from iteration to iteration saves time over computing ω<sub>n</sub><sup>k</sup> from scratch each time through the <strong>for</strong> loop.<sup>4</sup>) Lines 7–8 perform the recursive DFT<sub><em>n</em>/2</sub> computations, setting, for <em>k</em> = 0, 1, … , <em>n</em>/2 − 1,
+Lines 5–6 define the coefficient vectors for the polynomials <em>A</em><sup>even</sup> and <em>A</em><sup>odd</sup>. Lines 3, 4, and 12 guarantee that <em>ω</em> is updated properly so that whenever lines 10–11 are executed, ω = ω<sub>n</sub><sup>k</sup>. (Keeping a running value of <em>ω</em> from iteration to iteration saves time over computing ω<sub>n</sub><sup>k</sup> from scratch each time through the <strong>for</strong> loop.[<sup>4</sup>](clrs-30-notes.md#b8)) Lines 7–8 perform the recursive DFT<sub><em>n</em>/2</sub> computations, setting, for <em>k</em> = 0, 1, … , <em>n</em>/2 − 1,
 
 <a id="b57"></a>
 

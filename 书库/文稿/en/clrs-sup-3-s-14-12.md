@@ -1,6 +1,6 @@
 # Solution to Problem 14-12
 
-原版第 214–216 页 · [中文](../zh/clrs-sup-3-s-14-12.md) · [目录](../目录.md)
+Source pages 214–216 · [中文](../zh/clrs-sup-3-s-14-12.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

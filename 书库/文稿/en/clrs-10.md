@@ -1,6 +1,6 @@
 # 10 Elementary Data Structures
 
-原版第 344 页 · [中文](../zh/clrs-10.md) · [目录](../目录.md)
+Source page 344 · [中文](../zh/clrs-10.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第10章 基本数据结构 · 第 143 页
 

@@ -214,7 +214,7 @@ h<sub>a</sub>(k) = (ka mod 2<sup>w</sup>) ⋙ (w − ℓ)  (11.2)
 
 <a id="b52"></a>
 
-- 若对 <em>U</em> 中任意两个不同的键 <em>k</em><sub>1</sub> 和 <em>k</em><sub>2</sub>，<em>h</em>(<em>k</em><sub>1</sub>) = <em>h</em>(<em>k</em><sub>2</sub>) 的概率至多为 <em>ϵ</em>，则称散列函数族 ℋ 是 <strong><em>ϵ</em></strong>-全域的。因此，全域散列函数族也是 1/<em>m</em>-全域的。<sup>2</sup>
+- 若对 <em>U</em> 中任意两个不同的键 <em>k</em><sub>1</sub> 和 <em>k</em><sub>2</sub>，<em>h</em>(<em>k</em><sub>1</sub>) = <em>h</em>(<em>k</em><sub>2</sub>) 的概率至多为 <em>ϵ</em>，则称散列函数族 ℋ 是 <strong><em>ϵ</em></strong>-全域的。因此，全域散列函数族也是 1/<em>m</em>-全域的。[<sup>2</sup>](clrs-11-notes.md#b5)
 
 <a id="b53"></a>
 

@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 81–84 页 · [中文](../zh/clrs-2-notes.md) · [目录](../目录.md)
+Source pages 81–84 · [中文](../zh/clrs-2-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -36,7 +36,7 @@ The early history of proving programs correct is described by Gries [\[200\]](cl
 
 <a id="b8"></a>
 
-> [<sup>4</sup>](clrs-2-1.md#b29) Each pseudocode procedure in this book appears on one page so that you do not need to discern levels of indentation in pseudocode that is split across pages.
+> [<sup>4</sup>](clrs-2-1.md#b29) In the print edition, each pseudocode procedure appears on one page so that you do not need to discern levels of indentation in pseudocode that is split across pages.
 
 <a id="b9"></a>
 
@@ -60,7 +60,7 @@ The early history of proving programs correct is described by Gries [\[200\]](cl
 
 <a id="b14"></a>
 
-> [<sup>10</sup>](clrs-2-2.md#b12) There are some subtleties here. Computational steps that we specify in English are often variants of a procedure that requires more than just a constant amount of time. For example, in the RADIX-SORT procedure on page 213, one line reads “use a stable sort to sort array <em>A</em> on digit <em>i</em>,” which, as we shall see, takes more than a constant amount of time. Also, although a statement that calls a subroutine takes only constant time, the subroutine itself, once invoked, may take more. That is, we separate the process of <strong><em>calling</em></strong> the subroutine—passing parameters to it, etc.—from the process of <strong><em>executing</em></strong> the subroutine.
+> [<sup>10</sup>](clrs-2-2.md#b12) There are some subtleties here. Computational steps that we specify in English are often variants of a procedure that requires more than just a constant amount of time. For example, in the [RADIX-SORT](clrs-8-3.md#b9) procedure, one line reads “use a stable sort to sort array <em>A</em> on digit <em>i</em>,” which, as we shall see, takes more than a constant amount of time. Also, although a statement that calls a subroutine takes only constant time, the subroutine itself, once invoked, may take more. That is, we separate the process of <strong><em>calling</em></strong> the subroutine—passing parameters to it, etc.—from the process of <strong><em>executing</em></strong> the subroutine.
 
 <a id="b15"></a>
 

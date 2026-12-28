@@ -1,6 +1,6 @@
 # Dynamic Programming
 
-原版第 151 页 · [中文](../zh/clrs-sup-1-l-14-1.md) · [目录](../目录.md)
+Source page 151 · [中文](../zh/clrs-sup-1-l-14-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

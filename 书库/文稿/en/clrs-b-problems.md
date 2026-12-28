@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1511–1513 页 · [中文](../zh/clrs-b-problems.md) · [目录](../目录.md)
+Source pages 1511–1513 · [中文](../zh/clrs-b-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

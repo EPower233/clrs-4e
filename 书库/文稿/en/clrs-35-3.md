@@ -1,6 +1,6 @@
 # 35.3 The set-covering problem
 
-原版第 1438–1442 页 · [中文](../zh/clrs-35-3.md) · [目录](../目录.md)
+Source pages 1438–1442 · [中文](../zh/clrs-35-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 35.3 集合覆盖问题 · 第 672 页
 
@@ -52,7 +52,7 @@ The set-covering problem abstracts many commonly arising combinatorial problems.
 
 <a id="b10"></a>
 
-The greedy method in the procedure GREEDY-SET-COVER on the facing page works by picking, at each stage, the set <em>S</em> that covers the greatest number of remaining elements that are uncovered. In the example of [Figure 35.3](clrs-35-3.md#b11), GREEDY-SET-COVER adds to 𝒞, in order, the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, and <em>S</em><sub>5</sub>, followed by either <em>S</em><sub>3</sub> or <em>S</em><sub>6</sub>.
+The greedy method in the procedure [GREEDY-SET-COVER](clrs-35-3.md#b13) works by picking, at each stage, the set <em>S</em> that covers the greatest number of remaining elements that are uncovered. In the example of [Figure 35.3](clrs-35-3.md#b11), GREEDY-SET-COVER adds to 𝒞, in order, the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, and <em>S</em><sub>5</sub>, followed by either <em>S</em><sub>3</sub> or <em>S</em><sub>6</sub>.
 
 <a id="b11"></a>
 

@@ -1,6 +1,6 @@
 # 22.1 The Bellman-Ford algorithm
 
-原版第 794–800 页 · [中文](../zh/clrs-22-1.md) · [目录](../目录.md)
+Source pages 794–800 · [中文](../zh/clrs-22-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 24.1 Bellman-Ford算法 · 第 393 页
 

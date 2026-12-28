@@ -1,6 +1,6 @@
 # Solution to Exercise 24.2-11
 
-原版第 359–360 页 · [中文](../zh/clrs-sup-3-s-24-2-11.md) · [目录](../目录.md)
+Source pages 359–360 · [中文](../zh/clrs-sup-3-s-24-2-11.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

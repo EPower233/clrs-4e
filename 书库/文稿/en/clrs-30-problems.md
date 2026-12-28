@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1158–1161 页 · [中文](../zh/clrs-30-problems.md) · [目录](../目录.md)
+Source pages 1158–1161 · [中文](../zh/clrs-30-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

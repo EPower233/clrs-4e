@@ -1,6 +1,6 @@
 # Introduction
 
-原版第 340–343 页 · [中文](../zh/clrs-part-iii.md) · [目录](../目录.md)
+Source pages 340–343 · [中文](../zh/clrs-part-iii.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

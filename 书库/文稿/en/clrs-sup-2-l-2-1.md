@@ -1,6 +1,6 @@
 # Chapter 2 overview
 
-原版第 13 页 · [中文](../zh/clrs-sup-2-l-2-1.md) · [目录](../目录.md)
+Source page 13 · [中文](../zh/clrs-sup-2-l-2-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Index · E
 
-原版第 1622–1624 页 · [中文](../zh/clrs-index-e.md) · [目录](../目录.md)
+Source pages 1622–1624 · [中文](../zh/clrs-index-e.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

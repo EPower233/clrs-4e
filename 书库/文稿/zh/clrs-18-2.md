@@ -30,7 +30,7 @@
 
 <a id="b6"></a>
 
-过程 B-TREE-SEARCH 是第 316 页为二叉搜索树定义的过程 TREE-SEARCH 的推广。它的输入是一个指向某棵子树的根结点 <em>x</em> 的指针，以及要在这棵子树中查找的键 <em>k</em>。因此，顶层调用的形式是 B-TREE-SEARCH(<em>T</em>.<em>root</em>, <em>k</em>)。如果 <em>k</em> 在 B 树中，B-TREE-SEARCH 就返回由结点 <em>y</em> 和下标 <em>i</em> 组成的有序对 (<em>y</em>, <em>i</em>)，使得 <em>y</em>.<em>key</em><sub><em>i</em></sub> = <em>k</em>。否则，该过程返回 NIL。
+过程 B-TREE-SEARCH 是为二叉搜索树定义的过程 [TREE-SEARCH](clrs-12-2.md#b3) 的推广。它的输入是一个指向某棵子树的根结点 <em>x</em> 的指针，以及要在这棵子树中查找的键 <em>k</em>。因此，顶层调用的形式是 B-TREE-SEARCH(<em>T</em>.<em>root</em>, <em>k</em>)。如果 <em>k</em> 在 B 树中，B-TREE-SEARCH 就返回由结点 <em>y</em> 和下标 <em>i</em> 组成的有序对 (<em>y</em>, <em>i</em>)，使得 <em>y</em>.<em>key</em><sub><em>i</em></sub> = <em>k</em>。否则，该过程返回 NIL。
 
 <a id="b7"></a>
 
@@ -61,7 +61,7 @@ B-TREE-SEARCH 的第 1～3 行用线性查找过程找到满足 <em>k</em> ≤ <
 
 <a id="b11"></a>
 
-要构建一棵 B 树 <em>T</em>，先用下一页的过程 B-TREE-CREATE 创建一个空的根结点，再调用第 508 页的过程 B-TREE-INSERT 添加新键。这两个过程都用到辅助过程 ALLOCATE-NODE，它在 <em>O</em>(1) 时间内分配一个磁盘块用作新结点，这里省略其伪代码。由 ALLOCATE-NODE 创建的结点无须执行 DISK-READ，因为磁盘上还没有存储该结点的任何有用信息。B-TREE-CREATE 需要 <em>O</em>(1) 次磁盘操作和 <em>O</em>(1) 的 CPU 时间。
+要构建一棵 B 树 <em>T</em>，先用过程 [B-TREE-CREATE](clrs-18-2.md#b12) 创建一个空的根结点，再调用过程 [B-TREE-INSERT](clrs-18-2.md#b26) 添加新键。这两个过程都用到辅助过程 ALLOCATE-NODE，它在 <em>O</em>(1) 时间内分配一个磁盘块用作新结点，这里省略其伪代码。由 ALLOCATE-NODE 创建的结点无须执行 DISK-READ，因为磁盘上还没有存储该结点的任何有用信息。B-TREE-CREATE 需要 <em>O</em>(1) 次磁盘操作和 <em>O</em>(1) 的 CPU 时间。
 
 <a id="b12"></a>
 
@@ -92,7 +92,7 @@ B-TREE-CREATE(T)
 
 <a id="b17"></a>
 
-对页的过程 B-TREE-SPLIT-CHILD 接受两个输入，一个是未满的内部结点 <em>x</em>（假定已驻留在主存中），另一个是下标 <em>i</em>，满足 <em>x</em>.<em>c</em><sub><em>i</em></sub>（也假定已驻留在主存中）是 <em>x</em> 的一个已满的孩子。该过程把这个孩子分裂成两个，并相应地调整 <em>x</em>，使它多一个孩子。要分裂一个已满的根，首先要让根成为一个新的空根结点的孩子，这样就可以使用 B-TREE-SPLIT-CHILD。树高由此增加 1，分裂是使树增高的唯一途径。
+过程 [B-TREE-SPLIT-CHILD](clrs-18-2.md#b18) 接受两个输入，一个是未满的内部结点 <em>x</em>（假定已驻留在主存中），另一个是下标 <em>i</em>，满足 <em>x</em>.<em>c</em><sub><em>i</em></sub>（也假定已驻留在主存中）是 <em>x</em> 的一个已满的孩子。该过程把这个孩子分裂成两个，并相应地调整 <em>x</em>，使它多一个孩子。要分裂一个已满的根，首先要让根成为一个新的空根结点的孩子，这样就可以使用 B-TREE-SPLIT-CHILD。树高由此增加 1，分裂是使树增高的唯一途径。
 
 <a id="b18"></a>
 
@@ -146,7 +146,7 @@ B-TREE-SPLIT-CHILD 只需进行简单的剪切和粘贴。结点 <em>x</em> 是�
 
 <a id="b25"></a>
 
-将键 <em>k</em> 插入高度为 <em>h</em> 的 B 树 <em>T</em>，只需沿树向下走一趟，访问磁盘 <em>O</em>(<em>h</em>) 次。所需的 CPU 时间为 <em>O</em>(<em>th</em>) = <em>O</em>(<em>t</em> log<sub><em>t</em></sub> <em>n</em>)。过程 B-TREE-INSERT 使用 B-TREE-SPLIT-CHILD 保证递归下降时绝不会进入已满的结点。如果根已满，B-TREE-INSERT 就调用对页的过程 B-TREE-SPLIT-ROOT 将其分裂。
+将键 <em>k</em> 插入高度为 <em>h</em> 的 B 树 <em>T</em>，只需沿树向下走一趟，访问磁盘 <em>O</em>(<em>h</em>) 次。所需的 CPU 时间为 <em>O</em>(<em>th</em>) = <em>O</em>(<em>t</em> log<sub><em>t</em></sub> <em>n</em>)。过程 B-TREE-INSERT 使用 B-TREE-SPLIT-CHILD 保证递归下降时绝不会进入已满的结点。如果根已满，B-TREE-INSERT 就调用过程 [B-TREE-SPLIT-ROOT](clrs-18-2.md#b30) 将其分裂。
 
 <a id="b26"></a>
 
@@ -186,7 +186,7 @@ B-TREE-SPLIT-ROOT(T)
 
 <a id="b31"></a>
 
-第 511 页的辅助过程 B-TREE-INSERT-NONFULL 将键 <em>k</em> 插入结点 <em>x</em>，假定调用该过程时这个结点未满。B-TREEINSERT-NONFULL 根据需要沿树向下递归，并在必要时调用 B-TREE-SPLIT-CHILD，始终保证递归调用所针对的结点未满。B-TREE-INSERT 的执行以及 B-TREE-INSERT-NONFULL 的递归执行保证了这一假设成立。
+辅助过程 [B-TREE-INSERT-NONFULL](clrs-18-2.md#b35) 将键 <em>k</em> 插入结点 <em>x</em>，假定调用该过程时这个结点未满。B-TREEINSERT-NONFULL 根据需要沿树向下递归，并在必要时调用 B-TREE-SPLIT-CHILD，始终保证递归调用所针对的结点未满。B-TREE-INSERT 的执行以及 B-TREE-INSERT-NONFULL 的递归执行保证了这一假设成立。
 
 <a id="b32"></a>
 

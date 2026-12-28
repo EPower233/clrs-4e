@@ -1,6 +1,6 @@
 # 29.1 Linear programming formulations and algorithms
 
-原版第 1101–1110 页 · [中文](../zh/clrs-29-1.md) · [目录](../目录.md)
+Source pages 1101–1110 · [中文](../zh/clrs-29-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 29.1 标准型和松弛型 · 第 513 页
 
@@ -124,7 +124,7 @@ subject to
 
 <a id="b28"></a>
 
-[Figure 29.2](clrs-29-1.md#b30)(a) graphs the constraints in the (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>)-Cartesian coordinate system. The feasible region in the two-dimensional space (highlighted in blue in the figure) is convex.<sup>1</sup> Conceptually, you could evaluate the objective function <em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> at each point in the feasible region, and then identify a point that has the maximum objective value as an optimal solution. For this example (and for most linear programs), however, the feasible region contains an infinite number of points, and so to solve this linear program, you need an efficient way to find a point that achieves the maximum objective value without explicitly evaluating the objective function at every point in the feasible region.
+[Figure 29.2](clrs-29-1.md#b30)(a) graphs the constraints in the (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>)-Cartesian coordinate system. The feasible region in the two-dimensional space (highlighted in blue in the figure) is convex.[<sup>1</sup>](clrs-29-notes.md#b6) Conceptually, you could evaluate the objective function <em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> at each point in the feasible region, and then identify a point that has the maximum objective value as an optimal solution. For this example (and for most linear programs), however, the feasible region contains an infinite number of points, and so to solve this linear program, you need an efficient way to find a point that achieves the maximum objective value without explicitly evaluating the objective function at every point in the feasible region.
 
 <a id="b29"></a>
 

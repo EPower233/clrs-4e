@@ -1,6 +1,6 @@
 # Problems
 
-原版第 539–549 页 · [中文](../zh/clrs-14-problems.md) · [目录](../目录.md)
+Source pages 539–549 · [中文](../zh/clrs-14-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -283,11 +283,11 @@ Suppose that you are the general manager for a major-league baseball team. Durin
 
 <a id="b61"></a>
 
-You are considering <em>N</em> different positions, and for each position, <em>P</em> free-agent players who play that position are available.<sup>10</sup> Because you do not want to overload your roster with too many players at any position, for each position you may sign at most one free agent who plays that position. (If you do not sign any players at a particular position, then you plan to stick with the players you already have at that position.)
+You are considering <em>N</em> different positions, and for each position, <em>P</em> free-agent players who play that position are available.[<sup>10</sup>](clrs-14-notes.md#b15) Because you do not want to overload your roster with too many players at any position, for each position you may sign at most one free agent who plays that position. (If you do not sign any players at a particular position, then you plan to stick with the players you already have at that position.)
 
 <a id="b62"></a>
 
-To determine how valuable a player is going to be, you decide to use a sabermetric statistic<sup>11</sup> known as “WAR,” or “wins above replacement.” A player with a higher WAR is more valuable than a player with a lower WAR. It is not necessarily more expensive to sign a player with a higher WAR than a player with a lower WAR, because factors other than a player’s value determine how much it costs to sign them.
+To determine how valuable a player is going to be, you decide to use a sabermetric statistic[<sup>11</sup>](clrs-14-notes.md#b16) known as “WAR,” or “wins above replacement.” A player with a higher WAR is more valuable than a player with a lower WAR. It is not necessarily more expensive to sign a player with a higher WAR than a player with a lower WAR, because factors other than a player’s value determine how much it costs to sign them.
 
 <a id="b63"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 332–336 页 · [中文](../zh/clrs-9-problems.md) · [目录](../目录.md)
+Source pages 332–336 · [中文](../zh/clrs-9-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -218,7 +218,7 @@ $$
 
 <a id="b46"></a>
 
-Because the bound in part (b) is just an upper bound, we do not know whether the groups-of-3 strategy actually runs in <em>O</em>(<em>n</em>) time. But by repeating the groups-of-3 idea on the middle group of medians, we can pick a pivot that guarantees <em>O</em>(<em>n</em>) time. The SELECT3 algorithm on the next page determines the <em>i</em>th smallest of an input array of <em>n</em> &gt; 1 distinct elements.
+Because the bound in part (b) is just an upper bound, we do not know whether the groups-of-3 strategy actually runs in <em>O</em>(<em>n</em>) time. But by repeating the groups-of-3 idea on the middle group of medians, we can pick a pivot that guarantees <em>O</em>(<em>n</em>) time. The [SELECT3](clrs-9-notes.md#b1) algorithm determines the <em>i</em>th smallest of an input array of <em>n</em> &gt; 1 distinct elements.
 
 <a id="b47"></a>
 

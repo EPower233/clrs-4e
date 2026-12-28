@@ -1,6 +1,6 @@
 # 4.3 The substitution method for solving recurrences
 
-原版第 138–144 页 · [中文](../zh/clrs-4-3.md) · [目录](../目录.md)
+Source pages 138–144 · [中文](../zh/clrs-4-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 4.3 用代入法求解递归式 · 第 61 页
 

@@ -1,6 +1,6 @@
 # Index · W
 
-原版第 1676–1677 页 · [中文](../zh/clrs-index-w.md) · [目录](../目录.md)
+Source pages 1676–1677 · [中文](../zh/clrs-index-w.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

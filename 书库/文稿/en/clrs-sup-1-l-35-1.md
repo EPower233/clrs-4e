@@ -1,6 +1,6 @@
 # Chapter 35 overview
 
-原版第 320–321 页 · [中文](../zh/clrs-sup-1-l-35-1.md) · [目录](../目录.md)
+Source pages 320–321 · [中文](../zh/clrs-sup-1-l-35-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

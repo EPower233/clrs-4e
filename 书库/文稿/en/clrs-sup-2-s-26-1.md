@@ -1,6 +1,6 @@
 # Solution to Problem 26-1
 
-原版第 669–670 页 · [中文](../zh/clrs-sup-2-s-26-1.md) · [目录](../目录.md)
+Source pages 669–670 · [中文](../zh/clrs-sup-2-s-26-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

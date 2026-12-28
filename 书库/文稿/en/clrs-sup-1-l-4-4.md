@@ -1,6 +1,6 @@
 # Recursion trees
 
-原版第 49–52 页 · [中文](../zh/clrs-sup-1-l-4-4.md) · [目录](../目录.md)
+Source pages 49–52 · [中文](../zh/clrs-sup-1-l-4-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

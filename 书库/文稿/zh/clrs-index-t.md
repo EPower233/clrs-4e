@@ -4,7 +4,7 @@
 
 <a id="b0"></a>
 
-TABLE-DELETE, [467](clrs-16-4.md#b43)
+TABLE-DELETE, [467](clrs-16-4.md#b46)
 
 <a id="b1"></a>
 
@@ -112,11 +112,11 @@ Threading Building Blocks，[750](clrs-26.md#b14)
 
 <a id="b27"></a>
 
-3-CNF, [1076](clrs-34-4.md#b34)
+3-CNF, [1076](clrs-34-4.md#b39)
 
 <a id="b28"></a>
 
-3-CNF-SAT, [1076](clrs-34-4.md#b34)
+3-CNF-SAT, [1076](clrs-34-4.md#b40)
 
 <a id="b29"></a>
 
@@ -192,7 +192,7 @@ Threading Building Blocks，[750](clrs-26.md#b14)
 
 <a id="b47"></a>
 
-TOPOLOGICAL-SORT, [573](clrs-20-3.md#b68)
+TOPOLOGICAL-SORT, [573](clrs-20-4.md#b0)
 
 <a id="b48"></a>
 
@@ -284,7 +284,7 @@ TRANSITIVE-CLOSURE, [660](clrs-23-2.md#b30)
 
 <a id="b70"></a>
 
-TRANSPLANT, [324](clrs-12-3.md#b16), [346](clrs-13-3.md#b47)
+TRANSPLANT, [324](clrs-12-3.md#b21), [346](clrs-13-4.md#b1)
 
 <a id="b71"></a>
 
@@ -504,11 +504,11 @@ TREE-DELETE，[325](clrs-12-3.md#b24)，[326](clrs-12-3.md#b25) 练习，[346](c
 
 <a id="b125"></a>
 
-TREE-INSERT, [321](clrs-12-2.md#b34), [338](clrs-13-2.md#b13)
+TREE-INSERT, [321](clrs-12-3.md#b2), [338](clrs-13-3.md#b0)
 
 <a id="b126"></a>
 
-TREE-MAXIMUM, [318](clrs-12-2.md#b10)
+TREE-MAXIMUM, [318](clrs-12-2.md#b12)
 
 <a id="b127"></a>
 
@@ -516,11 +516,11 @@ TREE-MINIMUM, [318](clrs-12-2.md#b10)
 
 <a id="b128"></a>
 
-TREE-PREDECESSOR, [319](clrs-12-2.md#b16)
+TREE-PREDECESSOR, [319](clrs-12-2.md#b20)
 
 <a id="b129"></a>
 
-TREE-SEARCH, [316](clrs-12-1.md#b20)
+TREE-SEARCH, [316](clrs-12-2.md#b2)
 
 <a id="b130"></a>
 
@@ -572,7 +572,7 @@ TRE-QUICKSORT，[202](clrs-7-problems.md#b39) 思考题
 
 <a id="b142"></a>
 
-TRIM, [1127](clrs-35-5.md#b17)
+TRIM, [1127](clrs-35-5.md#b24)
 
 <a id="b143"></a>
 

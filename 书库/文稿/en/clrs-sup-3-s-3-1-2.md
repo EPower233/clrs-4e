@@ -1,6 +1,6 @@
 # Solution to Exercise 3.1-2
 
-原版第 24–25 页 · [中文](../zh/clrs-sup-3-s-3-1-2.md) · [目录](../目录.md)
+Source pages 24–25 · [中文](../zh/clrs-sup-3-s-3-1-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

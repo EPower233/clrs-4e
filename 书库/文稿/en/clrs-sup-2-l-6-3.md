@@ -1,6 +1,6 @@
 # Maintaining the heap property
 
-原版第 128–130 页 · [中文](../zh/clrs-sup-2-l-6-3.md) · [目录](../目录.md)
+Source pages 128–130 · [中文](../zh/clrs-sup-2-l-6-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

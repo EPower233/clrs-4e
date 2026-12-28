@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 713–714 页 · [中文](../zh/clrs-19-notes.md) · [目录](../目录.md)
+Source pages 713–714 · [中文](../zh/clrs-19-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

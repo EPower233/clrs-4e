@@ -1,6 +1,6 @@
 # Longest common subsequence
 
-原版第 159–163 页 · [中文](../zh/clrs-sup-1-l-14-4.md) · [目录](../目录.md)
+Source pages 159–163 · [中文](../zh/clrs-sup-1-l-14-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

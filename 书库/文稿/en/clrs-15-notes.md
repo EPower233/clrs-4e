@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 592 页 · [中文](../zh/clrs-15-notes.md) · [目录](../目录.md)
+Source page 592 · [中文](../zh/clrs-15-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Vertex cover
 
-原版第 719–720 页 · [中文](../zh/clrs-sup-2-l-35-2.md) · [目录](../目录.md)
+Source pages 719–720 · [中文](../zh/clrs-sup-2-l-35-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

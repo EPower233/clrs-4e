@@ -1,6 +1,6 @@
 # Analysis of quicksort
 
-原版第 78–80 页 · [中文](../zh/clrs-sup-1-l-7-5.md) · [目录](../目录.md)
+Source pages 78–80 · [中文](../zh/clrs-sup-1-l-7-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Dynamic order statistics
 
-原版第 202–206 页 · [中文](../zh/clrs-sup-1-l-17-2.md) · [目录](../目录.md)
+Source pages 202–206 · [中文](../zh/clrs-sup-1-l-17-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

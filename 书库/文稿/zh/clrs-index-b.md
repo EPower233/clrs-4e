@@ -96,7 +96,7 @@ DNA 中的碱基，[393](clrs-14-3.md#b61)
 
 <a id="b23"></a>
 
-BELLMAN-FORD, [612](clrs-22.md#b54)
+BELLMAN-FORD, [612](clrs-22-1.md#b0)
 
 <a id="b24"></a>
 
@@ -560,7 +560,7 @@ Borůvka 算法，[603](clrs-21-notes.md#b1)
 
 <a id="b139"></a>
 
-BOTTOM-UP-CUT-ROD, [369](clrs-14-1.md#b40)
+BOTTOM-UP-CUT-ROD, [369](clrs-14-1.md#b43)
 
 <a id="b140"></a>
 
@@ -708,19 +708,19 @@ B 树，[497](clrs-18.md#b1)–[519](clrs-18-notes.md#b5)
 
 <a id="b176"></a>
 
-B-TREE-CREATE, [506](clrs-18-2.md#b7)
+B-TREE-CREATE, [506](clrs-18-2.md#b11)
 
 <a id="b177"></a>
 
-B-TREE-DELETE, [513](clrs-18-2.md#b45)
+B-TREE-DELETE, [513](clrs-18-3.md#b1)
 
 <a id="b178"></a>
 
-B-TREE-INSERT, [508](clrs-18-2.md#b19)
+B-TREE-INSERT, [508](clrs-18-2.md#b25)
 
 <a id="b179"></a>
 
-B-TREE-INSERT-NONFULL, [511](clrs-18-2.md#b33)
+B-TREE-INSERT-NONFULL, [511](clrs-18-2.md#b35)
 
 <a id="b180"></a>
 
@@ -748,11 +748,11 @@ BUBBLESORT，[46](clrs-2-problems.md#b6) 思考题
 
 <a id="b186"></a>
 
-BUCKET-SORT, [216](clrs-8-3.md#b24)
+BUCKET-SORT, [216](clrs-8-4.md#b0)
 
 <a id="b187"></a>
 
-BUILD-MAX-HEAP, [167](clrs-6-2.md#b11)
+BUILD-MAX-HEAP, [167](clrs-6-3.md#b0)
 
 <a id="b188"></a>
 

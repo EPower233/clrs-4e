@@ -1,6 +1,6 @@
 # Offline caching
 
-原版第 394–396 页 · [中文](../zh/clrs-sup-2-l-15-5.md) · [目录](../目录.md)
+Source pages 394–396 · [中文](../zh/clrs-sup-2-l-15-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 783–784 页 · [中文](../zh/clrs-21-notes.md) · [目录](../目录.md)
+Source pages 783–784 · [中文](../zh/clrs-21-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

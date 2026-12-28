@@ -44,7 +44,7 @@
 
 <a id="b10"></a>
 
-对页的过程 GRADIENT-DESCENT 以函数 <em>f</em>、初始点 <strong>x</strong><sup><strong>(0)</strong></sup> ∈ ℝ<sup><em>n</em></sup>、固定的步长乘数 <em>γ</em> &gt; 0 和要走的步数 <em>T</em> &gt; 0 为输入。第 2～4 行的 <strong>for</strong> 循环每次迭代走一步，先计算点 <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> 处的 <em>n</em> 维梯度，再在 <em>n</em> 维空间中沿相反方向移动距离 <em>γ</em>。计算梯度的复杂度取决于函数 <em>f</em>，有时计算代价很高。第 3 行对访问过的点求和。循环终止后，第 6 行返回 x-avg，即除最后一个点 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup> 外所有访问过的点的平均值。返回 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup> 似乎更自然。事实上，在许多情况下，你或许更愿意让函数返回 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>。不过，在我们将要分析的版本中，采用的是 x-avg。
+过程 [GRADIENT-DESCENT](clrs-33-3.md#b11) 以函数 <em>f</em>、初始点 <strong>x</strong><sup><strong>(0)</strong></sup> ∈ ℝ<sup><em>n</em></sup>、固定的步长乘数 <em>γ</em> &gt; 0 和要走的步数 <em>T</em> &gt; 0 为输入。第 2～4 行的 <strong>for</strong> 循环每次迭代走一步，先计算点 <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> 处的 <em>n</em> 维梯度，再在 <em>n</em> 维空间中沿相反方向移动距离 <em>γ</em>。计算梯度的复杂度取决于函数 <em>f</em>，有时计算代价很高。第 3 行对访问过的点求和。循环终止后，第 6 行返回 x-avg，即除最后一个点 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup> 外所有访问过的点的平均值。返回 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup> 似乎更自然。事实上，在许多情况下，你或许更愿意让函数返回 <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>。不过，在我们将要分析的版本中，采用的是 x-avg。
 
 <a id="b11"></a>
 
@@ -60,7 +60,7 @@ GRADIENT-DESCENT(f, x^{(0)}, γ, T)
 
 <a id="b12"></a>
 
-[图 33.4](clrs-33-3.md#b17) 描绘了梯度下降法在一元凸函数上的理想运行过程。<sup>1</sup> 稍后我们会更正式地定义凸性。从图中可以看到，每次迭代都沿梯度的反方向移动，移动的距离与梯度的大小成正比。随着迭代的进行，梯度逐渐减小，因而沿水平轴移动的距离也逐渐减小。每次迭代后，到最优点 x\* 的距离都会缩短。一般来说，无法保证这种理想情况一定出现，但本节余下的分析将严格说明它在什么条件下出现，并定量给出所需的迭代次数。不过，梯度下降法并不总是奏效。我们已经看到，如果函数不是凸函数，梯度下降法可能会收敛到一个局部极小点，达不到全局最小点。我们也看到，如果步长过大，GRADIENT-DESCENT 可能会越过最小点，反而离它更远。（也有可能越过最小点后，离最优点更近。）
+[图 33.4](clrs-33-3.md#b17) 描绘了梯度下降法在一元凸函数上的理想运行过程。[<sup>1</sup>](clrs-33-notes.md#b7) 稍后我们会更正式地定义凸性。从图中可以看到，每次迭代都沿梯度的反方向移动，移动的距离与梯度的大小成正比。随着迭代的进行，梯度逐渐减小，因而沿水平轴移动的距离也逐渐减小。每次迭代后，到最优点 x\* 的距离都会缩短。一般来说，无法保证这种理想情况一定出现，但本节余下的分析将严格说明它在什么条件下出现，并定量给出所需的迭代次数。不过，梯度下降法并不总是奏效。我们已经看到，如果函数不是凸函数，梯度下降法可能会收敛到一个局部极小点，达不到全局最小点。我们也看到，如果步长过大，GRADIENT-DESCENT 可能会越过最小点，反而离它更远。（也有可能越过最小点后，离最优点更近。）
 
 <a id="b13"></a>
 
@@ -76,7 +76,7 @@ f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ) f(y).  (33.18)
 
 <a id="b16"></a>
 
-（除了 <strong>x</strong> 和 <strong>y</strong> 的维数外，不等式 (33.18) 与 (C.29) 完全相同。）我们还假设所考察的凸函数都是闭的<sup>2</sup> 且可微。
+（除了 <strong>x</strong> 和 <strong>y</strong> 的维数外，不等式 (33.18) 与 (C.29) 完全相同。）我们还假设所考察的凸函数都是闭的[<sup>2</sup>](clrs-33-notes.md#b8) 且可微。
 
 <a id="b17"></a>
 

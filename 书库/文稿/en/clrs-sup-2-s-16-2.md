@@ -1,6 +1,6 @@
 # Solution to Problem 16-2
 
-原版第 439–441 页 · [中文](../zh/clrs-sup-2-s-16-2.md) · [目录](../目录.md)
+Source pages 439–441 · [中文](../zh/clrs-sup-2-s-16-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Solution to Exercise 14.4-4
 
-原版第 189–190 页 · [中文](../zh/clrs-sup-3-s-14-4-4.md) · [目录](../目录.md)
+Source pages 189–190 · [中文](../zh/clrs-sup-3-s-14-4-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

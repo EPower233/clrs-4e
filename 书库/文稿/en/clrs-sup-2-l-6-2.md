@@ -1,6 +1,6 @@
 # Heaps
 
-原版第 127–128 页 · [中文](../zh/clrs-sup-2-l-6-2.md) · [目录](../目录.md)
+Source pages 127–128 · [中文](../zh/clrs-sup-2-l-6-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

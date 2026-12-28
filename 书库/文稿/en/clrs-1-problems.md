@@ -1,6 +1,6 @@
 # Problems
 
-原版第 41–42 页 · [中文](../zh/clrs-1-problems.md) · [目录](../目录.md)
+Source pages 41–42 · [中文](../zh/clrs-1-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

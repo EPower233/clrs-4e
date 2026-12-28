@@ -1,6 +1,6 @@
 # Insertion sort
 
-原版第 11–15 页 · [中文](../zh/clrs-sup-1-l-2-2.md) · [目录](../目录.md)
+Source pages 11–15 · [中文](../zh/clrs-sup-1-l-2-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

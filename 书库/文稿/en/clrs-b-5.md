@@ -1,6 +1,6 @@
 # B.5 Trees
 
-原版第 1503–1511 页 · [中文](../zh/clrs-b-5.md) · [目录](../目录.md)
+Source pages 1503–1511 · [中文](../zh/clrs-b-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · B.5 树 · 第 701 页
 
@@ -98,7 +98,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be an undirected graph. The following 
 
 <a id="b23"></a>
 
-A <strong><em>rooted tree</em></strong> is a free tree in which one of the vertices is distinguished from the others. We call the distinguished vertex the <strong><em>root</em></strong> of the tree. We often refer to a vertex of a rooted tree as a [<strong><em>node</em></strong>](clrs-b-5.md#b24)<sup>5</sup> of the tree. [Figure B.6](clrs-b-5.md#b24)(a) shows a rooted tree on a set of 12 nodes with root 7.
+A <strong><em>rooted tree</em></strong> is a free tree in which one of the vertices is distinguished from the others. We call the distinguished vertex the <strong><em>root</em></strong> of the tree. We often refer to a vertex of a rooted tree as a [<strong><em>node</em></strong>](clrs-b-5.md#b24)[<sup>5</sup>](clrs-b-notes.md#b6) of the tree. [Figure B.6](clrs-b-5.md#b24)(a) shows a rooted tree on a set of 12 nodes with root 7.
 
 <a id="b24"></a>
 
@@ -118,7 +118,7 @@ If the last edge on the simple path from the root <em>r</em> of a tree <em>T</em
 
 <a id="b28"></a>
 
-The number of children of a node <em>x</em> in a rooted tree <em>T</em> is the <strong><em>degree</em></strong> of <em>x</em>.<sup>6</sup> The length of the simple path from the root <em>r</em> to a node <em>x</em> is the <strong><em>depth</em></strong> of <em>x</em> in <em>T</em>. A <strong><em>level</em></strong> of a tree consists of all nodes at the same depth. The <strong><em>height</em></strong> of a node in a tree is the number of edges on the longest simple downward path from the node to a leaf, and the height of a tree is the height of its root. The height of a tree is also equal to the largest depth of any node in the tree.
+The number of children of a node <em>x</em> in a rooted tree <em>T</em> is the <strong><em>degree</em></strong> of <em>x</em>.[<sup>6</sup>](clrs-b-notes.md#b7) The length of the simple path from the root <em>r</em> to a node <em>x</em> is the <strong><em>depth</em></strong> of <em>x</em> in <em>T</em>. A <strong><em>level</em></strong> of a tree consists of all nodes at the same depth. The <strong><em>height</em></strong> of a node in a tree is the number of edges on the longest simple downward path from the node to a leaf, and the height of a tree is the height of its root. The height of a tree is also equal to the largest depth of any node in the tree.
 
 <a id="b29"></a>
 

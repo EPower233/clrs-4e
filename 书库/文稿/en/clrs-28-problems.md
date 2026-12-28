@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1094–1096 页 · [中文](../zh/clrs-28-problems.md) · [目录](../目录.md)
+Source pages 1094–1096 · [中文](../zh/clrs-28-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

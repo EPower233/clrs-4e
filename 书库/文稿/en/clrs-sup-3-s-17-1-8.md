@@ -1,6 +1,6 @@
 # Solution to Exercise 17.1-8
 
-原版第 252–253 页 · [中文](../zh/clrs-sup-3-s-17-1-8.md) · [目录](../目录.md)
+Source pages 252–253 · [中文](../zh/clrs-sup-3-s-17-1-8.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

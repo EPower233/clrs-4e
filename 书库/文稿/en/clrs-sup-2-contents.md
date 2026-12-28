@@ -1,6 +1,6 @@
 # Contents
 
-原版第 3–5 页 · [中文](../zh/clrs-sup-2-contents.md) · [目录](../目录.md)
+Source pages 3–5 · [中文](../zh/clrs-sup-2-contents.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

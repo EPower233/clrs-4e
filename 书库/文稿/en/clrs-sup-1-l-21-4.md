@@ -1,6 +1,6 @@
 # Prim’s algorithm
 
-原版第 236–237 页 · [中文](../zh/clrs-sup-1-l-21-4.md) · [目录](../目录.md)
+Source pages 236–237 · [中文](../zh/clrs-sup-1-l-21-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

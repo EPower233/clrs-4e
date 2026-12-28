@@ -1,6 +1,6 @@
 # Dynamic tables
 
-原版第 422–428 页 · [中文](../zh/clrs-sup-2-l-16-5.md) · [目录](../目录.md)
+Source pages 422–428 · [中文](../zh/clrs-sup-2-l-16-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

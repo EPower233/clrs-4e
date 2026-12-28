@@ -1,6 +1,6 @@
 # Solution to Problem 8-7
 
-原版第 112–113 页 · [中文](../zh/clrs-sup-3-s-8-7.md) · [目录](../目录.md)
+Source pages 112–113 · [中文](../zh/clrs-sup-3-s-8-7.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

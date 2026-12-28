@@ -1,6 +1,6 @@
 # Simple array-based data structures: arrays, matrices, stacks, and queues
 
-原版第 220–224 页 · [中文](../zh/clrs-sup-2-l-10-2.md) · [目录](../目录.md)
+Source pages 220–224 · [中文](../zh/clrs-sup-2-l-10-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

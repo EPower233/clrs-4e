@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 336–338 页 · [中文](../zh/clrs-9-notes.md) · [目录](../目录.md)
+Source pages 336–338 · [中文](../zh/clrs-9-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -50,7 +50,7 @@ It is still unknown exactly how many comparisons are needed to determine the med
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](clrs-9.md#b2) As in the footnote on page 182, you can enforce the assumption that the numbers are distinct by converting each input value <em>A</em>\[<em>i</em>\] to an ordered pair (<em>A</em>\[<em>i</em>\], <em>i</em>) with (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>) if either <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\] or <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] and <em>i</em> &lt; <em>j</em>.
+> [<sup>1</sup>](clrs-9.md#b2) As in [the footnote in Chapter 7](clrs-7-notes.md#b2), you can enforce the assumption that the numbers are distinct by converting each input value <em>A</em>\[<em>i</em>\] to an ordered pair (<em>A</em>\[<em>i</em>\], <em>i</em>) with (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>) if either <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\] or <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] and <em>i</em> &lt; <em>j</em>.
 
 <a id="b5"></a>
 

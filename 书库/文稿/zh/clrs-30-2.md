@@ -46,7 +46,7 @@ n 次复单位根是满足下式的复数 <em>ω</em>：
 
 <a id="b10"></a>
 
-是 n 次主单位根。<sup>2</sup> 其余所有 <em>n</em> 次复单位根都是 <em>ω</em><sub><em>n</em></sub> 的幂。
+是 n 次主单位根。[<sup>2</sup>](clrs-30-notes.md#b6) 其余所有 <em>n</em> 次复单位根都是 <em>ω</em><sub><em>n</em></sub> 的幂。
 
 <a id="b11"></a>
 
@@ -166,7 +166,7 @@ $$
 
 <a id="b38"></a>
 
-在 ω<sub>n</sub><sup>0</sup>, ω<sub>n</sub><sup>1</sup>, ω<sub>n</sub><sup>2</sup>, …, ω<sub>n</sub><sup>n−1</sup>（也就是 <em>n</em> 个 <em>n</em> 次复单位根）处的值，其中多项式的次数界为 <em>n</em>。<sup>3</sup> 给定的是多项式 <em>A</em> 的系数表示 <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em>−1</sub>)。对 <em>k</em> = 0, 1，…，<em>n</em> − 1，按下式定义求值结果 <em>y</em><sub><em>k</em></sub>：
+在 ω<sub>n</sub><sup>0</sup>, ω<sub>n</sub><sup>1</sup>, ω<sub>n</sub><sup>2</sup>, …, ω<sub>n</sub><sup>n−1</sup>（也就是 <em>n</em> 个 <em>n</em> 次复单位根）处的值，其中多项式的次数界为 <em>n</em>。[<sup>3</sup>](clrs-30-notes.md#b7) 给定的是多项式 <em>A</em> 的系数表示 <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em>−1</sub>)。对 <em>k</em> = 0, 1，…，<em>n</em> − 1，按下式定义求值结果 <em>y</em><sub><em>k</em></sub>：
 
 <a id="b39"></a>
 
@@ -228,7 +228,7 @@ A(x) = A<sup>even</sup>(x<sup>2</sup>) + xA<sup>odd</sup>(x<sup>2</sup>),  (
 
 <a id="b53"></a>
 
-根据折半引理，式 (30.10) 所列的值并非 <em>n</em> 个互不相同的值，而只是 <em>n</em>/2 个 (<em>n</em>/2) 次复单位根，每个根恰好出现两次。因此，FFT 递归地对次数界为 <em>n</em>/2 的多项式 <em>A</em><sup>even</sup> 和 <em>A</em><sup>odd</sup> 在 <em>n</em>/2 个 (<em>n</em>/2) 次复单位根处求值。这些子问题与原问题的形式完全相同，规模却只有一半，从而把一个含 <em>n</em> 个元素的 DFT<sub><em>n</em></sub> 计算分解成了两个各含 <em>n</em>/2 个元素的 DFT<sub><em>n</em>/2</sub> 计算。这一分解是下一页 FFT 过程的基础。该过程计算含 <em>n</em> 个元素的向量 <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, … , <em>a</em><sub><em>n</em>−1</sub>) 的 DFT，其中 <em>n</em> 恰为 2 的整数次幂。
+根据折半引理，式 (30.10) 所列的值并非 <em>n</em> 个互不相同的值，而只是 <em>n</em>/2 个 (<em>n</em>/2) 次复单位根，每个根恰好出现两次。因此，FFT 递归地对次数界为 <em>n</em>/2 的多项式 <em>A</em><sup>even</sup> 和 <em>A</em><sup>odd</sup> 在 <em>n</em>/2 个 (<em>n</em>/2) 次复单位根处求值。这些子问题与原问题的形式完全相同，规模却只有一半，从而把一个含 <em>n</em> 个元素的 DFT<sub><em>n</em></sub> 计算分解成了两个各含 <em>n</em>/2 个元素的 DFT<sub><em>n</em>/2</sub> 计算。这一分解是 [FFT](clrs-30-2.md#b57) 过程的基础。该过程计算含 <em>n</em> 个元素的向量 <em>a</em> = (<em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, … , <em>a</em><sub><em>n</em>−1</sub>) 的 DFT，其中 <em>n</em> 恰为 2 的整数次幂。
 
 <a id="b54"></a>
 
@@ -240,7 +240,7 @@ FFT 过程的工作原理如下。第 1～2 行处理递归的基本情形。单
 
 <a id="b56"></a>
 
-第 5～6 行定义多项式 <em>A</em><sup>even</sup> 和 <em>A</em><sup>odd</sup> 的系数向量。第 3、4 和 12 行保证正确更新 <em>ω</em>，使得每次执行第 10～11 行时都有 ω = ω<sub>n</sub><sup>k</sup>。（在相邻两次迭代之间保留并更新 <em>ω</em> 的值，比每次执行 <strong>for</strong> 循环都从头计算 ω<sub>n</sub><sup>k</sup> 更省时。<sup>4</sup>）第 7～8 行递归计算 DFT<sub><em>n</em>/2</sub>，对 <em>k</em> = 0, 1，…，<em>n</em>/2 − 1，令
+第 5～6 行定义多项式 <em>A</em><sup>even</sup> 和 <em>A</em><sup>odd</sup> 的系数向量。第 3、4 和 12 行保证正确更新 <em>ω</em>，使得每次执行第 10～11 行时都有 ω = ω<sub>n</sub><sup>k</sup>。（在相邻两次迭代之间保留并更新 <em>ω</em> 的值，比每次执行 <strong>for</strong> 循环都从头计算 ω<sub>n</sub><sup>k</sup> 更省时。[<sup>4</sup>](clrs-30-notes.md#b8)）第 7～8 行递归计算 DFT<sub><em>n</em>/2</sub>，对 <em>k</em> = 0, 1，…，<em>n</em>/2 − 1，令
 
 <a id="b57"></a>
 

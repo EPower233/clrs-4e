@@ -50,7 +50,7 @@ SELECT3(A, p, r, i)
 
 <a id="b4"></a>
 
-> [<sup>1</sup>](clrs-9.md#b2) 与第 182 页的脚注一样，可将每个输入值 <em>A</em>\[<em>i</em>\] 转换为有序对 (<em>A</em>\[<em>i</em>\], <em>i</em>)，以保证各数互不相同。规定若 <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\]，或者 <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] 且 <em>i</em> &lt; <em>j</em>，则 (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>)。
+> [<sup>1</sup>](clrs-9.md#b2) 与[第 7 章的脚注](clrs-7-notes.md#b2)一样，可将每个输入值 <em>A</em>\[<em>i</em>\] 转换为有序对 (<em>A</em>\[<em>i</em>\], <em>i</em>)，以保证各数互不相同。规定若 <em>A</em>\[<em>i</em>\] &lt; <em>A</em>\[<em>j</em>\]，或者 <em>A</em>\[<em>i</em>\] = <em>A</em>\[<em>j</em>\] 且 <em>i</em> &lt; <em>j</em>，则 (<em>A</em>\[<em>i</em>\], <em>i</em>) &lt; (<em>A</em>\[<em>j</em>\], <em>j</em>)。
 
 <a id="b5"></a>
 

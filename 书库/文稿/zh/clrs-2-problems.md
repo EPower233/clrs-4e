@@ -36,7 +36,7 @@ d. 在实际应用中，应当如何选择 <em>k</em>？
 
 <a id="b7"></a>
 
-冒泡排序是一种流行但效率不高的排序算法。它反复交换次序颠倒的相邻元素。过程 BUBBLESORT 对数组 <em>A</em>\[1 : <em>n</em>\] 进行排序。
+冒泡排序是一种流行但效率不高的排序算法。它反复交换次序颠倒的相邻元素。过程 [BUBBLESORT](clrs-2-problems.md#b8) 对数组 <em>A</em>\[1 : <em>n</em>\] 进行排序。
 
 <a id="b8"></a>
 
@@ -64,7 +64,7 @@ $$
 
 <a id="b12"></a>
 
-接下来的两小题将证明不等式 (2.5)。
+接下来的两小题将证明不等式 [(2.5)](clrs-2-problems.md#b10)。
 
 <a id="b13"></a>
 
@@ -72,7 +72,7 @@ b. 为第 2–4 行的 <strong>for</strong> 循环准确地表述一个循环不
 
 <a id="b14"></a>
 
-c. 利用在 (b) 中证明的循环不变式的终止条件，为第 1–4 行的 <strong>for</strong> 循环给出一个循环不变式，使你能够据此证明不等式 (2.5)。证明应当采用本章介绍的循环不变式证明结构。
+c. 利用在 (b) 中证明的循环不变式的终止条件，为第 1–4 行的 <strong>for</strong> 循环给出一个循环不变式，使你能够据此证明不等式 [(2.5)](clrs-2-problems.md#b10)。证明应当采用本章介绍的循环不变式证明结构。
 
 <a id="b15"></a>
 
@@ -106,7 +106,7 @@ $$
 
 <a id="b21"></a>
 
-给定存储在数组 <em>A</em>\[0 : <em>n</em>\] 中的系数 <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>，…，<em>a</em><sub><em>n</em></sub> 以及 <em>x</em> 的值，过程 HORNER 用霍纳法则计算 <em>P</em>(<em>x</em>)。
+给定存储在数组 <em>A</em>\[0 : <em>n</em>\] 中的系数 <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>，…，<em>a</em><sub><em>n</em></sub> 以及 <em>x</em> 的值，过程 [HORNER](clrs-2-problems.md#b22) 用霍纳法则计算 <em>P</em>(<em>x</em>)。
 
 <a id="b22"></a>
 

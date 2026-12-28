@@ -90,7 +90,7 @@
 
 <a id="b21"></a>
 
-无权最短路径。<sup>5</sup> 找出一条从 <em>u</em> 到 <em>v</em> 所含边数最少的路径。这样的路径必定是简单路径，因为从路径中删去一个环，就能得到一条边数更少的路径。
+无权最短路径。[<sup>5</sup>](clrs-14-notes.md#b10) 找出一条从 <em>u</em> 到 <em>v</em> 所含边数最少的路径。这样的路径必定是简单路径，因为从路径中删去一个环，就能得到一条边数更少的路径。
 
 <a id="b22"></a>
 
@@ -134,7 +134,7 @@
 
 <a id="b32"></a>
 
-一个最优化问题要适合用动态规划求解，必须具备的第二个要素是子问题空间必须足够“小”。这里的“小”是指求解该问题的递归算法会反复求解相同的子问题，而不会总是生成新的子问题。通常，不同子问题的总数是输入规模的多项式。当递归算法反复遇到同一个问题时，我们就说该最优化问题具有重叠子问题。<sup>6</sup>相比之下，适合用分治法求解的问题通常在递归的每一步都会生成全新的问题。动态规划算法通常这样利用子问题的重叠性：每个子问题只求解一次，然后将解保存在一张表中，以便在需要时查找，每次查找只需常量时间。
+一个最优化问题要适合用动态规划求解，必须具备的第二个要素是子问题空间必须足够“小”。这里的“小”是指求解该问题的递归算法会反复求解相同的子问题，而不会总是生成新的子问题。通常，不同子问题的总数是输入规模的多项式。当递归算法反复遇到同一个问题时，我们就说该最优化问题具有重叠子问题。[<sup>6</sup>](clrs-14-notes.md#b11)相比之下，适合用分治法求解的问题通常在递归的每一步都会生成全新的问题。动态规划算法通常这样利用子问题的重叠性：每个子问题只求解一次，然后将解保存在一张表中，以便在需要时查找，每次查找只需常量时间。
 
 <a id="b33"></a>
 
@@ -150,7 +150,7 @@
 
 <a id="b36"></a>
 
-为了更详细地说明子问题重叠这一性质，我们再来看矩阵链乘法问题。回顾[图 14.5](clrs-14-2.md#b42)，可以看到 MATRIX-CHAIN-ORDER 在求解上面几行的子问题时，会反复查找下面几行的子问题的解。例如，表项 <em>m</em>\[3, 4\] 被引用了 4 次，分别是在计算 <em>m</em>\[2, 4\], <em>m</em>\[1, 4\], <em>m</em>\[3, 5\] 和 <em>m</em>\[3, 6\] 时。如果算法每次都重新计算 <em>m</em>\[3, 4\]，而不直接查表，运行时间就会急剧增加。为了看清原因，考虑对页中效率较低的递归过程 RECURSIVE-MATRIX-CHAIN，它确定的是 <em>m</em>\[<em>i</em>, <em>j</em>\]，即计算矩阵链乘积 <em>A</em><sub><em>i</em>:<em>j</em></sub> = <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 所需的最少标量乘法次数。这个过程直接依据递归式 (14.7) 编写。[图 14.7](clrs-14-3.md#b33) 给出了调用 RECURSIVE-MATRIX-CHAIN(<em>p</em>, 1, 4) 产生的递归树。每个结点都标有参数 <em>i</em> 和 <em>j</em> 的值。注意，有些值对出现了多次。
+为了更详细地说明子问题重叠这一性质，我们再来看矩阵链乘法问题。回顾[图 14.5](clrs-14-2.md#b42)，可以看到 MATRIX-CHAIN-ORDER 在求解上面几行的子问题时，会反复查找下面几行的子问题的解。例如，表项 <em>m</em>\[3, 4\] 被引用了 4 次，分别是在计算 <em>m</em>\[2, 4\], <em>m</em>\[1, 4\], <em>m</em>\[3, 5\] 和 <em>m</em>\[3, 6\] 时。如果算法每次都重新计算 <em>m</em>\[3, 4\]，而不直接查表，运行时间就会急剧增加。为了看清原因，考虑效率较低的递归过程 [RECURSIVE-MATRIX-CHAIN](clrs-14-3.md#b38)，它确定的是 <em>m</em>\[<em>i</em>, <em>j</em>\]，即计算矩阵链乘积 <em>A</em><sub><em>i</em>:<em>j</em></sub> = <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 所需的最少标量乘法次数。这个过程直接依据递归式 (14.7) 编写。[图 14.7](clrs-14-3.md#b33) 给出了调用 RECURSIVE-MATRIX-CHAIN(<em>p</em>, 1, 4) 产生的递归树。每个结点都标有参数 <em>i</em> 和 <em>j</em> 的值。注意，有些值对出现了多次。
 
 <a id="b37"></a>
 
@@ -214,7 +214,7 @@ $$
 
 <a id="b48"></a>
 
-在矩阵链乘法问题中，需要重构最优解时，表 <em>s</em>\[<em>i</em>, <em>j</em>\] 能省去大量工作。假设第 378 页的 MATRIX-CHAIN-ORDER 过程不维护表 <em>s</em>\[<em>i</em>, <em>j</em>\]，只填写记录各子问题最优代价的表 <em>m</em>\[<em>i</em>, <em>j</em>\]。在确定 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的最优加括号方案应使用哪些子问题时，过程从 <em>j</em> − <em>i</em> 种可能性中做出选择，且 <em>j</em> − <em>i</em> 不是常数。因此，要重构在求解给定问题时选用了哪些子问题，就要花费 Θ(<em>j</em> −<em>i</em>) = <em>ω</em>(1) 时间。由于 MATRIX-CHAIN-ORDER 将乘积 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的分割处的矩阵下标保存在 <em>s</em>\[<em>i</em>, <em>j</em>\] 中，因此第 381 页的 PRINT-OPTIMAL-PARENS 过程只需 <em>O</em>(1) 时间就能查到每一次选择。
+在矩阵链乘法问题中，需要重构最优解时，表 <em>s</em>\[<em>i</em>, <em>j</em>\] 能省去大量工作。假设 [MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) 过程不维护表 <em>s</em>\[<em>i</em>, <em>j</em>\]，只填写记录各子问题最优代价的表 <em>m</em>\[<em>i</em>, <em>j</em>\]。在确定 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的最优加括号方案应使用哪些子问题时，过程从 <em>j</em> − <em>i</em> 种可能性中做出选择，且 <em>j</em> − <em>i</em> 不是常数。因此，要重构在求解给定问题时选用了哪些子问题，就要花费 Θ(<em>j</em> −<em>i</em>) = <em>ω</em>(1) 时间。由于 MATRIX-CHAIN-ORDER 将乘积 <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> 的分割处的矩阵下标保存在 <em>s</em>\[<em>i</em>, <em>j</em>\] 中，因此 [PRINT-OPTIMAL-PARENS](clrs-14-2.md#b49) 过程只需 <em>O</em>(1) 时间就能查到每一次选择。
 
 <a id="b49"></a>
 
@@ -226,11 +226,11 @@ $$
 
 <a id="b51"></a>
 
-带备忘的递归算法在表中为每个子问题的解维护一个表项。每个表项最初都含有一个特殊值，表示该项尚未填写。随着递归算法展开，第一次遇到某个子问题时，就计算出它的解并存入表中。此后每次再遇到该子问题，只需查出表中存储的值并返回即可。<sup>7</sup>
+带备忘的递归算法在表中为每个子问题的解维护一个表项。每个表项最初都含有一个特殊值，表示该项尚未填写。随着递归算法展开，第一次遇到某个子问题时，就计算出它的解并存入表中。此后每次再遇到该子问题，只需查出表中存储的值并返回即可。[<sup>7</sup>](clrs-14-notes.md#b12)
 
 <a id="b52"></a>
 
-过程 MEMOIZED-MATRIX-CHAIN 是第 389 页的过程 RECURSIVE-MATRIX-CHAIN 的带备忘版本。注意它与第 369 页求解钢条切割问题的带备忘的自顶向下法有哪些相似之处。
+过程 MEMOIZED-MATRIX-CHAIN 是过程 [RECURSIVE-MATRIX-CHAIN](clrs-14-3.md#b38) 的带备忘版本。注意它与求解钢条切割问题的[带备忘的自顶向下法](clrs-14-1.md#b42)有哪些相似之处。
 
 <a id="b53"></a>
 
@@ -260,7 +260,7 @@ LOOKUP-CHAIN(m, p, i, j)
 
 <a id="b55"></a>
 
-与第 378 页自底向上的 MATRIX-CHAIN-ORDER 过程一样，MEMOIZED-MATRIX-CHAIN 过程维护一张表 <em>m</em>\[1 : <em>n</em>, 1 : <em>n</em>\]，存放已算出的 <em>m</em>\[<em>i</em>, <em>j</em>\] 的值，即计算矩阵 <em>A</em><sub><em>i</em>:<em>j</em></sub> 所需的最少标量乘法次数。每个表项的初值都是 ∞，表示该项尚未填写。调用 LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) 时，若第 1 行发现 <em>m</em>\[<em>i</em>, <em>j</em>\] &lt; ∞，则过程直接在第 2 行返回先前计算出的代价 <em>m</em>\[<em>i</em>, <em>j</em>\]。否则，就按 RECURSIVE-MATRIX-CHAIN 中的方法计算代价，将其存入 <em>m</em>\[<em>i</em>, <em>j</em>\] 并返回。因此，LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) 总会返回 <em>m</em>\[<em>i</em>, <em>j</em>\] 的值，但只有第一次用 <em>i</em> 和 <em>j</em> 的这对特定值调用 LOOKUP-CHAIN 时才会计算它。[图 14.7](clrs-14-3.md#b33) 展示了 MEMOIZED-MATRIX-CHAIN 相比 RECURSIVE-MATRIX-CHAIN 如何节省时间。蓝色阴影子树表示相应的值可直接查表得到，不必重新计算。
+与自底向上的 [MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) 过程一样，MEMOIZED-MATRIX-CHAIN 过程维护一张表 <em>m</em>\[1 : <em>n</em>, 1 : <em>n</em>\]，存放已算出的 <em>m</em>\[<em>i</em>, <em>j</em>\] 的值，即计算矩阵 <em>A</em><sub><em>i</em>:<em>j</em></sub> 所需的最少标量乘法次数。每个表项的初值都是 ∞，表示该项尚未填写。调用 LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) 时，若第 1 行发现 <em>m</em>\[<em>i</em>, <em>j</em>\] &lt; ∞，则过程直接在第 2 行返回先前计算出的代价 <em>m</em>\[<em>i</em>, <em>j</em>\]。否则，就按 RECURSIVE-MATRIX-CHAIN 中的方法计算代价，将其存入 <em>m</em>\[<em>i</em>, <em>j</em>\] 并返回。因此，LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) 总会返回 <em>m</em>\[<em>i</em>, <em>j</em>\] 的值，但只有第一次用 <em>i</em> 和 <em>j</em> 的这对特定值调用 LOOKUP-CHAIN 时才会计算它。[图 14.7](clrs-14-3.md#b33) 展示了 MEMOIZED-MATRIX-CHAIN 相比 RECURSIVE-MATRIX-CHAIN 如何节省时间。蓝色阴影子树表示相应的值可直接查表得到，不必重新计算。
 
 <a id="b56"></a>
 

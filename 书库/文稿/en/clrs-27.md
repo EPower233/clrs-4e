@@ -1,6 +1,6 @@
 # 27 Online Algorithms
 
-原版第 1025–1026 页 · [中文](../zh/clrs-27.md) · [目录](../目录.md)
+Source pages 1025–1026 · [中文](../zh/clrs-27.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # 26.1 The basics of fork-join parallelism
 
-原版第 972–998 页 · [中文](../zh/clrs-26-1.md) · [目录](../目录.md)
+Source pages 972–998 · [中文](../zh/clrs-26-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 27.1 动态多线程基础 · 第 468 页
 
@@ -20,7 +20,7 @@ $$
 
 <a id="b3"></a>
 
-To calculate the <em>n</em>th Fibonacci number recursively, you could use the ordinary serial algorithm in the procedure FIB on the facing page. You would not really want to compute large Fibonacci numbers this way, because this computation does needless repeated work, but parallelizing it can be instructive.
+To calculate the <em>n</em>th Fibonacci number recursively, you could use the ordinary serial algorithm in the procedure [FIB](clrs-26-1.md#b4). You would not really want to compute large Fibonacci numbers this way, because this computation does needless repeated work, but parallelizing it can be instructive.
 
 <a id="b4"></a>
 
@@ -63,7 +63,7 @@ Thus this procedure is a particularly slow way to compute Fibonacci numbers, sin
 
 <a id="b12"></a>
 
-Let’s see why the algorithm is inefficient. [Figure 26.1](clrs-26-1.md#b13) shows the tree of recursive procedure instances created when computing <em>F</em><sub>6</sub> with the FIB procedure. The call to FIB(6) recursively calls FIB(5) and then FIB(4). But, the call to FIB(5) also results in a call to FIB(4). Both instances of FIB(4) return the same result (<em>F</em><sub>4</sub> = 3). Since the FIB procedure does not memoize (recall the definition of “memoize” from page 368), the second call to FIB(4) replicates the work that the first call performs, which is wasteful.
+Let’s see why the algorithm is inefficient. [Figure 26.1](clrs-26-1.md#b13) shows the tree of recursive procedure instances created when computing <em>F</em><sub>6</sub> with the FIB procedure. The call to FIB(6) recursively calls FIB(5) and then FIB(4). But, the call to FIB(5) also results in a call to FIB(4). Both instances of FIB(4) return the same result (<em>F</em><sub>4</sub> = 3). Since the FIB procedure does not memoize (recall [the definition of “memoize”](clrs-14-1.md#b39)), the second call to FIB(4) replicates the work that the first call performs, which is wasteful.
 
 <a id="b13"></a>
 
@@ -83,11 +83,11 @@ Although the FIB procedure is a poor way to compute Fibonacci numbers, it can he
 
 <a id="b17"></a>
 
-The P-FIB procedure on the next page computes Fibonacci numbers, but using the <strong><em>parallel keywords</em> spawn</strong> and <strong>sync</strong> to indicate parallelism in the pseudocode.
+The [P-FIB](clrs-26-1.md#b19) procedure computes Fibonacci numbers, but using the <strong><em>parallel keywords</em> spawn</strong> and <strong>sync</strong> to indicate parallelism in the pseudocode.
 
 <a id="b18"></a>
 
-If the keywords <strong>spawn</strong> and <strong>sync</strong> are deleted from P-FIB, the resulting pseudocode text is identical to FIB (other than renaming the procedure in the header and in the two recursive calls). We define the <strong><em>serial projection</em></strong><sup>1</sup> of a parallel algorithm to be the serial algorithm that results from ignoring the parallel directives, which in this case can be done by omitting the keywords <strong>spawn</strong> and <strong>sync</strong>. For <strong>parallel for</strong> loops, which we’ll see later on, we omit the keyword <strong>parallel</strong>. Indeed, our parallel pseudocode possesses the elegant property that its serial projection is always ordinary serial pseudocode to solve the same problem.
+If the keywords <strong>spawn</strong> and <strong>sync</strong> are deleted from P-FIB, the resulting pseudocode text is identical to FIB (other than renaming the procedure in the header and in the two recursive calls). We define the <strong><em>serial projection</em></strong>[<sup>1</sup>](clrs-26-notes.md#b5) of a parallel algorithm to be the serial algorithm that results from ignoring the parallel directives, which in this case can be done by omitting the keywords <strong>spawn</strong> and <strong>sync</strong>. For <strong>parallel for</strong> loops, which we’ll see later on, we omit the keyword <strong>parallel</strong>. Indeed, our parallel pseudocode possesses the elegant property that its serial projection is always ordinary serial pseudocode to solve the same problem.
 
 <a id="b19"></a>
 
@@ -123,7 +123,7 @@ A procedure cannot safely use the values returned by its spawned children until 
 
 <a id="b25"></a>
 
-It helps to view the execution of a parallel computation—the dynamic stream of runtime instructions executed by processors under the direction of a parallel program—as a directed acyclic graph <em>G</em> = (<em>V</em>, <em>E</em>), called a <strong><em>(parallel) trace</em></strong>.<sup>2</sup> Conceptually, the vertices in <em>V</em> are executed instructions, and the edges in <em>E</em> represent dependencies between instructions, where (<em>u</em>, <em>v</em>) ∈ <em>E</em> means that the parallel program required instruction <em>u</em> to execute before instruction <em>v</em>.
+It helps to view the execution of a parallel computation—the dynamic stream of runtime instructions executed by processors under the direction of a parallel program—as a directed acyclic graph <em>G</em> = (<em>V</em>, <em>E</em>), called a <strong><em>(parallel) trace</em></strong>.[<sup>2</sup>](clrs-26-notes.md#b6) Conceptually, the vertices in <em>V</em> are executed instructions, and the edges in <em>E</em> represent dependencies between instructions, where (<em>u</em>, <em>v</em>) ∈ <em>E</em> means that the parallel program required instruction <em>u</em> to execute before instruction <em>v</em>.
 
 <a id="b26"></a>
 
@@ -450,7 +450,7 @@ Famous race bugs include the Therac-25 radiation therapy machine, which killed t
 
 <a id="b100"></a>
 
-A <strong><em>determinacy race</em></strong> occurs when two logically parallel instructions access the same memory location and at least one of the instructions modifies the value stored in the location. The toy procedure RACE-EXAMPLE on the following page illustrates a determinacy race. After initializing <em>x</em> to 0 in line 1, RACE-EXAMPLE creates two parallel strands, each of which increments <em>x</em> in line 3. Although it might seem that a call of RACE-EXAMPLE should always print the value 2 (its serial projection certainly does), it could instead print the value 1. Let’s see how this anomaly might occur.
+A <strong><em>determinacy race</em></strong> occurs when two logically parallel instructions access the same memory location and at least one of the instructions modifies the value stored in the location. The toy procedure [RACE-EXAMPLE](clrs-26-1.md#b104) illustrates a determinacy race. After initializing <em>x</em> to 0 in line 1, RACE-EXAMPLE creates two parallel strands, each of which increments <em>x</em> in line 3. Although it might seem that a call of RACE-EXAMPLE should always print the value 2 (its serial projection certainly does), it could instead print the value 1. Let’s see how this anomaly might occur.
 
 <a id="b101"></a>
 
@@ -520,7 +520,7 @@ To ensure that algorithms are deterministic, any two strands that operate in par
 
 <a id="b113"></a>
 
-As an example of how easy it is to write code with unintentional races, the P-MAT-VEC-WRONG procedure on the next page is a faulty parallel implementation of matrix-vector multiplication that achieves a span of Θ(lg <em>n</em>) by parallelizing the inner <strong>for</strong> loop. This procedure is incorrect, unfortunately, due to determinacy races when updating <em>y</em><sub><em>i</em></sub> in line 3, which executes in parallel for all <em>n</em> values of <em>j</em>.
+As an example of how easy it is to write code with unintentional races, the [P-MAT-VEC-WRONG](clrs-26-1.md#b115) procedure is a faulty parallel implementation of matrix-vector multiplication that achieves a span of Θ(lg <em>n</em>) by parallelizing the inner <strong>for</strong> loop. This procedure is incorrect, unfortunately, due to determinacy races when updating <em>y</em><sub><em>i</em></sub> in line 3, which executes in parallel for all <em>n</em> values of <em>j</em>.
 
 <a id="b114"></a>
 

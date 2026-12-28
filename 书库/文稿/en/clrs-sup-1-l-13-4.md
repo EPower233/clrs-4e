@@ -1,6 +1,6 @@
 # Insertion
 
-原版第 142–145 页 · [中文](../zh/clrs-sup-1-l-13-4.md) · [目录](../目录.md)
+Source pages 142–145 · [中文](../zh/clrs-sup-1-l-13-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

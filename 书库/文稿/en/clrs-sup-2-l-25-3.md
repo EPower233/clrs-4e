@@ -1,6 +1,6 @@
 # Assignment problem
 
-原版第 647–656 页 · [中文](../zh/clrs-sup-2-l-25-3.md) · [目录](../目录.md)
+Source pages 647–656 · [中文](../zh/clrs-sup-2-l-25-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

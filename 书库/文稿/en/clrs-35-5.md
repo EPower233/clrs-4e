@@ -1,6 +1,6 @@
 # 35.5 The subset-sum problem
 
-原版第 1449–1457 页 · [中文](../zh/clrs-35-5.md) · [目录](../目录.md)
+Source pages 1449–1457 · [中文](../zh/clrs-35-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 35.5 子集和问题 · 第 677 页
 
@@ -49,7 +49,7 @@ EXACT-SUBSET-SUM (S, n, t)
 
 <a id="b9"></a>
 
-EXACT-SUBSET-SUM invokes an auxiliary procedure MERGE-LISTS (<em>L</em>, <em>L</em>′), which returns the sorted list that is the merge of its two sorted input lists <em>L</em> and <em>L</em>′, with duplicate values removed. Like the MERGE procedure we used in merge sort on page 36, MERGE-LISTS runs in <em>O</em>(|<em>L</em>| + |<em>L</em>′|) time. We omit the pseudocode for MERGE-LISTS.
+EXACT-SUBSET-SUM invokes an auxiliary procedure MERGE-LISTS (<em>L</em>, <em>L</em>′), which returns the sorted list that is the merge of its two sorted input lists <em>L</em> and <em>L</em>′, with duplicate values removed. Like the [MERGE](clrs-2-3.md#b17) procedure we used in merge sort, MERGE-LISTS runs in <em>O</em>(|<em>L</em>| + |<em>L</em>′|) time. We omit the pseudocode for MERGE-LISTS.
 
 <a id="b10"></a>
 
@@ -127,7 +127,7 @@ TRIM (L, δ)
 
 <a id="b26"></a>
 
-Given the procedure TRIM, the procedure APPROX-SUBSET-SUM on the following page implements the approximation scheme. This procedure takes as input a set <em>S</em> = {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>} of <em>n</em> integers (in arbitrary order), the size <em>n</em> = |<em>S</em>|, the target integer <em>t</em>, and an approximation parameter <em>ϵ</em>, where
+Given the procedure TRIM, the procedure [APPROX-SUBSET-SUM](clrs-35-5.md#b30) implements the approximation scheme. This procedure takes as input a set <em>S</em> = {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>} of <em>n</em> integers (in arbitrary order), the size <em>n</em> = |<em>S</em>|, the target integer <em>t</em>, and an approximation parameter <em>ϵ</em>, where
 
 <a id="b27"></a>
 

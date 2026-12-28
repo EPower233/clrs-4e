@@ -1,6 +1,6 @@
 # Designing algorithms
 
-原版第 19–29 页 · [中文](../zh/clrs-sup-1-l-2-4.md) · [目录](../目录.md)
+Source pages 19–29 · [中文](../zh/clrs-sup-1-l-2-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

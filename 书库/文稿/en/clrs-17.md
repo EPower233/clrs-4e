@@ -1,6 +1,6 @@
 # 17 Augmenting Data Structures
 
-原版第 633 页 · [中文](../zh/clrs-17.md) · [目录](../目录.md)
+Source page 633 · [中文](../zh/clrs-17.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第14章 数据结构的扩张 · 第 207 页
 

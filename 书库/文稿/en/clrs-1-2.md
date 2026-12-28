@@ -1,6 +1,6 @@
 # 1.2 Algorithms as a technology
 
-原版第 37–41 页 · [中文](../zh/clrs-1-2.md) · [目录](../目录.md)
+Source pages 37–41 · [中文](../zh/clrs-1-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 1.2 作为一种技术的算法 · 第 20 页
 

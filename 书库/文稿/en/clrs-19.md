@@ -1,6 +1,6 @@
 # 19 Data Structures for Disjoint Sets
 
-原版第 683 页 · [中文](../zh/clrs-19.md) · [目录](../目录.md)
+Source page 683 · [中文](../zh/clrs-19.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第21章 用于不相交集合的数据结构 · 第 338 页
 

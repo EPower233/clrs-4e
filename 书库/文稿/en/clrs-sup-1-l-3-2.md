@@ -1,6 +1,6 @@
 # O-notation, Ω-notation, and Θ-notation
 
-原版第 30–32 页 · [中文](../zh/clrs-sup-1-l-3-2.md) · [目录](../目录.md)
+Source pages 30–32 · [中文](../zh/clrs-sup-1-l-3-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

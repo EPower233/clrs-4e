@@ -1,6 +1,6 @@
 # The Bellman-Ford algorithm
 
-原版第 242–244 页 · [中文](../zh/clrs-sup-1-l-22-2.md) · [目录](../目录.md)
+Source pages 242–244 · [中文](../zh/clrs-sup-1-l-22-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

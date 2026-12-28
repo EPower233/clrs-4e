@@ -1,6 +1,6 @@
 # Maximum matching in bipartite graphs
 
-原版第 635–643 页 · [中文](../zh/clrs-sup-2-l-25-1.md) · [目录](../目录.md)
+Source pages 635–643 · [中文](../zh/clrs-sup-2-l-25-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

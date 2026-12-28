@@ -1,6 +1,6 @@
 # Binary search trees
 
-原版第 129–130 页 · [中文](../zh/clrs-sup-1-l-12-2.md) · [目录](../目录.md)
+Source pages 129–130 · [中文](../zh/clrs-sup-1-l-12-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

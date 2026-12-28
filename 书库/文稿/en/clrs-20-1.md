@@ -1,6 +1,6 @@
 # 20.1 Representations of graphs
 
-原版第 718–724 页 · [中文](../zh/clrs-20-1.md) · [目录](../目录.md)
+Source pages 718–724 · [中文](../zh/clrs-20-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 22.1 图的表示 · 第 355 页
 

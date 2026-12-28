@@ -1,6 +1,6 @@
 # The DFT and FFT
 
-原版第 682–687 页 · [中文](../zh/clrs-sup-2-l-30-3.md) · [目录](../目录.md)
+Source pages 682–687 · [中文](../zh/clrs-sup-2-l-30-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

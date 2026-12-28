@@ -1,12 +1,12 @@
 # 34 NP-Completeness
 
-原版第 1343–1350 页 · [中文](../zh/clrs-34.md) · [目录](../目录.md)
+Source pages 1343–1350 · [中文](../zh/clrs-34.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第34章 NP完全性 · 第 630 页
 
 <a id="b0"></a>
 
-Almost all the algorithms we have studied thus far have been <strong><em>polynomial-time algorithms</em></strong>: on inputs of size <em>n</em>, their worst-case running time is <em>O</em>(<em>n</em><sup><em>k</em></sup>) for some constant <em>k</em>. You might wonder whether <em>all</em> problems can be solved in polynomial time. The answer is no. For example, there are problems, such as Turing’s famous “Halting Problem,” that cannot be solved by any computer, no matter how long you’re willing to wait for an answer.<sup>1</sup> There are also problems that can be solved, but not in <em>O</em>(<em>n</em><sup><em>k</em></sup>) time for any constant <em>k</em>. Generally, we think of problems that are solvable by polynomial-time algorithms as being tractable, or “easy,” and problems that require superpolynomial time as being intractable, or “hard.”
+Almost all the algorithms we have studied thus far have been <strong><em>polynomial-time algorithms</em></strong>: on inputs of size <em>n</em>, their worst-case running time is <em>O</em>(<em>n</em><sup><em>k</em></sup>) for some constant <em>k</em>. You might wonder whether <em>all</em> problems can be solved in polynomial time. The answer is no. For example, there are problems, such as Turing’s famous “Halting Problem,” that cannot be solved by any computer, no matter how long you’re willing to wait for an answer.[<sup>1</sup>](clrs-34-notes.md#b3) There are also problems that can be solved, but not in <em>O</em>(<em>n</em><sup><em>k</em></sup>) time for any constant <em>k</em>. Generally, we think of problems that are solvable by polynomial-time algorithms as being tractable, or “easy,” and problems that require superpolynomial time as being intractable, or “hard.”
 
 <a id="b1"></a>
 

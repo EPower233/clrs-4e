@@ -1,6 +1,6 @@
 # Solution to Problem 17-2
 
-原版第 261–262 页 · [中文](../zh/clrs-sup-3-s-17-2.md) · [目录](../目录.md)
+Source pages 261–262 · [中文](../zh/clrs-sup-3-s-17-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -124,7 +124,7 @@ OFFLINE-MINIMUM，[542](clrs-19-problems.md#b1) 思考题
 
 <a id="b30"></a>
 
-ONLINE-MAXIMUM, [150](clrs-5-4.md#b73)
+ONLINE-MAXIMUM, [150](clrs-5-4.md#b79)
 
 <a id="b31"></a>
 
@@ -164,7 +164,7 @@ OpenMP，[750](clrs-26.md#b14)
 
 <a id="b40"></a>
 
-OPTIMAL-BST, [405](clrs-14-5.md#b34)
+OPTIMAL-BST, [405](clrs-14-5.md#b36)
 
 <a id="b41"></a>
 
@@ -312,11 +312,11 @@ OS-KEY-RANK，[485](clrs-17-1.md#b41) 练习
 
 <a id="b77"></a>
 
-OS-RANK, [483](clrs-17-1.md#b11)
+OS-RANK, [483](clrs-17-1.md#b14)
 
 <a id="b78"></a>
 
-OS-SELECT, [482](clrs-17-1.md#b6)
+OS-SELECT, [482](clrs-17-1.md#b8)
 
 <a id="b79"></a>
 

@@ -1,6 +1,6 @@
 # 8.3 Radix sort
 
-原版第 292–297 页 · [中文](../zh/clrs-8-3.md) · [目录](../目录.md)
+Source pages 292–297 · [中文](../zh/clrs-8-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 8.3 基数排序 · 第 124 页
 
@@ -90,7 +90,7 @@ Given <em>n</em> <em>b</em>-bit numbers and any positive integer <em>r</em> ≤ 
 
 <a id="b18"></a>
 
-Given <em>n</em> and <em>b</em>, what value of <em>r</em> ≤ <em>b</em> minimizes the expression (<em>b</em>/<em>r</em>)(<em>n</em> + 2<sup><em>r</em></sup>)? As <em>r</em> decreases, the factor <em>b</em>/<em>r</em> increases, but as <em>r</em> increases so does 2<sup><em>r</em></sup>. The answer depends on whether <em>b</em> &lt; ⌊lg <em>n</em>⌋. If <em>b</em> &lt; ⌊lg <em>n</em>⌋, then <em>r</em> ≤ <em>b</em> implies (<em>n</em> + 2<sup><em>r</em></sup>) = Θ(<em>n</em>). Thus, choosing <em>r</em> = <em>b</em> yields a running time of (<em>b</em>/<em>b</em>)(<em>n</em> + 2<sup><em>b</em></sup>) = Θ(<em>n</em>), which is asymptotically optimal. If <em>b</em> ≥ ⌊lg <em>n</em>⌋, then choosing <em>r</em> = ⌊lg <em>n</em>⌋ gives the best running time to within a constant factor, which we can see as follows.<sup>1</sup> Choosing <em>r</em> = ⌊lg <em>n</em>⌋ yields a running time of Θ(<em>bn</em>/lg <em>n</em>). As <em>r</em> increases above ⌊lg <em>n</em>⌋, the 2<sup><em>r</em></sup> term in the numerator increases faster than the <em>r</em> term in the denominator, and so increasing <em>r</em> above ⌊lg <em>n</em>⌋ yields a running time of Ω(<em>bn</em> / lg <em>n</em>). If instead <em>r</em> were to decrease below ⌊lg <em>n</em>⌋, then the <em>b</em>/<em>r</em> term increases and the <em>n</em> + 2<sup><em>r</em></sup> term remains at Θ(<em>n</em>).
+Given <em>n</em> and <em>b</em>, what value of <em>r</em> ≤ <em>b</em> minimizes the expression (<em>b</em>/<em>r</em>)(<em>n</em> + 2<sup><em>r</em></sup>)? As <em>r</em> decreases, the factor <em>b</em>/<em>r</em> increases, but as <em>r</em> increases so does 2<sup><em>r</em></sup>. The answer depends on whether <em>b</em> &lt; ⌊lg <em>n</em>⌋. If <em>b</em> &lt; ⌊lg <em>n</em>⌋, then <em>r</em> ≤ <em>b</em> implies (<em>n</em> + 2<sup><em>r</em></sup>) = Θ(<em>n</em>). Thus, choosing <em>r</em> = <em>b</em> yields a running time of (<em>b</em>/<em>b</em>)(<em>n</em> + 2<sup><em>b</em></sup>) = Θ(<em>n</em>), which is asymptotically optimal. If <em>b</em> ≥ ⌊lg <em>n</em>⌋, then choosing <em>r</em> = ⌊lg <em>n</em>⌋ gives the best running time to within a constant factor, which we can see as follows.[<sup>1</sup>](clrs-8-notes.md#b5) Choosing <em>r</em> = ⌊lg <em>n</em>⌋ yields a running time of Θ(<em>bn</em>/lg <em>n</em>). As <em>r</em> increases above ⌊lg <em>n</em>⌋, the 2<sup><em>r</em></sup> term in the numerator increases faster than the <em>r</em> term in the denominator, and so increasing <em>r</em> above ⌊lg <em>n</em>⌋ yields a running time of Ω(<em>bn</em> / lg <em>n</em>). If instead <em>r</em> were to decrease below ⌊lg <em>n</em>⌋, then the <em>b</em>/<em>r</em> term increases and the <em>n</em> + 2<sup><em>r</em></sup> term remains at Θ(<em>n</em>).
 
 <a id="b19"></a>
 

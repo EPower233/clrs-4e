@@ -1,6 +1,6 @@
 # Exercise 12.1-4 – Exercise 16.3-5
 
-原版第 413 页 · [中文](../zh/clrs-sup-3-index-3.md) · [目录](../目录.md)
+Source page 413 · [中文](../zh/clrs-sup-3-index-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

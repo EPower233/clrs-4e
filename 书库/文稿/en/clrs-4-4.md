@@ -1,6 +1,6 @@
 # 4.4 The recursion-tree method for solving recurrences
 
-原版第 144–153 页 · [中文](../zh/clrs-4-4.md) · [目录](../目录.md)
+Source pages 144–153 · [中文](../zh/clrs-4-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 4.4 用递归树方法求解递归式 · 第 64 页
 

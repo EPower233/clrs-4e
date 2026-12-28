@@ -1,6 +1,6 @@
 # 35.1 The vertex-cover problem
 
-原版第 1426–1430 页 · [中文](../zh/clrs-35-1.md) · [目录](../目录.md)
+Source pages 1426–1430 · [中文](../zh/clrs-35-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 35.1 顶点覆盖问题 · 第 666 页
 
@@ -14,7 +14,7 @@ The <strong><em>vertex-cover problem</em></strong> is to find a vertex cover of 
 
 <a id="b2"></a>
 
-Even though nobody knows how to find an optimal vertex cover in a graph <em>G</em> in polynomial time, there is an efficient algorithm to find a vertex cover that is near-optimal. The approximation algorithm APPROX-VERTEX-COVER on the facing page takes as input an undirected graph <em>G</em> and returns a vertex cover whose size is guaranteed to be no more than twice the size of an optimal vertex cover.
+Even though nobody knows how to find an optimal vertex cover in a graph <em>G</em> in polynomial time, there is an efficient algorithm to find a vertex cover that is near-optimal. The approximation algorithm [APPROX-VERTEX-COVER](clrs-35-1.md#b4) takes as input an undirected graph <em>G</em> and returns a vertex cover whose size is guaranteed to be no more than twice the size of an optimal vertex cover.
 
 <a id="b3"></a>
 

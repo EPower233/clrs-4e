@@ -1,6 +1,6 @@
 # Methodology for augmenting a data structure
 
-原版第 447–448 页 · [中文](../zh/clrs-sup-2-l-17-3.md) · [目录](../目录.md)
+Source pages 447–448 · [中文](../zh/clrs-sup-2-l-17-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

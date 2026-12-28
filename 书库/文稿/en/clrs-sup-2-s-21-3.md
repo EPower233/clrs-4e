@@ -1,6 +1,6 @@
 # Solution to Problem 21-3
 
-原版第 544–546 页 · [中文](../zh/clrs-sup-2-s-21-3.md) · [目录](../目录.md)
+Source pages 544–546 · [中文](../zh/clrs-sup-2-s-21-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 413–416 页 · [中文](../zh/clrs-11-problems.md) · [目录](../目录.md)
+Source pages 413–416 · [中文](../zh/clrs-11-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Solution to Exercise 35.4-4
 
-原版第 409 页 · [中文](../zh/clrs-sup-3-s-35-4-4.md) · [目录](../目录.md)
+Source page 409 · [中文](../zh/clrs-sup-3-s-35-4-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

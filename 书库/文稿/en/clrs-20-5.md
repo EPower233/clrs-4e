@@ -1,6 +1,6 @@
 # 20.5 Strongly connected components
 
-原版第 750–757 页 · [中文](../zh/clrs-20-5.md) · [目录](../目录.md)
+Source pages 750–757 · [中文](../zh/clrs-20-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 22.5 强连通分量 · 第 371 页
 
@@ -18,7 +18,7 @@ The algorithm for finding the strongly connected components of a directed graph 
 
 <a id="b3"></a>
 
-The linear-time (i.e., Θ(<em>V</em> + <em>E</em>)-time) procedure STRONGLY-CONNECTED-COMPONENTS on the next page computes the strongly connected components of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) using two depth-first searches, one on <em>G</em> and one on <em>G</em><sup>T</sup>.
+The linear-time (i.e., Θ(<em>V</em> + <em>E</em>)-time) procedure [STRONGLY-CONNECTED-COMPONENTS](clrs-20-5.md#b7) computes the strongly connected components of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) using two depth-first searches, one on <em>G</em> and one on <em>G</em><sup>T</sup>.
 
 <a id="b4"></a>
 

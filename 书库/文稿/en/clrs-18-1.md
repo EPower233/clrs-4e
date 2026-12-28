@@ -1,6 +1,6 @@
 # 18.1 Definition of B-trees
 
-原版第 660–664 页 · [中文](../zh/clrs-18-1.md) · [目录](../目录.md)
+Source pages 660–664 · [中文](../zh/clrs-18-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 18.1 B树的定义 · 第 293 页
 
@@ -54,7 +54,7 @@ a. Every node other than the root must have at least <em>t</em> − 1 keys. Ever
 
 <a id="b12"></a>
 
-b. Every node may contain at most 2<em>t</em> − 1 keys. Therefore, an internal node may have at most 2<em>t</em> children. We say that a node is <strong><em>full</em></strong> if it contains exactly 2<em>t</em> − 1 keys.<sup>3</sup>
+b. Every node may contain at most 2<em>t</em> − 1 keys. Therefore, an internal node may have at most 2<em>t</em> children. We say that a node is <strong><em>full</em></strong> if it contains exactly 2<em>t</em> − 1 keys.[<sup>3</sup>](clrs-18-notes.md#b5)
 
 <a id="b13"></a>
 

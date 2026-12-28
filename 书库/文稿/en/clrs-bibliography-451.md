@@ -1,6 +1,6 @@
 # References 451–468
 
-原版第 1597–1598 页 · [中文](../zh/clrs-bibliography-451.md) · [目录](../目录.md)
+Source pages 1597–1598 · [中文](../zh/clrs-bibliography-451.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

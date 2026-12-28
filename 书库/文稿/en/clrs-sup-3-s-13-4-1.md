@@ -1,6 +1,6 @@
 # Solution to Exercise 13.4-1
 
-原版第 169–170 页 · [中文](../zh/clrs-sup-3-s-13-4-1.md) · [目录](../目录.md)
+Source pages 169–170 · [中文](../zh/clrs-sup-3-s-13-4-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

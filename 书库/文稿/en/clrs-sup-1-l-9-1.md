@@ -1,6 +1,6 @@
 # Chapter 9 overview
 
-原版第 89 页 · [中文](../zh/clrs-sup-1-l-9-1.md) · [目录](../目录.md)
+Source page 89 · [中文](../zh/clrs-sup-1-l-9-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

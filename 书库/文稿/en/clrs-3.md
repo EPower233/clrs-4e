@@ -1,6 +1,6 @@
 # 3 Characterizing Running Times
 
-原版第 85–86 页 · [中文](../zh/clrs-3.md) · [目录](../目录.md)
+Source pages 85–86 · [中文](../zh/clrs-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第3章 函数的增长 · 第 39 页
 

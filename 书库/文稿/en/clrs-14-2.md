@@ -1,6 +1,6 @@
 # 14.2 Matrix-chain multiplication
 
-原版第 495–506 页 · [中文](../zh/clrs-14-2.md) · [目录](../目录.md)
+Source pages 495–506 · [中文](../zh/clrs-14-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 15.2 矩阵链乘法 · 第 224 页
 
@@ -14,7 +14,7 @@ A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub>.  (14.5)
 
 <a id="b2"></a>
 
-using the standard algorithm<sup>3</sup> for multiplying rectangular matrices, which we’ll see in a moment, while minimizing the number of scalar multiplications.
+using the standard algorithm[<sup>3</sup>](clrs-14-notes.md#b8) for multiplying rectangular matrices, which we’ll see in a moment, while minimizing the number of scalar multiplications.
 
 <a id="b3"></a>
 
@@ -26,7 +26,7 @@ You can evaluate the expression (14.5) using the algorithm for multiplying pairs
 
 <a id="b5"></a>
 
-How you parenthesize a chain of matrices can have a dramatic impact on the cost of evaluating the product. Consider first the cost of multiplying two rectangular matrices. The standard algorithm is given by the procedure RECTANGULAR-MATRIX-MULTIPLY, which generalizes the square-matrix multiplication procedure MATRIX-MULTIPLY on page 81. The RECTANGULAR-MATRIX-MULTIPLY procedure computes <em>C</em> = <em>C</em> + <em>A</em> ·<em>B</em> for three matrices <em>A</em> = (<em>a</em><sub><em>ij</em></sub>), <em>B</em> = (<em>b</em><sub><em>ij</em></sub>), and <em>C</em> = (<em>c</em><sub><em>ij</em></sub>), where <em>A</em> is <em>p</em> × <em>q</em>, <em>B</em> is <em>q</em> × <em>r</em>, and <em>C</em> is <em>p</em> × <em>r</em>.
+How you parenthesize a chain of matrices can have a dramatic impact on the cost of evaluating the product. Consider first the cost of multiplying two rectangular matrices. The standard algorithm is given by the procedure RECTANGULAR-MATRIX-MULTIPLY, which generalizes the square-matrix multiplication procedure [MATRIX-MULTIPLY](clrs-4-1.md#b4). The RECTANGULAR-MATRIX-MULTIPLY procedure computes <em>C</em> = <em>C</em> + <em>A</em> ·<em>B</em> for three matrices <em>A</em> = (<em>a</em><sub><em>ij</em></sub>), <em>B</em> = (<em>b</em><sub><em>ij</em></sub>), and <em>C</em> = (<em>c</em><sub><em>ij</em></sub>), where <em>A</em> is <em>p</em> × <em>q</em>, <em>B</em> is <em>q</em> × <em>r</em>, and <em>C</em> is <em>p</em> × <em>r</em>.
 
 <a id="b6"></a>
 
@@ -156,7 +156,7 @@ At this point, you could write a recursive algorithm based on recurrence (14.7) 
 
 <a id="b35"></a>
 
-Fortunately, there aren’t all that many distinct subproblems: just one subproblem for each choice of <em>i</em> and <em>j</em> satisfying 1 ≤ <em>i</em> ≤ <em>j</em> ≤ <em>n</em>, or $\binom n2+n=\Theta(n^2)$ in all.<sup>4</sup> A recursive algorithm may encounter each subproblem many times in different branches of its recursion tree. This property of overlapping subproblems is the second hallmark of when dynamic programming applies (the first hallmark being optimal substructure).
+Fortunately, there aren’t all that many distinct subproblems: just one subproblem for each choice of <em>i</em> and <em>j</em> satisfying 1 ≤ <em>i</em> ≤ <em>j</em> ≤ <em>n</em>, or $\binom n2+n=\Theta(n^2)$ in all.[<sup>4</sup>](clrs-14-notes.md#b9) A recursive algorithm may encounter each subproblem many times in different branches of its recursion tree. This property of overlapping subproblems is the second hallmark of when dynamic programming applies (the first hallmark being optimal substructure).
 
 <a id="b36"></a>
 
@@ -231,7 +231,7 @@ $$
 
 <a id="b48"></a>
 
-Although MATRIX-CHAIN-ORDER determines the optimal number of scalar multiplications needed to compute a matrix-chain product, it does not directly show how to multiply the matrices. The table <em>s</em>\[1 : <em>n</em> − 1, 2 : <em>n</em>\] provides the information needed to do so. Each entry <em>s</em>\[<em>i</em>, <em>j</em>\] records a value of <em>k</em> such that an optimal parenthesization of <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> splits the product between <em>A</em><sub><em>k</em></sub> and <em>A</em><sub><em>k</em>+1</sub>. The final matrix multiplication in computing <em>A</em><sub>1:<em>n</em></sub> optimally is <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub><em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>. The <em>s</em> table contains the information needed to determine the earlier matrix multiplications as well, using recursion: <em>s</em>\[1, <em>s</em>\[1, <em>n</em>\]\] determines the last matrix multiplication when computing <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub> and <em>s</em>\[<em>s</em>\[1,<em>n</em>\] + 1, <em>n</em>\] determines the last matrix multiplication when computing <em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>. The recursive procedure PRINT-OPTIMAL-PARENS on the facing page prints an optimal parenthesization of the matrix chain product <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, given the <em>s</em> table computed by MATRIX-CHAIN-ORDER and the indices <em>i</em> and <em>j</em>. The initial call PRINT-OPTIMAL-PARENS(<em>s</em>, 1, <em>n</em>) prints an optimal parenthesization of the full matrix chain product <em>A</em><sub>1</sub><em>A</em><sub>2</sub> ⋯ <em>A</em><sub><em>n</em></sub>. In the example of [Figure 14.5](clrs-14-2.md#b42), the call PRINT-OPTIMAL-PARENS(<em>s</em>, 1, 6) prints the optimal parenthesization ((<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub><em>A</em><sub>3</sub>))((<em>A</em><sub>4</sub><em>A</em><sub>5</sub>)<em>A</em><sub>6</sub>)).
+Although MATRIX-CHAIN-ORDER determines the optimal number of scalar multiplications needed to compute a matrix-chain product, it does not directly show how to multiply the matrices. The table <em>s</em>\[1 : <em>n</em> − 1, 2 : <em>n</em>\] provides the information needed to do so. Each entry <em>s</em>\[<em>i</em>, <em>j</em>\] records a value of <em>k</em> such that an optimal parenthesization of <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> splits the product between <em>A</em><sub><em>k</em></sub> and <em>A</em><sub><em>k</em>+1</sub>. The final matrix multiplication in computing <em>A</em><sub>1:<em>n</em></sub> optimally is <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub><em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>. The <em>s</em> table contains the information needed to determine the earlier matrix multiplications as well, using recursion: <em>s</em>\[1, <em>s</em>\[1, <em>n</em>\]\] determines the last matrix multiplication when computing <em>A</em><sub>1:<em>s</em>\[1,<em>n</em>\]</sub> and <em>s</em>\[<em>s</em>\[1,<em>n</em>\] + 1, <em>n</em>\] determines the last matrix multiplication when computing <em>A</em><sub><em>s</em>\[1,<em>n</em>\]+1:<em>n</em></sub>. The recursive procedure [PRINT-OPTIMAL-PARENS](clrs-14-2.md#b49) prints an optimal parenthesization of the matrix chain product <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, given the <em>s</em> table computed by MATRIX-CHAIN-ORDER and the indices <em>i</em> and <em>j</em>. The initial call PRINT-OPTIMAL-PARENS(<em>s</em>, 1, <em>n</em>) prints an optimal parenthesization of the full matrix chain product <em>A</em><sub>1</sub><em>A</em><sub>2</sub> ⋯ <em>A</em><sub><em>n</em></sub>. In the example of [Figure 14.5](clrs-14-2.md#b42), the call PRINT-OPTIMAL-PARENS(<em>s</em>, 1, 6) prints the optimal parenthesization ((<em>A</em><sub>1</sub>(<em>A</em><sub>2</sub><em>A</em><sub>3</sub>))((<em>A</em><sub>4</sub><em>A</em><sub>5</sub>)<em>A</em><sub>6</sub>)).
 
 <a id="b49"></a>
 

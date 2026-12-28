@@ -1,6 +1,6 @@
 # Solution to Exercise 20.1-8
 
-原版第 281 页 · [中文](../zh/clrs-sup-3-s-20-1-8.md) · [目录](../目录.md)
+Source page 281 · [中文](../zh/clrs-sup-3-s-20-1-8.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

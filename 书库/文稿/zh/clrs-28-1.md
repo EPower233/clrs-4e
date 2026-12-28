@@ -238,7 +238,7 @@ $$
 
 <a id="b56"></a>
 
-给定 <em>P</em>, <em>L</em>, <em>U</em> 和 <em>b</em>，下一页的过程 LUP-SOLVE 结合前代与回代求出 <em>x</em>。置换矩阵 <em>P</em> 用数组 <em>π</em> 表示。过程先在第 2～3 行用前代求出 <em>y</em>，再在第 4～5 行用回代求出 <em>x</em>。由于每个 <strong>for</strong> 循环中的求和都隐含着一个循环，因此运行时间为 Θ(<em>n</em><sup>2</sup>)。
+给定 <em>P</em>, <em>L</em>, <em>U</em> 和 <em>b</em>，过程 [LUP-SOLVE](clrs-28-1.md#b59) 结合前代与回代求出 <em>x</em>。置换矩阵 <em>P</em> 用数组 <em>π</em> 表示。过程先在第 2～3 行用前代求出 <em>y</em>，再在第 4～5 行用回代求出 <em>x</em>。由于每个 <strong>for</strong> 循环中的求和都隐含着一个循环，因此运行时间为 Θ(<em>n</em><sup>2</sup>)。
 
 <a id="b57"></a>
 

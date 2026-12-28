@@ -1,6 +1,6 @@
 # Growing a minimum spanning tree
 
-原版第 528–530 页 · [中文](../zh/clrs-sup-2-l-21-2.md) · [目录](../目录.md)
+Source pages 528–530 · [中文](../zh/clrs-sup-2-l-21-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

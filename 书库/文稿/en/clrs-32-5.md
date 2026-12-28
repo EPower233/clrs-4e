@@ -1,6 +1,6 @@
 # 32.5 Suffix arrays
 
-原版第 1270–1283 页 · [中文](../zh/clrs-32-5.md) · [目录](../目录.md)
+Source pages 1270–1283 · [中文](../zh/clrs-32-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -30,7 +30,7 @@ The algorithms we have seen thus far in this chapter can efficiently find all oc
 
 <a id="b3"></a>
 
-A suffix array is simply a compact way to represent the lexicographically sorted order of all <em>n</em> suffixes of a length-<em>n</em> text. Given a text <em>T</em>\[1:<em>n</em>\], let <em>T</em>\[<em>i</em>:\] denote the suffix <em>T</em>\[<em>i</em>:<em>n</em>\]. The <strong><em>suffix array</em></strong> <em>SA</em>\[1:<em>n</em>\] of <em>T</em> is defined such that if <em>SA</em>\[<em>i</em>\] = <em>j</em>, then <em>T</em>\[<em>j</em>:\] is the <em>i</em>th suffix of <em>T</em> in lexicographic order.<sup>3</sup> That is, the <em>i</em>th suffix of <em>T</em> in lexicographic order is <em>T</em>\[<em>SA</em>\[<em>i</em>\]:\]. Along with the suffix array, another useful array is the <strong><em>longest common prefix array</em></strong> <em>LCPOE</em>\[1:<em>n</em>\]. The entry <em>LCP</em>\[<em>i</em>\] gives the length of the longest common prefix between the <em>i</em>th and (<em>i</em> – 1)st suffixes in the sorted order (with <em>LCP</em>\[<em>SA</em>\[1\]\] defined to be 0, since there is no prefix lexicographically smaller than <em>T</em>\[<em>SA</em>\[1\]:\]). [Figure 32.11](clrs-32-5.md#b1) shows the suffix array and longest common prefix array for the 7-character text `ratatat`.
+A suffix array is simply a compact way to represent the lexicographically sorted order of all <em>n</em> suffixes of a length-<em>n</em> text. Given a text <em>T</em>\[1:<em>n</em>\], let <em>T</em>\[<em>i</em>:\] denote the suffix <em>T</em>\[<em>i</em>:<em>n</em>\]. The <strong><em>suffix array</em></strong> <em>SA</em>\[1:<em>n</em>\] of <em>T</em> is defined such that if <em>SA</em>\[<em>i</em>\] = <em>j</em>, then <em>T</em>\[<em>j</em>:\] is the <em>i</em>th suffix of <em>T</em> in lexicographic order.[<sup>3</sup>](clrs-32-notes.md#b4) That is, the <em>i</em>th suffix of <em>T</em> in lexicographic order is <em>T</em>\[<em>SA</em>\[<em>i</em>\]:\]. Along with the suffix array, another useful array is the <strong><em>longest common prefix array</em></strong> <em>LCPOE</em>\[1:<em>n</em>\]. The entry <em>LCP</em>\[<em>i</em>\] gives the length of the longest common prefix between the <em>i</em>th and (<em>i</em> – 1)st suffixes in the sorted order (with <em>LCP</em>\[<em>SA</em>\[1\]\] defined to be 0, since there is no prefix lexicographically smaller than <em>T</em>\[<em>SA</em>\[1\]:\]). [Figure 32.11](clrs-32-5.md#b1) shows the suffix array and longest common prefix array for the 7-character text `ratatat`.
 
 > 校注　原页将数组名印成了 LCPOE，并把首项写成了 LCP\[SA\[1\]\]。对照图 32.11，数组应为 LCP\[1:n\]，首项为 LCP\[1\] = 0，因为按字典序排在首位的后缀没有前一个后缀可供比较。
 
@@ -40,7 +40,7 @@ Given the suffix array for a text, you can search for a pattern via binary searc
 
 <a id="b5"></a>
 
-With the longest common prefix array, you can find a longest repeated substring, that is, the longest substring that occurs more than once in the text. If <em>LCP</em>\[<em>i</em>\] contains a maximum value in the <em>LCP</em> array, then a longest repeated substring appears in <em>T</em>\[<em>SA</em>\[<em>i</em>\]:<em>SA</em>\[<em>i</em>\] + <em>LCP</em>\[<em>i</em>\] – 1\]. In the example of [Figure 32.11](clrs-32-5.md#b1), the <em>LCP</em> array has one maximum value: <em>LCP</em>[\[3\]](clrs-bibliography.md#b2) = 4. Therefore, since <em>SA</em>\[3\] = 2, the longest repeated substring is <em>T</em>\[2:5\] = `atat`. [Exercise 32.5-3](clrs-32-5.md#b53) asks you to use the suffix array and longest common prefix array to find the longest common substrings between two texts. Next, we’ll see how to compute the suffix array for an <em>n</em>-character text in <em>O</em>(<em>n</em> lg <em>n</em>) time and, given the suffix array and the text, how to compute the longest common prefix array in Θ(<em>n</em>) time.
+With the longest common prefix array, you can find a longest repeated substring, that is, the longest substring that occurs more than once in the text. If <em>LCP</em>\[<em>i</em>\] contains a maximum value in the <em>LCP</em> array, then a longest repeated substring appears in <em>T</em>\[<em>SA</em>\[<em>i</em>\]:<em>SA</em>\[<em>i</em>\] + <em>LCP</em>\[<em>i</em>\] – 1\]. In the example of [Figure 32.11](clrs-32-5.md#b1), the <em>LCP</em> array has one maximum value: <em>LCP</em>\[3\] = 4. Therefore, since <em>SA</em>\[3\] = 2, the longest repeated substring is <em>T</em>\[2:5\] = `atat`. [Exercise 32.5-3](clrs-32-5.md#b53) asks you to use the suffix array and longest common prefix array to find the longest common substrings between two texts. Next, we’ll see how to compute the suffix array for an <em>n</em>-character text in <em>O</em>(<em>n</em> lg <em>n</em>) time and, given the suffix array and the text, how to compute the longest common prefix array in Θ(<em>n</em>) time.
 
 <a id="b6"></a>
 
@@ -52,7 +52,7 @@ There are several algorithms to compute the suffix array of a length-<em>n</em> 
 
 <a id="b8"></a>
 
-The idea behind the <em>O</em>(<em>n</em> lg <em>n</em>)-time procedure COMPUTE-SUFFIX-ARRAY on the following page is to lexicographically sort substrings of the text with increasing lengths. The procedure makes several passes over the text, with the substring length doubling each time. By the ⌈lg <em>n</em>⌉th pass, the procedure is sorting all the suffixes, thereby gaining the information needed to construct the suffix array. The key to attaining an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm will be to have each pass after the first sort in linear time, which will indeed be possible by using radix sort.
+The idea behind the <em>O</em>(<em>n</em> lg <em>n</em>)-time procedure [COMPUTE-SUFFIX-ARRAY](clrs-32-5.md#b12) is to lexicographically sort substrings of the text with increasing lengths. The procedure makes several passes over the text, with the substring length doubling each time. By the ⌈lg <em>n</em>⌉th pass, the procedure is sorting all the suffixes, thereby gaining the information needed to construct the suffix array. The key to attaining an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm will be to have each pass after the first sort in linear time, which will indeed be possible by using radix sort.
 
 <a id="b9"></a>
 
@@ -218,7 +218,7 @@ The <strong>for</strong> loop of lines 12–17 reconstitutes the <em>substr-</em
 
 <a id="b26"></a>
 
-The next iteration of the <strong>while</strong> loop, with <em>l</em> = 4, sorts the substrings of length at most 8 based on the ranks from sorting the substrings of length at most<sup>4</sup> 4. [Figure 32.14](clrs-32-5.md#b27) shows the ranks of the length-4 substrings and the <em>substr-</em><em>rank</em> array before and after sorting. This iteration is the final one, since with the length <em>n</em> of the text equaling 7, the procedure has sorted all substrings.
+The next iteration of the <strong>while</strong> loop, with <em>l</em> = 4, sorts the substrings of length at most 8 based on the ranks from sorting the substrings of length at most[<sup>4</sup>](clrs-32-notes.md#b5) 4. [Figure 32.14](clrs-32-5.md#b27) shows the ranks of the length-4 substrings and the <em>substr-</em><em>rank</em> array before and after sorting. This iteration is the final one, since with the length <em>n</em> of the text equaling 7, the procedure has sorted all substrings.
 
 <a id="b27"></a>
 
@@ -300,7 +300,7 @@ A simple observation allows us to reduce the running time to Θ(<em>n</em> lg <e
 
 <a id="b37"></a>
 
-Recall that <em>LCP</em>\[<em>i</em>\] is defined as the length of the longest common prefix of the (<em>i</em> – 1)st and <em>i</em>th lexicographically smallest suffixes <em>T</em>\[<em>SA</em>\[<em>i</em> – 1\]:\] and <em>T</em>\[<em>SA</em>\[<em>i</em>\]:\]. Because <em>T</em>\[<em>SA</em>\[1\]:\] is the lexicographically smallest suffix, we define <em>LCP</em>[\[1\]](clrs-bibliography.md#b0) to be 0.
+Recall that <em>LCP</em>\[<em>i</em>\] is defined as the length of the longest common prefix of the (<em>i</em> – 1)st and <em>i</em>th lexicographically smallest suffixes <em>T</em>\[<em>SA</em>\[<em>i</em> – 1\]:\] and <em>T</em>\[<em>SA</em>\[<em>i</em>\]:\]. Because <em>T</em>\[<em>SA</em>\[1\]:\] is the lexicographically smallest suffix, we define <em>LCP</em>\[1\] to be 0.
 
 <a id="b38"></a>
 
@@ -312,7 +312,7 @@ To compute the <em>LCP</em> array, we will need to determine where in the lexico
 
 <a id="b40"></a>
 
-The procedure COMPUTE-LCP on the next page produces the <em>LCP</em> array. The following lemma helps show that the procedure is correct.
+The procedure [COMPUTE-LCP](clrs-32-5.md#b41) produces the <em>LCP</em> array. The following lemma helps show that the procedure is correct.
 
 <a id="b41"></a>
 
@@ -353,7 +353,7 @@ So now assume that <em>T</em>\[<em>SA</em>\[<em>rank</em>\[<em>i</em> – 1\] �
 
 <a id="b46"></a>
 
-The COMPUTE-LCP procedure works as follows. After allocating the <em>rank</em> and <em>LCP</em> arrays in line 1, lines 2–3 fill in the <em>rank</em> array and line 4 pegs <em>LCP</em>[\[1\]](clrs-bibliography.md#b0) to 0, per the definition of the <em>LCP</em> array.
+The COMPUTE-LCP procedure works as follows. After allocating the <em>rank</em> and <em>LCP</em> arrays in line 1, lines 2–3 fill in the <em>rank</em> array and line 4 pegs <em>LCP</em>\[1\] to 0, per the definition of the <em>LCP</em> array.
 
 <a id="b47"></a>
 
@@ -411,7 +411,7 @@ For example, if the text <em>T</em> is `unreferenced`, with <em>n</em> = 12, the
 
 <a id="b58"></a>
 
-The maximum <em>LCP</em> value is achieved at <em>LCP</em>[\[21\]](clrs-bibliography.md#b20) = 5, and <em>SA</em>\[20\] = 3 = <em>n</em>′ – <em>SA</em>\[21\] – <em>LCP</em>[\[21\]](clrs-bibliography.md#b20) + 2. The suffixes of <em>T</em>′ starting at indices <em>SA</em>\[20\] and <em>SA</em>\[21\] are `referenced@decnerefernu` and `refernu`, both of which start with the length-5 palindrome `refer`.
+The maximum <em>LCP</em> value is achieved at <em>LCP</em>\[21\] = 5, and <em>SA</em>\[20\] = 3 = <em>n</em>′ – <em>SA</em>\[21\] – <em>LCP</em>\[21\] + 2. The suffixes of <em>T</em>′ starting at indices <em>SA</em>\[20\] and <em>SA</em>\[21\] are `referenced@decnerefernu` and `refernu`, both of which start with the length-5 palindrome `refer`.
 
 <a id="b59"></a>
 

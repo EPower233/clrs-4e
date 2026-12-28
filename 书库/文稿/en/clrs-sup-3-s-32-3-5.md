@@ -1,6 +1,6 @@
 # Solution to Exercise 32.3-5
 
-原版第 401–402 页 · [中文](../zh/clrs-sup-3-s-32-3-5.md) · [目录](../目录.md)
+Source pages 401–402 · [中文](../zh/clrs-sup-3-s-32-3-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

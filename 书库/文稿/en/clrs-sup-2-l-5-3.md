@@ -1,6 +1,6 @@
 # Randomized algorithms
 
-原版第 109–112 页 · [中文](../zh/clrs-sup-2-l-5-3.md) · [目录](../目录.md)
+Source pages 109–112 · [中文](../zh/clrs-sup-2-l-5-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

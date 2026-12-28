@@ -1,6 +1,6 @@
 # C Counting and Probability
 
-原版第 1514 页 · [中文](../zh/clrs-c.md) · [目录](../目录.md)
+Source page 1514 · [中文](../zh/clrs-c.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 附录C 计数与概率 · 第 707 页
 

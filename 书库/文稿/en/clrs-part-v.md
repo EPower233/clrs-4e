@@ -1,6 +1,6 @@
 # Introduction
 
-原版第 630–632 页 · [中文](../zh/clrs-part-v.md) · [目录](../目录.md)
+Source pages 630–632 · [中文](../zh/clrs-part-v.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Chapter 21 overview
 
-原版第 231 页 · [中文](../zh/clrs-sup-1-l-21-1.md) · [目录](../目录.md)
+Source page 231 · [中文](../zh/clrs-sup-1-l-21-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

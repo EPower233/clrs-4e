@@ -36,7 +36,7 @@
 | Rabin-Karp 算法 | Θ(<em>m</em>) | <em>O</em>((<em>n</em> – <em>m</em> + 1)<em>m</em>) |
 | 有限自动机 | <em>O</em>(<em>m</em> \|Σ\|) | Θ(<em>n</em>) |
 | Knuth-Morris-Pratt 算法 | Θ(<em>m</em>) | Θ(<em>n</em>) |
-| 后缀数组<sup>1</sup> | <em>O</em>(<em>n</em> lg <em>n</em>) | <em>O</em>(<em>m</em> lg <em>n</em> + <em>km</em>) |
+| 后缀数组[<sup>1</sup>](clrs-32-notes.md#b2) | <em>O</em>(<em>n</em> lg <em>n</em>) | <em>O</em>(<em>m</em> lg <em>n</em> + <em>km</em>) |
 
 <a id="b7"></a>
 

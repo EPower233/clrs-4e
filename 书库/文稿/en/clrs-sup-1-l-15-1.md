@@ -1,6 +1,6 @@
 # Chapter 15 overview
 
-原版第 175 页 · [中文](../zh/clrs-sup-1-l-15-1.md) · [目录](../目录.md)
+Source page 175 · [中文](../zh/clrs-sup-1-l-15-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

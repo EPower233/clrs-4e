@@ -1,6 +1,6 @@
 # Chapter 32 overview
 
-原版第 694 页 · [中文](../zh/clrs-sup-2-l-32-1.md) · [目录](../目录.md)
+Source page 694 · [中文](../zh/clrs-sup-2-l-32-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

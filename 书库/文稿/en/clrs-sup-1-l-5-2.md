@@ -1,6 +1,6 @@
 # Indicator random variables
 
-原版第 57–59 页 · [中文](../zh/clrs-sup-1-l-5-2.md) · [目录](../目录.md)
+Source pages 57–59 · [中文](../zh/clrs-sup-1-l-5-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

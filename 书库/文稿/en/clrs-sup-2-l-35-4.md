@@ -1,6 +1,6 @@
 # Set-covering problem
 
-原版第 724–726 页 · [中文](../zh/clrs-sup-2-l-35-4.md) · [目录](../目录.md)
+Source pages 724–726 · [中文](../zh/clrs-sup-2-l-35-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

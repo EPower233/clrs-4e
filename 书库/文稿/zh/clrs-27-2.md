@@ -8,7 +8,7 @@
 
 <a id="b1"></a>
 
-表维护问题可以描述如下。给定一个含 <em>n</em> 个元素 {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>} 的表 <em>L</em>。我们假设它是双向链表，不过算法和分析同样适用于单向链表。用 <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) 表示元素 <em>x</em><sub><em>i</em></sub> 在表 <em>L</em> 中的位置，其中 1 ≤ <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) ≤ <em>n</em>。因此，调用第 260 页的 LIST-SEARCH(<em>L</em>, <em>x</em><sub><em>i</em></sub>) 需要 Θ(<em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>)) 时间。
+表维护问题可以描述如下。给定一个含 <em>n</em> 个元素 {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>} 的表 <em>L</em>。我们假设它是双向链表，不过算法和分析同样适用于单向链表。用 <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) 表示元素 <em>x</em><sub><em>i</em></sub> 在表 <em>L</em> 中的位置，其中 1 ≤ <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) ≤ <em>n</em>。因此，调用 [LIST-SEARCH](clrs-10-2.md#b7)(<em>L</em>, <em>x</em><sub><em>i</em></sub>) 需要 Θ(<em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>)) 时间。
 
 <a id="b2"></a>
 
@@ -28,7 +28,7 @@
 
 <a id="b6"></a>
 
-我们将研究的在线算法是 MOVE-TO-FRONT (<em>L</em>, <em>x</em>)。这个过程先在双向链表 <em>L</em> 中查找 <em>x</em>，然后把 <em>x</em> 移到链表最前面。<sup>1</sup> 若调用之前 <em>x</em> 位于位置 <em>r</em> = <em>r</em><sub><em>L</em></sub>(<em>x</em>)，则 MOVE-TO-FRONT 先将 <em>x</em> 与位置 <em>r</em> − 1 的元素交换，再与位置 <em>r</em> − 2 的元素交换，依此类推，直至最后将 <em>x</em> 与位置 1 的元素交换。因此，若对链表 <em>L</em> = 〈5, 3, 12, 4, 8, 9, 22〉 执行调用 MOVE-TO-FRONT (<em>L</em>, 8)，链表就变为 〈8, 5, 3, 12, 4, 9, 22〉。调用 MOVE-TO-FRONT (<em>L</em>, <em>k</em>) 的代价为 2<em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1，其中查找 <em>k</em> 的代价为 <em>r</em><sub><em>L</em></sub>(<em>k</em>)，将 <em>k</em> 移到链表最前面需要 <em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1 次交换，每次交换的代价为 1。
+我们将研究的在线算法是 MOVE-TO-FRONT (<em>L</em>, <em>x</em>)。这个过程先在双向链表 <em>L</em> 中查找 <em>x</em>，然后把 <em>x</em> 移到链表最前面。[<sup>1</sup>](clrs-27-notes.md#b5) 若调用之前 <em>x</em> 位于位置 <em>r</em> = <em>r</em><sub><em>L</em></sub>(<em>x</em>)，则 MOVE-TO-FRONT 先将 <em>x</em> 与位置 <em>r</em> − 1 的元素交换，再与位置 <em>r</em> − 2 的元素交换，依此类推，直至最后将 <em>x</em> 与位置 1 的元素交换。因此，若对链表 <em>L</em> = 〈5, 3, 12, 4, 8, 9, 22〉 执行调用 MOVE-TO-FRONT (<em>L</em>, 8)，链表就变为 〈8, 5, 3, 12, 4, 9, 22〉。调用 MOVE-TO-FRONT (<em>L</em>, <em>k</em>) 的代价为 2<em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1，其中查找 <em>k</em> 的代价为 <em>r</em><sub><em>L</em></sub>(<em>k</em>)，将 <em>k</em> 移到链表最前面需要 <em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1 次交换，每次交换的代价为 1。
 
 <a id="b7"></a>
 

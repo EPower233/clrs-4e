@@ -1,6 +1,6 @@
 # Minimum and maximum
 
-原版第 90–91 页 · [中文](../zh/clrs-sup-1-l-9-2.md) · [目录](../目录.md)
+Source pages 90–91 · [中文](../zh/clrs-sup-1-l-9-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

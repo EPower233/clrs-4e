@@ -1,6 +1,6 @@
 # 26.3 Parallel merge sort
 
-原版第 1004–1015 页 · [中文](../zh/clrs-26-3.md) · [目录](../目录.md)
+Source pages 1004–1015 · [中文](../zh/clrs-26-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 27.3 多线程归并排序 · 第 482 页
 
@@ -10,7 +10,7 @@ We first saw serial merge sort in [Section 2.3.1](clrs-2-3.md#b2), and in [Secti
 
 <a id="b1"></a>
 
-The procedure P-MERGE-SORT modifies merge sort to spawn the first recursive call. Like its serial counterpart MERGE-SORT on page 39, the P-MERGE-SORT procedure sorts the subarray <em>A</em>\[<em>p</em> : <em>r</em>\]. After the <strong>sync</strong> statement in line 8 ensures that the two recursive spawns in lines 5 and 7 have finished, P-MERGE-SORT calls the P-MERGE procedure, a parallel merging algorithm, which is on page 779, but you don’t need to bother looking at it right now.
+The procedure P-MERGE-SORT modifies merge sort to spawn the first recursive call. Like its serial counterpart [MERGE-SORT](clrs-2-3.md#b24), the P-MERGE-SORT procedure sorts the subarray <em>A</em>\[<em>p</em> : <em>r</em>\]. After the <strong>sync</strong> statement in line 8 ensures that the two recursive spawns in lines 5 and 7 have finished, P-MERGE-SORT calls the [P-MERGE](clrs-26-3.md#b20) procedure, a parallel merging algorithm that you don’t need to examine yet.
 
 <a id="b2"></a>
 
@@ -30,7 +30,7 @@ P-MERGE-SORT (A, p, r)
 
 <a id="b3"></a>
 
-First, let’s use work/span analysis to get some intuition for why we need a parallel merge procedure. After all, it may seem as though there should be plenty of parallelism just by parallelizing MERGE-SORT without worrying about parallelizing the merge. But what would happen if the call to P-MERGE in line 10 of P-MERGE-SORT were replaced by a call to the serial MERGE procedure on page 36? Let’s call the pseudocode so modified P-NAIVE-MERGE-SORT.
+First, let’s use work/span analysis to get some intuition for why we need a parallel merge procedure. After all, it may seem as though there should be plenty of parallelism just by parallelizing MERGE-SORT without worrying about parallelizing the merge. But what would happen if the call to P-MERGE in line 10 of P-MERGE-SORT were replaced by a call to the serial [MERGE](clrs-2-3.md#b17) procedure? Let’s call the pseudocode so modified P-NAIVE-MERGE-SORT.
 
 <a id="b4"></a>
 
@@ -54,7 +54,7 @@ The parallelism bottleneck in P-NAIVE-MERGE-SORT is plainly the MERGE procedure.
 
 <a id="b9"></a>
 
-The key idea of the recursive merging algorithm in P-MERGE-AUX is to split each of the two sorted subarrays of <em>A</em> around a pivot <em>x</em>, such that all the elements in the lower part of each subarray are at most <em>x</em> and all the elements in the upper part of each subarray are at least <em>x</em>. The procedure can then recurse in parallel on two subtasks: merging the two lower parts, and merging the two upper parts. The trick is to find a pivot <em>x</em> so that the recursion is not too lopsided. We don’t want a situation such as that in QUICKSORT on page 183, where bad partitioning elements lead to a dramatic loss of asymptotic efficiency. We could opt to partition around a random element, as RANDOMIZED-QUICKSORT on page 192 does, but because the input subarrays are sorted, P-MERGE-AUX can quickly determine a pivot that always works well.
+The key idea of the recursive merging algorithm in P-MERGE-AUX is to split each of the two sorted subarrays of <em>A</em> around a pivot <em>x</em>, such that all the elements in the lower part of each subarray are at most <em>x</em> and all the elements in the upper part of each subarray are at least <em>x</em>. The procedure can then recurse in parallel on two subtasks: merging the two lower parts, and merging the two upper parts. The trick is to find a pivot <em>x</em> so that the recursion is not too lopsided. We don’t want a situation such as that in [QUICKSORT](clrs-7-1.md#b5), where bad partitioning elements lead to a dramatic loss of asymptotic efficiency. We could opt to partition around a random element, as [RANDOMIZED-QUICKSORT](clrs-7-3.md#b4) does, but because the input subarrays are sorted, P-MERGE-AUX can quickly determine a pivot that always works well.
 
 <a id="b10"></a>
 
@@ -70,7 +70,7 @@ Specifically, the recursive merging algorithm picks the pivot <em>x</em> as the 
 
 <a id="b13"></a>
 
-Now let’s put these ideas into pseudocode. We start with the serial procedure FIND-SPLIT-POINT (<em>A</em>, <em>p</em>, <em>r</em>, <em>x</em>) on the next page, which takes as input a sorted subarray <em>A</em>\[<em>p</em> : <em>r</em>\] and a key <em>x</em>. The procedure returns a split point of <em>A</em>\[<em>p</em> : <em>r</em>\]: an index <em>q</em> in the range <em>p</em> ≤ <em>q</em> ≤ <em>r</em> + 1 such that all the elements in <em>A</em>\[<em>p</em> : <em>q</em> − 1\] (if any) are at most <em>x</em> and all the elements in <em>A</em>\[<em>q</em> : <em>r</em>\] (if any) are at least <em>x</em>.
+Now let’s put these ideas into pseudocode. We start with the serial procedure [FIND-SPLIT-POINT](clrs-26-3.md#b15) (<em>A</em>, <em>p</em>, <em>r</em>, <em>x</em>), which takes as input a sorted subarray <em>A</em>\[<em>p</em> : <em>r</em>\] and a key <em>x</em>. The procedure returns a split point of <em>A</em>\[<em>p</em> : <em>r</em>\]: an index <em>q</em> in the range <em>p</em> ≤ <em>q</em> ≤ <em>r</em> + 1 such that all the elements in <em>A</em>\[<em>p</em> : <em>q</em> − 1\] (if any) are at most <em>x</em> and all the elements in <em>A</em>\[<em>q</em> : <em>r</em>\] (if any) are at least <em>x</em>.
 
 <a id="b14"></a>
 
@@ -96,7 +96,7 @@ Because FIND-SPLIT-POINT contains no parallelism, its span is just its serial ru
 
 <a id="b17"></a>
 
-Let’s now look at the pseudocode for the parallel merging procedure P-MERGE on the next page. Most of the pseudocode is devoted to the recursive procedure P-MERGE-AUX. The procedure P-MERGE itself is just a “wrapper” that sets up for P-MERGE-AUX. It allocates a new array <em>B</em>\[<em>p</em> : <em>r</em>\] to hold the output of P-MERGE-AUX in line 1. It then calls P-MERGE-AUX in line 2, passing the indices of the two subarrays to be merged and providing <em>B</em> as the output destination of the merged result, starting at index <em>p</em>. After P-MERGE-AUX returns, lines 3–4 perform a parallel copy of the output <em>B</em>\[<em>p</em> : <em>r</em>\] into the subarray <em>A</em>\[<em>p</em> : <em>r</em>\], which is where P-MERGE-SORT expects it.
+Let’s now look at the pseudocode for the parallel merging procedure [P-MERGE](clrs-26-3.md#b20). Most of the pseudocode is devoted to the recursive procedure P-MERGE-AUX. The procedure P-MERGE itself is just a “wrapper” that sets up for P-MERGE-AUX. It allocates a new array <em>B</em>\[<em>p</em> : <em>r</em>\] to hold the output of P-MERGE-AUX in line 1. It then calls P-MERGE-AUX in line 2, passing the indices of the two subarrays to be merged and providing <em>B</em> as the output destination of the merged result, starting at index <em>p</em>. After P-MERGE-AUX returns, lines 3–4 perform a parallel copy of the output <em>B</em>\[<em>p</em> : <em>r</em>\] into the subarray <em>A</em>\[<em>p</em> : <em>r</em>\], which is where P-MERGE-SORT expects it.
 
 <a id="b18"></a>
 
@@ -263,11 +263,11 @@ Give pseudocode for an efficient parallel merging procedure that uses this media
 
 <a id="b53"></a>
 
-<strong>26.3-3</strong> Give an efficient parallel algorithm for partitioning an array around a pivot, as is done by the PARTITION procedure on page 184. You need not partition the array in place. Make your algorithm as parallel as possible. Analyze your algorithm. (<em>Hint:</em> You might need an auxiliary array and might need to make more than one pass over the input elements.)
+<strong>26.3-3</strong> Give an efficient parallel algorithm for partitioning an array around a pivot, as is done by the [PARTITION](clrs-7-1.md#b9) procedure. You need not partition the array in place. Make your algorithm as parallel as possible. Analyze your algorithm. (<em>Hint:</em> You might need an auxiliary array and might need to make more than one pass over the input elements.)
 
 <a id="b54"></a>
 
-<strong>26.3-4</strong> Give a parallel version of FFT on page 890. Make your implementation as parallel as possible. Analyze your algorithm.
+<strong>26.3-4</strong> Give a parallel version of [FFT](clrs-30-2.md#b57). Make your implementation as parallel as possible. Analyze your algorithm.
 
 <a id="b55"></a>
 

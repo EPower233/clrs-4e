@@ -1,6 +1,6 @@
 # Solution to Problem 35-4
 
-原版第 737–738 页 · [中文](../zh/clrs-sup-2-s-35-4.md) · [目录](../目录.md)
+Source pages 737–738 · [中文](../zh/clrs-sup-2-s-35-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

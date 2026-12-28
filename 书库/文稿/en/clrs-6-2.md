@@ -1,12 +1,12 @@
 # 6.2 Maintaining the heap property
 
-原版第 233–236 页 · [中文](../zh/clrs-6-2.md) · [目录](../目录.md)
+Source pages 233–236 · [中文](../zh/clrs-6-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 6.2 维护堆的性质 · 第 99 页
 
 <a id="b0"></a>
 
-The procedure MAX-HEAPIFY on the facing page maintains the max-heap property. Its inputs are an array <em>A</em> with the <em>heap-</em><em>size</em> attribute and an index <em>i</em> into the array. When it is called, MAX-HEAPIFY assumes that the binary trees rooted at LEFT(<em>i</em>) and RIGHT(<em>i</em>) are max-heaps, but that <em>A</em>\[<em>i</em>\] might be smaller than its children, thus violating the max-heap property. MAX-HEAPIFY lets the value at <em>A</em>\[<em>i</em>\] “float down” in the max-heap so that the subtree rooted at index <em>i</em> obeys the max-heap property.
+The procedure [MAX-HEAPIFY](clrs-6-2.md#b4) maintains the max-heap property. Its inputs are an array <em>A</em> with the <em>heap-</em><em>size</em> attribute and an index <em>i</em> into the array. When it is called, MAX-HEAPIFY assumes that the binary trees rooted at LEFT(<em>i</em>) and RIGHT(<em>i</em>) are max-heaps, but that <em>A</em>\[<em>i</em>\] might be smaller than its children, thus violating the max-heap property. MAX-HEAPIFY lets the value at <em>A</em>\[<em>i</em>\] “float down” in the max-heap so that the subtree rooted at index <em>i</em> obeys the max-heap property.
 
 <a id="b1"></a>
 

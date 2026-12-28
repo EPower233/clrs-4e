@@ -288,7 +288,7 @@ $$
 
 <a id="b70"></a>
 
-假设 <em>G</em> = (<em>V</em>, <em>E</em>) 有一个顶点覆盖 <em>V</em><sup>\*</sup> ⊆ <em>V</em>，其中 |<em>V</em><sup>\*</sup>| = <em>k</em>。令 <em>V</em><sup>\*</sup> = {<em>u</em><sub>1</sub>, <em>u</em><sub>2</sub>, … , <em>u</em><sub><em>k</em></sub>}。如[图 34.17](clrs-34-5.md#b59) 所示，对于每个顶点 <em>u</em><sub><em>j</em></sub> ∈ <em>V</em><sup>\*</sup>，选入以下各边<sup>11</sup>，便可在 <em>G</em>′ 中构造一个哈密顿环。首先选入边 {(\[u<sub>j</sub>, u<sub>j</sub><sup>(i)</sup>, 6\], \[u<sub>j</sub>, u<sub>j</sub><sup>(i+1)</sup>, 1\]) : 1 ≤ i ≤ degree(u<sub>j</sub>) − 1}，它们把与 <em>u</em><sub><em>j</em></sub> 关联的所有边所对应的辅助构件连起来。再根据每条边是由 <em>V</em><sup>\*</sup> 中的一个顶点还是两个顶点覆盖，按[图 34.16](clrs-34-5.md#b46)(b)～(d) 所示选入这些构件内部的边。哈密顿环还包括以下各边
+假设 <em>G</em> = (<em>V</em>, <em>E</em>) 有一个顶点覆盖 <em>V</em><sup>\*</sup> ⊆ <em>V</em>，其中 |<em>V</em><sup>\*</sup>| = <em>k</em>。令 <em>V</em><sup>\*</sup> = {<em>u</em><sub>1</sub>, <em>u</em><sub>2</sub>, … , <em>u</em><sub><em>k</em></sub>}。如[图 34.17](clrs-34-5.md#b59) 所示，对于每个顶点 <em>u</em><sub><em>j</em></sub> ∈ <em>V</em><sup>\*</sup>，选入以下各边[<sup>11</sup>](clrs-34-notes.md#b13)，便可在 <em>G</em>′ 中构造一个哈密顿环。首先选入边 {(\[u<sub>j</sub>, u<sub>j</sub><sup>(i)</sup>, 6\], \[u<sub>j</sub>, u<sub>j</sub><sup>(i+1)</sup>, 1\]) : 1 ≤ i ≤ degree(u<sub>j</sub>) − 1}，它们把与 <em>u</em><sub><em>j</em></sub> 关联的所有边所对应的辅助构件连起来。再根据每条边是由 <em>V</em><sup>\*</sup> 中的一个顶点还是两个顶点覆盖，按[图 34.16](clrs-34-5.md#b46)(b)～(d) 所示选入这些构件内部的边。哈密顿环还包括以下各边
 
 <a id="b71"></a>
 
@@ -456,7 +456,7 @@ SUBSET-SUM = {〈<em>S</em>, <em>t</em>〉: 存在子集 <em>S</em>′ ⊆ <em>S
 
 <a id="b111"></a>
 
-任一数位上各数字之和最大为 6，出现在标有子句的数位上（<em>v</em><sub><em>i</em></sub> 和 v′<sub>i</sub> 中的 3 个 1，再加上 <em>s</em><sub><em>j</em></sub> 和 s′<sub>j</sub> 中的 1 和 2）。因此，将这些数看作十进制数时，不可能从低位向高位进位。<sup>12</sup>
+任一数位上各数字之和最大为 6，出现在标有子句的数位上（<em>v</em><sub><em>i</em></sub> 和 v′<sub>i</sub> 中的 3 个 1，再加上 <em>s</em><sub><em>j</em></sub> 和 s′<sub>j</sub> 中的 1 和 2）。因此，将这些数看作十进制数时，不可能从低位向高位进位。[<sup>12</sup>](clrs-34-notes.md#b14)
 
 <a id="b112"></a>
 

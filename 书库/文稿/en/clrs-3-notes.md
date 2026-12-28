@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 117–118 页 · [中文](../zh/clrs-3-notes.md) · [目录](../目录.md)
+Source pages 117–118 · [中文](../zh/clrs-3-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -12,7 +12,7 @@ Not all authors define the asymptotic notations in the same way, although the va
 
 <a id="b2"></a>
 
-Equation (3.29) is due to Robbins [\[381\]](clrs-bibliography-351.md#b30). Other properties of elementary mathematical functions can be found in any good mathematical reference, such as Abramowitz and Stegun [\[1\]](clrs-bibliography.md#b0) or Zwillinger [\[468\]](clrs-bibliography-451.md#b17), or in a calculus book, such as Apostol [\[19\]](clrs-bibliography.md#b18) or Thomas et al. [\[433\]](clrs-bibliography-401.md#b32). Knuth [\[259\]](clrs-bibliography-251.md#b8) and Graham, Knuth, and Patashnik [\[199\]](clrs-bibliography-151.md#b48) contain a wealth of material on discrete mathematics as used in computer science.
+Equation [(3.29)](clrs-3-3.md#b72) is due to Robbins [\[381\]](clrs-bibliography-351.md#b30). Other properties of elementary mathematical functions can be found in any good mathematical reference, such as Abramowitz and Stegun [\[1\]](clrs-bibliography.md#b0) or Zwillinger [\[468\]](clrs-bibliography-451.md#b17), or in a calculus book, such as Apostol [\[19\]](clrs-bibliography.md#b18) or Thomas et al. [\[433\]](clrs-bibliography-401.md#b32). Knuth [\[259\]](clrs-bibliography-251.md#b8) and Graham, Knuth, and Patashnik [\[199\]](clrs-bibliography-151.md#b48) contain a wealth of material on discrete mathematics as used in computer science.
 
 <a id="b3"></a>
 

@@ -1,6 +1,6 @@
 # Depth-first search
 
-原版第 489–491 页 · [中文](../zh/clrs-sup-2-l-20-3.md) · [目录](../目录.md)
+Source pages 489–491 · [中文](../zh/clrs-sup-2-l-20-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

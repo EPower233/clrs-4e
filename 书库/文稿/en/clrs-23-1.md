@@ -1,6 +1,6 @@
 # 23.1 Shortest paths and matrix multiplication
 
-原版第 841–849 页 · [中文](../zh/clrs-23-1.md) · [目录](../目录.md)
+Source pages 841–849 · [中文](../zh/clrs-23-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 25.1 最短路径和矩阵乘法 · 第 414 页
 
@@ -101,7 +101,7 @@ EXTEND-SHORTEST-PATHS(L^{(r−1)}, W, L^{(r)}, n)
 
 <a id="b21"></a>
 
-Let’s now understand the relation of this computation to matrix multiplication. Consider how to compute the matrix product <em>C</em> = <em>A</em> · <em>B</em> of two <em>n</em> × <em>n</em> matrices <em>A</em> and <em>B</em>. The straightforward method used by MATRIX-MULTIPLY on page 81 uses a triply nested loop to implement equation (4.1), which we repeat here for convenience:
+Let’s now understand the relation of this computation to matrix multiplication. Consider how to compute the matrix product <em>C</em> = <em>A</em> · <em>B</em> of two <em>n</em> × <em>n</em> matrices <em>A</em> and <em>B</em>. The straightforward method used by [MATRIX-MULTIPLY](clrs-4-1.md#b4) uses a triply nested loop to implement equation (4.1), which we repeat here for convenience:
 
 <a id="b22"></a>
 
@@ -121,7 +121,7 @@ $\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\c
 
 <a id="b25"></a>
 
-in equation (23.3). You get equation (23.5)! Making these changes to EXTEND-SHORTEST-PATHS, and also replacing ∞ (the identity for min) by 0 (the identity for +), yields the procedure MATRIX-MULTIPLY. We can see that the procedure EXTEND-SHORTEST-PATHS(<em>L</em><sup>(<em>r</em>−1)</sup>, <em>W</em>, <em>L</em><sup>(<em>r</em>)</sup>, <em>n</em>) computes the matrix “product” <em>L</em><sup>(<em>r</em>)</sup> = <em>L</em><sup>(<em>r</em>−1)</sup>. <em>W</em> using this unusual definition of matrix multiplication.<sup>2</sup>
+in equation (23.3). You get equation (23.5)! Making these changes to EXTEND-SHORTEST-PATHS, and also replacing ∞ (the identity for min) by 0 (the identity for +), yields the procedure MATRIX-MULTIPLY. We can see that the procedure EXTEND-SHORTEST-PATHS(<em>L</em><sup>(<em>r</em>−1)</sup>, <em>W</em>, <em>L</em><sup>(<em>r</em>)</sup>, <em>n</em>) computes the matrix “product” <em>L</em><sup>(<em>r</em>)</sup> = <em>L</em><sup>(<em>r</em>−1)</sup>. <em>W</em> using this unusual definition of matrix multiplication.[<sup>2</sup>](clrs-23-notes.md#b8)
 
 <a id="b26"></a>
 
@@ -153,7 +153,7 @@ At the end, the matrix <em>L</em><sup>(<em>n</em>−1)</sup> = <em>W</em><sup><e
 
 <a id="b33"></a>
 
-The procedure SLOW-APSP on the next page computes this sequence in Θ(<em>n</em><sup>4</sup>) time. The procedure takes the <em>n</em> × <em>n</em> matrices <em>W</em> and <em>L</em><sup>(0)</sup> as inputs, along with <em>n</em>. [Figure 23.1](clrs-23-1.md#b34) illustrates its operation. The pseudocode uses two <em>n</em> × <em>n</em> matrices <em>L</em> and <em>M</em> to store powers of <em>W</em>, computing <em>M</em> = <em>L</em> · <em>W</em> on each iteration. Line 2 initializes <em>L</em> = <em>L</em><sup>(0)</sup>. For each iteration <em>r</em>, line 4 initializes <em>M</em> = ∞, where ∞ in this context is a matrix of scalar ∞ values. The <em>r</em>th iteration starts with the invariant <em>L</em> = <em>L</em><sup>(<em>r</em>−1)</sup> = <em>W</em><sup><em>r</em>−1</sup>. Line 6 computes <em>M</em> = <em>L</em> · <em>W</em> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em> = <em>W</em><sup><em>r</em>−1</sup> · <em>W</em> = <em>W</em><sup><em>r</em></sup> = <em>L</em><sup>(<em>r</em>)</sup> so that the invariant can be restored for the next iteration by line 7, which sets <em>L</em> = <em>M</em>. At the end, the matrix <em>L</em> = <em>L</em><sup>(<em>n</em>−1)</sup> = <em>W</em><sup><em>n</em>−1</sup> of shortest-path weights is returned. The assignments to <em>n</em> × <em>n</em> matrices in lines 2, 4, and 7 implicitly run doubly nested loops that take Θ(<em>n</em><sup>2</sup>) time for each assignment. The <em>n</em> − 1 invocations of EXTEND-SHORTEST-PATHS, each of which takes Θ(<em>n</em><sup>3</sup>) time, dominate the computation, yielding a total running time of Θ(<em>n</em><sup>4</sup>).
+The procedure [SLOW-APSP](clrs-23-1.md#b36) computes this sequence in Θ(<em>n</em><sup>4</sup>) time. The procedure takes the <em>n</em> × <em>n</em> matrices <em>W</em> and <em>L</em><sup>(0)</sup> as inputs, along with <em>n</em>. [Figure 23.1](clrs-23-1.md#b34) illustrates its operation. The pseudocode uses two <em>n</em> × <em>n</em> matrices <em>L</em> and <em>M</em> to store powers of <em>W</em>, computing <em>M</em> = <em>L</em> · <em>W</em> on each iteration. Line 2 initializes <em>L</em> = <em>L</em><sup>(0)</sup>. For each iteration <em>r</em>, line 4 initializes <em>M</em> = ∞, where ∞ in this context is a matrix of scalar ∞ values. The <em>r</em>th iteration starts with the invariant <em>L</em> = <em>L</em><sup>(<em>r</em>−1)</sup> = <em>W</em><sup><em>r</em>−1</sup>. Line 6 computes <em>M</em> = <em>L</em> · <em>W</em> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em> = <em>W</em><sup><em>r</em>−1</sup> · <em>W</em> = <em>W</em><sup><em>r</em></sup> = <em>L</em><sup>(<em>r</em>)</sup> so that the invariant can be restored for the next iteration by line 7, which sets <em>L</em> = <em>M</em>. At the end, the matrix <em>L</em> = <em>L</em><sup>(<em>n</em>−1)</sup> = <em>W</em><sup><em>n</em>−1</sup> of shortest-path weights is returned. The assignments to <em>n</em> × <em>n</em> matrices in lines 2, 4, and 7 implicitly run doubly nested loops that take Θ(<em>n</em><sup>2</sup>) time for each assignment. The <em>n</em> − 1 invocations of EXTEND-SHORTEST-PATHS, each of which takes Θ(<em>n</em><sup>3</sup>) time, dominate the computation, yielding a total running time of Θ(<em>n</em><sup>4</sup>).
 
 <a id="b34"></a>
 
@@ -270,7 +270,7 @@ used in the shortest-paths algorithms correspond to in regular matrix multiplica
 
 <a id="b54"></a>
 
-<strong>23.1-6</strong> Argue that we don’t need the matrix <em>M</em> in SLOW-APSP because by substituting <em>L</em> for <em>M</em> and leaving out the initialization of <em>M</em>, the code still works correctly. (<em>Hint:</em> Relate line 5 of EXTEND-SHORTEST-PATHS to RELAX on page 610.) Do we need the matrix <em>M</em> in FASTER-APSP?
+<strong>23.1-6</strong> Argue that we don’t need the matrix <em>M</em> in SLOW-APSP because by substituting <em>L</em> for <em>M</em> and leaving out the initialization of <em>M</em>, the code still works correctly. (<em>Hint:</em> Relate line 5 of EXTEND-SHORTEST-PATHS to [RELAX](clrs-22.md#b46).) Do we need the matrix <em>M</em> in FASTER-APSP?
 
 <a id="b55"></a>
 

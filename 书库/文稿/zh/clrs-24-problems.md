@@ -126,7 +126,7 @@ b. 对于给定的数 <em>K</em>，说明如何在 <em>O</em>(<em>E</em>) 时间
 
 <a id="b28"></a>
 
-下一页的过程 MAX-FLOW-BY-SCALING 对基本过程 FORD-FULKERSON-METHOD 作了修改，用来计算 <em>G</em> 中的最大流。
+过程 [MAX-FLOW-BY-SCALING](clrs-24-problems.md#b32) 对基本过程 FORD-FULKERSON-METHOD 作了修改，用来计算 <em>G</em> 中的最大流。
 
 <a id="b29"></a>
 

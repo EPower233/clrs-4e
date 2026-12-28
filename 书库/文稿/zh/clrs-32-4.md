@@ -89,7 +89,7 @@ $\pi[q]=\max\{k:k<q\ \text{且}\ P[{:}k]\sqsupset P[{:}q]\}\,.$
 
 <a id="b16"></a>
 
-下一页的过程 KMP-MATCHER 给出了 Knuth–Morris–Pratt 匹配算法。这个过程大体上沿用了 FINITE-AUTOMATON-MATCHER 的做法。为了计算 <em>π</em>，KMP-MATCHER 调用辅助过程 COMPUTE-PREFIX-FUNCTION。这两个过程有许多共同点，因为它们都将一个字符串与模式 <em>P</em> 进行匹配，其中 KMP-MATCHER 将文本 <em>T</em> 与 <em>P</em> 进行匹配，COMPUTE-PREFIX-FUNCTION 则将 <em>P</em> 与自身进行匹配。
+过程 [KMP-MATCHER](clrs-32-4.md#b20) 给出了 Knuth–Morris–Pratt 匹配算法。这个过程大体上沿用了 FINITE-AUTOMATON-MATCHER 的做法。为了计算 <em>π</em>，KMP-MATCHER 调用辅助过程 COMPUTE-PREFIX-FUNCTION。这两个过程有许多共同点，因为它们都将一个字符串与模式 <em>P</em> 进行匹配，其中 KMP-MATCHER 将文本 <em>T</em> 与 <em>P</em> 进行匹配，COMPUTE-PREFIX-FUNCTION 则将 <em>P</em> 与自身进行匹配。
 
 <a id="b17"></a>
 

@@ -1,6 +1,6 @@
 # Dijkstra’s algorithm
 
-原版第 244–246 页 · [中文](../zh/clrs-sup-1-l-22-4.md) · [目录](../目录.md)
+Source pages 244–246 · [中文](../zh/clrs-sup-1-l-22-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

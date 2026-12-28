@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 760–761 页 · [中文](../zh/clrs-20-notes.md) · [目录](../目录.md)
+Source pages 760–761 · [中文](../zh/clrs-20-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Representing polynomials
 
-原版第 678–681 页 · [中文](../zh/clrs-sup-2-l-30-2.md) · [目录](../目录.md)
+Source pages 678–681 · [中文](../zh/clrs-sup-2-l-30-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -112,7 +112,7 @@ $\begin{aligned}x(u)+x(v)&\ge 1&&\text{对每条边 }(u,v)\in E\qquad&\text{(35.
 
 <a id="b25"></a>
 
-对页的过程 APPROX-MIN-WEIGHT-VC 从线性规划松弛的一个解出发，用它构造最小权重顶点覆盖问题的一个近似解。具体过程如下。第 1 行将顶点覆盖初始化为空集。第 2 行建立式 (35.15)–(35.18) 中的线性规划松弛，并求解该线性规划。最优解给每个顶点 <em>v</em> 赋予一个相应的值 <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>)，其中 0 ≤ <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≤ 1。第 3～5 行利用这个值来选择要加入顶点覆盖 <em>C</em> 的顶点。顶点覆盖 <em>C</em> 包含顶点 <em>v</em> 当且仅当 <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≥ 1/2。实际上，该过程将线性规划松弛的解中每个取分数值的变量都“舍入”为 0 或 1，从而得到式 (35.12)–(35.14) 中 0-1 整数规划的一个解。最后，第 6 行返回顶点覆盖 <em>C</em>。
+过程 [APPROX-MIN-WEIGHT-VC](clrs-35-4.md#b28) 从线性规划松弛的一个解出发，用它构造最小权重顶点覆盖问题的一个近似解。具体过程如下。第 1 行将顶点覆盖初始化为空集。第 2 行建立式 (35.15)–(35.18) 中的线性规划松弛，并求解该线性规划。最优解给每个顶点 <em>v</em> 赋予一个相应的值 <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>)，其中 0 ≤ <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≤ 1。第 3～5 行利用这个值来选择要加入顶点覆盖 <em>C</em> 的顶点。顶点覆盖 <em>C</em> 包含顶点 <em>v</em> 当且仅当 <span style="text-decoration:overline"><em>x</em></span>(<em>v</em>) ≥ 1/2。实际上，该过程将线性规划松弛的解中每个取分数值的变量都“舍入”为 0 或 1，从而得到式 (35.12)–(35.14) 中 0-1 整数规划的一个解。最后，第 6 行返回顶点覆盖 <em>C</em>。
 
 <a id="b26"></a>
 

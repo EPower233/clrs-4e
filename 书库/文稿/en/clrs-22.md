@@ -1,6 +1,6 @@
 # 22 Single-Source Shortest Paths
 
-原版第 785–794 页 · [中文](../zh/clrs-22.md) · [目录](../目录.md)
+Source pages 785–794 · [中文](../zh/clrs-22.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第24章 单源最短路径 · 第 388 页
 
@@ -188,7 +188,7 @@ INITIALIZE-SINGLE-SOURCE(G, s)
 
 <a id="b43"></a>
 
-The process of <strong><em>relaxing</em></strong> an edge (<em>u</em>, <em>v</em>) consists of testing whether going through vertex <em>u</em> improves the shortest path to vertex <em>v</em> found so far and, if so, updating <em>v</em><em>.</em><em>d</em> and <em>v</em>.π. A relaxation step might decrease the value of the shortest-path estimate <em>v</em><em>.</em><em>d</em> and update <em>v</em>’s predecessor attribute <em>v</em>.π. The RELAX procedure on the following page performs a relaxation step on edge (<em>u</em>, <em>v</em>) in <em>O</em>(1) time. [Figure 22.3](clrs-22.md#b44) shows two examples of relaxing an edge, one in which a shortest-path estimate decreases and one in which no estimate changes.
+The process of <strong><em>relaxing</em></strong> an edge (<em>u</em>, <em>v</em>) consists of testing whether going through vertex <em>u</em> improves the shortest path to vertex <em>v</em> found so far and, if so, updating <em>v</em><em>.</em><em>d</em> and <em>v</em>.π. A relaxation step might decrease the value of the shortest-path estimate <em>v</em><em>.</em><em>d</em> and update <em>v</em>’s predecessor attribute <em>v</em>.π. The [RELAX](clrs-22.md#b46) procedure performs a relaxation step on edge (<em>u</em>, <em>v</em>) in <em>O</em>(1) time. [Figure 22.3](clrs-22.md#b44) shows two examples of relaxing an edge, one in which a shortest-path estimate decreases and one in which no estimate changes.
 
 <a id="b44"></a>
 
@@ -209,7 +209,7 @@ RELAX(u, v, w)
 
 <a id="b47"></a>
 
-Each algorithm in this chapter calls INITIALIZE-SINGLE-SOURCE and then repeatedly relaxes edges.<sup>1</sup> Moreover, relaxation is the only means by which shortest-path estimates and predecessors change. The algorithms in this chapter differ in how many times they relax each edge and the order in which they relax edges. Dijkstra’s algorithm and the shortest-paths algorithm for directed acyclic graphs relax each edge exactly once. The Bellman-Ford algorithm relaxes each edge |<em>V</em>| − 1 times.
+Each algorithm in this chapter calls INITIALIZE-SINGLE-SOURCE and then repeatedly relaxes edges.[<sup>1</sup>](clrs-22-notes.md#b5) Moreover, relaxation is the only means by which shortest-path estimates and predecessors change. The algorithms in this chapter differ in how many times they relax each edge and the order in which they relax edges. Dijkstra’s algorithm and the shortest-paths algorithm for directed acyclic graphs relax each edge exactly once. The Bellman-Ford algorithm relaxes each edge |<em>V</em>| − 1 times.
 
 <a id="b48"></a>
 

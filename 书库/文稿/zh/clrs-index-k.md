@@ -20,7 +20,7 @@ Karp 最小平均权重环算法，[642](clrs-22-problems.md#b35) 思考题
 
 <a id="b4"></a>
 
-<em>k</em>-CNF, [1043](clrs-34.md#b3)
+<em>k</em>-CNF, [1043](clrs-34.md#b5)
 
 <a id="b5"></a>
 
@@ -76,7 +76,7 @@ KMP 算法，[975](clrs-32-4.md#b0)–[985](clrs-32-4.md#b64)
 
 <a id="b18"></a>
 
-KMP-MATCHER, [978](clrs-32-4.md#b19)
+KMP-MATCHER, [978](clrs-32-4.md#b20)
 
 <a id="b19"></a>
 

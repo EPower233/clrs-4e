@@ -1,12 +1,12 @@
 # 23 All-Pairs Shortest Paths
 
-原版第 838–841 页 · [中文](../zh/clrs-23.md) · [目录](../目录.md)
+Source pages 838–841 · [中文](../zh/clrs-23.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第25章 所有结点对的最短路径问题 · 第 413 页
 
 <a id="b0"></a>
 
-In this chapter, we turn to the problem of finding shortest paths between all pairs of vertices in a graph. A classic application of this problem occurs in computing a table of distances between all pairs of cities for a road atlas. Classic perhaps, but not a true application of finding shortest paths between <em>all</em> pairs of vertices. After all, a road map modeled as a graph has one vertex for <em>every</em> road intersection and one edge wherever a road connects intersections. A table of intercity distances in an atlas might include distances for 100 cities, but the United States has approximately 300,000 signal-controlled intersections<sup>1</sup> and many more uncontrolled intersections.
+In this chapter, we turn to the problem of finding shortest paths between all pairs of vertices in a graph. A classic application of this problem occurs in computing a table of distances between all pairs of cities for a road atlas. Classic perhaps, but not a true application of finding shortest paths between <em>all</em> pairs of vertices. After all, a road map modeled as a graph has one vertex for <em>every</em> road intersection and one edge wherever a road connects intersections. A table of intercity distances in an atlas might include distances for 100 cities, but the United States has approximately 300,000 signal-controlled intersections[<sup>1</sup>](clrs-23-notes.md#b7) and many more uncontrolled intersections.
 
 <a id="b1"></a>
 
@@ -52,7 +52,7 @@ A full solution to the all-pairs shortest-paths problem includes not only the sh
 
 <a id="b11"></a>
 
-If <em>G</em><sub>π,<em>i</em></sub> is a shortest-paths tree, then PRINT-ALL-PAIRS-SHORTEST-PATH on the following page, which is a modified version of the PRINT-PATH procedure from [Chapter 20](clrs-20.md), prints a shortest path from vertex <em>i</em> to vertex <em>j</em>.
+If <em>G</em><sub>π,<em>i</em></sub> is a shortest-paths tree, then [PRINT-ALL-PAIRS-SHORTEST-PATH](clrs-23.md#b13), which is a modified version of the PRINT-PATH procedure from [Chapter 20](clrs-20.md), prints a shortest path from vertex <em>i</em> to vertex <em>j</em>.
 
 <a id="b12"></a>
 

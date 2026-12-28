@@ -1,6 +1,6 @@
 # 25.1 Maximum bipartite matching (revisited)
 
-原版第 913–927 页 · [中文](../zh/clrs-25-1.md) · [目录](../目录.md)
+Source pages 913–927 · [中文](../zh/clrs-25-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 
@@ -174,7 +174,7 @@ where the attribute <em>d</em> of a vertex gives the vertex’s breadth-first di
 
 <a id="b40"></a>
 
-To determine the breadth-first distances of vertices, run breadth-first search on the graph <em>G</em><sub><em>M</em></sub>, but starting from all the unmatched vertices in <em>L</em>. (In the BFS procedure on page 556, replace the root vertex <em>s</em> by the set of unmatched vertices in <em>L</em>.) The predecessor attributes <em>π</em> computed by the BFS procedure are not needed here, since <em>H</em> is a dag and not necessarily a tree.
+To determine the breadth-first distances of vertices, run breadth-first search on the graph <em>G</em><sub><em>M</em></sub>, but starting from all the unmatched vertices in <em>L</em>. (In the [BFS](clrs-20-2.md#b15) procedure, replace the root vertex <em>s</em> by the set of unmatched vertices in <em>L</em>.) The predecessor attributes <em>π</em> computed by the BFS procedure are not needed here, since <em>H</em> is a dag and not necessarily a tree.
 
 <a id="b41"></a>
 

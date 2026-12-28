@@ -48,7 +48,7 @@ RANDOMIZED-SELECT(A, p, r, i)
 
 <a id="b5"></a>
 
-<strong>[图 9.1](clrs-9-2.md#b4)</strong> RANDOMIZED-SELECT 的执行过程。子数组 <em>A</em>\[<em>p</em>: <em>r</em>\] 随着一次次划分而逐步缩小，图中给出了每次递归调用时参数 <em>p</em>, <em>r</em> 和 <em>i</em> 的值。每一步递归中的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 用浅棕色表示，其中选作下一次划分主元的元素用深棕色表示。蓝色元素位于 <em>A</em>\[<em>p</em> : <em>r</em>\] 之外。答案是最下面的数组中的棕色元素，此时 <em>p</em> = <em>r</em> = 5 且 <em>i</em> = 1。数组标号 <em>A</em><sup>(0)</sup>, <em>A</em><sup>(1)</sup>，…，<em>A</em><sup>(5)</sup>、各次划分的编号以及哪些属于有效划分，将在下一页中说明。
+<strong>[图 9.1](clrs-9-2.md#b4)</strong> RANDOMIZED-SELECT 的执行过程。子数组 <em>A</em>\[<em>p</em>: <em>r</em>\] 随着一次次划分而逐步缩小，图中给出了每次递归调用时参数 <em>p</em>, <em>r</em> 和 <em>i</em> 的值。每一步递归中的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 用浅棕色表示，其中选作下一次划分主元的元素用深棕色表示。蓝色元素位于 <em>A</em>\[<em>p</em> : <em>r</em>\] 之外。答案是最下面的数组中的棕色元素，此时 <em>p</em> = <em>r</em> = 5 且 <em>i</em> = 1。[数组标号](clrs-9-2.md#b9) <em>A</em><sup>(0)</sup>, <em>A</em><sup>(1)</sup>，…，<em>A</em><sup>(5)</sup>、各次划分的编号以及哪些属于[有效划分](clrs-9-2.md#b10)，下文将逐一说明。
 
 <a id="b6"></a>
 

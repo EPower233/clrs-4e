@@ -1,6 +1,6 @@
 # Appendix notes
 
-原版第 1555–1556 页 · [中文](../zh/clrs-c-notes.md) · [目录](../目录.md)
+Source pages 1555–1556 · [中文](../zh/clrs-c-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

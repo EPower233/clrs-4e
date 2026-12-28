@@ -1,6 +1,6 @@
 # Querying a binary search tree
 
-原版第 131–133 页 · [中文](../zh/clrs-sup-1-l-12-3.md) · [目录](../目录.md)
+Source pages 131–133 · [中文](../zh/clrs-sup-1-l-12-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -108,7 +108,7 @@
 
 <a id="b26"></a>
 
-CBC-MAC, [291](clrs-11-3.md#b87), [306](clrs-11-5.md#b35)
+CBC-MAC, [291](clrs-11-3.md#b95), [306](clrs-11-5.md#b48)
 
 <a id="b27"></a>
 
@@ -160,11 +160,11 @@ CHAINED-HASH-DELETE, [278](clrs-11-2.md#b19)
 
 <a id="b39"></a>
 
-CHAINED-HASH-INSERT, [278](clrs-11-2.md#b19)
+CHAINED-HASH-INSERT, [278](clrs-11-2.md#b20)
 
 <a id="b40"></a>
 
-CHAINED-HASH-SEARCH, [278](clrs-11-2.md#b19)
+CHAINED-HASH-SEARCH, [278](clrs-11-2.md#b21)
 
 <a id="b41"></a>
 
@@ -244,7 +244,7 @@ Cilk，[750](clrs-26.md#b14)，[790](clrs-26-notes.md#b2)
 
 <a id="b60"></a>
 
-CIRCUIT-SAT, [1067](clrs-34-3.md#b47)
+CIRCUIT-SAT, [1067](clrs-34-3.md#b48)
 
 <a id="b61"></a>
 
@@ -300,7 +300,7 @@ CIRCUIT-SAT, [1067](clrs-34-3.md#b47)
 
 <a id="b74"></a>
 
-CLIQUE, [1081](clrs-34-5.md#b0)
+CLIQUE, [1081](clrs-34-5.md#b4)
 
 <a id="b75"></a>
 
@@ -776,7 +776,7 @@ P，[1043](clrs-34.md#b3)，[1050](clrs-34-1.md#b7)，[1054](clrs-34-1.md#b34)�
 
 <a id="b193"></a>
 
-COMPUTE-LCP, [993](clrs-32-5.md#b37)
+COMPUTE-LCP, [993](clrs-32-5.md#b40)
 
 <a id="b194"></a>
 
@@ -784,11 +784,11 @@ COMPUTE-PREFIX-FUNCTION, [978](clrs-32-4.md#b19)
 
 <a id="b195"></a>
 
-COMPUTE-SUFFIX-ARRAY, [988](clrs-32-5.md#b9)
+COMPUTE-SUFFIX-ARRAY, [988](clrs-32-5.md#b10)
 
 <a id="b196"></a>
 
-COMPUTE-TRANSITION-FUNCTION, [974](clrs-32-3.md#b51)
+COMPUTE-TRANSITION-FUNCTION, [974](clrs-32-3.md#b55)
 
 <a id="b197"></a>
 
@@ -1028,7 +1028,7 @@ co-NP（复杂性类），[1059](clrs-34-2.md#b12)
 
 <a id="b256"></a>
 
-COUNTING-SORT, [209](clrs-8-1.md#b20)
+COUNTING-SORT, [209](clrs-8-2.md#b0)
 
 <a id="b257"></a>
 
@@ -1136,7 +1136,7 @@ PERT 图的关键路径，[617](clrs-22-1.md#b33)
 
 <a id="b283"></a>
 
-CUT-ROD, [366](clrs-14-1.md#b16)
+CUT-ROD, [366](clrs-14-1.md#b22)
 
 <a id="b284"></a>
 

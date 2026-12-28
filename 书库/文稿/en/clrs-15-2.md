@@ -1,6 +1,6 @@
 # 15.2 Elements of the greedy strategy
 
-原版第 563–570 页 · [中文](../zh/clrs-15-2.md) · [目录](../目录.md)
+Source pages 563–570 · [中文](../zh/clrs-15-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 16.2 贪心算法原理 · 第 256 页
 

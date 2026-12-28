@@ -1,6 +1,6 @@
 # Suffix arrays
 
-原版第 312–319 页 · [中文](../zh/clrs-sup-1-l-32-5.md) · [目录](../目录.md)
+Source pages 312–319 · [中文](../zh/clrs-sup-1-l-32-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

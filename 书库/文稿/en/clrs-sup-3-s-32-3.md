@@ -1,6 +1,6 @@
 # Solution to Problem 32-3
 
-原版第 404–406 页 · [中文](../zh/clrs-sup-3-s-32-3.md) · [目录](../目录.md)
+Source pages 404–406 · [中文](../zh/clrs-sup-3-s-32-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

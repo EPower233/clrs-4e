@@ -1,6 +1,6 @@
 # Problems
 
-原版第 958–961 页 · [中文](../zh/clrs-25-problems.md) · [目录](../目录.md)
+Source pages 958–961 · [中文](../zh/clrs-25-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-首先研究的算法是 P-MATRIX-MULTIPLY，它只是将第 81 页过程 MATRIX-MULTIPLY 最外面的两层循环并行化。
+首先研究的算法是 P-MATRIX-MULTIPLY，它只是将过程 [MATRIX-MULTIPLY](clrs-4-1.md#b4) 最外面的两层循环并行化。
 
 <a id="b3"></a>
 
@@ -40,11 +40,11 @@ P-MATRIX-MULTIPLY (A, B, C, n)
 
 <a id="b7"></a>
 
-第 83 页的串行过程 MATRIX-MULTIPLY-RECURSIVE 以三个 <em>n</em> × <em>n</em> 矩阵 <em>A</em>, <em>B</em> 和 <em>C</em> 为输入，递归地对 <em>A</em> 和 <em>B</em> 的 <em>n</em>/2 × <em>n</em>/2 子矩阵执行八次乘法，完成矩阵运算 <em>C</em> = <em>C</em> + <em>A</em> · <em>B</em>。下一页的过程 P-MATRIX-MULTIPLY-RECURSIVE 实现了相同的分治策略，但利用派生来并行执行这八次乘法。为了避免在更新 <em>C</em> 的元素时发生确定性竞争，该过程创建临时矩阵 <em>D</em>，存储其中四个子矩阵乘积。最后将 <em>C</em> 和 <em>D</em> 相加得到最终结果。（[思考题 26-2](clrs-26-problems.md#b9) 要求你以牺牲部分并行度为代价，省去临时矩阵 <em>D</em>。）
+串行过程 [MATRIX-MULTIPLY-RECURSIVE](clrs-4-1.md#b21) 以三个 <em>n</em> × <em>n</em> 矩阵 <em>A</em>, <em>B</em> 和 <em>C</em> 为输入，递归地对 <em>A</em> 和 <em>B</em> 的 <em>n</em>/2 × <em>n</em>/2 子矩阵执行八次乘法，完成矩阵运算 <em>C</em> = <em>C</em> + <em>A</em> · <em>B</em>。过程 [P-MATRIX-MULTIPLY-RECURSIVE](clrs-26-2.md#b9) 实现了相同的分治策略，但利用派生来并行执行这八次乘法。为了避免在更新 <em>C</em> 的元素时发生确定性竞争，该过程创建临时矩阵 <em>D</em>，存储其中四个子矩阵乘积。最后将 <em>C</em> 和 <em>D</em> 相加得到最终结果。（[思考题 26-2](clrs-26-problems.md#b9) 要求你以牺牲部分并行度为代价，省去临时矩阵 <em>D</em>。）
 
 <a id="b8"></a>
 
-P-MATRIX-MULTIPLY-RECURSIVE 的第 2～3 行处理 1 × 1 矩阵相乘的基本情形。过程的其余部分处理递归情形。第 4 行分配临时矩阵 <em>D</em>，第 5～7 行将其清零。第 8 行将 <em>A</em>, <em>B</em>, <em>C</em> 和 <em>D</em> 这四个矩阵各自划分为 <em>n</em>/2 × <em>n</em>/2 子矩阵。（与第 83 页的 MATRIX-MULTIPLY-RECURSIVE 一样，这里略去了如何用下标计算表示矩阵中各子矩阵区域这一细节。）第 9 行派生的递归调用令 <em>C</em><sub>11</sub> = <em>C</em><sub>11</sub> + <em>A</em><sub>11</sub> · <em>B</em><sub>11</sub>，从而使 <em>C</em><sub>11</sub> 累加第 82 页式 (4.5) 中两项的第一项。类似地，第 10～12 行让 <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub> 和 <em>C</em><sub>22</sub> 并行地分别累加式 (4.6)–(4.8) 中两项的第一项。第 13 行将子矩阵 <em>D</em><sub>11</sub> 设为子矩阵乘积 <em>A</em><sub>12</sub> · <em>B</em><sub>21</sub>，使 <em>D</em><sub>11</sub> 等于式 (4.5) 中两项的第二项。第 14～16 行并行地将 <em>D</em><sub>12</sub>, <em>D</em><sub>21</sub> 和 <em>D</em><sub>22</sub> 分别设为式 (4.6)–(4.8) 中两项的第二项。第 17 行的 sync 语句确保第 9～16 行派生的所有子矩阵乘积都已计算完毕，随后第 18～20 行嵌套的两层 parallel for 循环将 <em>D</em> 的各个元素加到 <em>C</em> 的对应元素上。
+P-MATRIX-MULTIPLY-RECURSIVE 的第 2～3 行处理 1 × 1 矩阵相乘的基本情形。过程的其余部分处理递归情形。第 4 行分配临时矩阵 <em>D</em>，第 5～7 行将其清零。第 8 行将 <em>A</em>, <em>B</em>, <em>C</em> 和 <em>D</em> 这四个矩阵各自划分为 <em>n</em>/2 × <em>n</em>/2 子矩阵。（与 [MATRIX-MULTIPLY-RECURSIVE](clrs-4-1.md#b21) 一样，这里略去了如何用下标计算表示矩阵中各子矩阵区域这一细节。）第 9 行派生的递归调用令 <em>C</em><sub>11</sub> = <em>C</em><sub>11</sub> + <em>A</em><sub>11</sub> · <em>B</em><sub>11</sub>，从而使 <em>C</em><sub>11</sub> 累加第 82 页式 (4.5) 中两项的第一项。类似地，第 10～12 行让 <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub> 和 <em>C</em><sub>22</sub> 并行地分别累加式 (4.6)–(4.8) 中两项的第一项。第 13 行将子矩阵 <em>D</em><sub>11</sub> 设为子矩阵乘积 <em>A</em><sub>12</sub> · <em>B</em><sub>21</sub>，使 <em>D</em><sub>11</sub> 等于式 (4.5) 中两项的第二项。第 14～16 行并行地将 <em>D</em><sub>12</sub>, <em>D</em><sub>21</sub> 和 <em>D</em><sub>22</sub> 分别设为式 (4.6)–(4.8) 中两项的第二项。第 17 行的 sync 语句确保第 9～16 行派生的所有子矩阵乘积都已计算完毕，随后第 18～20 行嵌套的两层 parallel for 循环将 <em>D</em> 的各个元素加到 <em>C</em> 的对应元素上。
 
 <a id="b9"></a>
 
@@ -82,7 +82,7 @@ P-MATRIX-MULTIPLY-RECURSIVE (A, B, C, n)
 
 <a id="b12"></a>
 
-这是由主定理（[定理 4.1](clrs-4-5.md#b8)）的情形 1 得出的。不出所料，这个并行算法的工作量在渐近意义下与第 81 页采用三重嵌套循环的 MATRIX-MULTIPLY 过程的运行时间相同。
+这是由主定理（[定理 4.1](clrs-4-5.md#b8)）的情形 1 得出的。不出所料，这个并行算法的工作量在渐近意义下与采用三重嵌套循环的 [MATRIX-MULTIPLY](clrs-4-1.md#b4) 过程的运行时间相同。
 
 <a id="b13"></a>
 

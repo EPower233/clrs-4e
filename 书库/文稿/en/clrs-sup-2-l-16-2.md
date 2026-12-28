@@ -1,6 +1,6 @@
 # Aggregate analysis
 
-原版第 416–418 页 · [中文](../zh/clrs-sup-2-l-16-2.md) · [目录](../目录.md)
+Source pages 416–418 · [中文](../zh/clrs-sup-2-l-16-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

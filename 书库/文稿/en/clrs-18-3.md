@@ -1,6 +1,6 @@
 # 18.3 Deleting a key from a B-tree
 
-原版第 675–679 页 · [中文](../zh/clrs-18-3.md) · [目录](../目录.md)
+Source pages 675–679 · [中文](../zh/clrs-18-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 18.3 从B树中删除关键字 · 第 300 页
 
@@ -10,7 +10,7 @@ Deletion from a B-tree is analogous to insertion but a little more complicated, 
 
 <a id="b1"></a>
 
-The procedure B-TREE-DELETE deletes the key <em>k</em> from the subtree rooted at <em>x</em>. Unlike the procedures TREE-DELETE on page 325 and RB-DELETE on page 348, which are given the node to delete—presumably as the result of a prior search—B-TREE-DELETE combines the search for key <em>k</em> with the deletion process. Why do we combine search and deletion in B-TREE-DELETE? Just as B-TREE-INSERT prevents any node from becoming overfull (having more than 2<em>t</em> − 1 keys) while making a single pass down the tree, B-TREE-DELETE prevents any node from becoming underfull (having fewer than <em>t</em> − 1 keys) while also making a single pass down the tree, searching for and ultimately deleting the key.
+The procedure B-TREE-DELETE deletes the key <em>k</em> from the subtree rooted at <em>x</em>. Unlike the procedures [TREE-DELETE](clrs-12-3.md#b25) and [RB-DELETE](clrs-13-4.md#b8), which are given the node to delete—presumably as the result of a prior search—B-TREE-DELETE combines the search for key <em>k</em> with the deletion process. Why do we combine search and deletion in B-TREE-DELETE? Just as B-TREE-INSERT prevents any node from becoming overfull (having more than 2<em>t</em> − 1 keys) while making a single pass down the tree, B-TREE-DELETE prevents any node from becoming underfull (having fewer than <em>t</em> − 1 keys) while also making a single pass down the tree, searching for and ultimately deleting the key.
 
 <a id="b2"></a>
 

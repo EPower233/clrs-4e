@@ -1,6 +1,6 @@
 # 29.2 Formulating problems as linear programs
 
-原版第 1110–1118 页 · [中文](../zh/clrs-29-2.md) · [目录](../目录.md)
+Source pages 1110–1118 · [中文](../zh/clrs-29-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 29.2 将问题表达为线性规划 · 第 518 页
 

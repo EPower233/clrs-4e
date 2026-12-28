@@ -1,6 +1,6 @@
 # 7.2 Performance of quicksort
 
-原版第 261–267 页 · [中文](../zh/clrs-7-2.md) · [目录](../目录.md)
+Source pages 261–267 · [中文](../zh/clrs-7-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 7.2 快速排序的性能 · 第 111 页
 

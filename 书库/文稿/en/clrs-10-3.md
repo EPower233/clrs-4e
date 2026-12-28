@@ -1,6 +1,6 @@
 # 10.3 Representing rooted trees
 
-原版第 359–363 页 · [中文](../zh/clrs-10-3.md) · [目录](../目录.md)
+Source pages 359–363 · [中文](../zh/clrs-10-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 10.4 有根树的表示 · 第 151 页
 

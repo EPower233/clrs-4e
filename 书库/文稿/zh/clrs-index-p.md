@@ -248,7 +248,7 @@ PARTITION′，[200](clrs-7-problems.md#b2) 思考题
 
 <a id="b61"></a>
 
-PARTITION-AROUND, [237](clrs-9-2.md#b38)
+PARTITION-AROUND, [237](clrs-9-3.md#b2)
 
 <a id="b62"></a>
 
@@ -324,7 +324,7 @@ Hoare 划分法，[199](clrs-7-4.md#b51) 思考题
 
 <a id="b80"></a>
 
-PATH, [1045](clrs-34.md#b11), [1053](clrs-34-1.md#b22)
+PATH, [1045](clrs-34.md#b17), [1053](clrs-34-1.md#b30)
 
 <a id="b81"></a>
 
@@ -432,7 +432,7 @@ PERT 图，[617](clrs-22-1.md#b33)，[619](clrs-22-2.md#b8) 练习
 
 <a id="b107"></a>
 
-P-FIB, [753](clrs-26-1.md#b15)
+P-FIB, [753](clrs-26-1.md#b17)
 
 <a id="b108"></a>
 
@@ -468,23 +468,23 @@ LU 分解中，[826](clrs-28-1.md#b76)
 
 <a id="b116"></a>
 
-P-MATRIX-MULTIPLY, [771](clrs-26-1.md#b135)
+P-MATRIX-MULTIPLY, [771](clrs-26-2.md#b2)
 
 <a id="b117"></a>
 
-P-MATRIX-MULTIPLY-RECURSIVE, [772](clrs-26-2.md#b4)
+P-MATRIX-MULTIPLY-RECURSIVE, [772](clrs-26-2.md#b7)
 
 <a id="b118"></a>
 
-P-MAT-VEC, [763](clrs-26-1.md#b78)
+P-MAT-VEC, [763](clrs-26-1.md#b86)
 
 <a id="b119"></a>
 
-P-MAT-VEC-RECURSIVE, [763](clrs-26-1.md#b78)
+P-MAT-VEC-RECURSIVE, [763](clrs-26-1.md#b88)
 
 <a id="b120"></a>
 
-P-MAT-VEC-WRONG, [768](clrs-26-1.md#b110)
+P-MAT-VEC-WRONG, [768](clrs-26-1.md#b113)
 
 <a id="b121"></a>
 
@@ -496,11 +496,11 @@ P-MERGE-AUX, [779](clrs-26-3.md#b17)
 
 <a id="b123"></a>
 
-P-MERGE-SORT, [775](clrs-26-2.md#b26)
+P-MERGE-SORT, [775](clrs-26-3.md#b1)
 
 <a id="b124"></a>
 
-P-NAIVE-MERGE-SORT, [775](clrs-26-2.md#b26)
+P-NAIVE-MERGE-SORT, [775](clrs-26-3.md#b3)
 
 <a id="b125"></a>
 
@@ -712,7 +712,7 @@ Pr { }（概率分布），[1185](clrs-c-1.md#b76)
 
 <a id="b177"></a>
 
-PRAM, [789](clrs-26-problems.md#b53)
+PRAM, [789](clrs-26-notes.md#b0)
 
 <a id="b178"></a>
 
@@ -740,7 +740,7 @@ PRAM, [789](clrs-26-problems.md#b53)
 
 <a id="b184"></a>
 
-PREDECESSOR, [250](clrs-part-iii.md#b3)
+PREDECESSOR, [250](clrs-part-iii.md#b27)
 
 <a id="b185"></a>
 
@@ -908,15 +908,15 @@ Miller–Rabin 测试，[945](clrs-31-8.md#b20)–[953](clrs-31-8.md#b91)
 
 <a id="b226"></a>
 
-PRINT-ALL-PAIRS-SHORTEST-PATH, [648](clrs-23.md#b9)
+PRINT-ALL-PAIRS-SHORTEST-PATH, [648](clrs-23.md#b11)
 
 <a id="b227"></a>
 
-PRINT-CUT-ROD-SOLUTION, [372](clrs-14-1.md#b58)
+PRINT-CUT-ROD-SOLUTION, [372](clrs-14-1.md#b59)
 
 <a id="b228"></a>
 
-PRINT-LCS, [397](clrs-14-4.md#b21)
+PRINT-LCS, [397](clrs-14-4.md#b26)
 
 <a id="b229"></a>
 
@@ -924,7 +924,7 @@ PRINT-OPTIMAL-PARENS, [381](clrs-14-2.md#b48)
 
 <a id="b230"></a>
 
-PRINT-PATH, [562](clrs-20-2.md#b52)
+PRINT-PATH, [562](clrs-20-2.md#b63)
 
 <a id="b231"></a>
 
@@ -1312,7 +1312,7 @@ P-TRANSPOSE，[770](clrs-26-1.md#b134) 练习
 
 <a id="b327"></a>
 
-PUSH, [255](clrs-10-1.md#b17), [449](clrs-16.md#b3)
+PUSH, [255](clrs-10-1.md#b19), [449](clrs-16-1.md#b3)
 
 <a id="b328"></a>
 

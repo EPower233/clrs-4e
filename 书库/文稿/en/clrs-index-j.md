@@ -1,6 +1,6 @@
 # Index · J
 
-原版第 1635 页 · [中文](../zh/clrs-index-j.md) · [目录](../目录.md)
+Source page 1635 · [中文](../zh/clrs-index-j.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

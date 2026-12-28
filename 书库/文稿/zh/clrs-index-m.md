@@ -16,11 +16,11 @@
 
 <a id="b3"></a>
 
-MAKE-RANKS, [988](clrs-32-5.md#b9)
+MAKE-RANKS, [988](clrs-32-5.md#b12)
 
 <a id="b4"></a>
 
-MAKE-SET, [521](clrs-19-1.md#b0)
+MAKE-SET, [521](clrs-19-1.md#b2)
 
 <a id="b5"></a>
 
@@ -264,7 +264,7 @@ MATRIX-CHAIN-MULTIPLY，[381](clrs-14-2.md#b52) 练习
 
 <a id="b65"></a>
 
-MATRIX-CHAIN-ORDER, [378](clrs-14-2.md#b32)
+MATRIX-CHAIN-ORDER, [378](clrs-14-2.md#b36)
 
 <a id="b66"></a>
 
@@ -304,11 +304,11 @@ Strassen 算法，[85](clrs-4-1.md#b33)–[90](clrs-4-2.md#b36)，[124](clrs-4-p
 
 <a id="b75"></a>
 
-MATRIX-MULTIPLY, [81](clrs-4.md#b40)
+MATRIX-MULTIPLY, [81](clrs-4-1.md#b3)
 
 <a id="b76"></a>
 
-MATRIX-MULTIPLY-RECURSIVE, [83](clrs-4-1.md#b17)
+MATRIX-MULTIPLY-RECURSIVE, [83](clrs-4-1.md#b20)
 
 <a id="b77"></a>
 
@@ -384,11 +384,11 @@ MAX-HEAP-DELETE，[178](clrs-6-5.md#b37) 练习
 
 <a id="b95"></a>
 
-MAX-HEAP-EXTRACT-MAX, [175](clrs-6-5.md#b11)
+MAX-HEAP-EXTRACT-MAX, [175](clrs-6-5.md#b12)
 
 <a id="b96"></a>
 
-MAX-HEAPIFY, [165](clrs-6-2.md#b2)
+MAX-HEAPIFY, [165](clrs-6-2.md#b3)
 
 <a id="b97"></a>
 
@@ -396,7 +396,7 @@ MAX-HEAP-INCREASE-KEY, [176](clrs-6-5.md#b13)
 
 <a id="b98"></a>
 
-MAX-HEAP-INSERT, [176](clrs-6-5.md#b13)
+MAX-HEAP-INSERT, [176](clrs-6-5.md#b16)
 
 <a id="b99"></a>
 
@@ -404,7 +404,7 @@ MAX-HEAP-INSERT, [176](clrs-6-5.md#b13)
 
 <a id="b100"></a>
 
-MAX-HEAP-MAXIMUM, [175](clrs-6-5.md#b11)
+MAX-HEAP-MAXIMUM, [175](clrs-6-5.md#b12)
 
 <a id="b101"></a>
 
@@ -456,7 +456,7 @@ MAX-HEAP-MAXIMUM, [175](clrs-6-5.md#b11)
 
 <a id="b113"></a>
 
-MAXIMUM, [173](clrs-6-5.md#b0)–[174](clrs-6-5.md#b8), [250](clrs-part-iii.md#b3)
+MAXIMUM, [173](clrs-6-5.md#b3)–[174](clrs-6-5.md#b12), [250](clrs-part-iii.md#b19)
 
 <a id="b114"></a>
 
@@ -568,15 +568,15 @@ B 树结点的中位键，[506](clrs-18-2.md#b7)
 
 <a id="b141"></a>
 
-MEMOIZED-CUT-ROD, [369](clrs-14-1.md#b40)
+MEMOIZED-CUT-ROD, [369](clrs-14-1.md#b42)
 
 <a id="b142"></a>
 
-MEMOIZED-CUT-ROD-AUX, [369](clrs-14-1.md#b40)
+MEMOIZED-CUT-ROD-AUX, [369](clrs-14-1.md#b42)
 
 <a id="b143"></a>
 
-MEMOIZED-MATRIX-CHAIN, [391](clrs-14-3.md#b48)
+MEMOIZED-MATRIX-CHAIN, [391](clrs-14-3.md#b52)
 
 <a id="b144"></a>
 
@@ -596,7 +596,7 @@ MERGE, [36](clrs-2-3.md#b13)
 
 <a id="b148"></a>
 
-MERGE-LISTS, [1125](clrs-35-4.md#b41)
+MERGE-LISTS, [1125](clrs-35-5.md#b8)
 
 <a id="b149"></a>
 
@@ -644,7 +644,7 @@ MERGE-SORT, [39](clrs-2-3.md#b22)
 
 <a id="b160"></a>
 
-MILLER-RABIN, [946](clrs-31-8.md#b23)
+MILLER-RABIN, [946](clrs-31-8.md#b25)
 
 <a id="b161"></a>
 
@@ -744,7 +744,7 @@ MIN-HEAP-INSERT，[176](clrs-6-5.md#b23) 练习
 
 <a id="b185"></a>
 
-MINIMUM, [173](clrs-6-5.md#b0), [228](clrs-9.md#b5), [250](clrs-part-iii.md#b3)
+MINIMUM, [173](clrs-6-5.md#b7), [228](clrs-9-1.md#b0), [250](clrs-part-iii.md#b4)
 
 <a id="b186"></a>
 
@@ -880,7 +880,7 @@ MODULAR-EXPONENTIATION, [935](clrs-31-6.md#b40)
 
 <a id="b219"></a>
 
-MODULAR-LINEAR-EQUATION-SOLVER, [926](clrs-31-4.md#b25)
+MODULAR-LINEAR-EQUATION-SOLVER, [926](clrs-31-4.md#b33)
 
 <a id="b220"></a>
 
@@ -908,15 +908,15 @@ Monge 数组，[123](clrs-4-problems.md#b66) 思考题
 
 <a id="b226"></a>
 
-MOVE-TO-FRONT, [796](clrs-27-2.md#b0)–[797](clrs-27-2.md#b5)
+MOVE-TO-FRONT, [796](clrs-27-2.md#b6)–[797](clrs-27-2.md#b6)
 
 <a id="b227"></a>
 
-MST-KRUSKAL, [594](clrs-21-2.md#b8)
+MST-KRUSKAL, [594](clrs-21-2.md#b9)
 
 <a id="b228"></a>
 
-MST-PRIM, [596](clrs-21-2.md#b13)
+MST-PRIM, [596](clrs-21-2.md#b15)
 
 <a id="b229"></a>
 
@@ -1024,7 +1024,7 @@ MST-REDUCE，[601](clrs-21-problems.md#b9) 思考题
 
 <a id="b255"></a>
 
-MULTIPOP, [450](clrs-16-1.md#b0)
+MULTIPOP, [450](clrs-16-1.md#b6)
 
 <a id="b256"></a>
 

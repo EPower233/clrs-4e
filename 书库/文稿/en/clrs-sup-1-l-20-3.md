@@ -1,6 +1,6 @@
 # Depth-first search
 
-原版第 222–224 页 · [中文](../zh/clrs-sup-1-l-20-3.md) · [目录](../目录.md)
+Source pages 222–224 · [中文](../zh/clrs-sup-1-l-20-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

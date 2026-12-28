@@ -1,6 +1,6 @@
 # 10.2 Linked lists
 
-原版第 352–359 页 · [中文](../zh/clrs-10-2.md) · [目录](../目录.md)
+Source pages 352–359 · [中文](../zh/clrs-10-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 10.2 链表 · 第 145 页
 
@@ -63,7 +63,7 @@ LIST-PREPEND(L, x)
 
 <a id="b11"></a>
 
-You can insert anywhere within a linked list. As [Figure 10.4](clrs-10-2.md#b2)(c) shows, if you have a pointer <em>y</em> to an object in the list, the LIST-INSERT procedure on the facing page “splices” a new element <em>x</em> into the list, immediately following <em>y</em>, in <em>O</em>(1) time. Since LIST-INSERT never references the list object <em>L</em>, it is not supplied as a parameter.
+You can insert anywhere within a linked list. As [Figure 10.4](clrs-10-2.md#b2)(c) shows, if you have a pointer <em>y</em> to an object in the list, the [LIST-INSERT](clrs-10-2.md#b12) procedure “splices” a new element <em>x</em> into the list, immediately following <em>y</em>, in <em>O</em>(1) time. Since LIST-INSERT never references the list object <em>L</em>, it is not supplied as a parameter.
 
 <a id="b12"></a>
 

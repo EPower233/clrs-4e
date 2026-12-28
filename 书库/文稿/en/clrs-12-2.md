@@ -1,6 +1,6 @@
 # 12.2 Querying a binary search tree
 
-原版第 423–429 页 · [中文](../zh/clrs-12-2.md) · [目录](../目录.md)
+Source pages 423–429 · [中文](../zh/clrs-12-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 12.2 查询二叉搜索树 · 第 177 页
 
@@ -52,7 +52,7 @@ The TREE-SEARCH procedure begins its search at the root and traces a simple path
 
 <a id="b8"></a>
 
-Since the TREE-SEARCH procedure recurses on either the left subtree or the right subtree, but not both, we can rewrite the algorithm to “unroll” the recursion into a <strong>while</strong> loop. On most computers, the ITERATIVE-TREE-SEARCH procedure on the facing page is more efficient.
+Since the TREE-SEARCH procedure recurses on either the left subtree or the right subtree, but not both, we can rewrite the algorithm to “unroll” the recursion into a <strong>while</strong> loop. On most computers, the [ITERATIVE-TREE-SEARCH](clrs-12-2.md#b4) procedure is more efficient.
 
 <a id="b9"></a>
 
@@ -94,7 +94,7 @@ The pseudocode for TREE-MAXIMUM is symmetric. Both TREE-MINIMUM and TREE-MAXIMUM
 
 <a id="b16"></a>
 
-Given a node in a binary search tree, how can you find its successor in the sorted order determined by an inorder tree walk? If all keys are distinct, the successor of a node <em>x</em> is the node with the smallest key greater than <em>x</em><em>.</em><em>key</em>. Regardless of whether the keys are distinct, we define the <strong><em>successor</em></strong> of a node as the next node visited in an inorder tree walk. The structure of a binary search tree allows you to determine the successor of a node without comparing keys. The TREE-SUCCESSOR procedure on the facing page returns the successor of a node <em>x</em> in a binary search tree if it exists, or NIL if <em>x</em> is the last node that would be visited during an inorder walk.
+Given a node in a binary search tree, how can you find its successor in the sorted order determined by an inorder tree walk? If all keys are distinct, the successor of a node <em>x</em> is the node with the smallest key greater than <em>x</em><em>.</em><em>key</em>. Regardless of whether the keys are distinct, we define the <strong><em>successor</em></strong> of a node as the next node visited in an inorder tree walk. The structure of a binary search tree allows you to determine the successor of a node without comparing keys. The [TREE-SUCCESSOR](clrs-12-2.md#b19) procedure returns the successor of a node <em>x</em> in a binary search tree if it exists, or NIL if <em>x</em> is the last node that would be visited during an inorder walk.
 
 <a id="b17"></a>
 

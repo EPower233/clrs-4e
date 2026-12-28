@@ -1,6 +1,6 @@
 # Solution to Exercise 32.1-3
 
-原版第 708–709 页 · [中文](../zh/clrs-sup-2-s-32-1-3.md) · [目录](../目录.md)
+Source pages 708–709 · [中文](../zh/clrs-sup-2-s-32-1-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -18,7 +18,7 @@ Rabin 和 Karp 提出了一种字符串匹配算法，在实践中表现良好�
 
 <a id="b3"></a>
 
-给定模式 <em>P</em>\[1:<em>m</em>\]，用 <em>p</em> 表示它对应的十进制数值。类似地，给定文本 <em>T</em>\[1:<em>n</em>\]，对于 <em>s</em> = 0, 1，…，<em>n</em> – <em>m</em>，用 <em>t</em><sub><em>s</em></sub> 表示长度为 <em>m</em> 的子串 <em>T</em>\[<em>s</em> + 1:<em>s</em> + <em>m</em>\] 的十进制数值。显然，<em>t</em><sub><em>s</em></sub> = <em>p</em> 当且仅当 <em>T</em> \[<em>s</em> + 1:<em>s</em> + <em>m</em>\] = <em>P</em>\[1:<em>m</em>\]，因而 <em>s</em> 是有效偏移当且仅当 <em>t</em><sub><em>s</em></sub> = <em>p</em>。若能在 Θ(<em>m</em>) 时间内算出 <em>p</em>，并在总共 Θ(<em>n</em> – <em>m</em> + 1) 时间内算出所有 <em>t</em><sub><em>s</em></sub> 值，<sup>2</sup> 那么逐一比较 <em>p</em> 与各个 <em>t</em><sub><em>s</em></sub> 值，就能在 Θ(<em>m</em>)+Θ(<em>n</em> − <em>m</em> + 1) = Θ(<em>n</em>) 时间内确定所有有效偏移 <em>s</em>。（暂且不考虑 <em>p</em> 和各个 <em>t</em><sub><em>s</em></sub> 值可能非常大这一问题。）
+给定模式 <em>P</em>\[1:<em>m</em>\]，用 <em>p</em> 表示它对应的十进制数值。类似地，给定文本 <em>T</em>\[1:<em>n</em>\]，对于 <em>s</em> = 0, 1，…，<em>n</em> – <em>m</em>，用 <em>t</em><sub><em>s</em></sub> 表示长度为 <em>m</em> 的子串 <em>T</em>\[<em>s</em> + 1:<em>s</em> + <em>m</em>\] 的十进制数值。显然，<em>t</em><sub><em>s</em></sub> = <em>p</em> 当且仅当 <em>T</em> \[<em>s</em> + 1:<em>s</em> + <em>m</em>\] = <em>P</em>\[1:<em>m</em>\]，因而 <em>s</em> 是有效偏移当且仅当 <em>t</em><sub><em>s</em></sub> = <em>p</em>。若能在 Θ(<em>m</em>) 时间内算出 <em>p</em>，并在总共 Θ(<em>n</em> – <em>m</em> + 1) 时间内算出所有 <em>t</em><sub><em>s</em></sub> 值，[<sup>2</sup>](clrs-32-notes.md#b3) 那么逐一比较 <em>p</em> 与各个 <em>t</em><sub><em>s</em></sub> 值，就能在 Θ(<em>m</em>)+Θ(<em>n</em> − <em>m</em> + 1) = Θ(<em>n</em>) 时间内确定所有有效偏移 <em>s</em>。（暂且不考虑 <em>p</em> 和各个 <em>t</em><sub><em>s</em></sub> 值可能非常大这一问题。）
 
 <a id="b4"></a>
 
@@ -88,7 +88,7 @@ $\begin{aligned}14152&=(31415-\overset{\text{原最高位}\;\downarrow}{3}\cdot1
 
 <a id="b18"></a>
 
-下一页的过程 RABIN-KARP-MATCHER 给出了上述思路的精确表述。过程的输入包括文本 <em>T</em>、模式 <em>P</em>、二者各自的长度 <em>n</em> 和 <em>m</em>、所用的基数 <em>d</em>（通常取 |Σ|）以及所用的素数 <em>q</em>。过程的工作原理如下。所有字符都视作 <em>d</em> 进制数字。给 <em>t</em> 加上下标只是为了表述清楚，即使去掉所有这些下标，过程仍能正确运行。第 1 行将 <em>h</em> 初始化为 <em>m</em> 位窗口中最高位的位权。第 2～6 行计算 <em>P</em>\[1:<em>m</em>\] mod <em>q</em> 的值并赋给 <em>p</em>，再计算 <em>T</em>\[1:<em>m</em>\] mod <em>q</em> 的值并赋给 <em>t</em><sub>0</sub>。第 7～12 行的 <strong>for</strong> 循环遍历所有可能的偏移 <em>s</em>，并维持如下不变式。
+过程 [RABIN-KARP-MATCHER](clrs-32-2.md#b23) 给出了上述思路的精确表述。过程的输入包括文本 <em>T</em>、模式 <em>P</em>、二者各自的长度 <em>n</em> 和 <em>m</em>、所用的基数 <em>d</em>（通常取 |Σ|）以及所用的素数 <em>q</em>。过程的工作原理如下。所有字符都视作 <em>d</em> 进制数字。给 <em>t</em> 加上下标只是为了表述清楚，即使去掉所有这些下标，过程仍能正确运行。第 1 行将 <em>h</em> 初始化为 <em>m</em> 位窗口中最高位的位权。第 2～6 行计算 <em>P</em>\[1:<em>m</em>\] mod <em>q</em> 的值并赋给 <em>p</em>，再计算 <em>T</em>\[1:<em>m</em>\] mod <em>q</em> 的值并赋给 <em>t</em><sub>0</sub>。第 7～12 行的 <strong>for</strong> 循环遍历所有可能的偏移 <em>s</em>，并维持如下不变式。
 
 <a id="b19"></a>
 

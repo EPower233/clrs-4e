@@ -83,7 +83,7 @@ $$
 
 <a id="b18"></a>
 
-此外，我们已经证明了活动选择问题具有最优子结构。设 <em>S</em><sub><em>k</em></sub> = {<em>a</em><sub><em>i</em></sub> ∈ <em>S</em> : <em>s</em><sub><em>i</em></sub> ≥ <em>f</em><sub><em>k</em></sub>} 为所有开始时间不早于活动 <em>a</em><sub><em>k</em></sub> 的结束时间的活动组成的集合。如果按贪心策略选择活动 <em>a</em><sub>1</sub>，那么唯一待解的子问题就是 <em>S</em><sub>1</sub>。<sup>1</sup> 由最优子结构可知，如果 <em>a</em><sub>1</sub> 属于某个最优解，那么活动 <em>a</em><sub>1</sub> 与子问题 <em>S</em><sub>1</sub> 的一个最优解中的所有活动就构成了原问题的一个最优解。
+此外，我们已经证明了活动选择问题具有最优子结构。设 <em>S</em><sub><em>k</em></sub> = {<em>a</em><sub><em>i</em></sub> ∈ <em>S</em> : <em>s</em><sub><em>i</em></sub> ≥ <em>f</em><sub><em>k</em></sub>} 为所有开始时间不早于活动 <em>a</em><sub><em>k</em></sub> 的结束时间的活动组成的集合。如果按贪心策略选择活动 <em>a</em><sub>1</sub>，那么唯一待解的子问题就是 <em>S</em><sub>1</sub>。[<sup>1</sup>](clrs-15-notes.md#b4) 由最优子结构可知，如果 <em>a</em><sub>1</sub> 属于某个最优解，那么活动 <em>a</em><sub>1</sub> 与子问题 <em>S</em><sub>1</sub> 的一个最优解中的所有活动就构成了原问题的一个最优解。
 
 <a id="b19"></a>
 
@@ -115,7 +115,7 @@ $$
 
 <a id="b26"></a>
 
-既然已经知道可以跳过动态规划方法，直接使用自顶向下的贪心算法，下面就来看一个求解活动选择问题的简单递归过程。下一页的过程 RECURSIVE-ACTIVITY-SELECTOR 接收以下参数：用数组 <em>s</em> 和 <em>f</em>,<sup>2</sup> 表示的活动开始时间和结束时间、确定待解子问题 <em>S</em><sub><em>k</em></sub> 的下标 <em>k</em>，以及原问题的规模 <em>n</em>。它返回 <em>S</em><sub><em>k</em></sub> 中由相互兼容的活动组成的一个最大集合。该过程假设输入的 <em>n</em> 个活动已经按式 (15.1) 所示，以结束时间单调递增的顺序排列。否则，可以先用 <em>O</em>(<em>n</em> lg <em>n</em>) 时间将它们按此顺序排好，结束时间相同的活动可任意排序。为了启动算法，添加一个满足 <em>f</em><sub>0</sub> = 0 的虚构活动 <em>a</em><sub>0</sub>，使子问题 <em>S</em><sub>0</sub> 对应整个活动集合 <em>S</em>。求解整个问题的初始调用是 RECURSIVE-ACTIVITY-SELECTOR(<em>s</em>, <em>f</em>, 0, <em>n</em>)。
+既然已经知道可以跳过动态规划方法，直接使用自顶向下的贪心算法，下面就来看一个求解活动选择问题的简单递归过程。过程 [RECURSIVE-ACTIVITY-SELECTOR](clrs-15-1.md#b27) 接收以下参数：用数组 <em>s</em> 和 <em>f</em>[<sup>2</sup>](clrs-15-notes.md#b5) 表示的活动开始时间和结束时间、确定待解子问题 <em>S</em><sub><em>k</em></sub> 的下标 <em>k</em>，以及原问题的规模 <em>n</em>。它返回 <em>S</em><sub><em>k</em></sub> 中由相互兼容的活动组成的一个最大集合。该过程假设输入的 <em>n</em> 个活动已经按式 (15.1) 所示，以结束时间单调递增的顺序排列。否则，可以先用 <em>O</em>(<em>n</em> lg <em>n</em>) 时间将它们按此顺序排好，结束时间相同的活动可任意排序。为了启动算法，添加一个满足 <em>f</em><sub>0</sub> = 0 的虚构活动 <em>a</em><sub>0</sub>，使子问题 <em>S</em><sub>0</sub> 对应整个活动集合 <em>S</em>。求解整个问题的初始调用是 RECURSIVE-ACTIVITY-SELECTOR(<em>s</em>, <em>f</em>, 0, <em>n</em>)。
 
 <a id="b27"></a>
 

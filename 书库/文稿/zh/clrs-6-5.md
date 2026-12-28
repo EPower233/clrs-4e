@@ -46,7 +46,7 @@ INCREASE-KEY(<em>S</em>, <em>x</em>, <em>k</em>) 将元素 <em>x</em> 的键增�
 
 <a id="b10"></a>
 
-除了在应用程序对象中加入句柄，还可以在优先队列内部存储从应用程序对象到堆中数组下标的映射。这样做的优点是映射完全封装在优先队列内部，应用程序对象无需添加任何信息。缺点是建立和维护映射需要额外的开销。实现这种映射的一种选择是散列表（见[第 11 章](clrs-11.md)）。<sup>1</sup> 用散列表将对象映射到数组下标，额外所需的期望时间仅为 <em>O</em>(1)，但最坏情况时间可达 Θ(<em>n</em>)。
+除了在应用程序对象中加入句柄，还可以在优先队列内部存储从应用程序对象到堆中数组下标的映射。这样做的优点是映射完全封装在优先队列内部，应用程序对象无需添加任何信息。缺点是建立和维护映射需要额外的开销。实现这种映射的一种选择是散列表（见[第 11 章](clrs-11.md)）。[<sup>1</sup>](clrs-6-notes.md#b5) 用散列表将对象映射到数组下标，额外所需的期望时间仅为 <em>O</em>(1)，但最坏情况时间可达 Θ(<em>n</em>)。
 
 <a id="b11"></a>
 
@@ -54,11 +54,11 @@ INCREASE-KEY(<em>S</em>, <em>x</em>, <em>k</em>) 将元素 <em>x</em> 的键增�
 
 <a id="b12"></a>
 
-对页的过程 MAX-HEAP-MAXIMUM 在 Θ(1) 时间内实现 MAXIMUM 操作，MAX-HEAP-EXTRACT-MAX 则实现 EXTRACT-MAX 操作。MAX-HEAP-EXTRACT-MAX 与 HEAPSORT 过程的 <strong>for</strong> 循环体（第 3–5 行）相似。我们隐含地假定 MAX-HEAPIFY 根据优先队列对象的 <em>key</em> 属性来比较这些对象。还假定 MAX-HEAPIFY 交换数组中的元素时，交换的是指针，同时也会更新对象和数组下标之间的映射。MAX-HEAP-EXTRACT-MAX 的运行时间为 <em>O</em>(lg <em>n</em>)，因为除了 MAX-HEAPIFY 所需的 <em>O</em>(lg <em>n</em>) 时间以及 MAX-HEAPIFY 内部将优先队列对象映射到数组下标所产生的开销外，它只需完成常量的工作。
+过程 [MAX-HEAP-MAXIMUM](clrs-6-5.md#b14) 在 Θ(1) 时间内实现 MAXIMUM 操作，MAX-HEAP-EXTRACT-MAX 则实现 EXTRACT-MAX 操作。MAX-HEAP-EXTRACT-MAX 与 HEAPSORT 过程的 <strong>for</strong> 循环体（第 3–5 行）相似。我们隐含地假定 MAX-HEAPIFY 根据优先队列对象的 <em>key</em> 属性来比较这些对象。还假定 MAX-HEAPIFY 交换数组中的元素时，交换的是指针，同时也会更新对象和数组下标之间的映射。MAX-HEAP-EXTRACT-MAX 的运行时间为 <em>O</em>(lg <em>n</em>)，因为除了 MAX-HEAPIFY 所需的 <em>O</em>(lg <em>n</em>) 时间以及 MAX-HEAPIFY 内部将优先队列对象映射到数组下标所产生的开销外，它只需完成常量的工作。
 
 <a id="b13"></a>
 
-第 176 页的过程 MAX-HEAP-INCREASE-KEY 实现了 INCREASE-KEY 操作。它首先确认新键 <em>k</em> 不会使对象 <em>x</em> 的键变小，如果没有问题，就把新键值赋给 <em>x</em>。接着，该过程找到对象 <em>x</em> 在数组中对应的下标 <em>i</em>，使得 <em>A</em>\[<em>i</em>\] 就是 <em>x</em>。由于增大 <em>A</em>\[<em>i</em>\] 的键可能违反最大堆性质，该过程随后沿着一条从这个结点通向根的简单路径向上查找，为增大后的键找到合适的位置。这种做法与第 19 页 INSERTION-SORT 的插入循环（第 5–7 行）类似。MAX-HEAP-INCREASE-KEY 沿着这条路径不断地将元素的键与其父结点的键进行比较。如果元素的键较大，就交换指针并继续向上查找。如果元素的键较小，就结束查找，因为此时最大堆性质已经成立。（精确的循环不变式见[练习 6.5-7](clrs-6-5.md#b29)。）与优先队列中的 MAX-HEAPIFY 一样，MAX-HEAP-INCREASE-KEY 在交换数组元素时也会更新从对象到数组下标的映射信息。[图 6.5](clrs-6-5.md#b25) 展示了一个 MAX-HEAP-INCREASE-KEY 操作的例子。在含有 <em>n</em> 个元素的堆上，除去将优先队列对象映射到数组下标的开销，MAX-HEAP-INCREASE-KEY 的运行时间为 <em>O</em>(lg <em>n</em>)，因为从第 3 行中更新的结点到根的路径长度为 <em>O</em>(lg <em>n</em>)。
+过程 [MAX-HEAP-INCREASE-KEY](clrs-6-5.md#b18) 实现了 INCREASE-KEY 操作。它首先确认新键 <em>k</em> 不会使对象 <em>x</em> 的键变小，如果没有问题，就把新键值赋给 <em>x</em>。接着，该过程找到对象 <em>x</em> 在数组中对应的下标 <em>i</em>，使得 <em>A</em>\[<em>i</em>\] 就是 <em>x</em>。由于增大 <em>A</em>\[<em>i</em>\] 的键可能违反最大堆性质，该过程随后沿着一条从这个结点通向根的简单路径向上查找，为增大后的键找到合适的位置。这种做法与 [INSERTION-SORT](clrs-2-1.md#b9) 的插入循环（第 5–7 行）类似。MAX-HEAP-INCREASE-KEY 沿着这条路径不断地将元素的键与其父结点的键进行比较。如果元素的键较大，就交换指针并继续向上查找。如果元素的键较小，就结束查找，因为此时最大堆性质已经成立。（精确的循环不变式见[练习 6.5-7](clrs-6-5.md#b29)。）与优先队列中的 MAX-HEAPIFY 一样，MAX-HEAP-INCREASE-KEY 在交换数组元素时也会更新从对象到数组下标的映射信息。[图 6.5](clrs-6-5.md#b25) 展示了一个 MAX-HEAP-INCREASE-KEY 操作的例子。在含有 <em>n</em> 个元素的堆上，除去将优先队列对象映射到数组下标的开销，MAX-HEAP-INCREASE-KEY 的运行时间为 <em>O</em>(lg <em>n</em>)，因为从第 3 行中更新的结点到根的路径长度为 <em>O</em>(lg <em>n</em>)。
 
 <a id="b14"></a>
 
@@ -82,7 +82,7 @@ MAX-HEAP-EXTRACT-MAX(A)
 
 <a id="b16"></a>
 
-下一页的过程 MAX-HEAP-INSERT 实现了 INSERT 操作。它的输入是实现最大堆的数组 <em>A</em>、要插入最大堆的新对象 <em>x</em> 和数组 <em>A</em> 的大小 <em>n</em>。该过程首先确认数组有空间容纳新元素，接着给树添加一个键为 –∞ 的新叶结点，从而扩大最大堆。然后，它调用 MAX-HEAP-INCREASE-KEY，将这个新元素的键设为正确的值，并维持最大堆性质。在含有 <em>n</em> 个元素的堆上，MAX-HEAP-INSERT 的运行时间为 <em>O</em>(lg <em>n</em>)，另加将优先队列对象映射到下标的开销。
+过程 [MAX-HEAP-INSERT](clrs-6-5.md#b19) 实现了 INSERT 操作。它的输入是实现最大堆的数组 <em>A</em>、要插入最大堆的新对象 <em>x</em> 和数组 <em>A</em> 的大小 <em>n</em>。该过程首先确认数组有空间容纳新元素，接着给树添加一个键为 –∞ 的新叶结点，从而扩大最大堆。然后，它调用 MAX-HEAP-INCREASE-KEY，将这个新元素的键设为正确的值，并维持最大堆性质。在含有 <em>n</em> 个元素的堆上，MAX-HEAP-INSERT 的运行时间为 <em>O</em>(lg <em>n</em>)，另加将优先队列对象映射到下标的开销。
 
 <a id="b17"></a>
 

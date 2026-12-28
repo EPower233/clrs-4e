@@ -1,6 +1,6 @@
 # 32.1 The naive string-matching algorithm
 
-原版第 1237–1240 页 · [中文](../zh/clrs-32-1.md) · [目录](../目录.md)
+Source pages 1237–1240 · [中文](../zh/clrs-32-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 32.1 朴素字符串匹配算法 · 第 592 页
 

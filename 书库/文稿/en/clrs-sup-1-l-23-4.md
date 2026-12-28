@@ -1,6 +1,6 @@
 # Johnson’s algorithm
 
-原版第 255–257 页 · [中文](../zh/clrs-sup-1-l-23-4.md) · [目录](../目录.md)
+Source pages 255–257 · [中文](../zh/clrs-sup-1-l-23-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Revision History
 
-原版第 5 页 · [中文](../zh/clrs-sup-1-revisions.md) · [目录](../目录.md)
+Source page 5 · [中文](../zh/clrs-sup-1-revisions.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

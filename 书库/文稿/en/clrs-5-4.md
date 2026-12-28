@@ -1,6 +1,6 @@
 # ★ 5.4 Probabilistic analysis and further uses of indicator random variables
 
-原版第 202–219 页 · [中文](../zh/clrs-5-4.md) · [目录](../目录.md)
+Source pages 202–219 · [中文](../zh/clrs-5-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 5.4 概率分析和指示器随机变量的进一步使用 · 第 87 页
 

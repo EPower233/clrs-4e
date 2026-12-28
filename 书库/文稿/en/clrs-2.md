@@ -1,12 +1,12 @@
 # 2 Getting Started
 
-原版第 44 页 · [中文](../zh/clrs-2.md) · [目录](../目录.md)
+Source page 44 · [中文](../zh/clrs-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第2章 算法基础 · 第 23 页
 
 <a id="b0"></a>
 
-This chapter will familiarize you with the framework we’ll use throughout the book to think about the design and analysis of algorithms. It is self-contained, but it does include several references to material that will be introduced in Chapters 3 and 4. (It also contains several summations, which [Appendix A](clrs-a.md) shows how to solve.)
+This chapter will familiarize you with the framework we’ll use throughout the book to think about the design and analysis of algorithms. It is self-contained, but it does include several references to material that will be introduced in [Chapters 3](clrs-3.md) and [4](clrs-4.md). (It also contains several summations, which [Appendix A](clrs-a.md) shows how to solve.)
 
 <a id="b1"></a>
 

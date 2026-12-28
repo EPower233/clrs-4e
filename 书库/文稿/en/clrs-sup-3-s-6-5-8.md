@@ -1,6 +1,6 @@
 # Solution to Exercise 6.5-8
 
-原版第 80–81 页 · [中文](../zh/clrs-sup-3-s-6-5-8.md) · [目录](../目录.md)
+Source pages 80–81 · [中文](../zh/clrs-sup-3-s-6-5-8.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

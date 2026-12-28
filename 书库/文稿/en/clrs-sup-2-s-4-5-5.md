@@ -1,6 +1,6 @@
 # Solution to Exercise 4.5-5
 
-原版第 92 页 · [中文](../zh/clrs-sup-2-s-4-5-5.md) · [目录](../目录.md)
+Source page 92 · [中文](../zh/clrs-sup-2-s-4-5-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

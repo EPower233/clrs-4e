@@ -1,6 +1,6 @@
 # FFT circuits
 
-原版第 302–305 页 · [中文](../zh/clrs-sup-1-l-30-4.md) · [目录](../目录.md)
+Source pages 302–305 · [中文](../zh/clrs-sup-1-l-30-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

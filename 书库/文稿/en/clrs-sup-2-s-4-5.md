@@ -1,6 +1,6 @@
 # Solution to Problem 4-5
 
-原版第 99–101 页 · [中文](../zh/clrs-sup-2-s-4-5.md) · [目录](../目录.md)
+Source pages 99–101 · [中文](../zh/clrs-sup-2-s-4-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

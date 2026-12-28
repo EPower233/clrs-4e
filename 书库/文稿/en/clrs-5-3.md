@@ -1,6 +1,6 @@
 # 5.3 Randomized algorithms
 
-原版第 194–202 页 · [中文](../zh/clrs-5-3.md) · [目录](../目录.md)
+Source pages 194–202 · [中文](../zh/clrs-5-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 5.3 随机算法 · 第 83 页
 
@@ -160,7 +160,7 @@ PERMUTE-WITHOUT-IDENTITY(A, n)
 
 <a id="b34"></a>
 
-<strong>5.3-3</strong> Consider the PERMUTE-WITH-ALL procedure on the facing page, which instead of swapping element <em>A</em>\[<em>i</em>\] with a random element from the subarray <em>A</em>\[<em>i</em> : <em>n</em>\], swaps it with a random element from anywhere in the array. Does PERMUTE-WITH-ALL produce a uniform random permutation? Why or why not?
+<strong>5.3-3</strong> Consider the [PERMUTE-WITH-ALL](clrs-5-3.md#b35) procedure, which instead of swapping element <em>A</em>\[<em>i</em>\] with a random element from the subarray <em>A</em>\[<em>i</em> : <em>n</em>\], swaps it with a random element from anywhere in the array. Does PERMUTE-WITH-ALL produce a uniform random permutation? Why or why not?
 
 [答案](clrs-sup-3-s-5-3-3.md#b0) · [手册](clrs-sup-2-s-5-3-3.md#b0)
 
@@ -213,4 +213,4 @@ RANDOM-SAMPLE(m, n)
 
 <a id="b40"></a>
 
-Show that the procedure RANDOM-SAMPLE on the previous page returns a random <em>m</em>-subset <em>S</em> of {1, 2, 3, … , <em>n</em>}, in which each <em>m</em>-subset is equally likely, while making only <em>m</em> calls to RANDOM.
+Show that the procedure [RANDOM-SAMPLE](clrs-5-3.md#b39) returns a random <em>m</em>-subset <em>S</em> of {1, 2, 3, … , <em>n</em>}, in which each <em>m</em>-subset is equally likely, while making only <em>m</em> calls to RANDOM.

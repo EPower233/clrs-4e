@@ -1,6 +1,6 @@
 # Building a heap
 
-原版第 66–67 页 · [中文](../zh/clrs-sup-1-l-6-4.md) · [目录](../目录.md)
+Source pages 66–67 · [中文](../zh/clrs-sup-1-l-6-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

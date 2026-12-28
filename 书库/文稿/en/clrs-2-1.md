@@ -1,6 +1,6 @@
 # 2.1 Insertion sort
 
-原版第 44–53 页 · [中文](../zh/clrs-2-1.md) · [目录](../目录.md)
+Source pages 44–53 · [中文](../zh/clrs-2-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 2.1 插入排序 · 第 23 页
 
@@ -22,7 +22,7 @@ The numbers to be sorted are also known as the <strong><em>keys</em></strong>. A
 
 <a id="b4"></a>
 
-In this book, we’ll typically describe algorithms as procedures written in a <strong><em>pseudocode</em></strong> that is similar in many respects to C, C++, Java, Python,<sup>1</sup> or JavaScript. (Apologies if we’ve omitted your favorite programming language. We can’t list them all.) If you have been introduced to any of these languages, you should have little trouble understanding algorithms “coded” in pseudocode. What separates pseudocode from real code is that in pseudocode, we employ whatever expressive method is most clear and concise to specify a given algorithm. Sometimes the clearest method is English, so do not be surprised if you come across an English phrase or sentence embedded within a section that looks more like real code. Another difference between pseudocode and real code is that pseudocode often ignores aspects of software engineering—such as data abstraction, modularity, and error handling—in order to convey the essence of the algorithm more concisely.
+In this book, we’ll typically describe algorithms as procedures written in a <strong><em>pseudocode</em></strong> that is similar in many respects to C, C++, Java, Python,[<sup>1</sup>](clrs-2-notes.md#b5) or JavaScript. (Apologies if we’ve omitted your favorite programming language. We can’t list them all.) If you have been introduced to any of these languages, you should have little trouble understanding algorithms “coded” in pseudocode. What separates pseudocode from real code is that in pseudocode, we employ whatever expressive method is most clear and concise to specify a given algorithm. Sometimes the clearest method is English, so do not be surprised if you come across an English phrase or sentence embedded within a section that looks more like real code. Another difference between pseudocode and real code is that pseudocode often ignores aspects of software engineering—such as data abstraction, modularity, and error handling—in order to convey the essence of the algorithm more concisely.
 
 <a id="b5"></a>
 
@@ -30,7 +30,7 @@ We start with <strong><em>insertion sort</em></strong>, which is an efficient al
 
 <a id="b6"></a>
 
-The pseudocode for insertion sort is given as the procedure INSERTION-SORT on the facing page. It takes two parameters: an array <em>A</em> containing the values to be sorted and the number <em>n</em> of values of sort. The values occupy positions <em>A</em>\[1\] through <em>A</em>\[<em>n</em>\] of the array, which we denote by <em>A</em>\[1 : <em>n</em>\]. When the INSERTION-SORT procedure is finished, array <em>A</em>\[1 : <em>n</em>\] contains the original values, but in sorted order.
+The pseudocode for insertion sort is given as the procedure [INSERTION-SORT](clrs-2-1.md#b9). It takes two parameters: an array <em>A</em> containing the values to be sorted and the number <em>n</em> of values to sort. The values occupy positions <em>A</em>\[1\] through <em>A</em>\[<em>n</em>\] of the array, which we denote by <em>A</em>\[1 : <em>n</em>\]. When the INSERTION-SORT procedure is finished, array <em>A</em>\[1 : <em>n</em>\] contains the original values, but in sorted order.
 
 <a id="b7"></a>
 
@@ -68,7 +68,7 @@ INSERTION-SORT(A, n)
 
 <a id="b13"></a>
 
-<strong>[Figure 2.2](clrs-2-1.md#b12)</strong> The operation of INSERTION-SORT(<em>A, n</em>), where <em>A</em> initially contains the sequence 〈5, 2, 4, 6, 1, 3〉 and <em>n</em> = 6. Array indices appear above the rectangles, and values stored in the array positions appear within the rectangles. <strong>(a)–(e)</strong> The iterations of the <strong>for</strong> loop of lines 1–8. In each iteration, the blue rectangle holds the key taken from <em>A</em>\[<em>i</em>\], which is compared with the values in tan rectangles to its left in the test of line 5. Orange arrows show array values moved one position to the right in line 6, and blue arrows indicate where the key moves to in line 8. <strong>(f)</strong> The final sorted array.
+<strong>[Figure 2.2](clrs-2-1.md#b12)</strong> The operation of [INSERTION-SORT](clrs-2-1.md#b9)(<em>A, n</em>), where <em>A</em> initially contains the sequence 〈5, 2, 4, 6, 1, 3〉 and <em>n</em> = 6. Array indices appear above the rectangles, and values stored in the array positions appear within the rectangles. <strong>(a)–(e)</strong> The iterations of the <strong>for</strong> loop of lines 1–8. In each iteration, the blue rectangle holds the key taken from <em>A</em>\[<em>i</em>\], which is compared with the values in tan rectangles to its left in the test of line 5. Orange arrows show array values moved one position to the right in line 6, and blue arrows indicate where the key moves to in line 8. <strong>(f)</strong> The final sorted array.
 
 <a id="b14"></a>
 
@@ -104,7 +104,7 @@ Let’s see how these properties hold for insertion sort.
 
 <a id="b22"></a>
 
-<strong>Initialization:</strong> We start by showing that the loop invariant holds before the first loop iteration, when <em>i</em> = 2.<sup>2</sup> The subarray <em>A</em>\[1 : <em>i</em> – 1\] consists of just the single element <em>A</em>\[1\], which is in fact the original element in <em>A</em>\[1\]. Moreover, this subarray is sorted (after all, how could a subarray with just one value not be sorted?), which shows that the loop invariant holds prior to the first iteration of the loop.
+<strong>Initialization:</strong> We start by showing that the loop invariant holds before the first loop iteration, when <em>i</em> = 2.[<sup>2</sup>](clrs-2-notes.md#b6) The subarray <em>A</em>\[1 : <em>i</em> – 1\] consists of just the single element <em>A</em>\[1\], which is in fact the original element in <em>A</em>\[1\]. Moreover, this subarray is sorted (after all, how could a subarray with just one value not be sorted?), which shows that the loop invariant holds prior to the first iteration of the loop.
 
 <a id="b23"></a>
 
@@ -132,11 +132,11 @@ We use the following conventions in our pseudocode.
 
 <a id="b29"></a>
 
-- Indentation indicates block structure. For example, the body of the <strong>for</strong> loop that begins on line 1 consists of lines 2–8, and the body of the <strong>while</strong> loop that begins on line 5 contains lines 6–7 but not line 8. Our indentation style applies to <strong>if-else</strong> statements<sup>3</sup> as well. Using indentation instead of textual indicators of block structure, such as <strong>begin</strong> and <strong>end</strong> statements or curly braces, reduces clutter while preserving, or even enhancing, clarity.<sup>4</sup>
+- Indentation indicates block structure. For example, the body of the <strong>for</strong> loop that begins on line 1 consists of lines 2–8, and the body of the <strong>while</strong> loop that begins on line 5 contains lines 6–7 but not line 8. Our indentation style applies to <strong>if-else</strong> statements[<sup>3</sup>](clrs-2-notes.md#b7) as well. Using indentation instead of textual indicators of block structure, such as <strong>begin</strong> and <strong>end</strong> statements or curly braces, reduces clutter while preserving, or even enhancing, clarity.[<sup>4</sup>](clrs-2-notes.md#b8)
 
 <a id="b30"></a>
 
-- The looping constructs <strong>while</strong>, <strong>for</strong>, and <strong>repeat-until</strong> and the <strong>if-else</strong> conditional construct have interpretations similar to those in C, C++, Java, Python, and JavaScript.<sup>5</sup> In this book, the loop counter retains its value after the loop is exited, unlike some situations that arise in C++ and Java. Thus, immediately after a <strong>for</strong> loop, the loop counter’s value is the value that first exceeded the <strong>for</strong> loop bound.<sup>6</sup> We used this property in our correctness argument for insertion sort. The <strong>for</strong> loop header in line 1 is <strong>for</strong> <em>i</em> = 2 <strong>to</strong> <em>n</em>, and so when this loop terminates, <em>i</em> equals <em>n</em> + 1. We use the keyword <strong>to</strong> when a <strong>for</strong> loop increments its loop counter in each iteration, and we use the keyword <strong>downto</strong> when a <strong>for</strong> loop <strong><em>decrements</em></strong> its loop counter (reduces its value by 1 in each iteration). When the loop counter changes by an amount greater than 1, the amount of change follows the optional keyword <strong>by</strong>.
+- The looping constructs <strong>while</strong>, <strong>for</strong>, and <strong>repeat-until</strong> and the <strong>if-else</strong> conditional construct have interpretations similar to those in C, C++, Java, Python, and JavaScript.[<sup>5</sup>](clrs-2-notes.md#b9) In this book, the loop counter retains its value after the loop is exited, unlike some situations that arise in C++ and Java. Thus, immediately after a <strong>for</strong> loop, the loop counter’s value is the value that first exceeded the <strong>for</strong> loop bound.[<sup>6</sup>](clrs-2-notes.md#b10) We used this property in our correctness argument for insertion sort. The <strong>for</strong> loop header in line 1 is <strong>for</strong> <em>i</em> = 2 <strong>to</strong> <em>n</em>, and so when this loop terminates, <em>i</em> equals <em>n</em> + 1. We use the keyword <strong>to</strong> when a <strong>for</strong> loop increments its loop counter in each iteration, and we use the keyword <strong>downto</strong> when a <strong>for</strong> loop <strong><em>decrements</em></strong> its loop counter (reduces its value by 1 in each iteration). When the loop counter changes by an amount greater than 1, the amount of change follows the optional keyword <strong>by</strong>.
 
 <a id="b31"></a>
 
@@ -156,7 +156,7 @@ Although many programming languages enforce 0-origin indexing for arrays (0 is t
 
 <a id="b35"></a>
 
-The notation “:” denotes a subarray. Thus, <em>A</em>\[<em>i</em> : <em>j</em>\] indicates the subarray of <em>A</em> consisting of the elements <em>A</em>\[<em>i</em>\], <em>A</em>\[<em>i</em> + 1\], … , <em>A</em>\[<em>j</em>\].<sup>7</sup> We also use this notation to indicate the bounds of an array, as we did earlier when discussing the array <em>A</em>\[1 : <em>n</em>\].
+The notation “:” denotes a subarray. Thus, <em>A</em>\[<em>i</em> : <em>j</em>\] indicates the subarray of <em>A</em> consisting of the elements <em>A</em>\[<em>i</em>\], <em>A</em>\[<em>i</em> + 1\], … , <em>A</em>\[<em>j</em>\].[<sup>7</sup>](clrs-2-notes.md#b11) We also use this notation to indicate the bounds of an array, as we did earlier when discussing the array <em>A</em>\[1 : <em>n</em>\].
 
 <a id="b36"></a>
 
@@ -180,7 +180,7 @@ Sometimes a pointer refers to no object at all. In this case, we give it the spe
 
 <a id="b41"></a>
 
-- A <strong>return</strong> statement immediately transfers control back to the point of call in the calling procedure. Most <strong>return</strong> statements also take a value to pass back to the caller. Our pseudocode differs from many programming languages in that we allow multiple values to be returned in a single <strong>return</strong> statement without having to create objects to package them together.<sup>8</sup>
+- A <strong>return</strong> statement immediately transfers control back to the point of call in the calling procedure. Most <strong>return</strong> statements also take a value to pass back to the caller. Our pseudocode differs from many programming languages in that we allow multiple values to be returned in a single <strong>return</strong> statement without having to create objects to package them together.[<sup>8</sup>](clrs-2-notes.md#b12)
 
 <a id="b42"></a>
 
@@ -200,7 +200,7 @@ Sometimes a pointer refers to no object at all. In this case, we give it the spe
 
 <a id="b46"></a>
 
-<strong>2.1-2</strong> Consider the procedure SUM-ARRAY on the facing page. It computes the sum of the <em>n</em> numbers in array <em>A</em>\[1 : <em>n</em>\]. State a loop invariant for this procedure, and use its initialization, maintenance, and termination properties to show that the SUM-ARRAY procedure returns the sum of the numbers in <em>A</em>\[1 : <em>n</em>\].
+<strong>2.1-2</strong> Consider the procedure [SUM-ARRAY](clrs-2-1.md#b47). It computes the sum of the <em>n</em> numbers in array <em>A</em>\[1 : <em>n</em>\]. State a loop invariant for this procedure, and use its initialization, maintenance, and termination properties to show that the SUM-ARRAY procedure returns the sum of the numbers in <em>A</em>\[1 : <em>n</em>\].
 
 [答案](clrs-sup-3-s-2-1-2.md#b0) · [手册](clrs-sup-2-s-2-1-2.md#b0)
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1127–1130 页 · [中文](../zh/clrs-29-problems.md) · [目录](../目录.md)
+Source pages 1127–1130 · [中文](../zh/clrs-29-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

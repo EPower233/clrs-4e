@@ -1,6 +1,6 @@
 # Stable-marriage problem
 
-原版第 643–647 页 · [中文](../zh/clrs-sup-2-l-25-2.md) · [目录](../目录.md)
+Source pages 643–647 · [中文](../zh/clrs-sup-2-l-25-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

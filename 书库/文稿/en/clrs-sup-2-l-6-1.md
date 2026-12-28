@@ -1,6 +1,6 @@
 # Chapter 6 overview
 
-原版第 127 页 · [中文](../zh/clrs-sup-2-l-6-1.md) · [目录](../目录.md)
+Source page 127 · [中文](../zh/clrs-sup-2-l-6-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

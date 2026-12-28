@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 367 页 · [中文](../zh/clrs-10-notes.md) · [目录](../目录.md)
+Source page 367 · [中文](../zh/clrs-10-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

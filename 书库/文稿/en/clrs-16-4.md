@@ -1,6 +1,6 @@
 # 16.4 Dynamic tables
 
-原版第 608–622 页 · [中文](../zh/clrs-16-4.md) · [目录](../目录.md)
+Source pages 608–622 · [中文](../zh/clrs-16-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 17.4 动态表 · 第 278 页
 
@@ -26,7 +26,7 @@ We start by analyzing a dynamic table that allows only insertion and then move o
 
 <a id="b5"></a>
 
-Let’s assume that storage for a table is allocated as an array of slots. A table fills up when all slots have been used or, equivalently, when its load factor is 1.<sup>1</sup> In some software environments, upon an attempt to insert an item into a full table, the only alternative is to abort with an error. The scenario in this section assumes, however, that the software environment, like many modern ones, provides a memory-management system that can allocate and free blocks of storage on request. Thus, upon inserting an item into a full table, the system can <strong><em>expand</em></strong> the table by allocating a new table with more slots than the old table had. Because the table must always reside in contiguous memory, the system must allocate a new array for the larger table and then copy items from the old table into the new table.
+Let’s assume that storage for a table is allocated as an array of slots. A table fills up when all slots have been used or, equivalently, when its load factor is 1.[<sup>1</sup>](clrs-16-notes.md#b2) In some software environments, upon an attempt to insert an item into a full table, the only alternative is to abort with an error. The scenario in this section assumes, however, that the software environment, like many modern ones, provides a memory-management system that can allocate and free blocks of storage on request. Thus, upon inserting an item into a full table, the system can <strong><em>expand</em></strong> the table by allocating a new table with more slots than the old table had. Because the table must always reside in contiguous memory, the system must allocate a new array for the larger table and then copy items from the old table into the new table.
 
 <a id="b6"></a>
 
@@ -34,7 +34,7 @@ A common heuristic allocates a new table with twice as many slots as the old one
 
 <a id="b7"></a>
 
-The TABLE-INSERT procedure on the following page assumes that <em>T</em> is an object representing the table. The attribute <em>T</em>.<em>table</em> contains a pointer to the block of storage representing the table, <em>T</em>.<em>num</em> contains the number of items in the table, and <em>T</em>.<em>size</em> gives the total number of slots in the table. Initially, the table is empty: <em>T</em>.<em>num</em> = <em>T</em>.<em>size</em> = 0.
+The [TABLE-INSERT](clrs-16-4.md#b10) procedure assumes that <em>T</em> is an object representing the table. The attribute <em>T</em>.<em>table</em> contains a pointer to the block of storage representing the table, <em>T</em>.<em>num</em> contains the number of items in the table, and <em>T</em>.<em>size</em> gives the total number of slots in the table. Initially, the table is empty: <em>T</em>.<em>num</em> = <em>T</em>.<em>size</em> = 0.
 
 <a id="b8"></a>
 

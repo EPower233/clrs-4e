@@ -1,6 +1,6 @@
 # 34.2 Polynomial-time verification
 
-原版第 1360–1366 页 · [中文](../zh/clrs-34-2.md) · [目录](../目录.md)
+Source pages 1360–1366 · [中文](../zh/clrs-34-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 34.2 多项式时间的验证 · 第 637 页
 
@@ -14,7 +14,7 @@ Now, let’s look at algorithms that verify membership in languages. For example
 
 <a id="b2"></a>
 
-The problem of finding a hamiltonian cycle in an undirected graph has been studied for over a hundred years. Formally, a <strong><em>hamiltonian cycle</em></strong> of an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>) is a simple cycle that contains each vertex in <em>V</em>. A graph that contains a hamiltonian cycle is said to be <strong><em>hamiltonian</em></strong>, and otherwise, it is <strong><em>nonhamiltonian</em></strong>. The name honors W. R. Hamilton, who described a mathematical game on the dodecahedron ([Figure 34.2](clrs-34-2.md#b6)(a)) in which one player sticks five pins in any five consecutive vertices and the other player must complete the path to form a cycle containing all the vertices.<sup>8</sup> The dodecahedron is hamiltonian, and [Figure 34.2](clrs-34-2.md#b6)(a) shows one hamiltonian cycle. Not all graphs are hamiltonian, however. For example, [Figure 34.2](clrs-34-2.md#b6)(b) shows a bipartite graph with an odd number of vertices. [Exercise 34.2-2](clrs-34-2.md#b26) asks you to show that all such graphs are nonhamiltonian.
+The problem of finding a hamiltonian cycle in an undirected graph has been studied for over a hundred years. Formally, a <strong><em>hamiltonian cycle</em></strong> of an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>) is a simple cycle that contains each vertex in <em>V</em>. A graph that contains a hamiltonian cycle is said to be <strong><em>hamiltonian</em></strong>, and otherwise, it is <strong><em>nonhamiltonian</em></strong>. The name honors W. R. Hamilton, who described a mathematical game on the dodecahedron ([Figure 34.2](clrs-34-2.md#b6)(a)) in which one player sticks five pins in any five consecutive vertices and the other player must complete the path to form a cycle containing all the vertices.[<sup>8</sup>](clrs-34-notes.md#b10) The dodecahedron is hamiltonian, and [Figure 34.2](clrs-34-2.md#b6)(a) shows one hamiltonian cycle. Not all graphs are hamiltonian, however. For example, [Figure 34.2](clrs-34-2.md#b6)(b) shows a bipartite graph with an odd number of vertices. [Exercise 34.2-2](clrs-34-2.md#b26) asks you to show that all such graphs are nonhamiltonian.
 
 <a id="b3"></a>
 
@@ -62,7 +62,7 @@ Think of an algorithm <em>A</em> as verifying a language <em>L</em> if, for any 
 
 <a id="b14"></a>
 
-The <strong><em>complexity class</em> NP</strong> is the class of languages that can be verified by a polynomial-time algorithm.<sup>9</sup> More precisely, a language <em>L</em> belongs to NP if and only if there exist a two-input polynomial-time algorithm <em>A</em> and a constant <em>c</em> such that
+The <strong><em>complexity class</em> NP</strong> is the class of languages that can be verified by a polynomial-time algorithm.[<sup>9</sup>](clrs-34-notes.md#b11) More precisely, a language <em>L</em> belongs to NP if and only if there exist a two-input polynomial-time algorithm <em>A</em> and a constant <em>c</em> such that
 
 <a id="b15"></a>
 

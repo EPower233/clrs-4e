@@ -1,6 +1,6 @@
 # 19.3 Disjoint-set forests
 
-原版第 692–697 页 · [中文](../zh/clrs-19-3.md) · [目录](../目录.md)
+Source pages 692–697 · [中文](../zh/clrs-19-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 21.3 不相交集合森林 · 第 342 页
 
@@ -54,7 +54,7 @@ The union-by-rank heuristic requires its implementation to keep track of ranks. 
 
 <a id="b12"></a>
 
-Let’s put this method into pseudocode, appearing on the next page. The parent of node <em>x</em> is denoted by <em>x</em>.<em>p</em>. The LINK procedure, a subroutine called by UNION, takes pointers to two roots as inputs. The FIND-SET procedure with path compression, implemented recursively, turns out to be quite simple.
+Let’s put this method into [pseudocode](clrs-19-3.md#b14). The parent of node <em>x</em> is denoted by <em>x</em>.<em>p</em>. The [LINK](clrs-19-3.md#b16) procedure, a subroutine called by [UNION](clrs-19-3.md#b15), takes pointers to two roots as inputs. The [FIND-SET](clrs-19-3.md#b17) procedure with path compression, implemented recursively, turns out to be quite simple.
 
 <a id="b13"></a>
 

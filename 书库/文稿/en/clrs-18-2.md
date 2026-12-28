@@ -1,6 +1,6 @@
 # 18.2 Basic operations on B-trees
 
-原版第 664–675 页 · [中文](../zh/clrs-18-2.md) · [目录](../目录.md)
+Source pages 664–675 · [中文](../zh/clrs-18-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 18.2 B树上的基本操作 · 第 295 页
 
@@ -30,7 +30,7 @@ Searching a B-tree is much like searching a binary search tree, except that inst
 
 <a id="b6"></a>
 
-The procedure B-TREE-SEARCH generalizes the TREE-SEARCH procedure defined for binary search trees on page 316. It takes as input a pointer to the root node <em>x</em> of a subtree and a key <em>k</em> to be searched for in that subtree. The top-level call is thus of the form B-TREE-SEARCH(<em>T</em>.<em>root</em>, <em>k</em>). If <em>k</em> is in the B-tree, then B-TREE-SEARCH returns the ordered pair (<em>y</em>, <em>i</em>) consisting of a node <em>y</em> and an index <em>i</em> such that <em>y</em>.<em>key</em><sub><em>i</em></sub> = <em>k</em>. Otherwise, the procedure returns NIL.
+The procedure B-TREE-SEARCH generalizes the [TREE-SEARCH](clrs-12-2.md#b3) procedure defined for binary search trees. It takes as input a pointer to the root node <em>x</em> of a subtree and a key <em>k</em> to be searched for in that subtree. The top-level call is thus of the form B-TREE-SEARCH(<em>T</em>.<em>root</em>, <em>k</em>). If <em>k</em> is in the B-tree, then B-TREE-SEARCH returns the ordered pair (<em>y</em>, <em>i</em>) consisting of a node <em>y</em> and an index <em>i</em> such that <em>y</em>.<em>key</em><sub><em>i</em></sub> = <em>k</em>. Otherwise, the procedure returns NIL.
 
 <a id="b7"></a>
 
@@ -61,7 +61,7 @@ As in the TREE-SEARCH procedure for binary search trees, the nodes encountered d
 
 <a id="b11"></a>
 
-To build a B-tree <em>T</em>, first use the B-TREE-CREATE procedure on the next page to create an empty root node and then call the B-TREE-INSERT procedure on page 508 to add new keys. Both of these procedures use an auxiliary procedure ALLOCATE-NODE, whose pseudocode we omit and which allocates one disk block to be used as a new node in <em>O</em>(1) time. A node created by ALLOCATE-NODE requires no DISK-READ, since there is as yet no useful information stored on the disk for that node. B-TREE-CREATE requires <em>O</em>(1) disk operations and <em>O</em>(1) CPU time.
+To build a B-tree <em>T</em>, first use the [B-TREE-CREATE](clrs-18-2.md#b12) procedure to create an empty root node and then call the [B-TREE-INSERT](clrs-18-2.md#b26) procedure to add new keys. Both of these procedures use an auxiliary procedure ALLOCATE-NODE, whose pseudocode we omit and which allocates one disk block to be used as a new node in <em>O</em>(1) time. A node created by ALLOCATE-NODE requires no DISK-READ, since there is as yet no useful information stored on the disk for that node. B-TREE-CREATE requires <em>O</em>(1) disk operations and <em>O</em>(1) CPU time.
 
 <a id="b12"></a>
 
@@ -92,7 +92,7 @@ To avoid having to go back up the tree, just split every full node you encounter
 
 <a id="b17"></a>
 
-The procedure B-TREE-SPLIT-CHILD on the facing page takes as input a <em>nonfull</em> internal node <em>x</em> (assumed to reside in main memory) and an index <em>i</em> such that <em>x</em>.<em>c</em><sub><em>i</em></sub> (also assumed to reside in main memory) is a <em>full</em> child of <em>x</em>. The procedure splits this child in two and adjusts <em>x</em> so that it has an additional child. To split a full root, you first need to make the root a child of a new empty root node, so that you can use B-TREE-SPLIT-CHILD. The tree thus grows in height by 1: splitting is the only means by which the tree grows taller.
+The procedure [B-TREE-SPLIT-CHILD](clrs-18-2.md#b18) takes as input a <em>nonfull</em> internal node <em>x</em> (assumed to reside in main memory) and an index <em>i</em> such that <em>x</em>.<em>c</em><sub><em>i</em></sub> (also assumed to reside in main memory) is a <em>full</em> child of <em>x</em>. The procedure splits this child in two and adjusts <em>x</em> so that it has an additional child. To split a full root, you first need to make the root a child of a new empty root node, so that you can use B-TREE-SPLIT-CHILD. The tree thus grows in height by 1: splitting is the only means by which the tree grows taller.
 
 <a id="b18"></a>
 
@@ -146,7 +146,7 @@ Lines 2–9 create node <em>z</em> and give it the largest <em>t</em> − 1 keys
 
 <a id="b25"></a>
 
-Inserting a key <em>k</em> into a B-tree <em>T</em> of height <em>h</em> requires just a single pass down the tree and <em>O</em>(<em>h</em>) disk accesses. The CPU time required is <em>O</em>(<em>th</em>) = <em>O</em>(<em>t</em> log<sub><em>t</em></sub> <em>n</em>). The B-TREE-INSERT procedure uses B-TREE-SPLIT-CHILD to guarantee that the recursion never descends to a full node. If the root is full, B-TREE-INSERT splits it by calling the procedure B-TREE-SPLIT-ROOT on the facing page.
+Inserting a key <em>k</em> into a B-tree <em>T</em> of height <em>h</em> requires just a single pass down the tree and <em>O</em>(<em>h</em>) disk accesses. The CPU time required is <em>O</em>(<em>th</em>) = <em>O</em>(<em>t</em> log<sub><em>t</em></sub> <em>n</em>). The B-TREE-INSERT procedure uses B-TREE-SPLIT-CHILD to guarantee that the recursion never descends to a full node. If the root is full, B-TREE-INSERT splits it by calling the procedure [B-TREE-SPLIT-ROOT](clrs-18-2.md#b30).
 
 <a id="b26"></a>
 
@@ -186,7 +186,7 @@ B-TREE-SPLIT-ROOT(T)
 
 <a id="b31"></a>
 
-The auxiliary procedure B-TREE-INSERT-NONFULL on page 511 inserts key <em>k</em> into node <em>x</em>, which is assumed to be nonfull when the procedure is called. B-TREEINSERT-NONFULL recurses as necessary down the tree, at all times guaranteeing that the node to which it recurses is not full by calling B-TREE-SPLIT-CHILD as necessary. The operation of B-TREE-INSERT and the recursive operation of B-TREE-INSERT-NONFULL guarantee that this assumption is true.
+The auxiliary procedure [B-TREE-INSERT-NONFULL](clrs-18-2.md#b35) inserts key <em>k</em> into node <em>x</em>, which is assumed to be nonfull when the procedure is called. B-TREEINSERT-NONFULL recurses as necessary down the tree, at all times guaranteeing that the node to which it recurses is not full by calling B-TREE-SPLIT-CHILD as necessary. The operation of B-TREE-INSERT and the recursive operation of B-TREE-INSERT-NONFULL guarantee that this assumption is true.
 
 <a id="b32"></a>
 

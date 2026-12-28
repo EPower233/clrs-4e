@@ -1,6 +1,6 @@
 # 15.1 An activity-selection problem
 
-原版第 553–563 页 · [中文](../zh/clrs-15-1.md) · [目录](../目录.md)
+Source pages 553–563 · [中文](../zh/clrs-15-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 16.1 活动选择问题 · 第 251 页
 
@@ -83,7 +83,7 @@ Once you make the greedy choice, you have only one remaining subproblem to solve
 
 <a id="b18"></a>
 
-Furthermore, we have already established that the activity-selection problem exhibits optimal substructure. Let <em>S</em><sub><em>k</em></sub> = {<em>a</em><sub><em>i</em></sub> ∈ <em>S</em> : <em>s</em><sub><em>i</em></sub> ≥ <em>f</em><sub><em>k</em></sub>} be the set of activities that start after activity <em>a</em><sub><em>k</em></sub> finishes. If you make the greedy choice of activity <em>a</em><sub>1</sub>, then <em>S</em><sub>1</sub> remains as the only subproblem to solve.<sup>1</sup> Optimal substructure says that if <em>a</em><sub>1</sub> belongs to an optimal solution, then an optimal solution to the original problem consists of activity <em>a</em><sub>1</sub> and all the activities in an optimal solution to the subproblem <em>S</em><sub>1</sub>.
+Furthermore, we have already established that the activity-selection problem exhibits optimal substructure. Let <em>S</em><sub><em>k</em></sub> = {<em>a</em><sub><em>i</em></sub> ∈ <em>S</em> : <em>s</em><sub><em>i</em></sub> ≥ <em>f</em><sub><em>k</em></sub>} be the set of activities that start after activity <em>a</em><sub><em>k</em></sub> finishes. If you make the greedy choice of activity <em>a</em><sub>1</sub>, then <em>S</em><sub>1</sub> remains as the only subproblem to solve.[<sup>1</sup>](clrs-15-notes.md#b4) Optimal substructure says that if <em>a</em><sub>1</sub> belongs to an optimal solution, then an optimal solution to the original problem consists of activity <em>a</em><sub>1</sub> and all the activities in an optimal solution to the subproblem <em>S</em><sub>1</sub>.
 
 <a id="b19"></a>
 
@@ -115,7 +115,7 @@ An algorithm to solve the activity-selection problem does not need to work botto
 
 <a id="b26"></a>
 
-Now that you know you can bypass the dynamic-programming approach and instead use a top-down, greedy algorithm, let’s see a straightforward, recursive procedure to solve the activity-selection problem. The procedure RECURSIVE-ACTIVITY-SELECTOR on the following page takes the start and finish times of the activities, represented as arrays <em>s</em> and <em>f</em>,<sup>2</sup> the index <em>k</em> that defines the subproblem <em>S</em><sub><em>k</em></sub> it is to solve, and the size <em>n</em> of the original problem. It returns a maximum-size set of mutually compatible activities in <em>S</em><sub><em>k</em></sub>. The procedure assumes that the <em>n</em> input activities are already ordered by monotonically increasing finish time, according to equation (15.1). If not, you can first sort them into this order in <em>O</em>(<em>n</em> lg <em>n</em>) time, breaking ties arbitrarily. In order to start, add the fictitious activity <em>a</em><sub>0</sub> with <em>f</em><sub>0</sub> = 0, so that subproblem <em>S</em><sub>0</sub> is the entire set of activities <em>S</em>. The initial call, which solves the entire problem, is RECURSIVE-ACTIVITY-SELECTOR (<em>s</em>, <em>f</em>, 0, <em>n</em>).
+Now that you know you can bypass the dynamic-programming approach and instead use a top-down, greedy algorithm, let’s see a straightforward, recursive procedure to solve the activity-selection problem. The procedure [RECURSIVE-ACTIVITY-SELECTOR](clrs-15-1.md#b27) takes the start and finish times of the activities, represented as arrays <em>s</em> and <em>f</em>,[<sup>2</sup>](clrs-15-notes.md#b5) the index <em>k</em> that defines the subproblem <em>S</em><sub><em>k</em></sub> it is to solve, and the size <em>n</em> of the original problem. It returns a maximum-size set of mutually compatible activities in <em>S</em><sub><em>k</em></sub>. The procedure assumes that the <em>n</em> input activities are already ordered by monotonically increasing finish time, according to equation (15.1). If not, you can first sort them into this order in <em>O</em>(<em>n</em> lg <em>n</em>) time, breaking ties arbitrarily. In order to start, add the fictitious activity <em>a</em><sub>0</sub> with <em>f</em><sub>0</sub> = 0, so that subproblem <em>S</em><sub>0</sub> is the entire set of activities <em>S</em>. The initial call, which solves the entire problem, is RECURSIVE-ACTIVITY-SELECTOR (<em>s</em>, <em>f</em>, 0, <em>n</em>).
 
 <a id="b27"></a>
 

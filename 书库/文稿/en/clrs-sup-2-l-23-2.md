@@ -1,6 +1,6 @@
 # Shortest paths and matrix multiplication
 
-原版第 578–581 页 · [中文](../zh/clrs-sup-2-l-23-2.md) · [目录](../目录.md)
+Source pages 578–581 · [中文](../zh/clrs-sup-2-l-23-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

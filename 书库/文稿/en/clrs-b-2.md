@@ -1,6 +1,6 @@
 # B.2 Relations
 
-原版第 1490–1493 页 · [中文](../zh/clrs-b-2.md) · [目录](../目录.md)
+Source pages 1490–1493 · [中文](../zh/clrs-b-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · B.2 关系 · 第 696 页
 
@@ -66,7 +66,7 @@ For example, the “≤” relation on the natural numbers is antisymmetric, sin
 
 <a id="b15"></a>
 
-In a partially ordered set <em>A</em>, there may be no single “maximum” element <em>a</em> such that <em>b R a</em> for all <em>b</em> ∈ <em>A</em>. Instead, the set may contain several <strong><em>maximal</em></strong> elements <em>a</em> such that for no <em>b</em> ∈ <em>A</em>, where <em>b</em> ≠ <em>a</em>, is it the case that <em>a R b</em>. For example, a collection of different-sized boxes may contain several maximal boxes that don’t fit inside any other box, yet it has no single “maximum” box into which any other box will fit.<sup>3</sup>
+In a partially ordered set <em>A</em>, there may be no single “maximum” element <em>a</em> such that <em>b R a</em> for all <em>b</em> ∈ <em>A</em>. Instead, the set may contain several <strong><em>maximal</em></strong> elements <em>a</em> such that for no <em>b</em> ∈ <em>A</em>, where <em>b</em> ≠ <em>a</em>, is it the case that <em>a R b</em>. For example, a collection of different-sized boxes may contain several maximal boxes that don’t fit inside any other box, yet it has no single “maximum” box into which any other box will fit.[<sup>3</sup>](clrs-b-notes.md#b4)
 
 <a id="b16"></a>
 

@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-下一页的字典操作 DIRECT-ADDRESS-SEARCH、DIRECT-ADDRESS-INSERT 和 DIRECT-ADDRESS-DELETE 实现起来非常简单，每个操作都只需 <em>O</em>(1) 时间。
+字典操作 [DIRECT-ADDRESS-SEARCH](clrs-11-1.md#b6)、[DIRECT-ADDRESS-INSERT](clrs-11-1.md#b7) 和 [DIRECT-ADDRESS-DELETE](clrs-11-1.md#b8) 实现起来非常简单，每个操作都只需 <em>O</em>(1) 时间。
 
 <a id="b3"></a>
 

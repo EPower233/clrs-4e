@@ -1,6 +1,6 @@
 # 19.1 Disjoint-set operations
 
-原版第 683–687 页 · [中文](../zh/clrs-19-1.md) · [目录](../目录.md)
+Source pages 683–687 · [中文](../zh/clrs-19-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 21.1 不相交集合的操作 · 第 338 页
 
@@ -38,7 +38,7 @@ One of the many applications of disjoint-set data structures arises in determini
 
 <a id="b8"></a>
 
-The procedure CONNECTED-COMPONENTS on the following page uses the disjoint-set operations to compute the connected components of a graph. Once the CONNECTED-COMPONENTS procedure has preprocessed the graph, the procedure SAME-COMPONENT answers queries about whether two vertices belong to the same connected component. In pseudocode, we denote the set of vertices of a graph <em>G</em> by <em>G</em>.<em>V</em> and the set of edges by <em>G</em>.<em>E</em>.
+The procedure [CONNECTED-COMPONENTS](clrs-19-1.md#b12) uses the disjoint-set operations to compute the connected components of a graph. Once the CONNECTED-COMPONENTS procedure has preprocessed the graph, the procedure SAME-COMPONENT answers queries about whether two vertices belong to the same connected component. In pseudocode, we denote the set of vertices of a graph <em>G</em> by <em>G</em>.<em>V</em> and the set of edges by <em>G</em>.<em>E</em>.
 
 <a id="b9"></a>
 

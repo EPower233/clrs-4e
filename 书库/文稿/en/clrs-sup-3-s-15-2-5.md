@@ -1,6 +1,6 @@
 # Solution to Exercise 15.2-5
 
-原版第 224–225 页 · [中文](../zh/clrs-sup-3-s-15-2-5.md) · [目录](../目录.md)
+Source pages 224–225 · [中文](../zh/clrs-sup-3-s-15-2-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

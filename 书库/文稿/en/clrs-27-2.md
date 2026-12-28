@@ -1,6 +1,6 @@
 # 27.2 Maintaining a search list
 
-原版第 1031–1038 页 · [中文](../zh/clrs-27-2.md) · [目录](../目录.md)
+Source pages 1031–1038 · [中文](../zh/clrs-27-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -8,7 +8,7 @@ The next example of an online algorithm pertains to maintaining the order of ele
 
 <a id="b1"></a>
 
-The list-maintenance problem can be set up as follows. You are given a list <em>L</em> of <em>n</em> elements {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>}. We’ll assume that the list is doubly linked, although the algorithms and analysis work just as well for singly linked lists. Denote the position of element <em>x</em><sub><em>i</em></sub> in the list <em>L</em> by <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>), where 1 ≤ <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) ≤ <em>n</em>. Calling LIST-SEARCH(<em>L</em>, <em>x</em><sub><em>i</em></sub>) on page 260 thus takes Θ(<em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>)) time.
+The list-maintenance problem can be set up as follows. You are given a list <em>L</em> of <em>n</em> elements {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>}. We’ll assume that the list is doubly linked, although the algorithms and analysis work just as well for singly linked lists. Denote the position of element <em>x</em><sub><em>i</em></sub> in the list <em>L</em> by <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>), where 1 ≤ <em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>) ≤ <em>n</em>. Calling [LIST-SEARCH](clrs-10-2.md#b7)(<em>L</em>, <em>x</em><sub><em>i</em></sub>) thus takes Θ(<em>r</em><sub><em>L</em></sub>(<em>x</em><sub><em>i</em></sub>)) time.
 
 <a id="b2"></a>
 
@@ -28,7 +28,7 @@ To ease analysis, we’ll drop the asymptotic notation and say that the cost is 
 
 <a id="b6"></a>
 
-The online algorithm that we’ll explore is MOVE-TO-FRONT(<em>L</em>, <em>x</em>). This procedure first searches for <em>x</em> in the doubly linked list <em>L</em>, and then it moves <em>x</em> to the front of the list.<sup>1</sup> If <em>x</em> is located at position <em>r</em> = <em>r</em><sub><em>L</em></sub>(<em>x</em>) before the call, MOVE-TO-FRONT swaps <em>x</em> with the element in position <em>r</em> − 1, then with the element in position <em>r</em> − 2, and so on, until it finally swaps <em>x</em> with the element in position 1. Thus if the call MOVE-TO-FRONT(<em>L</em>, 8) executes on the list <em>L</em> = 〈5, 3, 12, 4, 8, 9, 22〉, the list becomes 〈8, 5, 3, 12, 4, 9, 22〉. The call MOVE-TO-FRONT(<em>L</em>, <em>k</em>) costs 2<em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1: it costs <em>r</em><sub><em>L</em></sub>(<em>k</em>) to search for <em>k</em>, and it costs 1 for each of the <em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1 swaps that move <em>k</em> to the front of the list.
+The online algorithm that we’ll explore is MOVE-TO-FRONT(<em>L</em>, <em>x</em>). This procedure first searches for <em>x</em> in the doubly linked list <em>L</em>, and then it moves <em>x</em> to the front of the list.[<sup>1</sup>](clrs-27-notes.md#b5) If <em>x</em> is located at position <em>r</em> = <em>r</em><sub><em>L</em></sub>(<em>x</em>) before the call, MOVE-TO-FRONT swaps <em>x</em> with the element in position <em>r</em> − 1, then with the element in position <em>r</em> − 2, and so on, until it finally swaps <em>x</em> with the element in position 1. Thus if the call MOVE-TO-FRONT(<em>L</em>, 8) executes on the list <em>L</em> = 〈5, 3, 12, 4, 8, 9, 22〉, the list becomes 〈8, 5, 3, 12, 4, 9, 22〉. The call MOVE-TO-FRONT(<em>L</em>, <em>k</em>) costs 2<em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1: it costs <em>r</em><sub><em>L</em></sub>(<em>k</em>) to search for <em>k</em>, and it costs 1 for each of the <em>r</em><sub><em>L</em></sub>(<em>k</em>) − 1 swaps that move <em>k</em> to the front of the list.
 
 <a id="b7"></a>
 

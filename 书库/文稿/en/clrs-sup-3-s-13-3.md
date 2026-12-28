@@ -1,6 +1,6 @@
 # Solution to Problem 13-3
 
-原版第 176–179 页 · [中文](../zh/clrs-sup-3-s-13-3.md) · [目录](../目录.md)
+Source pages 176–179 · [中文](../zh/clrs-sup-3-s-13-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

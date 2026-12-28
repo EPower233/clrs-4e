@@ -1,6 +1,6 @@
 # Index · G
 
-原版第 1627–1629 页 · [中文](../zh/clrs-index-g.md) · [目录](../目录.md)
+Source pages 1627–1629 · [中文](../zh/clrs-index-g.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

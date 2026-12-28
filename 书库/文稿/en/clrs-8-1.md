@@ -1,6 +1,6 @@
 # 8.1 Lower bounds for sorting
 
-原版第 284–288 页 · [中文](../zh/clrs-8-1.md) · [目录](../目录.md)
+Source pages 284–288 · [中文](../zh/clrs-8-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 8.1 排序算法的下界 · 第 121 页
 

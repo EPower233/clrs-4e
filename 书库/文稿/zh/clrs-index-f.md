@@ -104,7 +104,7 @@ FFT, [890](clrs-30-2.md#b53)
 
 <a id="b25"></a>
 
-FFTW, [902](clrs-30-problems.md#b34)
+FFTW, [902](clrs-30-notes.md#b3)
 
 <a id="b26"></a>
 
@@ -160,7 +160,7 @@ FIND-POM，[496](clrs-17-problems.md#b3) 思考题
 
 <a id="b39"></a>
 
-FIND-SET, [521](clrs-19-1.md#b0)
+FIND-SET, [521](clrs-19-1.md#b4)
 
 <a id="b40"></a>
 
@@ -200,7 +200,7 @@ FIND-SPLIT-POINT, [778](clrs-26-3.md#b13)
 
 <a id="b49"></a>
 
-FINITE-AUTOMATON-MATCHER, [971](clrs-32-3.md#b29)
+FINITE-AUTOMATON-MATCHER, [971](clrs-32-3.md#b32)
 
 <a id="b50"></a>
 
@@ -308,7 +308,7 @@ FINITE-AUTOMATON-MATCHER, [971](clrs-32-3.md#b29)
 
 <a id="b76"></a>
 
-FLOYD-WARSHALL, [657](clrs-23-2.md#b7)
+FLOYD-WARSHALL, [657](clrs-23-2.md#b13)
 
 <a id="b77"></a>
 
@@ -324,7 +324,7 @@ Floyd-Warshall 算法，[655](clrs-23-2.md#b0)–[659](clrs-23-2.md#b20)，[661]
 
 <a id="b80"></a>
 
-FORD-FULKERSON, [686](clrs-24-2.md#b91)
+FORD-FULKERSON, [686](clrs-24-2.md#b95)
 
 <a id="b81"></a>
 
@@ -332,11 +332,11 @@ Ford-Fulkerson 方法，[676](clrs-24-2.md#b0)–[693](clrs-24-3.md#b0)
 
 <a id="b82"></a>
 
-FORD-FULKERSON-METHOD, [676](clrs-24-1.md#b35)
+FORD-FULKERSON-METHOD, [676](clrs-24-2.md#b0)
 
 <a id="b83"></a>
 
-FORESEE, [797](clrs-27-2.md#b5)
+FORESEE, [797](clrs-27-2.md#b8)
 
 <a id="b84"></a>
 

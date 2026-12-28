@@ -1,6 +1,6 @@
 # Solution to Problem 3-4
 
-原版第 63–64 页 · [中文](../zh/clrs-sup-2-s-3-4.md) · [目录](../目录.md)
+Source pages 63–64 · [中文](../zh/clrs-sup-2-s-3-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

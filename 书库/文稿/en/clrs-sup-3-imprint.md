@@ -1,6 +1,6 @@
 # Title page and publication details
 
-原版第 1–2 页 · [中文](../zh/clrs-sup-3-imprint.md) · [目录](../目录.md)
+Source pages 1–2 · [中文](../zh/clrs-sup-3-imprint.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

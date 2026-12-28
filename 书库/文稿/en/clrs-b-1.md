@@ -1,12 +1,12 @@
 # B.1 Sets
 
-原版第 1484–1490 页 · [中文](../zh/clrs-b-1.md) · [目录](../目录.md)
+Source pages 1484–1490 · [中文](../zh/clrs-b-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · B.1 集合 · 第 693 页
 
 <a id="b0"></a>
 
-A <strong><em>set</em></strong> is a collection of distinguishable objects, called its <strong><em>members</em></strong> or <strong><em>elements</em></strong>. If an object <em>x</em> is a member of a set <em>S</em>, we write <em>x</em> ∈ <em>S</em> (read “<em>x</em> is a member of <em>S</em>” or, more briefly, “<em>x</em> belongs to <em>S</em>”). If <em>x</em> is not a member of <em>S</em>, we write <em>x</em> ∉ <em>S</em>. To describe a set explicitly, write its members as a list inside braces. For example, to define a set <em>S</em> to contain precisely the numbers 1, 2, and 3, write <em>S</em> = {1, 2, 3}. Since 2 belongs to the set <em>S</em>, we can write 2 ∈ <em>S</em>, and since 4 is not a member, we can write 4 ∉ <em>S</em>. A set cannot contain the same object more than once,<sup>1</sup> and its elements are not ordered. Two sets <em>A</em> and <em>B</em> are <strong><em>equal</em></strong>, written <em>A</em> = <em>B</em>, if they contain the same elements. For example, {1, 2, 3, 1} = {1, 2, 3} = {3, 2, 1}.
+A <strong><em>set</em></strong> is a collection of distinguishable objects, called its <strong><em>members</em></strong> or <strong><em>elements</em></strong>. If an object <em>x</em> is a member of a set <em>S</em>, we write <em>x</em> ∈ <em>S</em> (read “<em>x</em> is a member of <em>S</em>” or, more briefly, “<em>x</em> belongs to <em>S</em>”). If <em>x</em> is not a member of <em>S</em>, we write <em>x</em> ∉ <em>S</em>. To describe a set explicitly, write its members as a list inside braces. For example, to define a set <em>S</em> to contain precisely the numbers 1, 2, and 3, write <em>S</em> = {1, 2, 3}. Since 2 belongs to the set <em>S</em>, we can write 2 ∈ <em>S</em>, and since 4 is not a member, we can write 4 ∉ <em>S</em>. A set cannot contain the same object more than once,[<sup>1</sup>](clrs-b-notes.md#b2) and its elements are not ordered. Two sets <em>A</em> and <em>B</em> are <strong><em>equal</em></strong>, written <em>A</em> = <em>B</em>, if they contain the same elements. For example, {1, 2, 3, 1} = {1, 2, 3} = {3, 2, 1}.
 
 <a id="b1"></a>
 
@@ -26,7 +26,7 @@ We adopt special notations for frequently encountered sets:
 
 <a id="b5"></a>
 
-- ℕ denotes the set of <strong><em>natural numbers</em></strong>, that is, the set {0, 1, 2,…}.<sup>2</sup>
+- ℕ denotes the set of <strong><em>natural numbers</em></strong>, that is, the set {0, 1, 2,…}.[<sup>2</sup>](clrs-b-notes.md#b3)
 
 <a id="b6"></a>
 

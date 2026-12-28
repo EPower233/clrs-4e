@@ -10,7 +10,7 @@
 
 <a id="b1"></a>
 
-过程 B-TREE-DELETE 从以 <em>x</em> 为根的子树中删除键 <em>k</em>。第 325 页的过程 TREE-DELETE 和第 348 页的过程 RB-DELETE 接受的是待删除的结点，这个结点大概是先前查找的结果，而 B-TREE-DELETE 则把对键 <em>k</em> 的查找与删除过程结合起来。为什么要在 B-TREE-DELETE 中将查找和删除结合起来呢？正如 B-TREE-INSERT 只需沿树向下走一趟，就能防止任何结点过满（键数超过 2<em>t</em> − 1）一样，B-TREE-DELETE 也只需沿树向下走一趟，在查找并最终删除该键的同时，防止任何结点的键数不足（少于 <em>t</em> − 1）。
+过程 B-TREE-DELETE 从以 <em>x</em> 为根的子树中删除键 <em>k</em>。过程 [TREE-DELETE](clrs-12-3.md#b25) 和过程 [RB-DELETE](clrs-13-4.md#b8) 接受的是待删除的结点，这个结点大概是先前查找的结果，而 B-TREE-DELETE 则把对键 <em>k</em> 的查找与删除过程结合起来。为什么要在 B-TREE-DELETE 中将查找和删除结合起来呢？正如 B-TREE-INSERT 只需沿树向下走一趟，就能防止任何结点过满（键数超过 2<em>t</em> − 1）一样，B-TREE-DELETE 也只需沿树向下走一趟，在查找并最终删除该键的同时，防止任何结点的键数不足（少于 <em>t</em> − 1）。
 
 <a id="b2"></a>
 

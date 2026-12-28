@@ -12,7 +12,7 @@ Knuth [\[259\]](clrs-bibliography-251.md#b8) 将 <em>O</em> 记号的起源追�
 
 <a id="b2"></a>
 
-式 (3.29) 由 Robbins [\[381\]](clrs-bibliography-351.md#b30) 给出。关于初等数学函数的其他性质，可以查阅任何一本优秀的数学参考书，如 Abramowitz 和 Stegun [\[1\]](clrs-bibliography.md#b0) 或 Zwillinger [\[468\]](clrs-bibliography-451.md#b17) 的著作，也可以查阅微积分教材，如 Apostol [\[19\]](clrs-bibliography.md#b18) 或 Thomas 等人 [\[433\]](clrs-bibliography-401.md#b32) 的著作。Knuth [\[259\]](clrs-bibliography-251.md#b8) 的著作以及 Graham、Knuth 和 Patashnik [\[199\]](clrs-bibliography-151.md#b48) 的著作中，都包含大量有关计算机科学中所用离散数学的内容。
+式 [(3.29)](clrs-3-3.md#b72) 由 Robbins [\[381\]](clrs-bibliography-351.md#b30) 给出。关于初等数学函数的其他性质，可以查阅任何一本优秀的数学参考书，如 Abramowitz 和 Stegun [\[1\]](clrs-bibliography.md#b0) 或 Zwillinger [\[468\]](clrs-bibliography-451.md#b17) 的著作，也可以查阅微积分教材，如 Apostol [\[19\]](clrs-bibliography.md#b18) 或 Thomas 等人 [\[433\]](clrs-bibliography-401.md#b32) 的著作。Knuth [\[259\]](clrs-bibliography-251.md#b8) 的著作以及 Graham、Knuth 和 Patashnik [\[199\]](clrs-bibliography-151.md#b48) 的著作中，都包含大量有关计算机科学中所用离散数学的内容。
 
 <a id="b3"></a>
 

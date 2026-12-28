@@ -1,6 +1,6 @@
 # Index · Q
 
-原版第 1657–1658 页 · [中文](../zh/clrs-index-q.md) · [目录](../目录.md)
+Source pages 1657–1658 · [中文](../zh/clrs-index-q.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # 18 B-Trees
 
-原版第 655–660 页 · [中文](../zh/clrs-18.md) · [目录](../目录.md)
+Source pages 655–660 · [中文](../zh/clrs-18.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第18章 B树 · 第 291 页
 
@@ -34,7 +34,7 @@ B-trees generalize binary search trees in a natural manner. [Figure 18.1](clrs-1
 
 <a id="b7"></a>
 
-Computer systems take advantage of various technologies that provide memory capacity. The <strong><em>main memory</em></strong> of a computer system normally consists of silicon memory chips. This technology is typically more than an order of magnitude more expensive per bit stored than magnetic storage technology, such as tapes or disk drives. Most computer systems also have <strong><em>secondary storage</em></strong> based on solid-state drives (SSDs) or magnetic disk drives. The amount of such secondary storage often exceeds the amount of primary memory by one to two orders of magnitude. SSDs have faster access times than magnetic disk drives, which are mechanical devices. In recent years, SSD capacities have increased while their prices have decreased. Magnetic disk drives typically have much higher capacities than SSDs, and they remain a more cost-effective means for storing massive amounts of information. Disk drives that store several terabytes<sup>1</sup> can be found for under $100.
+Computer systems take advantage of various technologies that provide memory capacity. The <strong><em>main memory</em></strong> of a computer system normally consists of silicon memory chips. This technology is typically more than an order of magnitude more expensive per bit stored than magnetic storage technology, such as tapes or disk drives. Most computer systems also have <strong><em>secondary storage</em></strong> based on solid-state drives (SSDs) or magnetic disk drives. The amount of such secondary storage often exceeds the amount of primary memory by one to two orders of magnitude. SSDs have faster access times than magnetic disk drives, which are mechanical devices. In recent years, SSD capacities have increased while their prices have decreased. Magnetic disk drives typically have much higher capacities than SSDs, and they remain a more cost-effective means for storing massive amounts of information. Disk drives that store several terabytes[<sup>1</sup>](clrs-18-notes.md#b3) can be found for under $100.
 
 <a id="b8"></a>
 
@@ -54,7 +54,7 @@ Although disk drives are cheaper and have higher capacity than main memory, they
 
 <a id="b12"></a>
 
-In order to amortize the time spent waiting for mechanical movements, also known as <strong><em>latency</em></strong>, disk drives access not just one item but several at a time. Information is divided into a number of equal-sized <strong><em>blocks</em></strong> of bits that appear consecutively within tracks, and each disk read or write is of one or more entire blocks.<sup>2</sup> Typical disk drives have block sizes running from 512 to 4096 bytes. Once the read/write head is positioned correctly and the platter has rotated to the beginning of the desired block, reading or writing a magnetic disk drive is entirely electronic (aside from the rotation of the platter), and the disk drive can quickly read or write large amounts of data.
+In order to amortize the time spent waiting for mechanical movements, also known as <strong><em>latency</em></strong>, disk drives access not just one item but several at a time. Information is divided into a number of equal-sized <strong><em>blocks</em></strong> of bits that appear consecutively within tracks, and each disk read or write is of one or more entire blocks.[<sup>2</sup>](clrs-18-notes.md#b4) Typical disk drives have block sizes running from 512 to 4096 bytes. Once the read/write head is positioned correctly and the platter has rotated to the beginning of the desired block, reading or writing a magnetic disk drive is entirely electronic (aside from the rotation of the platter), and the disk drive can quickly read or write large amounts of data.
 
 <a id="b13"></a>
 

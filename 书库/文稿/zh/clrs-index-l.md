@@ -80,7 +80,7 @@ LCS, [393](clrs-14-3.md#b61)–[399](clrs-14-4.md#b34)
 
 <a id="b19"></a>
 
-LCS-LENGTH, [397](clrs-14-4.md#b21)
+LCS-LENGTH, [397](clrs-14-4.md#b24)
 
 <a id="b20"></a>
 
@@ -288,7 +288,7 @@ LIFO，见后进先出、栈
 
 <a id="b71"></a>
 
-LINEAR-PROBING-HASH-DELETE, [303](clrs-11-5.md#b8)
+LINEAR-PROBING-HASH-DELETE, [303](clrs-11-5.md#b12)
 
 <a id="b72"></a>
 
@@ -380,7 +380,7 @@ Karmarkar 算法，[876](clrs-29-problems.md#b27)
 
 <a id="b94"></a>
 
-LINK, [530](clrs-19-3.md#b13)
+LINK, [530](clrs-19-3.md#b15)
 
 <a id="b95"></a>
 
@@ -420,31 +420,31 @@ LINK, [530](clrs-19-3.md#b13)
 
 <a id="b104"></a>
 
-LIST-DELETE, [261](clrs-10-2.md#b6)
+LIST-DELETE, [261](clrs-10-2.md#b14)
 
 <a id="b105"></a>
 
-LIST-DELETE′, [262](clrs-10-2.md#b17)
+LIST-DELETE′, [262](clrs-10-2.md#b18)
 
 <a id="b106"></a>
 
-LIST-INSERT, [261](clrs-10-2.md#b6)
+LIST-INSERT, [261](clrs-10-2.md#b11)
 
 <a id="b107"></a>
 
-LIST-INSERT′, [263](clrs-10-2.md#b22)
+LIST-INSERT′, [263](clrs-10-2.md#b23)
 
 <a id="b108"></a>
 
-LIST-PREPEND, [260](clrs-10-2.md#b2)
+LIST-PREPEND, [260](clrs-10-2.md#b3)
 
 <a id="b109"></a>
 
-LIST-SEARCH, [260](clrs-10-2.md#b2)
+LIST-SEARCH, [260](clrs-10-2.md#b6)
 
 <a id="b110"></a>
 
-LIST-SEARCH′, [263](clrs-10-2.md#b22)
+LIST-SEARCH′, [263](clrs-10-2.md#b26)
 
 <a id="b111"></a>
 
@@ -568,7 +568,7 @@ LONGEST-PATH-LENGTH，[1055](clrs-34-1.md#b46) 练习
 
 <a id="b141"></a>
 
-LOOKUP-CHAIN, [391](clrs-14-3.md#b48)
+LOOKUP-CHAIN, [391](clrs-14-3.md#b53)
 
 <a id="b142"></a>
 
@@ -792,7 +792,7 @@ LUP 分解的应用，[821](clrs-28-1.md#b11)–[824](clrs-28-1.md#b56)
 
 <a id="b197"></a>
 
-LUP-DECOMPOSITION, [830](clrs-28-1.md#b107)
+LUP-DECOMPOSITION, [830](clrs-28-1.md#b111)
 
 <a id="b198"></a>
 

@@ -42,7 +42,7 @@ d. 给出一个计算 <em>G</em> 的次优最小生成树的高效算法。
 
 <a id="b9"></a>
 
-最初，将正在构造的最小生成树 <em>T</em> 置空，对每条边 (<em>u</em>, <em>v</em>) ∈ <em>E</em>，初始化两个属性 (<em>u</em>, <em>v</em>).orig = (<em>u</em>, <em>v</em>) 和 (<em>u</em>, <em>v</em>).<em>c</em> = <em>w</em>(<em>u</em>, <em>v</em>)。用 orig 属性引用初始图中与收缩后的图中的某条边相对应的边。属性 <em>c</em> 存放边的权重，在收缩边的过程中按上面所述的选取边权重的方案更新。对页的 MST-REDUCE 过程以 <em>G</em> 和 <em>T</em> 为输入，返回收缩后的图 <em>G</em>′，其中属性 orig′ 和 <em>c</em>′ 已经更新。该过程还将 <em>G</em> 中的边逐步加入最小生成树 <em>T</em>。
+最初，将正在构造的最小生成树 <em>T</em> 置空，对每条边 (<em>u</em>, <em>v</em>) ∈ <em>E</em>，初始化两个属性 (<em>u</em>, <em>v</em>).orig = (<em>u</em>, <em>v</em>) 和 (<em>u</em>, <em>v</em>).<em>c</em> = <em>w</em>(<em>u</em>, <em>v</em>)。用 orig 属性引用初始图中与收缩后的图中的某条边相对应的边。属性 <em>c</em> 存放边的权重，在收缩边的过程中按上面所述的选取边权重的方案更新。[MST-REDUCE](clrs-21-problems.md#b16) 过程以 <em>G</em> 和 <em>T</em> 为输入，返回收缩后的图 <em>G</em>′，其中属性 orig′ 和 <em>c</em>′ 已经更新。该过程还将 <em>G</em> 中的边逐步加入最小生成树 <em>T</em>。
 
 <a id="b10"></a>
 
@@ -107,7 +107,7 @@ MST-REDUCE(G, T)
 
 <a id="b18"></a>
 
-考虑下一页的三个算法 MAYBE-MST-A、MAYBE-MST-B 和 MAYBE-MST-C。每个算法都以连通图和权重函数为输入，返回一个边集 <em>T</em>。对于每个算法，证明 <em>T</em> 是一棵最小生成树，或者证明 <em>T</em> 未必是最小生成树。此外，无论各算法是否能算出最小生成树，都要描述它们各自最高效的实现。
+考虑三个算法 [MAYBE-MST-A](clrs-21-problems.md#b21)、[MAYBE-MST-B](clrs-21-problems.md#b22) 和 [MAYBE-MST-C](clrs-21-problems.md#b23)。每个算法都以连通图和权重函数为输入，返回一个边集 <em>T</em>。对于每个算法，证明 <em>T</em> 是一棵最小生成树，或者证明 <em>T</em> 未必是最小生成树。此外，无论各算法是否能算出最小生成树，都要描述它们各自最高效的实现。
 
 <a id="b19"></a>
 

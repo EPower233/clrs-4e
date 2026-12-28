@@ -1,6 +1,6 @@
 # Problems
 
-原版第 78–81 页 · [中文](../zh/clrs-2-problems.md) · [目录](../目录.md)
+Source pages 78–81 · [中文](../zh/clrs-2-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -36,7 +36,7 @@ Although merge sort runs in Θ(<em>n</em> lg <em>n</em>) worst-case time and ins
 
 <a id="b7"></a>
 
-Bubblesort is a popular, but inefficient, sorting algorithm. It works by repeatedly swapping adjacent elements that are out of order. The procedure BUBBLESORT sorts array <em>A</em>\[1 : <em>n</em>\].
+Bubblesort is a popular, but inefficient, sorting algorithm. It works by repeatedly swapping adjacent elements that are out of order. The procedure [BUBBLESORT](clrs-2-problems.md#b8) sorts array <em>A</em>\[1 : <em>n</em>\].
 
 <a id="b8"></a>
 
@@ -64,7 +64,7 @@ In order to show that BUBBLESORT actually sorts, what else do you need to prove?
 
 <a id="b12"></a>
 
-The next two parts prove inequality (2.5).
+The next two parts prove inequality [(2.5)](clrs-2-problems.md#b10).
 
 <a id="b13"></a>
 
@@ -72,7 +72,7 @@ The next two parts prove inequality (2.5).
 
 <a id="b14"></a>
 
-<strong><em>c.</em></strong> Using the termination condition of the loop invariant proved in part (b), state a loop invariant for the <strong>for</strong> loop in lines 1–4 that allows you to prove inequality (2.5). Your proof should use the structure of the loop-invariant proof presented in this chapter.
+<strong><em>c.</em></strong> Using the termination condition of the loop invariant proved in part (b), state a loop invariant for the <strong>for</strong> loop in lines 1–4 that allows you to prove inequality [(2.5)](clrs-2-problems.md#b10). Your proof should use the structure of the loop-invariant proof presented in this chapter.
 
 <a id="b15"></a>
 
@@ -106,7 +106,7 @@ $$
 
 <a id="b21"></a>
 
-The procedure HORNER implements Horner’s rule to evaluate <em>P</em>(<em>x</em>), given the coefficients <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub> in an array <em>A</em>\[0 : <em>n</em>\] and the value of <em>x</em>.
+The procedure [HORNER](clrs-2-problems.md#b22) implements Horner’s rule to evaluate <em>P</em>(<em>x</em>), given the coefficients <em>a</em><sub>0</sub>, <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub> in an array <em>A</em>\[0 : <em>n</em>\] and the value of <em>x</em>.
 
 <a id="b22"></a>
 

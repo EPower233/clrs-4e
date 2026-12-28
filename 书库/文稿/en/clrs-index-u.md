@@ -1,6 +1,6 @@
 # Index · U
 
-原版第 1674–1675 页 · [中文](../zh/clrs-index-u.md) · [目录](../目录.md)
+Source pages 1674–1675 · [中文](../zh/clrs-index-u.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 778–783 页 · [中文](../zh/clrs-21-problems.md) · [目录](../目录.md)
+Source pages 778–783 · [中文](../zh/clrs-21-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -42,7 +42,7 @@ For a very sparse connected graph <em>G</em> = (<em>V</em>, <em>E</em>), it is p
 
 <a id="b9"></a>
 
-Initially, set the minimum spanning tree <em>T</em> being constructed to be empty, and for each edge (<em>u</em>, <em>v</em>) ∈ <em>E</em>, initialize the two attributes (<em>u</em>, <em>v</em>).<em>orig</em> = (<em>u</em>, <em>v</em>) and (<em>u</em>, <em>v</em>).<em>c</em> = <em>w</em>(<em>u</em>, <em>v</em>). Use the <em>orig</em> attribute to reference the edge from the initial graph that is associated with an edge in the contracted graph. The <em>c</em> attribute holds the weight of an edge, and as edges are contracted, it is updated according to the above scheme for choosing edge weights. The procedure MST-REDUCE on the facing page takes inputs <em>G</em> and <em>T</em>, and it returns a contracted graph <em>G</em>′ with updated attributes <em>orig</em>′ and <em>c</em>′. The procedure also accumulates edges of <em>G</em> into the minimum spanning tree <em>T</em>.
+Initially, set the minimum spanning tree <em>T</em> being constructed to be empty, and for each edge (<em>u</em>, <em>v</em>) ∈ <em>E</em>, initialize the two attributes (<em>u</em>, <em>v</em>).<em>orig</em> = (<em>u</em>, <em>v</em>) and (<em>u</em>, <em>v</em>).<em>c</em> = <em>w</em>(<em>u</em>, <em>v</em>). Use the <em>orig</em> attribute to reference the edge from the initial graph that is associated with an edge in the contracted graph. The <em>c</em> attribute holds the weight of an edge, and as edges are contracted, it is updated according to the above scheme for choosing edge weights. The procedure [MST-REDUCE](clrs-21-problems.md#b16) takes inputs <em>G</em> and <em>T</em>, and it returns a contracted graph <em>G</em>′ with updated attributes <em>orig</em>′ and <em>c</em>′. The procedure also accumulates edges of <em>G</em> into the minimum spanning tree <em>T</em>.
 
 <a id="b10"></a>
 
@@ -107,7 +107,7 @@ MST-REDUCE(G, T)
 
 <a id="b18"></a>
 
-Consider the three algorithms MAYBE-MST-A, MAYBE-MST-B, and MAYBE-MST-C on the next page. Each one takes a connected graph and a weight function as input and returns a set of edges <em>T</em>. For each algorithm, either prove that <em>T</em> is a minimum spanning tree or prove that <em>T</em> is not necessarily a minimum spanning tree. Also describe the most efficient implementation of each algorithm, regardless of whether it computes a minimum spanning tree.
+Consider the three algorithms [MAYBE-MST-A](clrs-21-problems.md#b21), [MAYBE-MST-B](clrs-21-problems.md#b22), and [MAYBE-MST-C](clrs-21-problems.md#b23). Each one takes a connected graph and a weight function as input and returns a set of edges <em>T</em>. For each algorithm, either prove that <em>T</em> is a minimum spanning tree or prove that <em>T</em> is not necessarily a minimum spanning tree. Also describe the most efficient implementation of each algorithm, regardless of whether it computes a minimum spanning tree.
 
 <a id="b19"></a>
 

@@ -12,7 +12,7 @@ Java 的分叉–汇合框架，[750](clrs-26.md#b14)
 
 <a id="b2"></a>
 
-JOHNSON, [666](clrs-23-3.md#b24)
+JOHNSON, [666](clrs-23-3.md#b25)
 
 <a id="b3"></a>
 

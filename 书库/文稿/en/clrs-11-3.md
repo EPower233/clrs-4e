@@ -1,6 +1,6 @@
 # 11.3 Hash functions
 
-原版第 380–394 页 · [中文](../zh/clrs-11-3.md) · [目录](../目录.md)
+Source pages 380–394 · [中文](../zh/clrs-11-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 11.3 散列函数 · 第 161 页
 
@@ -214,7 +214,7 @@ Let ℋ be a family of hash functions, each with domain <em>U</em> and range {0,
 
 <a id="b52"></a>
 
-- The family ℋ of hash functions is <strong><em>ϵ</em></strong><strong><em>-universal</em></strong> if for any distinct keys <em>k</em><sub>1</sub> and <em>k</em><sub>2</sub> in <em>U</em>, the probability that <em>h</em>(<em>k</em><sub>1</sub>) = <em>h</em>(<em>k</em><sub>2</sub>) is at most <em>ϵ</em>. Therefore, a universal family of hash functions is also 1/<em>m</em>-universal.<sup>2</sup>
+- The family ℋ of hash functions is <strong><em>ϵ</em></strong><strong><em>-universal</em></strong> if for any distinct keys <em>k</em><sub>1</sub> and <em>k</em><sub>2</sub> in <em>U</em>, the probability that <em>h</em>(<em>k</em><sub>1</sub>) = <em>h</em>(<em>k</em><sub>2</sub>) is at most <em>ϵ</em>. Therefore, a universal family of hash functions is also 1/<em>m</em>-universal.[<sup>2</sup>](clrs-11-notes.md#b5)
 
 <a id="b53"></a>
 

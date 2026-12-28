@@ -1,6 +1,6 @@
 # Selection in worst-case linear time
 
-原版第 200–203 页 · [中文](../zh/clrs-sup-2-l-9-4.md) · [目录](../目录.md)
+Source pages 200–203 · [中文](../zh/clrs-sup-2-l-9-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

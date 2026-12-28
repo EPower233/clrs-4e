@@ -1,6 +1,6 @@
 # 24.3 Maximum bipartite matching
 
-原版第 897–902 页 · [中文](../zh/clrs-24-3.md) · [目录](../目录.md)
+Source pages 897–902 · [中文](../zh/clrs-24-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 

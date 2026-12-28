@@ -1,6 +1,6 @@
 # 7.1 Description of quicksort
 
-原版第 256–261 页 · [中文](../zh/clrs-7-1.md) · [目录](../目录.md)
+Source pages 256–261 · [中文](../zh/clrs-7-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 7.1 快速排序的描述 · 第 109 页
 
@@ -41,7 +41,7 @@ QUICKSORT(A, p, r)
 
 <a id="b7"></a>
 
-The key to the algorithm is the PARTITION procedure on the next page, which rearranges the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] in place, returning the index of the dividing point between the two sides of the partition.
+The key to the algorithm is the [PARTITION](clrs-7-1.md#b9) procedure, which rearranges the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] in place, returning the index of the dividing point between the two sides of the partition.
 
 <a id="b8"></a>
 

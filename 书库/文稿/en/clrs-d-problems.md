@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1568–1572 页 · [中文](../zh/clrs-d-problems.md) · [目录](../目录.md)
+Source pages 1568–1572 · [中文](../zh/clrs-d-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

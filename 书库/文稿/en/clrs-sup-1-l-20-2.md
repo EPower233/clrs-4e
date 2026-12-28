@@ -1,6 +1,6 @@
 # Breadth-first search
 
-原版第 219–222 页 · [中文](../zh/clrs-sup-1-l-20-2.md) · [目录](../目录.md)
+Source pages 219–222 · [中文](../zh/clrs-sup-1-l-20-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

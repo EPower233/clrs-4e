@@ -1,6 +1,6 @@
 # 34.3 NP-completeness and reducibility
 
-原版第 1366–1381 页 · [中文](../zh/clrs-34-3.md) · [目录](../目录.md)
+Source pages 1366–1381 · [中文](../zh/clrs-34-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 34.3 NP完全性与可归约性 · 第 640 页
 
@@ -235,7 +235,7 @@ The circuit-satisfiability problem arises in the area of computer-aided hardware
 
 <a id="b50"></a>
 
-Given a circuit <em>C</em>, you can determine whether it is satisfiable by simply checking all possible assignments to the inputs. Unfortunately, if the circuit has <em>k</em> inputs, then you would have to check up to 2<sup><em>k</em></sup> possible assignments. When the size of <em>C</em> is polynomial in <em>k</em>, checking all possible assignments to the inputs takes Ω(2<sup><em>k</em></sup>) time, which is superpolynomial in the size of the circuit.<sup>10</sup> In fact, as we have claimed, there is strong evidence that no polynomial-time algorithm exists that solves the circuit-satisfiability problem because circuit satisfiability is NP-complete. We break the proof of this fact into two parts, based on the two parts of the definition of NP-completeness.
+Given a circuit <em>C</em>, you can determine whether it is satisfiable by simply checking all possible assignments to the inputs. Unfortunately, if the circuit has <em>k</em> inputs, then you would have to check up to 2<sup><em>k</em></sup> possible assignments. When the size of <em>C</em> is polynomial in <em>k</em>, checking all possible assignments to the inputs takes Ω(2<sup><em>k</em></sup>) time, which is superpolynomial in the size of the circuit.[<sup>10</sup>](clrs-34-notes.md#b12) In fact, as we have claimed, there is strong evidence that no polynomial-time algorithm exists that solves the circuit-satisfiability problem because circuit satisfiability is NP-complete. We break the proof of this fact into two parts, based on the two parts of the definition of NP-completeness.
 
 <a id="b51"></a>
 

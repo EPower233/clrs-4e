@@ -1,6 +1,6 @@
 # Problems
 
-原版第 301–309 页 · [中文](../zh/clrs-8-problems.md) · [目录](../目录.md)
+Source pages 301–309 · [中文](../zh/clrs-8-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -216,7 +216,7 @@ After the compare-exchange operation, we know that <em>A</em>\[<em>i</em>\] ≤ 
 
 <a id="b49"></a>
 
-An <strong><em>oblivious compare-exchange algorithm</em></strong> operates solely by a sequence of prespecified compare-exchange operations. The indices of the positions compared in the sequence must be determined in advance, and although they can depend on the number of elements being sorted, they cannot depend on the values being sorted, nor can they depend on the result of any prior compare-exchange operation. For example, the COMPARE-EXCHANGE-INSERTION-SORT procedure on the facing page shows a variation of insertion sort as an oblivious compare-exchange algorithm. (Unlike the INSERTION-SORT procedure on page 19, the oblivious version runs in Θ(<em>n</em><sup>2</sup>) time in all cases.)
+An <strong><em>oblivious compare-exchange algorithm</em></strong> operates solely by a sequence of prespecified compare-exchange operations. The indices of the positions compared in the sequence must be determined in advance, and although they can depend on the number of elements being sorted, they cannot depend on the values being sorted, nor can they depend on the result of any prior compare-exchange operation. For example, the [COMPARE-EXCHANGE-INSERTION-SORT](clrs-8-problems.md#b51) procedure shows a variation of insertion sort as an oblivious compare-exchange algorithm. (Unlike the [INSERTION-SORT](clrs-2-1.md#b9) procedure, the oblivious version runs in Θ(<em>n</em><sup>2</sup>) time in all cases.)
 
 <a id="b50"></a>
 

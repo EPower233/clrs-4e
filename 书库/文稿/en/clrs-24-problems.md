@@ -1,6 +1,6 @@
 # Problems
 
-原版第 902–908 页 · [中文](../zh/clrs-24-problems.md) · [目录](../目录.md)
+Source pages 902–908 · [中文](../zh/clrs-24-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -126,7 +126,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a flow network with source <em>s</e
 
 <a id="b28"></a>
 
-The procedure MAX-FLOW-BY-SCALING appearing on the following page modifies the basic FORD-FULKERSON-METHOD procedure to compute a maximum flow in <em>G</em>.
+The procedure [MAX-FLOW-BY-SCALING](clrs-24-problems.md#b32) modifies the basic FORD-FULKERSON-METHOD procedure to compute a maximum flow in <em>G</em>.
 
 <a id="b29"></a>
 

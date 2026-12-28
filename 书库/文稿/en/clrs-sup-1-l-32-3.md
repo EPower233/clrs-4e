@@ -1,6 +1,6 @@
 # Rabin-Karp algorithm
 
-原版第 307–309 页 · [中文](../zh/clrs-sup-1-l-32-3.md) · [目录](../目录.md)
+Source pages 307–309 · [中文](../zh/clrs-sup-1-l-32-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

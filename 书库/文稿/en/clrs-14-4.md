@@ -1,6 +1,6 @@
 # 14.4 Longest common subsequence
 
-原版第 521–529 页 · [中文](../zh/clrs-14-4.md) · [目录](../目录.md)
+Source pages 521–529 · [中文](../zh/clrs-14-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 15.4 最长公共子序列 · 第 236 页
 
@@ -104,7 +104,7 @@ Based on equation (14.9), you could write an exponential-time recursive algorith
 
 <a id="b24"></a>
 
-The procedure LCS-LENGTH on the next page takes two sequences <em>X</em> = 〈<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, …, <em>x</em><sub><em>m</em></sub>〉 and <em>Y</em> = 〈<em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, …, <em>y</em><sub><em>n</em></sub>〉 as inputs, along with their lengths. It stores the <em>c</em>\[<em>i</em>, <em>j</em>\] values in a table <em>c</em>\[0 : <em>m</em>, 0 : <em>n</em>\], and it computes the entries in <strong><em>row-major</em></strong> order. That is, the procedure fills in the first row of <em>c</em> from left to right, then the second row, and so on. The procedure also maintains the table <em>b</em>\[1 : <em>m</em>, 1 : <em>n</em>\] to help in constructing an optimal solution. Intuitively, <em>b</em>\[<em>i</em>, <em>j</em>\] points to the table entry corresponding to the optimal subproblem solution chosen when computing <em>c</em>\[<em>i</em>, <em>j</em>\]. The procedure returns the <em>b</em> and <em>c</em> tables, where <em>c</em>\[<em>m</em>, <em>n</em>\] contains the length of an LCS of <em>X</em> and <em>Y</em>. [Figure 14.8](clrs-14-4.md#b29) shows the tables produced by LCS-LENGTH on the sequences <em>X</em> = 〈<em>A</em>, <em>B</em>, <em>C</em>, <em>B</em>, <em>D</em>, <em>A</em>, <em>B</em>〉 and <em>Y</em> = 〈<em>B</em>, <em>D</em>, <em>C</em>, <em>A</em>, <em>B</em>, <em>A</em>〉. The running time of the procedure is Θ(<em>mn</em>), since each table entry takes Θ(1) time to compute.
+The procedure [LCS-LENGTH](clrs-14-4.md#b25) takes two sequences <em>X</em> = 〈<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, …, <em>x</em><sub><em>m</em></sub>〉 and <em>Y</em> = 〈<em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, …, <em>y</em><sub><em>n</em></sub>〉 as inputs, along with their lengths. It stores the <em>c</em>\[<em>i</em>, <em>j</em>\] values in a table <em>c</em>\[0 : <em>m</em>, 0 : <em>n</em>\], and it computes the entries in <strong><em>row-major</em></strong> order. That is, the procedure fills in the first row of <em>c</em> from left to right, then the second row, and so on. The procedure also maintains the table <em>b</em>\[1 : <em>m</em>, 1 : <em>n</em>\] to help in constructing an optimal solution. Intuitively, <em>b</em>\[<em>i</em>, <em>j</em>\] points to the table entry corresponding to the optimal subproblem solution chosen when computing <em>c</em>\[<em>i</em>, <em>j</em>\]. The procedure returns the <em>b</em> and <em>c</em> tables, where <em>c</em>\[<em>m</em>, <em>n</em>\] contains the length of an LCS of <em>X</em> and <em>Y</em>. [Figure 14.8](clrs-14-4.md#b29) shows the tables produced by LCS-LENGTH on the sequences <em>X</em> = 〈<em>A</em>, <em>B</em>, <em>C</em>, <em>B</em>, <em>D</em>, <em>A</em>, <em>B</em>〉 and <em>Y</em> = 〈<em>B</em>, <em>D</em>, <em>C</em>, <em>A</em>, <em>B</em>, <em>A</em>〉. The running time of the procedure is Θ(<em>mn</em>), since each table entry takes Θ(1) time to compute.
 
 <a id="b25"></a>
 

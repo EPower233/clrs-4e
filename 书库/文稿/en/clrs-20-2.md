@@ -1,6 +1,6 @@
 # 20.2 Breadth-first search
 
-原版第 724–735 页 · [中文](../zh/clrs-20-2.md) · [目录](../目录.md)
+Source pages 724–735 · [中文](../zh/clrs-20-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 22.2 广度优先搜索 · 第 357 页
 
@@ -22,7 +22,7 @@ In order to keep track of the waves of vertices, breadth-first search could main
 
 <a id="b4"></a>
 
-To keep track of progress, breadth-first search colors each vertex white, gray, or black. All vertices start out white, and vertices not reachable from the source vertex <em>s</em> stay white the entire time. A vertex that is reachable from <em>s</em> is <strong><em>discovered</em></strong> the first time it is encountered during the search, at which time it becomes gray, indicating that is now on the frontier of the search: the boundary between discovered and undiscovered vertices. The queue contains all the gray vertices. Eventually, all the edges of a gray vertex will be explored, so that all of its neighbors will be discovered. Once all of a vertex’s edges have been explored, the vertex is behind the frontier of the search, and it goes from gray to black.<sup>1</sup>
+To keep track of progress, breadth-first search colors each vertex white, gray, or black. All vertices start out white, and vertices not reachable from the source vertex <em>s</em> stay white the entire time. A vertex that is reachable from <em>s</em> is <strong><em>discovered</em></strong> the first time it is encountered during the search, at which time it becomes gray, indicating that is now on the frontier of the search: the boundary between discovered and undiscovered vertices. The queue contains all the gray vertices. Eventually, all the edges of a gray vertex will be explored, so that all of its neighbors will be discovered. Once all of a vertex’s edges have been explored, the vertex is behind the frontier of the search, and it goes from gray to black.[<sup>1</sup>](clrs-20-notes.md#b4)
 
 <a id="b5"></a>
 
@@ -30,7 +30,7 @@ Breadth-first search constructs a breadth-first tree, initially containing only 
 
 <a id="b6"></a>
 
-The breadth-first-search procedure BFS on the following page assumes that the graph <em>G</em> = (<em>V</em>, <em>E</em>) is represented using adjacency lists. It denotes the queue by <em>Q</em>, and it attaches three additional attributes to each vertex <em>v</em> in the graph:
+The breadth-first-search procedure [BFS](clrs-20-2.md#b15) assumes that the graph <em>G</em> = (<em>V</em>, <em>E</em>) is represented using adjacency lists. It denotes the queue by <em>Q</em>, and it attaches three additional attributes to each vertex <em>v</em> in the graph:
 
 <a id="b7"></a>
 
@@ -120,7 +120,7 @@ Before proving the various properties of breadth-first search, let’s take on t
 
 <a id="b23"></a>
 
-Now, let’s see why breadth-first search finds the shortest distance from a given source vertex <em>s</em> to each vertex in a graph. Define the <strong><em>shortest-path distance</em></strong> δ(<em>s</em>, <em>v</em>) from <em>s</em> to <em>v</em> as the minimum number of edges in any path from vertex <em>s</em> to vertex <em>v</em>. If there is no path from <em>s</em> to <em>v</em>, then δ(<em>s</em>, <em>v</em>) = ∞. We call a path of length δ(<em>s</em>, <em>v</em>) from <em>s</em> to <em>v</em> a <strong><em>shortest path</em></strong><sup>2</sup> from <em>s</em> to <em>v</em>. Before showing that breadth-first search correctly computes shortest-path distances, we investigate an important property of shortest-path distances.
+Now, let’s see why breadth-first search finds the shortest distance from a given source vertex <em>s</em> to each vertex in a graph. Define the <strong><em>shortest-path distance</em></strong> δ(<em>s</em>, <em>v</em>) from <em>s</em> to <em>v</em> as the minimum number of edges in any path from vertex <em>s</em> to vertex <em>v</em>. If there is no path from <em>s</em> to <em>v</em>, then δ(<em>s</em>, <em>v</em>) = ∞. We call a path of length δ(<em>s</em>, <em>v</em>) from <em>s</em> to <em>v</em> a <strong><em>shortest path</em></strong>[<sup>2</sup>](clrs-20-notes.md#b5) from <em>s</em> to <em>v</em>. Before showing that breadth-first search correctly computes shortest-path distances, we investigate an important property of shortest-path distances.
 
 <a id="b24"></a>
 

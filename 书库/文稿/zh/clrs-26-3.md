@@ -10,7 +10,7 @@
 
 <a id="b1"></a>
 
-P-MERGE-SORT 过程修改了归并排序，以派生方式执行第一次递归调用。与第 39 页的串行版本 MERGE-SORT 一样，P-MERGE-SORT 过程对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 排序。第 8 行的 sync 语句确保第 5 行和第 7 行派生的两个递归过程都已结束后，P-MERGE-SORT 调用 P-MERGE 过程。这个过程是一个并行归并算法，见第 779 页，不过现在还不必翻过去看。
+P-MERGE-SORT 过程修改了归并排序，以派生方式执行第一次递归调用。与串行版本 [MERGE-SORT](clrs-2-3.md#b24) 一样，P-MERGE-SORT 过程对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 排序。第 8 行的 sync 语句确保第 5 行和第 7 行派生的两个递归过程都已结束后，P-MERGE-SORT 调用 [P-MERGE](clrs-26-3.md#b20) 过程。这是一个并行归并算法，暂时不必细看。
 
 <a id="b2"></a>
 
@@ -30,7 +30,7 @@ P-MERGE-SORT (A, p, r)
 
 <a id="b3"></a>
 
-先通过工作量与跨度分析，直观地了解为什么需要并行归并过程。毕竟，似乎只要将 MERGE-SORT 并行化，即使不考虑把归并步骤并行化，也应该能获得足够高的并行度。但如果把 P-MERGE-SORT 第 10 行对 P-MERGE 的调用换成对第 36 页串行 MERGE 过程的调用，会怎么样呢？我们将这样修改后的伪代码称为 P-NAIVE-MERGE-SORT。
+先通过工作量与跨度分析，直观地了解为什么需要并行归并过程。毕竟，似乎只要将 MERGE-SORT 并行化，即使不考虑把归并步骤并行化，也应该能获得足够高的并行度。但如果把 P-MERGE-SORT 第 10 行对 P-MERGE 的调用换成对串行 [MERGE](clrs-2-3.md#b17) 过程的调用，会怎么样呢？我们将这样修改后的伪代码称为 P-NAIVE-MERGE-SORT。
 
 <a id="b4"></a>
 
@@ -54,7 +54,7 @@ P-MERGE-SORT (A, p, r)
 
 <a id="b9"></a>
 
-P-MERGE-AUX 中递归归并算法的关键思想是，以主元 <em>x</em> 为界分别划分 <em>A</em> 的两个有序子数组，使每个子数组的前半部分的所有元素都不大于 <em>x</em>，后半部分的所有元素都不小于 <em>x</em>。这样，该过程就可以对两个子任务并行递归，即归并两段较小的元素和归并两段较大的元素。诀窍在于找到一个主元 <em>x</em>，使递归不至于过于失衡。我们不希望出现第 183 页的 QUICKSORT 中那样的情况，即选取了不好的划分元素，导致渐近效率大幅下降。我们可以像第 192 页的 RANDOMIZED-QUICKSORT 那样，随机选取一个元素作为划分的主元。不过，由于输入子数组已有序，P-MERGE-AUX 可以迅速确定一个总能取得良好效果的主元。
+P-MERGE-AUX 中递归归并算法的关键思想是，以主元 <em>x</em> 为界分别划分 <em>A</em> 的两个有序子数组，使每个子数组的前半部分的所有元素都不大于 <em>x</em>，后半部分的所有元素都不小于 <em>x</em>。这样，该过程就可以对两个子任务并行递归，即归并两段较小的元素和归并两段较大的元素。诀窍在于找到一个主元 <em>x</em>，使递归不至于过于失衡。我们不希望出现 [QUICKSORT](clrs-7-1.md#b5) 中那样的情况，即选取了不好的划分元素，导致渐近效率大幅下降。我们可以像 [RANDOMIZED-QUICKSORT](clrs-7-3.md#b4) 那样，随机选取一个元素作为划分的主元。不过，由于输入子数组已有序，P-MERGE-AUX 可以迅速确定一个总能取得良好效果的主元。
 
 <a id="b10"></a>
 
@@ -70,7 +70,7 @@ P-MERGE-AUX 中递归归并算法的关键思想是，以主元 <em>x</em> 为�
 
 <a id="b13"></a>
 
-现在把这些思路写成伪代码。先看下一页的串行过程 FIND-SPLIT-POINT (<em>A</em>, <em>p</em>, <em>r</em>, <em>x</em>)，它以一个有序子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 和一个键 <em>x</em> 为输入。该过程返回 <em>A</em>\[<em>p</em> : <em>r</em>\] 的一个分割点，即范围 <em>p</em> ≤ <em>q</em> ≤ <em>r</em> + 1 内的一个下标 <em>q</em>，使得 <em>A</em>\[<em>p</em> : <em>q</em> − 1\] 中的所有元素（如果有的话）都不大于 <em>x</em>，而 <em>A</em>\[<em>q</em> : <em>r</em>\] 中的所有元素（如果有的话）都不小于 <em>x</em>。
+现在把这些思路写成伪代码。先看串行过程 [FIND-SPLIT-POINT](clrs-26-3.md#b15) (<em>A</em>, <em>p</em>, <em>r</em>, <em>x</em>)，它以一个有序子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 和一个键 <em>x</em> 为输入。该过程返回 <em>A</em>\[<em>p</em> : <em>r</em>\] 的一个分割点，即范围 <em>p</em> ≤ <em>q</em> ≤ <em>r</em> + 1 内的一个下标 <em>q</em>，使得 <em>A</em>\[<em>p</em> : <em>q</em> − 1\] 中的所有元素（如果有的话）都不大于 <em>x</em>，而 <em>A</em>\[<em>q</em> : <em>r</em>\] 中的所有元素（如果有的话）都不小于 <em>x</em>。
 
 <a id="b14"></a>
 
@@ -96,7 +96,7 @@ FIND-SPLIT-POINT (A, p, r, x)
 
 <a id="b17"></a>
 
-现在来看下一页并行归并过程 P-MERGE 的伪代码。其中大部分代码用来实现递归过程 P-MERGE-AUX。P-MERGE 本身只是一个“包装”过程，为 P-MERGE-AUX 做准备。它在第 1 行分配一个新数组 <em>B</em>\[<em>p</em> : <em>r</em>\] 来存放 P-MERGE-AUX 的输出。然后在第 2 行调用 P-MERGE-AUX，传入两个待归并子数组的下标，并指定从下标 <em>p</em> 开始将归并结果输出到 <em>B</em>。P-MERGE-AUX 返回后，第 3～4 行将输出 <em>B</em>\[<em>p</em> : <em>r</em>\] 并行复制到子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 中，即 P-MERGE-SORT 期望的存放位置。
+现在来看并行归并过程 [P-MERGE](clrs-26-3.md#b20) 的伪代码。其中大部分代码用来实现递归过程 P-MERGE-AUX。P-MERGE 本身只是一个“包装”过程，为 P-MERGE-AUX 做准备。它在第 1 行分配一个新数组 <em>B</em>\[<em>p</em> : <em>r</em>\] 来存放 P-MERGE-AUX 的输出。然后在第 2 行调用 P-MERGE-AUX，传入两个待归并子数组的下标，并指定从下标 <em>p</em> 开始将归并结果输出到 <em>B</em>。P-MERGE-AUX 返回后，第 3～4 行将输出 <em>B</em>\[<em>p</em> : <em>r</em>\] 并行复制到子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 中，即 P-MERGE-SORT 期望的存放位置。
 
 <a id="b18"></a>
 
@@ -263,11 +263,11 @@ T<sub>1</sub>(n) = T<sub>1</sub>(αn) + T<sub>1</sub>((1 − α)n) + Θ(lg n),�
 
 <a id="b53"></a>
 
-<strong>26.3-3</strong> 给出一个高效并行算法，像第 184 页的 PARTITION 过程那样围绕主元划分数组。无须原址划分数组。尽可能提高算法的并行度。分析你的算法。（提示：可能需要一个辅助数组，也可能需要多次遍历输入元素。）
+<strong>26.3-3</strong> 给出一个高效并行算法，像 [PARTITION](clrs-7-1.md#b9) 过程那样围绕主元划分数组。无须原址划分数组。尽可能提高算法的并行度。分析你的算法。（提示：可能需要一个辅助数组，也可能需要多次遍历输入元素。）
 
 <a id="b54"></a>
 
-<strong>26.3-4</strong> 给出第 890 页 FFT 的并行版本。尽可能提高实现的并行度。分析你的算法。
+<strong>26.3-4</strong> 给出 [FFT](clrs-30-2.md#b57) 的并行版本。尽可能提高实现的并行度。分析你的算法。
 
 <a id="b55"></a>
 

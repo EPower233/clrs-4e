@@ -1,6 +1,6 @@
 # 35.2 The traveling-salesperson problem
 
-原版第 1430–1437 页 · [中文](../zh/clrs-35-2.md) · [目录](../目录.md)
+Source pages 1430–1437 · [中文](../zh/clrs-35-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 35.2 旅行商问题 · 第 668 页
 
@@ -40,7 +40,7 @@ In [Section 35.2.1](clrs-35-2.md#b7), we examine a 2-approximation algorithm for
 
 <a id="b8"></a>
 
-Applying the methodology of the previous section, start by computing a structure—a minimum spanning tree—whose weight gives a lower bound on the length of an optimal traveling-salesperson tour. Then use the minimum spanning tree to create a tour whose cost is no more than twice that of the minimum spanning tree’s weight, as long as the cost function satisfies the triangle inequality. The procedure APPROX-TSP-TOUR on the next page implements this approach, calling the minimum-spanning-tree algorithm MST-PRIM on page 596 as a subroutine. The parameter <em>G</em> is a complete undirected graph, and the cost function <em>c</em> satisfies the triangle inequality.
+Applying the methodology of the previous section, start by computing a structure—a minimum spanning tree—whose weight gives a lower bound on the length of an optimal traveling-salesperson tour. Then use the minimum spanning tree to create a tour whose cost is no more than twice that of the minimum spanning tree’s weight, as long as the cost function satisfies the triangle inequality. The procedure [APPROX-TSP-TOUR](clrs-35-2.md#b14) implements this approach, calling the minimum-spanning-tree algorithm [MST-PRIM](clrs-21-2.md#b19) as a subroutine. The parameter <em>G</em> is a complete undirected graph, and the cost function <em>c</em> satisfies the triangle inequality.
 
 <a id="b9"></a>
 

@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 866–868 页 · [中文](../zh/clrs-23-notes.md) · [目录](../目录.md)
+Source pages 866–868 · [中文](../zh/clrs-23-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

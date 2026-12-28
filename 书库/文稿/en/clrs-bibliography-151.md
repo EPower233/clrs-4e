@@ -1,6 +1,6 @@
 # References 151–200
 
-原版第 1581–1584 页 · [中文](../zh/clrs-bibliography-151.md) · [目录](../目录.md)
+Source pages 1581–1584 · [中文](../zh/clrs-bibliography-151.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

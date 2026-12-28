@@ -1,6 +1,6 @@
 # C.3 Discrete random variables
 
-原版第 1529–1536 页 · [中文](../zh/clrs-c-3.md) · [目录](../目录.md)
+Source pages 1529–1536 · [中文](../zh/clrs-c-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · C.3 离散随机变量 · 第 714 页
 

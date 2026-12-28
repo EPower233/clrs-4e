@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1055–1058 页 · [中文](../zh/clrs-27-problems.md) · [目录](../目录.md)
+Source pages 1055–1058 · [中文](../zh/clrs-27-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -8,7 +8,7 @@
 
 <a id="b1"></a>
 
-The Appalachian Trail (AT) is a marked hiking trail in the eastern United States extending between Springer Mountain in Georgia and Mount Katahdin in Maine. The trail is about 2,190 miles long. You decide that you are going to hike the AT from Georgia to Maine and back. You plan to learn more about algorithms while on the trail, and so you bring along your copy of <em>Introduction to Algorithms</em> in your backpack.<sup>2</sup> You have already read through this chapter before starting out. Because the beauty of the trail distracts you, you forget about reading this book until you have reached Maine and hiked halfway back to Georgia. At that point, you decide that you have already seen the trail and want to continue reading the rest of the book, starting with [Chapter 28](clrs-28.md). Unfortunately, you find that the book is no longer in your pack. You must have left it somewhere along the trail, but you don’t know where. It could be anywhere between Georgia and Maine. You want to find the book, but now that you have learned something about online algorithms, you want your algorithm for finding it to have a good competitive ratio. That is, no matter where the book is, if its distance from you is <em>x</em> miles away, you would like to be sure that you do not walk more than <em>cx</em> miles to find it, for some constant <em>c</em>. You do not know <em>x</em>, though you may assume that <em>x</em> ≥ 1.<sup>3</sup>
+The Appalachian Trail (AT) is a marked hiking trail in the eastern United States extending between Springer Mountain in Georgia and Mount Katahdin in Maine. The trail is about 2,190 miles long. You decide that you are going to hike the AT from Georgia to Maine and back. You plan to learn more about algorithms while on the trail, and so you bring along your copy of <em>Introduction to Algorithms</em> in your backpack.[<sup>2</sup>](clrs-27-notes.md#b6) You have already read through this chapter before starting out. Because the beauty of the trail distracts you, you forget about reading this book until you have reached Maine and hiked halfway back to Georgia. At that point, you decide that you have already seen the trail and want to continue reading the rest of the book, starting with [Chapter 28](clrs-28.md). Unfortunately, you find that the book is no longer in your pack. You must have left it somewhere along the trail, but you don’t know where. It could be anywhere between Georgia and Maine. You want to find the book, but now that you have learned something about online algorithms, you want your algorithm for finding it to have a good competitive ratio. That is, no matter where the book is, if its distance from you is <em>x</em> miles away, you would like to be sure that you do not walk more than <em>cx</em> miles to find it, for some constant <em>c</em>. You do not know <em>x</em>, though you may assume that <em>x</em> ≥ 1.[<sup>3</sup>](clrs-27-notes.md#b7)
 
 <a id="b2"></a>
 

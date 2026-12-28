@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1463–1465 页 · [中文](../zh/clrs-35-notes.md) · [目录](../目录.md)
+Source pages 1463–1465 · [中文](../zh/clrs-35-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

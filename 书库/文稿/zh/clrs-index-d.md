@@ -8,7 +8,7 @@ dag，见有向无环图
 
 <a id="b1"></a>
 
-DAG-SHORTEST-PATHS, [617](clrs-22-1.md#b33)
+DAG-SHORTEST-PATHS, [617](clrs-22-2.md#b1)
 
 <a id="b2"></a>
 
@@ -220,7 +220,7 @@ van Emde Boas 树，[478](clrs-part-v.md#b3)
 
 <a id="b54"></a>
 
-DECREASE-KEY, [173](clrs-6-5.md#b0)
+DECREASE-KEY, [173](clrs-6-5.md#b7)
 
 <a id="b55"></a>
 
@@ -260,7 +260,7 @@ B 树的最小度数，[502](clrs-18-1.md#b0)
 
 <a id="b64"></a>
 
-DELETE, [250](clrs-part-iii.md#b3)
+DELETE, [250](clrs-part-iii.md#b15)
 
 <a id="b65"></a>
 
@@ -488,7 +488,7 @@ DFS, [565](clrs-20-3.md#b5)
 
 <a id="b121"></a>
 
-DFS-VISIT, [565](clrs-20-3.md#b5)
+DFS-VISIT, [565](clrs-20-3.md#b9)
 
 <a id="b122"></a>
 
@@ -544,7 +544,7 @@ DFT, [888](clrs-30-2.md#b32)
 
 <a id="b135"></a>
 
-DIJKSTRA, [620](clrs-22-2.md#b18)
+DIJKSTRA, [620](clrs-22-3.md#b0)
 
 <a id="b136"></a>
 
@@ -588,7 +588,7 @@ Dijkstra 算法，[620](clrs-22-3.md#b0)–[626](clrs-22-3.md#b37)
 
 <a id="b146"></a>
 
-DIRECT-ADDRESS-DELETE, [274](clrs-11-1.md#b4)
+DIRECT-ADDRESS-DELETE, [274](clrs-11-1.md#b8)
 
 <a id="b147"></a>
 
@@ -596,11 +596,11 @@ DIRECT-ADDRESS-DELETE, [274](clrs-11-1.md#b4)
 
 <a id="b148"></a>
 
-DIRECT-ADDRESS-INSERT, [274](clrs-11-1.md#b4)
+DIRECT-ADDRESS-INSERT, [274](clrs-11-1.md#b7)
 
 <a id="b149"></a>
 
-DIRECT-ADDRESS-SEARCH, [274](clrs-11-1.md#b4)
+DIRECT-ADDRESS-SEARCH, [274](clrs-11-1.md#b6)
 
 <a id="b150"></a>
 
@@ -828,11 +828,11 @@ PERT 图，[617](clrs-22-1.md#b33)，[619](clrs-22-2.md#b8) 练习
 
 <a id="b206"></a>
 
-DISK-READ, [500](clrs-18.md#b10)
+DISK-READ, [500](clrs-18.md#b12)
 
 <a id="b207"></a>
 
-DISK-WRITE, [500](clrs-18.md#b10)
+DISK-WRITE, [500](clrs-18.md#b18)
 
 <a id="b208"></a>
 

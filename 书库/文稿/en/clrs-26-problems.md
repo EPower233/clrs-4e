@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1015–1023 页 · [中文](../zh/clrs-26-problems.md) · [目录](../目录.md)
+Source pages 1015–1023 · [中文](../zh/clrs-26-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -63,7 +63,7 @@ ADD-SUBARRAY (A, B, C, i, j)
 
 <a id="b10"></a>
 
-The P-MATRIX-MULTIPLY-RECURSIVE procedure on page 772 must allocate a temporary matrix <em>D</em> of size <em>n</em> × <em>n</em>, which can adversely affect the constants hidden by the Θ-notation. The procedure has high parallelism, however: Θ(<em>n</em><sup>3</sup>/log<sup>2</sup> <em>n</em>). For example, ignoring the constants in the Θ-notation, the parallelism for multiplying 1000 × 1000 matrices comes to approximately 1000<sup>3</sup>/10<sup>2</sup> = 10<sup>7</sup>, since lg 1000 ≈ 10. Most parallel computers have far fewer than 10 million processors.
+The [P-MATRIX-MULTIPLY-RECURSIVE](clrs-26-2.md#b9) procedure must allocate a temporary matrix <em>D</em> of size <em>n</em> × <em>n</em>, which can adversely affect the constants hidden by the Θ-notation. The procedure has high parallelism, however: Θ(<em>n</em><sup>3</sup>/log<sup>2</sup> <em>n</em>). For example, ignoring the constants in the Θ-notation, the parallelism for multiplying 1000 × 1000 matrices comes to approximately 1000<sup>3</sup>/10<sup>2</sup> = 10<sup>7</sup>, since lg 1000 ≈ 10. Most parallel computers have far fewer than 10 million processors.
 
 <a id="b11"></a>
 
@@ -87,15 +87,15 @@ Before attempting this problem, it may be helpful to read [Chapter 28](clrs-28.m
 
 <a id="b16"></a>
 
-<strong><em>a.</em></strong> Parallelize the LU-DECOMPOSITION procedure on page 827 by giving pseudocode for a parallel version of this algorithm. Make your implementation as parallel as possible, and analyze its work, span, and parallelism.
+<strong><em>a.</em></strong> Parallelize the [LU-DECOMPOSITION](clrs-28-1.md#b94) procedure by giving pseudocode for a parallel version of this algorithm. Make your implementation as parallel as possible, and analyze its work, span, and parallelism.
 
 <a id="b17"></a>
 
-<strong><em>b.</em></strong> Do the same for LUP-DECOMPOSITION on page 830.
+<strong><em>b.</em></strong> Do the same for [LUP-DECOMPOSITION](clrs-28-1.md#b113).
 
 <a id="b18"></a>
 
-<strong><em>c.</em></strong> Do the same for LUP-SOLVE on page 824.
+<strong><em>c.</em></strong> Do the same for [LUP-SOLVE](clrs-28-1.md#b59).
 
 <a id="b19"></a>
 
@@ -210,7 +210,7 @@ P-SCAN-2-AUX (x, y, i, j)
 
 <a id="b37"></a>
 
-To improve on both P-SCAN-1 and P-SCAN-2, perform the ⊗-scan in two distinct passes over the data. The first pass gathers the terms for various contiguous subarrays of <em>x</em> into a temporary array <em>t</em>, and the second pass uses the terms in <em>t</em> to compute the final result <em>y</em>. The pseudocode in the procedures P-SCAN-3, P-SCAN-UP, and P-SCAN-DOWN on the facing page implements this strategy, but certain expressions have been omitted.
+To improve on both P-SCAN-1 and P-SCAN-2, perform the ⊗-scan in two distinct passes over the data. The first pass gathers the terms for various contiguous subarrays of <em>x</em> into a temporary array <em>t</em>, and the second pass uses the terms in <em>t</em> to compute the final result <em>y</em>. The pseudocode in the procedures [P-SCAN-3](clrs-26-problems.md#b43), [P-SCAN-UP](clrs-26-problems.md#b44), and [P-SCAN-DOWN](clrs-26-problems.md#b45) implements this strategy, but certain expressions have been omitted.
 
 <a id="b38"></a>
 
@@ -337,12 +337,12 @@ Like serial algorithms, parallel algorithms can employ random-number generators.
 
 <a id="b61"></a>
 
-<strong><em>d.</em></strong> Parallelize the RANDOMIZED-QUICKSORT algorithm on page 192 by using recursive spawning to produce P-RANDOMIZED-QUICKSORT. (Do not parallelize RANDOMIZED-PARTITION.)
+<strong><em>d.</em></strong> Parallelize the [RANDOMIZED-QUICKSORT](clrs-7-3.md#b4) algorithm by using recursive spawning to produce P-RANDOMIZED-QUICKSORT. (Do not parallelize RANDOMIZED-PARTITION.)
 
 <a id="b62"></a>
 
-<strong><em>e.</em></strong> Analyze your parallel algorithm for randomized quicksort. (<em>Hint:</em> Review the analysis of RANDOMIZED-SELECT on page 230.)
+<strong><em>e.</em></strong> Analyze your parallel algorithm for randomized quicksort. (<em>Hint:</em> Review [the analysis of RANDOMIZED-SELECT](clrs-9-2.md#b6).)
 
 <a id="b63"></a>
 
-<strong><em>f.</em></strong> Parallelize RANDOMIZED-SELECT on page 230. Make your implementation as parallel as possible. Analyze your algorithm. (<em>Hint:</em> Use the partitioning algorithm from [Exercise 26.3-3](clrs-26-3.md#b53).)
+<strong><em>f.</em></strong> Parallelize [RANDOMIZED-SELECT](clrs-9-2.md#b2). Make your implementation as parallel as possible. Analyze your algorithm. (<em>Hint:</em> Use the partitioning algorithm from [Exercise 26.3-3](clrs-26-3.md#b53).)

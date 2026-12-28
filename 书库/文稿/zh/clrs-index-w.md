@@ -116,7 +116,7 @@ WEIGHTED-MAJORITY，[1018](clrs-33-2.md#b12)，[1022](clrs-33-2.md#b61) 练习
 
 <a id="b28"></a>
 
-WITNESS, [946](clrs-31-8.md#b23)
+WITNESS, [946](clrs-31-8.md#b29)
 
 <a id="b29"></a>
 

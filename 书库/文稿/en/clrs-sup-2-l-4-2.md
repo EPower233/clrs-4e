@@ -1,6 +1,6 @@
 # Multiplying square matrices
 
-原版第 67–71 页 · [中文](../zh/clrs-sup-2-l-4-2.md) · [目录](../目录.md)
+Source pages 67–71 · [中文](../zh/clrs-sup-2-l-4-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

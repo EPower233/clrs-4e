@@ -1,6 +1,6 @@
 # 23.3 Johnson’s algorithm for sparse graphs
 
-原版第 858–864 页 · [中文](../zh/clrs-23-3.md) · [目录](../目录.md)
+Source pages 858–864 · [中文](../zh/clrs-23-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 25.3 用于稀疏图的Johnson算法 · 第 423 页
 
@@ -102,7 +102,7 @@ Now suppose that <em>G</em> and <em>G</em>′ have no negative-weight cycles. De
 
 <a id="b23"></a>
 
-Johnson’s algorithm to compute all-pairs shortest paths uses the Bellman-Ford algorithm ([Section 22.1](clrs-22-1.md)) and Dijkstra’s algorithm ([Section 22.3](clrs-22-3.md)) as subroutines. The pseudocode appears in the procedure JOHNSON on page 666. It assumes implicitly that the edges are stored in adjacency lists. The algorithm returns the usual |<em>V</em>| × |<em>V</em>| matrix <em>D</em> = (<em>d</em><sub><em>ij</em></sub>), where <em>d</em><sub><em>ij</em></sub> = δ(<em>i</em>, <em>j</em>), or it reports that the input graph contains a negative-weight cycle. As is typical for an all-pairs shortest-paths algorithm, it assumes that the vertices are numbered from 1 to |<em>V</em>|.
+Johnson’s algorithm to compute all-pairs shortest paths uses the Bellman-Ford algorithm ([Section 22.1](clrs-22-1.md)) and Dijkstra’s algorithm ([Section 22.3](clrs-22-3.md)) as subroutines. The pseudocode appears in the procedure [JOHNSON](clrs-23-3.md#b26). It assumes implicitly that the edges are stored in adjacency lists. The algorithm returns the usual |<em>V</em>| × |<em>V</em>| matrix <em>D</em> = (<em>d</em><sub><em>ij</em></sub>), where <em>d</em><sub><em>ij</em></sub> = δ(<em>i</em>, <em>j</em>), or it reports that the input graph contains a negative-weight cycle. As is typical for an all-pairs shortest-paths algorithm, it assumes that the vertices are numbered from 1 to |<em>V</em>|.
 
 <a id="b24"></a>
 

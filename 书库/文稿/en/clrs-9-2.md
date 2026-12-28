@@ -1,6 +1,6 @@
 # 9.2 Selection in expected linear time
 
-原版第 315–324 页 · [中文](../zh/clrs-9-2.md) · [目录](../目录.md)
+Source pages 315–324 · [中文](../zh/clrs-9-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 9.2 期望为线性时间的选择算法 · 第 134 页
 
@@ -48,7 +48,7 @@ RANDOMIZED-SELECT(A, p, r, i)
 
 <a id="b5"></a>
 
-<strong>[Figure 9.1](clrs-9-2.md#b4)</strong> The action of RANDOMIZED-SELECT as successive partitionings narrow the subarray <em>A</em>\[<em>p</em>: <em>r</em>\], showing the values of the parameters <em>p</em>, <em>r</em>, and <em>i</em> at each recursive call. The subarray <em>A</em>\[<em>p</em> : <em>r</em>\] in each recursive step is shown in tan, with the dark tan element selected as the pivot for the next partitioning. Blue elements are outside <em>A</em>\[<em>p</em> : <em>r</em>\]. The answer is the tan element in the bottom array, where <em>p</em> = <em>r</em> = 5 and <em>i</em> = 1. The array designations <em>A</em><sup>(0)</sup>, <em>A</em><sup>(1)</sup>, … , <em>A</em><sup>(5)</sup>, the partitioning numbers, and whether the partitioning is helpful are explained on the following page.
+<strong>[Figure 9.1](clrs-9-2.md#b4)</strong> The action of RANDOMIZED-SELECT as successive partitionings narrow the subarray <em>A</em>\[<em>p</em>: <em>r</em>\], showing the values of the parameters <em>p</em>, <em>r</em>, and <em>i</em> at each recursive call. The subarray <em>A</em>\[<em>p</em> : <em>r</em>\] in each recursive step is shown in tan, with the dark tan element selected as the pivot for the next partitioning. Blue elements are outside <em>A</em>\[<em>p</em> : <em>r</em>\]. The answer is the tan element in the bottom array, where <em>p</em> = <em>r</em> = 5 and <em>i</em> = 1. The [array designations](clrs-9-2.md#b9) <em>A</em><sup>(0)</sup>, <em>A</em><sup>(1)</sup>, … , <em>A</em><sup>(5)</sup>, the partitioning numbers, and [whether the partitioning is helpful](clrs-9-2.md#b10) are explained below.
 
 <a id="b6"></a>
 

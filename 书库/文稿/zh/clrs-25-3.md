@@ -356,7 +356,7 @@ $$
 
 <a id="b82"></a>
 
-第 737 页的 HUNGARIAN 过程及其在第 738 页的子程序 FIND-AUGMENTING-PATH 遵循我们刚刚看到的步骤。[引理 25.15](clrs-25-3.md#b58) 的第三条性质保证，在 FIND-AUGMENTING-PATH 的第 23 行，队列 <em>Q</em> 非空。伪代码用属性 <em>π</em> 表示广度优先森林中的前驱顶点。搜索时将已发现的顶点放入集合 <em>F</em><sub><em>L</em></sub> 和 <em>F</em><sub><em>R</em></sub>，无须像第 556 页的 BFS 过程那样给顶点着色。由于匈牙利算法不需要广度优先搜索得到的距离，伪代码省略了 BFS 过程计算的 <em>d</em> 属性。
+[HUNGARIAN](clrs-25-3.md#b92) 过程及其子程序 [FIND-AUGMENTING-PATH](clrs-25-3.md#b93) 遵循我们刚刚看到的步骤。[引理 25.15](clrs-25-3.md#b58) 的第三条性质保证，在 FIND-AUGMENTING-PATH 的第 23 行，队列 <em>Q</em> 非空。伪代码用属性 <em>π</em> 表示广度优先森林中的前驱顶点。搜索时将已发现的顶点放入集合 <em>F</em><sub><em>L</em></sub> 和 <em>F</em><sub><em>R</em></sub>，无须像 [BFS](clrs-20-2.md#b15) 过程那样给顶点着色。由于匈牙利算法不需要广度优先搜索得到的距离，伪代码省略了 BFS 过程计算的 <em>d</em> 属性。
 
 <a id="b83"></a>
 
@@ -471,7 +471,7 @@ FIND-AUGMENTING-PATH (G_{M,h})
 
 <a id="b96"></a>
 
-<strong>25.3-2</strong> 证明对任意二分图，第 726 页的 GREEDY-BIPARTITE-MATCHING 过程所返回的匹配的大小至少为最大匹配大小的一半。
+<strong>25.3-2</strong> 证明对任意二分图，[GREEDY-BIPARTITE-MATCHING](clrs-25-3.md#b32) 过程所返回的匹配的大小至少为最大匹配大小的一半。
 
 [答案](clrs-sup-3-s-25-3-2.md#b0) · [手册](clrs-sup-2-s-25-3-2.md#b0)
 

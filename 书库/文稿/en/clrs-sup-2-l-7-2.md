@@ -1,6 +1,6 @@
 # Description of quicksort
 
-原版第 152–154 页 · [中文](../zh/clrs-sup-2-l-7-2.md) · [目录](../目录.md)
+Source pages 152–154 · [中文](../zh/clrs-sup-2-l-7-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

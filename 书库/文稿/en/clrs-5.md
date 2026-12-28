@@ -1,6 +1,6 @@
 # 5 Probabilistic Analysis and Randomized Algorithms
 
-原版第 184 页 · [中文](../zh/clrs-5.md) · [目录](../目录.md)
+Source page 184 · [中文](../zh/clrs-5.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第5章 概率分析和随机算法 · 第 79 页
 

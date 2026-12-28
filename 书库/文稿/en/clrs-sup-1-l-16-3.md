@@ -1,6 +1,6 @@
 # Accounting method
 
-原版第 192–193 页 · [中文](../zh/clrs-sup-1-l-16-3.md) · [目录](../目录.md)
+Source pages 192–193 · [中文](../zh/clrs-sup-1-l-16-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

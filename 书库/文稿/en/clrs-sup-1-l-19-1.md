@@ -1,6 +1,6 @@
 # Chapter 19 overview
 
-原版第 211 页 · [中文](../zh/clrs-sup-1-l-19-1.md) · [目录](../目录.md)
+Source page 211 · [中文](../zh/clrs-sup-1-l-19-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

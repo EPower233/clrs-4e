@@ -1,6 +1,6 @@
 # Elements of dynamic programming
 
-原版第 168–174 页 · [中文](../zh/clrs-sup-1-l-14-6.md) · [目录](../目录.md)
+Source pages 168–174 · [中文](../zh/clrs-sup-1-l-14-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

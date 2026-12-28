@@ -1,6 +1,6 @@
 # 19.2 Linked-list representation of disjoint sets
 
-原版第 687–692 页 · [中文](../zh/clrs-19-2.md) · [目录](../目录.md)
+Source pages 687–692 · [中文](../zh/clrs-19-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 21.2 不相交集合的链表表示 · 第 340 页
 

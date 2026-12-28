@@ -1,6 +1,6 @@
 # Index · D
 
-原版第 1615–1622 页 · [中文](../zh/clrs-index-d.md) · [目录](../目录.md)
+Source pages 1615–1622 · [中文](../zh/clrs-index-d.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

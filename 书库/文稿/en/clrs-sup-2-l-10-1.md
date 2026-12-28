@@ -1,6 +1,6 @@
 # Chapter 10 overview
 
-原版第 220 页 · [中文](../zh/clrs-sup-2-l-10-1.md) · [目录](../目录.md)
+Source page 220 · [中文](../zh/clrs-sup-2-l-10-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

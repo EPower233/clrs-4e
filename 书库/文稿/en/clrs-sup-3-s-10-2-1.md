@@ -1,6 +1,6 @@
 # Solution to Exercise 10.2-1
 
-原版第 131–132 页 · [中文](../zh/clrs-sup-3-s-10-2-1.md) · [目录](../目录.md)
+Source pages 131–132 · [中文](../zh/clrs-sup-3-s-10-2-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

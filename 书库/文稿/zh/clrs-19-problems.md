@@ -117,7 +117,7 @@ e. 给出一个由 <em>m</em> 次 MAKE-TREE、FIND-DEPTH 和 GRAFT 操作组成�
 
 <a id="b25"></a>
 
-为了解决离线最近公共祖先问题，下一页的 LCA 过程通过初始调用 LCA(<em>T</em>.<em>root</em>) 遍历树 <em>T</em>。假设遍历之前每个结点的颜色都是 WHITE。
+为了解决离线最近公共祖先问题，[LCA](clrs-19-problems.md#b28) 过程通过初始调用 LCA(<em>T</em>.<em>root</em>) 遍历树 <em>T</em>。假设遍历之前每个结点的颜色都是 WHITE。
 
 <a id="b26"></a>
 

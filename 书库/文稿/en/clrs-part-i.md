@@ -1,6 +1,6 @@
 # Introduction
 
-原版第 25–27 页 · [中文](../zh/clrs-part-i.md) · [目录](../目录.md)
+Source pages 25–27 · [中文](../zh/clrs-part-i.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

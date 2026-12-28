@@ -1,6 +1,6 @@
 # 22.3 Dijkstra’s algorithm
 
-原版第 804–812 页 · [中文](../zh/clrs-22-3.md) · [目录](../目录.md)
+Source pages 804–812 · [中文](../zh/clrs-22-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 24.3 Dijkstra算法 · 第 397 页
 

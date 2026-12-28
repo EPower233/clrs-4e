@@ -1,6 +1,6 @@
 # Matrix-chain multiplication
 
-原版第 327–330 页 · [中文](../zh/clrs-sup-2-l-14-3.md) · [目录](../目录.md)
+Source pages 327–330 · [中文](../zh/clrs-sup-2-l-14-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

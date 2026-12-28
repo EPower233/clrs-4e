@@ -1,6 +1,6 @@
 # Solution to Problem 24-1
 
-原版第 622–624 页 · [中文](../zh/clrs-sup-2-s-24-1.md) · [目录](../目录.md)
+Source pages 622–624 · [中文](../zh/clrs-sup-2-s-24-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # Solution to Problem 9-1
 
-原版第 210–211 页 · [中文](../zh/clrs-sup-2-s-9-1.md) · [目录](../目录.md)
+Source pages 210–211 · [中文](../zh/clrs-sup-2-s-9-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

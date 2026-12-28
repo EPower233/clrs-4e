@@ -1,6 +1,6 @@
 # 2.2 Analyzing algorithms
 
-原版第 54–64 页 · [中文](../zh/clrs-2-2.md) · [目录](../目录.md)
+Source pages 54–64 · [中文](../zh/clrs-2-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 2.2 分析算法 · 第 27 页
 
@@ -10,7 +10,7 @@
 
 <a id="b1"></a>
 
-Before you can analyze an algorithm, you need a model of the technology that it runs on, including the resources of that technology and a way to express their costs. Most of this book assumes a generic one-processor, <strong><em>random-access machine (RAM)</em></strong> model of computation as the implementation technology, with the understanding that algorithms are implemented as computer programs. In the RAM model, instructions execute one after another, with no concurrent operations. The RAM model assumes that each instruction takes the same amount of time as any other instruction and that each data access—using the value of a variable or storing into a variable—takes the same amount of time as any other data access. In other words, in the RAM model each instruction or data access takes a constant amount of time—even indexing into an array.<sup>9</sup>
+Before you can analyze an algorithm, you need a model of the technology that it runs on, including the resources of that technology and a way to express their costs. Most of this book assumes a generic one-processor, <strong><em>random-access machine (RAM)</em></strong> model of computation as the implementation technology, with the understanding that algorithms are implemented as computer programs. In the RAM model, instructions execute one after another, with no concurrent operations. The RAM model assumes that each instruction takes the same amount of time as any other instruction and that each data access—using the value of a variable or storing into a variable—takes the same amount of time as any other data access. In other words, in the RAM model each instruction or data access takes a constant amount of time—even indexing into an array.[<sup>9</sup>](clrs-2-notes.md#b13)
 
 <a id="b2"></a>
 
@@ -54,7 +54,7 @@ The best notion for <strong><em>input size</em></strong> depends on the problem 
 
 <a id="b12"></a>
 
-The <strong><em>running time</em></strong> of an algorithm on a particular input is the number of instructions and data accesses executed. How we account for these costs should be independent of any particular computer, but within the framework of the RAM model. For the moment, let us adopt the following view. A constant amount of time is required to execute each line of our pseudocode. One line might take more or less time than another line, but we’ll assume that each execution of the <em>k</em>th line takes <em>c</em><sub><em>k</em></sub> time, where <em>c</em><sub><em>k</em></sub> is a constant. This viewpoint is in keeping with the RAM model, and it also reflects how the pseudocode would be implemented on most actual computers.<sup>10</sup>
+The <strong><em>running time</em></strong> of an algorithm on a particular input is the number of instructions and data accesses executed. How we account for these costs should be independent of any particular computer, but within the framework of the RAM model. For the moment, let us adopt the following view. A constant amount of time is required to execute each line of our pseudocode. One line might take more or less time than another line, but we’ll assume that each execution of the <em>k</em>th line takes <em>c</em><sub><em>k</em></sub> time, where <em>c</em><sub><em>k</em></sub> is a constant. This viewpoint is in keeping with the RAM model, and it also reflects how the pseudocode would be implemented on most actual computers.[<sup>10</sup>](clrs-2-notes.md#b14)
 
 <a id="b13"></a>
 
@@ -62,11 +62,11 @@ Let’s analyze the INSERTION-SORT procedure. As promised, we’ll start by devi
 
 <a id="b14"></a>
 
-To analyze the INSERTION-SORT procedure, let’s view it on the following page with the time cost of each statement and the number of times each statement is executed. For each <em>i</em> = 2, 3, … , <em>n</em>, let <em>t</em><sub><em>i</em></sub> denote the number of times the <strong>while</strong> loop test in line 5 is executed for that value of <em>i</em>. When a <strong>for</strong> or <strong>while</strong> loop exits in the usual way—because the test in the loop header comes up FALSE—the test is executed one time more than the loop body. Because comments are not executable statements, assume that they take no time.
+To analyze the INSERTION-SORT procedure, let’s examine the [table](clrs-2-2.md#b16) showing the time cost of each statement and the number of times each statement is executed. For each <em>i</em> = 2, 3, … , <em>n</em>, let <em>t</em><sub><em>i</em></sub> denote the number of times the <strong>while</strong> loop test in line 5 is executed for that value of <em>i</em>. When a <strong>for</strong> or <strong>while</strong> loop exits in the usual way—because the test in the loop header comes up FALSE—the test is executed one time more than the loop body. Because comments are not executable statements, assume that they take no time.
 
 <a id="b15"></a>
 
-The running time of the algorithm is the sum of running times for each statement executed. A statement that takes <em>c</em><sub><em>k</em></sub> steps to execute and executes <em>m</em> times contributes <em>c</em><sub><em>k</em></sub><em>m</em> to the total running time.<sup>11</sup> We usually denote the running time of an algorithm on an input of size <em>n</em> by <em>T</em> (<em>n</em>). To compute <em>T</em> (<em>n</em>), the running time of INSERTION-SORT on an input of <em>n</em> values, we sum the products of the <em>cost</em> and <em>times</em> columns, obtaining
+The running time of the algorithm is the sum of running times for each statement executed. A statement that takes <em>c</em><sub><em>k</em></sub> steps to execute and executes <em>m</em> times contributes <em>c</em><sub><em>k</em></sub><em>m</em> to the total running time.[<sup>11</sup>](clrs-2-notes.md#b15) We usually denote the running time of an algorithm on an input of size <em>n</em> by <em>T</em> (<em>n</em>). To compute <em>T</em> (<em>n</em>), the running time of INSERTION-SORT on an input of <em>n</em> values, we sum the products of the <em>cost</em> and <em>times</em> columns, obtaining
 
 <a id="b16"></a>
 
@@ -169,7 +169,7 @@ In some particular cases, we’ll be interested in the <strong><em>average-case<
 
 <a id="b36"></a>
 
-In order to ease our analysis of the INSERTION-SORT procedure, we used some simplifying abstractions. First, we ignored the actual cost of each statement, using the constants <em>c</em><sub><em>k</em></sub> to represent these costs. Still, the best-case and worst-case running times in equations (2.1) and (2.2) are rather unwieldy. The constants in these expressions give us more detail than we really need. That’s why we also expressed the best-case running time as <em>an</em> + <em>b</em> for constants <em>a</em> and <em>b</em> that depend on the statement costs <em>c</em><sub><em>k</em></sub> and why we expressed the worst-case running time as <em>an</em><sup>2</sup> + <em>bn</em> + <em>c</em> for constants <em>a</em>, <em>b</em>, and <em>c</em> that depend on the statement costs. We thus ignored not only the actual statement costs, but also the abstract costs <em>c</em><sub><em>k</em></sub>.
+In order to ease our analysis of the INSERTION-SORT procedure, we used some simplifying abstractions. First, we ignored the actual cost of each statement, using the constants <em>c</em><sub><em>k</em></sub> to represent these costs. Still, the best-case and worst-case running times in equations [(2.1)](clrs-2-2.md#b19) and [(2.2)](clrs-2-2.md#b26) are rather unwieldy. The constants in these expressions give us more detail than we really need. That’s why we also expressed the best-case running time as <em>an</em> + <em>b</em> for constants <em>a</em> and <em>b</em> that depend on the statement costs <em>c</em><sub><em>k</em></sub> and why we expressed the worst-case running time as <em>an</em><sup>2</sup> + <em>bn</em> + <em>c</em> for constants <em>a</em>, <em>b</em>, and <em>c</em> that depend on the statement costs. We thus ignored not only the actual statement costs, but also the abstract costs <em>c</em><sub><em>k</em></sub>.
 
 <a id="b37"></a>
 

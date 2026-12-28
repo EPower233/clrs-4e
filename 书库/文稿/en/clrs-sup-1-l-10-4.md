@@ -1,6 +1,6 @@
 # Representing rooted trees
 
-原版第 107–108 页 · [中文](../zh/clrs-sup-1-l-10-4.md) · [目录](../目录.md)
+Source pages 107–108 · [中文](../zh/clrs-sup-1-l-10-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

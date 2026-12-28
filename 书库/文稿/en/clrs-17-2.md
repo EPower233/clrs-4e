@@ -1,6 +1,6 @@
 # 17.2 How to augment a data structure
 
-原版第 641–644 页 · [中文](../zh/clrs-17-2.md) · [目录](../目录.md)
+Source pages 641–644 · [中文](../zh/clrs-17-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 14.2 如何扩张数据结构 · 第 210 页
 

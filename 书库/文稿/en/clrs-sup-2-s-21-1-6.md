@@ -1,6 +1,6 @@
 # Solution to Exercise 21.1-6
 
-原版第 535–536 页 · [中文](../zh/clrs-sup-2-s-21-1-6.md) · [目录](../目录.md)
+Source pages 535–536 · [中文](../zh/clrs-sup-2-s-21-1-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

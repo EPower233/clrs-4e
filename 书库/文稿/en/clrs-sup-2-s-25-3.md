@@ -1,6 +1,6 @@
 # Solution to Problem 25-3
 
-原版第 662–663 页 · [中文](../zh/clrs-sup-2-s-25-3.md) · [目录](../目录.md)
+Source pages 662–663 · [中文](../zh/clrs-sup-2-s-25-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

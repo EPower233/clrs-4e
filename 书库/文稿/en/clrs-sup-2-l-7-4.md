@@ -1,6 +1,6 @@
 # Randomized version of quicksort
 
-原版第 156–157 页 · [中文](../zh/clrs-sup-2-l-7-4.md) · [目录](../目录.md)
+Source pages 156–157 · [中文](../zh/clrs-sup-2-l-7-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

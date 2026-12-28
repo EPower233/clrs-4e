@@ -1,6 +1,6 @@
 # Chapter 25 introduction
 
-原版第 269 页 · [中文](../zh/clrs-sup-1-l-25-0.md) · [目录](../目录.md)
+Source page 269 · [中文](../zh/clrs-sup-1-l-25-0.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

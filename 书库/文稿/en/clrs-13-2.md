@@ -1,6 +1,6 @@
 # 13.2 Rotations
 
-原版第 447–451 页 · [中文](../zh/clrs-13-2.md) · [目录](../目录.md)
+Source pages 447–451 · [中文](../zh/clrs-13-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 13.2 旋转 · 第 190 页
 
@@ -14,7 +14,7 @@ The pointer structure changes through <strong><em>rotation</em></strong>, which 
 
 <a id="b2"></a>
 
-The pseudocode for LEFT-ROTATE appearing on the following page assumes that <em>x</em><em>.</em><em>right</em> ≠ <em>T</em><em>.nil</em> and that the root’s parent is <em>T</em><em>.nil</em>. [Figure 13.3](clrs-13-2.md#b8) shows an example of how LEFT-ROTATE modifies a binary search tree. The code for RIGHT-ROTATE is symmetric. Both LEFT-ROTATE and RIGHT-ROTATE run in <em>O</em>(1) time. Only pointers are changed by a rotation, and all other attributes in a node remain the same.
+The pseudocode for [LEFT-ROTATE](clrs-13-2.md#b5) assumes that <em>x</em><em>.</em><em>right</em> ≠ <em>T</em><em>.nil</em> and that the root’s parent is <em>T</em><em>.nil</em>. [Figure 13.3](clrs-13-2.md#b8) shows an example of how LEFT-ROTATE modifies a binary search tree. The code for RIGHT-ROTATE is symmetric. Both LEFT-ROTATE and RIGHT-ROTATE run in <em>O</em>(1) time. Only pointers are changed by a rotation, and all other attributes in a node remain the same.
 
 <a id="b3"></a>
 

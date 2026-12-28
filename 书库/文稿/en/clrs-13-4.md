@@ -1,6 +1,6 @@
 # 13.4 Deletion
 
-原版第 462–472 页 · [中文](../zh/clrs-13-4.md) · [目录](../目录.md)
+Source pages 462–472 · [中文](../zh/clrs-13-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 13.4 删除 · 第 197 页
 
@@ -10,7 +10,7 @@ Like the other basic operations on an <em>n</em>-node red-black tree, deletion o
 
 <a id="b1"></a>
 
-The procedure for deleting a node from a red-black tree is based on the TREE-DELETE procedure on page 325. First, we need to customize the TRANSPLANT subroutine on page 324 that TREE-DELETE calls so that it applies to a red-black tree. Like TRANSPLANT, the new procedure RB-TRANSPLANT replaces the subtree rooted at node <em>u</em> by the subtree rooted at node <em>v</em>. The RB-TRANSPLANT procedure differs from TRANSPLANT in two ways. First, line 1 references the sentinel <em>T</em><em>.nil</em> instead of NIL. Second, the assignment to <em>v</em><em>.</em><em>p</em> in line 6 occurs unconditionally: the procedure can assign to <em>v</em><em>.</em><em>p</em> even if <em>v</em> points to the sentinel. We’ll take advantage of the ability to assign to <em>v</em><em>.</em><em>p</em> when <em>v</em> = <em>T</em><em>.nil</em>.
+The procedure for deleting a node from a red-black tree is based on the [TREE-DELETE](clrs-12-3.md#b25) procedure. First, we need to customize the [TRANSPLANT](clrs-12-3.md#b22) subroutine that TREE-DELETE calls so that it applies to a red-black tree. Like TRANSPLANT, the new procedure RB-TRANSPLANT replaces the subtree rooted at node <em>u</em> by the subtree rooted at node <em>v</em>. The RB-TRANSPLANT procedure differs from TRANSPLANT in two ways. First, line 1 references the sentinel <em>T</em><em>.nil</em> instead of NIL. Second, the assignment to <em>v</em><em>.</em><em>p</em> in line 6 occurs unconditionally: the procedure can assign to <em>v</em><em>.</em><em>p</em> even if <em>v</em> points to the sentinel. We’ll take advantage of the ability to assign to <em>v</em><em>.</em><em>p</em> when <em>v</em> = <em>T</em><em>.nil</em>.
 
 <a id="b2"></a>
 
@@ -26,7 +26,7 @@ RB-TRANSPLANT(T, u, v)
 
 <a id="b3"></a>
 
-The procedure RB-DELETE on the next page is like the TREE-DELETE procedure, but with additional lines of pseudocode. The additional lines deal with nodes <em>x</em> and <em>y</em> that may be involved in violations of the red-black properties. When the node <em>z</em> being deleted has at most one child, then <em>y</em> will be <em>z</em>. When <em>z</em> has two children, then, as in TREE-DELETE, <em>y</em> will be <em>z</em>’s successor, which has no left child and moves into <em>z</em>’s position in the tree. Additionally, <em>y</em> takes on <em>z</em>’s color. In either case, node <em>y</em> has at most one child: node <em>x</em>, which takes <em>y</em>’s place in the tree. (Node <em>x</em> will be the sentinel <em>T</em><em>.nil</em> if <em>y</em> has no children.) Since node <em>y</em> will be either removed from the tree or moved within the tree, the procedure needs to keep track of <em>y</em>’s original color. If the red-black properties might be violated after deleting node <em>z</em>, RB-DELETE calls the auxiliary procedure RB-DELETE-FIXUP, which changes colors and performs rotations to restore the red-black properties.
+The procedure [RB-DELETE](clrs-13-4.md#b8) is like the TREE-DELETE procedure, but with additional lines of pseudocode. The additional lines deal with nodes <em>x</em> and <em>y</em> that may be involved in violations of the red-black properties. When the node <em>z</em> being deleted has at most one child, then <em>y</em> will be <em>z</em>. When <em>z</em> has two children, then, as in TREE-DELETE, <em>y</em> will be <em>z</em>’s successor, which has no left child and moves into <em>z</em>’s position in the tree. Additionally, <em>y</em> takes on <em>z</em>’s color. In either case, node <em>y</em> has at most one child: node <em>x</em>, which takes <em>y</em>’s place in the tree. (Node <em>x</em> will be the sentinel <em>T</em><em>.nil</em> if <em>y</em> has no children.) Since node <em>y</em> will be either removed from the tree or moved within the tree, the procedure needs to keep track of <em>y</em>’s original color. If the red-black properties might be violated after deleting node <em>z</em>, RB-DELETE calls the auxiliary procedure RB-DELETE-FIXUP, which changes colors and performs rotations to restore the red-black properties.
 
 <a id="b4"></a>
 
@@ -106,7 +106,7 @@ If node <em>y</em> was black, three problems may arise, which the call of RB-DEL
 
 <a id="b17"></a>
 
-The procedure RB-DELETE-FIXUP on the next page restores properties 1, 2, and 4. Exercises 13.4-2 and 13.4-3 ask you to show that the procedure restores properties 2 and 4, and so in the remainder of this section, we focus on property 1. The goal of the <strong>while</strong> loop in lines 1–43 is to move the extra black up the tree until
+The procedure [RB-DELETE-FIXUP](clrs-13-4.md#b25) restores properties 1, 2, and 4. Exercises 13.4-2 and 13.4-3 ask you to show that the procedure restores properties 2 and 4, and so in the remainder of this section, we focus on property 1. The goal of the <strong>while</strong> loop in lines 1–43 is to move the extra black up the tree until
 
 <a id="b18"></a>
 
@@ -134,7 +134,7 @@ Recall that the RB-DELETE procedure always assigns to <em>x</em><em>.</em><em>p<
 
 <a id="b24"></a>
 
-[Figure 13.7](clrs-13-4.md#b26) demonstrates the four cases in the code when node <em>x</em> is a left child. (As in RB-INSERT-FIXUP, the cases in RB-DELETE-FIXUP are not mutually exclusive.) Before examining each case in detail, let’s look more generally at how we can verify that the transformation in each of the cases preserves property 5. The key idea is that in each case, the transformation applied preserves the number of black nodes (including <em>x</em>’s extra black) from (and including) the root of the subtree shown to the roots of each of the subtrees <em>α</em>, <em>β</em>, …, <em>ζ</em>. Thus, if property 5 holds prior to the transformation, it continues to hold afterward. For example, in [Figure 13.7](clrs-13-4.md#b26)(a), which illustrates case 1, the number of black nodes from the root to the root of either subtree <em>α</em> or <em>β</em> is 3, both before and after the transformation. (Again, remember that node <em>x</em> adds an extra black.) Similarly, the number of black nodes from the root to the root of any of <em>γ</em>, <em>δ</em>, <em>ϵ</em>, and <em>ζ</em> is 2, both before and after the transformation.<sup>2</sup> In [Figure 13.7](clrs-13-4.md#b26)(b), the counting must involve the value <em>c</em> of the <em>color</em> attribute of the root of the subtree shown, which can be either RED or BLACK.
+[Figure 13.7](clrs-13-4.md#b26) demonstrates the four cases in the code when node <em>x</em> is a left child. (As in RB-INSERT-FIXUP, the cases in RB-DELETE-FIXUP are not mutually exclusive.) Before examining each case in detail, let’s look more generally at how we can verify that the transformation in each of the cases preserves property 5. The key idea is that in each case, the transformation applied preserves the number of black nodes (including <em>x</em>’s extra black) from (and including) the root of the subtree shown to the roots of each of the subtrees <em>α</em>, <em>β</em>, …, <em>ζ</em>. Thus, if property 5 holds prior to the transformation, it continues to hold afterward. For example, in [Figure 13.7](clrs-13-4.md#b26)(a), which illustrates case 1, the number of black nodes from the root to the root of either subtree <em>α</em> or <em>β</em> is 3, both before and after the transformation. (Again, remember that node <em>x</em> adds an extra black.) Similarly, the number of black nodes from the root to the root of any of <em>γ</em>, <em>δ</em>, <em>ϵ</em>, and <em>ζ</em> is 2, both before and after the transformation.[<sup>2</sup>](clrs-13-notes.md#b7) In [Figure 13.7](clrs-13-4.md#b26)(b), the counting must involve the value <em>c</em> of the <em>color</em> attribute of the root of the subtree shown, which can be either RED or BLACK.
 
 <a id="b25"></a>
 

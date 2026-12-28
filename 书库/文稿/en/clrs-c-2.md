@@ -1,6 +1,6 @@
 # C.2 Probability
 
-原版第 1522–1529 页 · [中文](../zh/clrs-c-2.md) · [目录](../目录.md)
+Source pages 1522–1529 · [中文](../zh/clrs-c-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · C.2 概率 · 第 710 页
 
@@ -18,7 +18,7 @@ We define probability in terms of a <strong><em>sample space</em></strong> <em>S
 
 <a id="b3"></a>
 
-An <strong><em>event</em></strong> is a subset<sup>1</sup> of the sample space <em>S</em>. For example, in the experiment of flipping two coins, the event of obtaining one head and one tail is {HT, TH}. The event <em>S</em> is called the <strong><em>certain event</em></strong>, and the event ∅ is called the <strong><em>null event</em></strong>. We say that two events <em>A</em> and <em>B</em> are <strong><em>mutually exclusive</em></strong> if <em>A</em> ∩ <em>B</em> = ∅. An outcome <em>s</em> also defines the event {<em>s</em>}, which we sometimes write as just <em>s</em>. By definition, all outcomes are mutually exclusive.
+An <strong><em>event</em></strong> is a subset[<sup>1</sup>](clrs-c-notes.md#b3) of the sample space <em>S</em>. For example, in the experiment of flipping two coins, the event of obtaining one head and one tail is {HT, TH}. The event <em>S</em> is called the <strong><em>certain event</em></strong>, and the event ∅ is called the <strong><em>null event</em></strong>. We say that two events <em>A</em> and <em>B</em> are <strong><em>mutually exclusive</em></strong> if <em>A</em> ∩ <em>B</em> = ∅. An outcome <em>s</em> also defines the event {<em>s</em>}, which we sometimes write as just <em>s</em>. By definition, all outcomes are mutually exclusive.
 
 <a id="b4"></a>
 

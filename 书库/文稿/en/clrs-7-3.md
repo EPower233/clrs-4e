@@ -1,6 +1,6 @@
 # 7.3 A randomized version of quicksort
 
-原版第 267–268 页 · [中文](../zh/clrs-7-3.md) · [目录](../目录.md)
+Source pages 267–268 · [中文](../zh/clrs-7-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 7.3 快速排序的随机化版本 · 第 114 页
 

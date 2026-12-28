@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 682 页 · [中文](../zh/clrs-18-notes.md) · [目录](../目录.md)
+Source page 682 · [中文](../zh/clrs-18-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

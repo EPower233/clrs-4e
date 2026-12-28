@@ -101,7 +101,7 @@ EXTEND-SHORTEST-PATHS(L^{(r−1)}, W, L^{(r)}, n)
 
 <a id="b21"></a>
 
-现在来理解这一计算与矩阵乘法的关系。考虑如何计算两个 <em>n</em> × <em>n</em> 矩阵 <em>A</em> 和 <em>B</em> 的乘积 <em>C</em> = <em>A</em> · <em>B</em>。第 81 页的 MATRIX-MULTIPLY 采用的直接方法是用三层嵌套循环实现式 (4.1)。为方便起见，在此重列该式
+现在来理解这一计算与矩阵乘法的关系。考虑如何计算两个 <em>n</em> × <em>n</em> 矩阵 <em>A</em> 和 <em>B</em> 的乘积 <em>C</em> = <em>A</em> · <em>B</em>。[MATRIX-MULTIPLY](clrs-4-1.md#b4) 采用的直接方法是用三层嵌套循环实现式 (4.1)。为方便起见，在此重列该式
 
 <a id="b22"></a>
 
@@ -121,7 +121,7 @@ $\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\c
 
 <a id="b25"></a>
 
-将这些替换用于式 (23.3)，就得到式 (23.5)! 对 EXTEND-SHORTEST-PATHS 做上述修改，再将 ∞（min 运算的单位元）换成 0（+ 运算的单位元），就得到了过程 MATRIX-MULTIPLY。由此可见，过程 EXTEND-SHORTEST-PATHS(<em>L</em><sup>(<em>r</em>−1)</sup>, <em>W</em>, <em>L</em><sup>(<em>r</em>)</sup>, <em>n</em>) 使用这种不同寻常的矩阵乘法定义，计算矩阵“乘积”<em>L</em><sup>(<em>r</em>)</sup> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em>。<sup>2</sup>
+将这些替换用于式 (23.3)，就得到式 (23.5)! 对 EXTEND-SHORTEST-PATHS 做上述修改，再将 ∞（min 运算的单位元）换成 0（+ 运算的单位元），就得到了过程 MATRIX-MULTIPLY。由此可见，过程 EXTEND-SHORTEST-PATHS(<em>L</em><sup>(<em>r</em>−1)</sup>, <em>W</em>, <em>L</em><sup>(<em>r</em>)</sup>, <em>n</em>) 使用这种不同寻常的矩阵乘法定义，计算矩阵“乘积”<em>L</em><sup>(<em>r</em>)</sup> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em>。[<sup>2</sup>](clrs-23-notes.md#b8)
 
 <a id="b26"></a>
 
@@ -153,7 +153,7 @@ $\begin{aligned}l^{(r-1)}&\to a,\\w&\to b,\\l^{(r)}&\to c,\\\min&\to +,\\+&\to\c
 
 <a id="b33"></a>
 
-下一页的过程 SLOW-APSP 在 Θ(<em>n</em><sup>4</sup>) 时间内计算出这个序列。它以两个 <em>n</em> × <em>n</em> 矩阵 <em>W</em> 和 <em>L</em><sup>(0)</sup> 以及 <em>n</em> 为输入。[图 23.1](clrs-23-1.md#b34) 展示了它的执行过程。伪代码使用两个 <em>n</em> × <em>n</em> 矩阵 <em>L</em> 和 <em>M</em> 来存储 <em>W</em> 的幂，每次迭代都计算 <em>M</em> = <em>L</em> · <em>W</em>。第 2 行初始化 <em>L</em> = <em>L</em><sup>(0)</sup>。对于第 <em>r</em> 次迭代，第 4 行初始化 <em>M</em> = ∞，这里 ∞ 表示一个所有元素都是标量 ∞ 的矩阵。第 <em>r</em> 次迭代开始时，不变式 <em>L</em> = <em>L</em><sup>(<em>r</em>−1)</sup> = <em>W</em><sup><em>r</em>−1</sup> 成立。第 6 行计算 <em>M</em> = <em>L</em> · <em>W</em> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em> = <em>W</em><sup><em>r</em>−1</sup> · <em>W</em> = <em>W</em><sup><em>r</em></sup> = <em>L</em><sup>(<em>r</em>)</sup>，这样第 7 行就能通过令 <em>L</em> = <em>M</em> 为下一次迭代恢复不变式。最后，返回最短路径权重矩阵 <em>L</em> = <em>L</em><sup>(<em>n</em>−1)</sup> = <em>W</em><sup><em>n</em>−1</sup>。第 2、4 和 7 行对 <em>n</em> × <em>n</em> 矩阵的赋值隐含着两层嵌套循环，每次赋值需要 Θ(<em>n</em><sup>2</sup>) 时间。计算时间主要花在对 EXTEND-SHORTEST-PATHS 的 <em>n</em> − 1 次调用上，每次调用需要 Θ(<em>n</em><sup>3</sup>) 时间，因而总运行时间为 Θ(<em>n</em><sup>4</sup>)。
+过程 [SLOW-APSP](clrs-23-1.md#b36) 在 Θ(<em>n</em><sup>4</sup>) 时间内计算出这个序列。它以两个 <em>n</em> × <em>n</em> 矩阵 <em>W</em> 和 <em>L</em><sup>(0)</sup> 以及 <em>n</em> 为输入。[图 23.1](clrs-23-1.md#b34) 展示了它的执行过程。伪代码使用两个 <em>n</em> × <em>n</em> 矩阵 <em>L</em> 和 <em>M</em> 来存储 <em>W</em> 的幂，每次迭代都计算 <em>M</em> = <em>L</em> · <em>W</em>。第 2 行初始化 <em>L</em> = <em>L</em><sup>(0)</sup>。对于第 <em>r</em> 次迭代，第 4 行初始化 <em>M</em> = ∞，这里 ∞ 表示一个所有元素都是标量 ∞ 的矩阵。第 <em>r</em> 次迭代开始时，不变式 <em>L</em> = <em>L</em><sup>(<em>r</em>−1)</sup> = <em>W</em><sup><em>r</em>−1</sup> 成立。第 6 行计算 <em>M</em> = <em>L</em> · <em>W</em> = <em>L</em><sup>(<em>r</em>−1)</sup> · <em>W</em> = <em>W</em><sup><em>r</em>−1</sup> · <em>W</em> = <em>W</em><sup><em>r</em></sup> = <em>L</em><sup>(<em>r</em>)</sup>，这样第 7 行就能通过令 <em>L</em> = <em>M</em> 为下一次迭代恢复不变式。最后，返回最短路径权重矩阵 <em>L</em> = <em>L</em><sup>(<em>n</em>−1)</sup> = <em>W</em><sup><em>n</em>−1</sup>。第 2、4 和 7 行对 <em>n</em> × <em>n</em> 矩阵的赋值隐含着两层嵌套循环，每次赋值需要 Θ(<em>n</em><sup>2</sup>) 时间。计算时间主要花在对 EXTEND-SHORTEST-PATHS 的 <em>n</em> − 1 次调用上，每次调用需要 Θ(<em>n</em><sup>3</sup>) 时间，因而总运行时间为 Θ(<em>n</em><sup>4</sup>)。
 
 <a id="b34"></a>
 
@@ -270,7 +270,7 @@ $$
 
 <a id="b54"></a>
 
-<strong>23.1-6</strong> 论证 SLOW-APSP 不需要矩阵 <em>M</em>，因为把 <em>M</em> 换成 <em>L</em> 并省去 <em>M</em> 的初始化后，代码仍能正确工作。（提示　将 EXTEND-SHORTEST-PATHS 的第 5 行与第 610 页的 RELAX 联系起来。）FASTER-APSP 中需要矩阵 <em>M</em> 吗？
+<strong>23.1-6</strong> 论证 SLOW-APSP 不需要矩阵 <em>M</em>，因为把 <em>M</em> 换成 <em>L</em> 并省去 <em>M</em> 的初始化后，代码仍能正确工作。（提示　将 EXTEND-SHORTEST-PATHS 的第 5 行与 [RELAX](clrs-22.md#b46) 联系起来。）FASTER-APSP 中需要矩阵 <em>M</em> 吗？
 
 <a id="b55"></a>
 

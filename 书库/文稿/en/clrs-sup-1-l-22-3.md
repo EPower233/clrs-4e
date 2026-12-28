@@ -1,6 +1,6 @@
 # Single-source shortest paths in a directed acyclic graph
 
-原版第 244 页 · [中文](../zh/clrs-sup-1-l-22-3.md) · [目录](../目录.md)
+Source page 244 · [中文](../zh/clrs-sup-1-l-22-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

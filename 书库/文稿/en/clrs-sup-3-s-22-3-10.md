@@ -1,6 +1,6 @@
 # Solution to Exercise 22.3-10
 
-原版第 325 页 · [中文](../zh/clrs-sup-3-s-22-3-10.md) · [目录](../目录.md)
+Source page 325 · [中文](../zh/clrs-sup-3-s-22-3-10.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

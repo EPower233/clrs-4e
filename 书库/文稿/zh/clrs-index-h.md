@@ -32,7 +32,7 @@ Habanero-Java，[750](clrs-26.md#b14)
 
 <a id="b7"></a>
 
-HAM-CYCLE, [1056](clrs-34-1.md#b50)
+HAM-CYCLE, [1056](clrs-34-2.md#b4)
 
 <a id="b8"></a>
 
@@ -348,7 +348,7 @@ HEAP-MINIMUM，[176](clrs-6-5.md#b23) 练习
 
 <a id="b86"></a>
 
-HEAPSORT, [170](clrs-6-3.md#b11)
+HEAPSORT, [170](clrs-6-4.md#b0)
 
 <a id="b87"></a>
 
@@ -480,7 +480,7 @@ HOARE-PARTITION，[199](clrs-7-problems.md#b0) 思考题
 
 <a id="b119"></a>
 
-HOPCROFT-KARP, [709](clrs-25-1.md#b21)
+HOPCROFT-KARP, [709](clrs-25-1.md#b28)
 
 <a id="b120"></a>
 
@@ -496,7 +496,7 @@ HORNER，[47](clrs-2-problems.md#b16) 思考题
 
 <a id="b123"></a>
 
-HUFFMAN, [434](clrs-15-3.md#b15)
+HUFFMAN, [434](clrs-15-3.md#b20)
 
 <a id="b124"></a>
 
@@ -508,7 +508,7 @@ HUFFMAN, [434](clrs-15-3.md#b15)
 
 <a id="b126"></a>
 
-HUNGARIAN, [737](clrs-25-3.md#b90)
+HUNGARIAN, [737](clrs-25-3.md#b92)
 
 <a id="b127"></a>
 

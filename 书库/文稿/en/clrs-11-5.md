@@ -1,6 +1,6 @@
 # 11.5 Practical considerations
 
-原版第 404–413 页 · [中文](../zh/clrs-11-5.md) · [目录](../目录.md)
+Source pages 404–413 · [中文](../zh/clrs-11-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -52,7 +52,7 @@ If <em>h</em>(<em>k</em>, <em>i</em>) = <em>q</em>, then <em>g</em>(<em>k</em>, 
 
 <a id="b12"></a>
 
-The procedure LINEAR-PROBING-HASH-DELETE on the facing page deletes the key stored in position <em>q</em> from hash table <em>T</em>. [Figure 11.6](clrs-11-5.md#b13) shows how it works. The procedure first deletes the key in position <em>q</em> by setting <em>T</em>\[<em>q</em>\] to NIL in line 2. It then searches for a slot <em>q</em>′ (if any) that contains a key that should be moved to the slot <em>q</em> just vacated by key <em>k</em>. Line 9 asks the critical question: does the key <em>k</em>′ in slot <em>q</em>′ need to be moved to the vacated slot <em>q</em> in order to preserve the accessibility of <em>k</em>′? If <em>g</em>(<em>k</em>′, <em>q</em>) &lt; <em>g</em>(<em>k</em>′, <em>q</em>′), then during the insertion of <em>k</em>′ into the table, slot <em>q</em> was examined but found to be already occupied. But now slot <em>q</em>, where a search will look for <em>k</em>′, is empty. In this case, key <em>k</em>′ moves to slot <em>q</em> in line 10, and the search continues, to see whether any later key also needs to be moved to the slot <em>q</em>′ that was just freed up when <em>k</em>′ moved.
+The procedure [LINEAR-PROBING-HASH-DELETE](clrs-11-5.md#b15) deletes the key stored in position <em>q</em> from hash table <em>T</em>. [Figure 11.6](clrs-11-5.md#b13) shows how it works. The procedure first deletes the key in position <em>q</em> by setting <em>T</em>\[<em>q</em>\] to NIL in line 2. It then searches for a slot <em>q</em>′ (if any) that contains a key that should be moved to the slot <em>q</em> just vacated by key <em>k</em>. Line 9 asks the critical question: does the key <em>k</em>′ in slot <em>q</em>′ need to be moved to the vacated slot <em>q</em> in order to preserve the accessibility of <em>k</em>′? If <em>g</em>(<em>k</em>′, <em>q</em>) &lt; <em>g</em>(<em>k</em>′, <em>q</em>′), then during the insertion of <em>k</em>′ into the table, slot <em>q</em> was examined but found to be already occupied. But now slot <em>q</em>, where a search will look for <em>k</em>′, is empty. In this case, key <em>k</em>′ moves to slot <em>q</em> in line 10, and the search continues, to see whether any later key also needs to be moved to the slot <em>q</em>′ that was just freed up when <em>k</em>′ moved.
 
 <a id="b13"></a>
 
@@ -205,7 +205,7 @@ With the chop function in hand, we specify the wee hash function <em>h</em><sub>
 
 <a id="b47"></a>
 
-where the procedure WEE defined on the facing page iterates through the elements of the <em>w</em>-bit words returned by chop(<em>k</em>), applying f<sub>a</sub><sup>r</sup> to the sum of the current word <em>k</em><sub><em>i</em></sub> and the previously computed hash value so far, finally returning the result obtained modulo <em>m</em>. This definition for variable-length and long (multiple-word) inputs is a consistent extension of the definition in equation (11.7) for short (single-word) inputs. For practical use, we recommend that <em>a</em> be a randomly chosen odd <em>w</em>-bit word, <em>b</em> be a randomly chosen <em>w</em>-bit word, and that <em>r</em> = 4.
+where the procedure [WEE](clrs-11-5.md#b49) iterates through the elements of the <em>w</em>-bit words returned by chop(<em>k</em>), applying f<sub>a</sub><sup>r</sup> to the sum of the current word <em>k</em><sub><em>i</em></sub> and the previously computed hash value so far, finally returning the result obtained modulo <em>m</em>. This definition for variable-length and long (multiple-word) inputs is a consistent extension of the definition in equation (11.7) for short (single-word) inputs. For practical use, we recommend that <em>a</em> be a randomly chosen odd <em>w</em>-bit word, <em>b</em> be a randomly chosen <em>w</em>-bit word, and that <em>r</em> = 4.
 
 <a id="b48"></a>
 

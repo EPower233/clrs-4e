@@ -1,6 +1,6 @@
 # Solution to Exercise 21.2-8
 
-原版第 311–312 页 · [中文](../zh/clrs-sup-3-s-21-2-8.md) · [目录](../目录.md)
+Source pages 311–312 · [中文](../zh/clrs-sup-3-s-21-2-8.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

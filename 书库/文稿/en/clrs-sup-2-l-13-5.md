@@ -1,6 +1,6 @@
 # Deletion
 
-原版第 300–305 页 · [中文](../zh/clrs-sup-2-l-13-5.md) · [目录](../目录.md)
+Source pages 300–305 · [中文](../zh/clrs-sup-2-l-13-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

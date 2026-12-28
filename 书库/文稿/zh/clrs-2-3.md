@@ -22,35 +22,35 @@
 
 <a id="b4"></a>
 
-在分治法中，如果问题规模足够小，就到了基本情形，此时直接求解即可，无须递归。否则，就处于递归情形，需要执行以下 3 个典型步骤。
+用分治法求解问题时，若问题规模足够小，就到了<strong>基本情形</strong>，可以直接求解，无须递归。否则就处于<strong>递归情形</strong>，需要执行以下三个步骤。
 
 <a id="b5"></a>
 
-将问题分解成一个或多个子问题，每个子问题都是同一问题的一个规模更小的实例。
+<strong>分解。</strong> 把原问题分解成一个或多个子问题，每个子问题都是同一问题的一个规模更小的实例。
 
 <a id="b6"></a>
 
-解决。递归地求解各个子问题。
+<strong>解决。</strong> 递归地求解各个子问题。
 
 <a id="b7"></a>
 
-将各个子问题的解合并成原问题的解。
+<strong>合并。</strong> 把各个子问题的解合并起来，得到原问题的解。
 
 <a id="b8"></a>
 
-归并排序算法严格遵循分治法。它每一步都对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 排序，从整个数组 <em>A</em>\[1 : <em>n</em>\] 开始，逐层递归，处理越来越小的子数组。归并排序的工作方式如下。
+<strong>归并排序</strong>算法遵循分治法的这三个步骤。它每一步都对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 排序，从整个数组 <em>A</em>\[1 : <em>n</em>\] 开始，逐层递归，处理越来越小的子数组。归并排序的工作方式如下。
 
 <a id="b9"></a>
 
-分解。把待排序的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成两个相邻的子数组，每个子数组的规模都是原来的一半。为此，先计算 <em>A</em>\[<em>p</em> : <em>r</em>\] 的中点 <em>q</em>（取 <em>p</em> 和 <em>r</em> 的平均值），再把 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\]。
+<strong>分解。</strong> 把待排序的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成两个相邻的子数组，每个子数组的规模约为原来的一半。为此，先计算 <em>A</em>\[<em>p</em> : <em>r</em>\] 的中点 <em>q</em>（取 <em>p</em> 和 <em>r</em> 的平均值并向下取整），再把 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\]。
 
 <a id="b10"></a>
 
-解决。分别对两个子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 递归地使用归并排序进行排序。
+<strong>解决。</strong> 递归地用归并排序分别排好两个子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\]。
 
 <a id="b11"></a>
 
-合并。将两个已排好序的子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 归并回 <em>A</em>\[<em>p</em> : <em>r</em>\]，得到排好序的结果。
+<strong>合并。</strong> 将两个已排好序的子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 归并回 <em>A</em>\[<em>p</em> : <em>r</em>\]，得到排好序的结果。
 
 <a id="b12"></a>
 
@@ -58,7 +58,7 @@
 
 <a id="b13"></a>
 
-归并排序算法的关键操作发生在“合并”这一步，即将两个相邻的有序子数组归并起来。下一页的辅助过程 MERGE(<em>A</em>, <em>p</em>, <em>q</em>, <em>r</em>) 执行归并操作，其中 <em>A</em> 是一个数组，<em>p</em>, <em>q</em> 和 <em>r</em> 是数组下标，且满足 <em>p</em> ≤ <em>q</em> &lt; <em>r</em>。该过程假设相邻的子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 已经递归地排好序。它把这两个有序子数组归并为一个有序子数组，替换当前的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\]。
+归并排序算法的关键操作发生在“合并”这一步，即将两个相邻的有序子数组归并起来。辅助过程 [MERGE](clrs-2-3.md#b17)(<em>A</em>, <em>p</em>, <em>q</em>, <em>r</em>) 执行归并操作，其中 <em>A</em> 是一个数组，<em>p</em>, <em>q</em> 和 <em>r</em> 是数组下标，且满足 <em>p</em> ≤ <em>q</em> &lt; <em>r</em>。该过程假设相邻的子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 已经递归地排好序。它把这两个有序子数组归并为一个有序子数组，替换当前的子数组 <em>A</em>\[<em>p</em> : <em>r</em>\]。
 
 <a id="b14"></a>
 
@@ -70,7 +70,7 @@
 
 <a id="b16"></a>
 
-具体而言，MERGE 过程的工作方式如下。它把两个子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 分别复制到临时数组 <em>L</em> 和 <em>R</em>（分别表示“左”和“右”）中，然后把 <em>L</em> 和 <em>R</em> 中的值归并回 <em>A</em>\[<em>p</em> : <em>r</em>\]。第 1 行和第 2 行分别计算子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 的长度 <em>n</em><sub><em>L</em></sub> 和 <em>n</em><sub><em>R</em></sub>。接着，第 3 行创建数组 <em>L</em>\[0 : <em>n</em><sub><em>L</em></sub> – 1\] 和 <em>R</em>\[0 : <em>n</em><sub><em>R</em></sub> – 1\]，长度分别为 <em>n</em><sub><em>L</em></sub> 和 <em>n</em><sub><em>R</em></sub>。<sup>12</sup> 第 4–5 行的 <strong>for</strong> 循环把子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 复制到 <em>L</em> 中，第 6–7 行的 <strong>for</strong> 循环把子数组 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 复制到 <em>R</em> 中。
+具体而言，MERGE 过程的工作方式如下。它把两个子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 分别复制到临时数组 <em>L</em> 和 <em>R</em>（分别表示“左”和“右”）中，然后把 <em>L</em> 和 <em>R</em> 中的值归并回 <em>A</em>\[<em>p</em> : <em>r</em>\]。第 1 行和第 2 行分别计算子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 和 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 的长度 <em>n</em><sub><em>L</em></sub> 和 <em>n</em><sub><em>R</em></sub>。接着，第 3 行创建数组 <em>L</em>\[0 : <em>n</em><sub><em>L</em></sub> – 1\] 和 <em>R</em>\[0 : <em>n</em><sub><em>R</em></sub> – 1\]，长度分别为 <em>n</em><sub><em>L</em></sub> 和 <em>n</em><sub><em>R</em></sub>。[<sup>12</sup>](clrs-2-notes.md#b16) 第 4–5 行的 <strong>for</strong> 循环把子数组 <em>A</em>\[<em>p</em> : <em>q</em>\] 复制到 <em>L</em> 中，第 6–7 行的 <strong>for</strong> 循环把子数组 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] 复制到 <em>R</em> 中。
 
 <a id="b17"></a>
 
@@ -86,7 +86,7 @@ MERGE(A, p, q, r)
  8  i = 0   // i 指向 L 中剩余的最小元素
  9  j = 0   // j 指向 R 中剩余的最小元素
 10  k = p   // k 指向 A 中待填入元素的位置
-11  // 只要数组 L 和 R 中都还有尚未归并的元素，// 就将尚未归并的最小元素复制回 A[p : r]。
+11  // 只要数组 L 和 R 中都还有尚未归并的元素，就将尚未归并的最小元素复制回 A[p : r]。
 12  while i < n_{L} and j < n_{R}
 13      if L[i] ≤ R[j]
 14          A[k] = L[i]
@@ -94,7 +94,7 @@ MERGE(A, p, q, r)
 16      else A[k] = R[j]
 17          j = j + 1
 18      k = k + 1
-19  // 遍历完 L 和 R 中的一个数组后，// 将另一个数组的剩余部分复制到 A[p : r] 的末尾。
+19  // 遍历完 L 和 R 中的一个数组后，将另一个数组的剩余部分复制到 A[p : r] 的末尾。
 20  while i < n_{L}
 21      A[k] = L[i]
 22      i = i + 1
@@ -115,17 +115,17 @@ MERGE(A, p, q, r)
 
 <a id="b20"></a>
 
-<strong>[图 2.3](clrs-2-3.md#b19)</strong> 当子数组 <em>A</em>\[9 : 16\] 包含值 〈2, 4, 6, 7, 1, 2, 3, 5〉 时，调用 MERGE(<em>A</em>, 9, 12, 16) 的过程中第 8–18 行的 <strong>while</strong> 循环的运行情况。为数组 <em>L</em> 和 <em>R</em> 分配空间并将数据复制到其中后，数组 <em>L</em> 包含 〈2, 4, 6, 7〉，数组 <em>R</em> 包含 〈1, 2, 3, 5〉。<em>A</em> 中的浅褐色位置存放的是最终值，<em>L</em> 和 <em>R</em> 中的浅褐色位置存放的是尚未复制回 <em>A</em> 的值。所有浅褐色位置中的值合在一起，始终恰好是 <em>A</em>\[9 : 16\] 中原有的那些值。<em>A</em> 中的蓝色位置存放的是将被覆盖的值，<em>L</em> 和 <em>R</em> 中的深色位置存放的是已经复制回 <em>A</em> 的值。(a)–(g) 第 12–18 行循环每次迭代前的数组 <em>A</em>, <em>L</em> 和 <em>R</em> 及其各自的下标 <em>k</em>, <em>i</em> 和 <em>j</em>。在图 (g) 所示的时刻，<em>R</em> 中的所有值都已复制回 <em>A</em>（此时 <em>j</em> 等于 <em>R</em> 的长度），因而第 12–18 行的 <strong>while</strong> 循环终止。(h) 过程终止时的数组和下标。第 20–23 行和第 24–27 行的 <strong>while</strong> 循环将 <em>L</em> 和 <em>R</em> 中剩余的值复制回 <em>A</em>，这些值是 <em>A</em>\[9 : 16\] 中原有的最大的那些值。在本例中，第 20–23 行把 <em>L</em>\[2 : 3\] 复制到 <em>A</em>\[15 : 16\] 中。由于 <em>R</em> 中的所有值都已复制回 <em>A</em>，第 24–27 行的 <strong>while</strong> 循环迭代了 0 次。此时，子数组 <em>A</em>\[9 : 16\] 已排好序。
+<strong>[图 2.3](clrs-2-3.md#b19)</strong> 子数组 <em>A</em>\[9 : 16\] 包含值 〈2, 4, 6, 7, 1, 2, 3, 5〉。本图展示调用 [MERGE](clrs-2-3.md#b17)(<em>A</em>, 9, 12, 16) 时第 8–10 行的初始化操作和第 12–18 行 <strong>while</strong> 循环的执行过程。为数组 <em>L</em> 和 <em>R</em> 分配空间并将数据复制到其中后，数组 <em>L</em> 包含 〈2, 4, 6, 7〉，数组 <em>R</em> 包含 〈1, 2, 3, 5〉。<em>A</em> 中的浅褐色位置存放的是最终值，<em>L</em> 和 <em>R</em> 中的浅褐色位置存放的是尚未复制回 <em>A</em> 的值。所有浅褐色位置中的值合在一起，始终恰好是 <em>A</em>\[9 : 16\] 中原有的那些值。<em>A</em> 中的蓝色位置存放的是将被覆盖的值，<em>L</em> 和 <em>R</em> 中的深色位置存放的是已经复制回 <em>A</em> 的值。(a)–(g) 第 12–18 行循环每次迭代前的数组 <em>A</em>, <em>L</em> 和 <em>R</em> 及其各自的下标 <em>k</em>, <em>i</em> 和 <em>j</em>。在图 (g) 所示的时刻，<em>R</em> 中的所有值都已复制回 <em>A</em>（此时 <em>j</em> 等于 <em>R</em> 的长度），因而第 12–18 行的 <strong>while</strong> 循环终止。(h) 过程终止时的数组和下标。第 20–23 行和第 24–27 行的 <strong>while</strong> 循环将 <em>L</em> 和 <em>R</em> 中剩余的值复制回 <em>A</em>，这些值是 <em>A</em>\[9 : 16\] 中原有的最大的那些值。在本例中，第 20–23 行把 <em>L</em>\[2 : 3\] 复制到 <em>A</em>\[15 : 16\] 中。由于 <em>R</em> 中的所有值都已复制回 <em>A</em>，第 24–27 行的 <strong>while</strong> 循环迭代了 0 次。此时，子数组 <em>A</em>\[9 : 16\] 已排好序。
 
 > 校注　原书图 2.3(c) 将 R\[0\] 标为蓝色。此时 R\[0\] 的值 1 已写回 A\[9\]，j 已移到 1。这里按图例改为深色，与 (b)、(d) 保持一致。
 
 <a id="b21"></a>
 
-要看出 MERGE 过程的运行时间为 Θ(<em>n</em>)（其中 <em>n</em> = <em>r</em> – <em>p</em> + 1,<sup>13</sup>），只需注意到第 1–3 行和第 8–10 行中的每一行都只需常量时间，而第 4–7 行的 <strong>for</strong> 循环需要 Θ(<em>n</em><sub><em>L</em></sub> + <em>n</em><sub><em>R</em></sub>) = Θ(<em>n</em>) 时间。<sup>14</sup> 要计算第 12–18 行、第 20–23 行和第 24–27 行这 3 个 <strong>while</strong> 循环的耗时，请注意，这些循环每迭代一次，都恰好将一个值从 <em>L</em> 或 <em>R</em> 复制回 <em>A</em>，而且每个值都恰好被复制回 <em>A</em> 一次。因此，这 3 个循环总共迭代 <em>n</em> 次。由于这 3 个循环的每次迭代都只需常量时间，花在这 3 个循环上的总时间为 Θ(<em>n</em>)。
+要看出 MERGE 过程的运行时间为 Θ(<em>n</em>)（其中 <em>n</em> = <em>r</em> – <em>p</em> + 1[<sup>13</sup>](clrs-2-notes.md#b17)），只需注意到第 1–3 行和第 8–10 行中的每一行都只需常量时间，而第 4–7 行的 <strong>for</strong> 循环需要 Θ(<em>n</em><sub><em>L</em></sub> + <em>n</em><sub><em>R</em></sub>) = Θ(<em>n</em>) 时间。[<sup>14</sup>](clrs-2-notes.md#b18) 要计算第 12–18 行、第 20–23 行和第 24–27 行这 3 个 <strong>while</strong> 循环的耗时，请注意，这些循环每迭代一次，都恰好将一个值从 <em>L</em> 或 <em>R</em> 复制回 <em>A</em>，而且每个值都恰好被复制回 <em>A</em> 一次。因此，这 3 个循环总共迭代 <em>n</em> 次。由于这 3 个循环的每次迭代都只需常量时间，花在这 3 个循环上的总时间为 Θ(<em>n</em>)。
 
 <a id="b22"></a>
 
-现在可以把 MERGE 过程用作归并排序算法的子程序了。对页上的过程 MERGE-SORT (<em>A</em>, <em>p</em>, <em>r</em>) 对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 中的元素进行排序。如果 <em>p</em> 等于 <em>r</em>，子数组就只有 1 个元素，因此它已经排好序。否则必有 <em>p</em> &lt; <em>r</em>，MERGE-SORT 依次执行分解、解决和合并三个步骤。分解步骤只需计算出一个下标 <em>q</em>，把 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成两个相邻的子数组，即含有 ⌈<em>n</em>/2⌉ 个元素的 <em>A</em>\[<em>p</em> : <em>q</em>\] 和含有 ⌊<em>n</em>/2⌋ 个元素的 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\]。<sup>15</sup> 初始调用 MERGE-SORT (<em>A,</em> 1, <em>n</em>) 对整个数组 <em>A</em>\[1 : <em>n</em>\] 进行排序。
+现在可以把 MERGE 过程用作归并排序算法的子程序了。过程 [MERGE-SORT](clrs-2-3.md#b24)(<em>A</em>, <em>p</em>, <em>r</em>) 对子数组 <em>A</em>\[<em>p</em> : <em>r</em>\] 中的元素进行排序。如果 <em>p</em> 等于 <em>r</em>，子数组就只有 1 个元素，因此它已经排好序。否则必有 <em>p</em> &lt; <em>r</em>，MERGE-SORT 依次执行分解、解决和合并三个步骤。分解步骤只需计算出一个下标 <em>q</em>，把 <em>A</em>\[<em>p</em> : <em>r</em>\] 分成两个相邻的子数组，即含有 ⌈<em>n</em>/2⌉ 个元素的 <em>A</em>\[<em>p</em> : <em>q</em>\] 和含有 ⌊<em>n</em>/2⌋ 个元素的 <em>A</em>\[<em>q</em> + 1 : <em>r</em>\]。[<sup>15</sup>](clrs-2-notes.md#b19) 初始调用 MERGE-SORT(<em>A,</em> 1, <em>n</em>) 对整个数组 <em>A</em>\[1 : <em>n</em>\] 进行排序。
 
 <a id="b23"></a>
 
@@ -154,7 +154,7 @@ MERGE-SORT(A, p, r)
 
 <a id="b27"></a>
 
-根据分治法的 3 个基本步骤，就能自然地得出描述分治算法运行时间的递归式。与分析插入排序时一样，用 <em>T</em> (<em>n</em>) 表示求解规模为 <em>n</em> 的问题的最坏情况运行时间。如果问题规模足够小，比如对于某个常数 <em>n</em><sub>0</sub> &gt; 0 有 <em>n</em> &lt; <em>n</em><sub>0</sub>，那么直接求解只需常量时间，记为 Θ(1)。<sup>16</sup> 假设将问题分解后得到 <em>a</em> 个子问题，每个子问题的规模为 <em>n</em>/<em>b</em>，即原问题规模的 1/<em>b</em>。对于归并排序，<em>a</em> 和 <em>b</em> 都是 2，但我们还会看到其他一些分治算法满足 <em>a</em> ≠ <em>b</em>。求解一个规模为 <em>n</em>/<em>b</em> 的子问题需要 <em>T</em> (<em>n</em>/<em>b</em>) 时间，因此求解全部 <em>a</em> 个子问题需要 aT(<em>n</em>/<em>b</em>) 时间。如果将问题分解为子问题需要 <em>D</em>(<em>n</em>) 时间，而将子问题的解合并成原问题的解需要 <em>C</em>(<em>n</em>) 时间，就得到如下递归式：
+根据分治法的 3 个基本步骤，就能自然地得出描述分治算法运行时间的递归式。与分析插入排序时一样，用 <em>T</em> (<em>n</em>) 表示求解规模为 <em>n</em> 的问题的最坏情况运行时间。如果问题规模足够小，比如对于某个常数 <em>n</em><sub>0</sub> &gt; 0 有 <em>n</em> &lt; <em>n</em><sub>0</sub>，那么直接求解只需常量时间，记为 Θ(1)。[<sup>16</sup>](clrs-2-notes.md#b20) 假设将问题分解后得到 <em>a</em> 个子问题，每个子问题的规模为 <em>n</em>/<em>b</em>，即原问题规模的 1/<em>b</em>。对于归并排序，<em>a</em> 和 <em>b</em> 都是 2，但我们还会看到其他一些分治算法满足 <em>a</em> ≠ <em>b</em>。求解一个规模为 <em>n</em>/<em>b</em> 的子问题需要 <em>T</em> (<em>n</em>/<em>b</em>) 时间，因此求解全部 <em>a</em> 个子问题需要 aT(<em>n</em>/<em>b</em>) 时间。如果将问题分解为子问题需要 <em>D</em>(<em>n</em>) 时间，而将子问题的解合并成原问题的解需要 <em>C</em>(<em>n</em>) 时间，就得到如下递归式：
 
 <a id="b28"></a>
 
@@ -172,7 +172,7 @@ $$
 
 <a id="b31"></a>
 
-<strong>[图 2.4](clrs-2-3.md#b30)</strong> 归并排序在长度为 8、初始序列为 〈12, 3, 7, 9, 14, 6, 11, 2〉 的数组 <em>A</em> 上的执行过程。指向各个子数组的下标 <em>p</em>, <em>q</em> 和 <em>r</em> 标在其取值上方。斜体数字表示初始调用 MERGE-SORT (<em>A,</em> 1, 8) 之后，调用 MERGE-SORT 和 MERGE 过程的顺序。
+<strong>[图 2.4](clrs-2-3.md#b30)</strong> [归并排序](clrs-2-3.md#b24)在长度为 8、初始序列为 〈12, 3, 7, 9, 14, 6, 11, 2〉 的数组 <em>A</em> 上的执行过程。指向各个子数组的下标 <em>p</em>, <em>q</em> 和 <em>r</em> 标在其取值上方。斜体数字表示初始调用 MERGE-SORT (<em>A,</em> 1, 8) 之后，调用 MERGE-SORT 和 MERGE 过程的顺序。
 
 <a id="b32"></a>
 
@@ -218,11 +218,11 @@ $$
 
 <a id="b42"></a>
 
-[第 4 章](clrs-4.md)将介绍“主定理”，由此可得 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)。<sup>17</sup> 与最坏情况运行时间为 Θ(<em>n</em><sup>2</sup>) 的插入排序相比，归并排序用因子 lg <em>n</em> 替换了因子 <em>n</em>。由于对数函数比任何线性函数增长得都慢，这笔交换很划算。当输入规模足够大时，最坏情况运行时间为 Θ(<em>n</em> lg <em>n</em>) 的归并排序优于最坏情况运行时间为 Θ(<em>n</em><sup>2</sup>) 的插入排序。
+[第 4 章](clrs-4.md)将介绍“主定理”，由此可得 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)。[<sup>17</sup>](clrs-2-notes.md#b21) 与最坏情况运行时间为 Θ(<em>n</em><sup>2</sup>) 的插入排序相比，归并排序用因子 lg <em>n</em> 替换了因子 <em>n</em>。由于对数函数比任何线性函数增长得都慢，这笔交换很划算。当输入规模足够大时，最坏情况运行时间为 Θ(<em>n</em> lg <em>n</em>) 的归并排序优于最坏情况运行时间为 Θ(<em>n</em><sup>2</sup>) 的插入排序。
 
 <a id="b43"></a>
 
-不过，要直观地理解为什么递归式 (2.3) 的解为 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)，并不需要借助主定理。为简单起见，假设 <em>n</em> 是 2 的整数次幂，省略的基本情形是 <em>n</em> = 1。那么，递归式 (2.3) 实质上就是
+不过，要直观地理解为什么递归式 [(2.3)](clrs-2-3.md#b41) 的解为 <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>)，并不需要借助主定理。为简单起见，假设 <em>n</em> 是 2 的整数次幂，省略的基本情形是 <em>n</em> = 1。那么，递归式 [(2.3)](clrs-2-3.md#b41) 实质上就是
 
 <a id="b44"></a>
 
@@ -232,11 +232,11 @@ $$
 
 <a id="b45"></a>
 
-其中，常量 <em>c</em><sub>1</sub> &gt; 0 表示求解规模为 1 的问题所需的时间，<em>c</em><sub>2</sub> &gt; 0 表示分解和合并步骤中每个数组元素所需的时间。<sup>18</sup>
+其中，常量 <em>c</em><sub>1</sub> &gt; 0 表示求解规模为 1 的问题所需的时间，<em>c</em><sub>2</sub> &gt; 0 表示分解和合并步骤中每个数组元素所需的时间。[<sup>18</sup>](clrs-2-notes.md#b22)
 
 <a id="b46"></a>
 
-[图 2.5](clrs-2-3.md#b49) 展示了求解递归式 (2.4) 的一种方法。图（a）给出 <em>T</em> (<em>n</em>)，图（b）将其展开成一棵表示该递归式的等价树。<em>c</em><sub>2</sub><em>n</em> 项表示递归最顶层的分解与合并代价，根结点的两棵子树分别对应两个规模较小的递归式 <em>T</em> (<em>n</em>/2)。图（c）将 <em>T</em> (<em>n</em>/2) 展开，使这一过程又前进了一步。在递归的第二层，两个结点各自的分解与合并代价为 <em>c</em><sub>2</sub><em>n</em>/2。按照递归式确定的组成部分继续展开树中每个结点，直到问题规模减小为 1，此时每个问题的代价为 <em>c</em><sub>1</sub>。图（d）展示了由此得到的递归树。
+[图 2.5](clrs-2-3.md#b49) 展示了求解递归式 [(2.4)](clrs-2-3.md#b44) 的一种方法。图（a）给出 <em>T</em> (<em>n</em>)，图（b）将其展开成一棵表示该递归式的等价树。<em>c</em><sub>2</sub><em>n</em> 项表示递归最顶层的分解与合并代价，根结点的两棵子树分别对应两个规模较小的递归式 <em>T</em> (<em>n</em>/2)。图（c）将 <em>T</em> (<em>n</em>/2) 展开，使这一过程又前进了一步。在递归的第二层，两个结点各自的分解与合并代价为 <em>c</em><sub>2</sub><em>n</em>/2。按照递归式确定的组成部分继续展开树中每个结点，直到问题规模减小为 1，此时每个问题的代价为 <em>c</em><sub>1</sub>。图（d）展示了由此得到的递归树。
 
 <a id="b47"></a>
 
@@ -252,11 +252,11 @@ $$
 
 <a id="b50"></a>
 
-<strong>[图 2.5](clrs-2-3.md#b49)</strong> 如何为递归式 (2.4) 构造递归树。图（a）给出 <em>T</em> (<em>n</em>)，图（b）～（d）将它逐步展开，形成递归树。图（d）中完全展开的树有 lg <em>n</em> + 1 层。叶结点之上的每一层的总代价均为 <em>c</em><sub>2</sub><em>n</em>，叶结点所在层的代价为 <em>c</em><sub>1</sub><em>n</em>。因此，总代价为 <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>)。
+<strong>[图 2.5](clrs-2-3.md#b49)</strong> 如何为递归式 [(2.4)](clrs-2-3.md#b44) 构造递归树。图（a）给出 <em>T</em> (<em>n</em>)，图（b）～（d）将它逐步展开，形成递归树。图（d）中完全展开的树有 lg <em>n</em> + 1 层。叶结点之上的每一层的总代价均为 <em>c</em><sub>2</sub><em>n</em>，叶结点所在层的代价为 <em>c</em><sub>1</sub><em>n</em>。因此，总代价为 <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>)。
 
 <a id="b51"></a>
 
-要计算递归式 (2.4) 所表示的总代价，只需把所有层的代价加起来。递归树有 lg <em>n</em> + 1 层。叶结点之上的各层代价均为 <em>c</em><sub>2</sub><em>n</em>，叶结点所在层的代价为 <em>c</em><sub>1</sub><em>n</em>，故总代价为 <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>)。
+要计算递归式 [(2.4)](clrs-2-3.md#b44) 所表示的总代价，只需把所有层的代价加起来。递归树有 lg <em>n</em> + 1 层。叶结点之上的各层代价均为 <em>c</em><sub>2</sub><em>n</em>，叶结点所在层的代价为 <em>c</em><sub>1</sub><em>n</em>，故总代价为 <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>)。
 
 <a id="b52"></a>
 

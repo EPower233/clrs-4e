@@ -1,6 +1,6 @@
 # 27.1 Waiting for an elevator
 
-原版第 1026–1030 页 · [中文](../zh/clrs-27-1.md) · [目录](../目录.md)
+Source pages 1026–1030 · [中文](../zh/clrs-27-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

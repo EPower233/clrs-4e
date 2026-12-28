@@ -12,7 +12,7 @@ Galil 和 Park [\[172\]](clrs-bibliography-151.md#b21) 按照表的大小以及�
 
 <a id="b2"></a>
 
-第 378 页的 MATRIX-CHAIN-ORDER 算法由 Muraoka 和 Kuck [\[339\]](clrs-bibliography-301.md#b38) 提出。Hu 和 Shing \[230, 231\] 给出了一个在 <em>O</em>(<em>n</em> lg <em>n</em>) 时间内求解矩阵链乘法问题的算法。
+[MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) 算法由 Muraoka 和 Kuck [\[339\]](clrs-bibliography-301.md#b38) 提出。Hu 和 Shing \[230, 231\] 给出了一个在 <em>O</em>(<em>n</em> lg <em>n</em>) 时间内求解矩阵链乘法问题的算法。
 
 <a id="b3"></a>
 
@@ -32,7 +32,7 @@ Gilbert 和 Moore [\[181\]](clrs-bibliography-151.md#b30) 早期关于变长二�
 
 <a id="b7"></a>
 
-> [<sup>2</sup>](clrs-14-1.md#b37) 术语“memoization”并非“memorization”的误拼。“memoization”一词来自“memo”（备忘录），因为这项技术的做法就是把一个值记录下来，留待以后查用。
+> [<sup>2</sup>](clrs-14-1.md#b39) 术语“memoization”并非“memorization”的误拼。“memoization”一词来自“memo”（备忘录），因为这项技术的做法就是把一个值记录下来，留待以后查用。
 
 <a id="b8"></a>
 

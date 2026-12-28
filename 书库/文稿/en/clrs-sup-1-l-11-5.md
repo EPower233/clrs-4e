@@ -1,6 +1,6 @@
 # Open addressing
 
-原版第 120–126 页 · [中文](../zh/clrs-sup-1-l-11-5.md) · [目录](../目录.md)
+Source pages 120–126 · [中文](../zh/clrs-sup-1-l-11-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

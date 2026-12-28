@@ -1,6 +1,6 @@
 # Index · Z
 
-原版第 1677 页 · [中文](../zh/clrs-index-z.md) · [目录](../目录.md)
+Source page 1677 · [中文](../zh/clrs-index-z.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

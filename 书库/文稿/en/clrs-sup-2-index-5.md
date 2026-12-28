@@ -1,6 +1,6 @@
 # Exercise 21.2-6 – Exercise 26.1-9
 
-原版第 744 页 · [中文](../zh/clrs-sup-2-index-5.md) · [目录](../目录.md)
+Source page 744 · [中文](../zh/clrs-sup-2-index-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

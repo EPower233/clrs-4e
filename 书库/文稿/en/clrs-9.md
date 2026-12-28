@@ -1,6 +1,6 @@
 # 9 Medians and Order Statistics
 
-原版第 312–313 页 · [中文](../zh/clrs-9.md) · [目录](../目录.md)
+Source pages 312–313 · [中文](../zh/clrs-9.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第9章 中位数和顺序统计量 · 第 133 页
 
@@ -14,7 +14,7 @@ This chapter addresses the problem of selecting the <em>i</em>th order statistic
 
 <a id="b2"></a>
 
-<strong>Input:</strong> A set <em>A</em> of <em>n</em> distinct numbers<sup>1</sup> and an integer <em>i</em>, with 1 ≤ <em>i</em> ≤ <em>n</em>.
+<strong>Input:</strong> A set <em>A</em> of <em>n</em> distinct numbers[<sup>1</sup>](clrs-9-notes.md#b4) and an integer <em>i</em>, with 1 ≤ <em>i</em> ≤ <em>n</em>.
 
 <a id="b3"></a>
 

@@ -1,6 +1,6 @@
 # 14.3 Elements of dynamic programming
 
-原版第 506–521 页 · [中文](../zh/clrs-14-3.md) · [目录](../目录.md)
+Source pages 506–521 · [中文](../zh/clrs-14-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 15.3 动态规划原理 · 第 229 页
 
@@ -90,7 +90,7 @@ You should be careful not to assume that optimal substructure applies when it do
 
 <a id="b21"></a>
 
-<strong>Unweighted shortest path:</strong><sup>5</sup> Find a path from <em>u</em> to <em>v</em> consisting of the fewest edges. Such a path must be simple, since removing a cycle from a path produces a path with fewer edges.
+<strong>Unweighted shortest path:</strong>[<sup>5</sup>](clrs-14-notes.md#b10) Find a path from <em>u</em> to <em>v</em> consisting of the fewest edges. Such a path must be simple, since removing a cycle from a path produces a path with fewer edges.
 
 <a id="b22"></a>
 
@@ -134,7 +134,7 @@ The two problems examined in [Sections 14.1](clrs-14-1.md) and [14.2](clrs-14-2.
 
 <a id="b32"></a>
 
-The second ingredient that an optimization problem must have for dynamic programming to apply is that the space of subproblems must be “small” in the sense that a recursive algorithm for the problem solves the same subproblems over and over, rather than always generating new subproblems. Typically, the total number of distinct subproblems is a polynomial in the input size. When a recursive algorithm revisits the same problem repeatedly, we say that the optimization problem has <strong><em>overlapping subproblems</em></strong>.<sup>6</sup> In contrast, a problem for which a divide-and-conquer approach is suitable usually generates brand-new problems at each step of the recursion. Dynamic-programming algorithms typically take advantage of overlapping subproblems by solving each subproblem once and then storing the solution in a table where it can be looked up when needed, using constant time per lookup.
+The second ingredient that an optimization problem must have for dynamic programming to apply is that the space of subproblems must be “small” in the sense that a recursive algorithm for the problem solves the same subproblems over and over, rather than always generating new subproblems. Typically, the total number of distinct subproblems is a polynomial in the input size. When a recursive algorithm revisits the same problem repeatedly, we say that the optimization problem has <strong><em>overlapping subproblems</em></strong>.[<sup>6</sup>](clrs-14-notes.md#b11) In contrast, a problem for which a divide-and-conquer approach is suitable usually generates brand-new problems at each step of the recursion. Dynamic-programming algorithms typically take advantage of overlapping subproblems by solving each subproblem once and then storing the solution in a table where it can be looked up when needed, using constant time per lookup.
 
 <a id="b33"></a>
 
@@ -150,7 +150,7 @@ In [Section 14.1](clrs-14-1.md), we briefly examined how a recursive solution to
 
 <a id="b36"></a>
 
-To illustrate the overlapping-subproblems property in greater detail, let’s revisit the matrix-chain multiplication problem. Referring back to [Figure 14.5](clrs-14-2.md#b42), observe that MATRIX-CHAIN-ORDER repeatedly looks up the solution to subproblems in lower rows when solving subproblems in higher rows. For example, it references entry <em>m</em>\[3, 4\] four times: during the computations of <em>m</em>\[2, 4\], <em>m</em>\[1, 4\], <em>m</em>\[3, 5\], and <em>m</em>\[3, 6\]. If the algorithm were to recompute <em>m</em>\[3, 4\] each time, rather than just looking it up, the running time would increase dramatically. To see how, consider the inefficient recursive procedure RECURSIVE-MATRIX-CHAIN on the facing page, which determines <em>m</em>\[<em>i</em>, <em>j</em>\], the minimum number of scalar multiplications needed to compute the matrix-chain product <em>A</em><sub><em>i</em>:<em>j</em></sub> = <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>. The procedure is based directly on the recurrence (14.7). [Figure 14.7](clrs-14-3.md#b33) shows the recursion tree produced by the call RECURSIVE-MATRIX-CHAIN(<em>p</em>, 1, 4). Each node is labeled by the values of the parameters <em>i</em> and <em>j</em>. Observe that some pairs of values occur many times.
+To illustrate the overlapping-subproblems property in greater detail, let’s revisit the matrix-chain multiplication problem. Referring back to [Figure 14.5](clrs-14-2.md#b42), observe that MATRIX-CHAIN-ORDER repeatedly looks up the solution to subproblems in lower rows when solving subproblems in higher rows. For example, it references entry <em>m</em>\[3, 4\] four times: during the computations of <em>m</em>\[2, 4\], <em>m</em>\[1, 4\], <em>m</em>\[3, 5\], and <em>m</em>\[3, 6\]. If the algorithm were to recompute <em>m</em>\[3, 4\] each time, rather than just looking it up, the running time would increase dramatically. To see how, consider the inefficient recursive procedure [RECURSIVE-MATRIX-CHAIN](clrs-14-3.md#b38), which determines <em>m</em>\[<em>i</em>, <em>j</em>\], the minimum number of scalar multiplications needed to compute the matrix-chain product <em>A</em><sub><em>i</em>:<em>j</em></sub> = <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>. The procedure is based directly on the recurrence (14.7). [Figure 14.7](clrs-14-3.md#b33) shows the recursion tree produced by the call RECURSIVE-MATRIX-CHAIN(<em>p</em>, 1, 4). Each node is labeled by the values of the parameters <em>i</em> and <em>j</em>. Observe that some pairs of values occur many times.
 
 <a id="b37"></a>
 
@@ -214,7 +214,7 @@ As a practical matter, you’ll often want to store in a separate table which ch
 
 <a id="b48"></a>
 
-For matrix-chain multiplication, the table <em>s</em>\[<em>i</em>, <em>j</em>\] saves a significant amount of work when we need to reconstruct an optimal solution. Suppose that the MATRIX-CHAIN-ORDER procedure on page 378 did not maintain the <em>s</em>\[<em>i</em>, <em>j</em>\] table, so that it filled in only the table <em>m</em>\[<em>i</em>, <em>j</em>\] containing optimal subproblem costs. The procedure chooses from among <em>j</em> − <em>i</em> possibilities when determining which subproblems to use in an optimal solution to parenthesizing <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, and <em>j</em> − <em>i</em> is not a constant. Therefore, it would take Θ(<em>j</em> −<em>i</em>) = <em>ω</em>(1) time to reconstruct which subproblems it chose for a solution to a given problem. Because MATRIX-CHAIN-ORDER stores in <em>s</em>\[<em>i</em>, <em>j</em>\] the index of the matrix at which it split the product <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, the PRINT-OPTIMAL-PARENS procedure on page 381 can look up each choice in <em>O</em>(1) time.
+For matrix-chain multiplication, the table <em>s</em>\[<em>i</em>, <em>j</em>\] saves a significant amount of work when we need to reconstruct an optimal solution. Suppose that the [MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) procedure did not maintain the <em>s</em>\[<em>i</em>, <em>j</em>\] table, so that it filled in only the table <em>m</em>\[<em>i</em>, <em>j</em>\] containing optimal subproblem costs. The procedure chooses from among <em>j</em> − <em>i</em> possibilities when determining which subproblems to use in an optimal solution to parenthesizing <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, and <em>j</em> − <em>i</em> is not a constant. Therefore, it would take Θ(<em>j</em> −<em>i</em>) = <em>ω</em>(1) time to reconstruct which subproblems it chose for a solution to a given problem. Because MATRIX-CHAIN-ORDER stores in <em>s</em>\[<em>i</em>, <em>j</em>\] the index of the matrix at which it split the product <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub>, the [PRINT-OPTIMAL-PARENS](clrs-14-2.md#b49) procedure can look up each choice in <em>O</em>(1) time.
 
 <a id="b49"></a>
 
@@ -226,11 +226,11 @@ As we saw for the rod-cutting problem, there is an alternative approach to dynam
 
 <a id="b51"></a>
 
-A memoized recursive algorithm maintains an entry in a table for the solution to each subproblem. Each table entry initially contains a special value to indicate that the entry has yet to be filled in. When the subproblem is first encountered as the recursive algorithm unfolds, its solution is computed and then stored in the table. Each subsequent encounter of this subproblem simply looks up the value stored in the table and returns it.<sup>7</sup>
+A memoized recursive algorithm maintains an entry in a table for the solution to each subproblem. Each table entry initially contains a special value to indicate that the entry has yet to be filled in. When the subproblem is first encountered as the recursive algorithm unfolds, its solution is computed and then stored in the table. Each subsequent encounter of this subproblem simply looks up the value stored in the table and returns it.[<sup>7</sup>](clrs-14-notes.md#b12)
 
 <a id="b52"></a>
 
-The procedure MEMOIZED-MATRIX-CHAIN is a memoized version of the procedure RECURSIVE-MATRIX-CHAIN on page 389. Note where it resembles the memoized top-down method on page 369 for the rod-cutting problem.
+The procedure MEMOIZED-MATRIX-CHAIN is a memoized version of the procedure [RECURSIVE-MATRIX-CHAIN](clrs-14-3.md#b38). Note where it resembles the [memoized top-down method](clrs-14-1.md#b42) for the rod-cutting problem.
 
 <a id="b53"></a>
 
@@ -260,7 +260,7 @@ LOOKUP-CHAIN(m, p, i, j)
 
 <a id="b55"></a>
 
-The MEMOIZED-MATRIX-CHAIN procedure, like the bottom-up MATRIX-CHAIN-ORDER procedure on page 378, maintains a table <em>m</em>\[1 : <em>n</em>, 1 : <em>n</em>\] of computed values of <em>m</em>\[<em>i</em>, <em>j</em>\], the minimum number of scalar multiplications needed to compute the matrix <em>A</em><sub><em>i</em>:<em>j</em></sub>. Each table entry initially contains the value ∞ to indicate that the entry has yet to be filled in. Upon calling LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>), if line 1 finds that <em>m</em>\[<em>i</em>, <em>j</em>\] &lt; ∞, then the procedure simply returns the previously computed cost <em>m</em>\[<em>i</em>, <em>j</em>\] in line 2. Otherwise, the cost is computed as in RECURSIVE-MATRIX-CHAIN, stored in <em>m</em>\[<em>i</em>, <em>j</em>\], and returned. Thus, LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) always returns the value of <em>m</em>\[<em>i</em>, <em>j</em>\], but it computes it only upon the first call of LOOKUP-CHAIN with these specific values of <em>i</em> and <em>j</em>. [Figure 14.7](clrs-14-3.md#b33) illustrates how MEMOIZED-MATRIX-CHAIN saves time compared with RECURSIVE-MATRIX-CHAIN. Subtrees shaded blue represent values that are looked up rather than recomputed.
+The MEMOIZED-MATRIX-CHAIN procedure, like the bottom-up [MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) procedure, maintains a table <em>m</em>\[1 : <em>n</em>, 1 : <em>n</em>\] of computed values of <em>m</em>\[<em>i</em>, <em>j</em>\], the minimum number of scalar multiplications needed to compute the matrix <em>A</em><sub><em>i</em>:<em>j</em></sub>. Each table entry initially contains the value ∞ to indicate that the entry has yet to be filled in. Upon calling LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>), if line 1 finds that <em>m</em>\[<em>i</em>, <em>j</em>\] &lt; ∞, then the procedure simply returns the previously computed cost <em>m</em>\[<em>i</em>, <em>j</em>\] in line 2. Otherwise, the cost is computed as in RECURSIVE-MATRIX-CHAIN, stored in <em>m</em>\[<em>i</em>, <em>j</em>\], and returned. Thus, LOOKUP-CHAIN(<em>m</em>, <em>p</em>, <em>i</em>, <em>j</em>) always returns the value of <em>m</em>\[<em>i</em>, <em>j</em>\], but it computes it only upon the first call of LOOKUP-CHAIN with these specific values of <em>i</em> and <em>j</em>. [Figure 14.7](clrs-14-3.md#b33) illustrates how MEMOIZED-MATRIX-CHAIN saves time compared with RECURSIVE-MATRIX-CHAIN. Subtrees shaded blue represent values that are looked up rather than recomputed.
 
 <a id="b56"></a>
 

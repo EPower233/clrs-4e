@@ -30,7 +30,7 @@
 
 <a id="b6"></a>
 
-<em>O</em>(<em>g</em>(<em>n</em>)) = {<em>f</em> (<em>n</em>)：存在正常数 <em>c</em> 和 <em>n</em><sub>0</sub>，使得对所有 <em>n</em> ≥ <em>n</em><sub>0</sub> 都有 0 ≤ <em>f</em> (<em>n</em>) ≤ <em>cg</em>(<em>n</em>)}。<sup>1</sup>
+<em>O</em>(<em>g</em>(<em>n</em>)) = {<em>f</em> (<em>n</em>)：存在正常数 <em>c</em> 和 <em>n</em><sub>0</sub>，使得对所有 <em>n</em> ≥ <em>n</em><sub>0</sub> 都有 0 ≤ <em>f</em> (<em>n</em>) ≤ <em>cg</em>(<em>n</em>)}。[<sup>1</sup>](clrs-3-notes.md#b3)
 
 <a id="b7"></a>
 

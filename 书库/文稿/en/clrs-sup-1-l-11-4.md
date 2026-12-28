@@ -1,6 +1,6 @@
 # Hash functions
 
-原版第 115–120 页 · [中文](../zh/clrs-sup-1-l-11-4.md) · [目录](../目录.md)
+Source pages 115–120 · [中文](../zh/clrs-sup-1-l-11-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

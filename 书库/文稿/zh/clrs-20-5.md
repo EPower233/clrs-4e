@@ -18,7 +18,7 @@
 
 <a id="b3"></a>
 
-下一页的线性时间（即 Θ(<em>V</em> + <em>E</em>) 时间）过程 STRONGLY-CONNECTED-COMPONENTS 通过执行两次深度优先搜索来计算有向图 <em>G</em> = (<em>V</em>, <em>E</em>) 的强连通分量，一次在 <em>G</em> 上执行，另一次在 <em>G</em><sup>T</sup> 上执行。
+线性时间（即 Θ(<em>V</em> + <em>E</em>) 时间）过程 [STRONGLY-CONNECTED-COMPONENTS](clrs-20-5.md#b7) 通过执行两次深度优先搜索来计算有向图 <em>G</em> = (<em>V</em>, <em>E</em>) 的强连通分量，一次在 <em>G</em> 上执行，另一次在 <em>G</em><sup>T</sup> 上执行。
 
 <a id="b4"></a>
 

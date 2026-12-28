@@ -1,6 +1,6 @@
 # 23.2 The Floyd-Warshall algorithm
 
-原版第 849–858 页 · [中文](../zh/clrs-23-2.md) · [目录](../目录.md)
+Source pages 849–858 · [中文](../zh/clrs-23-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 25.2 Floyd-Warshall算法 · 第 418 页
 

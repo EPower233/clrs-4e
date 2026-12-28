@@ -1,6 +1,6 @@
 # Operations
 
-原版第 465–466 页 · [中文](../zh/clrs-sup-2-l-19-2.md) · [目录](../目录.md)
+Source pages 465–466 · [中文](../zh/clrs-sup-2-l-19-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

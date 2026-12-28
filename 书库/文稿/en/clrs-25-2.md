@@ -1,10 +1,10 @@
 # 25.2 The stable-marriage problem
 
-原版第 927–936 页 · [中文](../zh/clrs-25-2.md) · [目录](../目录.md)
+Source pages 927–936 · [中文](../zh/clrs-25-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
-In [Section 25.1](clrs-25-1.md), the goal was to find a maximum matching in an undirected bipartite graph. If you know that the graph <em>G</em> = (<em>V</em>, <em>E</em>) with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em> is a <strong><em>complete bipartite graph</em></strong><sup>1</sup>—containing an edge from every vertex in <em>L</em> to every vertex in <em>R</em>—then you can find a maximum matching by a simple greedy algorithm.
+In [Section 25.1](clrs-25-1.md), the goal was to find a maximum matching in an undirected bipartite graph. If you know that the graph <em>G</em> = (<em>V</em>, <em>E</em>) with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em> is a <strong><em>complete bipartite graph</em></strong>[<sup>1</sup>](clrs-25-notes.md#b5)—containing an edge from every vertex in <em>L</em> to every vertex in <em>R</em>—then you can find a maximum matching by a simple greedy algorithm.
 
 <a id="b1"></a>
 
@@ -12,7 +12,7 @@ When a graph can have several matchings, you might want to decide which matching
 
 <a id="b2"></a>
 
-This problem derives its name, the <strong><em>stable-marriage problem</em></strong>, from the notion of heterosexual marriage, viewing <em>L</em> as a set of women and <em>R</em> as a set of men.<sup>2</sup> Each woman ranks all the men in terms of desirability, and each man does the same with all the women. The goal is to pair up women and men (a matching) so that if a woman and a man are not matched to each other, then at least one of them prefers their assigned partner.
+This problem derives its name, the <strong><em>stable-marriage problem</em></strong>, from the notion of heterosexual marriage, viewing <em>L</em> as a set of women and <em>R</em> as a set of men.[<sup>2</sup>](clrs-25-notes.md#b6) Each woman ranks all the men in terms of desirability, and each man does the same with all the women. The goal is to pair up women and men (a matching) so that if a woman and a man are not matched to each other, then at least one of them prefers their assigned partner.
 
 <a id="b3"></a>
 
@@ -104,7 +104,7 @@ In matching 1, all women get their first choice and all men get their last choic
 
 <a id="b20"></a>
 
-You might wonder whether it is always possible to come up with a stable matching no matter what rankings each participant provides. The answer is yes. ([Exercise 25.2-3](clrs-25-2.md#b58) asks you to show that even in the scenario of the National Resident Matching Program, where each hospital takes on multiple students, it is always possible to devise a stable assignment.) A simple algorithm known as the Gale-Shapley algorithm always finds a stable matching. The algorithm has two variants, which mirror each other: “woman-oriented” and “man-oriented.” Let’s examine the woman-oriented version. Each participant is either “free” or “engaged.” Everyone starts out free. Engagements occur when a free woman proposes to a man. When a man is first proposed to, he goes from free to engaged, and he always stays engaged, though not necessarily to the same woman. If an engaged man receives a proposal from a woman whom he prefers to the woman he’s currently engaged to, that engagement is broken, the woman to whom he had been engaged becomes free, and the man and the woman whom he prefers become engaged. Each woman proposes to the men in her preference list, in order, until the last time she becomes engaged. When a woman is engaged, she temporarily stops proposing, but if she becomes free again, she continues down her list. Once everyone is engaged, the algorithm terminates. The procedure GALE-SHAPLEY on the next page makes this process more concrete. The procedure allows for some choice: any free woman may be selected in line 2. We’ll see that the procedure produces a stable matching regardless of the order in which line 2 chooses free women. For the man-oriented version, just reverse the roles of men and women in the procedure.
+You might wonder whether it is always possible to come up with a stable matching no matter what rankings each participant provides. The answer is yes. ([Exercise 25.2-3](clrs-25-2.md#b58) asks you to show that even in the scenario of the National Resident Matching Program, where each hospital takes on multiple students, it is always possible to devise a stable assignment.) A simple algorithm known as the Gale-Shapley algorithm always finds a stable matching. The algorithm has two variants, which mirror each other: “woman-oriented” and “man-oriented.” Let’s examine the woman-oriented version. Each participant is either “free” or “engaged.” Everyone starts out free. Engagements occur when a free woman proposes to a man. When a man is first proposed to, he goes from free to engaged, and he always stays engaged, though not necessarily to the same woman. If an engaged man receives a proposal from a woman whom he prefers to the woman he’s currently engaged to, that engagement is broken, the woman to whom he had been engaged becomes free, and the man and the woman whom he prefers become engaged. Each woman proposes to the men in her preference list, in order, until the last time she becomes engaged. When a woman is engaged, she temporarily stops proposing, but if she becomes free again, she continues down her list. Once everyone is engaged, the algorithm terminates. The procedure [GALE-SHAPLEY](clrs-25-2.md#b31) makes this process more concrete. The procedure allows for some choice: any free woman may be selected in line 2. We’ll see that the procedure produces a stable matching regardless of the order in which line 2 chooses free women. For the man-oriented version, just reverse the roles of men and women in the procedure.
 
 <a id="b21"></a>
 

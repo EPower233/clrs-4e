@@ -1,6 +1,6 @@
 # 8 Sorting in Linear Time
 
-原版第 284 页 · [中文](../zh/clrs-8.md) · [目录](../目录.md)
+Source page 284 · [中文](../zh/clrs-8.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第8章 线性时间排序 · 第 121 页
 

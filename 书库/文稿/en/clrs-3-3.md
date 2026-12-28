@@ -1,6 +1,6 @@
 # 3.3 Standard notations and common functions
 
-原版第 103–113 页 · [中文](../zh/clrs-3-3.md) · [目录](../目录.md)
+Source pages 103–113 · [中文](../zh/clrs-3-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 3.2 标准记号与常用函数 · 第 44 页
 
@@ -237,7 +237,7 @@ where, in each equation above, logarithm bases are not 1.
 
 <a id="b54"></a>
 
-By equation (3.19), changing the base of a logarithm from one constant to another changes the value of the logarithm by only a constant factor. Consequently, we often use the notation “lg <em>n</em>” when we don’t care about constant factors, such as in <em>O</em>-notation. Computer scientists find 2 to be the most natural base for logarithms because so many algorithms and data structures involve splitting a problem into two parts.
+By equation [(3.19)](clrs-3-3.md#b52), changing the base of a logarithm from one constant to another changes the value of the logarithm by only a constant factor. Consequently, we often use the notation “lg <em>n</em>” when we don’t care about constant factors, such as in <em>O</em>-notation. Computer scientists find 2 to be the most natural base for logarithms because so many algorithms and data structures involve splitting a problem into two parts.
 
 <a id="b55"></a>
 
@@ -263,7 +263,7 @@ where equality holds only for <em>x</em> = 0.
 
 <a id="b60"></a>
 
-We say that a function <em>f</em> (<em>n</em>) is <strong><em>polylogarithmically bounded</em></strong> if <em>f</em> (<em>n</em>) = <em>O</em>(lg<sup><em>k</em></sup> <em>n</em>) for some constant <em>k</em>. We can relate the growth of polynomials and polylogarithms by substituting lg <em>n</em> for <em>n</em> and 2<sup><em>a</em></sup> for <em>a</em> in equation (3.13). For all real constants <em>a</em> &gt; 0 and <em>b</em>, we have
+We say that a function <em>f</em> (<em>n</em>) is <strong><em>polylogarithmically bounded</em></strong> if <em>f</em> (<em>n</em>) = <em>O</em>(lg<sup><em>k</em></sup> <em>n</em>) for some constant <em>k</em>. We can relate the growth of polynomials and polylogarithms by substituting lg <em>n</em> for <em>n</em> and 2<sup><em>a</em></sup> for <em>a</em> in equation [(3.13)](clrs-3-3.md#b35). For all real constants <em>a</em> &gt; 0 and <em>b</em>, we have
 
 <a id="b61"></a>
 
@@ -311,7 +311,7 @@ n! = o(n<sup>n</sup>),  (3.26)<br>n! = ω(2<sup>n</sup>),  (3.27)<br>lg(
 
 <a id="b71"></a>
 
-where Stirling’s approximation is helpful in proving equation (3.28). The following equation also holds for all <em>n</em> ≥ 1:
+where Stirling’s approximation is helpful in proving equation [(3.28)](clrs-3-3.md#b70). The following equation also holds for all <em>n</em> ≥ 1:
 
 <a id="b72"></a>
 
@@ -473,7 +473,7 @@ which is to say that the <em>i</em>th Fibonacci number <em>F</em><sub><em>i</em>
 
 <a id="b107"></a>
 
-<strong>3.3-3</strong> Use equation (3.14) or other means to show that (<em>n</em> + <em>o</em>(<em>n</em>))<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>) for any real constant <em>k</em>. Conclude that ⌈<em>n</em>⌉<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>) and ⌊<em>n</em>⌋<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>).
+<strong>3.3-3</strong> Use equation [(3.14)](clrs-3-3.md#b40) or other means to show that (<em>n</em> + <em>o</em>(<em>n</em>))<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>) for any real constant <em>k</em>. Conclude that ⌈<em>n</em>⌉<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>) and ⌊<em>n</em>⌋<sup><em>k</em></sup> = Θ(<em>n</em><sup><em>k</em></sup>).
 
 <a id="b108"></a>
 
@@ -481,11 +481,11 @@ which is to say that the <em>i</em>th Fibonacci number <em>F</em><sub><em>i</em>
 
 <a id="b109"></a>
 
-<strong><em>a.</em></strong> Equation (3.21).
+<strong><em>a.</em></strong> Equation [(3.21)](clrs-3-3.md#b52).
 
 <a id="b110"></a>
 
-<strong><em>b.</em></strong> Equations (3.26)–(3.28).
+<strong><em>b.</em></strong> Equations [(3.26)–(3.28)](clrs-3-3.md#b70).
 
 <a id="b111"></a>
 

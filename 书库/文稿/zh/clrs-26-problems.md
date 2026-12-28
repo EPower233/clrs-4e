@@ -63,7 +63,7 @@ c. 给出用 <em>n</em> 和 grain-<em>size</em> 表示 SUM-ARRAYS′ 的跨度�
 
 <a id="b10"></a>
 
-第 772 页的 P-MATRIX-MULTIPLY-RECURSIVE 过程必须分配一个大小为 <em>n</em> × <em>n</em> 的临时矩阵 <em>D</em>，这可能对 Θ 记号中隐藏的常数产生不利影响。不过，该过程具有很高的并行度，达到 Θ(<em>n</em><sup>3</sup>/log<sup>2</sup> <em>n</em>)。例如，忽略 Θ 记号中的常数，由于 lg 1000 ≈ 10，将两个 1000 × 1000 矩阵相乘时，并行度约为 1000<sup>3</sup>/10<sup>2</sup> = 10<sup>7</sup>。大多数并行计算机的处理器数都远少于 1000 万。
+[P-MATRIX-MULTIPLY-RECURSIVE](clrs-26-2.md#b9) 过程必须分配一个大小为 <em>n</em> × <em>n</em> 的临时矩阵 <em>D</em>，这可能对 Θ 记号中隐藏的常数产生不利影响。不过，该过程具有很高的并行度，达到 Θ(<em>n</em><sup>3</sup>/log<sup>2</sup> <em>n</em>)。例如，忽略 Θ 记号中的常数，由于 lg 1000 ≈ 10，将两个 1000 × 1000 矩阵相乘时，并行度约为 1000<sup>3</sup>/10<sup>2</sup> = 10<sup>7</sup>。大多数并行计算机的处理器数都远少于 1000 万。
 
 <a id="b11"></a>
 
@@ -87,15 +87,15 @@ c. 分析你的实现的并行度。忽略 Θ 记号中的常数，估算处理 
 
 <a id="b16"></a>
 
-a. 写出第 827 页过程 LU-DECOMPOSITION 的并行版本的伪代码，实现该算法的并行化。尽量提高实现的并行度，并分析它的工作量、跨度和并行度。
+a. 写出过程 [LU-DECOMPOSITION](clrs-28-1.md#b94) 的并行版本的伪代码，实现该算法的并行化。尽量提高实现的并行度，并分析它的工作量、跨度和并行度。
 
 <a id="b17"></a>
 
-b. 对第 830 页的 LUP-DECOMPOSITION 做同样的工作。
+b. 对 [LUP-DECOMPOSITION](clrs-28-1.md#b113) 做同样的工作。
 
 <a id="b18"></a>
 
-c. 对第 824 页的 LUP-SOLVE 做同样的工作。
+c. 对 [LUP-SOLVE](clrs-28-1.md#b59) 做同样的工作。
 
 <a id="b19"></a>
 
@@ -210,7 +210,7 @@ c. 论证 P-SCAN-2 的正确性，并分析其工作量、跨度和并行度。
 
 <a id="b37"></a>
 
-为了得到一个比 P-SCAN-1 和 P-SCAN-2 都更好的算法，可以分两趟遍历数据来完成 ⊗-扫描。第一趟把 <em>x</em> 的各个连续子数组对应的项收集到临时数组 <em>t</em> 中，第二趟利用 <em>t</em> 中的项计算出最终结果 <em>y</em>。对页所示的过程 P-SCAN-3、P-SCAN-UP 和 P-SCAN-DOWN 的伪代码实现了这一策略，但省略了某些表达式。
+为了得到一个比 P-SCAN-1 和 P-SCAN-2 都更好的算法，可以分两趟遍历数据来完成 ⊗-扫描。第一趟把 <em>x</em> 的各个连续子数组对应的项收集到临时数组 <em>t</em> 中，第二趟利用 <em>t</em> 中的项计算出最终结果 <em>y</em>。过程 [P-SCAN-3](clrs-26-problems.md#b43)、[P-SCAN-UP](clrs-26-problems.md#b44) 和 [P-SCAN-DOWN](clrs-26-problems.md#b45) 的伪代码实现了这一策略，但省略了某些表达式。
 
 <a id="b38"></a>
 
@@ -337,12 +337,12 @@ c. 论证随机化任务并行算法的并行度应定义为比值 <em>E</em>\[<
 
 <a id="b61"></a>
 
-d. 利用递归派生将第 192 页的算法 RANDOMIZED-QUICKSORT 并行化，得到 P-RANDOMIZED-QUICKSORT。（不要将 RANDOMIZED-PARTITION 并行化。）
+d. 利用递归派生将算法 [RANDOMIZED-QUICKSORT](clrs-7-3.md#b4) 并行化，得到 P-RANDOMIZED-QUICKSORT。（不要将 RANDOMIZED-PARTITION 并行化。）
 
 <a id="b62"></a>
 
-e. 分析你设计的随机化快速排序并行算法。（提示　回顾第 230 页对 RANDOMIZED-SELECT 的分析。）
+e. 分析你设计的随机化快速排序并行算法。（提示　回顾[对 RANDOMIZED-SELECT 的分析](clrs-9-2.md#b6)。）
 
 <a id="b63"></a>
 
-f. 将第 230 页的 RANDOMIZED-SELECT 并行化，尽量提高实现的并行度。分析你的算法。（提示　使用[练习 26.3-3](clrs-26-3.md#b53) 中的划分算法。）
+f. 将 [RANDOMIZED-SELECT](clrs-9-2.md#b2) 并行化，尽量提高实现的并行度。分析你的算法。（提示　使用[练习 26.3-3](clrs-26-3.md#b53) 中的划分算法。）

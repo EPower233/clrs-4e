@@ -1,6 +1,6 @@
 # D.2 Basic matrix properties
 
-原版第 1563–1568 页 · [中文](../zh/clrs-d-2.md) · [目录](../目录.md)
+Source pages 1563–1568 · [中文](../zh/clrs-d-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · D.2 矩阵的基本性质 · 第 726 页
 

@@ -16,7 +16,7 @@
 
 <a id="b3"></a>
 
-SAME-COMPONENT, [522](clrs-19-1.md#b7)
+SAME-COMPONENT, [522](clrs-19-1.md#b8)
 
 <a id="b4"></a>
 
@@ -116,7 +116,7 @@ SCRAMBLE-SEARCH，[154](clrs-5-4.md#b99) 思考题
 
 <a id="b28"></a>
 
-SEARCH, [250](clrs-part-iii.md#b3)
+SEARCH, [250](clrs-part-iii.md#b7)
 
 <a id="b29"></a>
 
@@ -376,7 +376,7 @@ SELECT3，[247](clrs-9-notes.md#b1) 思考题
 
 <a id="b93"></a>
 
-SHA-256, [291](clrs-11-3.md#b87)
+SHA-256, [291](clrs-11-3.md#b94)
 
 <a id="b94"></a>
 
@@ -416,7 +416,7 @@ SHA-256, [291](clrs-11-3.md#b87)
 
 <a id="b103"></a>
 
-SHORTEST-PATH, [1045](clrs-34.md#b11)
+SHORTEST-PATH, [1045](clrs-34.md#b17)
 
 <a id="b104"></a>
 
@@ -744,7 +744,7 @@ Gabow 缩放算法，[641](clrs-22-problems.md#b18) 思考题
 
 <a id="b185"></a>
 
-SLOW-APSP, [652](clrs-23-1.md#b32)
+SLOW-APSP, [652](clrs-23-1.md#b33)
 
 <a id="b186"></a>
 
@@ -1108,7 +1108,7 @@ SRPT（最短剩余处理时间），[816](clrs-27-problems.md#b1) 思考题
 
 <a id="b276"></a>
 
-STACK-EMPTY, [255](clrs-10-1.md#b17)
+STACK-EMPTY, [255](clrs-10-1.md#b23)
 
 <a id="b277"></a>
 
@@ -1308,7 +1308,7 @@ STRONGLY-CONNECTED-COMPONENTS, [577](clrs-20-5.md#b2)
 
 <a id="b326"></a>
 
-SUBSET-SUM, [1092](clrs-34-5.md#b90)
+SUBSET-SUM, [1092](clrs-34-5.md#b93)
 
 <a id="b327"></a>
 
@@ -1396,7 +1396,7 @@ SUBSET-SUM, [1092](clrs-34-5.md#b90)
 
 <a id="b348"></a>
 
-SUCCESSOR, [250](clrs-part-iii.md#b3)
+SUCCESSOR, [250](clrs-part-iii.md#b23)
 
 <a id="b349"></a>
 

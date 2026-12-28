@@ -1,6 +1,6 @@
 # Chapter 4 overview
 
-原版第 40–42 页 · [中文](../zh/clrs-sup-1-l-4-1.md) · [目录](../目录.md)
+Source pages 40–42 · [中文](../zh/clrs-sup-1-l-4-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

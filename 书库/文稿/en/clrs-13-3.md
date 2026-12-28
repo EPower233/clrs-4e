@@ -1,12 +1,12 @@
 # 13.3 Insertion
 
-原版第 451–461 页 · [中文](../zh/clrs-13-3.md) · [目录](../目录.md)
+Source pages 451–461 · [中文](../zh/clrs-13-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 13.3 插入 · 第 192 页
 
 <a id="b0"></a>
 
-In order to insert a node into a red-black tree with <em>n</em> internal nodes in <em>O</em>(lg <em>n</em>) time and maintain the red-black properties, we’ll need to slightly modify the TREE-INSERT procedure on page 321. The procedure RB-INSERT starts by inserting node <em>z</em> into the tree <em>T</em> as if it were an ordinary binary search tree, and then it colors <em>z</em> red. ([Exercise 13.3-1](clrs-13-3.md#b49) asks you to explain why to make node <em>z</em> red rather than black.) To guarantee that the red-black properties are preserved, an auxiliary procedure RB-INSERT-FIXUP on the facing page recolors nodes and performs rotations. The call RB-INSERT(<em>T</em>, <em>z</em>) inserts node <em>z</em>, whose <em>key</em> is assumed to have already been filled in, into the red-black tree <em>T</em>.
+In order to insert a node into a red-black tree with <em>n</em> internal nodes in <em>O</em>(lg <em>n</em>) time and maintain the red-black properties, we’ll need to slightly modify the [TREE-INSERT](clrs-12-3.md#b3) procedure. The procedure RB-INSERT starts by inserting node <em>z</em> into the tree <em>T</em> as if it were an ordinary binary search tree, and then it colors <em>z</em> red. ([Exercise 13.3-1](clrs-13-3.md#b49) asks you to explain why to make node <em>z</em> red rather than black.) To guarantee that the red-black properties are preserved, an auxiliary procedure [RB-INSERT-FIXUP](clrs-13-3.md#b3) recolors nodes and performs rotations. The call RB-INSERT(<em>T</em>, <em>z</em>) inserts node <em>z</em>, whose <em>key</em> is assumed to have already been filled in, into the red-black tree <em>T</em>.
 
 <a id="b1"></a>
 
@@ -77,7 +77,7 @@ To understand how RB-INSERT-FIXUP works, let’s examine the code in three major
 
 <a id="b5"></a>
 
-In describing the structure of a red-black tree, we’ll often need to refer to the sibling of a node’s parent. We use the term <strong><em>uncle</em></strong> for such a node.<sup>1</sup> [Figure 13.4](clrs-13-3.md#b13) shows how RB-INSERT-FIXUP operates on a sample red-black tree, with cases depending in part on the colors of a node, its parent, and its uncle.
+In describing the structure of a red-black tree, we’ll often need to refer to the sibling of a node’s parent. We use the term <strong><em>uncle</em></strong> for such a node.[<sup>1</sup>](clrs-13-notes.md#b6) [Figure 13.4](clrs-13-3.md#b13) shows how RB-INSERT-FIXUP operates on a sample red-black tree, with cases depending in part on the colors of a node, its parent, and its uncle.
 
 <a id="b6"></a>
 

@@ -1,12 +1,12 @@
 # 20.3 Depth-first search
 
-原版第 736–746 页 · [中文](../zh/clrs-20-3.md) · [目录](../目录.md)
+Source pages 736–746 · [中文](../zh/clrs-20-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 22.3 深度优先搜索 · 第 363 页
 
 <a id="b0"></a>
 
-As its name implies, depth-first search searches “deeper” in the graph whenever possible. Depth-first search explores edges out of the most recently discovered vertex <em>v</em> that still has unexplored edges leaving it. Once all of <em>v</em>’s edges have been explored, the search “backtracks” to explore edges leaving the vertex from which <em>v</em> was discovered. This process continues until all vertices that are reachable from the original source vertex have been discovered. If any undiscovered vertices remain, then depth-first search selects one of them as a new source, repeating the search from that source. The algorithm repeats this entire process until it has discovered every vertex.<sup>3</sup>
+As its name implies, depth-first search searches “deeper” in the graph whenever possible. Depth-first search explores edges out of the most recently discovered vertex <em>v</em> that still has unexplored edges leaving it. Once all of <em>v</em>’s edges have been explored, the search “backtracks” to explore edges leaving the vertex from which <em>v</em> was discovered. This process continues until all vertices that are reachable from the original source vertex have been discovered. If any undiscovered vertices remain, then depth-first search selects one of them as a new source, repeating the search from that source. The algorithm repeats this entire process until it has discovered every vertex.[<sup>3</sup>](clrs-20-notes.md#b6)
 
 <a id="b1"></a>
 
@@ -30,7 +30,7 @@ Besides creating a depth-first forest, depth-first search also <strong><em>times
 
 <a id="b6"></a>
 
-The procedure DFS on the facing page records when it discovers vertex <em>u</em> in the attribute <em>u</em><em>.</em><em>d</em> and when it finishes vertex <em>u</em> in the attribute <em>u</em><em>.</em><em>f</em>. These timestamps are integers between 1 and 2 |<em>V</em>|, since there is one discovery event and one finishing event for each of the |<em>V</em>| vertices. For every vertex <em>u</em>,
+The procedure [DFS](clrs-20-3.md#b9) records when it discovers vertex <em>u</em> in the attribute <em>u</em><em>.</em><em>d</em> and when it finishes vertex <em>u</em> in the attribute <em>u</em><em>.</em><em>f</em>. These timestamps are integers between 1 and 2 |<em>V</em>|, since there is one discovery event and one finishing event for each of the |<em>V</em>| vertices. For every vertex <em>u</em>,
 
 <a id="b7"></a>
 

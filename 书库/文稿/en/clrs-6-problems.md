@@ -1,6 +1,6 @@
 # Problems
 
-原版第 251–252 页 · [中文](../zh/clrs-6-problems.md) · [目录](../目录.md)
+Source pages 251–252 · [中文](../zh/clrs-6-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -10,7 +10,7 @@
 
 <a id="b1"></a>
 
-One way to build a heap is by repeatedly calling MAX-HEAP-INSERT to insert the elements into the heap. Consider the procedure BUILD-MAX-HEAP′ on the facing page. It assumes that the objects being inserted are just the heap elements.
+One way to build a heap is by repeatedly calling MAX-HEAP-INSERT to insert the elements into the heap. Consider the procedure [BUILD-MAX-HEAP′](clrs-6-problems.md#b2). It assumes that the objects being inserted are just the heap elements.
 
 <a id="b2"></a>
 

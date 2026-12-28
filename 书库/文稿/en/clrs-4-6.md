@@ -1,12 +1,12 @@
 # ★ 4.6 Proof of the continuous master theorem
 
-原版第 160–170 页 · [中文](../zh/clrs-4-6.md) · [目录](../目录.md)
+Source pages 160–170 · [中文](../zh/clrs-4-6.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 4.6 证明主定理 · 第 69 页
 
 <a id="b0"></a>
 
-Proving the master theorem ([Theorem 4.1](clrs-4-5.md#b8)) in its full generality, especially dealing with the knotty technical issue of floors and ceilings, is beyond the scope of this book. This section, however, states and proves a variant of the master theorem, called the <strong><em>continuous master theorem</em></strong><sup>1</sup> in which the master recurrence (4.17) is defined over sufficiently large positive real numbers. The proof of this version, uncomplicated by floors and ceilings, contains the main ideas needed to understand how master recurrences behave. [Section 4.7](clrs-4-7.md) discusses floors and ceilings in divide-and-conquer recurrences at greater length, presenting sufficient conditions for them not to affect the asymptotic solutions.
+Proving the master theorem ([Theorem 4.1](clrs-4-5.md#b8)) in its full generality, especially dealing with the knotty technical issue of floors and ceilings, is beyond the scope of this book. This section, however, states and proves a variant of the master theorem, called the <strong><em>continuous master theorem</em></strong>[<sup>1</sup>](clrs-4-notes.md#b7) in which the master recurrence (4.17) is defined over sufficiently large positive real numbers. The proof of this version, uncomplicated by floors and ceilings, contains the main ideas needed to understand how master recurrences behave. [Section 4.7](clrs-4-7.md) discusses floors and ceilings in divide-and-conquer recurrences at greater length, presenting sufficient conditions for them not to affect the asymptotic solutions.
 
 <a id="b1"></a>
 

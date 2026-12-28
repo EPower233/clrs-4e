@@ -1,6 +1,6 @@
 # Solution to Exercise 15.3-6
 
-原版第 408 页 · [中文](../zh/clrs-sup-2-s-15-3-6.md) · [目录](../目录.md)
+Source page 408 · [中文](../zh/clrs-sup-2-s-15-3-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

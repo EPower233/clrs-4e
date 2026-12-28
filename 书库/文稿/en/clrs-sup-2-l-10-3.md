@@ -1,6 +1,6 @@
 # Linked lists
 
-原版第 224–228 页 · [中文](../zh/clrs-sup-2-l-10-3.md) · [目录](../目录.md)
+Source pages 224–228 · [中文](../zh/clrs-sup-2-l-10-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

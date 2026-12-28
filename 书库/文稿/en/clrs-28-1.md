@@ -1,6 +1,6 @@
 # 28.1 Solving systems of linear equations
 
-原版第 1061–1077 页 · [中文](../zh/clrs-28-1.md) · [目录](../目录.md)
+Source pages 1061–1077 · [中文](../zh/clrs-28-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 28.1 求解线性方程组 · 第 492 页
 
@@ -238,7 +238,7 @@ $$
 
 <a id="b56"></a>
 
-Given <em>P</em>, <em>L</em>, <em>U</em>, and <em>b</em>, the procedure LUP-SOLVE on the next page solves for <em>x</em> by combining forward and back substitution. The permutation matrix <em>P</em> is represented by the array <em>π</em>. The procedure first solves for <em>y</em> using forward substitution in lines 2–3, and then it solves for <em>x</em> using backward substitution in lines 4–5. Since the summation within each of the <strong>for</strong> loops includes an implicit loop, the running time is Θ(<em>n</em><sup>2</sup>).
+Given <em>P</em>, <em>L</em>, <em>U</em>, and <em>b</em>, the procedure [LUP-SOLVE](clrs-28-1.md#b59) solves for <em>x</em> by combining forward and back substitution. The permutation matrix <em>P</em> is represented by the array <em>π</em>. The procedure first solves for <em>y</em> using forward substitution in lines 2–3, and then it solves for <em>x</em> using backward substitution in lines 4–5. Since the summation within each of the <strong>for</strong> loops includes an implicit loop, the running time is Θ(<em>n</em><sup>2</sup>).
 
 <a id="b57"></a>
 

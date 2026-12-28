@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1420–1422 页 · [中文](../zh/clrs-34-notes.md) · [目录](../目录.md)
+Source pages 1420–1422 · [中文](../zh/clrs-34-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

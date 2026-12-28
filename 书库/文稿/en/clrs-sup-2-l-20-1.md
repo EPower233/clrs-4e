@@ -1,6 +1,6 @@
 # Graph representation
 
-原版第 484–486 页 · [中文](../zh/clrs-sup-2-l-20-1.md) · [目录](../目录.md)
+Source pages 484–486 · [中文](../zh/clrs-sup-2-l-20-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

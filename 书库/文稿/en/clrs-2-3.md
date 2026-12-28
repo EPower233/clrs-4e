@@ -1,6 +1,6 @@
 # 2.3 Designing algorithms
 
-原版第 64–78 页 · [中文](../zh/clrs-2-3.md) · [目录](../目录.md)
+Source pages 64–78 · [中文](../zh/clrs-2-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 2.3 设计算法 · 第 30 页
 
@@ -42,7 +42,7 @@ The <strong><em>merge sort</em></strong> algorithm closely follows the divide-an
 
 <a id="b9"></a>
 
-<strong>Divide</strong> the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] to be sorted into two adjacent subarrays, each of half the size. To do so, compute the midpoint <em>q</em> of <em>A</em>\[<em>p</em> : <em>r</em>\] (taking the average of <em>p</em> and <em>r</em>), and divide <em>A</em>\[<em>p</em> : <em>r</em>\] into subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\].
+<strong>Divide</strong> the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] to be sorted into two adjacent subarrays, each roughly half the size. To do so, compute the midpoint <em>q</em> of <em>A</em>\[<em>p</em> : <em>r</em>\] (rounding down the average of <em>p</em> and <em>r</em>), and divide <em>A</em>\[<em>p</em> : <em>r</em>\] into subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\].
 
 <a id="b10"></a>
 
@@ -58,7 +58,7 @@ The recursion “bottoms out”—it reaches the base case—when the subarray <
 
 <a id="b13"></a>
 
-The key operation of the merge sort algorithm occurs in the “combine” step, which merges two adjacent, sorted subarrays. The merge operation is performed by the auxiliary procedure MERGE(<em>A</em>, <em>p</em>, <em>q</em>, <em>r</em>) on the following page, where <em>A</em> is an array and <em>p</em>, <em>q</em>, and <em>r</em> are indices into the array such that <em>p</em> ≤ <em>q</em> &lt; <em>r</em>. The procedure assumes that the adjacent subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] were already recursively sorted. It <strong><em>merges</em></strong> the two sorted subarrays to form a single sorted subarray that replaces the current subarray <em>A</em>\[<em>p</em> : <em>r</em>\].
+The key operation of the merge sort algorithm occurs in the “combine” step, which merges two adjacent, sorted subarrays. The merge operation is performed by the auxiliary procedure [MERGE](clrs-2-3.md#b17)(<em>A</em>, <em>p</em>, <em>q</em>, <em>r</em>), where <em>A</em> is an array and <em>p</em>, <em>q</em>, and <em>r</em> are indices into the array such that <em>p</em> ≤ <em>q</em> &lt; <em>r</em>. The procedure assumes that the adjacent subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] were already recursively sorted. It <strong><em>merges</em></strong> the two sorted subarrays to form a single sorted subarray that replaces the current subarray <em>A</em>\[<em>p</em> : <em>r</em>\].
 
 <a id="b14"></a>
 
@@ -70,7 +70,7 @@ Let’s think about how long it takes to merge two sorted piles of cards. Each b
 
 <a id="b16"></a>
 
-In detail, the MERGE procedure works as follows. It copies the two subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] into temporary arrays <em>L</em> and <em>R</em> (“left” and “right”), and then it merges the values in <em>L</em> and <em>R</em> back into <em>A</em>\[<em>p</em> : <em>r</em>\]. Lines 1 and 2 compute the lengths <em>n</em><sub><em>L</em></sub> and <em>n</em><sub><em>R</em></sub> of the subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\], respectively. Then line 3 creates arrays <em>L</em>\[0 : <em>n</em><sub><em>L</em></sub> – 1\] and <em>R</em>\[0 : <em>n</em><sub><em>R</em></sub> – 1\] with respective lengths <em>n</em><sub><em>L</em></sub> and <em>n</em><sub><em>R</em></sub>.<sup>12</sup> The <strong>for</strong> loop of lines 4–5 copies the subarray <em>A</em>\[<em>p</em> : <em>q</em>\] into <em>L</em>, and the <strong>for</strong> loop of lines 6–7 copies the subarray <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] into <em>R</em>.
+In detail, the MERGE procedure works as follows. It copies the two subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] into temporary arrays <em>L</em> and <em>R</em> (“left” and “right”), and then it merges the values in <em>L</em> and <em>R</em> back into <em>A</em>\[<em>p</em> : <em>r</em>\]. Lines 1 and 2 compute the lengths <em>n</em><sub><em>L</em></sub> and <em>n</em><sub><em>R</em></sub> of the subarrays <em>A</em>\[<em>p</em> : <em>q</em>\] and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\], respectively. Then line 3 creates arrays <em>L</em>\[0 : <em>n</em><sub><em>L</em></sub> – 1\] and <em>R</em>\[0 : <em>n</em><sub><em>R</em></sub> – 1\] with respective lengths <em>n</em><sub><em>L</em></sub> and <em>n</em><sub><em>R</em></sub>.[<sup>12</sup>](clrs-2-notes.md#b16) The <strong>for</strong> loop of lines 4–5 copies the subarray <em>A</em>\[<em>p</em> : <em>q</em>\] into <em>L</em>, and the <strong>for</strong> loop of lines 6–7 copies the subarray <em>A</em>\[<em>q</em> + 1 : <em>r</em>\] into <em>R</em>.
 
 <a id="b17"></a>
 
@@ -86,7 +86,7 @@ MERGE(A, p, q, r)
  8  i = 0   // i indexes the smallest remaining element in L
  9  j = 0   // j indexes the smallest remaining element in R
 10  k = p   // k indexes the location in A to fill
-11  // As long as each of the arrays L and R contains an unmerged element, // copy the smallest unmerged element back into A[p : r].
+11  // As long as each of the arrays L and R contains an unmerged element, copy the smallest unmerged element back into A[p : r].
 12  while i < n_{L} and j < n_{R}
 13      if L[i] ≤ R[j]
 14          A[k] = L[i]
@@ -94,7 +94,7 @@ MERGE(A, p, q, r)
 16      else A[k] = R[j]
 17          j = j + 1
 18      k = k + 1
-19  // Having gone through one of L and R entirely, copy the // remainder of the other to the end of A[p : r].
+19  // Having gone through one of L and R entirely, copy the remainder of the other to the end of A[p : r].
 20  while i < n_{L}
 21      A[k] = L[i]
 22      i = i + 1
@@ -115,17 +115,17 @@ Lines 8–18, illustrated in [Figure 2.3](clrs-2-3.md#b19), perform the basic st
 
 <a id="b20"></a>
 
-<strong>[Figure 2.3](clrs-2-3.md#b19)</strong> The operation of the <strong>while</strong> loop in lines 8–18 in the call MERGE(<em>A</em>, 9, 12, 16), when the subarray <em>A</em>\[9 : 16\] contains the values 〈2, 4, 6, 7, 1, 2, 3, 5〉. After allocating and copying into the arrays <em>L</em> and <em>R</em>, the array <em>L</em> contains 〈2, 4, 6, 7〉, and the array <em>R</em> contains 〈1, 2, 3, 5〉. Tan positions in <em>A</em> contain their final values, and tan positions in <em>L</em> and <em>R</em> contain values that have yet to be copied back into <em>A</em>. Taken together, the tan positions always comprise the values originally in <em>A</em>\[9 : 16\]. Blue positions in <em>A</em> contain values that will be copied over, and dark positions in <em>L</em> and <em>R</em> contain values that have already been copied back into <em>A</em>. <strong>(a)–(g)</strong> The arrays <em>A</em>, <em>L</em>, and <em>R</em>, and their respective indices <em>k</em>, <em>i</em>, and <em>j</em> prior to each iteration of the loop of lines 12–18. At the point in part (g), all values in <em>R</em> have been copied back into <em>A</em> (indicated by <em>j</em> equaling the length of <em>R</em>), and so the <strong>while</strong> loop in lines 12–18 terminates. <strong>(h)</strong> The arrays and indices at termination. The <strong>while</strong> loops of lines 20–23 and 24–27 copied back into <em>A</em> the remaining values in <em>L</em> and <em>R</em>, which are the largest values originally in <em>A</em>\[9 : 16\]. Here, lines 20– 23 copied <em>L</em>\[2 : 3\] into <em>A</em>\[15 : 16\], and because all values in <em>R</em> had already been copied back into <em>A</em>, the <strong>while</strong> loop of lines 24–27 iterated 0 times. At this point, the subarray in <em>A</em>\[9 : 16\] is sorted.
+<strong>[Figure 2.3](clrs-2-3.md#b19)</strong> Initialization in lines 8–10 and the operation of the <strong>while</strong> loop in lines 12–18 in the call [MERGE](clrs-2-3.md#b17)(<em>A</em>, 9, 12, 16), when the subarray <em>A</em>\[9 : 16\] contains the values 〈2, 4, 6, 7, 1, 2, 3, 5〉. After allocating and copying into the arrays <em>L</em> and <em>R</em>, the array <em>L</em> contains 〈2, 4, 6, 7〉, and the array <em>R</em> contains 〈1, 2, 3, 5〉. Tan positions in <em>A</em> contain their final values, and tan positions in <em>L</em> and <em>R</em> contain values that have yet to be copied back into <em>A</em>. Taken together, the tan positions always comprise the values originally in <em>A</em>\[9 : 16\]. Blue positions in <em>A</em> contain values that will be copied over, and dark positions in <em>L</em> and <em>R</em> contain values that have already been copied back into <em>A</em>. <strong>(a)–(g)</strong> The arrays <em>A</em>, <em>L</em>, and <em>R</em>, and their respective indices <em>k</em>, <em>i</em>, and <em>j</em> prior to each iteration of the loop of lines 12–18. At the point in part (g), all values in <em>R</em> have been copied back into <em>A</em> (indicated by <em>j</em> equaling the length of <em>R</em>), and so the <strong>while</strong> loop in lines 12–18 terminates. <strong>(h)</strong> The arrays and indices at termination. The <strong>while</strong> loops of lines 20–23 and 24–27 copied back into <em>A</em> the remaining values in <em>L</em> and <em>R</em>, which are the largest values originally in <em>A</em>\[9 : 16\]. Here, lines 20–23 copied <em>L</em>\[2 : 3\] into <em>A</em>\[15 : 16\], and because all values in <em>R</em> had already been copied back into <em>A</em>, the <strong>while</strong> loop of lines 24–27 iterated 0 times. At this point, the subarray in <em>A</em>\[9 : 16\] is sorted.
 
 > 校注　原书图 2.3(c) 将 R\[0\] 标为蓝色。此时 R\[0\] 的值 1 已写回 A\[9\]，j 已移到 1。这里按图例改为深色，与 (b)、(d) 保持一致。
 
 <a id="b21"></a>
 
-To see that the MERGE procedure runs in Θ(<em>n</em>) time, where <em>n</em> = <em>r</em> – <em>p</em> + 1,<sup>13</sup> observe that each of lines 1–3 and 8–10 takes constant time, and the <strong>for</strong> loops of lines 4–7 take Θ(<em>n</em><sub><em>L</em></sub> + <em>n</em><sub><em>R</em></sub>) = Θ(<em>n</em>) time.<sup>14</sup> To account for the three <strong>while</strong> loops of lines 12–18, 20–23, and 24–27, observe that each iteration of these loops copies exactly one value from <em>L</em> or <em>R</em> back into <em>A</em> and that every value is copied back into <em>A</em> exactly once. Therefore, these three loops together make a total of <em>n</em> iterations. Since each iteration of each of the three loops takes constant time, the total time spent in these three loops is Θ(<em>n</em>).
+To see that the MERGE procedure runs in Θ(<em>n</em>) time, where <em>n</em> = <em>r</em> – <em>p</em> + 1,[<sup>13</sup>](clrs-2-notes.md#b17) observe that each of lines 1–3 and 8–10 takes constant time, and the <strong>for</strong> loops of lines 4–7 take Θ(<em>n</em><sub><em>L</em></sub> + <em>n</em><sub><em>R</em></sub>) = Θ(<em>n</em>) time.[<sup>14</sup>](clrs-2-notes.md#b18) To account for the three <strong>while</strong> loops of lines 12–18, 20–23, and 24–27, observe that each iteration of these loops copies exactly one value from <em>L</em> or <em>R</em> back into <em>A</em> and that every value is copied back into <em>A</em> exactly once. Therefore, these three loops together make a total of <em>n</em> iterations. Since each iteration of each of the three loops takes constant time, the total time spent in these three loops is Θ(<em>n</em>).
 
 <a id="b22"></a>
 
-We can now use the MERGE procedure as a subroutine in the merge sort algorithm. The procedure MERGE-SORT(<em>A</em>, <em>p</em>, <em>r</em>) on the facing page sorts the elements in the subarray <em>A</em>\[<em>p</em> : <em>r</em>\]. If <em>p</em> equals <em>r</em>, the subarray has just 1 element and is therefore already sorted. Otherwise, we must have <em>p</em> &lt; <em>r</em>, and MERGE-SORT runs the divide, conquer, and combine steps. The divide step simply computes an index <em>q</em> that partitions <em>A</em>\[<em>p</em> : <em>r</em>\] into two adjacent subarrays: <em>A</em>\[<em>p</em> : <em>q</em>\], containing ⌈<em>n</em>/2⌉ elements, and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\], containing ⌊<em>n</em>/2⌋ elements.<sup>15</sup> The initial call MERGE-SORT(<em>A,</em> 1, <em>n</em>) sorts the entire array <em>A</em>\[1 : <em>n</em>\].
+We can now use the MERGE procedure as a subroutine in the merge sort algorithm. The procedure [MERGE-SORT](clrs-2-3.md#b24)(<em>A</em>, <em>p</em>, <em>r</em>) sorts the elements in the subarray <em>A</em>\[<em>p</em> : <em>r</em>\]. If <em>p</em> equals <em>r</em>, the subarray has just 1 element and is therefore already sorted. Otherwise, we must have <em>p</em> &lt; <em>r</em>, and MERGE-SORT runs the divide, conquer, and combine steps. The divide step simply computes an index <em>q</em> that partitions <em>A</em>\[<em>p</em> : <em>r</em>\] into two adjacent subarrays: <em>A</em>\[<em>p</em> : <em>q</em>\], containing ⌈<em>n</em>/2⌉ elements, and <em>A</em>\[<em>q</em> + 1 : <em>r</em>\], containing ⌊<em>n</em>/2⌋ elements.[<sup>15</sup>](clrs-2-notes.md#b19) The initial call MERGE-SORT(<em>A,</em> 1, <em>n</em>) sorts the entire array <em>A</em>\[1 : <em>n</em>\].
 
 <a id="b23"></a>
 
@@ -154,7 +154,7 @@ When an algorithm contains a recursive call, you can often describe its running 
 
 <a id="b27"></a>
 
-A recurrence for the running time of a divide-and-conquer algorithm falls out from the three steps of the basic method. As we did for insertion sort, let <em>T</em> (<em>n</em>) be the worst-case running time on a problem of size <em>n</em>. If the problem size is small enough, say <em>n</em> &lt; <em>n</em><sub>0</sub> for some constant <em>n</em><sub>0</sub> &gt; 0, the straightforward solution takes constant time, which we write as Θ(1).<sup>16</sup> Suppose that the division of the problem yields <em>a</em> subproblems, each with size <em>n</em>/<em>b</em>, that is, 1/<em>b</em> the size of the original. For merge sort, both <em>a</em> and <em>b</em> are 2, but we’ll see other divide-and-conquer algorithms in which <em>a</em> ≠ <em>b</em>. It takes <em>T</em> (<em>n</em>/<em>b</em>) time to solve one subproblem of size <em>n</em>/<em>b</em>, and so it takes <em>aT</em> (<em>n</em>/<em>b</em>) time to solve all <em>a</em> of them. If it takes <em>D</em>(<em>n</em>) time to divide the problem into subproblems and <em>C</em>(<em>n</em>) time to combine the solutions to the subproblems into the solution to the original problem, we get the recurrence
+A recurrence for the running time of a divide-and-conquer algorithm falls out from the three steps of the basic method. As we did for insertion sort, let <em>T</em> (<em>n</em>) be the worst-case running time on a problem of size <em>n</em>. If the problem size is small enough, say <em>n</em> &lt; <em>n</em><sub>0</sub> for some constant <em>n</em><sub>0</sub> &gt; 0, the straightforward solution takes constant time, which we write as Θ(1).[<sup>16</sup>](clrs-2-notes.md#b20) Suppose that the division of the problem yields <em>a</em> subproblems, each with size <em>n</em>/<em>b</em>, that is, 1/<em>b</em> the size of the original. For merge sort, both <em>a</em> and <em>b</em> are 2, but we’ll see other divide-and-conquer algorithms in which <em>a</em> ≠ <em>b</em>. It takes <em>T</em> (<em>n</em>/<em>b</em>) time to solve one subproblem of size <em>n</em>/<em>b</em>, and so it takes <em>aT</em> (<em>n</em>/<em>b</em>) time to solve all <em>a</em> of them. If it takes <em>D</em>(<em>n</em>) time to divide the problem into subproblems and <em>C</em>(<em>n</em>) time to combine the solutions to the subproblems into the solution to the original problem, we get the recurrence
 
 <a id="b28"></a>
 
@@ -172,7 +172,7 @@ $$
 
 <a id="b31"></a>
 
-<strong>[Figure 2.4](clrs-2-3.md#b30)</strong> The operation of merge sort on the array <em>A</em> with length 8 that initially contains the sequence 〈12, 3, 7, 9, 14, 6, 11, 2〉. The indices <em>p</em>, <em>q</em>, and <em>r</em> into each subarray appear above their values. Numbers in italics indicate the order in which the MERGE-SORT and MERGE procedures are called following the initial call of MERGE-SORT(<em>A,</em> 1, 8).
+<strong>[Figure 2.4](clrs-2-3.md#b30)</strong> The operation of [merge sort](clrs-2-3.md#b24) on the array <em>A</em> with length 8 that initially contains the sequence 〈12, 3, 7, 9, 14, 6, 11, 2〉. The indices <em>p</em>, <em>q</em>, and <em>r</em> into each subarray appear above their values. Numbers in italics indicate the order in which the MERGE-SORT and MERGE procedures are called following the initial call of MERGE-SORT(<em>A,</em> 1, 8).
 
 <a id="b32"></a>
 
@@ -218,11 +218,11 @@ $$
 
 <a id="b42"></a>
 
-[Chapter 4](clrs-4.md) presents the “master theorem,” which shows that <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>).<sup>17</sup> Compared with insertion sort, whose worst-case running time is Θ(<em>n</em><sup>2</sup>), merge sort trades away a factor of <em>n</em> for a factor of lg <em>n</em>. Because the logarithm function grows more slowly than any linear function, that’s a good trade. For large enough inputs, merge sort, with its Θ(<em>n</em> lg <em>n</em>) worst-case running time, outperforms insertion sort, whose worst-case running time is Θ(<em>n</em><sup>2</sup>).
+[Chapter 4](clrs-4.md) presents the “master theorem,” which shows that <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>).[<sup>17</sup>](clrs-2-notes.md#b21) Compared with insertion sort, whose worst-case running time is Θ(<em>n</em><sup>2</sup>), merge sort trades away a factor of <em>n</em> for a factor of lg <em>n</em>. Because the logarithm function grows more slowly than any linear function, that’s a good trade. For large enough inputs, merge sort, with its Θ(<em>n</em> lg <em>n</em>) worst-case running time, outperforms insertion sort, whose worst-case running time is Θ(<em>n</em><sup>2</sup>).
 
 <a id="b43"></a>
 
-We do not need the master theorem, however, to understand intuitively why the solution to recurrence (2.3) is <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>). For simplicity, assume that <em>n</em> is an exact power of 2 and that the implicit base case is <em>n</em> = 1. Then recurrence (2.3) is essentially
+We do not need the master theorem, however, to understand intuitively why the solution to recurrence [(2.3)](clrs-2-3.md#b41) is <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>). For simplicity, assume that <em>n</em> is an exact power of 2 and that the implicit base case is <em>n</em> = 1. Then recurrence [(2.3)](clrs-2-3.md#b41) is essentially
 
 <a id="b44"></a>
 
@@ -232,11 +232,11 @@ $$
 
 <a id="b45"></a>
 
-where the constant <em>c</em><sub>1</sub> &gt; 0 represents the time required to solve a problem of size 1, and <em>c</em><sub>2</sub> &gt; 0 is the time per array element of the divide and combine steps.<sup>18</sup>
+where the constant <em>c</em><sub>1</sub> &gt; 0 represents the time required to solve a problem of size 1, and <em>c</em><sub>2</sub> &gt; 0 is the time per array element of the divide and combine steps.[<sup>18</sup>](clrs-2-notes.md#b22)
 
 <a id="b46"></a>
 
-[Figure 2.5](clrs-2-3.md#b49) illustrates one way of figuring out the solution to recurrence (2.4). Part (a) of the figure shows <em>T</em> (<em>n</em>), which part (b) expands into an equivalent tree representing the recurrence. The <em>c</em><sub>2</sub><em>n</em> term denotes the cost of dividing and combining at the top level of recursion, and the two subtrees of the root are the two smaller recurrences <em>T</em> (<em>n</em>/2). Part (c) shows this process carried one step further by expanding <em>T</em> (<em>n</em>/2). The cost for dividing and combining at each of the two nodes at the second level of recursion is <em>c</em><sub>2</sub><em>n</em>/2. Continue to expand each node in the tree by breaking it into its constituent parts as determined by the recurrence, until the problem sizes get down to 1, each with a cost of <em>c</em><sub>1</sub>. Part (d) shows the resulting <strong><em>recursion tree</em></strong>.
+[Figure 2.5](clrs-2-3.md#b49) illustrates one way of figuring out the solution to recurrence [(2.4)](clrs-2-3.md#b44). Part (a) of the figure shows <em>T</em> (<em>n</em>), which part (b) expands into an equivalent tree representing the recurrence. The <em>c</em><sub>2</sub><em>n</em> term denotes the cost of dividing and combining at the top level of recursion, and the two subtrees of the root are the two smaller recurrences <em>T</em> (<em>n</em>/2). Part (c) shows this process carried one step further by expanding <em>T</em> (<em>n</em>/2). The cost for dividing and combining at each of the two nodes at the second level of recursion is <em>c</em><sub>2</sub><em>n</em>/2. Continue to expand each node in the tree by breaking it into its constituent parts as determined by the recurrence, until the problem sizes get down to 1, each with a cost of <em>c</em><sub>1</sub>. Part (d) shows the resulting <strong><em>recursion tree</em></strong>.
 
 <a id="b47"></a>
 
@@ -252,11 +252,11 @@ The total number of levels of the recursion tree in [Figure 2.5](clrs-2-3.md#b49
 
 <a id="b50"></a>
 
-<strong>[Figure 2.5](clrs-2-3.md#b49)</strong> How to construct a recursion tree for the recurrence (2.4). Part <strong>(a)</strong> shows <em>T</em> (<em>n</em>), which progressively expands in <strong>(b)–(d)</strong> to form the recursion tree. The fully expanded tree in part (d) has lg <em>n</em> + 1 levels. Each level above the leaves contributes a total cost of <em>c</em><sub>2</sub><em>n</em>, and the leaf level contributes <em>c</em><sub>1</sub><em>n</em>. The total cost, therefore, is <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>).
+<strong>[Figure 2.5](clrs-2-3.md#b49)</strong> How to construct a recursion tree for the recurrence [(2.4)](clrs-2-3.md#b44). Part <strong>(a)</strong> shows <em>T</em> (<em>n</em>), which progressively expands in <strong>(b)–(d)</strong> to form the recursion tree. The fully expanded tree in part (d) has lg <em>n</em> + 1 levels. Each level above the leaves contributes a total cost of <em>c</em><sub>2</sub><em>n</em>, and the leaf level contributes <em>c</em><sub>1</sub><em>n</em>. The total cost, therefore, is <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>).
 
 <a id="b51"></a>
 
-To compute the total cost represented by the recurrence (2.4), simply add up the costs of all the levels. The recursion tree has lg <em>n</em> + 1 levels. The levels above the leaves each cost <em>c</em><sub>2</sub><em>n</em>, and the leaf level costs <em>c</em><sub>1</sub><em>n</em>, for a total cost of <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>).
+To compute the total cost represented by the recurrence [(2.4)](clrs-2-3.md#b44), simply add up the costs of all the levels. The recursion tree has lg <em>n</em> + 1 levels. The levels above the leaves each cost <em>c</em><sub>2</sub><em>n</em>, and the leaf level costs <em>c</em><sub>1</sub><em>n</em>, for a total cost of <em>c</em><sub>2</sub><em>n</em> lg <em>n</em> + <em>c</em><sub>1</sub><em>n</em> = Θ(<em>n</em> lg <em>n</em>).
 
 <a id="b52"></a>
 

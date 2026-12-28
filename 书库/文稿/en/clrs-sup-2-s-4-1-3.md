@@ -1,6 +1,6 @@
 # Solution to Exercise 4.1-3
 
-原版第 80 页 · [中文](../zh/clrs-sup-2-s-4-1-3.md) · [目录](../目录.md)
+Source page 80 · [中文](../zh/clrs-sup-2-s-4-1-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

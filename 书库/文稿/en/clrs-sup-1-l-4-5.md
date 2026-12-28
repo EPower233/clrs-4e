@@ -1,6 +1,6 @@
 # Master method
 
-原版第 52–54 页 · [中文](../zh/clrs-sup-1-l-4-5.md) · [目录](../目录.md)
+Source pages 52–54 · [中文](../zh/clrs-sup-1-l-4-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

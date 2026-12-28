@@ -1,6 +1,6 @@
 # Solution to Problem 6-2
 
-原版第 146–147 页 · [中文](../zh/clrs-sup-2-s-6-2.md) · [目录](../目录.md)
+Source pages 146–147 · [中文](../zh/clrs-sup-2-s-6-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

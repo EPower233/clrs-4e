@@ -1,6 +1,6 @@
 # The heapsort algorithm
 
-原版第 67–68 页 · [中文](../zh/clrs-sup-1-l-6-5.md) · [目录](../目录.md)
+Source pages 67–68 · [中文](../zh/clrs-sup-1-l-6-5.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

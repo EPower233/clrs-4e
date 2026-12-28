@@ -1,6 +1,6 @@
 # Problems
 
-原版第 865–866 页 · [中文](../zh/clrs-23-problems.md) · [目录](../目录.md)
+Source pages 865–866 · [中文](../zh/clrs-23-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

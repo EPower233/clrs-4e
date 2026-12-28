@@ -1,6 +1,6 @@
 # 11.2 Hash tables
 
-原版第 371–380 页 · [中文](../zh/clrs-11-2.md) · [目录](../目录.md)
+Source pages 371–380 · [中文](../zh/clrs-11-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 11.2 散列表 · 第 157 页
 
@@ -10,7 +10,7 @@ The downside of direct addressing is apparent: if the universe <em>U</em> is lar
 
 <a id="b1"></a>
 
-When the set <em>K</em> of keys stored in a dictionary is much smaller than the universe <em>U</em> of all possible keys, a hash table requires much less storage than a direct-address table. Specifically, the storage requirement reduces to Θ(|<em>K</em>|) while maintaining the benefit that searching for an element in the hash table still requires only <em>O</em>(1) time. The catch is that this bound is for the <em>average-case time</em>,<sup>1</sup> whereas for direct addressing it holds for the <em>worst-case time</em>.
+When the set <em>K</em> of keys stored in a dictionary is much smaller than the universe <em>U</em> of all possible keys, a hash table requires much less storage than a direct-address table. Specifically, the storage requirement reduces to Θ(|<em>K</em>|) while maintaining the benefit that searching for an element in the hash table still requires only <em>O</em>(1) time. The catch is that this bound is for the <em>average-case time</em>,[<sup>1</sup>](clrs-11-notes.md#b4) whereas for direct addressing it holds for the <em>worst-case time</em>.
 
 <a id="b2"></a>
 
@@ -82,7 +82,7 @@ At a high level, you can think of hashing with chaining as a nonrecursive form o
 
 <a id="b19"></a>
 
-When collisions are resolved by chaining, the dictionary operations are straightforward to implement. They appear on the next page and use the linked-list procedures from [Section 10.2](clrs-10-2.md). The worst-case running time for insertion is <em>O</em>(1). The insertion procedure is fast in part because it assumes that the element <em>x</em> being inserted is not already present in the table. To enforce this assumption, you can search (at additional cost) for an element whose key is <em>x</em><em>.</em><em>key</em> before inserting. For searching, the worst-case running time is proportional to the length of the list. (We’ll analyze this operation more closely below.) Deletion takes <em>O</em>(1) time if the lists are doubly linked, as in [Figure 11.3](clrs-11-2.md#b14). (Since CHAINED-HASH-DELETE takes as input an element <em>x</em> and not its key <em>k</em>, no search is needed. If the hash table supports deletion, then its linked lists should be doubly linked in order to delete an item quickly. If the lists were only singly linked, then by [Exercise 10.2-1](clrs-10-2.md#b31), deletion could take time proportional to the length of the list. With singly linked lists, both deletion and searching would have the same asymptotic running times.)
+When collisions are resolved by chaining, the dictionary operations are straightforward to implement. The procedures for [insertion](clrs-11-2.md#b20), [search](clrs-11-2.md#b21), and [deletion](clrs-11-2.md#b22) use the linked-list procedures from [Section 10.2](clrs-10-2.md). The worst-case running time for insertion is <em>O</em>(1). The insertion procedure is fast in part because it assumes that the element <em>x</em> being inserted is not already present in the table. To enforce this assumption, you can search (at additional cost) for an element whose key is <em>x</em><em>.</em><em>key</em> before inserting. For searching, the worst-case running time is proportional to the length of the list. (We’ll analyze this operation more closely below.) Deletion takes <em>O</em>(1) time if the lists are doubly linked, as in [Figure 11.3](clrs-11-2.md#b14). (Since CHAINED-HASH-DELETE takes as input an element <em>x</em> and not its key <em>k</em>, no search is needed. If the hash table supports deletion, then its linked lists should be doubly linked in order to delete an item quickly. If the lists were only singly linked, then by [Exercise 10.2-1](clrs-10-2.md#b31), deletion could take time proportional to the length of the list. With singly linked lists, both deletion and searching would have the same asymptotic running times.)
 
 <a id="b20"></a>
 

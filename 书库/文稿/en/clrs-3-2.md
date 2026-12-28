@@ -1,6 +1,6 @@
 # 3.2 Asymptotic notation: formal definitions
 
-原版第 91–103 页 · [中文](../zh/clrs-3-2.md) · [目录](../目录.md)
+Source pages 91–103 · [中文](../zh/clrs-3-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 3.1 渐近记号 · 第 39 页
 
@@ -30,7 +30,7 @@ Here is the formal definition of <em>O</em>-notation. For a given function <em>g
 
 <a id="b6"></a>
 
-<em>O</em>(<em>g</em>(<em>n</em>)) = {<em>f</em> (<em>n</em>) : there exist positive constants <em>c</em> and <em>n</em><sub>0</sub> such that 0 ≤ <em>f</em> (<em>n</em>) ≤ <em>cg</em>(<em>n</em>) for all <em>n</em> ≥ <em>n</em><sub>0</sub>}.<sup>1</sup>
+<em>O</em>(<em>g</em>(<em>n</em>)) = {<em>f</em> (<em>n</em>) : there exist positive constants <em>c</em> and <em>n</em><sub>0</sub> such that 0 ≤ <em>f</em> (<em>n</em>) ≤ <em>cg</em>(<em>n</em>) for all <em>n</em> ≥ <em>n</em><sub>0</sub>}.[<sup>1</sup>](clrs-3-notes.md#b3)
 
 <a id="b7"></a>
 

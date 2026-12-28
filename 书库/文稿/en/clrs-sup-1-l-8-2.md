@@ -1,6 +1,6 @@
 # Lower bounds for sorting
 
-原版第 81–82 页 · [中文](../zh/clrs-sup-1-l-8-2.md) · [目录](../目录.md)
+Source pages 81–82 · [中文](../zh/clrs-sup-1-l-8-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

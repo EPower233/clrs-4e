@@ -1,6 +1,6 @@
 # String matching with finite automata
 
-原版第 697–700 页 · [中文](../zh/clrs-sup-2-l-32-4.md) · [目录](../目录.md)
+Source pages 697–700 · [中文](../zh/clrs-sup-2-l-32-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

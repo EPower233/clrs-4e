@@ -34,7 +34,7 @@ Kruskal 算法从连接森林中任意两棵树的所有边中，找出一条权
 
 <a id="b7"></a>
 
-与[第 19.1 节](clrs-19-1.md)中计算连通分量的算法一样，下一页的过程 MST-KRUSKAL 使用不相交集合数据结构来维护若干互不相交的元素集合。每个集合包含当前森林中一棵树的所有顶点。操作 FIND-SET(<em>u</em>) 返回包含 <em>u</em> 的集合的代表元素。因此，要判断两个顶点 <em>u</em> 和 <em>v</em> 是否属于同一棵树，只需检查 FIND-SET(<em>u</em>) 是否等于 FIND-SET(<em>v</em>)。Kruskal 算法调用 UNION 过程来合并树。
+与[第 19.1 节](clrs-19-1.md)中计算连通分量的算法一样，过程 [MST-KRUSKAL](clrs-21-2.md#b9) 使用不相交集合数据结构来维护若干互不相交的元素集合。每个集合包含当前森林中一棵树的所有顶点。操作 FIND-SET(<em>u</em>) 返回包含 <em>u</em> 的集合的代表元素。因此，要判断两个顶点 <em>u</em> 和 <em>v</em> 是否属于同一棵树，只需检查 FIND-SET(<em>u</em>) 是否等于 FIND-SET(<em>v</em>)。Kruskal 算法调用 UNION 过程来合并树。
 
 <a id="b8"></a>
 

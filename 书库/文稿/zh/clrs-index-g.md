@@ -72,7 +72,7 @@ gcd，见最大公因数
 
 <a id="b17"></a>
 
-GENERIC-MST, [587](clrs-21-1.md#b0)
+GENERIC-MST, [587](clrs-21-1.md#b1)
 
 <a id="b18"></a>
 
@@ -148,7 +148,7 @@ GRADIENT-DESCENT, [1025](clrs-33-3.md#b10)
 
 <a id="b36"></a>
 
-GRADIENT-DESCENT-CONSTRAINED, [1032](clrs-33-3.md#b77)
+GRADIENT-DESCENT-CONSTRAINED, [1032](clrs-33-3.md#b82)
 
 <a id="b37"></a>
 
@@ -308,11 +308,11 @@ GRAPH-ISOMORPHISM，[1060](clrs-34-2.md#b25) 练习
 
 <a id="b76"></a>
 
-GREEDY-ACTIVITY-SELECTOR, [424](clrs-15-1.md#b32)
+GREEDY-ACTIVITY-SELECTOR, [424](clrs-15-1.md#b34)
 
 <a id="b77"></a>
 
-GREEDY-BIPARTITE-MATCHING, [726](clrs-25-3.md#b19)
+GREEDY-BIPARTITE-MATCHING, [726](clrs-25-3.md#b31)
 
 <a id="b78"></a>
 
@@ -412,7 +412,7 @@ Prim 算法，[594](clrs-21-2.md#b11)–[597](clrs-21-2.md#b20)
 
 <a id="b102"></a>
 
-GREEDY-SET-COVER, [1117](clrs-35-3.md#b8)
+GREEDY-SET-COVER, [1117](clrs-35-3.md#b10)
 
 <a id="b103"></a>
 

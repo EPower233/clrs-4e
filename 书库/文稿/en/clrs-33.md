@@ -1,6 +1,6 @@
 # 33 Machine-Learning Algorithms
 
-原版第 1293–1296 页 · [中文](../zh/clrs-33.md) · [目录](../目录.md)
+Source pages 1293–1296 · [中文](../zh/clrs-33.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

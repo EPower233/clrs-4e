@@ -1,6 +1,6 @@
 # Chapter 5 introduction
 
-原版第 55 页 · [中文](../zh/clrs-sup-1-l-5-0.md) · [目录](../目录.md)
+Source page 55 · [中文](../zh/clrs-sup-1-l-5-0.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

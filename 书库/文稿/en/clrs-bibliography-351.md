@@ -1,6 +1,6 @@
 # References 351–400
 
-原版第 1592–1595 页 · [中文](../zh/clrs-bibliography-351.md) · [目录](../目录.md)
+Source pages 1592–1595 · [中文](../zh/clrs-bibliography-351.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

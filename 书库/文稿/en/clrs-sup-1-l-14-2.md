@@ -1,6 +1,6 @@
 # Rod cutting
 
-原版第 151–156 页 · [中文](../zh/clrs-sup-1-l-14-2.md) · [目录](../目录.md)
+Source pages 151–156 · [中文](../zh/clrs-sup-1-l-14-2.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

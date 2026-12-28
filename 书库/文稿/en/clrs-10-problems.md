@@ -1,6 +1,6 @@
 # Problems
 
-原版第 363–367 页 · [中文](../zh/clrs-10-problems.md) · [目录](../目录.md)
+Source pages 363–367 · [中文](../zh/clrs-10-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -28,7 +28,7 @@ For each of the four types of lists in the following table, what is the asymptot
 
 <a id="b4"></a>
 
-A <strong><em>mergeable heap</em></strong> supports the following operations: MAKE-HEAP (which creates an empty mergeable heap), INSERT, MINIMUM, EXTRACT-MIN, and UNION.<sup>1</sup> Show how to implement mergeable heaps using linked lists in each of the following cases. Try to make each operation as efficient as possible. Analyze the running time of each operation in terms of the size of the dynamic set(s) being operated on.
+A <strong><em>mergeable heap</em></strong> supports the following operations: MAKE-HEAP (which creates an empty mergeable heap), INSERT, MINIMUM, EXTRACT-MIN, and UNION.[<sup>1</sup>](clrs-10-notes.md#b3) Show how to implement mergeable heaps using linked lists in each of the following cases. Try to make each operation as efficient as possible. Analyze the running time of each operation in terms of the size of the dynamic set(s) being operated on.
 
 <a id="b5"></a>
 

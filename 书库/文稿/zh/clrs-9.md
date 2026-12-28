@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-<strong>输入：</strong> 一个由 <em>n</em> 个互异的数构成的集合 <em>A</em> <sup>1</sup>，以及一个整数 <em>i</em>，其中 1 ≤ <em>i</em> ≤ <em>n</em>。
+<strong>输入：</strong> 一个由 <em>n</em> 个互异的数构成的集合 <em>A</em> [<sup>1</sup>](clrs-9-notes.md#b4)，以及一个整数 <em>i</em>，其中 1 ≤ <em>i</em> ≤ <em>n</em>。
 
 <a id="b3"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 473–476 页 · [中文](../zh/clrs-13-problems.md) · [目录](../目录.md)
+Source pages 473–476 · [中文](../zh/clrs-13-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

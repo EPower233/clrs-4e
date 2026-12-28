@@ -1,6 +1,6 @@
 # 9.3 Selection in worst-case linear time
 
-原版第 324–332 页 · [中文](../zh/clrs-9-3.md) · [目录](../目录.md)
+Source pages 324–332 · [中文](../zh/clrs-9-3.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 9.3 最坏情况为线性时间的选择算法 · 第 137 页
 
@@ -148,7 +148,7 @@ T(n) ≤ T(n/5) + T(7n/10) + Θ(n).  (9.1)
 
 <a id="b29"></a>
 
-We can show that <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>) by substitution.<sup>2</sup> More specifically, we’ll prove that <em>T</em> (<em>n</em>) ≤ <em>cn</em> for some suitably large constant <em>c</em> &gt; 0 and all <em>n</em> &gt; 0. Substituting this inductive hypothesis into the right-hand side of recurrence (9.1) and assuming that <em>n</em> ≥ 5 yields
+We can show that <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em>) by substitution.[<sup>2</sup>](clrs-9-notes.md#b5) More specifically, we’ll prove that <em>T</em> (<em>n</em>) ≤ <em>cn</em> for some suitably large constant <em>c</em> &gt; 0 and all <em>n</em> &gt; 0. Substituting this inductive hypothesis into the right-hand side of recurrence (9.1) and assuming that <em>n</em> ≥ 5 yields
 
 <a id="b30"></a>
 

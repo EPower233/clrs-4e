@@ -1,6 +1,6 @@
 # Analyzing algorithms
 
-原版第 17–21 页 · [中文](../zh/clrs-sup-2-l-2-3.md) · [目录](../目录.md)
+Source pages 17–21 · [中文](../zh/clrs-sup-2-l-2-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

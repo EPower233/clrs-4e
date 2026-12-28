@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 1058–1059 页 · [中文](../zh/clrs-27-notes.md) · [目录](../目录.md)
+Source pages 1058–1059 · [中文](../zh/clrs-27-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # ★ 32.4 The Knuth-Morris-Pratt algorithm
 
-原版第 1257–1270 页 · [中文](../zh/clrs-32-4.md) · [目录](../目录.md)
+Source pages 1257–1270 · [中文](../zh/clrs-32-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 32.4 Knuth-Morris-Pratt算法 · 第 602 页
 
@@ -89,7 +89,7 @@ That is, <em>π</em>\[<em>q</em>\] is the length of the longest prefix of <em>P<
 
 <a id="b16"></a>
 
-The procedure KMP-MATCHER on the following page gives the Knuth-Morris-Pratt matching algorithm. The procedure follows from FINITE-AUTOMATON-MATCHER for the most part. To compute <em>π</em>, KMP-MATCHER calls the auxiliary procedure COMPUTE-PREFIX-FUNCTION. These two procedures have much in common, because both match a string against the pattern <em>P</em>: KMP-MATCHER matches the text <em>T</em> against <em>P</em>, and COMPUTE-PREFIX-FUNCTION matches <em>P</em> against itself.
+The procedure [KMP-MATCHER](clrs-32-4.md#b20) gives the Knuth-Morris-Pratt matching algorithm. The procedure follows from FINITE-AUTOMATON-MATCHER for the most part. To compute <em>π</em>, KMP-MATCHER calls the auxiliary procedure COMPUTE-PREFIX-FUNCTION. These two procedures have much in common, because both match a string against the pattern <em>P</em>: KMP-MATCHER matches the text <em>T</em> against <em>P</em>, and COMPUTE-PREFIX-FUNCTION matches <em>P</em> against itself.
 
 <a id="b17"></a>
 

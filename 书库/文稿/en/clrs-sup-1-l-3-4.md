@@ -1,6 +1,6 @@
 # Standard notations and common functions
 
-原版第 37–39 页 · [中文](../zh/clrs-sup-1-l-3-4.md) · [目录](../目录.md)
+Source pages 37–39 · [中文](../zh/clrs-sup-1-l-3-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

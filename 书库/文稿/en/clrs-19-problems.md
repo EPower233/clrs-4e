@@ -1,6 +1,6 @@
 # Problems
 
-原版第 709–713 页 · [中文](../zh/clrs-19-problems.md) · [目录](../目录.md)
+Source pages 709–713 · [中文](../zh/clrs-19-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -117,7 +117,7 @@ The <strong><em>lowest common ancestor</em></strong> of two nodes <em>u</em> and
 
 <a id="b25"></a>
 
-To solve the offline lowest-common-ancestors problem, the LCA procedure on the following page performs a tree walk of <em>T</em> with the initial call LCA(<em>T</em>.<em>root</em>). Assume that each node is colored WHITE prior to the walk.
+To solve the offline lowest-common-ancestors problem, the [LCA](clrs-19-problems.md#b28) procedure performs a tree walk of <em>T</em> with the initial call LCA(<em>T</em>.<em>root</em>). Assume that each node is colored WHITE prior to the walk.
 
 <a id="b26"></a>
 

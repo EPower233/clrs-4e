@@ -1,6 +1,6 @@
 # 25.3 The Hungarian algorithm for the assignment problem
 
-原版第 936–958 页 · [中文](../zh/clrs-25-3.md) · [目录](../目录.md)
+Source pages 936–958 · [中文](../zh/clrs-25-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -356,7 +356,7 @@ The weight of the maximum-weight matching equals the sum of all the feasible ver
 
 <a id="b82"></a>
 
-The procedure HUNGARIAN on page 737 and its subroutine FIND-AUGMENTING-PATH on page 738 follow the steps we have just seen. The third property in [Lemma 25.15](clrs-25-3.md#b58) ensures that in line 23 of FIND-AUGMENTING-PATH the queue <em>Q</em> is nonempty. The pseudocode uses the attribute <em>π</em> to indicate predecessor vertices in the breadth-first forest. Instead of coloring vertices, as in the BFS procedure on page 556, the search puts the discovered vertices into the sets <em>F</em><sub><em>L</em></sub> and <em>F</em><sub><em>R</em></sub>. Because the Hungarian algorithm does not need breadth-first distances, the pseudocode omits the <em>d</em> attribute computed by the BFS procedure.
+The procedure [HUNGARIAN](clrs-25-3.md#b92) and its subroutine [FIND-AUGMENTING-PATH](clrs-25-3.md#b93) follow the steps we have just seen. The third property in [Lemma 25.15](clrs-25-3.md#b58) ensures that in line 23 of FIND-AUGMENTING-PATH the queue <em>Q</em> is nonempty. The pseudocode uses the attribute <em>π</em> to indicate predecessor vertices in the breadth-first forest. Instead of coloring vertices, as in the [BFS](clrs-20-2.md#b15) procedure, the search puts the discovered vertices into the sets <em>F</em><sub><em>L</em></sub> and <em>F</em><sub><em>R</em></sub>. Because the Hungarian algorithm does not need breadth-first distances, the pseudocode omits the <em>d</em> attribute computed by the BFS procedure.
 
 <a id="b83"></a>
 
@@ -471,7 +471,7 @@ FIND-AUGMENTING-PATH (G_{M,h})
 
 <a id="b96"></a>
 
-<strong>25.3-2</strong> Show that for any bipartite graph, the GREEDY-BIPARTITE-MATCHING procedure on page 726 returns a matching at least half the size of a maximum matching.
+<strong>25.3-2</strong> Show that for any bipartite graph, the [GREEDY-BIPARTITE-MATCHING](clrs-25-3.md#b32) procedure returns a matching at least half the size of a maximum matching.
 
 [答案](clrs-sup-3-s-25-3-2.md#b0) · [手册](clrs-sup-2-s-25-3-2.md#b0)
 

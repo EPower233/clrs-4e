@@ -1,6 +1,6 @@
 # Shortest paths
 
-原版第 238–242 页 · [中文](../zh/clrs-sup-1-l-22-1.md) · [目录](../目录.md)
+Source pages 238–242 · [中文](../zh/clrs-sup-1-l-22-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

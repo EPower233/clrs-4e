@@ -1,6 +1,6 @@
 # 32.2 The Rabin-Karp algorithm
 
-原版第 1240–1247 页 · [中文](../zh/clrs-32-2.md) · [目录](../目录.md)
+Source pages 1240–1247 · [中文](../zh/clrs-32-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 32.2 Rabin-Karp算法 · 第 594 页
 
@@ -18,7 +18,7 @@ For expository purposes, let’s assume that Σ = {`0`, `1`, `2`, …, `9`}, so 
 
 <a id="b3"></a>
 
-Given a pattern <em>P</em>\[1:<em>m</em>\], let <em>p</em> denote its corresponding decimal value. In a similar manner, given a text <em>T</em>\[1:<em>n</em>\], let <em>t</em><sub><em>s</em></sub> denote the decimal value of the length-<em>m</em> substring <em>T</em>\[<em>s</em> + 1:<em>s</em> + <em>m</em>\], for <em>s</em> = 0, 1, …, <em>n</em> – <em>m</em>. Certainly, <em>t</em><sub><em>s</em></sub> = <em>p</em> if and only if <em>T</em> \[<em>s</em> + 1:<em>s</em> + <em>m</em>\] = <em>P</em>\[1:<em>m</em>\], and thus, <em>s</em> is a valid shift if and only if <em>t</em><sub><em>s</em></sub> = <em>p</em>. If you could compute <em>p</em> in Θ(<em>m</em>) time and all the <em>t</em><sub><em>s</em></sub> values in a total of Θ(<em>n</em> – <em>m</em> + 1) time,<sup>2</sup> then you could determine all valid shifts <em>s</em> in Θ(<em>m</em>)+Θ(<em>n</em> − <em>m</em> + 1) = Θ(<em>n</em>) time by comparing <em>p</em> with each of the <em>t</em><sub><em>s</em></sub> values. (For the moment, let’s not worry about the possibility that <em>p</em> and the <em>t</em><sub><em>s</em></sub> values might be very large numbers.)
+Given a pattern <em>P</em>\[1:<em>m</em>\], let <em>p</em> denote its corresponding decimal value. In a similar manner, given a text <em>T</em>\[1:<em>n</em>\], let <em>t</em><sub><em>s</em></sub> denote the decimal value of the length-<em>m</em> substring <em>T</em>\[<em>s</em> + 1:<em>s</em> + <em>m</em>\], for <em>s</em> = 0, 1, …, <em>n</em> – <em>m</em>. Certainly, <em>t</em><sub><em>s</em></sub> = <em>p</em> if and only if <em>T</em> \[<em>s</em> + 1:<em>s</em> + <em>m</em>\] = <em>P</em>\[1:<em>m</em>\], and thus, <em>s</em> is a valid shift if and only if <em>t</em><sub><em>s</em></sub> = <em>p</em>. If you could compute <em>p</em> in Θ(<em>m</em>) time and all the <em>t</em><sub><em>s</em></sub> values in a total of Θ(<em>n</em> – <em>m</em> + 1) time,[<sup>2</sup>](clrs-32-notes.md#b3) then you could determine all valid shifts <em>s</em> in Θ(<em>m</em>)+Θ(<em>n</em> − <em>m</em> + 1) = Θ(<em>n</em>) time by comparing <em>p</em> with each of the <em>t</em><sub><em>s</em></sub> values. (For the moment, let’s not worry about the possibility that <em>p</em> and the <em>t</em><sub><em>s</em></sub> values might be very large numbers.)
 
 <a id="b4"></a>
 
@@ -88,7 +88,7 @@ The solution of working modulo <em>q</em> is not perfect, however: <em>t</em><su
 
 <a id="b18"></a>
 
-The procedure RABIN-KARP-MATCHER on the next page makes these ideas precise. The inputs to the procedure are the text <em>T</em>, the pattern <em>P</em>, their lengths <em>n</em> and <em>m</em>, the radix <em>d</em> to use (which is typically taken to be |Σ|), and the prime <em>q</em> to use. The procedure works as follows. All characters are interpreted as radix-<em>d</em> digits. The subscripts on <em>t</em> are provided only for clarity: the procedure works correctly if all the subscripts are dropped. Line 1 initializes <em>h</em> to the value of the high-order digit position of an <em>m</em>-digit window. Lines 2–6 compute <em>p</em> as the value of <em>P</em>\[1:<em>m</em>\] mod <em>q</em> and <em>t</em><sub>0</sub> as the value of <em>T</em>\[1:<em>m</em>\] mod <em>q</em>. The <strong>for</strong> loop of lines 7–12 iterates through all possible shifts <em>s</em>, maintaining the following invariant:
+The procedure [RABIN-KARP-MATCHER](clrs-32-2.md#b23) makes these ideas precise. The inputs to the procedure are the text <em>T</em>, the pattern <em>P</em>, their lengths <em>n</em> and <em>m</em>, the radix <em>d</em> to use (which is typically taken to be |Σ|), and the prime <em>q</em> to use. The procedure works as follows. All characters are interpreted as radix-<em>d</em> digits. The subscripts on <em>t</em> are provided only for clarity: the procedure works correctly if all the subscripts are dropped. Line 1 initializes <em>h</em> to the value of the high-order digit position of an <em>m</em>-digit window. Lines 2–6 compute <em>p</em> as the value of <em>P</em>\[1:<em>m</em>\] mod <em>q</em> and <em>t</em><sub>0</sub> as the value of <em>T</em>\[1:<em>m</em>\] mod <em>q</em>. The <strong>for</strong> loop of lines 7–12 iterates through all possible shifts <em>s</em>, maintaining the following invariant:
 
 <a id="b19"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 113–117 页 · [中文](../zh/clrs-3-problems.md) · [目录](../目录.md)
+Source pages 113–117 · [中文](../zh/clrs-3-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -209,7 +209,7 @@ Some authors also define <em>O</em> in a slightly different manner. We’ll use 
 
 <a id="b45"></a>
 
-<strong><em>d.</em></strong> What happens to each direction of the “if and only if” in [Theorem 3.1](clrs-3-2.md#b24) on page 56 if we substitute <em>O</em><sup>′</sup> for <em>O</em> but still use Ω?
+<strong><em>d.</em></strong> What happens to each direction of the “if and only if” in [Theorem 3.1](clrs-3-2.md#b24) if we substitute <em>O</em><sup>′</sup> for <em>O</em> but still use Ω?
 
 <a id="b46"></a>
 

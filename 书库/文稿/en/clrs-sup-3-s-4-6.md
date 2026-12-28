@@ -1,6 +1,6 @@
 # Solution to Problem 4-6
 
-原版第 56–58 页 · [中文](../zh/clrs-sup-3-s-4-6.md) · [目录](../目录.md)
+Source pages 56–58 · [中文](../zh/clrs-sup-3-s-4-6.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-下一页给出的 LEFT-ROTATE 伪代码假设 <em>x</em>.<em>right</em> ≠ <em>T</em>.nil，且根的父结点为 <em>T</em>.nil。[图 13.3](clrs-13-2.md#b8) 给出了一个例子，说明 LEFT-ROTATE 如何修改一棵二叉搜索树。RIGHT-ROTATE 的代码与之对称。LEFT-ROTATE 和 RIGHT-ROTATE 的运行时间都为 <em>O</em>(1)。旋转只改变指针，结点中的所有其他属性均保持不变。
+[LEFT-ROTATE](clrs-13-2.md#b5) 伪代码假设 <em>x</em>.<em>right</em> ≠ <em>T</em>.nil，且根的父结点为 <em>T</em>.nil。[图 13.3](clrs-13-2.md#b8) 给出了一个例子，说明 LEFT-ROTATE 如何修改一棵二叉搜索树。RIGHT-ROTATE 的代码与之对称。LEFT-ROTATE 和 RIGHT-ROTATE 的运行时间都为 <em>O</em>(1)。旋转只改变指针，结点中的所有其他属性均保持不变。
 
 <a id="b3"></a>
 

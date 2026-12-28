@@ -1,6 +1,6 @@
 # 21.1 Growing a minimum spanning tree
 
-原版第 764–769 页 · [中文](../zh/clrs-21-1.md) · [目录](../目录.md)
+Source pages 764–769 · [中文](../zh/clrs-21-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 23.1 最小生成树的形成 · 第 376 页
 
@@ -10,7 +10,7 @@ The input to the minumum-spanning-tree problem is a connected, undirected graph 
 
 <a id="b1"></a>
 
-This greedy strategy is captured by the procedure GENERIC-MST on the facing page, which grows the minimum spanning tree one edge at a time. The generic method manages a set A of edges, maintaining the following loop invariant:
+This greedy strategy is captured by the procedure [GENERIC-MST](clrs-21-1.md#b3), which grows the minimum spanning tree one edge at a time. The generic method manages a set A of edges, maintaining the following loop invariant:
 
 <a id="b2"></a>
 

@@ -1,6 +1,6 @@
 # Problems
 
-原版第 757–760 页 · [中文](../zh/clrs-20-problems.md) · [目录](../目录.md)
+Source pages 757–760 · [中文](../zh/clrs-20-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

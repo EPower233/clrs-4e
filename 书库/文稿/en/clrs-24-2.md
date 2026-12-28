@@ -1,6 +1,6 @@
 # 24.2 The Ford-Fulkerson method
 
-原版第 876–897 页 · [中文](../zh/clrs-24-2.md) · [目录](../目录.md)
+Source pages 876–897 · [中文](../zh/clrs-24-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 26.2 Ford-Fulkerson方法 · 第 432 页
 
@@ -416,7 +416,7 @@ By [Lemma 24.4](clrs-24-2.md#b65), therefore, |<em>f</em>| = <em>f</em> (<em>S</
 
 <a id="b96"></a>
 
-Each iteration of the Ford-Fulkerson method finds <em>some</em> augmenting path <em>p</em> and uses <em>p</em> to modify the flow <em>f</em>. As [Lemma 24.2](clrs-24-2.md#b42) and [Corollary 24.3](clrs-24-2.md#b47) suggest, replacing <em>f</em> by <em>f</em> ↑ <em>f</em><sub><em>p</em></sub> produces a new flow whose value is |<em>f</em>| + |<em>f</em><sub><em>p</em></sub>|. The procedure FORD-FULKERSON on the next page implements the method by updating the flow attribute (<em>u</em>, <em>v</em>).<em>f</em> for each edge (<em>u</em>, <em>v</em>) ∈ <em>E</em>.<sup>1</sup> It assumes implicitly that (<em>u</em>, <em>v</em>).<em>f</em> = 0 if (<em>u</em>, <em>v</em>) ∉ <em>E</em>. The procedure also assumes that the capacities <em>c</em>(<em>u</em>, <em>v</em>) come with the flow network, and that <em>c</em>(<em>u</em>, <em>v</em>) = 0 if (<em>u</em>, <em>v</em>) ∉ <em>E</em>. The procedure computes the residual capacity <em>c</em><sub><em>f</em></sub> (<em>u</em>, <em>v</em>) in accordance with the formula (24.2). The expression <em>c</em><sub><em>f</em></sub> (<em>p</em>) in the code is just a temporary variable that stores the residual capacity of the path <em>p</em>.
+Each iteration of the Ford-Fulkerson method finds <em>some</em> augmenting path <em>p</em> and uses <em>p</em> to modify the flow <em>f</em>. As [Lemma 24.2](clrs-24-2.md#b42) and [Corollary 24.3](clrs-24-2.md#b47) suggest, replacing <em>f</em> by <em>f</em> ↑ <em>f</em><sub><em>p</em></sub> produces a new flow whose value is |<em>f</em>| + |<em>f</em><sub><em>p</em></sub>|. The procedure [FORD-FULKERSON](clrs-24-2.md#b97) implements the method by updating the flow attribute (<em>u</em>, <em>v</em>).<em>f</em> for each edge (<em>u</em>, <em>v</em>) ∈ <em>E</em>.[<sup>1</sup>](clrs-24-notes.md#b7) It assumes implicitly that (<em>u</em>, <em>v</em>).<em>f</em> = 0 if (<em>u</em>, <em>v</em>) ∉ <em>E</em>. The procedure also assumes that the capacities <em>c</em>(<em>u</em>, <em>v</em>) come with the flow network, and that <em>c</em>(<em>u</em>, <em>v</em>) = 0 if (<em>u</em>, <em>v</em>) ∉ <em>E</em>. The procedure computes the residual capacity <em>c</em><sub><em>f</em></sub> (<em>u</em>, <em>v</em>) in accordance with the formula (24.2). The expression <em>c</em><sub><em>f</em></sub> (<em>p</em>) in the code is just a temporary variable that stores the residual capacity of the path <em>p</em>.
 
 <a id="b97"></a>
 

@@ -1,6 +1,6 @@
 # 33.3 Gradient descent
 
-原版第 1317–1337 页 · [中文](../zh/clrs-33-3.md) · [目录](../目录.md)
+Source pages 1317–1337 · [中文](../zh/clrs-33-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -44,7 +44,7 @@ We draw two observations from this simple example. First, gradient descent conve
 
 <a id="b10"></a>
 
-The procedure GRADIENT-DESCENT on the facing page takes as input a function <em>f</em>, an initial point <strong>x</strong><sup><strong>(0)</strong></sup> ∈ ℝ<sup><em>n</em></sup>, a fixed step-size multiplier <em>γ</em> &gt; 0, and a number <em>T</em> &gt; 0 of steps to take. Each iteration of the <strong>for</strong> loop of lines 2–4 performs a step by computing the <em>n</em>-dimensional gradient at point <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> and then moving distance <em>γ</em> in the opposite direction in the <em>n</em>-dimensional space. The complexity of computing the gradient depends on the function <em>f</em> and can sometimes be expensive. Line 3 sums the points visited. After the loop terminates, line 6 returns <strong>x-avg</strong>, the average of all the points visited except for the last one, <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>. It might seem more natural to return <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>, and in fact, in many circumstances, you might prefer to have the function return <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>. For the version we will analyze, however, we use <strong>x-avg</strong>.
+The procedure [GRADIENT-DESCENT](clrs-33-3.md#b11) takes as input a function <em>f</em>, an initial point <strong>x</strong><sup><strong>(0)</strong></sup> ∈ ℝ<sup><em>n</em></sup>, a fixed step-size multiplier <em>γ</em> &gt; 0, and a number <em>T</em> &gt; 0 of steps to take. Each iteration of the <strong>for</strong> loop of lines 2–4 performs a step by computing the <em>n</em>-dimensional gradient at point <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> and then moving distance <em>γ</em> in the opposite direction in the <em>n</em>-dimensional space. The complexity of computing the gradient depends on the function <em>f</em> and can sometimes be expensive. Line 3 sums the points visited. After the loop terminates, line 6 returns <strong>x-avg</strong>, the average of all the points visited except for the last one, <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>. It might seem more natural to return <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>, and in fact, in many circumstances, you might prefer to have the function return <strong>x</strong><sup><strong>(<em>T</em>)</strong></sup>. For the version we will analyze, however, we use <strong>x-avg</strong>.
 
 <a id="b11"></a>
 
@@ -60,7 +60,7 @@ GRADIENT-DESCENT(f, x^{(0)}, γ, T)
 
 <a id="b12"></a>
 
-[Figure 33.4](clrs-33-3.md#b17) depicts how gradient descent ideally runs on a convex 1-dimensional function.<sup>1</sup> We’ll define convexity more formally below, but the figure shows that each iteration moves in the direction opposite to the gradient, with the distance moved being proportional to the magnitude of the gradient. As the iterations proceed, the magnitude of the gradient decreases, and thus the distance moved along the horizontal axis decreases. After each iteration, the distance to the optimal point <strong>x</strong><sup>\*</sup> decreases. This ideal behavior is not guaranteed to occur in general, but the analysis in the remainder of this section formalizes when this behavior occurs and quantifies the number of iterations needed. Gradient descent does not always work, however. We have already seen that if the function is not convex, gradient descent can converge to a local, rather than global, minimum. We have also seen that if the step size is too large, GRADIENT-DESCENT can overshoot the minimum and wind up farther away. (It is also possible to overshoot the minimum and wind up closer to the optimum.)
+[Figure 33.4](clrs-33-3.md#b17) depicts how gradient descent ideally runs on a convex 1-dimensional function.[<sup>1</sup>](clrs-33-notes.md#b7) We’ll define convexity more formally below, but the figure shows that each iteration moves in the direction opposite to the gradient, with the distance moved being proportional to the magnitude of the gradient. As the iterations proceed, the magnitude of the gradient decreases, and thus the distance moved along the horizontal axis decreases. After each iteration, the distance to the optimal point <strong>x</strong><sup>\*</sup> decreases. This ideal behavior is not guaranteed to occur in general, but the analysis in the remainder of this section formalizes when this behavior occurs and quantifies the number of iterations needed. Gradient descent does not always work, however. We have already seen that if the function is not convex, gradient descent can converge to a local, rather than global, minimum. We have also seen that if the step size is too large, GRADIENT-DESCENT can overshoot the minimum and wind up farther away. (It is also possible to overshoot the minimum and wind up closer to the optimum.)
 
 <a id="b13"></a>
 
@@ -76,7 +76,7 @@ f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ) f(y).  (33.18)
 
 <a id="b16"></a>
 
-(Inequalities (33.18) and (C.29) are the same, except for the dimensions of <strong>x</strong> and <strong>y</strong>.) We also assume that our convex functions are closed<sup>2</sup> and differentiable.
+(Inequalities (33.18) and (C.29) are the same, except for the dimensions of <strong>x</strong> and <strong>y</strong>.) We also assume that our convex functions are closed[<sup>2</sup>](clrs-33-notes.md#b8) and differentiable.
 
 <a id="b17"></a>
 

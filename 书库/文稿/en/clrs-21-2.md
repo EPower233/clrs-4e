@@ -1,6 +1,6 @@
 # 21.2 The algorithms of Kruskal and Prim
 
-原版第 769–778 页 · [中文](../zh/clrs-21-2.md) · [目录](../目录.md)
+Source pages 769–778 · [中文](../zh/clrs-21-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 23.2 Kruskal算法和Prim算法 · 第 380 页
 
@@ -34,7 +34,7 @@ Kruskal’s algorithm finds a safe edge to add to the growing forest by finding,
 
 <a id="b7"></a>
 
-Like the algorithm to compute connected components from [Section 19.1](clrs-19-1.md), the procedure MST-KRUSKAL on the following page uses a disjoint-set data structure to maintain several disjoint sets of elements. Each set contains the vertices in one tree of the current forest. The operation FIND-SET(<em>u</em>) returns a representative element from the set that contains <em>u</em>. Thus, to determine whether two vertices <em>u</em> and <em>v</em> belong to the same tree, just test whether FIND-SET(<em>u</em>) equals FIND-SET(<em>v</em>). To combine trees, Kruskal’s algorithm calls the UNION procedure.
+Like the algorithm to compute connected components from [Section 19.1](clrs-19-1.md), the procedure [MST-KRUSKAL](clrs-21-2.md#b9) uses a disjoint-set data structure to maintain several disjoint sets of elements. Each set contains the vertices in one tree of the current forest. The operation FIND-SET(<em>u</em>) returns a representative element from the set that contains <em>u</em>. Thus, to determine whether two vertices <em>u</em> and <em>v</em> belong to the same tree, just test whether FIND-SET(<em>u</em>) equals FIND-SET(<em>v</em>). To combine trees, Kruskal’s algorithm calls the UNION procedure.
 
 <a id="b8"></a>
 

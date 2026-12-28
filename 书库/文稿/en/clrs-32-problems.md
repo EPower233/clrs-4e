@@ -1,6 +1,6 @@
 # Problems
 
-原版第 1283–1291 页 · [中文](../zh/clrs-32-problems.md) · [目录](../目录.md)
+Source pages 1283–1291 · [中文](../zh/clrs-32-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -237,7 +237,7 @@ In order to decompress, the BWT must be invertible. Assuming that the alphabet s
 
 <a id="b51"></a>
 
-For example, <em>rank</em>\[1\] = 2 because <em>BWT</em>[\[1\]](clrs-bibliography.md#b0) = `a` and the only character that precedes the first a lexicographically is `$` (which we defined to precede all other characters, so that `$` has rank 1). Next, we have <em>rank</em>\[2\] = 6 because <em>BWT</em>[\[2\]](clrs-bibliography.md#b1) = `g` and five characters in the BWT precede `g` lexicographically: `$`, the three instances of `a`, and `b`. Jumping ahead to <em>rank</em>\[5\] = 3, that is because <em>BWT</em>[\[5\]](clrs-bibliography.md#b4) = `a`, and because this `a` is the second instance of `a` in the BWT, its <em>rank</em> value is 1 greater than the <em>rank</em> value for the previous instance of `a`, in position 1.
+For example, <em>rank</em>\[1\] = 2 because <em>BWT</em>\[1\] = `a` and the only character that precedes the first a lexicographically is `$` (which we defined to precede all other characters, so that `$` has rank 1). Next, we have <em>rank</em>\[2\] = 6 because <em>BWT</em>\[2\] = `g` and five characters in the BWT precede `g` lexicographically: `$`, the three instances of `a`, and `b`. Jumping ahead to <em>rank</em>\[5\] = 3, that is because <em>BWT</em>\[5\] = `a`, and because this `a` is the second instance of `a` in the BWT, its <em>rank</em> value is 1 greater than the <em>rank</em> value for the previous instance of `a`, in position 1.
 
 <a id="b52"></a>
 
@@ -245,7 +245,7 @@ There is enough information in <em>BWT</em> and <em>rank</em> to reconstruct <em
 
 <a id="b53"></a>
 
-Let’s see how this strategy works for `rutabaga`. The last character of <em>T</em>′, `$`, appears in position 7 of <em>BWT</em>. Since <em>rank</em>\[7\] = 1, row 1 of the sorted cyclic rotations of <em>T</em>′ begins with `$`. The character that precedes `$` in <em>T</em>′ is the last character in row 1, which is <em>BWT</em>[\[1\]](clrs-bibliography.md#b0): `a`. Now we know that the last two characters of <em>T</em>′ are `a$`. Looking up <em>rank</em>\[1\], it equals 2, so that row 2 of the sorted cyclic rotations of <em>T</em>′ begins with `a`. The last character in row 2 precedes a in <em>T</em>′, and that character is <em>BWT</em>[\[2\]](clrs-bibliography.md#b1) = `g`. Now we know that the last three characters of <em>T</em>′ are `ga$`. Continuing on, we have <em>rank</em>\[2\] = 6, so that row 6 of the sorted cyclic rotations begins with `g`. The character preceding `g` in <em>T</em>′ is <em>BWT</em>[\[6\]](clrs-bibliography.md#b5) = `a`, and so the last four characters of <em>T</em>′ are `aga$`. Because <em>rank</em>\[6\] = 4, `a` begins row 4 of the sorted cyclic rotations of <em>T</em>′. The character preceding `a` in <em>T</em>′ is the last character in row 4, <em>BWT</em>[\[4\]](clrs-bibliography.md#b3) = `b`, and the last five characters of <em>T</em>′ are `baga$`. And so on, until all <em>n</em> characters of <em>T</em>′ have been identified, from back to front.
+Let’s see how this strategy works for `rutabaga`. The last character of <em>T</em>′, `$`, appears in position 7 of <em>BWT</em>. Since <em>rank</em>\[7\] = 1, row 1 of the sorted cyclic rotations of <em>T</em>′ begins with `$`. The character that precedes `$` in <em>T</em>′ is the last character in row 1, which is <em>BWT</em>\[1\]: `a`. Now we know that the last two characters of <em>T</em>′ are `a$`. Looking up <em>rank</em>\[1\], it equals 2, so that row 2 of the sorted cyclic rotations of <em>T</em>′ begins with `a`. The last character in row 2 precedes a in <em>T</em>′, and that character is <em>BWT</em>\[2\] = `g`. Now we know that the last three characters of <em>T</em>′ are `ga$`. Continuing on, we have <em>rank</em>\[2\] = 6, so that row 6 of the sorted cyclic rotations begins with `g`. The character preceding `g` in <em>T</em>′ is <em>BWT</em>\[6\] = `a`, and so the last four characters of <em>T</em>′ are `aga$`. Because <em>rank</em>\[6\] = 4, `a` begins row 4 of the sorted cyclic rotations of <em>T</em>′. The character preceding `a` in <em>T</em>′ is the last character in row 4, <em>BWT</em>\[4\] = `b`, and the last five characters of <em>T</em>′ are `baga$`. And so on, until all <em>n</em> characters of <em>T</em>′ have been identified, from back to front.
 
 <a id="b54"></a>
 

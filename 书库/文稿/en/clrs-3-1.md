@@ -1,6 +1,6 @@
 # 3.1 O-notation, Ω-notation, and Θ-notation
 
-原版第 86–91 页 · [中文](../zh/clrs-3-1.md) · [目录](../目录.md)
+Source pages 86–91 · [中文](../zh/clrs-3-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 3.1 渐近记号 · 第 39 页
 
@@ -60,7 +60,7 @@ If you can show that a function is both <em>O</em>(<em>f</em> (<em>n</em>)) and 
 
 <a id="b13"></a>
 
-Let’s revisit insertion sort and see how to work with asymptotic notation to characterize its Θ(<em>n</em><sup>2</sup>) worst-case running time without evaluating summations as we did in [Chapter 2](clrs-2.md). Here is the INSERTION-SORT procedure once again:
+Let’s revisit insertion sort and see how to work with asymptotic notation to characterize its Θ(<em>n</em><sup>2</sup>) worst-case running time without evaluating summations as we did in [Chapter 2](clrs-2.md). Here is the [INSERTION-SORT](clrs-3-1.md#b14) procedure once again:
 
 <a id="b14"></a>
 

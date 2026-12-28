@@ -1,6 +1,6 @@
 # Index · F
 
-原版第 1624–1627 页 · [中文](../zh/clrs-index-f.md) · [目录](../目录.md)
+Source pages 1624–1627 · [中文](../zh/clrs-index-f.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

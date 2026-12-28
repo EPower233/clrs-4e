@@ -1,6 +1,6 @@
 # Disjoint-set forest
 
-原版第 468–470 页 · [中文](../zh/clrs-sup-2-l-19-4.md) · [目录](../目录.md)
+Source pages 468–470 · [中文](../zh/clrs-sup-2-l-19-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

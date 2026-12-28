@@ -1,6 +1,6 @@
 # Problems
 
-原版第 276–282 页 · [中文](../zh/clrs-7-problems.md) · [目录](../目录.md)
+Source pages 276–282 · [中文](../zh/clrs-7-problems.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -163,7 +163,7 @@ for <em>n</em> ≥ 2. (<em>Hint:</em> Split the summation into two parts, one su
 
 <a id="b33"></a>
 
-Professors Howard, Fine, and Howard have proposed a deceptively simple sorting algorithm, named stooge sort in their honor, appearing on the following page.
+Professors Howard, Fine, and Howard have proposed a deceptively simple sorting algorithm, named [stooge sort](clrs-7-problems.md#b37) in their honor.
 
 <a id="b34"></a>
 

@@ -1,6 +1,6 @@
 # Elements of the greedy strategy
 
-原版第 179–182 页 · [中文](../zh/clrs-sup-1-l-15-3.md) · [目录](../目录.md)
+Source pages 179–182 · [中文](../zh/clrs-sup-1-l-15-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

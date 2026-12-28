@@ -1,6 +1,6 @@
 # 13.1 Properties of red-black trees
 
-原版第 442–447 页 · [中文](../zh/clrs-13-1.md) · [目录](../目录.md)
+Source pages 442–447 · [中文](../zh/clrs-13-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 13.1 红黑树的性质 · 第 188 页
 

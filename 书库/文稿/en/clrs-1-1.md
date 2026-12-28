@@ -1,6 +1,6 @@
 # 1.1 Algorithms
 
-原版第 28–36 页 · [中文](../zh/clrs-1-1.md) · [目录](../目录.md)
+Source pages 28–36 · [中文](../zh/clrs-1-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 1.1 算法 · 第 17 页
 
@@ -26,7 +26,7 @@ As an example, suppose that you need to sort a sequence of numbers into monotoni
 
 <a id="b5"></a>
 
-Thus, given the input sequence 〈31, 41, 59, 26, 41, 58〉, a correct sorting algorithm returns as output the sequence 〈26, 31, 41, 41, 58, 59〉. Such an input sequence is called an <strong><em>instance</em></strong> of the sorting problem. In general, an <strong><em>instance of a problem</em></strong><sup>1</sup> consists of the input (satisfying whatever constraints are imposed in the problem statement) needed to compute a solution to the problem.
+Thus, given the input sequence 〈31, 41, 59, 26, 41, 58〉, a correct sorting algorithm returns as output the sequence 〈26, 31, 41, 41, 58, 59〉. Such an input sequence is called an <strong><em>instance</em></strong> of the sorting problem. In general, an <strong><em>instance of a problem</em></strong>[<sup>1</sup>](clrs-1-notes.md#b1) consists of the input (satisfying whatever constraints are imposed in the problem statement) needed to compute a solution to the problem.
 
 <a id="b6"></a>
 
@@ -54,7 +54,7 @@ Sorting is by no means the only computational problem for which algorithms have 
 
 <a id="b12"></a>
 
-- The internet enables people all around the world to quickly access and retrieve large amounts of information. With the aid of clever algorithms, sites on the internet are able to manage and manipulate this large volume of data. Examples of problems that make essential use of algorithms include finding good routes on which the data travels (techniques for solving such problems appear in [Chapter 22](clrs-22.md)), and using a search engine to quickly find pages on which particular information resides (related techniques are in Chapters 11 and 32).
+- The internet enables people all around the world to quickly access and retrieve large amounts of information. With the aid of clever algorithms, sites on the internet are able to manage and manipulate this large volume of data. Examples of problems that make essential use of algorithms include finding good routes on which the data travels (techniques for solving such problems appear in [Chapter 22](clrs-22.md)), and using a search engine to quickly find pages on which particular information resides (related techniques are in [Chapters 11](clrs-11.md) and [32](clrs-32.md)).
 
 <a id="b13"></a>
 
@@ -114,7 +114,7 @@ This book also presents several data structures. A <strong><em>data structure</e
 
 <a id="b27"></a>
 
-Although you can use this book as a “cookbook” for algorithms, you might someday encounter a problem for which you cannot readily find a published algorithm (many of the exercises and problems in this book, for example). This book will teach you techniques of algorithm design and analysis so that you can develop algorithms on your own, show that they give the correct answer, and analyze their efficiency. Different chapters address different aspects of algorithmic problem solving. Some chapters address specific problems, such as finding medians and order statistics in [Chapter 9](clrs-9.md), computing minimum spanning trees in [Chapter 21](clrs-21.md), and determining a maximum flow in a network in [Chapter 24](clrs-24.md). Other chapters introduce techniques, such as divide-and-conquer in Chapters 2 and 4, dynamic programming in [Chapter 14](clrs-14.md), and amortized analysis in [Chapter 16](clrs-16.md).
+Although you can use this book as a “cookbook” for algorithms, you might someday encounter a problem for which you cannot readily find a published algorithm (many of the exercises and problems in this book, for example). This book will teach you techniques of algorithm design and analysis so that you can develop algorithms on your own, show that they give the correct answer, and analyze their efficiency. Different chapters address different aspects of algorithmic problem solving. Some chapters address specific problems, such as finding medians and order statistics in [Chapter 9](clrs-9.md), computing minimum spanning trees in [Chapter 21](clrs-21.md), and determining a maximum flow in a network in [Chapter 24](clrs-24.md). Other chapters introduce techniques, such as divide-and-conquer in [Chapters 2](clrs-2.md) and [4](clrs-4.md), dynamic programming in [Chapter 14](clrs-14.md), and amortized analysis in [Chapter 16](clrs-16.md).
 
 <a id="b28"></a>
 
@@ -134,7 +134,7 @@ You should know about NP-complete problems because some of them arise surprising
 
 <a id="b32"></a>
 
-As a concrete example, consider a delivery company with a central depot. Each day, it loads up delivery trucks at the depot and sends them around to deliver goods to several addresses. At the end of the day, each truck must end up back at the depot so that it is ready to be loaded for the next day. To reduce costs, the company wants to select an order of delivery stops that yields the lowest overall distance traveled by each truck. This problem is the well-known “traveling-salesperson problem,” and it is NP-complete.<sup>2</sup> It has no known efficient algorithm. Under certain assumptions, however, we know of efficient algorithms that compute overall distances close to the smallest possible. [Chapter 35](clrs-35.md) discusses such “approximation algorithms.”
+As a concrete example, consider a delivery company with a central depot. Each day, it loads up delivery trucks at the depot and sends them around to deliver goods to several addresses. At the end of the day, each truck must end up back at the depot so that it is ready to be loaded for the next day. To reduce costs, the company wants to select an order of delivery stops that yields the lowest overall distance traveled by each truck. This problem is the well-known “traveling-salesperson problem,” and it is NP-complete.[<sup>2</sup>](clrs-1-notes.md#b2) It has no known efficient algorithm. Under certain assumptions, however, we know of efficient algorithms that compute overall distances close to the smallest possible. [Chapter 35](clrs-35.md) discusses such “approximation algorithms.”
 
 <a id="b33"></a>
 

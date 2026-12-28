@@ -1,6 +1,6 @@
 # 5.1 The hiring problem
 
-原版第 184–189 页 · [中文](../zh/clrs-5-1.md) · [目录](../目录.md)
+Source pages 184–189 · [中文](../zh/clrs-5-1.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 5.1 雇用问题 · 第 79 页
 
@@ -10,7 +10,7 @@ Suppose that you need to hire a new office assistant. Your previous attempts at 
 
 <a id="b1"></a>
 
-The procedure HIRE-ASSISTANT on the facing page expresses this strategy for hiring in pseudocode. The candidates for the office assistant job are numbered 1 through <em>n</em> and interviewed in that order. The procedure assumes that after interviewing candidate <em>i</em>, you can determine whether candidate <em>i</em> is the best candidate you have seen so far. It starts by creating a dummy candidate, numbered 0, who is less qualified than each of the other candidates.
+The procedure [HIRE-ASSISTANT](clrs-5-1.md#b3) expresses this strategy for hiring in pseudocode. The candidates for the office assistant job are numbered 1 through <em>n</em> and interviewed in that order. The procedure assumes that after interviewing candidate <em>i</em>, you can determine whether candidate <em>i</em> is the best candidate you have seen so far. It starts by creating a dummy candidate, numbered 0, who is less qualified than each of the other candidates.
 
 <a id="b2"></a>
 

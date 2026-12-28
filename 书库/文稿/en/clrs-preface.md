@@ -1,10 +1,10 @@
 # Preface
 
-原版第 13–23 页 · [中文](../zh/clrs-preface.md) · [目录](../目录.md)
+Source pages 13–23 · [中文](../zh/clrs-preface.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
-Not so long ago, anyone who had heard the word “algorithm” was almost certainly a computer scientist or mathematician. With computers having become prevalent in our modern lives, however, the term is no longer esoteric. If you look around your home, you’ll find algorithms running in the most mundane places: your microwave oven, your washing machine, and, of course, your computer. You ask algorithms to make recommendations to you: what music you might like or what route to take when driving. Our society, for better or for worse, asks algorithms to suggest sentences for convicted criminals. You even rely on algorithms to keep you alive, or at least not to kill you: the control systems in your car or in medical equipment.<sup>1</sup> The word “algorithm” appears somewhere in the news seemingly every day.
+Not so long ago, anyone who had heard the word “algorithm” was almost certainly a computer scientist or mathematician. With computers having become prevalent in our modern lives, however, the term is no longer esoteric. If you look around your home, you’ll find algorithms running in the most mundane places: your microwave oven, your washing machine, and, of course, your computer. You ask algorithms to make recommendations to you: what music you might like or what route to take when driving. Our society, for better or for worse, asks algorithms to suggest sentences for convicted criminals. You even rely on algorithms to keep you alive, or at least not to kill you: the control systems in your car or in medical equipment.[<sup>1</sup>](clrs-preface.md#b70) The word “algorithm” appears somewhere in the news seemingly every day.
 
 <a id="b1"></a>
 

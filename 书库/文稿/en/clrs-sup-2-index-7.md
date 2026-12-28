@@ -1,6 +1,6 @@
 # Problem 20-3 – Problem 35-4
 
-原版第 746 页 · [中文](../zh/clrs-sup-2-index-7.md) · [目录](../目录.md)
+Source page 746 · [中文](../zh/clrs-sup-2-index-7.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

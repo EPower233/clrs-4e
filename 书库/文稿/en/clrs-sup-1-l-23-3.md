@@ -1,6 +1,6 @@
 # Floyd-Warshall algorithm
 
-原版第 253–255 页 · [中文](../zh/clrs-sup-1-l-23-3.md) · [目录](../目录.md)
+Source pages 253–255 · [中文](../zh/clrs-sup-1-l-23-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

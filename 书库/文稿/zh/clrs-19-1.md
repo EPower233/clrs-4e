@@ -38,7 +38,7 @@ FIND-SET(<em>x</em>) 返回一个指针，指向包含 <em>x</em> 的唯一集�
 
 <a id="b8"></a>
 
-下一页的过程 CONNECTED-COMPONENTS 使用不相交集合操作计算图的连通分量。过程 CONNECTED-COMPONENTS 对图进行预处理后，过程 SAME-COMPONENT 就能回答两个顶点是否属于同一个连通分量的查询。在伪代码中，用 <em>G</em>.<em>V</em> 表示图 <em>G</em> 的顶点集，用 <em>G</em>.<em>E</em> 表示其边集。
+过程 [CONNECTED-COMPONENTS](clrs-19-1.md#b12) 使用不相交集合操作计算图的连通分量。过程 CONNECTED-COMPONENTS 对图进行预处理后，过程 SAME-COMPONENT 就能回答两个顶点是否属于同一个连通分量的查询。在伪代码中，用 <em>G</em>.<em>V</em> 表示图 <em>G</em> 的顶点集，用 <em>G</em>.<em>E</em> 表示其边集。
 
 <a id="b9"></a>
 

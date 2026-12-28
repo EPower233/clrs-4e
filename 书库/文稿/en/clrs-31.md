@@ -1,6 +1,6 @@
 # 31 Number-Theoretic Algorithms
 
-原版第 1164–1165 页 · [中文](../zh/clrs-31.md) · [目录](../目录.md)
+Source pages 1164–1165 · [中文](../zh/clrs-31.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第31章 数论算法 · 第 557 页
 

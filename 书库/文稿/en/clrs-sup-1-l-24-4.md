@@ -1,6 +1,6 @@
 # Maximum bipartite matching
 
-原版第 267–268 页 · [中文](../zh/clrs-sup-1-l-24-4.md) · [目录](../目录.md)
+Source pages 267–268 · [中文](../zh/clrs-sup-1-l-24-4.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

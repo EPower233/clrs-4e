@@ -1,6 +1,6 @@
 # Introduction to Algorithms · Fourth Edition
 
-原版第 1–3 页 · [中文](../zh/clrs-title.md) · [目录](../目录.md)
+Source pages 1–3 · [中文](../zh/clrs-title.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

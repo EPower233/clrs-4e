@@ -1,6 +1,6 @@
 # 27.3 Online caching
 
-原版第 1039–1055 页 · [中文](../zh/clrs-27-3.md) · [目录](../目录.md)
+Source pages 1039–1055 · [中文](../zh/clrs-27-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -192,7 +192,7 @@ Let’s return to caching. We’ll start with a deterministic algorithm and then
 
 <a id="b46"></a>
 
-How should the block to evict from among the unmarked blocks in the cache be chosen? The procedure RANDOMIZED-MARKING on the next page shows the process when the block is chosen randomly. The procedure takes as input a block <em>b</em> being requested.
+How should the block to evict from among the unmarked blocks in the cache be chosen? The procedure [RANDOMIZED-MARKING](clrs-27-3.md#b47) shows the process when the block is chosen randomly. The procedure takes as input a block <em>b</em> being requested.
 
 <a id="b47"></a>
 

@@ -1,6 +1,6 @@
 # Solution to Problem 11-3
 
-原版第 148–150 页 · [中文](../zh/clrs-sup-3-s-11-3.md) · [目录](../目录.md)
+Source pages 148–150 · [中文](../zh/clrs-sup-3-s-11-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

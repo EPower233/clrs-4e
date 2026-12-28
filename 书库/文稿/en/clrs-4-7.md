@@ -1,6 +1,6 @@
 # ★ 4.7 Akra-Bazzi recurrences
 
-原版第 170–175 页 · [中文](../zh/clrs-4-7.md) · [目录](../目录.md)
+Source pages 170–175 · [中文](../zh/clrs-4-7.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

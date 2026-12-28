@@ -1,6 +1,6 @@
 # Solution to Problem 10-3
 
-原版第 237–239 页 · [中文](../zh/clrs-sup-2-s-10-3.md) · [目录](../目录.md)
+Source pages 237–239 · [中文](../zh/clrs-sup-2-s-10-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

@@ -1,6 +1,6 @@
 # 8.2 Counting sort
 
-原版第 288–292 页 · [中文](../zh/clrs-8-2.md) · [目录](../目录.md)
+Source pages 288–292 · [中文](../zh/clrs-8-2.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 8.2 计数排序 · 第 122 页
 
@@ -14,7 +14,7 @@ Counting sort first determines, for each input element <em>x</em>, the number of
 
 <a id="b2"></a>
 
-The COUNTING-SORT procedure on the facing page takes as input an array <em>A</em>\[1 : <em>n</em>\], the size <em>n</em> of this array, and the limit <em>k</em> on the nonnegative integer values in <em>A</em>. It returns its sorted output in the array <em>B</em>\[1 : <em>n</em>\] and uses an array <em>C</em> \[0 : <em>k</em>\] for temporary working storage.
+The [COUNTING-SORT](clrs-8-2.md#b3) procedure takes as input an array <em>A</em>\[1 : <em>n</em>\], the size <em>n</em> of this array, and the limit <em>k</em> on the nonnegative integer values in <em>A</em>. It returns its sorted output in the array <em>B</em>\[1 : <em>n</em>\] and uses an array <em>C</em> \[0 : <em>k</em>\] for temporary working storage.
 
 <a id="b3"></a>
 

@@ -1,6 +1,6 @@
 # Chapter 30 overview
 
-原版第 677–678 页 · [中文](../zh/clrs-sup-2-l-30-1.md) · [目录](../目录.md)
+Source pages 677–678 · [中文](../zh/clrs-sup-2-l-30-1.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

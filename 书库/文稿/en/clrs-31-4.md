@@ -1,6 +1,6 @@
 # 31.4 Solving modular linear equations
 
-原版第 1190–1196 页 · [中文](../zh/clrs-31-4.md) · [目录](../目录.md)
+Source pages 1190–1196 · [中文](../zh/clrs-31-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 31.4 求解模线性方程 · 第 568 页
 

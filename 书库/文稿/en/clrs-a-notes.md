@@ -1,6 +1,6 @@
 # Appendix notes
 
-原版第 1483 页 · [中文](../zh/clrs-a-notes.md) · [目录](../目录.md)
+Source page 1483 · [中文](../zh/clrs-a-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

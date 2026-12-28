@@ -160,7 +160,7 @@ Var \[ \]，见方差
 
 <a id="b39"></a>
 
-VERTEX-COVER, [1084](clrs-34-5.md#b25)
+VERTEX-COVER, [1084](clrs-34-5.md#b28)
 
 <a id="b40"></a>
 

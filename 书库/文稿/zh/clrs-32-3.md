@@ -245,7 +245,7 @@ $\text{对 }i=0,1,\ldots,n\text{ 成立。}$
 
 <a id="b55"></a>
 
-下一页的过程 COMPUTE-TRANSITION-FUNCTION 根据给定模式 <em>P</em>\[1:<em>m</em>\] 计算转移函数 <em>δ</em>。它直接根据式 (32.4) 中的定义计算 <em>δ</em>(<em>q</em>, <em>a</em>)。分别从第 1 行和第 2 行开始的两层嵌套循环遍历所有状态 <em>q</em> 和所有字符 <em>a</em>，第 3～6 行将 <em>δ</em>(<em>q</em>, <em>a</em>) 置为满足 <em>P</em>\[:<em>k</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em> 的最大 <em>k</em>。代码从 <em>k</em> 的最大可能值开始，这个值通常为 <em>q</em>+1，但当 <em>q</em> = <em>m</em> 时，<em>k</em> 不能超过 <em>m</em>。随后，代码不断减小 <em>k</em>，直到 <em>P</em>\[:<em>k</em>\] 是 <em>P</em>\[:<em>q</em>\]<em>a</em> 的后缀为止。由于 <em>P</em>\[:0\] = <em>ε</em> 是每个字符串的后缀，这一条件最终必定成立。
+过程 [COMPUTE-TRANSITION-FUNCTION](clrs-32-3.md#b56) 根据给定模式 <em>P</em>\[1:<em>m</em>\] 计算转移函数 <em>δ</em>。它直接根据式 (32.4) 中的定义计算 <em>δ</em>(<em>q</em>, <em>a</em>)。分别从第 1 行和第 2 行开始的两层嵌套循环遍历所有状态 <em>q</em> 和所有字符 <em>a</em>，第 3～6 行将 <em>δ</em>(<em>q</em>, <em>a</em>) 置为满足 <em>P</em>\[:<em>k</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em> 的最大 <em>k</em>。代码从 <em>k</em> 的最大可能值开始，这个值通常为 <em>q</em>+1，但当 <em>q</em> = <em>m</em> 时，<em>k</em> 不能超过 <em>m</em>。随后，代码不断减小 <em>k</em>，直到 <em>P</em>\[:<em>k</em>\] 是 <em>P</em>\[:<em>q</em>\]<em>a</em> 的后缀为止。由于 <em>P</em>\[:0\] = <em>ε</em> 是每个字符串的后缀，这一条件最终必定成立。
 
 <a id="b56"></a>
 

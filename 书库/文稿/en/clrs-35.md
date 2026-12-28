@@ -1,6 +1,6 @@
 # 35 Approximation Algorithms
 
-原版第 1423–1426 页 · [中文](../zh/clrs-35.md) · [目录](../目录.md)
+Source pages 1423–1426 · [中文](../zh/clrs-35.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 第35章 近似算法 · 第 665 页
 
@@ -28,7 +28,7 @@ $$
 
 <a id="b5"></a>
 
-If an algorithm achieves an approximation ratio of <em>ρ</em>(<em>n</em>), we call it a <strong><em>ρ</em></strong><strong>(<em>n</em>)<em>-approximation algorithm</em></strong>. The definitions of approximation ratio and <em>ρ</em>(<em>n</em>)-approximation algorithm apply to both minimization and maximization problems. For a maximization problem, 0 &lt; <em>C</em> ≤ <em>C</em><sup>\*</sup>, and the ratio <em>C</em><sup>\*</sup>/<em>C</em> gives the factor by which the cost of an optimal solution is larger than the cost of the approximate solution. Similarly, for a minimization problem, 0 &lt; <em>C</em><sup>\*</sup> ≤ <em>C</em>, and the ratio <em>C</em>/<em>C</em><sup>\*</sup> gives the factor by which the cost of the approximate solution is larger than the cost of an optimal solution. Because we assume that all solutions have positive cost, these ratios are always well defined. The approximation ratio of an approximation algorithm is never less than 1, since <em>C</em>/<em>C</em><sup>\*</sup> ≤ 1 implies <em>C</em><sup>\*</sup>/<em>C</em> ≥ 1. Therefore, a 1-approximation algorithm<sup>1</sup> produces an optimal solution, and an approximation algorithm with a large approximation ratio may return a solution that is much worse than optimal.
+If an algorithm achieves an approximation ratio of <em>ρ</em>(<em>n</em>), we call it a <strong><em>ρ</em></strong><strong>(<em>n</em>)<em>-approximation algorithm</em></strong>. The definitions of approximation ratio and <em>ρ</em>(<em>n</em>)-approximation algorithm apply to both minimization and maximization problems. For a maximization problem, 0 &lt; <em>C</em> ≤ <em>C</em><sup>\*</sup>, and the ratio <em>C</em><sup>\*</sup>/<em>C</em> gives the factor by which the cost of an optimal solution is larger than the cost of the approximate solution. Similarly, for a minimization problem, 0 &lt; <em>C</em><sup>\*</sup> ≤ <em>C</em>, and the ratio <em>C</em>/<em>C</em><sup>\*</sup> gives the factor by which the cost of the approximate solution is larger than the cost of an optimal solution. Because we assume that all solutions have positive cost, these ratios are always well defined. The approximation ratio of an approximation algorithm is never less than 1, since <em>C</em>/<em>C</em><sup>\*</sup> ≤ 1 implies <em>C</em><sup>\*</sup>/<em>C</em> ≥ 1. Therefore, a 1-approximation algorithm[<sup>1</sup>](clrs-35-notes.md#b8) produces an optimal solution, and an approximation algorithm with a large approximation ratio may return a solution that is much worse than optimal.
 
 <a id="b6"></a>
 

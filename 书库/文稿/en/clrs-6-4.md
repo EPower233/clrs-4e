@@ -1,6 +1,6 @@
 # 6.4 The heapsort algorithm
 
-原版第 240–243 页 · [中文](../zh/clrs-6-4.md) · [目录](../目录.md)
+Source pages 240–243 · [中文](../zh/clrs-6-4.md) · [目录](../目录.md)
 
 参校 · 中文第 3 版 · 6.4 堆排序算法 · 第 103 页
 

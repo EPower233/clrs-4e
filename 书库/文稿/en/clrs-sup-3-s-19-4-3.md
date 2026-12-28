@@ -1,6 +1,6 @@
 # Solution to Exercise 19.4-3
 
-原版第 270 页 · [中文](../zh/clrs-sup-3-s-19-4-3.md) · [目录](../目录.md)
+Source page 270 · [中文](../zh/clrs-sup-3-s-19-4-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

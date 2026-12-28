@@ -12,7 +12,7 @@
 
 <a id="b2"></a>
 
-NAIVE-STRING-MATCHER, [960](clrs-32.md#b13)
+NAIVE-STRING-MATCHER, [960](clrs-32-1.md#b0)
 
 <a id="b3"></a>
 

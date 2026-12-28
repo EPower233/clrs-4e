@@ -1,6 +1,6 @@
 # Hash tables
 
-原版第 110–115 页 · [中文](../zh/clrs-sup-1-l-11-3.md) · [目录](../目录.md)
+Source pages 110–115 · [中文](../zh/clrs-sup-1-l-11-3.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 

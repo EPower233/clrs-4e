@@ -1,6 +1,6 @@
 # Chapter notes
 
-原版第 549–551 页 · [中文](../zh/clrs-14-notes.md) · [目录](../目录.md)
+Source pages 549–551 · [中文](../zh/clrs-14-notes.md) · [目录](../目录.md)
 
 <a id="b0"></a>
 
@@ -12,7 +12,7 @@ Galil and Park [\[172\]](clrs-bibliography-151.md#b21) classify dynamic-programm
 
 <a id="b2"></a>
 
-The MATRIX-CHAIN-ORDER algorithm on page 378 is by Muraoka and Kuck [\[339\]](clrs-bibliography-301.md#b38). Hu and Shing \[230, 231\] give an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm for the matrix-chain multiplication problem.
+The [MATRIX-CHAIN-ORDER](clrs-14-2.md#b37) algorithm is by Muraoka and Kuck [\[339\]](clrs-bibliography-301.md#b38). Hu and Shing \[230, 231\] give an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm for the matrix-chain multiplication problem.
 
 <a id="b3"></a>
 
@@ -32,7 +32,7 @@ An early paper on variable-length binary encodings by Gilbert and Moore [\[181\]
 
 <a id="b7"></a>
 
-> [<sup>2</sup>](clrs-14-1.md#b37) The technical term “memoization” is not a misspelling of “memorization.” The word “memoization” comes from “memo,” since the technique consists of recording a value to be looked up later.
+> [<sup>2</sup>](clrs-14-1.md#b39) The technical term “memoization” is not a misspelling of “memorization.” The word “memoization” comes from “memo,” since the technique consists of recording a value to be looked up later.
 
 <a id="b8"></a>
 
