@@ -27,7 +27,13 @@ $$
 <a id="b5"></a>
 
 $$
-\begin{aligned}\mathrm{E}[T(n)]&=\mathrm{E}\left[\sum_{q=1}^n X_q(T(q-1)+T(n-q)+\Theta(n))\right].\\[4pt] \boldsymbol{c.}\quad\mathrm{E}[T(n)]&=\mathrm{E}\left[\sum_{q=1}^n X_q(T(q-1)+T(n-q)+\Theta(n))\right]\\ &=\sum_{q=1}^n\mathrm{E}[X_q(T(q-1)+T(n-q)+\Theta(n))]\\ &\qquad\qquad\qquad\text{（期望的线性性质）}\\ &=\sum_{q=1}^n\mathrm{E}[X_q]\,\mathrm{E}[(T(q-1)+T(n-q)+\Theta(n))]\\ &\qquad\qquad\qquad\text{（独立性）}\\ &=\sum_{q=1}^n\frac1n\mathrm{E}[(T(q-1)+T(n-q)+\Theta(n))]\\ &=\frac1n\mathrm{E}\left[\sum_{q=1}^n T(q-1)\right]+\frac1n\mathrm{E}\left[\sum_{q=1}^n T(n-q)\right]+\frac1n\mathrm{E}\left[\sum_{q=1}^n\Theta(n)\right]\end{aligned}
+\mathrm{E}[T(n)]=\mathrm{E}\left[\sum_{q=1}^n X_q(T(q-1)+T(n-q)+\Theta(n))\right].
+$$
+
+<strong><em>c.</em></strong>
+
+$$
+\begin{aligned}\mathrm{E}[T(n)]&=\mathrm{E}\left[\sum_{q=1}^n X_q(T(q-1)+T(n-q)+\Theta(n))\right]\\ &=\sum_{q=1}^n\mathrm{E}[X_q(T(q-1)+T(n-q)+\Theta(n))]\\ &\qquad\qquad\qquad\text{（期望的线性性质）}\\ &=\sum_{q=1}^n\mathrm{E}[X_q]\,\mathrm{E}[(T(q-1)+T(n-q)+\Theta(n))]\\ &\qquad\qquad\qquad\text{（独立性）}\\ &=\sum_{q=1}^n\frac1n\mathrm{E}[(T(q-1)+T(n-q)+\Theta(n))]\\ &=\frac1n\mathrm{E}\left[\sum_{q=1}^n T(q-1)\right]+\frac1n\mathrm{E}\left[\sum_{q=1}^n T(n-q)\right]+\frac1n\mathrm{E}\left[\sum_{q=1}^n\Theta(n)\right]\end{aligned}
 $$
 
 <a id="b6"></a>
@@ -36,7 +42,11 @@ $$
 
 <a id="b7"></a>
 
-$=\frac1n$ E $\displaystyle \left[\sum_{q=0}^{n-1}T(q)\right]+\frac1n$ E $\displaystyle \left[\sum_{q=0}^{n-1}T(q)\right]+\Theta(n)$（变换求和下标）
+$$
+=\frac{1}{n}\mathrm{E}\left[\sum_{q=0}^{n-1}T(q)\right]+\frac{1}{n}\mathrm{E}\left[\sum_{q=0}^{n-1}T(q)\right]+\Theta(n)
+$$
+
+（变换求和下标）
 
 <a id="b8"></a>
 
@@ -46,7 +56,11 @@ $$
 
 <a id="b9"></a>
 
-$\displaystyle =\frac2n\sum_{q=0}^{n-1}$ E \[T(q)\] + Θ(n)（由期望的线性性质）
+$$
+=\frac{2}{n}\sum_{q=0}^{n-1}\mathrm{E}[T(q)]+\Theta(n)
+$$
+
+（由期望的线性性质）
 
 <a id="b10"></a>
 
@@ -80,7 +94,11 @@ $$
 
 <a id="b16"></a>
 
-$\le\frac{2a}{n}\left(\frac{n^2}2\lg n-\frac{n^2}8\right)+\frac{2b(n-1)}n+\Theta(n)$（由第 (d) 问）
+$$
+\le\frac{2a}{n}\left(\frac{n^2}2\lg n-\frac{n^2}8\right)+\frac{2b(n-1)}n+\Theta(n)
+$$
+
+（由第 (d) 问）
 
 <a id="b17"></a>
 

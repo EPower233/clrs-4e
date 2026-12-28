@@ -110,7 +110,11 @@ BREAK-STRING(L, m, n)
 
 <a id="b21"></a>
 
-$\displaystyle \sum^{m-2}_{i=1}\sum^{m}_{j=i+2}(j-i-1)=\sum^{m-2}_{i=1}\sum^{m-i-1}_{d=1}d$（更换下标，令 d = j − i − 1）
+$$
+\sum^{m-2}_{i=1}\sum^{m}_{j=i+2}(j-i-1)=\sum^{m-2}_{i=1}\sum^{m-i-1}_{d=1}d
+$$
+
+（更换下标，令 d = j − i − 1）
 
 <a id="b22"></a>
 
@@ -120,7 +124,11 @@ $$
 
 <a id="b23"></a>
 
-= Θ(m<sup>3</sup>)（式 (A.4)）。
+$$
+=\Theta(m^3)
+$$
+
+（式 (A.4)）。
 
 <a id="b24"></a>
 

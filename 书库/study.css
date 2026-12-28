@@ -20,7 +20,7 @@
 .preview-item .katex-display{margin:.35em auto}
 .preview-item .table-view{overflow:auto}
 .preview-item table{border-collapse:collapse}
-.preview-item :is(td,th){border:1px solid var(--line);padding:4px 8px}
+.preview-item :is(td,th){padding:4px 8px}
 [data-mode=zh] .preview-item.two-texts>.en,[data-mode=en] .preview-item.two-texts>.cn{display:none}
 [data-mode=bi] .preview-item.two-texts>.en+.cn,[data-mode=bi] .preview-item.two-texts>.cn+.en{margin-top:.45em;color:var(--dim)}
 #flow .table-view table[data-records]{display:block;min-width:0;max-width:100%;width:100%;font-size:1em}
@@ -56,4 +56,11 @@
 }
 @media print {
   .figure-language { display: none !important }
+}
+/* On very narrow phones give a preview at least the text measure of the
+   page behind it. Preserve the reader's chosen font and all table cells. */
+@media (max-width: 460px) {
+  #modal.answer-sheet { width: calc(100vw - 8px); max-width: calc(100vw - 8px); }
+  #modal.answer-sheet .dialog-b { padding-inline: 8px; }
+  #modal.answer-sheet .answer-actions { padding-inline: 12px; }
 }

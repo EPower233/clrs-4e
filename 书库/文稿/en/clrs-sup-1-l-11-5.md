@@ -417,7 +417,11 @@ $$
 
 <a id="b90"></a>
 
-$=\frac{1}{1-\alpha}.$ (theorem) ∎
+$$
+=\frac{1}{1-\alpha}.
+$$
+
+(theorem) ∎
 
 <a id="b91"></a>
 

@@ -371,11 +371,19 @@ $$
 
 <a id="b86"></a>
 
-≤ δ(s, u) + w(u, v) (triangle inequality)
+$$
+\le\delta(s,u)+w(u,v)
+$$
+
+(triangle inequality)
 
 <a id="b87"></a>
 
-≤ u.d + w(u, v) (v is first violation)
+$$
+\le u.d+w(u,v)
+$$
+
+(v is first violation)
 
 <a id="b88"></a>
 
@@ -409,7 +417,11 @@ Once v.d reaches δ(s, v), it never goes lower. It never goes up, since relaxati
 
 <a id="b95"></a>
 
-v.d ≤ u.d + w(u, v) (`RELAX` code)
+$$
+v.d\le u.d+w(u,v)
+$$
+
+(`RELAX` code)
 
 <a id="b96"></a>
 
@@ -419,7 +431,11 @@ $$
 
 <a id="b97"></a>
 
-= δ(s, v) (lemma—optimal substructure)
+$$
+=\delta(s,v)
+$$
+
+(lemma—optimal substructure)
 
 <a id="b98"></a>
 

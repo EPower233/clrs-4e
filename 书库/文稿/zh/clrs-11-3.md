@@ -154,7 +154,7 @@ $$
 
 <a id="b35"></a>
 
-例如，假设 <em>k</em> = 123456, <em>ℓ</em> = 14, <em>m</em> = 2<sup>14</sup> = 16384，且 <em>w</em> = 32。再假设我们选取 <em>a</em> = 2654435769（采纳 Knuth [\[261\]](clrs-bibliography-251.md#b10) 的建议）。那么 <em>ka</em> = 327706022297664 = (76300 · 2<sup>32</sup>) + 17612864，于是 <em>r</em><sub>1</sub> = 76300 且 <em>r</em><sub>0</sub> = 17612864。取 <em>r</em><sub>0</sub> 的最高 14 位，得到 <em>h</em><sub><em>a</em></sub>(<em>k</em>) = 67。
+例如，假设 <em>k</em> = 123456, <em>ℓ</em> = 14, <em>m</em> = 2<sup>14</sup> = 16384，且 <em>w</em> = 32。再假设我们选取 <em>a</em> = 2654435769（采纳 Knuth [\[261\]](clrs-bibliography-251.md#b10) 的建议）。那么 $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864$，于是 <em>r</em><sub>1</sub> = 76300 且 <em>r</em><sub>0</sub> = 17612864。取 <em>r</em><sub>0</sub> 的最高 14 位，得到 <em>h</em><sub><em>a</em></sub>(<em>k</em>) = 67。
 
 <a id="b36"></a>
 
@@ -350,7 +350,9 @@ $$
 
 <a id="b80"></a>
 
-Pr{<em>h</em><sub><em>ab</em></sub>(<em>k</em><sub>1</sub>) = <em>h</em><sub><em>ab</em></sub>(<em>k</em><sub>2</sub>)} ≤ 1/<em>m</em>，
+$$
+\begin{aligned}\Pr\{h_{ab}(k_1)=h_{ab}(k_2)\}&\le\frac{1}{m}\,,\end{aligned}
+$$
 
 <a id="b81"></a>
 

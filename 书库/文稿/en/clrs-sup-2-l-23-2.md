@@ -62,7 +62,9 @@ $$
 
 <a id="b13"></a>
 
-$=\min\left\{l_{ik}^{(r-1)}+w_{kj}:1\le k\le n\right\}$ (since w<sub>jj</sub> = 0 for all j) .
+$$
+\begin{aligned}&=\min\left\{l_{ik}^{(r-1)}+w_{kj}:\;\mathord{1\le k\le n}\right\}\\&\quad \text{(since }w_{jj}=0\text{ for all }j\text{)}.\end{aligned}
+$$
 
 <a id="b14"></a>
 
@@ -84,7 +86,11 @@ $$
 
 <a id="b18"></a>
 
-= l<sup>(0)</sup><sub>ii</sub> + w<sub>ij</sub> (l<sup>(0)</sup><sub>ii</sub> is the only non-∞ among l<sup>(0)</sup><sub>ik</sub>)
+$$
+=l_{ii}^{(0)}+w_{ij}
+$$
+
+(l<sup>(0)</sup><sub>ii</sub> is the only non-∞ among l<sup>(0)</sup><sub>ik</sub>)
 
 <a id="b19"></a>
 
@@ -164,7 +170,11 @@ SLOW-APSP(W, L^{(0)}, n)
 
 <a id="b33"></a>
 
-`EXTEND-SHORTEST-PATHS` is like matrix multiplication. Make the following substitutions in the equation $l_{ij}^{(r)}=\min\left\{l_{ik}^{(r-1)}+w_{kj}:1\le k\le n\right\}$:
+`EXTEND-SHORTEST-PATHS` is like matrix multiplication. Make the following substitutions in the equation
+
+$$
+\begin{aligned}l_{ij}^{(r)}&=\min\left\{l_{ik}^{(r-1)}+w_{kj}:\;\mathord{1\le k\le n}\right\}\,:\end{aligned}
+$$
 
 <a id="b34"></a>
 

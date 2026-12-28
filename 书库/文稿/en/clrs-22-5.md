@@ -116,9 +116,19 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with wei
 
 <a id="b27"></a>
 
-<em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>) (by [Lemma 22.13](clrs-22-5.md#b21))<br>= δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>)<br>= δ(<em>s</em>, <em>u</em>) (by [Lemma 22.1](clrs-22.md#b16) on page 606).
+$$
+v.d\le u.d+w(u,v)
+$$
 
-> 校注　英文原式末行印成 δ(s, u)。这里 (u, v) 是从 s 到 v 的最短路径的末边，按引理 22.1，上一行 δ(s, u) + w(u, v) 应等于 δ(s, v)，这也与下一段的结论一致。
+(by [Lemma 22.13](clrs-22-5.md#b21))
+
+$$
+\begin{aligned}&=\delta(s,u)+w(u,v)\\&=\delta(s,v)\end{aligned}
+$$
+
+(by [Lemma 22.1](clrs-22.md#b16) on page 606).
+
+> 校注　英文原式末行印成 δ(s, u)。这里 (u, v) 是从 s 到 v 的最短路径的末边，按引理 22.1，上一行 δ(s, u) + w(u, v) 应等于 δ(s, v)，这也与下一段的结论一致。本页已据此改排。
 
 <a id="b28"></a>
 
@@ -178,7 +188,11 @@ Because <em>v</em><sub><em>k</em></sub>.π is changed by the call RELAX(<em>v</e
 
 <a id="b42"></a>
 
-<em>v</em><sub><em>k</em></sub><em>.</em><em>d</em> &gt; <em>v</em><sub><em>k</em>−1</sub>.<em>d</em> + <em>wv</em><sub><em>k</em>−1</sub>, <em>v</em><sub><em>k</em></sub>):
+$$
+v_k.d>v_{k-1}.d+w(v_{k-1},v_k)\,:
+$$
+
+> 校注　英文底本在 w 后缺左括号。此处与上式（22.11）和下方求和式一致，按边权 w(vₖ₋₁, vₖ) 排写。
 
 <a id="b43"></a>
 

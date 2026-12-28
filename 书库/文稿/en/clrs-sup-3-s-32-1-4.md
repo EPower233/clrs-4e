@@ -4,7 +4,7 @@ Source page 398 · [中文](../zh/clrs-sup-3-s-32-1-4.md) · [目录](../目录.
 
 <a id="b0"></a>
 
-Decompose the pattern P as P<sub>1</sub>◇P<sub>2</sub>◇P<sub>3</sub>◇…◇P<sub>k</sub>. Look for the first occurrence of P<sub>1</sub> in the text. If found, start looking for the first occurrence of P<sub>2</sub> after the end of the first occurrence of P<sub>1</sub>. If P<sub>2</sub> is found, start looking for the first occurrence of P<sub>3</sub> after the end of the first occurrence of P<sub>2</sub>, and so on.
+Decompose the pattern P as $P_1\diamond P_2\allowbreak\diamond P_3\diamond\ldots\diamond P_k$. Look for the first occurrence of P<sub>1</sub> in the text. If found, start looking for the first occurrence of P<sub>2</sub> after the end of the first occurrence of P<sub>1</sub>. If P<sub>2</sub> is found, start looking for the first occurrence of P<sub>3</sub> after the end of the first occurrence of P<sub>2</sub>, and so on.
 
 <a id="b1"></a>
 

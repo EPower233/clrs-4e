@@ -28,7 +28,11 @@ $$
 
 <a id="b5"></a>
 
-$\displaystyle =\sum_{v\in V}f(u,v)+\sum_{v\in V}f^{\prime}(u,v)$ (because f, f′ obey flow conservation)
+$$
+=\sum_{v\in V}f(u,v)+\sum_{v\in V}f^{\prime}(u,v)
+$$
+
+(because f, f′ obey flow conservation)
 
 <a id="b6"></a>
 

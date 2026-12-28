@@ -18,7 +18,11 @@ $$
 
 <a id="b3"></a>
 
-$\displaystyle =\sum^{m}_{i=1}\Pr\{X\ge i\}$（因为当 i &gt; m 时，Pr {X = i} = 0）
+$$
+=\sum^{m}_{i=1}\Pr\{X\ge i\}
+$$
+
+（因为当 i &gt; m 时，Pr {X = i} = 0）
 
 <a id="b4"></a>
 

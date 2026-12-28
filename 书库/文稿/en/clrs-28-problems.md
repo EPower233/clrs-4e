@@ -116,7 +116,7 @@ $$
 
 <a id="b23"></a>
 
-<strong><em>d.</em></strong> Rewrite equations (28.23)–(28.25) as a matrix equation involving the vector <em>D</em> = (<em>D</em><sub>0</sub> <em>D</em><sub>1</sub> <em>D</em><sub>2</sub> ⋯ <em>D</em><sub><em>n</em></sub>)<sup>T</sup> of unknowns. What attributes does the matrix in your equation have?
+<strong><em>d.</em></strong> Rewrite equations (28.23)–(28.25) as a matrix equation involving the vector $D=(D_0\; D_1\; D_2\allowbreak\;\cdots\; D_n)^{\mathrm{T}}$ of unknowns. What attributes does the matrix in your equation have?
 
 <a id="b24"></a>
 

@@ -123,7 +123,11 @@ D<sub>0</sub> = 空栈 ⇒ Φ(D<sub>0</sub>) = 0。
 
 <a id="b27"></a>
 
-c<sub>i</sub> ≤ t<sub>i</sub> + 1（将 t<sub>i</sub> 位清零，置为 1 的位数 ≤ 1）
+$$
+c_i\le t_i+1
+$$
+
+（将 t<sub>i</sub> 位清零，置为 1 的位数 ≤ 1）
 
 <a id="b28"></a>
 

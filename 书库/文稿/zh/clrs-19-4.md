@@ -52,9 +52,9 @@ $$
 
 <a id="b11"></a>
 
-证明 先对 <em>i</em> 用归纳法证明 A<sub>1</sub><sup>(i)</sup>(j) = 2<sup>i</sup>(j + 1) − 1。在基本情形下，有 A<sub>1</sub><sup>(0)</sup>(j) = j = 2<sup>0</sup>(j + 1) − 1。在归纳步骤中，假设 A<sub>0</sub><sup>(i−1)</sup>(j) = j + (i − 1)。那么
+证明 先对 <em>i</em> 用归纳法证明 A<sub>1</sub><sup>(i)</sup>(j) = 2<sup>i</sup>(j + 1) − 1。在基本情形下，有 A<sub>1</sub><sup>(0)</sup>(j) = j = 2<sup>0</sup>(j + 1) − 1。在归纳步骤中，假设 $A_1^{(i-1)}(j)=2^{i-1}(j+1)-1$。那么
 
-> 校注　原页的归纳假设沿用了 A₀ 的迭代式。这里要证明 A₁ 的迭代式，根据下一行的代入，归纳假设应为 A₁⁽ⁱ⁻¹⁾(j) = 2^(i−1) · (j + 1) − 1。
+> 校注　原页的归纳假设沿用了 A₀ 的迭代式。这里要证明 A₁ 的迭代式，根据下一行的代入，归纳假设应为 A₁⁽ⁱ⁻¹⁾(j) = 2^(i−1) · (j + 1) − 1。本页已据此改排。
 
 <a id="b12"></a>
 
@@ -288,11 +288,17 @@ $$
 
 <a id="b65"></a>
 
-A<sub>level(x)</sub><sup>(x.rank+1)</sup>(x.rank) = <em>A</em><sub>level(<em>x</em>)+1</sub>(<em>x</em>.<em>rank</em>)（由 <em>A</em><sub><em>k</em></sub>(<em>j</em>) 的定义 (19.1)）
+$$
+\begin{aligned}A_{\mathrm{level}(x)}^{(x.\mathrm{rank}+1)}(x.\mathrm{rank})&=A_{\mathrm{level}(x)+1}(x.\mathrm{rank})\\&\quad \text{（由 }A_k(j)\text{ 的定义 (19.1)）}\end{aligned}
+$$
 
 <a id="b66"></a>
 
-&gt; <em>x</em>.<em>p</em>.<em>rank</em>（根据 level(<em>x</em>) 的定义 (19.3)），
+$$
+>x.p.\mathit{rank}
+$$
+
+（根据 level(<em>x</em>) 的定义 (19.3)），
 
 <a id="b67"></a>
 
@@ -464,11 +470,25 @@ $$
 
 <a id="b107"></a>
 
-<em>x</em>.<em>p</em>.<em>rank</em> ≥ A<sub>k</sub><sup>(i)</sup>(x.rank)（由 iter(<em>x</em>) 的定义 (19.5)），
+$$
+x.p.\mathit{rank}\ge A_k^{(i)}(x.\mathit{rank})
+$$
+
+（由 iter(<em>x</em>) 的定义 (19.5)），
 
 <a id="b108"></a>
 
-<em>y</em>.<em>p</em>.<em>rank</em> ≥ <em>A</em><sub><em>k</em></sub>(<em>y</em>.<em>rank</em>)（根据 level(<em>y</em>) 的定义 (19.3)），<em>y</em>.<em>rank</em> ≥ <em>x</em>.<em>p</em>.<em>rank</em>（根据[推论 19.5](clrs-19-4.md#b31)，且 <em>y</em> 位于查找路径上 <em>x</em> 之后）。
+$$
+y.p.\mathit{rank}\ge A_k(y.\mathit{rank})
+$$
+
+（根据 level(<em>y</em>) 的定义 (19.3)），
+
+$$
+y.\mathit{rank}\ge x.p.\mathit{rank}
+$$
+
+（根据[推论 19.5](clrs-19-4.md#b31)，且 <em>y</em> 位于查找路径上 <em>x</em> 之后）。
 
 <a id="b109"></a>
 

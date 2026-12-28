@@ -42,7 +42,11 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle >\sum_{w\in N-N^{\prime}}w_{y}-\sum_{w\in S}w_{y}+2\sum_{w\in N^{\prime}}w_{y}-\sum_{w\in N^{\prime}}w_{y}$ (m′ &gt; w<sub>y</sub> for all w<sub>y</sub> ∈ N′)
+$$
+>\sum_{w\in N-N^{\prime}}w_{y}-\sum_{w\in S}w_{y}+2\sum_{w\in N^{\prime}}w_{y}-\sum_{w\in N^{\prime}}w_{y}
+$$
+
+(m′ &gt; w<sub>y</sub> for all w<sub>y</sub> ∈ N′)
 
 <a id="b9"></a>
 

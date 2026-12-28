@@ -123,7 +123,11 @@ Suppose ith operation resets t<sub>i</sub> bits to 0.
 
 <a id="b27"></a>
 
-c<sub>i</sub> ≤ t<sub>i</sub> + 1 (resets t<sub>i</sub> bits, sets ≤ 1 bit to 1)
+$$
+c_i\le t_i+1
+$$
+
+(resets t<sub>i</sub> bits, sets ≤ 1 bit to 1)
 
 <a id="b28"></a>
 

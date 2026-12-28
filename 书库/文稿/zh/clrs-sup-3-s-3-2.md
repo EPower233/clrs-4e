@@ -39,7 +39,11 @@ $$
 
 <a id="b6"></a>
 
-d. 对商取极限，得到 lim<sub>n→∞</sub> 2<sup>n</sup>/2<sup>n/2</sup> = lim<sub>n→∞</sub> 2<sup>n/2</sup> = ∞。
+d. 对商取极限，得到
+
+$$
+\begin{aligned}\lim_{n\to\infty}\frac{2^n}{2^{\frac{n}{2}}}&=\lim_{n\to\infty}2^{\frac{n}{2}}=\infty\,.\end{aligned}
+$$
 
 <a id="b7"></a>
 

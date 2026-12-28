@@ -42,7 +42,11 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle =\sum_{y\in V}f(y,u)$（因为 f 满足流量守恒）
+$$
+=\sum_{y\in V}f(y,u)
+$$
+
+（因为 f 满足流量守恒）
 
 <a id="b9"></a>
 

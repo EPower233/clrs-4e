@@ -28,7 +28,7 @@ Total worst-case running time: Θ(n lg n + i) = Θ(n lg n) (because i ≤ n).
 
 <a id="b6"></a>
 
-- half of the i extractions are from a heap with ≥ n/2 elements, so those i/2 extractions take (i/2)Ω(lg(n/2)) = Ω(i lg n) time in the worst case.
+- half of the i extractions are from a heap with ≥ n/2 elements, so those i/2 extractions take $(i/2)\Omega(\lg(n/2))\allowbreak{}=\Omega(i\lg n)$ time in the worst case.
 
 <a id="b7"></a>
 

@@ -29,4 +29,4 @@
 
 <a id="b3"></a>
 
-输出的最优加括号方案为 ((A<sub>1</sub>A<sub>2</sub>)((A<sub>3</sub>A<sub>4</sub>)(A<sub>5</sub>A<sub>6</sub>)))。
+输出的最优加括号方案为 $((A_1A_2)\allowbreak ((A_3A_4)(A_5A_6)))$。

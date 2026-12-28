@@ -19,14 +19,18 @@ subtracting Φ(D<sub>i</sub>) − Φ(D<sub>i −1</sub>) from both sides gives
 <a id="b3"></a>
 
 $$
-\begin{aligned}\sum_{i=1}^n c_i&=\sum_{i=1}^n(\hat c_i+\Phi(D_{i-1})-\Phi(D_i))\\&=\sum_{i=0}^n\hat c_i+\Phi(0)-\Phi(D_n)\quad\text{(telescoping sum)}\end{aligned}
+\begin{aligned}\sum_{i=1}^n c_i&=\sum_{i=1}^n(\hat c_i+\Phi(D_{i-1})-\Phi(D_i))\\&=\sum_{i=1}^n\hat c_i+\Phi(D_0)-\Phi(D_n)\quad\text{(telescoping sum)}\end{aligned}
 $$
 
-> 校注　消去相邻势能项后，本式与下一式中摊还代价的求和下限仍应为 i = 1，初始势能应记为 Φ(D₀)。
+> 校注　消去相邻势能项后，本式与下一式中摊还代价的求和下限仍应为 i = 1，初始势能应记为 Φ(D₀)。本页已据此改排。
 
 <a id="b4"></a>
 
-$\displaystyle =\sum^{n}_{i=0}\hat{c}_{i}+s_{0}-s_{n}$ (Φ(D<sub>i</sub>) equals number of objects in the stack)
+$$
+=\sum^{n}_{i=1}\hat{c}_{i}+s_{0}-s_{n}
+$$
+
+(Φ(D<sub>i</sub>) equals number of objects in the stack)
 
 <a id="b5"></a>
 

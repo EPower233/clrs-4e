@@ -28,7 +28,11 @@ $$
 
 <a id="b5"></a>
 
-$\displaystyle =\sum_{v\in V}f(u,v)+\sum_{v\in V}f^{\prime}(u,v)$（因为 f、f′ 满足流量守恒）
+$$
+=\sum_{v\in V}f(u,v)+\sum_{v\in V}f^{\prime}(u,v)
+$$
+
+（因为 f、f′ 满足流量守恒）
 
 <a id="b6"></a>
 

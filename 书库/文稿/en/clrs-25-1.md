@@ -244,7 +244,9 @@ Now, assume that <em>P</em> visits at least one vertex from the <em>M</em>-augme
 
 <a id="b55"></a>
 
-<em>A</em> = <em>M</em> ⊕ <em>M</em>′ ⊕ <em>P</em> = <em>M</em> ⊕ (M ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>)) ⊕ <em>P</em> = (<em>M</em> ⊕ <em>M</em>) ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em>(associativity of ⊕) = Ø ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em> (<em>X</em> ⊕ <em>X</em> = Ø for all <em>X</em>) = (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em> (Ø ⊕ <em>X</em> = <em>X</em> for all <em>X</em>).
+$$
+\begin{aligned}A&=M\oplus M^\prime\oplus P\\&=M\oplus(M\oplus (P_1\cup P_2\cup\cdots\cup P_k))\oplus P\\&=(M\oplus M)\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad \text{(associativity of }\oplus\text{)}\\&=\varnothing\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad (X\oplus X=\varnothing\text{ for all }X)\\&=(P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad (\varnothing\oplus X=X\text{ for all }X).\end{aligned}
+$$
 
 <a id="b56"></a>
 

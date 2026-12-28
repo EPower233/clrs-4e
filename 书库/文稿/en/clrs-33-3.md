@@ -120,9 +120,15 @@ Convex functions have several useful properties. The first property, whose proof
 
 <a id="b26"></a>
 
-For any convex differentiable function <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ and for all <em>x</em>, <em>y</em> ∈ ℝ<sup><em>n</em></sup>, we have ≤ <em>f</em>(<strong>x</strong>) ≤ <em>f</em>(<strong>y</strong>) + 〈(∇<em>f</em>)(<strong>x</strong>), <strong>x</strong> – <strong>y</strong>〉. ▪
+For any convex differentiable function <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ and for all <em>x</em>, <em>y</em> ∈ ℝ<sup><em>n</em></sup>, we have
 
-> 校注　底本在 f(x) 前多印了一个 ≤。结合上文的切平面说明及式 (33.30) 下方引用，本行从 f(x) ≤ f(y) 开始读。
+$$
+f(\mathbf{x})\le f(\mathbf{y})+\langle(\nabla f)(\mathbf{x}),\mathbf{x}-\mathbf{y}\rangle.
+$$
+
+▪
+
+> 校注　底本在 f(x) 前多印了一个 ≤。结合上文的切平面说明及式 (33.30) 下方引用，本行从 f(x) ≤ f(y) 开始读。本页已据此改排。
 
 <a id="b27"></a>
 
@@ -304,7 +310,13 @@ $$
 
 <a id="b64"></a>
 
-Letting <strong>a</strong> = <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> – <strong>x</strong><sup>\*</sup> and <strong>b</strong> = <strong>x</strong><sup><strong>(<em>t</em>+1)</strong></sup> – <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup>, we can write the right-hand side of equation (33.27) as $\frac{1}{2\gamma}\left(\lVert\mathbf{a}+\mathbf{b}\rVert^2-\lVert\mathbf{a}\rVert^2\right)$. Then we can express the potential change as
+Letting <strong>a</strong> = <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> – <strong>x</strong><sup>\*</sup> and <strong>b</strong> = <strong>x</strong><sup><strong>(<em>t</em>+1)</strong></sup> – <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup>, we can write the right-hand side of equation (33.27) as
+
+$$
+\begin{aligned}&\frac{1}{2\gamma}\left(\lVert\mathbf{a}+\mathbf{b}\rVert^2-\lVert\mathbf{a}\rVert^2\right)\,.\end{aligned}
+$$
+
+ Then we can express the potential change as
 
 <a id="b65"></a>
 
@@ -430,10 +442,10 @@ We can now repeat the entire proof for the unconstrained case and obtain the sam
 <a id="b90"></a>
 
 $$
-\begin{aligned}&\Phi(t+1)-\Phi(t)\\&\quad=\frac{1}{2\gamma}\lVert \mathbf{x}^{(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(by equation (33.27))}\\&\quad\le \frac{1}{2\gamma}\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(by Lemma 33.10)}\\&\quad=\frac{1}{2\gamma}\left(2\langle \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)},\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2\right)\\&\qquad \text{(by equation (33.29))}\\&\quad=\frac{1}{2\gamma}\left(2\langle-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)})\rVert^2\right)\\&\qquad\text{(by line 4 of GRADIENT-DESCENT-CONSTRAINED)}\\&\quad=-\langle (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2.\end{aligned}
+\begin{aligned}&\Phi(t+1)-\Phi(t)\\&\quad=\frac{1}{2\gamma}\lVert \mathbf{x}^{(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(by equation (33.27))}\\&\quad\le \frac{1}{2\gamma}\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(by Lemma 33.10)}\\&\quad=\frac{1}{2\gamma}\left(2\langle \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)},\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)}\rVert^2\right)\\&\qquad \text{(by equation (33.29))}\\&\quad=\frac{1}{2\gamma}\left(2\langle-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)})\rVert^2\right)\\&\qquad\text{(by line 4 of GRADIENT-DESCENT-CONSTRAINED)}\\&\quad=-\langle (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2.\end{aligned}
 $$
 
-> 校注　用式（33.29）展开时，括号内的最后一项应为 ‖x′⁽ᵗ⁺¹⁾ − x⁽ᵗ⁾‖²，即投影前这一步的位移的平方范数。原式把这里的 x⁽ᵗ⁾ 印成了 x\*。
+> 校注　用式（33.29）展开时，括号内的最后一项应为 ‖x′⁽ᵗ⁺¹⁾ − x⁽ᵗ⁾‖²，即投影前这一步的位移的平方范数。原式把这里的 x⁽ᵗ⁾ 印成了 x\*。本页已据此改排。
 
 <a id="b91"></a>
 

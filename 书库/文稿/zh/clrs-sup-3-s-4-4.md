@@ -23,15 +23,15 @@ $$
 <a id="b4"></a>
 
 $$
-\begin{aligned}\Theta(n)+\sum_{i=0}^{\log_3 n-1}\frac{n}{\lg 3^i}&=\Theta(n)+n\log_3 2\sum_{i=0}^{\log_3 n-1}\frac{1}{\log_3 n-i}\\&=\Theta(n)+n\log_3 2\sum_{i=0}^{\log_3 n-1}\frac1i\\&=\Theta(n)+n\log_3 2\cdot H_{\log_3 n-1}\end{aligned}
+\begin{aligned}\Theta(n)+\sum_{i=0}^{\log_3 n-1}\frac{n}{\lg\left(\frac{n}{3^i}\right)}&=\Theta(n)+n\log_3 2\sum_{i=0}^{\log_3 n-1}\frac{1}{\log_3 n-i}\\&=\Theta(n)+n\log_3 2\sum_{j=1}^{\log_3 n}\frac1j\\&=\Theta(n)+n\log_3 2\cdot H_{\log_3 n}\end{aligned}
 $$
 
-> 校注　第一行深度 i 的代价应为 n/lg(n/3ⁱ)。令 h = log₃ n，换元 j = h − i 后，1/j 应从 j = 1 加到 h，得到 Hₕ。原式从 0 起算会出现零分母。
+> 校注　第一行深度 i 的代价应为 n/lg(n/3ⁱ)。令 h = log₃ n，换元 j = h − i 后，1/j 应从 j = 1 加到 h，得到 Hₕ。原式从 0 起算会出现零分母。本页已据此改排。
 
 <a id="b5"></a>
 
 $$
-= \Theta (n) + n \log _{3} 2 \cdot  \Theta (\ln  \log _{3} n - 1)
+= \Theta (n) + n \log _{3} 2 \cdot  \Theta (\ln  \log _{3} n)
 $$
 
 <a id="b6"></a>
@@ -79,15 +79,15 @@ e. T(n) = 2T(n/2) + n/ lg n。这一小题与 (b) 类似，实际上还略为简
 <a id="b15"></a>
 
 $$
-\begin{aligned}\Theta(n)+\sum_{i=0}^{\lg n-1}\frac{n}{\lg\left(\frac{n}{2^i}\right)}&=\Theta(n)+n\sum_{i=0}^{\lg n-1}\frac{1}{\lg n-i}\\&=\Theta(n)+n\sum_{i=0}^{\lg n-1}\frac1i\\&=\Theta(n)+n\cdot H_{\lg n-1}\end{aligned}
+\begin{aligned}\Theta(n)+\sum_{i=0}^{\lg n-1}\frac{n}{\lg\left(\frac{n}{2^i}\right)}&=\Theta(n)+n\sum_{i=0}^{\lg n-1}\frac{1}{\lg n-i}\\&=\Theta(n)+n\sum_{j=1}^{\lg n}\frac1j\\&=\Theta(n)+n\cdot H_{\lg n}\end{aligned}
 $$
 
-> 校注　令 h = lg n，分母 h − i 依次从 h 降到 1。第二行应将 1/j 从 j = 1 加到 h，得到 Hₕ，求和中没有 1/0。
+> 校注　令 h = lg n，分母 h − i 依次从 h 降到 1。第二行应将 1/j 从 j = 1 加到 h，得到 Hₕ，求和中没有 1/0。本页已据此改排。
 
 <a id="b16"></a>
 
 $$
-= \Theta (n) + n \cdot  \Theta (\ln  \lg  n - 1)
+= \Theta (n) + n \cdot  \Theta (\ln  \lg  n)
 $$
 
 <a id="b17"></a>

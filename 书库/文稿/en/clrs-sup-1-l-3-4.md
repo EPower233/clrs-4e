@@ -94,7 +94,11 @@ lg<sup>k</sup> n = (lg n)<sup>k</sup> (exponentiation),
 
 <a id="b20"></a>
 
-lg lg n = lg(lg n) (composition).
+$$
+\lg\lg n=\lg(\lg n)
+$$
+
+(composition).
 
 <a id="b21"></a>
 

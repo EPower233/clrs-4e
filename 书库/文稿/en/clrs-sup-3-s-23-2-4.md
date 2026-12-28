@@ -8,7 +8,13 @@ Source page 344 · [中文](../zh/clrs-sup-3-s-23-2-4.md) · [目录](../目录.
 
 <a id="b1"></a>
 
-With the superscripts, the computation is $d_{ij}^{(k)}=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}$. If, having dropped the superscripts, the procedure were to compute and store d<sub>ik</sub> or d<sub>kj</sub> before using these values to compute d<sub>ij</sub>, it might be computing one of the following:
+With the superscripts, the computation is
+
+$$
+\begin{aligned}d_{ij}^{(k)}&=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}\,.\end{aligned}
+$$
+
+If, having dropped the superscripts, the procedure were to compute and store d<sub>ik</sub> or d<sub>kj</sub> before using these values to compute d<sub>ij</sub>, it might be computing one of the following:
 
 <a id="b2"></a>
 

@@ -62,7 +62,11 @@ $$
 
 <a id="b12"></a>
 
-≤ 2k ln n<sub>i</sub> + 2k (since n<sub>i</sub> ≥ 2)
+$$
+\le2k\ln n_i+2k
+$$
+
+(since n<sub>i</sub> ≥ 2)
 
 <a id="b13"></a>
 
@@ -98,7 +102,11 @@ $$
 
 <a id="b19"></a>
 
-≤ k ln 2 (since n<sub>i −1</sub> ≥ 2)
+$$
+\le k\ln2
+$$
+
+(since n<sub>i −1</sub> ≥ 2)
 
 <a id="b20"></a>
 

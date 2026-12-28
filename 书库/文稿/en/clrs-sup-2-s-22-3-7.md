@@ -16,7 +16,7 @@ Here’s why this method works. Because the probabilities are independent, the p
 
 <a id="b3"></a>
 
-This is equivalent to maximizing $\lg\left(\prod_{(u,v)\in p}r(u,v)\right)=\sum_{(u,v)\in p}\lg r(u,v)$, which is in turn equivalent to minimizing $\sum_{(u,v)\in p}-\lg r(u,v)$. (Note: r(u, v) can be 0, and lg 0 is undefined. So in this algorithm, define lg 0 = −∞.) Thus if we assign weights w(u, v) = − lg r(u, v), we have a shortest-path problem.
+This is equivalent to maximizing $\lg\left(\prod_{(u,v)\in p}r(u,v)\right)\allowbreak{}=\sum_{(u,v)\in p}\lg r(u,v)$, which is in turn equivalent to minimizing $\sum_{(u,v)\in p}-\lg r(u,v)$. (Note: r(u, v) can be 0, and lg 0 is undefined. So in this algorithm, define lg 0 = −∞.) Thus if we assign weights w(u, v) = − lg r(u, v), we have a shortest-path problem.
 
 <a id="b4"></a>
 

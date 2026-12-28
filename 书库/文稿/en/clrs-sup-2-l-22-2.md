@@ -102,7 +102,11 @@ $$
 
 <a id="b21"></a>
 
-≤ δ(s, u) + w(u, v) (triangle inequality)
+$$
+\le\delta(s,u)+w(u,v)
+$$
+
+(triangle inequality)
 
 <a id="b22"></a>
 

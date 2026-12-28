@@ -22,7 +22,11 @@ $$
 
 <a id="b4"></a>
 
-≤ (1 + lg c) lg g(n) (because lg g(n) ≥ 1)
+$$
+\le(1+\lg c)\lg g(n)
+$$
+
+(because lg g(n) ≥ 1)
 
 <a id="b5"></a>
 

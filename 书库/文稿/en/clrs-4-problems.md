@@ -14,35 +14,67 @@ Give asymptotically tight upper and lower bounds for <em>T</em> (<em>n</em>) in 
 
 <a id="b2"></a>
 
-<strong><em>a.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2) + <em>n</em><sup>3</sup>.
+<strong><em>a.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{2}\right)+n^3.
+$$
 
 <a id="b3"></a>
 
-<strong><em>b.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (8<em>n</em>/11) + <em>n</em>.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=T\!\left(\frac{8n}{11}\right)+n.
+$$
 
 <a id="b4"></a>
 
-<strong><em>c.</em></strong> <em>T</em> (<em>n</em>) = 16<em>T</em> (<em>n</em>/4) + <em>n</em><sup>2</sup>.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=16T\!\left(\frac{n}{4}\right)+n^2.
+$$
 
 <a id="b5"></a>
 
-<strong><em>d.</em></strong> <em>T</em> (<em>n</em>) = 4<em>T</em> (<em>n</em>/2) + <em>n</em><sup>2</sup> lg <em>n</em>.
+<strong><em>d.</em></strong>
+
+$$
+T(n)=4T\!\left(\frac{n}{2}\right)+n^2\lg n.
+$$
 
 <a id="b6"></a>
 
-<strong><em>e.</em></strong> <em>T</em> (<em>n</em>) = 8<em>T</em> (<em>n</em>/3) + <em>n</em><sup>2</sup>.
+<strong><em>e.</em></strong>
+
+$$
+T(n)=8T\!\left(\frac{n}{3}\right)+n^2.
+$$
 
 <a id="b7"></a>
 
-<strong><em>f.</em></strong> <em>T</em> (<em>n</em>) = 7<em>T</em> (<em>n</em>/2) + <em>n</em><sup>2</sup> lg <em>n</em>.
+<strong><em>f.</em></strong>
+
+$$
+T(n)=7T\!\left(\frac{n}{2}\right)+n^2\lg n.
+$$
 
 <a id="b8"></a>
 
-<strong><em>g.</em></strong> T(n) = 2T(n/4) + √n.
+<strong><em>g.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+\sqrt{n}.
+$$
 
 <a id="b9"></a>
 
-<strong><em>h.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> –2) + <em>n</em><sup>2</sup>.
+<strong><em>h.</em></strong>
+
+$$
+T(n)=T(n-2)+n^2.
+$$
 
 <a id="b10"></a>
 
@@ -126,11 +158,19 @@ Solve the following recurrences by changing variables:
 
 <a id="b29"></a>
 
-<strong><em>e.</em></strong> T(n) = 2T(√n) + Θ(1).
+<strong><em>e.</em></strong>
+
+$$
+T(n)=2T(\sqrt n)+\Theta(1).
+$$
 
 <a id="b30"></a>
 
-<strong><em>f.</em></strong> T(n) = 3T(∛n) + Θ(n).
+<strong><em>f.</em></strong>
+
+$$
+T(n)=3T(\sqrt[3]n)+\Theta(n).
+$$
 
 <a id="b31"></a>
 
@@ -144,43 +184,83 @@ Give asymptotically tight upper and lower bounds for <em>T</em> (<em>n</em>) in 
 
 <a id="b33"></a>
 
-<strong><em>a.</em></strong> <em>T</em> (<em>n</em>) = 5<em>T</em> (<em>n</em>/3) + <em>n</em> lg <em>n</em>.
+<strong><em>a.</em></strong>
+
+$$
+T(n)=5T\!\left(\frac{n}{3}\right)+n\lg n.
+$$
 
 <a id="b34"></a>
 
-<strong><em>b.</em></strong> <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em>/3) + <em>n</em>/lg <em>n</em>.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=3T\!\left(\frac{n}{3}\right)+\frac{n}{\lg n}.
+$$
 
 <a id="b35"></a>
 
-<strong><em>c.</em></strong> T(n) = 8T(n/2) + n<sup>3</sup>√n.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=8T\!\left(\frac{n}{2}\right)+n^3\sqrt{n}.
+$$
 
 <a id="b36"></a>
 
-<strong><em>d.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2 –2) + <em>n</em>/2.
+<strong><em>d.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{2}-2\right)+\frac{n}{2}.
+$$
 
 <a id="b37"></a>
 
-<strong><em>e.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/2) + <em>n</em>/lg <em>n</em>.
+<strong><em>e.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{2}\right)+\frac{n}{\lg n}.
+$$
 
 <a id="b38"></a>
 
-<strong><em>f.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/2) + <em>T</em> (<em>n</em>/4) + <em>T</em> (<em>n</em>/8) + <em>n</em>.
+<strong><em>f.</em></strong>
+
+$$
+T(n)=T\!\left(\frac{n}{2}\right)+T\!\left(\frac{n}{4}\right)+T\!\left(\frac{n}{8}\right)+n.
+$$
 
 <a id="b39"></a>
 
-<strong><em>g.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 1) + 1/<em>n</em>.
+<strong><em>g.</em></strong>
+
+$$
+T(n)=T(n-1)+\frac{1}{n}.
+$$
 
 <a id="b40"></a>
 
-<strong><em>h.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 1) + lg <em>n</em>.
+<strong><em>h.</em></strong>
+
+$$
+T(n)=T(n-1)+\lg n.
+$$
 
 <a id="b41"></a>
 
-<strong><em>i.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 2) + 1/lg <em>n</em>.
+<strong><em>i.</em></strong>
+
+$$
+T(n)=T(n-2)+\frac{1}{\lg n}.
+$$
 
 <a id="b42"></a>
 
-<strong><em>j.</em></strong> T(n) = √n T(√n) + n.
+<strong><em>j.</em></strong>
+
+$$
+T(n)=\sqrt{n}\,T(\sqrt{n})+n.
+$$
 
 <a id="b43"></a>
 

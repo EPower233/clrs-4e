@@ -78,12 +78,12 @@ $$
 
 最后证明，使用权重函数 <em>w</em> 时 <em>G</em> 中存在负权环，当且仅当使用权重函数 <em>ŵ</em> 时 <em>G</em> 中存在负权环。考虑任意一个环 <em>c</em> = 〈<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>k</em></sub>〉，其中 <em>v</em><sub>0</sub> = <em>v</em><sub><em>k</em></sub>。由式 (23.11) 得
 
-> 校注　英文原式右端最后一项印成了 +h(vₖ)。按式 (23.11) 及本页开头的路径权重公式，应为 −h(vₖ)，这样当 v₀ = vₖ 时两项才相消。
+> 校注　英文原式右端最后一项印成了 +h(vₖ)。按式 (23.11) 及本页开头的路径权重公式，应为 −h(vₖ)，这样当 v₀ = vₖ 时两项才相消。本页已据此改排。
 
 <a id="b17"></a>
 
 $$
-\begin{aligned}ŵ(c) &= w(c) + h(v_{0}) + h(v_{k})\\&= w(c),\allowbreak\end{aligned}
+\begin{aligned}\widehat w(c)&=w(c)+h(v_0)-h(v_k)\\&=w(c),\end{aligned}
 $$
 
 <a id="b18"></a>

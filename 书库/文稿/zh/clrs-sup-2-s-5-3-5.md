@@ -72,7 +72,17 @@ $$
 
 <a id="b15"></a>
 
-= Pr {R<sub>k</sub>} + Pr {R<sub>j</sub> 且 j ∈ S′ 对某个 j &lt; k} 成立（两种情况互斥）$=\frac1k+\left(1-\frac1k\right)\cdot\frac{|S'|}{k-1}$（由归纳假设）
+$$
+=\Pr\{R_k\}+\Pr\{\text{存在 }j<k\text{ 使 }j\in S'\text{ 且 }R_j\text{ 成立}\}
+$$
+
+（两种情况互斥）
+
+$$
+=\frac1k+\left(1-\frac1k\right)\cdot\frac{|S'|}{k-1}
+$$
+
+（由归纳假设）
 
 <a id="b16"></a>
 

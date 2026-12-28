@@ -38,7 +38,17 @@ E \[X<sub>A</sub>\] = E \[I {A}\]
 
 <a id="b8"></a>
 
-$=1\cdot\Pr\{A\}+0\cdot\Pr\left\{\overline{A}\right\}$ (definition of expected value) = Pr {A}. (lemma) ∎
+$$
+=1\cdot\Pr\{A\}+0\cdot\Pr\left\{\overline{A}\right\}
+$$
+
+(definition of expected value)
+
+$$
+=\Pr\{A\}.
+$$
+
+(lemma) ∎
 
 <a id="b9"></a>
 
@@ -192,7 +202,11 @@ $$
 
 <a id="b45"></a>
 
-= ln n + O(1) (equation (A.9): the sum is a harmonic series).
+$$
+=\ln n+O(1)
+$$
+
+(equation (A.9): the sum is a harmonic series).
 
 <a id="b46"></a>
 

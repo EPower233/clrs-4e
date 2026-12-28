@@ -68,7 +68,11 @@ Let f be the flow corresonding to the bipartite matching M.
 
 <a id="b16"></a>
 
-$\displaystyle |V|=\sum_{p\in P}$ (# vertices in p) (every vertex is on exactly 1 path)
+$$
+|V|=\sum_{p\in P}\text{(\# vertices in }p\text{)}
+$$
+
+(every vertex is on exactly 1 path)
 
 <a id="b17"></a>
 
@@ -78,11 +82,19 @@ $$
 
 <a id="b18"></a>
 
-= |P | + |M | (by 1-to-1 correspondence)
+$$
+=|P|+|M|
+$$
+
+(by 1-to-1 correspondence)
 
 <a id="b19"></a>
 
-= |P | + |f | (by [Lemma 24.9](clrs-24-3.md#b11)).
+$$
+=|P|+|f|
+$$
+
+(by [Lemma 24.9](clrs-24-3.md#b11)).
 
 <a id="b20"></a>
 

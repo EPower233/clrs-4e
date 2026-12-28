@@ -233,16 +233,16 @@ The final type of edge in <em>E</em>′ joins the first vertex \[<em>u, u</em><s
 <a id="b56"></a>
 
 $$
-\{(s_j,[u,u^{(1)},1]):u\in V\ \text{and}\ 1\le j\le k\}
+\begin{aligned}&\{(s_j,[u,u^{(1)},1]):{u\in V}\ \text{and}\ {1\le j\le k}\}\\&\quad{}\cup\{(s_j,[u,u^{(\operatorname{degree}(u))},6]):{u\in V}\ \text{and}\ {1\le j\le k}\}.\end{aligned}
 $$
 
 <a id="b57"></a>
 
-∪ {(<em>s</em><sub><em>j</em></sub>, \[<em>u, u</em><sup>(degree(<em>u</em>))</sup>, 6\]) : <em>u</em> ∈ <em>V</em> and 1 ≤ <em>j</em> ≤
+
 
 <a id="b58"></a>
 
-<em>k</em>}.
+
 
 <a id="b59"></a>
 

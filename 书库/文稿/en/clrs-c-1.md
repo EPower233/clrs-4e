@@ -42,9 +42,9 @@ A <strong><em>string</em></strong> over a finite set <em>S</em> is a sequence of
 
 <a id="b9"></a>
 
-We can view a <em>k</em>-string over a set <em>S</em> as an element of the Cartesian product <em>S</em><sup><em>k</em></sup> of <em>k</em>-tuples, which means that there are |<em>S</em>|<sup><em>k</em></sup> strings of length <em>k</em>. For example, the number of binary <em>k</em>-strings is 2<sup><em>k</em></sup>. Intuitively, to construct a <em>k</em>-string over an <em>n</em>-set, there are <em>n</em> ways to pick the first element; for each of these choices, there are <em>n</em> ways to pick the second element; and so forth <em>k</em> times. This construction leads to the <em>k</em>-fold product $\underbrace{n\cdot n\cdots n}_{n\ \text{times}}=n^k$ as the number of <em>k</em>-strings.
+We can view a <em>k</em>-string over a set <em>S</em> as an element of the Cartesian product <em>S</em><sup><em>k</em></sup> of <em>k</em>-tuples, which means that there are |<em>S</em>|<sup><em>k</em></sup> strings of length <em>k</em>. For example, the number of binary <em>k</em>-strings is 2<sup><em>k</em></sup>. Intuitively, to construct a <em>k</em>-string over an <em>n</em>-set, there are <em>n</em> ways to pick the first element; for each of these choices, there are <em>n</em> ways to pick the second element; and so forth <em>k</em> times. This construction leads to the <em>k</em>-fold product $\underbrace{n\cdot n\cdots n}_{k\ \text{times}}=n^k$ as the number of <em>k</em>-strings.
 
-> 校注　下括号的说明应为“k 次”。长度为 k 的串有 k 个位置，每个位置有 n 种选择，所以乘积中有 k 个因子 n。
+> 校注　底本的下括号误写为 n 次。长度为 k 的串有 k 个位置，每个位置有 n 种选择，乘积中有 k 个因子 n。这里已改为 k 次。
 
 <a id="b10"></a>
 

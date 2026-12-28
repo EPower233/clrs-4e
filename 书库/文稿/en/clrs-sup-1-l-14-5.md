@@ -48,7 +48,11 @@ $$
 
 <a id="b10"></a>
 
-$\displaystyle =1+\sum^{n}_{i=1}$ depth<sub>T</sub>(k<sub>i</sub>) ⋅ p<sub>i</sub> (since probabilities sum to 1) (∗)
+$$
+=1+\sum_{i=1}^n\operatorname{depth}_T(k_i)\cdot p_i
+$$
+
+(since probabilities sum to 1) (∗)
 
 <a id="b11"></a>
 

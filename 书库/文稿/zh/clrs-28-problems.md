@@ -116,7 +116,7 @@ $$
 
 <a id="b23"></a>
 
-d. 将方程组 (28.23)–(28.25) 改写成包含未知向量 <em>D</em> = (<em>D</em><sub>0</sub> <em>D</em><sub>1</sub> <em>D</em><sub>2</sub> ⋯ <em>D</em><sub><em>n</em></sub>)<sup>T</sup> 的矩阵方程。你的方程中的矩阵具有什么性质？
+d. 将方程组 (28.23)–(28.25) 改写成包含未知向量 $D=(D_0\; D_1\; D_2\allowbreak\;\cdots\; D_n)^{\mathrm{T}}$ 的矩阵方程。你的方程中的矩阵具有什么性质？
 
 <a id="b24"></a>
 

@@ -38,11 +38,15 @@ $$
 
 <a id="b7"></a>
 
-= Pr {there exists i such that X<sub>i</sub> = k and that X<sub>i</sub> ≤ k for i = 1, 2, …, n}
+$$
+=\Pr\{\text{there exists }i\text{ such that }X_i=k\text{ and that }X_i\le k\text{ for }i=1,2,\ldots,n\}
+$$
 
 <a id="b8"></a>
 
-≤ Pr {there exists i such that X<sub>i</sub> = k}
+$$
+\le\Pr\{\text{there exists }i\text{ such that }X_i=k\}
+$$
 
 <a id="b9"></a>
 
@@ -52,7 +56,11 @@ $$
 
 <a id="b10"></a>
 
-≤ Pr {A<sub>1</sub>} + Pr {A<sub>2</sub>} + ⋯ + Pr {A<sub>n</sub>} (by inequality (C.21))
+$$
+\le\Pr\{A_1\}+\Pr\{A_2\}+\cdots+\Pr\{A_n\}
+$$
+
+(by inequality (C.21))
 
 <a id="b11"></a>
 

@@ -333,7 +333,7 @@ function taskName(b,i){
  if(b.exercise&&b.a)return (opts.mode==='en'?'Ex. ':'习题 ')+n.at(-1)
  if(b.k==='exercise'||b.exercise)return (opts.mode==='en'?'Ex. ':'习题 ')+(plain(b.e).match(/^[★*☞◆●○✦⚙\s]*([A-Za-z0-9.-]+[)]?)/u)?.[1].replace(/\.$/,'')||n.slice(1).join('.'))
  if(b.k==='figure')return b.e.match(/alt="([^"]+)"/)?.[1]||'图'
- return plain((opts.mode==='en'?b.e:b.z)||b.e).slice(0,78)
+ return (b.titleMath||plain((opts.mode==='en'?b.e:b.z)||b.e)).slice(0,78)
 }
 function outlinePanel(s){
  const headings=[],ex=[],en=opts.mode==='en'
@@ -558,11 +558,13 @@ function overflowHints(){
  if(!current)return
  fitTypography(contents)
  window.adaptBookTables?.()
- const jobs=$$('.k-table,.k-code',contents).map(row=>[row,$$('.table-view,pre',row).find(x=>x.clientWidth)])
- const wide=jobs.map(([,x])=>!!x&&x.scrollWidth>x.clientWidth+2)
+ const preview=modal.open&&modal.querySelector('.preview-body')
+ if(preview?.clientWidth)fitTypography(preview)
+ const jobs=$$('.k-table,.k-code',contents)
+ const wide=jobs.map(row=>$$('.table-view,pre',row).some(x=>x.clientWidth&&x.scrollWidth>x.clientWidth+2))
  const formulas=$$('.eq-pan,.production.steps,.k-math .cell',contents)
  const scrollable=formulas.map(x=>x.clientWidth&&x.scrollWidth>x.clientWidth+2)
- jobs.forEach(([row],i)=>row.classList.toggle('scrollable',wide[i]))
+ jobs.forEach((row,i)=>row.classList.toggle('scrollable',wide[i]))
  formulas.forEach((pane,i)=>{
   const pan=Boolean(scrollable[i]);pane.classList.toggle('pan',pan)
   if(pan){
@@ -660,7 +662,7 @@ function sectionHTML(s,rows){
  ${btn('mark:0','mark','为本节做书签','chapter-pin'+(opts.marks[s.id+':0']?' saved':''))}</div>
  ${gap?`<div class="micro-warning">${ic('info',15)}<button data-act="about">${shelf.noRaw?'原版第 9 版底本存在局部缺字或缺式，无法确证处以 〔…〕 标注。':'原件有缺字或缺式。点 〔…〕 查看相应原页。'}</button></div>`:''}
  <div class="lang-head"><span>中文新译</span><span>English</span></div>
- <div id="flow">${view}</div>
+ <div id="flow" data-section="${safe(s.id)}">${view}</div>
  <nav class="pager">${nextCard(prev,true)}${nextCard(next,false)}</nav>
  <div class="end"><a href="#book/${key}/${vol}">${ic('list',16)} 返回目录</a><button data-act="top">回到页首 ↑</button></div>
  </article>`
@@ -1080,7 +1082,7 @@ function openDetail(source){
  }else{
   const cells=$$('.table-view',source).filter(el=>el.clientWidth)
   for(const cell of cells){
-   const copy=cell.cloneNode(true)
+   const copy=window.bookTables?.fullCopy(cell)||cell.cloneNode(true)
    copy.removeAttribute('tabindex')
    for(const node of $$('[id]',copy))node.removeAttribute('id')
    for(const node of $$('table',copy)){delete node.dataset.fit;delete node.dataset.records;node.style.removeProperty('--table-font')}
@@ -1371,6 +1373,12 @@ document.addEventListener('keydown',e=>{
   if(media.move&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();media.move(e.key==='ArrowLeft'?-1:1)}
   if(['ArrowLeft','ArrowRight'].includes(e.key)&&media.classList.contains('source')){e.preventDefault();act(e.key==='ArrowLeft'?'prev-page':'next-page')}
   if(['+','=','-','0'].includes(e.key)&&!e.ctrlKey)zoomBy(e.key==='-'?-1:e.key==='0'?0:1)
+  return
+ }
+ const mathPan=tgt?.closest('.tex-display.tex-pan')?.querySelector('.katex-display')
+ if(mathPan&&!e.altKey&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&['ArrowLeft','ArrowRight'].includes(e.key)){
+  e.preventDefault()
+  mathPan.scrollLeft+=(e.key==='ArrowLeft'?-1:1)*Math.max(60,mathPan.clientWidth*.72)
   return
  }
  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search();return}

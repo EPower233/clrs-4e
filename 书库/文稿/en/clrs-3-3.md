@@ -549,7 +549,11 @@ which is to say that the <em>i</em>th Fibonacci number <em>F</em><sub><em>i</em>
 
 <a id="b111"></a>
 
-<strong><em>c.</em></strong> lg(Θ(<em>n</em>)) = Θ(lg <em>n</em>).
+<strong><em>c.</em></strong>
+
+$$
+\lg(\Theta(n))=\Theta(\lg n).
+$$
 
 <a id="b112"></a>
 

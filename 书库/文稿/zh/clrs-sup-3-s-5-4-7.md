@@ -24,7 +24,11 @@ $$
 
 <a id="b4"></a>
 
-$\displaystyle =\sum^{n}_{i=1}\Pr\{$ 箱子 i 为空}（由[引理 5.1](clrs-5-2.md#b7)）。
+$$
+=\sum_{i=1}^n\Pr\{\text{箱子 }i\text{ 为空}\}
+$$
+
+（由[引理 5.1](clrs-5-2.md#b7)）。
 
 <a id="b5"></a>
 
@@ -72,7 +76,9 @@ $$
 
 <a id="b14"></a>
 
-Pr { 箱子 i 恰好接到一个球$\}=\binom{n}{n-1}\left(1-\frac1n\right)^{n-1}\left(\frac1n\right)^1$
+$$
+\begin{aligned}\Pr\{\text{箱子 }i\text{ 恰好接到一个球}\}&=\binom{n}{n-1}\left(1-\frac1n\right)^{n-1}\left(\frac1n\right)^1\end{aligned}
+$$
 
 <a id="b15"></a>
 

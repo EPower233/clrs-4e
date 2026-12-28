@@ -244,7 +244,9 @@ $$
 
 <a id="b55"></a>
 
-<em>A</em> = <em>M</em> ⊕ <em>M</em>′ ⊕ <em>P</em> = <em>M</em> ⊕ (M ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>)) ⊕ <em>P</em> = (<em>M</em> ⊕ <em>M</em>) ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em>（⊕ 的结合律）= Ø ⊕ (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em>（对所有 <em>X</em> 都有 <em>X</em> ⊕ <em>X</em> = Ø）= (<em>P</em><sub>1</sub> ∪ <em>P</em><sub>2</sub> ∪ ⋯ ∪ <em>P</em><sub><em>k</em></sub>) ⊕ <em>P</em>（对所有 <em>X</em> 都有 Ø ⊕ <em>X</em> = <em>X</em>）。
+$$
+\begin{aligned}A&=M\oplus M^\prime\oplus P\\&=M\oplus(M\oplus (P_1\cup P_2\cup\cdots\cup P_k))\oplus P\\&=(M\oplus M)\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad \text{（}\oplus\text{ 的结合律）}\\&=\varnothing\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad \text{（对所有 }X\text{ 都有 }X\oplus X=\varnothing\text{）}\\&=(P_1\cup P_2\cup\cdots\cup P_k)\oplus P\\&\quad \text{（对所有 }X\text{ 都有 }\varnothing\oplus X=X\text{）。}\end{aligned}
+$$
 
 <a id="b56"></a>
 

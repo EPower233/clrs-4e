@@ -99,11 +99,19 @@ FIND-MIN-LENGTH-NEG-WEIGHT-CYCLE(W, n)
 
 <a id="b17"></a>
 
-2\. d = (high − low)/2,
+2\.
+
+$$
+d=\frac{\mathit{high}-\mathit{low}}{2},
+$$
 
 <a id="b18"></a>
 
-3\. low &lt; r<sup>∗</sup> ≤ high.
+3\.
+
+$$
+\mathit{low}<r^*\le\mathit{high}.
+$$
 
 <a id="b19"></a>
 

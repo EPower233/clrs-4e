@@ -92,7 +92,11 @@ It is possible to define a <strong><em>fractional matching</em></strong>. Given 
 
 <a id="b20"></a>
 
-<strong><em>a.</em></strong> Argue that, for any bipartite graph, we must have $\sum_{(u,v)\in E}x^*(u,v)\ge |M^*|$.
+<strong><em>a.</em></strong> Argue that, for any bipartite graph, we must have
+
+$$
+\begin{aligned}\sum_{(u,v)\in E}x^*(u,v)&\ge |M^*|\,.\end{aligned}
+$$
 
 <a id="b21"></a>
 

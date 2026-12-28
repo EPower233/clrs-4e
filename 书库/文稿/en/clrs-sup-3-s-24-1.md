@@ -40,7 +40,11 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle =\sum_{v\in V}f(u,v)$ (because f obeys flow conservation)
+$$
+=\sum_{v\in V}f(u,v)
+$$
+
+(because f obeys flow conservation)
 
 <a id="b9"></a>
 
@@ -50,7 +54,9 @@ $$
 
 <a id="b10"></a>
 
-= outgoing flow from u<sub>1</sub>.
+$$
+=\text{outgoing flow from }u_1.
+$$
 
 <a id="b11"></a>
 
@@ -64,7 +70,9 @@ $$
 
 <a id="b13"></a>
 
-= outgoing flow .
+$$
+=\text{outgoing flow}.
+$$
 
 <a id="b14"></a>
 
@@ -78,7 +86,9 @@ $$
 
 <a id="b16"></a>
 
-incoming flow = f′(u<sub>1</sub>, u<sub>2</sub>)
+$$
+\text{incoming flow}=f'(u_1,u_2)
+$$
 
 <a id="b17"></a>
 
@@ -88,7 +98,9 @@ $$
 
 <a id="b18"></a>
 
-= outgoing flow .
+$$
+=\text{outgoing flow}.
+$$
 
 <a id="b19"></a>
 
@@ -102,7 +114,11 @@ $$
 
 <a id="b21"></a>
 
-= f′(s<sub>1</sub>, s<sub>2</sub>) (because there are no other outgoing edges from s<sub>1</sub>)
+$$
+=f^\prime(s_1,s_2)
+$$
+
+(because there are no other outgoing edges from s<sub>1</sub>)
 
 <a id="b22"></a>
 

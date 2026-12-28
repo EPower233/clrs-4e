@@ -24,7 +24,11 @@ $$
 
 <a id="b4"></a>
 
-$\displaystyle =\sum^{n}_{i=1}\Pr\{$bin i is empty} (by [Lemma 5.1](clrs-5-2.md#b7)).
+$$
+=\sum_{i=1}^n\Pr\{\text{bin }i\text{ is empty}\}
+$$
+
+(by [Lemma 5.1](clrs-5-2.md#b7)).
 
 <a id="b5"></a>
 
@@ -72,7 +76,9 @@ Again focusing on bin i, we need exactly n−1 successes in n independent Bernou
 
 <a id="b14"></a>
 
-Pr {bin i gets exactly one ball$\}=\binom{n}{n-1}\left(1-\frac1n\right)^{n-1}\left(\frac1n\right)^1$
+$$
+\begin{aligned}\Pr\{\text{bin }i\text{ gets exactly one ball}\}&=\binom{n}{n-1}\left(1-\frac1n\right)^{n-1}\left(\frac1n\right)^1\end{aligned}
+$$
 
 <a id="b15"></a>
 

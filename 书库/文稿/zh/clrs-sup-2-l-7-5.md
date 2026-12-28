@@ -210,15 +210,21 @@ $$
 
 <a id="b48"></a>
 
-Pr {z<sub>i</sub> 的比较对象包括 z<sub>j</sub>} = Pr {z<sub>i</sub> 或 z<sub>j</sub> 是以下集合中最先被选作主元的元素：Z<sub>ij</sub>}
+$$
+\Pr\{z_i\text{ 与 }z_j\text{ 进行比较}\}=\Pr\{z_i\text{ 或 }z_j\text{ 是从 }Z_{ij}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b49"></a>
 
-= Pr {z<sub>i</sub> 是以下集合中最先被选作主元的元素：Z<sub>ij</sub>}
+$$
+=\Pr\{z_i\text{ 是从 }Z_{ij}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b50"></a>
 
-\+ Pr {z<sub>j</sub> 是以下集合中最先被选作主元的元素：Z<sub>ij</sub>}
+$$
++\Pr\{z_j\text{ 是从 }Z_{ij}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b51"></a>
 

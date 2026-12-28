@@ -101,7 +101,11 @@ Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically positiv
 
 <a id="b19"></a>
 
-<strong><em>b.</em></strong> <em>f</em> (<em>n</em>) + <em>g</em>(<em>n</em>) = Θ(min {<em>f</em> (<em>n</em>), <em>g</em>(<em>n</em>)}).
+<strong><em>b.</em></strong>
+
+$$
+f(n)+g(n)=\Theta(\min\{f(n),g(n)\}).
+$$
 
 <a id="b20"></a>
 
@@ -113,7 +117,11 @@ Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically positiv
 
 <a id="b22"></a>
 
-<strong><em>e.</em></strong> <em>f</em> (<em>n</em>) = <em>O</em> ((<em>f</em> (<em>n</em>))<sup>2</sup>).
+<strong><em>e.</em></strong>
+
+$$
+f(n)=O\!\left((f(n))^2\right).
+$$
 
 <a id="b23"></a>
 
@@ -121,11 +129,19 @@ Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically positiv
 
 <a id="b24"></a>
 
-<strong><em>g.</em></strong> <em>f</em> (<em>n</em>) = Θ(<em>f</em> (<em>n</em>/2)).
+<strong><em>g.</em></strong>
+
+$$
+f(n)=\Theta\!\left(f\!\left(\frac{n}{2}\right)\right).
+$$
 
 <a id="b25"></a>
 
-<strong><em>h.</em></strong> <em>f</em> (<em>n</em>) + <em>o</em>(<em>f</em> (<em>n</em>)) = Θ(<em>f</em> (<em>n</em>)).
+<strong><em>h.</em></strong>
+
+$$
+f(n)+o(f(n))=\Theta(f(n)).
+$$
 
 <a id="b26"></a>
 
@@ -137,19 +153,35 @@ Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically positiv
 
 <a id="b28"></a>
 
-<strong><em>a.</em></strong> Θ(Θ(<em>f</em> (<em>n</em>))) = Θ(<em>f</em> (<em>n</em>)).
+<strong><em>a.</em></strong>
+
+$$
+\Theta(\Theta(f(n)))=\Theta(f(n)).
+$$
 
 <a id="b29"></a>
 
-<strong><em>b.</em></strong> Θ(<em>f</em> (<em>n</em>)) + <em>O</em>(<em>f</em> (<em>n</em>)) = Θ(<em>f</em> (<em>n</em>)).
+<strong><em>b.</em></strong>
+
+$$
+\Theta(f(n))+O(f(n))=\Theta(f(n)).
+$$
 
 <a id="b30"></a>
 
-<strong><em>c.</em></strong> Θ(<em>f</em> (<em>n</em>)) + Θ(<em>g</em>(<em>n</em>)) = Θ(<em>f</em> (<em>n</em>) + <em>g</em>(<em>n</em>)).
+<strong><em>c.</em></strong>
+
+$$
+\Theta(f(n))+\Theta(g(n))=\Theta(f(n)+g(n)).
+$$
 
 <a id="b31"></a>
 
-<strong><em>d.</em></strong> Θ(<em>f</em> (<em>n</em>)) · Θ(<em>g</em>(<em>n</em>)) = Θ(<em>f</em> (<em>n</em>) · <em>g</em>(<em>n</em>)).
+<strong><em>d.</em></strong>
+
+$$
+\Theta(f(n))\cdot\Theta(g(n))=\Theta(f(n)\cdot g(n)).
+$$
 
 <a id="b32"></a>
 

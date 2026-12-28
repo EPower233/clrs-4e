@@ -94,7 +94,11 @@ $$
 
 <a id="b21"></a>
 
-$\displaystyle =\sum^{k}_{i=1}w(v_{i-1},v_{i})+h(v_{0})-h(v_{k})$ (sum telescopes)
+$$
+=\sum^{k}_{i=1}w(v_{i-1},v_{i})+h(v_{0})-h(v_{k})
+$$
+
+(sum telescopes)
 
 <a id="b22"></a>
 
@@ -126,7 +130,11 @@ $$
 
 <a id="b28"></a>
 
-= w(c) (since v<sub>0</sub> = v<sub>k</sub>).
+$$
+=w(c)
+$$
+
+(since v<sub>0</sub> = v<sub>k</sub>).
 
 <a id="b29"></a>
 

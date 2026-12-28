@@ -334,7 +334,11 @@ $$
 
 <a id="b71"></a>
 
-= f(S, T).（引理）∎
+$$
+=f(S,T).
+$$
+
+（引理）∎
 
 <a id="b72"></a>
 
@@ -354,11 +358,19 @@ $$
 
 <a id="b76"></a>
 
-|f | = f(S, T)（由引理）
+$$
+|f|=f(S,T)
+$$
+
+（由引理）
 
 <a id="b77"></a>
 
-$\displaystyle =\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)$（由 f(S, T) 的定义）
+$$
+=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)
+$$
+
+（由 f(S, T) 的定义）
 
 <a id="b78"></a>
 
@@ -368,11 +380,19 @@ $$
 
 <a id="b79"></a>
 
-$\displaystyle \le\sum_{u\in S}\sum_{v\in T}c(u,v)$（由容量限制）
+$$
+\le\sum_{u\in S}\sum_{v\in T}c(u,v)
+$$
+
+（由容量限制）
 
 <a id="b80"></a>
 
-= c(S, T).（由 c(S, T) 的定义）（推论）∎
+$$
+=c(S,T).
+$$
+
+（由 c(S, T) 的定义）（推论）∎
 
 <a id="b81"></a>
 

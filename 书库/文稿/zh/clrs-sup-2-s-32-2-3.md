@@ -8,7 +8,13 @@
 
 <a id="b1"></a>
 
-在 1 维情况下，我们计算了 $p=\left(\sum_{j=1}^m d^{m-j}P[j]\right)\bmod q$。在 2 维情况下，给定模式 P = P\[1: m, 1: m\]，按行优先次序处理模式，于是有
+在 1 维情况下，我们计算了
+
+$$
+\begin{aligned}p&=\left(\sum_{j=1}^m d^{m-j}P[j]\right)\bmod q\,.\end{aligned}
+$$
+
+在 2 维情况下，给定模式 P = P\[1: m, 1: m\]，按行优先次序处理模式，于是有
 
 <a id="b2"></a>
 

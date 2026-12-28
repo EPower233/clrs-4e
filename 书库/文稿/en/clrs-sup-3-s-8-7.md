@@ -8,7 +8,7 @@ Source pages 112–113 · [中文](../zh/clrs-sup-3-s-8-7.md) · [目录](../目
 
 <a id="b1"></a>
 
-<strong><em>b.</em></strong> From how we have defined the array B, we have that if A\[i\] ≤ A\[j\] then B\[i\] ≤ B\[j\]. Therefore, algorithm X performs the same sequence of exchanges on array B as it does on array A. The output produced on array A is of the form …A\[q\]…A\[p\]…, and so the output produced on array B is of the form …B\[q\]…B\[p\]…, or …1…0…. Hence algorithm X fails to sort array B correctly.
+<strong><em>b.</em></strong> From how we have defined the array B, we have that if A\[i\] ≤ A\[j\] then B\[i\] ≤ B\[j\]. Therefore, algorithm X performs the same sequence of exchanges on array B as it does on array A. The output produced on array A is of the form $\ldots A[q]\allowbreak\ldots A[p]\ldots$, and so the output produced on array B is of the form $\ldots B[q]\allowbreak\ldots B[p]\ldots$, or …1…0…. Hence algorithm X fails to sort array B correctly.
 
 <a id="b2"></a>
 

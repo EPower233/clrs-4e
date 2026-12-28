@@ -325,7 +325,11 @@ $$
 
 <a id="b69"></a>
 
-= y<sup>even</sup><sub>k</sub> + ω<sup>k +(n/2)</sup><sub>n</sub> y<sup>odd</sup><sub>k</sub> (since ω<sup>k +(n/2)</sup><sub>n</sub> = −ω<sup>k</sup><sub>n</sub>)
+$$
+=y_k^{\mathrm{even}}+\omega_n^{k+\left(\frac n2\right)}y_k^{\mathrm{odd}}
+$$
+
+(since ω<sup>k +(n/2)</sup><sub>n</sub> = −ω<sup>k</sup><sub>n</sub>)
 
 <a id="b70"></a>
 
@@ -335,7 +339,11 @@ $$
 
 <a id="b71"></a>
 
-= A<sup>even</sup>(ω<sup>2k +n</sup><sub>n</sub>) + ω<sup>k +(n/2)</sup><sub>n</sub> A<sup>odd</sup>(ω<sup>2k +n</sup><sub>n</sub>) (since ω<sup>2k +n</sup><sub>n</sub> = ω<sup>2k</sup><sub>n</sub>)
+$$
+=A^{\mathrm{even}}(\omega_n^{2k+n})+\omega_n^{k+\left(\frac n2\right)}A^{\mathrm{odd}}(\omega_n^{2k+n})
+$$
+
+(since ω<sup>2k +n</sup><sub>n</sub> = ω<sup>2k</sup><sub>n</sub>)
 
 <a id="b72"></a>
 

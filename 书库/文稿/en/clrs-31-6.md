@@ -10,7 +10,9 @@ Along with considering the multiples of a given element <em>a</em>, modulo <em>n
 
 <a id="b1"></a>
 
-<em>a</em><sup>0</sup>, <em>a</em><sup>1</sup>, <em>a</em><sup>2</sup>, <em>a</em><sup>3</sup>, …,
+$$
+a^0,a^1,a^2,a^3,\ldots,
+$$
 
 <a id="b2"></a>
 

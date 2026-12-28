@@ -48,9 +48,9 @@ As [Figure 32.9](clrs-32-4.md#b13)(d) demonstrates, you can precompute the neces
 
 <a id="b10"></a>
 
-Let’s look at the precomputed information a little more formally. For a given pattern <em>P</em>\[1:<em>m</em>\], the <strong><em>prefix function</em></strong> for <em>P</em> is the function <em>π</em> : {1, 2, …, <em>m</em>} → {0, 1, …, <em>m</em> –} such that
+Let’s look at the precomputed information a little more formally. For a given pattern <em>P</em>\[1:<em>m</em>\], the <strong><em>prefix function</em></strong> for <em>P</em> is the function <em>π</em> : {1, 2, …, <em>m</em>} → {0, 1, …, <em>m</em> − 1} such that
 
-> 校注　值域的末项在原页只有 m 和一个减号。因为这里采用真后缀，最大长度为 m − 1。
+> 校注　值域的末项在原页只有 m 和一个减号。因为这里采用真后缀，最大长度为 m − 1。本页已据此改排。
 
 <a id="b11"></a>
 

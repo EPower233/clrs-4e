@@ -39,7 +39,11 @@ $$
 
 <a id="b6"></a>
 
-<strong><em>d.</em></strong> Take the limit of the quotient: lim<sub>n→∞</sub> 2<sup>n</sup>/2<sup>n/2</sup> = lim<sub>n→∞</sub> 2<sup>n/2</sup> = ∞.
+<strong><em>d.</em></strong> Take the limit of the quotient:
+
+$$
+\begin{aligned}\lim_{n\to\infty}\frac{2^n}{2^{\frac{n}{2}}}&=\lim_{n\to\infty}2^{\frac{n}{2}}=\infty\,.\end{aligned}
+$$
 
 <a id="b7"></a>
 

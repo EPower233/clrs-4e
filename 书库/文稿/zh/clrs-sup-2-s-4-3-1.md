@@ -66,7 +66,11 @@ $$
 
 <a id="b13"></a>
 
-&lt; cn lg(3n/4) + 34c lg n + n（因为 n ≥ 68）
+$$
+<cn\lg\left(\frac{3n}{4}\right)+34c\lg n+n
+$$
+
+（因为 n ≥ 68）
 
 <a id="b14"></a>
 

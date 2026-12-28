@@ -8,7 +8,13 @@ Extending the Rabin-Karp method to a 2-dimensional m × m pattern is more compli
 
 <a id="b1"></a>
 
-In the 1-dimensional case, we computed $p=\left(\sum_{j=1}^m d^{m-j}P[j]\right)\bmod q$. For the 2-dimensional case, where we have the pattern P = P\[1: m, 1: m\], we treat the pattern in row major order, so that
+In the 1-dimensional case, we computed
+
+$$
+\begin{aligned}p&=\left(\sum_{j=1}^m d^{m-j}P[j]\right)\bmod q\,.\end{aligned}
+$$
+
+ For the 2-dimensional case, where we have the pattern P = P\[1: m, 1: m\], we treat the pattern in row major order, so that
 
 <a id="b2"></a>
 

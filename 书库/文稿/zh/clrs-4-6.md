@@ -62,9 +62,9 @@ $$
 
 <a id="b13"></a>
 
-现在可以如图所示，把树中各层结点的代价相加，推导出式 (4.18)。该式的第一项为所有叶结点的总代价。由于每个叶结点的深度都是 ⌊log<sub><em>b</em></sub><em>n</em>⌋ + 1，且 n/b<sup>⌊log<sub>b</sub> n⌋+1</sup> &lt; 1，因此由递归式的基本情形得到一个叶结点的代价为 Θ(n<sup>log<sub>b</sub> a</sup>)。根据[思考题 3-5](clrs-3-problems.md#b26)(d)，全部 Θ(n<sup>log<sub>b</sub> a</sup>) 个叶结点的代价为 Θ(n<sup>log<sub>b</sub> a</sup>) · Θ(1) = Θ(n<sup>log<sub>b</sub> a</sup>)。式 (4.18) 的第二项为内部结点的代价，在相应的分治算法中，它代表将问题分解为子问题、再把子问题的解合并起来的代价。由于深度为 <em>j</em> 的所有内部结点的代价为 <em>a</em><sup><em>j</em></sup> <em>f</em> (<em>n</em>/<em>b</em><sup><em>j</em></sup>)，所有内部结点的总代价为
+现在可以如图所示，把树中各层结点的代价相加，推导出式 (4.18)。该式的第一项为所有叶结点的总代价。由于每个叶结点的深度都是 ⌊log<sub><em>b</em></sub><em>n</em>⌋ + 1，且 n/b<sup>⌊log<sub>b</sub> n⌋+1</sup> &lt; 1，因此由递归式的基本情形得到一个叶结点的代价为 $\Theta(1)$。根据[思考题 3-5](clrs-3-problems.md#b26)(d)，全部 Θ(n<sup>log<sub>b</sub> a</sup>) 个叶结点的代价为 Θ(n<sup>log<sub>b</sub> a</sup>) · Θ(1) = Θ(n<sup>log<sub>b</sub> a</sup>)。式 (4.18) 的第二项为内部结点的代价，在相应的分治算法中，它代表将问题分解为子问题、再把子问题的解合并起来的代价。由于深度为 <em>j</em> 的所有内部结点的代价为 <em>a</em><sup><em>j</em></sup> <em>f</em> (<em>n</em>/<em>b</em><sup><em>j</em></sup>)，所有内部结点的总代价为
 
-> 校注　原页将单个叶结点的代价印成了 Θ(n^(log\_b a))。根据引理 4.2 的基本情形和图 4.3，单个叶结点的代价是 Θ(1)，全部叶结点的总代价才是 Θ(n^(log\_b a))。
+> 校注　原页将单个叶结点的代价印成了 Θ(n^(log\_b a))。根据引理 4.2 的基本情形和图 4.3，单个叶结点的代价是 Θ(1)，全部叶结点的总代价才是 Θ(n^(log\_b a))。本页已据此改排。
 
 <a id="b14"></a>
 
@@ -148,7 +148,13 @@ $$
 
 <a id="b32"></a>
 
-情形 2 假设 f(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg<sup>k</sup> n)，由此可得 f(n/b<sup>j</sup>) = Θ((n/b<sup>j</sup>)<sup>log<sub>b</sub> a</sup> lg<sup>k</sup>(n/b<sup>j</sup>))。代入式 (4.19) 并反复应用[思考题 3-5](clrs-3-problems.md#b26)(c) 的结果，得到
+情形 2 假设 f(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg<sup>k</sup> n)，由此可得
+
+$$
+\begin{aligned}f\!\left(\frac{n}{b^j}\right)&=\Theta\!\left(\left(\frac{n}{b^j}\right)^{\log_b a}\lg^k\!\left(\frac{n}{b^j}\right)\right)\,.\end{aligned}
+$$
+
+代入式 (4.19) 并反复应用[思考题 3-5](clrs-3-problems.md#b26)(c) 的结果，得到
 
 <a id="b33"></a>
 
@@ -212,9 +218,9 @@ $$
 
 <a id="b46"></a>
 
-2\. 若存在常数 <em>k</em> ≥ 0 使得 f(n) = O(n<sup>log<sub>b</sub> a−ϵ</sup>)，则 T(n) =。
+2\. 若存在常数 <em>k</em> ≥ 0 使得 $f(n)=\Theta(n^{\log_b a}\allowbreak\lg^k n)$，则 $T(n)=\Theta(n^{\log_b a}\allowbreak\lg^{k+1} n)$。
 
-> 校注　原页的条件重复了情况 1 的公式，结论也只印到 T(n) =。按下文情况 2 的证明，若存在常数 k ≥ 0 使 f(n) = Θ(n^(log\_b a) · lg^k n)，则 T(n) = Θ(n^(log\_b a) · lg^(k+1) n)。
+> 校注　原页的条件重复了情况 1 的公式，结论也只印到 T(n) =。按下文情况 2 的证明，若存在常数 k ≥ 0 使 f(n) = Θ(n^(log\_b a) · lg^k n)，则 T(n) = Θ(n^(log\_b a) · lg^(k+1) n)。本页已据此改排。
 
 <a id="b47"></a>
 

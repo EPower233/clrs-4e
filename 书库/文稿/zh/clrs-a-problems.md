@@ -12,12 +12,24 @@ A-1 估计求和式的界
 
 <a id="b2"></a>
 
-<strong><em>a.</em></strong> ∑<sub>k=1</sub><sup>n</sup> k<sup>r</sup>.
+<strong><em>a.</em></strong>
+
+$$
+\sum_{k=1}^n k^r.
+$$
 
 <a id="b3"></a>
 
-<strong><em>b.</em></strong> ∑<sub>k=1</sub><sup>n</sup> lg<sup>s</sup> k.
+<strong><em>b.</em></strong>
+
+$$
+\sum_{k=1}^n \lg^s k.
+$$
 
 <a id="b4"></a>
 
-<strong><em>c.</em></strong> ∑<sub>k=1</sub><sup>n</sup> k<sup>r</sup> lg<sup>s</sup> k.
+<strong><em>c.</em></strong>
+
+$$
+\sum_{k=1}^n k^r\lg^s k.
+$$

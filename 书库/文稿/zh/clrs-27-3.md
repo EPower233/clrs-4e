@@ -60,7 +60,9 @@
 
 <a id="b14"></a>
 
-1, 2, 3, 4, … , <em>k</em>, <em>k</em> + 1, <em>k</em>, <em>k</em> + 1, <em>k</em>, <em>k</em> + 1, … ,
+$$
+1,2,3,4,\ldots,k,k+1,k,k+1,k,k+1,\ldots,
+$$
 
 <a id="b15"></a>
 

@@ -64,7 +64,11 @@ $$
 
 <a id="b11"></a>
 
-$\displaystyle =\sum_{x\in I(L)}x.\mathit{freq}+\sum_{x\in I(R)}x.\mathit{freq}+z.\mathit{freq}$ (by the inductive hypothesis)
+$$
+=\sum_{x\in I(L)}x.\mathit{freq}+\sum_{x\in I(R)}x.\mathit{freq}+z.\mathit{freq}
+$$
+
+(by the inductive hypothesis)
 
 <a id="b12"></a>
 

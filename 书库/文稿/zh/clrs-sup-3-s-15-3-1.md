@@ -20,7 +20,11 @@ $$
 
 <a id="b3"></a>
 
-⇒ a.freq = x.freq（因为 x.freq 是最低频率），
+$$
+\Rightarrow a.\mathit{freq}=x.\mathit{freq}
+$$
+
+（因为 x.freq 是最低频率），
 
 <a id="b4"></a>
 
@@ -40,7 +44,11 @@ $$
 
 <a id="b7"></a>
 
-⇒ y.freq = x.freq（因为 x.freq 是最低频率）。
+$$
+\Rightarrow y.\mathit{freq}=x.\mathit{freq}
+$$
+
+（因为 x.freq 是最低频率）。
 
 <a id="b8"></a>
 

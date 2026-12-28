@@ -274,7 +274,9 @@ $$
 
 <a id="b52"></a>
 
-Var\[<em>X</em> + <em>Y</em>\] = Var\[<em>X</em>\] + Var\[<em>Y</em>\]。
+$$
+\operatorname{Var}[X+Y]=\operatorname{Var}[X]+\operatorname{Var}[Y]\text{。}
+$$
 
 <a id="b53"></a>
 

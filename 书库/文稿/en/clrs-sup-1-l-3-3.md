@@ -212,11 +212,19 @@ Interpret the number of anonymous functions as equaling the number of times the 
 
 <a id="b48"></a>
 
-$\displaystyle \sum^{n}_{i=1}O(i)$ OK: 1 anonymous function
+$$
+\sum_{i=1}^n O(i)
+$$
+
+OK: 1 anonymous function
 
 <a id="b49"></a>
 
-O(1) + O(2) + ⋯ + O(n) not OK: n hidden constants ⇒ no clean interpretation
+$$
+O(1)+O(2)+\cdots+O(n)
+$$
+
+not OK: n hidden constants ⇒ no clean interpretation
 
 <a id="b50"></a>
 
@@ -300,7 +308,11 @@ $$
 
 <a id="b69"></a>
 
-n<sup>2</sup> ≠ o(n<sup>2</sup>) (just like $2\not<2$)
+$$
+n^2\ne o(n^2)
+$$
+
+(just like $2\not<2$)
 
 <a id="b70"></a>
 

@@ -274,7 +274,9 @@ When <em>X</em> and <em>Y</em> are independent random variables,
 
 <a id="b52"></a>
 
-Var\[<em>X</em> + <em>Y</em>\] = Var\[<em>X</em>\] + Var\[<em>Y</em>\].
+$$
+\operatorname{Var}[X+Y]=\operatorname{Var}[X]+\operatorname{Var}[Y].
+$$
 
 <a id="b53"></a>
 

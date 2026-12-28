@@ -349,7 +349,11 @@ $$
 
 <a id="b82"></a>
 
-⇒ E \[X<sub>ijq</sub>\] = 1/nm<sup>2</sup> (by [Lemma 5.1](clrs-5-2.md#b7)).
+$$
+\Rightarrow\mathrm{E}[X_{ijq}]=\frac{1}{nm^2}
+$$
+
+(by [Lemma 5.1](clrs-5-2.md#b7)).
 
 <a id="b83"></a>
 
@@ -387,7 +391,11 @@ $$
 
 <a id="b90"></a>
 
-$\displaystyle =1+\sum^{m-1}_{q=0}\sum^{n}_{j=1}\sum^{j-1}_{i=1}$ E \[X<sub>ijq</sub>\] (linearity of expectation)
+$$
+=1+\sum_{q=0}^{m-1}\sum_{j=1}^n\sum_{i=1}^{j-1}\mathrm{E}[X_{ijq}]
+$$
+
+(linearity of expectation)
 
 <a id="b91"></a>
 

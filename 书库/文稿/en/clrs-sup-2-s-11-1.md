@@ -54,17 +54,19 @@ $$
 
 <a id="b10"></a>
 
-Since X takes on exactly one value, we have that <math style="font-family:Cambria Math,math;font-size:1em"><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mo stretchy="false" lspace="0" rspace="0">⌈</mo><mn>2</mn><mspace width=".15em"></mspace><mi mathvariant="normal">lg</mi><mspace width=".15em"></mspace><mi>n</mi><mo stretchy="false" lspace="0" rspace="0">⌉</mo></mrow></msubsup><mi mathvariant="normal">Pr</mi><mo stretchy="false" lspace="0" rspace="0">{</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" lspace="0" rspace="0">}</mo><mo>=</mo></math>
+Since X takes on exactly one value, we have that
 
 <a id="b11"></a>
 
 $$
-\Pr \{ X\le \lceil 2\,\lg \,n\rceil \} \le 1\allowbreak \,\text{and}\,{\sum }_{k=\lceil 2\,\lg \,n\rceil +1}^{n}\allowbreak \Pr \{ X=k\} \allowbreak \le \Pr \{ X>2\,\lg \,n\} =
+\begin{aligned}\sum_{k=1}^{\lceil 2\lg n\rceil}\Pr\{X=k\}&=\Pr\{X\le\lceil 2\lg n\rceil\}\le1,\\\sum_{k=\lceil 2\lg n\rceil+1}^{n}\Pr\{X=k\}&\le\Pr\{X>2\lg n\}\\&=O\!\left(\frac{1}{n}\right).\end{aligned}
 $$
+
+(by part (c))
 
 <a id="b12"></a>
 
-O(1/n), by part (c). Therefore,
+Therefore,
 
 <a id="b13"></a>
 

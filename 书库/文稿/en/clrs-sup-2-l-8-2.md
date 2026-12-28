@@ -134,7 +134,11 @@ $$
 
 <a id="b32"></a>
 
-= Ω(n lg n). (theorem) ∎
+$$
+=\Omega(n\lg n).
+$$
+
+(theorem) ∎
 
 <a id="b33"></a>
 

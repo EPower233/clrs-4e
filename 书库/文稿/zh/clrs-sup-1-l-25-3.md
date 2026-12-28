@@ -202,11 +202,19 @@ GREEDY-BIPARTITE-MATCHING(G)
 
 <a id="b45"></a>
 
-E<sub>M, h</sub> = {(l, r): l ∈ L, r ∈ R, 且 (l, r) ∈ E<sub>h</sub> − M}（从 L 到 R 的边）
+$$
+E_{M,h}=\{(l,r):{l\in L},{r\in R},\text{且 }(l,r)\in E_h-M\}
+$$
+
+（从 L 到 R 的边）
 
 <a id="b46"></a>
 
-∪ {(r, l): r ∈ R, l ∈ L, 且 (l, r) ∈ M}（从 R 到 L 的边）。
+$$
+\cup\{(r,l):{r\in R},{l\in L},\text{且 }(l,r)\in M\}
+$$
+
+（从 R 到 L 的边）。
 
 <a id="b47"></a>
 

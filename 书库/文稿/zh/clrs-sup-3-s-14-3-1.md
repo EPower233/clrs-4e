@@ -58,7 +58,9 @@ $$
 
 <a id="b12"></a>
 
-≤ cn3<sup>n−1</sup> 对所有 c &gt; 0、n ≥ 1. 均成立。
+$$
+\le cn3^{n-1}\qquad\text{对所有 }c>0,\ n\ge1\text{ 均成立。}
+$$
 
 <a id="b13"></a>
 

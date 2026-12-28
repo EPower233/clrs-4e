@@ -125,7 +125,7 @@ $$
 
 <a id="b23"></a>
 
-8\. 在上一个论证中用 lg n 替换 n，得到 (lg n)! = Θ((lg n)<sup>lg n+1/2</sup>e <sup>− lg n</sup>)。又由于 $a^{\log_{b}c}=c^{\log_{b}a}$，可得 (lg n)! = Θ((lg n)<sup>lg n+1/2</sup>n<sup>− lge</sup>)。
+8\. 在上一个论证中用 lg n 替换 n，得到 $(\lg n)!=\Theta\bigl((\lg n)^{\lg n+1/2}\allowbreak e^{-\lg n}\bigr)$。又由于 $a^{\log_{b}c}=c^{\log_{b}a}$，可得 $(\lg n)!=\Theta\bigl((\lg n)^{\lg n+1/2}\allowbreak n^{-\lg e}\bigr)$。
 
 <a id="b24"></a>
 

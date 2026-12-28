@@ -202,11 +202,19 @@ As in Hopcroft-Karp, think of an M -augmenting path as starting from an umatched
 
 <a id="b45"></a>
 
-E<sub>M, h</sub> = {(l, r): l ∈ L, r ∈ R, and (l, r) ∈ E<sub>h</sub> − M} (edges from L to R)
+$$
+E_{M,h}=\{(l,r):{l\in L},{r\in R},\text{ and }(l,r)\in E_h-M\}
+$$
+
+(edges from L to R)
 
 <a id="b46"></a>
 
-∪ {(r, l): r ∈ R, l ∈ L, and (l, r) ∈ M} (edges from R to L).
+$$
+\cup\{(r,l):{r\in R},{l\in L},\text{ and }(l,r)\in M\}
+$$
+
+(edges from R to L).
 
 <a id="b47"></a>
 

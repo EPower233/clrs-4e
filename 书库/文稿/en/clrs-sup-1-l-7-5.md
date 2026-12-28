@@ -210,15 +210,21 @@ Therefore,
 
 <a id="b48"></a>
 
-Pr {z<sub>i</sub> is compared with z<sub>j</sub>} = Pr {z<sub>i</sub> or z<sub>j</sub> is the first pivot chosen from Z<sub>ij</sub>}
+$$
+\Pr\{z_i\text{ is compared with }z_j\}=\Pr\{z_i\text{ or }z_j\text{ is the first pivot chosen from }Z_{ij}\}
+$$
 
 <a id="b49"></a>
 
-= Pr {z<sub>i</sub> is the first pivot chosen from Z<sub>ij</sub>}
+$$
+=\Pr\{z_i\text{ is the first pivot chosen from }Z_{ij}\}
+$$
 
 <a id="b50"></a>
 
-\+ Pr {z<sub>j</sub> is the first pivot chosen from Z<sub>ij</sub>}
+$$
++\Pr\{z_j\text{ is the first pivot chosen from }Z_{ij}\}
+$$
 
 <a id="b51"></a>
 

@@ -62,7 +62,9 @@ $$
 
 <a id="b13"></a>
 
-$=\min\left\{l_{ik}^{(r-1)}+w_{kj}:1\le k\le n\right\}$（因为对所有 j 都有 w<sub>jj</sub> = 0）.
+$$
+\begin{aligned}&=\min\left\{l_{ik}^{(r-1)}+w_{kj}:\;\mathord{1\le k\le n}\right\}\\&\quad \text{（因为对所有 }j\text{ 都有 }w_{jj}=0\text{）。}\end{aligned}
+$$
 
 <a id="b14"></a>
 
@@ -84,7 +86,11 @@ $$
 
 <a id="b18"></a>
 
-= l<sup>(0)</sup><sub>ii</sub> + w<sub>ij</sub>（l<sup>(0)</sup><sub>ii</sub> 是所有 l<sup>(0)</sup><sub>ik</sub> 中唯一不为 ∞ 的项）
+$$
+=l_{ii}^{(0)}+w_{ij}
+$$
+
+（l<sup>(0)</sup><sub>ii</sub> 是所有 l<sup>(0)</sup><sub>ik</sub> 中唯一不为 ∞ 的项）
 
 <a id="b19"></a>
 
@@ -164,7 +170,11 @@ SLOW-APSP(W, L^{(0)}, n)
 
 <a id="b33"></a>
 
-`EXTEND-SHORTEST-PATHS` 与矩阵乘法类似。在等式 $l_{ij}^{(r)}=\min\left\{l_{ik}^{(r-1)}+w_{kj}:1\le k\le n\right\}$ 中做如下替换：
+`EXTEND-SHORTEST-PATHS` 与矩阵乘法类似。对下式做如下替换。
+
+$$
+\begin{aligned}l_{ij}^{(r)}&=\min\left\{l_{ik}^{(r-1)}+w_{kj}:\;\mathord{1\le k\le n}\right\}\end{aligned}
+$$
 
 <a id="b34"></a>
 

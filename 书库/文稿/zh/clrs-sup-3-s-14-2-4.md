@@ -18,7 +18,11 @@ $$
 
 <a id="b3"></a>
 
-$\displaystyle \sum^{n}_{i=1}\sum^{n}_{j=i}(j-i)=\sum^{n}_{i=1}\sum^{n-i}_{t=0}t$（代入 t = j − i）
+$$
+\sum^{n}_{i=1}\sum^{n}_{j=i}(j-i)=\sum^{n}_{i=1}\sum^{n-i}_{t=0}t
+$$
+
+（代入 t = j − i）
 
 <a id="b4"></a>
 
@@ -38,7 +42,9 @@ $$
 
 <a id="b7"></a>
 
-$=\frac12\left(\frac{(n-1)n(2n-1)}6+\frac{(n-1)n}2\right)$（由式（A.4）和式（A.1））
+$$
+\begin{aligned}&=\frac{1}{2}\left(\frac{(n-1)n(2n-1)}{6}+\frac{(n-1)n}{2}\right)\\&\quad \text{（由式（A.4）和式（A.1））}\end{aligned}
+$$
 
 <a id="b8"></a>
 

@@ -16,7 +16,7 @@ Goldberg [\[185\]](clrs-bibliography-151.md#b34) 以及 Goldberg 和 Tarjan [\[1
 
 <a id="b3"></a>
 
-Goldberg 和 Tarjan [\[188\]](clrs-bibliography-151.md#b37) 给出了一种运行时间为 <em>O</em>(<em>V</em><sup>3</sup>) 的算法，它使用队列维护溢出顶点的集合。他们还给出了一种使用动态树使运行时间达到 <em>O</em>(<em>VE</em> lg(<em>V</em><sup>2</sup>/<em>E</em> + 2)) 的算法。其他一些研究者开发了改进的变体和实现 \[9, 10, 15, 86, 87, 255, 358\]，其中最快的算法由 King、Rao 和 Tarjan [\[255\]](clrs-bibliography-251.md#b4) 提出，运行时间为 <em>O</em>(<em>VE</em> log<sub><em>E</em>/(<em>V</em> lg <em>V</em>)</sub> <em>V</em>)。
+Goldberg 和 Tarjan [\[188\]](clrs-bibliography-151.md#b37) 给出了一种运行时间为 <em>O</em>(<em>V</em><sup>3</sup>) 的算法，它使用队列维护溢出顶点的集合。他们还给出了一种使用动态树使运行时间达到 <em>O</em>(<em>VE</em> lg(<em>V</em><sup>2</sup>/<em>E</em> + 2)) 的算法。其他一些研究者开发了改进的变体和实现 \[9, 10, 15, 86, 87, 255, 358\]，其中最快的算法由 King、Rao 和 Tarjan [\[255\]](clrs-bibliography-251.md#b4) 提出，运行时间为 $O(VE\allowbreak\log_{E/(V\lg V)}V)$。
 
 <a id="b4"></a>
 

@@ -219,7 +219,7 @@ $$
 
 <a id="b49"></a>
 
-- 定义随机变量 X<sub>k</sub> = h<sub>k +1</sub> − h<sub>k</sub> 表示第 k 代的集合个数 ⇒ k 代包含集合 $A^{(h_{k})},A^{(h_{k}+1)},\ldots,A^{(h_{k}+X_{k}-1)}$。
+- 定义随机变量 X<sub>k</sub> = h<sub>k +1</sub> − h<sub>k</sub> 表示第 k 代的集合个数 ⇒ k 代包含集合 $A^{(h_{k})},\allowbreak A^{(h_{k}+1)},\allowbreak\ldots,A^{(h_{k}+X_{k}-1)}$。
 
 <a id="b50"></a>
 
@@ -241,7 +241,11 @@ $$
 
 <a id="b54"></a>
 
-- 由于 E \[X<sub>k</sub>\] ≤ 2，期望比较总次数小于 E $\displaystyle \left[\sum_{k=0}^{m-1}X_k\left(\frac34\right)^k n_0\right]=\sum_{k=0}^{m-1}$ E $\left[X_k\left(\frac34\right)^k n_0\right]$（由期望的线性性质）
+- 由于 $\mathrm{E}[X_k]\le 2$，期望比较总次数小于
+
+$$
+\begin{aligned}\mathrm{E}\!\left[\sum_{k=0}^{m-1}X_k\left(\frac{3}{4}\right)^k n_0\right]&=\sum_{k=0}^{m-1}\mathrm{E}\!\left[X_k\left(\frac{3}{4}\right)^k n_0\right]\\&\quad \text{（由期望的线性性质）}\end{aligned}
+$$
 
 <a id="b55"></a>
 
@@ -251,7 +255,9 @@ $$
 
 <a id="b56"></a>
 
-= 8n<sub>0</sub>（无穷等比级数）。
+$$
+\begin{aligned}&=8n_0\quad \text{（无穷等比级数）。}\end{aligned}
+$$
 
 <a id="b57"></a>
 

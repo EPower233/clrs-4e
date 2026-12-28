@@ -359,7 +359,11 @@ $$
 
 <a id="b82"></a>
 
-δ<sub>f</sub>(s, v) ≤ δ<sub>f</sub>(s, u) + 1 (triangle inequality)
+$$
+\delta_f(s,v)\le\delta_f(s,u)+1
+$$
+
+(triangle inequality)
 
 <a id="b83"></a>
 

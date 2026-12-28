@@ -20,7 +20,11 @@ $$
 
 <a id="b3"></a>
 
-≥ 4 ⋅ 2<sup>n−4</sup> (because n ≥ 5)
+$$
+\ge4\cdot2^{n-4}
+$$
+
+(because n ≥ 5)
 
 <a id="b4"></a>
 

@@ -42,7 +42,11 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle =\sum_{y\in V}f(y,u)$ (because f obeys flow conservation)
+$$
+=\sum_{y\in V}f(y,u)
+$$
+
+(because f obeys flow conservation)
 
 <a id="b9"></a>
 

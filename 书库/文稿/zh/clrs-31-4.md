@@ -138,11 +138,15 @@ $$
 
 <a id="b30"></a>
 
-<em>ax</em><sub><em>i</em></sub> mod <em>n</em> = <em>a</em> (<em>x</em><sub>0</sub> + in/<em>d</em>) mod <em>n</em>
+$$
+a x_i\bmod n=a\left(x_0+\frac{i n}{d}\right)\bmod n
+$$
 
 <a id="b31"></a>
 
-= (<em>ax</em><sub>0</sub> + ain/<em>d</em>) mod <em>n</em> = <em>ax</em><sub>0</sub> mod <em>n</em>（因为由 <em>d</em> | <em>a</em> 可知 ain/<em>d</em> 是 <em>n</em> 的倍数）= <em>b</em> (mod <em>n</em>)，
+$$
+\begin{aligned}&=\left(a x_0+\frac{a i n}{d}\right)\bmod n\\&=a x_0\bmod n\\&\quad \text{（因为由 }d\mid a\text{ 可知 }\frac{a i n}{d}\text{ 是 }n\text{ 的倍数）}\\&=b\pmod n,\end{aligned}
+$$
 
 <a id="b32"></a>
 

@@ -74,7 +74,7 @@ $$
 
 <a id="b12"></a>
 
-首先，对于 <em>i</em> = 1, 2，…，<em>k</em>，定义 <em>m</em><sub><em>i</em></sub> = <em>n</em>/<em>n</em><sub><em>i</em></sub>。因此，<em>m</em><sub><em>i</em></sub> 是所有 <em>n</em><sub><em>j</em></sub> 中除去一个因子后的乘积，即除去 <em>n</em><sub><em>i</em></sub>: <em>m</em><sub><em>i</em></sub> = <em>n</em><sub>1</sub><em>n</em><sub>2</sub> ⋯ <em>n</em><sub><em>i</em>−1</sub><em>n</em><sub><em>i</em>+1</sub> ⋯ <em>n</em><sub><em>k</em></sub>。接着定义
+首先，对于 <em>i</em> = 1, 2，…，<em>k</em>，定义 <em>m</em><sub><em>i</em></sub> = <em>n</em>/<em>n</em><sub><em>i</em></sub>。因此，<em>m</em><sub><em>i</em></sub> 是所有 <em>n</em><sub><em>j</em></sub> 中除去一个因子后的乘积，即除去 $n_i$，即 $m_i=n_1n_2\cdots n_{i-1}\allowbreak n_{i+1}\cdots n_k$。接着定义
 
 <a id="b13"></a>
 

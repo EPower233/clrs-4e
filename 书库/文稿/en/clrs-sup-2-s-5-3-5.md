@@ -72,7 +72,17 @@ $$
 
 <a id="b15"></a>
 
-= Pr {R<sub>k</sub>} + Pr {R<sub>j</sub> and j ∈ S′ for some j &lt; k} (the events are disjoint) $=\frac1k+\left(1-\frac1k\right)\cdot\frac{|S'|}{k-1}$ (by the inductive hypothesis)
+$$
+=\Pr\{R_k\}+\Pr\{R_j\text{ and }j\in S'\text{ for some }j<k\}
+$$
+
+(the events are disjoint)
+
+$$
+=\frac1k+\left(1-\frac1k\right)\cdot\frac{|S'|}{k-1}
+$$
+
+(by the inductive hypothesis)
 
 <a id="b16"></a>
 

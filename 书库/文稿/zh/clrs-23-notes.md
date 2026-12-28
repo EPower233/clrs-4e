@@ -8,11 +8,13 @@ Lawler [\[276\]](clrs-bibliography-251.md#b25) 对所有顶点对之间的最短
 
 <a id="b1"></a>
 
-多位研究者提出了利用矩阵乘法计算最短路径的改进算法。Fredman [\[153\]](clrs-bibliography-151.md#b2) 说明了如何通过对边权重之和进行 <em>O</em>(<em>V</em><sup>5/2</sup>) 次比较来求解所有顶点对之间的最短路径问题，并得到一个运行时间为 <em>O</em>(<em>V</em><sup>3</sup>lg lg <em>V</em>/lg <em>V</em>/<sup>1/3</sup>) 的算法，略优于 Floyd-Warshall 算法的运行时间。这个界已得到多次改进，目前最快的算法由 Williams [\[457\]](clrs-bibliography-451.md#b6) 提出，运行时间为 O(V<sup>3</sup>/2<sup>Ω(lg<sup>1/2</sup> V)</sup>)。
+多位研究者提出了利用矩阵乘法计算最短路径的改进算法。Fredman [\[153\]](clrs-bibliography-151.md#b2) 说明了如何通过对边权重之和进行 <em>O</em>(<em>V</em><sup>5/2</sup>) 次比较来求解所有顶点对之间的最短路径问题，并得到一个运行时间为 $O\!\left(V^3\left(\frac{\lg\lg V}{\lg V}\right)^{1/3}\right)$ 的算法，略优于 Floyd-Warshall 算法的运行时间。这个界已得到多次改进，目前最快的算法由 Williams [\[457\]](clrs-bibliography-451.md#b6) 提出，运行时间为 O(V<sup>3</sup>/2<sup>Ω(lg<sup>1/2</sup> V)</sup>)。
+
+> 校注　第四版英文底本把指数 1/3 排在一个斜杠右上方，括号缺失。参照第三版中译本第 25 章注记（第 413 页），这里将指数作用于整个对数之比。
 
 <a id="b2"></a>
 
-另一条研究路线是将快速矩阵乘法算法（见[第 4 章](clrs-4.md)的章注）应用于所有顶点对之间的最短路径问题。设 <em>O</em>(<em>n</em><sup>ω</sup>) 表示两个 <em>n</em> × <em>n</em> 矩阵相乘的最快算法的运行时间。Galil 和 Margalit \[170, 171\] 以及 Seidel [\[403\]](clrs-bibliography-401.md#b2) 设计了一些算法，能在 (<em>V</em><sup>ω</sup><em>p</em>(<em>V</em>)) 时间内求解无向无权图中所有顶点对之间的最短路径问题，其中 <em>p</em>(<em>n</em>) 表示一个以 <em>n</em> 的多对数函数为上界的特定函数。在稠密图上，这些算法比执行 |<em>V</em> | 次广度优先搜索所需的 <em>O</em>(<em>VE</em>) 时间更快。多位研究者推广了这些结果，给出了求解边权重为范围 {1, 2, … , <em>W</em>} 内整数的无向图中所有顶点对之间的最短路径问题的算法。其中渐近最快的算法由 Shoshan 和 Zwick [\[410\]](clrs-bibliography-401.md#b9) 提出，运行时间为 <em>O</em>(<em>W V</em><sup>ω</sup><em>p</em>(<em>V W</em>))。对于有向图，迄今最好的算法由 Zwick [\[467\]](clrs-bibliography-451.md#b16) 给出，运行时间为 <em>Õ</em> (<em>W</em><sup>1/(4−ω)</sup><em>V</em><sup>2+1/(4−ω)</sup>)。
+另一条研究路线是将快速矩阵乘法算法（见[第 4 章](clrs-4.md)的章注）应用于所有顶点对之间的最短路径问题。设 <em>O</em>(<em>n</em><sup>ω</sup>) 表示两个 <em>n</em> × <em>n</em> 矩阵相乘的最快算法的运行时间。Galil 和 Margalit \[170, 171\] 以及 Seidel [\[403\]](clrs-bibliography-401.md#b2) 设计了一些算法，能在 (<em>V</em><sup>ω</sup><em>p</em>(<em>V</em>)) 时间内求解无向无权图中所有顶点对之间的最短路径问题，其中 <em>p</em>(<em>n</em>) 表示一个以 <em>n</em> 的多对数函数为上界的特定函数。在稠密图上，这些算法比执行 |<em>V</em> | 次广度优先搜索所需的 <em>O</em>(<em>VE</em>) 时间更快。多位研究者推广了这些结果，给出了求解边权重为范围 {1, 2, … , <em>W</em>} 内整数的无向图中所有顶点对之间的最短路径问题的算法。其中渐近最快的算法由 Shoshan 和 Zwick [\[410\]](clrs-bibliography-401.md#b9) 提出，运行时间为 <em>O</em>(<em>W V</em><sup>ω</sup><em>p</em>(<em>V W</em>))。对于有向图，迄今最好的算法由 Zwick [\[467\]](clrs-bibliography-451.md#b16) 给出，运行时间为 $\widetilde{O}\bigl(W^{1/(4-\omega)}\allowbreak V^{2+1/(4-\omega)}\bigr)$。
 
 <a id="b3"></a>
 

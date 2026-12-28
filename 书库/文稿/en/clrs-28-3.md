@@ -140,7 +140,9 @@ One important application of symmetric positive-definite matrices arises in fitt
 
 <a id="b31"></a>
 
-(<em>x</em><sub>1</sub>, <em>y</em><sub>1</sub>), (<em>x</em><sub>2</sub>, <em>y</em><sub>2</sub>), … , (<em>x</em><sub><em>m</em></sub>, <em>y</em><sub><em>m</em></sub>),
+$$
+(x_1,y_1),(x_2,y_2),\ldots,(x_m,y_m),
+$$
 
 <a id="b32"></a>
 

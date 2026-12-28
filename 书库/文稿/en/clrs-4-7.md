@@ -160,23 +160,43 @@ Show that <em>f</em> (<em>n</em>) = <em>n</em><sup>2</sup> satisfies the polynom
 
 <a id="b36"></a>
 
-<strong><em>a.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/2) + <em>T</em> (<em>n</em>/3) + <em>T</em> (<em>n</em>/6) + <em>n</em> lg <em>n</em>.
+<strong><em>a.</em></strong>
+
+$$
+T(n)=T\!\left(\frac{n}{2}\right)+T\!\left(\frac{n}{3}\right)+T\!\left(\frac{n}{6}\right)+n\lg n.
+$$
 
 <a id="b37"></a>
 
-<strong><em>b.</em></strong> <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em>/3) + 8<em>T</em> (<em>n</em>/4) + <em>n</em><sup>2</sup>/lg <em>n</em>.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=3T\!\left(\frac{n}{3}\right)+8T\!\left(\frac{n}{4}\right)+\frac{n^2}{\lg n}.
+$$
 
 <a id="b38"></a>
 
-<strong><em>c.</em></strong> <em>T</em> (<em>n</em>) = (2/3)<em>T</em> (<em>n</em>/3) + (1/3)<em>T</em> (2<em>n</em>/3) + lg <em>n</em>.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=\frac{2}{3}T\!\left(\frac{n}{3}\right)+\frac{1}{3}T\!\left(\frac{2n}{3}\right)+\lg n.
+$$
 
 <a id="b39"></a>
 
-<strong><em>d.</em></strong> <em>T</em> (<em>n</em>) = (1/3)<em>T</em> (<em>n</em>/3) + 1/<em>n</em>.
+<strong><em>d.</em></strong>
+
+$$
+T(n)=\frac{1}{3}T\!\left(\frac{n}{3}\right)+\frac{1}{n}.
+$$
 
 <a id="b40"></a>
 
-<strong><em>e.</em></strong> <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em>/3) + 3<em>T</em> (2<em>n</em>/3) + <em>n</em><sup>2</sup>.
+<strong><em>e.</em></strong>
+
+$$
+T(n)=3T\!\left(\frac{n}{3}\right)+3T\!\left(\frac{2n}{3}\right)+n^2.
+$$
 
 <a id="b41"></a>
 

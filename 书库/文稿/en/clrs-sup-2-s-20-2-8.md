@@ -73,12 +73,14 @@ Since x ⇝ w is a subpath of both x ⇝ y and x ⇝ u and y is the last vertex 
 <a id="b16"></a>
 
 $$
-δ(y,\allowbreak  v) = δ(v,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  u) = δ(v,\allowbreak  u) =
+\begin{aligned}\delta(y,v)&=\delta(v,y)\\&=\delta(v,w)+\delta(w,y)\\&=\delta(v,w)+\delta(w,u)\\&=\delta(v,u)\\&=\delta(u,v).\end{aligned}
 $$
+
+(claim) ∎
 
 <a id="b17"></a>
 
-δ(u, v). (claim) ∎
+
 
 <a id="b18"></a>
 

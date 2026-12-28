@@ -73,7 +73,7 @@ $$
 <a id="b16"></a>
 
 $$
-S = S^{(1)} \bigcup  S^{(2)} \bigcup  \cdots  \bigcup  S^{(k)}.
+S=S^{(1)}\cup S^{(2)}\cup\cdots\cup S^{(k)}.
 $$
 
 <a id="b17"></a>

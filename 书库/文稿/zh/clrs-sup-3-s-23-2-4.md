@@ -8,7 +8,13 @@
 
 <a id="b1"></a>
 
-保留上标时，计算式为 $d_{ij}^{(k)}=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}$。去掉上标后，若过程在用 d<sub>ik</sub> 或 d<sub>kj</sub> 计算 d<sub>ij</sub> 之前就已经计算并存储了这些值，则它可能计算的是以下各式之一。
+保留上标时，计算式为
+
+$$
+\begin{aligned}d_{ij}^{(k)}&=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}\,.\end{aligned}
+$$
+
+去掉上标后，若过程在用 d<sub>ik</sub> 或 d<sub>kj</sub> 计算 d<sub>ij</sub> 之前就已经计算并存储了这些值，则它可能计算的是以下各式之一。
 
 <a id="b2"></a>
 

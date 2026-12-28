@@ -129,7 +129,7 @@ From here on, the analysis is the same as the previous direction. In particular,
 <a id="b29"></a>
 
 $$
-({\sum }_{{J}_{i}\in J}{p}_{i})\allowbreak -c(S,\allowbreak T).\allowbreak \blacksquare
+\left(\sum_{J_i\in J}p_i\right)-c(S,T).\quad\blacksquare
 $$
 
 <a id="b30"></a>

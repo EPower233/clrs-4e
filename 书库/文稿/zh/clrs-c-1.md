@@ -42,9 +42,9 @@
 
 <a id="b9"></a>
 
-可以把集合 <em>S</em> 上的一个 <em>k</em> 元串看作由 <em>k</em> 元组组成的笛卡儿积 <em>S</em><sup><em>k</em></sup> 中的一个元素，这意味着长度为 <em>k</em> 的串有 |<em>S</em>|<sup><em>k</em></sup> 个。例如，二进制 <em>k</em> 元串的个数为 2<sup><em>k</em></sup>。直观地说，要在一个含 <em>n</em> 个元素的集合上构造一个 <em>k</em> 元串，选第一个元素有 <em>n</em> 种方法。对每种选法，选第二个元素又有 <em>n</em> 种方法。依此类推，共选 <em>k</em> 次。这样构造得到的 <em>k</em> 元串的个数就是 <em>k</em> 个因子的乘积 $\underbrace{n\cdot n\cdots n}_{n\ \text{次}}=n^k$。
+可以把集合 <em>S</em> 上的一个 <em>k</em> 元串看作由 <em>k</em> 元组组成的笛卡儿积 <em>S</em><sup><em>k</em></sup> 中的一个元素，这意味着长度为 <em>k</em> 的串有 |<em>S</em>|<sup><em>k</em></sup> 个。例如，二进制 <em>k</em> 元串的个数为 2<sup><em>k</em></sup>。直观地说，要在一个含 <em>n</em> 个元素的集合上构造一个 <em>k</em> 元串，选第一个元素有 <em>n</em> 种方法。对每种选法，选第二个元素又有 <em>n</em> 种方法。依此类推，共选 <em>k</em> 次。这样构造得到的 <em>k</em> 元串的个数就是 <em>k</em> 个因子的乘积 $\underbrace{n\cdot n\cdots n}_{k\ \text{次}}=n^k$。
 
-> 校注　下括号的说明应为“k 次”。长度为 k 的串有 k 个位置，每个位置有 n 种选择，所以乘积中有 k 个因子 n。
+> 校注　底本的下括号误写为 n 次。长度为 k 的串有 k 个位置，每个位置有 n 种选择，乘积中有 k 个因子 n。这里已改为 k 次。
 
 <a id="b10"></a>
 

@@ -58,7 +58,9 @@ $$
 
 <a id="b12"></a>
 
-≤ cn3<sup>n−1</sup> for all c &gt; 0, n ≥ 1.
+$$
+\le cn3^{n-1}\qquad\text{for all }c>0,\ n\ge1.
+$$
 
 <a id="b13"></a>
 

@@ -300,9 +300,9 @@ Bayes’s theorem can simplify the computing of conditional probabilities. For e
 
 <a id="b53"></a>
 
-Bayes’s theorem solves this problem. Let <em>A</em> be the event that you choose the biased coin, and let <em>B</em> be the event that the chosen coin comes up heads both times. We wish to determine Pr {<em>A</em> | <em>B</em>}, knowing that Pr {<em>A</em>} = 1/2, Pr {<em>B</em> | <em>A</em>} = 1, Pr {<em>Ā</em>} = 1/2, and Pr {<em>B</em> | <em>Ā</em> = 1/4. Thus we have
+Bayes’s theorem solves this problem. Let <em>A</em> be the event that you choose the biased coin, and let <em>B</em> be the event that the chosen coin comes up heads both times. We wish to determine $\Pr\{A\mid B\}$, knowing that $\Pr\{A\}=1/2$, $\Pr\{B\mid A\}=1$, $\Pr\{\overline A\}=1/2$, and $\Pr\{B\mid\overline A\}=1/4$. Thus we have
 
-> 校注　原页的最后一个条件概率漏了右花括号。选中公平硬币时，两次都出现正面的概率应写为 Pr {B | Ā} = 1/4。
+> 校注　原页的最后一个条件概率漏了右花括号。选中公平硬币时，两次都出现正面的概率应写为 Pr {B | Ā} = 1/4。本页已据此改排。
 
 <a id="b54"></a>
 

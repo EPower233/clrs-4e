@@ -50,15 +50,27 @@ $$
 
 <a id="b10"></a>
 
-≤ D(T) (by definition of d as minimum D(T) value)
+$$
+\le D(T)
+$$
+
+(by definition of d as minimum D(T) value)
 
 <a id="b11"></a>
 
-= D(LT) + D(RT) + k (by part (b))
+$$
+=D(LT)+D(RT)+k
+$$
+
+(by part (b))
 
 <a id="b12"></a>
 
-= d(i) + d(k − i) + k (by choice of LT and RT).
+$$
+=d(i)+d(k-i)+k
+$$
+
+(by choice of LT and RT).
 
 <a id="b13"></a>
 
@@ -72,15 +84,27 @@ $$
 
 <a id="b15"></a>
 
-= D(T) (by choice of T)
+$$
+=D(T)
+$$
+
+(by choice of T)
 
 <a id="b16"></a>
 
-= D(LT) + D(RT) + k (by part (b))
+$$
+=D(LT)+D(RT)+k
+$$
+
+(by part (b))
 
 <a id="b17"></a>
 
-≥ d(i) + d(k − i) + k (by definition of d as minimum D(T) value).
+$$
+\ge d(i)+d(k-i)+k
+$$
+
+(by definition of d as minimum D(T) value).
 
 <a id="b18"></a>
 
@@ -108,7 +132,11 @@ $$
 
 <a id="b23"></a>
 
-&gt; 0 (since k &gt; 1) .
+$$
+>0
+$$
+
+(since k &gt; 1) .
 
 <a id="b24"></a>
 

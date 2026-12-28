@@ -94,7 +94,11 @@ lg<sup>k</sup> n = (lg n)<sup>k</sup>（乘方），
 
 <a id="b20"></a>
 
-lg lg n = lg(lg n)（函数复合）。
+$$
+\lg\lg n=\lg(\lg n)
+$$
+
+（函数复合）。
 
 <a id="b21"></a>
 

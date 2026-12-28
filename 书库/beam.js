@@ -68,6 +68,11 @@
   // KaTeX represents aligned equations as independent vertical columns. Its
   // row wrappers have zero height. Measure the visible cells after each strut.
   function equationLine(display, y) {
+    const lines = display.querySelectorAll('.math-line, .math-flow + .katex-tag, .math-flow + .tag')
+    if (lines.length) {
+      const boxes = Array.from(lines, rect).filter(visible)
+      if (boxes.length) return lineAt(boxes, y, 30)
+    }
     const grid = display.querySelector('.katex-html .mtable')
     if (!grid) return rect(display)
     const cells = grid.querySelectorAll(':scope > * > .vlist-t > .vlist-r > .vlist > * > .pstrut + *')

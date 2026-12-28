@@ -42,7 +42,11 @@ $$
 
 <a id="b8"></a>
 
-$\displaystyle >\sum_{w\in N-N^{\prime}}w_{y}-\sum_{w\in S}w_{y}+2\sum_{w\in N^{\prime}}w_{y}-\sum_{w\in N^{\prime}}w_{y}$（对所有 w<sub>y</sub> ∈ N′ 都有 m′ &gt; w<sub>y</sub>）
+$$
+>\sum_{w\in N-N^{\prime}}w_{y}-\sum_{w\in S}w_{y}+2\sum_{w\in N^{\prime}}w_{y}-\sum_{w\in N^{\prime}}w_{y}
+$$
+
+（对所有 w<sub>y</sub> ∈ N′ 都有 m′ &gt; w<sub>y</sub>）
 
 <a id="b9"></a>
 

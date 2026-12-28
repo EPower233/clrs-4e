@@ -4,7 +4,11 @@ Source pages 86–89 · [中文](../zh/clrs-sup-2-s-4-4-1.md) · [目录](../目
 
 <a id="b0"></a>
 
-#### a. T(n) = T(n/2) + n<sup>3</sup>
+#### <strong><em>a.</em></strong>
+
+$$
+T(n)=T\!\left(\frac{n}{2}\right)+n^3
+$$
 
 <a id="b1"></a>
 
@@ -38,7 +42,11 @@ which is less than or equal to cn<sup>3</sup> if c ≥ 8/7.
 
 <a id="b7"></a>
 
-<strong><em>b.</em></strong> T(n) = 4T(n/3) + n.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=4T\!\left(\frac{n}{3}\right)+n.
+$$
 
 <a id="b8"></a>
 
@@ -70,7 +78,13 @@ if −(4/3)cn + n ≤ −cn or, equivalently, c ≥ 3. Hence, $T(n)=O(n^{\log_{3
 
 <a id="b14"></a>
 
-<strong><em>c.</em></strong> T(n) = 4(n/2) + n.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=4T\!\left(\frac{n}{2}\right)+n.
+$$
+
+> 校注　配套资料这一行把 4T 印成了 4。这里按主书习题 4.4-1(c) 及本问下方的代入证明补回 T。
 
 <a id="b15"></a>
 
@@ -83,10 +97,10 @@ The number of nodes increases by a factor of 4 as we go down each level in the r
 <a id="b17"></a>
 
 $$
-\begin{aligned}\sum_{k=0}^{\lg n-1}2^kn+\Theta(n^2)&=n\cdot\frac{2^{\lg n-1}-1}{2-1}+\Theta(n^2)\\&<n^2+\Theta(n^2)\\&=\Theta(n^2).\end{aligned}
+\begin{aligned}\sum_{k=0}^{\lg n-1}2^kn+\Theta(n^2)&=n\cdot\frac{2^{\lg n}-1}{2-1}+\Theta(n^2)\\&<n^2+\Theta(n^2)\\&=\Theta(n^2).\end{aligned}
 $$
 
-> 校注　从 k = 0 到 lg n − 1 共有 lg n 项。等比求和后，分子应为 2^(lg n) − 1，即 n − 1。
+> 校注　底本在等比求和时把 2 的指数排成了 lg n − 1。从 k = 0 到 lg n − 1 共有 lg n 项，这里按项数将分子改为 2^(lg n) − 1，即 n − 1。
 
 <a id="b18"></a>
 
@@ -100,13 +114,17 @@ $$
 
 <a id="b20"></a>
 
-if 2cn + n ≤ −cn or, equivalently, c ≥ 1. Hence, T(n) = O(n<sup>2</sup>).
+if −2cn + n ≤ −cn or, equivalently, c ≥ 1. Hence, T(n) = O(n<sup>2</sup>).
 
-> 校注　对照上一行，左端的 2cn 前漏印了负号。应读作 −2cn + n ≤ −cn，这才与 c ≥ 1 等价。
+> 校注　底本左端的 2cn 前漏印了负号。此处已按上一行补为 −2cn + n ≤ −cn，才与 c ≥ 1 等价。
 
 <a id="b21"></a>
 
-#### d. T(n) = 3T(n − 1) + 1
+#### <strong><em>d.</em></strong>
+
+$$
+T(n)=3T(n-1)+1
+$$
 
 <a id="b22"></a>
 

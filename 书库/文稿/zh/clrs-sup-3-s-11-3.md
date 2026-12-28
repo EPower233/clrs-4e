@@ -38,11 +38,15 @@ $$
 
 <a id="b7"></a>
 
-= Pr { 存在 i 使得 X<sub>i</sub> = k，且 X<sub>i</sub> ≤ k 对以下所有下标都成立，i = 1, 2, …, n}
+$$
+=\Pr\{\text{存在 }i\text{ 使 }X_i=k\text{，且对所有 }i=1,2,\ldots,n\text{ 都有 }X_i\le k\}
+$$
 
 <a id="b8"></a>
 
-≤ Pr { 存在 i 使得 X<sub>i</sub> = k}
+$$
+\le\Pr\{\text{存在 }i\text{ 使 }X_i=k\}
+$$
 
 <a id="b9"></a>
 
@@ -52,7 +56,11 @@ $$
 
 <a id="b10"></a>
 
-≤ Pr {A<sub>1</sub>} + Pr {A<sub>2</sub>} + ⋯ + Pr {A<sub>n</sub>}（由不等式 (C.21)）
+$$
+\le\Pr\{A_1\}+\Pr\{A_2\}+\cdots+\Pr\{A_n\}
+$$
+
+（由不等式 (C.21)）
 
 <a id="b11"></a>
 

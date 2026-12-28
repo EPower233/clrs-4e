@@ -164,23 +164,43 @@ To solve this kind of recurrence, you must use another method, such as the subst
 
 <a id="b38"></a>
 
-<strong><em>a.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/4) + 1.
+<strong><em>a.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+1.
+$$
 
 <a id="b39"></a>
 
-<strong><em>b.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/4) + √n.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+\sqrt{n}.
+$$
 
 <a id="b40"></a>
 
-<strong><em>c.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/4) + √n lg<sup>2</sup> n.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+\sqrt{n}\lg^2 n.
+$$
 
 <a id="b41"></a>
 
-<strong><em>d.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/4) + <em>n</em>.
+<strong><em>d.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+n.
+$$
 
 <a id="b42"></a>
 
-<strong><em>e.</em></strong> <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em>/4) + <em>n</em><sup>2</sup>.
+<strong><em>e.</em></strong>
+
+$$
+T(n)=2T\!\left(\frac{n}{4}\right)+n^2.
+$$
 
 <a id="b43"></a>
 

@@ -190,19 +190,35 @@ $$
 
 <a id="b42"></a>
 
-<strong><em>a.</em></strong> <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/2) + <em>n</em><sup>3</sup>.
+<strong><em>a.</em></strong>
+
+$$
+T(n)=T\!\left(\frac{n}{2}\right)+n^3.
+$$
 
 <a id="b43"></a>
 
-<strong><em>b.</em></strong> <em>T</em> (<em>n</em>) = 4<em>T</em> (<em>n</em>/3) + <em>n</em>.
+<strong><em>b.</em></strong>
+
+$$
+T(n)=4T\!\left(\frac{n}{3}\right)+n.
+$$
 
 <a id="b44"></a>
 
-<strong><em>c.</em></strong> <em>T</em> (<em>n</em>) = 4<em>T</em> (<em>n</em>/2) + <em>n</em>.
+<strong><em>c.</em></strong>
+
+$$
+T(n)=4T\!\left(\frac{n}{2}\right)+n.
+$$
 
 <a id="b45"></a>
 
-<strong><em>d.</em></strong> <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em> – 1) + 1.
+<strong><em>d.</em></strong>
+
+$$
+T(n)=3T(n-1)+1.
+$$
 
 <a id="b46"></a>
 

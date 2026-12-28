@@ -52,7 +52,11 @@ $$
 
 <a id="b10"></a>
 
-≥ cn lg(n/2) − c lg(n − 1) − c(n − 1) + Θ(n) (since n ≥ 2)
+$$
+\ge cn\lg\left(\frac{n}{2}\right)-c\lg(n-1)-c(n-1)+\Theta(n)
+$$
+
+(since n ≥ 2)
 
 <a id="b11"></a>
 
@@ -112,4 +116,8 @@ $$
 
 <a id="b22"></a>
 
-&gt; 0 (since n ≥ 2) .
+$$
+>0
+$$
+
+(since n ≥ 2) .

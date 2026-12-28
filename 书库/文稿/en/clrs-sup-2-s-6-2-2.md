@@ -14,7 +14,11 @@ $$
 
 <a id="b2"></a>
 
-$<\frac{2\cdot2^{k-1}}{3\cdot2^{k-1}}$ (the numerator is smaller than the denominator)
+$$
+<\frac{2\cdot2^{k-1}}{3\cdot2^{k-1}}
+$$
+
+(the numerator is smaller than the denominator)
 
 <a id="b3"></a>
 

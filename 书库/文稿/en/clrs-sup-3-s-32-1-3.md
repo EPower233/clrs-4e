@@ -18,7 +18,11 @@ $$
 
 <a id="b3"></a>
 
-$\displaystyle =\sum^{m}_{i=1}\Pr\{X\ge i\}$ (because Pr {X = i} = 0 for i &gt; m)
+$$
+=\sum^{m}_{i=1}\Pr\{X\ge i\}
+$$
+
+(because Pr {X = i} = 0 for i &gt; m)
 
 <a id="b4"></a>
 

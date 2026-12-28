@@ -38,7 +38,11 @@ $$
 
 <a id="b7"></a>
 
-&lt; c(X, Y) (since c(X, Y) − c(S, T) ≥ m)
+$$
+<c(X,Y)
+$$
+
+(since c(X, Y) − c(S, T) ≥ m)
 
 <a id="b8"></a>
 

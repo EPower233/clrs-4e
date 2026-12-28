@@ -334,7 +334,11 @@ $$
 
 <a id="b71"></a>
 
-= f(S, T). (lemma) ∎
+$$
+=f(S,T).
+$$
+
+(lemma) ∎
 
 <a id="b72"></a>
 
@@ -354,11 +358,19 @@ The value of any flow ≤ capacity of any cut.
 
 <a id="b76"></a>
 
-|f | = f(S, T) (lemma)
+$$
+|f|=f(S,T)
+$$
+
+(lemma)
 
 <a id="b77"></a>
 
-$\displaystyle =\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)$ (definition of f(S, T))
+$$
+=\sum_{u\in S}\sum_{v\in T}f(u,v)-\sum_{u\in S}\sum_{v\in T}f(v,u)
+$$
+
+(definition of f(S, T))
 
 <a id="b78"></a>
 
@@ -368,11 +380,19 @@ $$
 
 <a id="b79"></a>
 
-$\displaystyle \le\sum_{u\in S}\sum_{v\in T}c(u,v)$ (capacity constraint)
+$$
+\le\sum_{u\in S}\sum_{v\in T}c(u,v)
+$$
+
+(capacity constraint)
 
 <a id="b80"></a>
 
-= c(S, T). (definition of c(S, T)) (corollary) ∎
+$$
+=c(S,T).
+$$
+
+(definition of c(S, T)) (corollary) ∎
 
 <a id="b81"></a>
 

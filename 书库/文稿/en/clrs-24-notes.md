@@ -16,7 +16,7 @@ A class of algorithms known as <strong><em>push-relabel algorithms</em></strong>
 
 <a id="b3"></a>
 
-Goldberg and Tarjan [\[188\]](clrs-bibliography-151.md#b37) gave an <em>O</em>(<em>V</em><sup>3</sup>)-time algorithm that uses a queue to maintain the set of overflowing vertices, as well as an algorithm that uses dynamic trees to achieve a running time of <em>O</em>(<em>VE</em> lg(<em>V</em><sup>2</sup>/<em>E</em> + 2)). Several other researchers developed improved variants and implementations \[9, 10, 15, 86, 87, 255, 358\], the fastest of which, by King, Rao, and Tarjan [\[255\]](clrs-bibliography-251.md#b4), runs in <em>O</em>(<em>VE</em> log<sub><em>E</em>/(<em>V</em> lg <em>V</em>)</sub> <em>V</em>) time.
+Goldberg and Tarjan [\[188\]](clrs-bibliography-151.md#b37) gave an <em>O</em>(<em>V</em><sup>3</sup>)-time algorithm that uses a queue to maintain the set of overflowing vertices, as well as an algorithm that uses dynamic trees to achieve a running time of <em>O</em>(<em>VE</em> lg(<em>V</em><sup>2</sup>/<em>E</em> + 2)). Several other researchers developed improved variants and implementations \[9, 10, 15, 86, 87, 255, 358\], the fastest of which, by King, Rao, and Tarjan [\[255\]](clrs-bibliography-251.md#b4), runs in $O(VE\allowbreak\log_{E/(V\lg V)}V)$ time.
 
 <a id="b4"></a>
 

@@ -74,7 +74,7 @@ $$
 
 <a id="b12"></a>
 
-We begin by defining <em>m</em><sub><em>i</em></sub> = <em>n</em>/<em>n</em><sub><em>i</em></sub> for <em>i</em> = 1, 2, …, <em>k</em>. Thus, <em>m</em><sub><em>i</em></sub> is the product of all of the <em>n</em><sub><em>j</em></sub>’s other than <em>n</em><sub><em>i</em></sub>: <em>m</em><sub><em>i</em></sub> = <em>n</em><sub>1</sub><em>n</em><sub>2</sub> ⋯ <em>n</em><sub><em>i</em>−1</sub><em>n</em><sub><em>i</em>+1</sub> ⋯ <em>n</em><sub><em>k</em></sub>. We next define
+We begin by defining <em>m</em><sub><em>i</em></sub> = <em>n</em>/<em>n</em><sub><em>i</em></sub> for <em>i</em> = 1, 2, …, <em>k</em>. Thus, <em>m</em><sub><em>i</em></sub> is the product of all of the <em>n</em><sub><em>j</em></sub>’s other than $n_i$: $m_i=n_1n_2\cdots n_{i-1}\allowbreak n_{i+1}\cdots n_k$. We next define
 
 <a id="b13"></a>
 

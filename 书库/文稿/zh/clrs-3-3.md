@@ -549,7 +549,11 @@ b. 式 [(3.26)–(3.28)](clrs-3-3.md#b70)。
 
 <a id="b111"></a>
 
-<strong><em>c.</em></strong> lg(Θ(<em>n</em>)) = Θ(lg <em>n</em>).
+<strong><em>c.</em></strong>
+
+$$
+\lg(\Theta(n))=\Theta(\lg n).
+$$
 
 <a id="b112"></a>
 

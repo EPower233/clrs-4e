@@ -125,7 +125,7 @@ $$
 
 <a id="b23"></a>
 
-8\. (lg n)! = Θ((lg n)<sup>lg n+1/2</sup>e <sup>− lg n</sup>) by substituting lg n for n in the previous justification. (lg n)! = Θ((lg n)<sup>lg n+1/2</sup>n<sup>− lge</sup>) because $a^{\log_{b}c}=c^{\log_{b}a}$.
+8\. $(\lg n)!=\Theta\bigl((\lg n)^{\lg n+1/2}\allowbreak e^{-\lg n}\bigr)$ by substituting lg n for n in the previous justification. $(\lg n)!=\Theta\bigl((\lg n)^{\lg n+1/2}\allowbreak n^{-\lg e}\bigr)$ because $a^{\log_{b}c}=c^{\log_{b}a}$.
 
 <a id="b24"></a>
 

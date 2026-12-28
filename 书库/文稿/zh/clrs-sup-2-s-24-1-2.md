@@ -9,10 +9,10 @@
 <a id="b1"></a>
 
 $$
-|f|=\sum_{s_i}\left(\sum_{v\in V}f(s_i,v)-\sum v\in V\,f(v,s_i)\right).
+\begin{aligned}|f|&=\sum_{s_i}\left(\sum_{v\in V}f(s_i,v)-\sum_{v\in V}f(v,s_i)\right).\end{aligned}
 $$
 
-> 校注　本式和下一式中，减号后面的 v ∈ V 都应排在求和号下方，表示对所有顶点 v 的流入量 f(v, sᵢ) 求和。
+> 校注　原页在本式和下一式中把减号后的 v ∈ V 排在了求和号右侧。这里已改排为求和下标，表示对所有顶点 v 的流入量 f(v, sᵢ) 求和。
 
 <a id="b2"></a>
 
@@ -21,7 +21,7 @@ $$
 <a id="b3"></a>
 
 $$
-f^{\prime}(s,s_{i})=\sum_{v\in V}f(s_{i},v)-\sum v\in Vf(v,s_{i}),
+\begin{aligned}f^{\prime}(s,s_{i})&=\sum_{v\in V}f(s_{i},v)-\sum_{v\in V}f(v,s_{i}),\end{aligned}
 $$
 
 <a id="b4"></a>

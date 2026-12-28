@@ -78,12 +78,12 @@ Therefore, any path <em>p</em> from <em>v</em><sub>0</sub> to <em>v</em><sub><em
 
 Finally, we show that <em>G</em> has a negative-weight cycle using weight function <em>w</em> if and only if <em>G</em> has a negative-weight cycle using weight function <em>ŵ</em>. Consider any cycle <em>c</em> = 〈<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>k</em></sub>〉, where <em>v</em><sub>0</sub> = <em>v</em><sub><em>k</em></sub>. By equation (23.11),
 
-> 校注　英文原式右端最后一项印成了 +h(vₖ)。按式 (23.11) 及本页开头的路径权重公式，应为 −h(vₖ)，这样当 v₀ = vₖ 时两项才相消。
+> 校注　英文原式右端最后一项印成了 +h(vₖ)。按式 (23.11) 及本页开头的路径权重公式，应为 −h(vₖ)，这样当 v₀ = vₖ 时两项才相消。本页已据此改排。
 
 <a id="b17"></a>
 
 $$
-\begin{aligned}ŵ(c) &= w(c) + h(v_{0}) + h(v_{k})\\&= w(c),\allowbreak\end{aligned}
+\begin{aligned}\widehat w(c)&=w(c)+h(v_0)-h(v_k)\\&=w(c),\end{aligned}
 $$
 
 <a id="b18"></a>

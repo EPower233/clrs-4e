@@ -8,7 +8,11 @@
 
 <a id="b1"></a>
 
-⌊n/3⌋ ⋅ ⌊n/3⌋ &gt; (n/3 − 1)(n/3 − 1)（由式 (3.2)）
+$$
+\left\lfloor\frac{n}{3}\right\rfloor\cdot\left\lfloor\frac{n}{3}\right\rfloor>\left(\frac{n}{3}-1\right)\left(\frac{n}{3}-1\right)
+$$
+
+（由式 (3.2)）
 
 <a id="b2"></a>
 

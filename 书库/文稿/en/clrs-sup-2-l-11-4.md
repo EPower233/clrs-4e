@@ -166,7 +166,7 @@ A special case of the multiplication method.
 
 <a id="b40"></a>
 
-- <strong><em>Example:</em></strong> k = 123456, ℓ = 14, m = 2<sup>14</sup> = 16384, w = 32. Choose a = 2654435759. Then ka = 327706022297664 = (76300 ⋅ 2<sup>32</sup>) + 17612864 ⇒ r<sub>1</sub> = 76300 and r<sub>0</sub> = 17612864. The 14 most significant bits of r<sub>0</sub> give
+- <strong><em>Example:</em></strong> k = 123456, ℓ = 14, m = 2<sup>14</sup> = 16384, w = 32. Choose a = 2654435759. Then $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864\Rightarrow r_1=76300$ and r<sub>0</sub> = 17612864. The 14 most significant bits of r<sub>0</sub> give
 
 <a id="b41"></a>
 

@@ -219,7 +219,7 @@ $$
 
 <a id="b49"></a>
 
-- Define random variable X<sub>k</sub> = h<sub>k +1</sub> − h<sub>k</sub> as the number of sets in the kth generation ⇒ kth generation includes sets $A^{(h_{k})},A^{(h_{k}+1)},\ldots,A^{(h_{k}+X_{k}-1)}$.
+- Define random variable X<sub>k</sub> = h<sub>k +1</sub> − h<sub>k</sub> as the number of sets in the kth generation ⇒ kth generation includes sets $A^{(h_{k})},\allowbreak A^{(h_{k}+1)},\allowbreak\ldots,A^{(h_{k}+X_{k}-1)}$.
 
 <a id="b50"></a>
 
@@ -241,7 +241,11 @@ $$
 
 <a id="b54"></a>
 
-- Since E \[X<sub>k</sub>\] ≤ 2, the expected total number of comparisons is less than E $\displaystyle \left[\sum_{k=0}^{m-1}X_k\left(\frac34\right)^k n_0\right]=\sum_{k=0}^{m-1}$ E $\left[X_k\left(\frac34\right)^k n_0\right]$ (linearity of expectation)
+- Since $\mathrm{E}[X_k]\le 2$, the expected total number of comparisons is less than
+
+$$
+\begin{aligned}\mathrm{E}\!\left[\sum_{k=0}^{m-1}X_k\left(\frac{3}{4}\right)^k n_0\right]&=\sum_{k=0}^{m-1}\mathrm{E}\!\left[X_k\left(\frac{3}{4}\right)^k n_0\right]\\&\quad \text{(linearity of expectation)}\end{aligned}
+$$
 
 <a id="b55"></a>
 
@@ -251,7 +255,9 @@ $$
 
 <a id="b56"></a>
 
-= 8n<sub>0</sub> (infinite geometric series).
+$$
+\begin{aligned}&=8n_0\quad \text{(infinite geometric series)}.\end{aligned}
+$$
 
 <a id="b57"></a>
 

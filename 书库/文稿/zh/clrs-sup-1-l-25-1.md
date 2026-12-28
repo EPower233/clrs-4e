@@ -239,11 +239,19 @@ HOPCROFT-KARP(G)
 
 <a id="b56"></a>
 
-E<sub>M</sub> = {(l, r): l ∈ L, r ∈ R, 且 (l, r) ∈ E − M}（从 L 到 R 的边）
+$$
+E_M=\{(l,r):{l\in L},{r\in R},\text{且 }(l,r)\in E-M\}
+$$
+
+（从 L 到 R 的边）
 
 <a id="b57"></a>
 
-∪ {(r, l): r ∈ R, l ∈ L, 且 (l, r) ∈ M}（从 R 到 L 的边）。
+$$
+\cup\{(r,l):{r\in R},{l\in L},\text{且 }(l,r)\in M\}
+$$
+
+（从 R 到 L 的边）。
 
 <a id="b58"></a>
 
@@ -463,15 +471,27 @@ $$
 
 <a id="b110"></a>
 
-= (M ⊕ M) ⊕ (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P（由 ⊕ 的结合律）
+$$
+=(M\oplus M)\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+（由 ⊕ 的结合律）
 
 <a id="b111"></a>
 
-= ∅ ⊕ (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P（对所有 X，有 X ⊕ X = ∅）
+$$
+=\varnothing\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+（对所有 X，有 X ⊕ X = ∅）
 
 <a id="b112"></a>
 
-= (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P（对所有 X，有 ∅ ⊕ X = X）
+$$
+=(P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+（对所有 X，有 ∅ ⊕ X = X）
 
 <a id="b113"></a>
 

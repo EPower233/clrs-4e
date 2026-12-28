@@ -52,9 +52,9 @@ For any integer <em>j</em> ≥ 1, we have <em>A</em><sub>2</sub> (<em>j</em>) = 
 
 <a id="b11"></a>
 
-<strong><em>Proof</em></strong> We first use induction on <em>i</em> to show that A<sub>1</sub><sup>(i)</sup>(j) = 2<sup>i</sup>(j + 1) − 1. For the base case, we have A<sub>1</sub><sup>(0)</sup>(j) = j = 2<sup>0</sup>(j + 1) − 1. For the inductive step, assume that A<sub>0</sub><sup>(i−1)</sup>(j) = j + (i − 1). Then
+<strong><em>Proof</em></strong> We first use induction on <em>i</em> to show that A<sub>1</sub><sup>(i)</sup>(j) = 2<sup>i</sup>(j + 1) − 1. For the base case, we have A<sub>1</sub><sup>(0)</sup>(j) = j = 2<sup>0</sup>(j + 1) − 1. For the inductive step, assume that $A_1^{(i-1)}(j)=2^{i-1}(j+1)-1$. Then
 
-> 校注　原页的归纳假设沿用了 A₀ 的迭代式。这里要证明 A₁ 的迭代式，根据下一行的代入，归纳假设应为 A₁⁽ⁱ⁻¹⁾(j) = 2^(i−1) · (j + 1) − 1。
+> 校注　原页的归纳假设沿用了 A₀ 的迭代式。这里要证明 A₁ 的迭代式，根据下一行的代入，归纳假设应为 A₁⁽ⁱ⁻¹⁾(j) = 2^(i−1) · (j + 1) − 1。本页已据此改排。
 
 <a id="b12"></a>
 
@@ -288,11 +288,17 @@ which implies that iter(<em>x</em>) ≥ 1. We also have
 
 <a id="b65"></a>
 
-A<sub>level(x)</sub><sup>(x.rank+1)</sup>(x.rank) = <em>A</em><sub>level(<em>x</em>)+1</sub>(<em>x</em>.<em>rank</em>) (by the definition (19.1) of <em>A</em><sub><em>k</em></sub>(<em>j</em>))
+$$
+\begin{aligned}A_{\mathrm{level}(x)}^{(x.\mathrm{rank}+1)}(x.\mathrm{rank})&=A_{\mathrm{level}(x)+1}(x.\mathrm{rank})\\&\quad \text{(by the definition (19.1) of }A_k(j)\text{)}\end{aligned}
+$$
 
 <a id="b66"></a>
 
-&gt; <em>x</em>.<em>p</em>.<em>rank</em> (by the definition (19.3) of level(<em>x</em>)),
+$$
+>x.p.\mathit{rank}
+$$
+
+(by the definition (19.3) of level(<em>x</em>)),
 
 <a id="b67"></a>
 
@@ -464,11 +470,25 @@ Consider such a node <em>x</em>. It has positive rank and is followed somewhere 
 
 <a id="b107"></a>
 
-<em>x</em>.<em>p</em>.<em>rank</em> ≥ A<sub>k</sub><sup>(i)</sup>(x.rank) (by the definition (19.5) of iter(<em>x</em>)),
+$$
+x.p.\mathit{rank}\ge A_k^{(i)}(x.\mathit{rank})
+$$
+
+(by the definition (19.5) of iter(<em>x</em>)),
 
 <a id="b108"></a>
 
-<em>y</em>.<em>p</em>.<em>rank</em> ≥ <em>A</em><sub><em>k</em></sub>(<em>y</em>.<em>rank</em>) (by the definition (19.3) of level(<em>y</em>)), <em>y</em>.<em>rank</em> ≥ <em>x</em>.<em>p</em>.<em>rank</em> (by [Corollary 19.5](clrs-19-4.md#b31) and because <em>y</em> follows <em>x</em> on the find path).
+$$
+y.p.\mathit{rank}\ge A_k(y.\mathit{rank})
+$$
+
+(by the definition (19.3) of level(<em>y</em>)),
+
+$$
+y.\mathit{rank}\ge x.p.\mathit{rank}
+$$
+
+(by [Corollary 19.5](clrs-19-4.md#b31) and because <em>y</em> follows <em>x</em> on the find path).
 
 <a id="b109"></a>
 

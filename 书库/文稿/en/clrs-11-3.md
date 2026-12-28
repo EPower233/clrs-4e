@@ -154,7 +154,7 @@ for a fixed nonzero <em>w</em>-bit value <em>a</em>. Since the product <em>ka</e
 
 <a id="b35"></a>
 
-As an example, suppose that <em>k</em> = 123456, <em>ℓ</em> = 14, <em>m</em> = 2<sup>14</sup> = 16384, and <em>w</em> = 32. Suppose further that we choose <em>a</em> = 2654435769 (following a suggestion of Knuth [\[261\]](clrs-bibliography-251.md#b10)). Then <em>ka</em> = 327706022297664 = (76300 · 2<sup>32</sup>) + 17612864, and so <em>r</em><sub>1</sub> = 76300 and <em>r</em><sub>0</sub> = 17612864. The 14 most significant bits of <em>r</em><sub>0</sub> yield the value <em>h</em><sub><em>a</em></sub>(<em>k</em>) = 67.
+As an example, suppose that <em>k</em> = 123456, <em>ℓ</em> = 14, <em>m</em> = 2<sup>14</sup> = 16384, and <em>w</em> = 32. Suppose further that we choose <em>a</em> = 2654435769 (following a suggestion of Knuth [\[261\]](clrs-bibliography-251.md#b10)). Then $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864$, and so <em>r</em><sub>1</sub> = 76300 and <em>r</em><sub>0</sub> = 17612864. The 14 most significant bits of <em>r</em><sub>0</sub> yield the value <em>h</em><sub><em>a</em></sub>(<em>k</em>) = 67.
 
 <a id="b36"></a>
 
@@ -350,7 +350,9 @@ Therefore, for any pair of distinct values <em>k</em><sub>1</sub>, <em>k</em><su
 
 <a id="b80"></a>
 
-Pr{<em>h</em><sub><em>ab</em></sub>(<em>k</em><sub>1</sub>) = <em>h</em><sub><em>ab</em></sub>(<em>k</em><sub>2</sub>)} ≤ 1/<em>m</em>,
+$$
+\begin{aligned}\Pr\{h_{ab}(k_1)=h_{ab}(k_2)\}&\le\frac{1}{m}\,,\end{aligned}
+$$
 
 <a id="b81"></a>
 

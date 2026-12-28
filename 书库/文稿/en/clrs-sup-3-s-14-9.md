@@ -110,7 +110,11 @@ The running time is Θ(m<sup>3</sup>), and it is dictated by the three nested <s
 
 <a id="b21"></a>
 
-$\displaystyle \sum^{m-2}_{i=1}\sum^{m}_{j=i+2}(j-i-1)=\sum^{m-2}_{i=1}\sum^{m-i-1}_{d=1}d$ (reindexing: d = j − i − 1)
+$$
+\sum^{m-2}_{i=1}\sum^{m}_{j=i+2}(j-i-1)=\sum^{m-2}_{i=1}\sum^{m-i-1}_{d=1}d
+$$
+
+(reindexing: d = j − i − 1)
 
 <a id="b22"></a>
 
@@ -120,7 +124,11 @@ $$
 
 <a id="b23"></a>
 
-= Θ(m<sup>3</sup>) (equation (A.4)).
+$$
+=\Theta(m^3)
+$$
+
+(equation (A.4)).
 
 <a id="b24"></a>
 

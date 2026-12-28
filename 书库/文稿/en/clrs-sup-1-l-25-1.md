@@ -239,11 +239,19 @@ Create G<sub>M</sub> by directing the edges as above: G<sub>M</sub> = (V, E<sub>
 
 <a id="b56"></a>
 
-E<sub>M</sub> = {(l, r): l ∈ L, r ∈ R, and (l, r) ∈ E − M} (edges from L to R)
+$$
+E_M=\{(l,r):{l\in L},{r\in R},\text{ and }(l,r)\in E-M\}
+$$
+
+(edges from L to R)
 
 <a id="b57"></a>
 
-∪ {(r, l): r ∈ R, l ∈ L, and (l, r) ∈ M} (edges from R to L).
+$$
+\cup\{(r,l):{r\in R},{l\in L},\text{ and }(l,r)\in M\}
+$$
+
+(edges from R to L).
 
 <a id="b58"></a>
 
@@ -463,15 +471,27 @@ $$
 
 <a id="b110"></a>
 
-= (M ⊕ M) ⊕ (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P (associativity of ⊕)
+$$
+=(M\oplus M)\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+(associativity of ⊕)
 
 <a id="b111"></a>
 
-= ∅ ⊕ (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P (X ⊕ X = ∅ for all X)
+$$
+=\varnothing\oplus (P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+(X ⊕ X = ∅ for all X)
 
 <a id="b112"></a>
 
-= (P<sub>1</sub> ∪ P<sub>2</sub> ∪ ⋯ ∪ P<sub>k</sub>) ⊕ P (∅ ⊕ X = X for all X).
+$$
+=(P_1\cup P_2\cup\cdots\cup P_k)\oplus P
+$$
+
+(∅ ⊕ X = X for all X).
 
 <a id="b113"></a>
 

@@ -73,12 +73,14 @@ $$
 <a id="b16"></a>
 
 $$
-δ(y,\allowbreak  v) = δ(v,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  y) = δ(v,\allowbreak  w) + δ(w,\allowbreak  u) = δ(v,\allowbreak  u) =
+\begin{aligned}\delta(y,v)&=\delta(v,y)\\&=\delta(v,w)+\delta(w,y)\\&=\delta(v,w)+\delta(w,u)\\&=\delta(v,u)\\&=\delta(u,v).\end{aligned}
 $$
+
+（断言证毕）∎
 
 <a id="b17"></a>
 
-δ(u, v)。（断言证毕）∎
+
 
 <a id="b18"></a>
 

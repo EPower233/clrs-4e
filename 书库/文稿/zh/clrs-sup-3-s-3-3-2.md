@@ -14,7 +14,11 @@ $$
 
 <a id="b2"></a>
 
-= ⌊αn⌋ + ⌈−αn⌉ + n（由式 (3.10)）
+$$
+=\lfloor\alpha n\rfloor+\lceil-\alpha n\rceil+n
+$$
+
+（由式 (3.10)）
 
 <a id="b3"></a>
 

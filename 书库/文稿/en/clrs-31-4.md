@@ -138,11 +138,15 @@ Suppose that the equation <em>ax</em> = <em>b</em> (mod <em>n</em>) is solvable 
 
 <a id="b30"></a>
 
-<em>ax</em><sub><em>i</em></sub> mod <em>n</em> = <em>a</em>(<em>x</em><sub>0</sub> + <em>in</em>/<em>d</em>) mod <em>n</em>
+$$
+a x_i\bmod n=a\left(x_0+\frac{i n}{d}\right)\bmod n
+$$
 
 <a id="b31"></a>
 
-= (<em>ax</em><sub>0</sub> + <em>ain</em>/<em>d</em>) mod <em>n</em> = <em>ax</em><sub>0</sub> mod <em>n</em> (because <em>d</em> | <em>a</em> implies that <em>ain</em>/<em>d</em> is a multiple of <em>n</em>) = <em>b</em> (mod <em>n</em>),
+$$
+\begin{aligned}&=\left(a x_0+\frac{a i n}{d}\right)\bmod n\\&=a x_0\bmod n\\&\quad \text{(because }d\mid a\text{ implies that }\frac{a i n}{d}\text{ is a multiple of }n\text{)}\\&=b\pmod n,\end{aligned}
+$$
 
 <a id="b32"></a>
 

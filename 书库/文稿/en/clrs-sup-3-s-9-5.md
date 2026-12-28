@@ -36,23 +36,31 @@ Until an element from Z<sub>ijk</sub> is chosen as the pivot, the entire set Z<s
 
 <a id="b7"></a>
 
-E \[X<sub>ijk</sub>\] = Pr {z<sub>j</sub> is compared with z<sub>k</sub> sometime during the execution
+$$
+\mathrm{E}[X_{ijk}]=\Pr\{z_j\text{ is compared with }z_k\text{ sometime during the execution of the algorithm to find }z_i\}
+$$
 
 <a id="b8"></a>
 
-of the algorithm to find z<sub>i</sub>}
+
 
 <a id="b9"></a>
 
-= Pr {z<sub>j</sub> or z<sub>k</sub> is the first pivot chosen from Z<sub>ijk</sub>}
+$$
+=\Pr\{z_j\text{ or }z_k\text{ is the first pivot chosen from }Z_{ijk}\}
+$$
 
 <a id="b10"></a>
 
-= Pr {z<sub>j</sub> is the first pivot chosen from Z<sub>ijk</sub>}
+$$
+=\Pr\{z_j\text{ is the first pivot chosen from }Z_{ijk}\}
+$$
 
 <a id="b11"></a>
 
-\+ Pr {z<sub>k</sub> is the first pivot chosen from Z<sub>ijk</sub>}
+$$
++\Pr\{z_k\text{ is the first pivot chosen from }Z_{ijk}\}
+$$
 
 <a id="b12"></a>
 
@@ -87,22 +95,22 @@ Depending on i, j, and k, one of the three cases holds, so that E \[X\] is bound
 <a id="b18"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X_i]&\le\sum_{j=1}^i\sum_{k=i}^n\frac2{k-j+1}+\sum_{j=i+1}^{k-1}\sum_{k=i+1}^n\frac2{k-i+1}+\sum_{j=1}^{i-2}\sum_{k=j+1}^{i-1}\frac2{i-j+1}\\ &=2\left(\sum_{j=1}^i\sum_{k=i}^n\frac1{k-j+1}+\sum_{k=i+1}^n\frac{k-i-1}{k-i+1}+\sum_{j=1}^{i-2}\frac{i-j-1}{i-j+1}\right).\end{aligned}
+\begin{aligned}\mathrm{E}[X_i]&\le\sum_{j=1}^i\sum_{k=i}^n\frac2{k-j+1}+\sum_{k=i+1}^n\sum_{j=i+1}^{k-1}\frac2{k-i+1}+\sum_{j=1}^{i-2}\sum_{k=j+1}^{i-1}\frac2{i-j+1}\\ &=2\left(\sum_{j=1}^i\sum_{k=i}^n\frac1{k-j+1}+\sum_{k=i+1}^n\frac{k-i-1}{k-i+1}+\sum_{j=1}^{i-2}\frac{i-j-1}{i-j+1}\right).\end{aligned}
 $$
 
-> 校注　第一行第二组双重求和的次序印反了。外层 k 从 i + 1 到 n，内层 j 从 i + 1 到 k − 1，因而每个 k 对应 k − i − 1 项。
+> 校注　第一行第二组双重求和的次序印反了。外层 k 从 i + 1 到 n，内层 j 从 i + 1 到 k − 1，因而每个 k 对应 k − i − 1 项。本页已据此改排。
 
 <a id="b19"></a>
 
-<strong><em>c.</em></strong> Observe that each of the latter two summations sums fractions that are strictly less than 1. Together, they encompass (n − i) +(i − 2) = n − 2 terms, totaling less than n. For the first summation, for a fixed value of i, let m = k − j. The only way that m can equal 0 is for j = i = k (which isn’t even really allowed, but remember that we’re just deriving an upper bound). There are two ways for m to equal 1: either j = i − 1 and k = i or j = i and k = i + 1. There are three ways for m to equal 2: j = i − 2, k = i; j = i − 1, k = i + 1; or j = i, k = i + 2. And so on, so that for each value of m, there are m + 1 ways for k − j to equal m. Since k − j ≤ n − 1, we can rewrite the first summation as
+<strong><em>c.</em></strong> Observe that each of the latter two summations sums fractions that are strictly less than 1. Together, they encompass (n − i) +(i − 2) = n − 2 terms, totaling less than n. For the first summation, for a fixed value of i, let m = k − j. The only way that m can equal 0 is for j = i = k (which isn’t even really allowed, but remember that we’re just deriving an upper bound). There are two ways for m to equal 1: either j = i − 1 and k = i or j = i and k = i + 1. There are three ways for m to equal 2: j = i − 2, k = i; j = i − 1, k = i + 1; or j = i, k = i + 2. And so on, so that for each value of m, there are at most m + 1 ways for k − j to equal m. Since k − j ≤ n − 1, we can bound the first summation as follows
 
 <a id="b20"></a>
 
 $$
-\sum_{j=1}^i\sum_{k=i}^n\frac{2}{k-j+1}=\sum_{m=0}^{n-1}\frac{m+1}{m+1}
+\sum_{j=1}^i\sum_{k=i}^n\frac{1}{k-j+1}\le\sum_{m=0}^{n-1}\frac{m+1}{m+1}
 $$
 
-> 校注　上一式已把公因子 2 提到括号外，这里左端的分子应为 1。固定 m = k − j 时，满足边界条件的数对至多有 m + 1 个，故第一个等号应改为 ≤，所得上界为 n。
+> 校注　原页把边界外的数对也计入了总数。上式已将 2 提到括号外，这里把分子改为 1。固定 m = k − j 时，满足边界条件的数对至多有 m + 1 个，所以把等号改为 ≤，并在前段注明这个上界。
 
 <a id="b21"></a>
 

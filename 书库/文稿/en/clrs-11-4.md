@@ -185,17 +185,17 @@ Given an open-address hash table with load factor <em>α</em> = <em>n</em>/<em>m
 
 <a id="b37"></a>
 
-<strong><em>Proof</em></strong> In an unsuccessful search, every probe but the last accesses an occupied slot that does not contain the desired key, and the last slot probed is empty. Let the random variable <em>X</em> denote the number of probes made in an unsuccessful search, and define the event <em>A</em><sub><em>i</em></sub>, for <em>i</em> = 1, 2, …, as the event that an <em>i</em>th probe occurs and it is to an occupied slot. Then the event {<em>X</em> ≥ <em>i</em>} is the intersection of events <em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−1</sub>. We bound Pr{<em>X</em> ≥ <em>i</em>} by bounding Pr{<em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−1</sub>}. By [Exercise C.2-5](clrs-c-2.md#b62) on page 1190,
+<strong><em>Proof</em></strong> In an unsuccessful search, every probe but the last accesses an occupied slot that does not contain the desired key, and the last slot probed is empty. Let the random variable <em>X</em> denote the number of probes made in an unsuccessful search, and define the event <em>A</em><sub><em>i</em></sub>, for <em>i</em> = 1, 2, …, as the event that an <em>i</em>th probe occurs and it is to an occupied slot. Then the event {<em>X</em> ≥ <em>i</em>} is the intersection of events $A_1\cap A_2\cap\cdots\cap A_{i-1}$. We bound $\Pr\{X\ge i\}$ by bounding $\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}$. By [Exercise C.2-5](clrs-c-2.md#b62) on page 1190,
 
 <a id="b38"></a>
 
 $$
-\Pr \{ A_{1} \bigcap  A_{2} \bigcap  \cdots  \bigcap  A_{i-1}\}  = \Pr \{ A_{1}\}  \cdot  \Pr \{ A_{2} | A_{1}\}  \cdot  \Pr  \{ A_{3} | A_{1} \bigcap  A_{2}\}  \cdots
+\begin{aligned}\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}&=\Pr\{A_1\}\cdot\Pr\{A_2\mid A_1\}\\&\quad{}\cdot\Pr\{A_3\mid A_1\cap A_2\}\cdots\\&\quad\Pr\{A_{i-1}\mid A_1\cap A_2\cap\cdots\cap A_{i-2}\}\,.\end{aligned}
 $$
 
 <a id="b39"></a>
 
-Pr{<em>A</em><sub><em>i</em>−1</sub> | <em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−2</sub>}.
+
 
 <a id="b40"></a>
 

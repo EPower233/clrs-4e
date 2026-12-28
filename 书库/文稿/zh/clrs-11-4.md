@@ -185,17 +185,17 @@ $$
 
 <a id="b37"></a>
 
-证明　在一次不成功查找中，除最后一次探查外，每次探查都访问一个已被占用且不含所查键的槽，最后探查的槽则为空。令随机变量 <em>X</em> 表示一次不成功查找中的探查次数。对于 <em>i</em> = 1, 2，…，定义事件 <em>A</em><sub><em>i</em></sub> 为发生了第 <em>i</em> 次探查且探查到的槽已被占用。于是，事件 {<em>X</em> ≥ <em>i</em>} 就是各事件的交 <em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−1</sub>。我们通过求 Pr{<em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−1</sub>} 的上界来确定 Pr{<em>X</em> ≥ <em>i</em>} 的上界。由第 1190 页的[练习 C.2-5](clrs-c-2.md#b62) 可知
+证明　在一次不成功查找中，除最后一次探查外，每次探查都访问一个已被占用且不含所查键的槽，最后探查的槽则为空。令随机变量 <em>X</em> 表示一次不成功查找中的探查次数。对于 <em>i</em> = 1, 2，…，定义事件 <em>A</em><sub><em>i</em></sub> 为发生了第 <em>i</em> 次探查且探查到的槽已被占用。于是，事件 {<em>X</em> ≥ <em>i</em>} 就是各事件的交 $A_1\cap A_2\cap\cdots\cap A_{i-1}$。我们通过求 $\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}$ 的上界来确定 $\Pr\{X\ge i\}$ 的上界。由第 1190 页的[练习 C.2-5](clrs-c-2.md#b62) 可知
 
 <a id="b38"></a>
 
 $$
-\Pr \{ A_{1} \bigcap  A_{2} \bigcap  \cdots  \bigcap  A_{i-1}\}  = \Pr \{ A_{1}\}  \cdot  \Pr \{ A_{2} | A_{1}\}  \cdot  \Pr  \{ A_{3} | A_{1} \bigcap  A_{2}\}  \cdots
+\begin{aligned}\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}&=\Pr\{A_1\}\cdot\Pr\{A_2\mid A_1\}\\&\quad{}\cdot\Pr\{A_3\mid A_1\cap A_2\}\cdots\\&\quad\Pr\{A_{i-1}\mid A_1\cap A_2\cap\cdots\cap A_{i-2}\}\,.\end{aligned}
 $$
 
 <a id="b39"></a>
 
-Pr{<em>A</em><sub><em>i</em>−1</sub> | <em>A</em><sub>1</sub> ⋂ <em>A</em><sub>2</sub> ⋂ ⋯ ⋂ <em>A</em><sub><em>i</em>−2</sub>}。
+
 
 <a id="b40"></a>
 

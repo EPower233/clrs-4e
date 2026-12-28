@@ -33,7 +33,7 @@ Finally, compute C<sub>11</sub>, C<sub>12</sub>, C<sub>21</sub>, C<sub>22</sub>:
 <a id="b6"></a>
 
 $$
-\begin{aligned}&\begin{array}{lclclcl}C_{11}&=&P_{5}+P_{4}-P_{2}+P_{6}&=&48+(-10)&=&18,\\C_{12}&=&P_{1}+P_{2}&=&6+8&=&14,\\C_{21}&=&P_{3}+P_{4}&=&72+(-10)&=&62,\\C_{22}&=&P_{5}+P_{1}-P_{3}-P_{7}&=&48+6-72-(-84)&=&66.\end{array}\\&\text{The result is }C=\begin{bmatrix}18&14\\62&66\end{bmatrix}.\end{aligned}
+\begin{aligned}&\begin{array}{lclclcl}C_{11}&=&P_{5}+P_{4}-P_{2}+P_{6}&=&48+(-10)-8+(-12)&=&18,\\C_{12}&=&P_{1}+P_{2}&=&6+8&=&14,\\C_{21}&=&P_{3}+P_{4}&=&72+(-10)&=&62,\\C_{22}&=&P_{5}+P_{1}-P_{3}-P_{7}&=&48+6-72-(-84)&=&66.\end{array}\\&\text{The result is }C=\begin{bmatrix}18&14\\62&66\end{bmatrix}.\end{aligned}
 $$
 
-> 校注　计算 C₁₁ 时，代入数值的一步漏了 −P₂ 和 +P₆ 两项。完整计算为 48 + (−10) − 8 + (−12) = 18。
+> 校注　计算 C₁₁ 时，代入数值的一步漏了 −P₂ 和 +P₆ 两项。完整计算为 48 + (−10) − 8 + (−12) = 18。本页已据此改排。

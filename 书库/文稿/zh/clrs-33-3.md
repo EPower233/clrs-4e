@@ -120,9 +120,15 @@ $$
 
 <a id="b26"></a>
 
-对任意可微凸函数 <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ 和所有 <em>x</em>, <em>y</em> ∈ ℝ<sup><em>n</em></sup>，均有 ≤ <em>f</em>(<strong>x</strong>) ≤ <em>f</em>(<strong>y</strong>) + 〈(∇<em>f</em>)(<strong>x</strong>), <strong>x</strong> – <strong>y</strong>〉。▪
+对任意可微凸函数 <em>f</em> : ℝ<sup><em>n</em></sup> → ℝ 和所有 <em>x</em>, <em>y</em> ∈ ℝ<sup><em>n</em></sup>，均有
 
-> 校注　底本在 f(x) 前多印了一个 ≤。结合上文的切平面说明及式 (33.30) 下方引用，本行从 f(x) ≤ f(y) 开始读。
+$$
+f(\mathbf{x})\le f(\mathbf{y})+\langle(\nabla f)(\mathbf{x}),\mathbf{x}-\mathbf{y}\rangle\text{。}
+$$
+
+▪
+
+> 校注　底本在 f(x) 前多印了一个 ≤。结合上文的切平面说明及式 (33.30) 下方引用，本行从 f(x) ≤ f(y) 开始读。本页已据此改排。
 
 <a id="b27"></a>
 
@@ -304,7 +310,13 @@ $$
 
 <a id="b64"></a>
 
-令 a = <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> – <strong>x</strong><sup>\*</sup>，<strong>b</strong> = <strong>x</strong><sup><strong>(<em>t</em>+1)</strong></sup> – <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup>，就可以将式 (33.27) 的右端写成 $\frac{1}{2\gamma}\left(\lVert\mathbf{a}+\mathbf{b}\rVert^2-\lVert\mathbf{a}\rVert^2\right)$。于是势的变化量可以表示为
+令 a = <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup> – <strong>x</strong><sup>\*</sup>，<strong>b</strong> = <strong>x</strong><sup><strong>(<em>t</em>+1)</strong></sup> – <strong>x</strong><sup><strong>(<em>t</em>)</strong></sup>，就可以将式 (33.27) 的右端写成
+
+$$
+\begin{aligned}&\frac{1}{2\gamma}\left(\lVert\mathbf{a}+\mathbf{b}\rVert^2-\lVert\mathbf{a}\rVert^2\right)\,.\end{aligned}
+$$
+
+于是势的变化量可以表示为
 
 <a id="b65"></a>
 
@@ -430,10 +442,10 @@ GRADIENT-DESCENT-CONSTRAINED(f, x^{(0)}, γ, T, K)
 <a id="b90"></a>
 
 $$
-\begin{aligned}&\Phi(t+1)-\Phi(t)\\&\quad=\frac{1}{2\gamma}\lVert \mathbf{x}^{(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(由式（33.27）)}\\&\quad\le \frac{1}{2\gamma}\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(由引理 33.10)}\\&\quad=\frac{1}{2\gamma}\left(2\langle \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)},\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2\right)\\&\qquad \text{(由式（33.29）)}\\&\quad=\frac{1}{2\gamma}\left(2\langle-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)})\rVert^2\right)\\&\qquad\text{(由 GRADIENT-DESCENT-CONSTRAINED 第 4 行)}\\&\quad=-\langle (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2.\end{aligned}
+\begin{aligned}&\Phi(t+1)-\Phi(t)\\&\quad=\frac{1}{2\gamma}\lVert \mathbf{x}^{(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(由式（33.27）)}\\&\quad\le \frac{1}{2\gamma}\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^*\rVert^2-\frac{1}{2\gamma}\lVert \mathbf{x}^{(t)}-\mathbf{x}^*\rVert^2&& \text{(由引理 33.10)}\\&\quad=\frac{1}{2\gamma}\left(2\langle \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)},\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert \mathbf{x}^{\prime(t+1)}-\mathbf{x}^{(t)}\rVert^2\right)\\&\qquad \text{(由式（33.29）)}\\&\quad=\frac{1}{2\gamma}\left(2\langle-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\lVert-\gamma\cdot (\nabla f)(\mathbf{x}^{(t)})\rVert^2\right)\\&\qquad\text{(由 GRADIENT-DESCENT-CONSTRAINED 第 4 行)}\\&\quad=-\langle (\nabla f)(\mathbf{x}^{(t)}),\mathbf{x}^{(t)}-\mathbf{x}^*\rangle+\frac{\gamma}{2}\lVert (\nabla f)(\mathbf{x}^{(t)})\rVert^2.\end{aligned}
 $$
 
-> 校注　用式（33.29）展开时，括号内的最后一项应为 ‖x′⁽ᵗ⁺¹⁾ − x⁽ᵗ⁾‖²，即投影前这一步的位移的平方范数。原式把这里的 x⁽ᵗ⁾ 印成了 x\*。
+> 校注　用式（33.29）展开时，括号内的最后一项应为 ‖x′⁽ᵗ⁺¹⁾ − x⁽ᵗ⁾‖²，即投影前这一步的位移的平方范数。原式把这里的 x⁽ᵗ⁾ 印成了 x\*。本页已据此改排。
 
 <a id="b91"></a>
 

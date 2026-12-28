@@ -64,7 +64,11 @@ $$
 
 <a id="b11"></a>
 
-$\displaystyle =\sum_{x\in I(L)}x.\mathit{freq}+\sum_{x\in I(R)}x.\mathit{freq}+z.\mathit{freq}$（由归纳假设）
+$$
+=\sum_{x\in I(L)}x.\mathit{freq}+\sum_{x\in I(R)}x.\mathit{freq}+z.\mathit{freq}
+$$
+
+（由归纳假设）
 
 <a id="b12"></a>
 

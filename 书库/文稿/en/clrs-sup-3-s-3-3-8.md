@@ -52,7 +52,11 @@ For the inductive case, the inductive hypothesis is that $F_{i-1}=(\varphi^{i-1}
 
 <a id="b9"></a>
 
-F<sub>i</sub> = F<sub>i −1</sub> + F<sub>i −2</sub> (equation (3.31))
+$$
+F_i=F_{i-1}+F_{i-2}
+$$
+
+(equation (3.31))
 
 <a id="b10"></a>
 

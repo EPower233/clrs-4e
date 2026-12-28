@@ -34,9 +34,9 @@ $$
 
 <a id="b6"></a>
 
-For flow conservation, observe that since f<sub>1</sub> and f<sub>2</sub> obey flow conservation, we have $\sum_{v\in V}f_{1}(v,u)=\sum_{v\in V}f_{1}(u,v)$ and $\sum_{v\in V}f_{1}(v,u)=\sum_{v\in V}f_{1}(u,v)$ for any u ∈ V − {s, t}. We need to show that
+For flow conservation, observe that since f<sub>1</sub> and f<sub>2</sub> obey flow conservation, we have $\sum_{v\in V}f_{1}(v,u)=\sum_{v\in V}f_{1}(u,v)$ and $\sum_{v\in V}f_{2}(v,u)=\sum_{v\in V}f_{2}(u,v)$ for any u ∈ V − {s, t}. We need to show that
 
-> 校注　第二个流量守恒等式两边的 f₁ 都应为 f₂。下文分别将这两个等式乘以 α 和 1 − α。
+> 校注　第二个流量守恒等式两边的 f₁ 都应为 f₂。下文分别将这两个等式乘以 α 和 1 − α。本页已据此改排。
 
 <a id="b7"></a>
 

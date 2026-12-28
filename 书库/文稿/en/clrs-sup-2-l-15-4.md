@@ -165,7 +165,11 @@ In T: exchange a and x, producing T′. In T′: exchange b and y, producing T�
 
 <a id="b35"></a>
 
-B(T′) ≤ B(T). (Exchanging a and x does not increase the cost.)
+$$
+B(T^\prime)\le B(T).
+$$
+
+(Exchanging a and x does not increase the cost.)
 
 <a id="b36"></a>
 

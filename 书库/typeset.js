@@ -124,7 +124,7 @@
   for(const el of nodes){
    if(!root.contains(el))continue
    let tex=el.dataset.tex||''
-   const inCompactCell=!!el.closest('td,th,code,pre,h1,h2,h3,h4')
+   const inCompactCell=!!el.closest('td,th,code,pre,h1,h2,h3,h4')&&!el.parentElement.matches('.eq-item')
    const hasTag=/(?:^|[^\\])\\tag\*?\s*\{/.test(tex)
    const standalone=el.parentElement.matches('.k-p .cell,.k-math .cell')&&
     el.parentElement.childElementCount===1&&!Array.from(el.parentElement.childNodes).some(n=>n.nodeType===3&&n.textContent.trim())
@@ -149,7 +149,6 @@
     continue
    }
    if(el.dataset.legacy)el.classList.replace('math','tex')
-   el._flowHtml=undefined
    el._wideTex=tex
    el._wideDisplay=display
    el._wideHtml=res.html
@@ -167,6 +166,7 @@
   }
  }
  function fitTables(root){
+  window.bookTables?.restore(root)
   const views=root.querySelectorAll('.table-view')
   for(const view of views){
    const viewW=view.clientWidth
@@ -176,16 +176,19 @@
     if(table.closest('td,th'))continue
     const host=table.parentElement&&table.parentElement.clientWidth>=120?table.parentElement:view
     const avail=Math.min(viewW,host.clientWidth||viewW)
+    const fits=()=>Math.max(table.scrollWidth,table.offsetWidth)<=avail+1
+    delete table.dataset.records
     delete table.dataset.fit
     table.style.removeProperty('--table-font')
-    if(table.scrollWidth<=avail+1)continue
+    if(fits())continue
     table.dataset.fit='compact'
-    if(table.scrollWidth<=avail+1)continue
+    if(fits())continue
     table.dataset.fit='tight'
-    if(table.scrollWidth<=avail+1)continue
+    if(fits())continue
+    if(window.bookTables?.fit(table,avail))continue
     if(table.rows[0]?.cells.length>=10){
      table.dataset.fit='dense'
-     if(table.scrollWidth<=avail+1)continue
+     if(fits())continue
     }
     const ratio=table.scrollWidth/avail
     if(ratio<=1.30){
@@ -202,71 +205,17 @@
    }
   }
  }
- // A narrow screen can use several visible lines per step of a derivation.
- // Only split at TeX alignment boundaries, never inside a fraction, matrix
- // or cases environment. Zoom and copy still use the original aligned TeX.
- function wrapDerivation(el){
-  if(el._flowHtml!==undefined)return el._flowHtml
-  el._flowHtml=null
-  const m=el.dataset.tex.match(/^\s*\\begin\{aligned\}([\s\S]+)\\end\{aligned\}\s*(\\tag\{[^{}]*\})?\s*$/)
-  if(!m||/\\(?:begin|end|intertext|label|tag)\b|\\&/.test(m[1]))return null
-  const steps=m[1].split(/\\\\(?:\[[+-]?[0-9.]+(?:em|pt|ex)\])?/).filter(s=>s.trim())
-  if(steps.length<2)return null
-  const html=[]
-  for(let i=0;i<steps.length;i++){
-   const cells=steps[i].split('&')
-   if(cells.length>4||cells.length>2&&cells[2].trim())return null
-   let main=(cells[0]+' '+(cells[1]||'')).trim()
-   if(!main)return null
-   if(!cells[0].trim())main='{}'+main
-   if(i===steps.length-1&&m[2])main+=m[2]
-   const body=renderTexString(main,true)
-   if(!body?.ok)return null
-   html.push(body.html)
-   if(cells[3]?.trim()){
-    const reason=renderTexString(cells[3].trim(),false)
-    if(!reason?.ok)return null
-    html.push('<span class="step-note">'+reason.html+'</span>')
-   }
-  }
-  el._flowHtml=html.join('')
-  return el._flowHtml
- }
- function fitSteps(root){
-  for(const el of root.querySelectorAll('.tex-display.tex-pan:not([data-narrow])')){
-   const frame=el.querySelector('.katex-display')
-   if(!frame?.clientWidth||frame.clientWidth>620)continue
-   const html=wrapDerivation(el)
-   if(!html)continue
-   const before=frame.scrollWidth
-   el.innerHTML=html
-   el.dataset.tagBelow='1'
-   el.dataset.breakLines='1'
-   el.dataset.flowSteps='1'
-   const frames=Array.from(el.querySelectorAll(':scope > .katex-display,:scope > .step-note'))
-   const need=Math.max(...frames.map(e=>e.scrollWidth)),avail=frames[0].clientWidth
-   if(need>avail+2&&need>=before-1){
-    el.innerHTML=el._wideHtml
-    delete el.dataset.flowSteps
-    delete el.dataset.breakLines
-    continue
-   }
-   if(need>avail+2&&need/avail<1.3){
-    el.dataset.mathFit='scaled'
-    el.style.setProperty('--math-scale',String(Math.max(.76,Math.floor(.98*avail/need*100)/100)))
-   }
-   el.classList.toggle('tex-pan',frames.some(f=>f.scrollWidth>f.clientWidth+2))
-  }
- }
  function fitFormulas(root){
   if(!window.katex)return
   const displays=root.querySelectorAll('.tex-display')
   for(const el of displays){
    el.style.removeProperty('--math-scale')
+   el.style.removeProperty('--math-tail')
    delete el.dataset.mathFit
-   if(el.dataset.flowSteps){
+   delete el.dataset.compactGrid
+   if(el.dataset.reflow){
     el.innerHTML=el._wideHtml
-    delete el.dataset.flowSteps
+    delete el.dataset.reflow
    }
    delete el.dataset.breakLines
    delete el.dataset.tagBelow
@@ -315,7 +264,15 @@
     }
     const ratio=Math.max(katexEl.scrollWidth,katexEl.parentElement.scrollWidth)/avail
     if(ratio>1&&ratio<=1.4){
-     const scale=Math.max(0.72,Math.floor((1/ratio)*0.97*100)/100)
+     // For fixed grids spend some of the normal intercolumn space before
+     // reducing the type. Never apply this to an unscaled panning grid.
+     let adjusted=ratio
+     if(/\\begin\{(?:bmatrix|array)\}/.test(el.dataset.tex)&&katexEl.querySelector('.mtable > .arraycolsep')){
+      el.dataset.compactGrid='1'
+      adjusted=Math.max(katexEl.scrollWidth,katexEl.parentElement.scrollWidth)/avail
+     }
+     if(adjusted<=1){el.classList.remove('tex-pan');continue}
+     const scale=Math.max(0.72,Math.floor((1/adjusted)*0.98*100)/100)
      el.dataset.mathFit='scaled'
      el.style.setProperty('--math-scale',String(scale))
     }
@@ -338,7 +295,49 @@
   }
   for(const row of stack)row.dataset.stackMath='1'
   for(const row of stack)fitFormulas(row)
-  fitSteps(root)
+  // Prefer the full face, including when the old single-line fit would
+  // have made a derivation smaller than the surrounding prose.
+  for(const el of root.querySelectorAll('.tex-display.tex-pan,.tex-display[data-break-lines],.tex-display[data-math-fit]')){
+   const scale=el.style.getPropertyValue('--math-scale')
+   if(!el.getClientRects().length||!el.clientWidth)continue
+   if(scale){delete el.dataset.mathFit;el.style.removeProperty('--math-scale')}
+   // The editor's narrow variant can itself overflow at large text
+   // sizes. Try reflowing the canonical equation and keep its MathML.
+   const narrow=el.dataset.rendered==='narrow'&&el._narrowHtml&&el._wideHtml
+   if(narrow)el.innerHTML=el._wideHtml
+   window.reflowDisplay?.(el,renderTexString)
+   if(narrow){
+    if(el.dataset.reflow)el.dataset.rendered='wide'
+    else el.innerHTML=el._narrowHtml
+   }
+   if(!el.dataset.reflow&&scale){
+    el.dataset.mathFit='scaled'
+    el.style.setProperty('--math-scale',scale)
+   }
+  }
+  // KaTeX's nominal depth can miss the last few pixels of a subscript
+  // or a denominator. Read all actual boxes before writing any padding.
+  const tails=[]
+  for(const box of root.querySelectorAll('.tex-display > .katex-display')){
+   const missing=box.scrollHeight-box.clientHeight
+   if(missing>0&&box.clientWidth)tails.push([box.parentElement,missing+1])
+  }
+  for(const [el,h] of tails)el.style.setProperty('--math-tail',h+'px')
+  for(const box of root.querySelectorAll('.tex-display > .katex-display')){
+   const el=box.parentElement,pan=el.classList.contains('tex-pan')
+   // A matrix that must pan is a single unit. Let its left-hand side
+   // travel with it rather than forcing a line break after the operator.
+   if(pan&&el.dataset.breakLines&&el.dataset.tex.includes('\\begin{bmatrix}'))delete el.dataset.breakLines
+   box.classList.toggle('pan',pan)
+   if(pan){
+    el.setAttribute('aria-keyshortcuts','ArrowLeft ArrowRight')
+    el.setAttribute('aria-description',document.documentElement.dataset.mode==='en'?
+     'Use the left and right arrow keys to see the full equation.':'可横向滑动或用左右方向键查看完整公式。')
+   }else{
+    el.removeAttribute('aria-keyshortcuts')
+    el.removeAttribute('aria-description')
+   }
+  }
   fitTables(root)
  }
 })()

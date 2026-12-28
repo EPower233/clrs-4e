@@ -44,7 +44,9 @@ $$
 
 <a id="b8"></a>
 
-= num<sub>i −1</sub>.
+$$
+=\mathit{num}_{i-1}.
+$$
 
 <a id="b9"></a>
 

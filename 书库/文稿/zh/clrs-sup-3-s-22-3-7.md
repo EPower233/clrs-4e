@@ -16,7 +16,7 @@
 
 <a id="b3"></a>
 
-这等价于使 $\lg\left(\prod_{(u,v)\in p}r(u,v)\right)=\sum_{(u,v)\in p}\lg r(u,v)$ 最大，进而等价于使 $\sum_{(u,v)\in p}-\lg r(u,v)$ 最小。（注意，r(u, v) 可以为 0，而 lg 0 没有定义。因此，在这个算法中定义 lg 0 = −∞。）这样一来，若赋予边权 w(u, v) = − lg r(u, v)，就得到了一个最短路径问题。
+这等价于使 $\lg\left(\prod_{(u,v)\in p}r(u,v)\right)\allowbreak{}=\sum_{(u,v)\in p}\lg r(u,v)$ 最大，进而等价于使 $\sum_{(u,v)\in p}-\lg r(u,v)$ 最小。（注意，r(u, v) 可以为 0，而 lg 0 没有定义。因此，在这个算法中定义 lg 0 = −∞。）这样一来，若赋予边权 w(u, v) = − lg r(u, v)，就得到了一个最短路径问题。
 
 <a id="b4"></a>
 

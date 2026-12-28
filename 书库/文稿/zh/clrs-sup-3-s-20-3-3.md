@@ -4,4 +4,8 @@
 
 <a id="b0"></a>
 
-括号结构：(u(v(y(x x) y) v) u)(w(z z) w)
+括号结构：
+
+$$
+\begin{gathered}(u(v(y(x\,x)\,y)\,v)\,u)\hspace{0.8em}(w(z\,z)\,w)\end{gathered}
+$$

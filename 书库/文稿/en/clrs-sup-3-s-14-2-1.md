@@ -29,4 +29,4 @@ The m and s tables:
 
 <a id="b3"></a>
 
-The optimal parenthesization printed is ((A<sub>1</sub>A<sub>2</sub>)((A<sub>3</sub>A<sub>4</sub>)(A<sub>5</sub>A<sub>6</sub>))).
+The optimal parenthesization printed is $((A_1A_2)\allowbreak ((A_3A_4)(A_5A_6)))$.

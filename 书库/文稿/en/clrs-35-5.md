@@ -172,9 +172,9 @@ As an example, suppose that APPROX-SUBSET-SUM is given
 
 <a id="b32"></a>
 
-<em>S</em> = 〈104, 102, 201, 101〉 with <em>t</em> = 308 and <em>ϵ</em> = 0.40. The trimming parameter <em>δ</em> is <em>ϵ</em>/2<em>n</em> = 0.40/80 = 0.05. The procedure computes the following values on the indicated lines:
+<em>S</em> = 〈104, 102, 201, 101〉 with <em>t</em> = 308 and $\epsilon=0.40$. The trimming parameter <em>δ</em> is $\epsilon/(2n)=0.40/8=0.05$. The procedure computes the following values on the indicated lines:
 
-> 校注　原页把分母 8 误印为 80。示例中共有 4 个数，故 δ = ϵ/(2n) = 0.40/8 = 0.05。
+> 校注　原页把分母 8 误印为 80。示例中共有 4 个数，故 δ = ϵ/(2n) = 0.40/8 = 0.05。本页已据此改排。
 
 <a id="b33"></a>
 

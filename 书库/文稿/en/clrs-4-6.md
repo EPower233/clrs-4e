@@ -62,9 +62,9 @@ Now, let’s move on to understanding the leaves. The tree grows downward until 
 
 <a id="b13"></a>
 
-We are now in a position to derive equation (4.18) by summing the costs of the nodes at each depth in the tree, as shown in the figure. The first term in the equation is the total costs of the leaves. Since each leaf is at depth ⌊log<sub><em>b</em></sub><em>n</em>⌋ + 1 and n/b<sup>⌊log<sub>b</sub> n⌋+1</sup> &lt; 1, the base case of the recurrence gives the cost of a leaf: Θ(n<sup>log<sub>b</sub> a</sup>). Hence the cost of all Θ(n<sup>log<sub>b</sub> a</sup>) leaves is Θ(n<sup>log<sub>b</sub> a</sup>) · Θ(1) = Θ(n<sup>log<sub>b</sub> a</sup>) by [Problem 3-5](clrs-3-problems.md#b26)(d). The second term in equation (4.18) is the cost of the internal nodes, which, in the underlying divide-and-conquer algorithm, represents the costs of dividing problems into subproblems and then recombining the subproblems. Since the cost for all the internal nodes at depth <em>j</em> is <em>a</em><sup><em>j</em></sup> <em>f</em> (<em>n</em>/<em>b</em><sup><em>j</em></sup>), the total cost of all internal nodes is
+We are now in a position to derive equation (4.18) by summing the costs of the nodes at each depth in the tree, as shown in the figure. The first term in the equation is the total costs of the leaves. Since each leaf is at depth ⌊log<sub><em>b</em></sub><em>n</em>⌋ + 1 and n/b<sup>⌊log<sub>b</sub> n⌋+1</sup> &lt; 1, the base case of the recurrence gives the cost of a leaf: $\Theta(1)$. Hence the cost of all Θ(n<sup>log<sub>b</sub> a</sup>) leaves is Θ(n<sup>log<sub>b</sub> a</sup>) · Θ(1) = Θ(n<sup>log<sub>b</sub> a</sup>) by [Problem 3-5](clrs-3-problems.md#b26)(d). The second term in equation (4.18) is the cost of the internal nodes, which, in the underlying divide-and-conquer algorithm, represents the costs of dividing problems into subproblems and then recombining the subproblems. Since the cost for all the internal nodes at depth <em>j</em> is <em>a</em><sup><em>j</em></sup> <em>f</em> (<em>n</em>/<em>b</em><sup><em>j</em></sup>), the total cost of all internal nodes is
 
-> 校注　原页将单个叶结点的代价印成了 Θ(n^(log\_b a))。根据引理 4.2 的基本情形和图 4.3，单个叶结点的代价是 Θ(1)，全部叶结点的总代价才是 Θ(n^(log\_b a))。
+> 校注　原页将单个叶结点的代价印成了 Θ(n^(log\_b a))。根据引理 4.2 的基本情形和图 4.3，单个叶结点的代价是 Θ(1)，全部叶结点的总代价才是 Θ(n^(log\_b a))。本页已据此改排。
 
 <a id="b14"></a>
 
@@ -148,7 +148,13 @@ the last series being geometric. Since <em>b</em> and <em>ϵ</em> are constants,
 
 <a id="b32"></a>
 
-Case 2 assumes that f(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg<sup>k</sup> n), from which we can conclude that f(n/b<sup>j</sup>) = Θ((n/b<sup>j</sup>)<sup>log<sub>b</sub> a</sup> lg<sup>k</sup>(n/b<sup>j</sup>)). Substituting into equation (4.19) and repeatedly applying [Problem 3-5](clrs-3-problems.md#b26)(c) yields
+Case 2 assumes that f(n) = Θ(n<sup>log<sub>b</sub> a</sup> lg<sup>k</sup> n), from which we can conclude that
+
+$$
+\begin{aligned}f\!\left(\frac{n}{b^j}\right)&=\Theta\!\left(\left(\frac{n}{b^j}\right)^{\log_b a}\lg^k\!\left(\frac{n}{b^j}\right)\right)\,.\end{aligned}
+$$
+
+ Substituting into equation (4.19) and repeatedly applying [Problem 3-5](clrs-3-problems.md#b26)(c) yields
 
 <a id="b33"></a>
 
@@ -212,9 +218,9 @@ Then the asymptotic behavior of <em>T</em> (<em>n</em>) can be characterized as 
 
 <a id="b46"></a>
 
-2\. If there exists a constant <em>k</em> ≥ 0 such that f(n) = O(n<sup>log<sub>b</sub> a−ϵ</sup>), then T(n) =.
+2\. If there exists a constant <em>k</em> ≥ 0 such that $f(n)=\Theta(n^{\log_b a}\allowbreak\lg^k n)$, then $T(n)=\Theta(n^{\log_b a}\allowbreak\lg^{k+1} n)$.
 
-> 校注　原页的条件重复了情况 1 的公式，结论也只印到 T(n) =。按下文情况 2 的证明，若存在常数 k ≥ 0 使 f(n) = Θ(n^(log\_b a) · lg^k n)，则 T(n) = Θ(n^(log\_b a) · lg^(k+1) n)。
+> 校注　原页的条件重复了情况 1 的公式，结论也只印到 T(n) =。按下文情况 2 的证明，若存在常数 k ≥ 0 使 f(n) = Θ(n^(log\_b a) · lg^k n)，则 T(n) = Θ(n^(log\_b a) · lg^(k+1) n)。本页已据此改排。
 
 <a id="b47"></a>
 

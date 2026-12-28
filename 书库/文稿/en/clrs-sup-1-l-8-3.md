@@ -480,7 +480,9 @@ Binomial distribution counts number of successes in n trials: E \[n<sub>i</sub>\
 
 <a id="b101"></a>
 
-E $\left[n_i^2\right]=$ Var \[n<sub>i</sub>\] + E<sup>2</sup> \[n<sub>i</sub>\]
+$$
+\mathrm{E}[n_i^2]=\operatorname{Var}[n_i]+\mathrm{E}^2[n_i]
+$$
 
 <a id="b102"></a>
 
@@ -490,7 +492,11 @@ $$
 
 <a id="b103"></a>
 
-= 2 − 1/n (claim) ∎
+$$
+=2-\frac{1}{n}
+$$
+
+(claim) ∎
 
 <a id="b104"></a>
 

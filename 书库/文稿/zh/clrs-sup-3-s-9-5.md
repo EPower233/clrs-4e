@@ -36,23 +36,31 @@ $$
 
 <a id="b7"></a>
 
-E \[X<sub>ijk</sub>\] = Pr {z<sub>j</sub> 与 z<sub>k</sub> 在算法执行过程中的某一时刻进行比较，
+$$
+\mathrm{E}[X_{ijk}]=\Pr\{z_j\text{ 与 }z_k\text{ 在算法查找 }z_i\text{ 的过程中进行过比较}\}
+$$
 
 <a id="b8"></a>
 
-该算法的目标是找出 z<sub>i</sub>}
+
 
 <a id="b9"></a>
 
-= Pr {z<sub>j</sub> 或 z<sub>k</sub> 是最先被选为主元的元素，取自 Z<sub>ijk</sub>}
+$$
+=\Pr\{z_j\text{ 或 }z_k\text{ 是从 }Z_{ijk}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b10"></a>
 
-= Pr {z<sub>j</sub> 是最先被选为主元的元素，取自 Z<sub>ijk</sub>}
+$$
+=\Pr\{z_j\text{ 是从 }Z_{ijk}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b11"></a>
 
-\+ Pr {z<sub>k</sub> 是最先被选为主元的元素，取自 Z<sub>ijk</sub>}
+$$
++\Pr\{z_k\text{ 是从 }Z_{ijk}\text{ 中最先被选为主元的元素}\}
+$$
 
 <a id="b12"></a>
 
@@ -87,22 +95,22 @@ $$
 <a id="b18"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X_i]&\le\sum_{j=1}^i\sum_{k=i}^n\frac2{k-j+1}+\sum_{j=i+1}^{k-1}\sum_{k=i+1}^n\frac2{k-i+1}+\sum_{j=1}^{i-2}\sum_{k=j+1}^{i-1}\frac2{i-j+1}\\ &=2\left(\sum_{j=1}^i\sum_{k=i}^n\frac1{k-j+1}+\sum_{k=i+1}^n\frac{k-i-1}{k-i+1}+\sum_{j=1}^{i-2}\frac{i-j-1}{i-j+1}\right).\end{aligned}
+\begin{aligned}\mathrm{E}[X_i]&\le\sum_{j=1}^i\sum_{k=i}^n\frac2{k-j+1}+\sum_{k=i+1}^n\sum_{j=i+1}^{k-1}\frac2{k-i+1}+\sum_{j=1}^{i-2}\sum_{k=j+1}^{i-1}\frac2{i-j+1}\\ &=2\left(\sum_{j=1}^i\sum_{k=i}^n\frac1{k-j+1}+\sum_{k=i+1}^n\frac{k-i-1}{k-i+1}+\sum_{j=1}^{i-2}\frac{i-j-1}{i-j+1}\right).\end{aligned}
 $$
 
-> 校注　第一行第二组双重求和的次序印反了。外层 k 从 i + 1 到 n，内层 j 从 i + 1 到 k − 1，因而每个 k 对应 k − i − 1 项。
+> 校注　第一行第二组双重求和的次序印反了。外层 k 从 i + 1 到 n，内层 j 从 i + 1 到 k − 1，因而每个 k 对应 k − i − 1 项。本页已据此改排。
 
 <a id="b19"></a>
 
-c. 注意，后两个求和式中的每一项都是严格小于 1 的分数。二者共有 (n − i) +(i − 2) = n − 2 项，总和小于 n。对于第一个求和式，固定 i 的值，令 m = k − j。要使 m 等于 0，唯一的可能是 j = i = k（这其实并不允许，但别忘了，我们只是在推导上界）。使 m 等于 1 有两种方式，分别为 j = i − 1 且 k = i，或 j = i 且 k = i + 1。使 m 等于 2 有三种方式，分别为 j = i − 2 且 k = i、j = i − 1 且 k = i + 1，或 j = i 且 k = i + 2。以此类推，对于 m 的每个取值，都有 m + 1 种方式使 k − j 等于 m。由于 k − j ≤ n − 1，可以把第一个求和式改写为
+c. 注意，后两个求和式中的每一项都是严格小于 1 的分数。二者共有 (n − i) +(i − 2) = n − 2 项，总和小于 n。对于第一个求和式，固定 i 的值，令 m = k − j。要使 m 等于 0，唯一的可能是 j = i = k（这其实并不允许，但别忘了，我们只是在推导上界）。使 m 等于 1 有两种方式，分别为 j = i − 1 且 k = i，或 j = i 且 k = i + 1。使 m 等于 2 有三种方式，分别为 j = i − 2 且 k = i、j = i − 1 且 k = i + 1，或 j = i 且 k = i + 2。以此类推，对于 m 的每个取值，至多有 m + 1 种方式使 k − j 等于 m。由于 k − j ≤ n − 1，可以给出第一个求和式的上界
 
 <a id="b20"></a>
 
 $$
-\sum_{j=1}^i\sum_{k=i}^n\frac{2}{k-j+1}=\sum_{m=0}^{n-1}\frac{m+1}{m+1}
+\sum_{j=1}^i\sum_{k=i}^n\frac{1}{k-j+1}\le\sum_{m=0}^{n-1}\frac{m+1}{m+1}
 $$
 
-> 校注　上一式已把公因子 2 提到括号外，这里左端的分子应为 1。固定 m = k − j 时，满足边界条件的数对至多有 m + 1 个，故第一个等号应改为 ≤，所得上界为 n。
+> 校注　原页把边界外的数对也计入了总数。上式已将 2 提到括号外，这里把分子改为 1。固定 m = k − j 时，满足边界条件的数对至多有 m + 1 个，所以把等号改为 ≤，并在前段注明这个上界。
 
 <a id="b21"></a>
 
