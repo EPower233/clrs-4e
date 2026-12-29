@@ -2,6 +2,8 @@
 
 原版第 255–257 页 · [English](../en/clrs-sup-1-l-23-4.md) · [目录](../目录.md)
 
+[教材](clrs-23-3.md#b0)
+
 <a id="b0"></a>
 
 #### 思路
@@ -10,15 +12,9 @@
 
 若图是稀疏的，从每个顶点出发各运行一次 Dijkstra 算法就很划算。
 
-<a id="b2"></a>
+<a id="b2"></a><a id="b3"></a>
 
-若用斐波那契堆实现优先队列，运行时间降至 O(V<sup>2</sup> lg V + VE)。在下列条件下，这优于 `FLOYD-WARSHALL` 的 Θ(V<sup>3</sup>) 运行时间：
-
-<a id="b3"></a>
-
-$$
-E = o(V^{2}) .
-$$
+若用斐波那契堆实现优先队列，运行时间降至 O(V<sup>2</sup> lg V + VE)。在下列条件下，这优于 `FLOYD-WARSHALL` 的 Θ(V<sup>3</sup>) 运行时间：$E = o(V^{2})$。
 
 <a id="b4"></a>
 

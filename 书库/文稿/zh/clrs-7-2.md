@@ -2,6 +2,8 @@
 
 原版第 261–267 页 · [English](../en/clrs-7-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-7-3.md#b0) · [手册](clrs-sup-2-l-7-3.md#b0)
+
 参校 · 中文第 3 版 · 7.2 快速排序的性能 · 第 111 页
 
 <a id="b0"></a>
@@ -96,7 +98,7 @@ $$
 
 <a id="b21"></a>
 
-![Figure 7.5 (a) Two levels of a recursion tree for quicksort. The partitioning at the ro…](../../assets/clrs/i4545.jpg)
+![图 7.5 · 快速排序的划分比较](../../assets/art4/i4545-zh.svg)
 
 <a id="b22"></a>
 

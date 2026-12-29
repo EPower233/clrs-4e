@@ -2,6 +2,8 @@
 
 Source pages 350–351 · [中文](../zh/clrs-sup-3-s-24-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b29)
+
 <a id="b0"></a>
 
 We will prove that for every flow in G = (V, E), we can construct a flow in G′ = (V′, E′) that has the same value as that of the flow in G. The required result follows since a maximum flow in G is also a flow. Let f be a flow in G. By construction, V′ = V ∪ {x} and E′ = (E − {(u, v)}) ∪ {(u, x), (x, v)}. Construct f′ in G′ as follows:
@@ -82,12 +84,6 @@ $$
 \begin{aligned}|f'|&=\sum_{y\in V'}f'(u,y)-\sum_{y\in V'}f'(y,u)\\ &=\sum_{y\in V'-\{x\}}f'(u,y)-\sum_{y\in V'}f'(y,u)+f'(u,x)\\ &=\sum_{y\in V-\{v\}}f(u,y)-\sum_{y\in V}f(y,u)+f(u,v)\\ &=\sum_{y\in V}f(u,y)-\sum_{y\in V}f(y,u)\\ &=|f|.\end{aligned}
 $$
 
-<a id="b16"></a>
+<a id="b16"></a><a id="b17"></a>
 
-The case when s = v is symmetric. We conclude that f′ is a valid flow in G′ with
-
-<a id="b17"></a>
-
-$$
-|f'| = |f | .
-$$
+The case when s = v is symmetric. We conclude that f′ is a valid flow in G′ with $|f'| = |f |$.

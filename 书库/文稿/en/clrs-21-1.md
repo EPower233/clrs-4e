@@ -2,6 +2,8 @@
 
 Source pages 764–769 · [中文](../zh/clrs-21-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-21-2.md#b0) · [Manual](clrs-sup-2-l-21-2.md#b0)
+
 参校 · 中文第 3 版 · 23.1 最小生成树的形成 · 第 376 页
 
 <a id="b0"></a>
@@ -111,7 +113,7 @@ It remains to show that (<em>u</em>, <em>v</em>) is actually a safe edge for <em
 
 <a id="b24"></a>
 
-![Figure 21.3 The proof of Theorem 21.1. Orange vertices belong to S, and tan vertices be…](../../assets/clrs/i11878.jpg)
+![21.3 · Exchanging edges across a cut](../../assets/art4/i11878-en.svg)
 
 <a id="b25"></a>
 
@@ -145,43 +147,43 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a connected, undirected graph with 
 
 <strong>21.1-1</strong> Let (<em>u</em>, <em>v</em>) be a minimum-weight edge in a connected graph <em>G</em>. Show that (<em>u</em>, <em>v</em>) belongs to some minimum spanning tree of <em>G</em>.
 
-[答案](clrs-sup-3-s-21-1-1.md#b0) · [手册](clrs-sup-2-s-21-1-1.md#b0)
+[Solution](clrs-sup-3-s-21-1-1.md#b0) · [Manual](clrs-sup-2-s-21-1-1.md#b0)
 
 <a id="b33"></a>
 
 <strong>21.1-2</strong> Professor Sabatier conjectures the following converse of [Theorem 21.1](clrs-21-1.md#b13). Let <em>G</em> = (<em>V</em>, <em>E</em>) be a connected, undirected graph with a real-valued weight function <em>w</em> defined on <em>E</em>. Let <em>A</em> be a subset of <em>E</em> that is included in some minimum spanning tree for <em>G</em>, let (<em>S</em>, <em>V</em> – <em>S</em>) be any cut of <em>G</em> that respects <em>A</em>, and let (<em>u</em>, <em>v</em>) be a safe edge for <em>A</em> crossing (<em>S</em>, <em>V</em> – <em>S</em>). Then, (<em>u</em>, <em>v</em>) is a light edge for the cut. Show that the professor’s conjecture is incorrect by giving a counterexample.
 
-[答案](clrs-sup-3-s-21-1-2.md#b0) · [手册](clrs-sup-2-s-21-1-2.md#b0)
+[Solution](clrs-sup-3-s-21-1-2.md#b0) · [Manual](clrs-sup-2-s-21-1-2.md#b0)
 
 <a id="b34"></a>
 
 <strong>21.1-3</strong> Show that if an edge (<em>u</em>, <em>v</em>) is contained in some minimum spanning tree, then it is a light edge crossing some cut of the graph.
 
-[答案](clrs-sup-3-s-21-1-3.md#b0) · [手册](clrs-sup-2-s-21-1-3.md#b0)
+[Solution](clrs-sup-3-s-21-1-3.md#b0) · [Manual](clrs-sup-2-s-21-1-3.md#b0)
 
 <a id="b35"></a>
 
 <strong>21.1-4</strong> Give a simple example of a connected graph such that the set of edges {(<em>u</em>, <em>v</em>) : there exists a cut (<em>S</em>, <em>V</em> – <em>S</em>) such that (<em>u</em>, <em>v</em>) is a light edge crossing (<em>S</em>, <em>V</em> – <em>S</em>)} does not form a minimum spanning tree.
 
-[答案](clrs-sup-3-s-21-1-4.md#b0) · [手册](clrs-sup-2-s-21-1-4.md#b0)
+[Solution](clrs-sup-3-s-21-1-4.md#b0) · [Manual](clrs-sup-2-s-21-1-4.md#b0)
 
 <a id="b36"></a>
 
 <strong>21.1-5</strong> Let <em>e</em> be a maximum-weight edge on some cycle of connected graph <em>G</em> = (<em>V</em>, <em>E</em>). Prove that there is a minimum spanning tree of <em>G</em>′ = (<em>V</em>, <em>E</em> – {<em>e</em>}) that is also a minimum spanning tree of <em>G</em>. That is, there is a minimum spanning tree of <em>G</em> that does not include <em>e</em>.
 
-[答案](clrs-sup-3-s-21-1-5.md#b0) · [手册](clrs-sup-2-s-21-1-5.md#b0)
+[Solution](clrs-sup-3-s-21-1-5.md#b0) · [Manual](clrs-sup-2-s-21-1-5.md#b0)
 
 <a id="b37"></a>
 
 <strong>21.1-6</strong> Show that a graph has a unique minimum spanning tree if, for every cut of the graph, there is a unique light edge crossing the cut. Show that the converse is not true by giving a counterexample.
 
-[答案](clrs-sup-3-s-21-1-6.md#b0) · [手册](clrs-sup-2-s-21-1-6.md#b0)
+[Solution](clrs-sup-3-s-21-1-6.md#b0) · [Manual](clrs-sup-2-s-21-1-6.md#b0)
 
 <a id="b38"></a>
 
 <strong>21.1-7</strong> Argue that if all edge weights of a graph are positive, then any subset of edges that connects all vertices and has minimum total weight must be a tree. Give an example to show that the same conclusion does not follow if we allow some weights to be nonpositive.
 
-[答案](clrs-sup-3-s-21-1-7.md#b0) · [手册](clrs-sup-2-s-21-1-7.md#b0)
+[Solution](clrs-sup-3-s-21-1-7.md#b0) · [Manual](clrs-sup-2-s-21-1-7.md#b0)
 
 <a id="b39"></a>
 
@@ -191,13 +193,13 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a connected, undirected graph with 
 
 <strong>21.1-9</strong> Let <em>T</em> be a minimum spanning tree of a graph <em>G</em> = (<em>V</em>, <em>E</em>), and let <em>V</em>′ be a subset of <em>V</em>. Let <em>T</em>′ be the subgraph of <em>T</em> induced by <em>V</em>′, and let <em>G</em>′ be the subgraph of <em>G</em> induced by <em>V</em>′. Show that if <em>T</em>′ is connected, then <em>T</em>′ is a minimum spanning tree of G′.
 
-[答案](clrs-sup-3-s-21-1-9.md#b0) · [手册](clrs-sup-2-s-21-1-9.md#b0)
+[Solution](clrs-sup-3-s-21-1-9.md#b0) · [Manual](clrs-sup-2-s-21-1-9.md#b0)
 
 <a id="b41"></a>
 
 <strong>21.1-10</strong> Given a graph <em>G</em> and a minimum spanning tree <em>T</em>, suppose that the weight of one of the edges in <em>T</em> decreases. Show that <em>T</em> is still a minimum spanning tree for <em>G</em>. More formally, let <em>T</em> be a minimum spanning tree for <em>G</em> with edge weights given by weight function <em>w</em>. Choose one edge (<em>x</em>, <em>y</em>) ∈ <em>T</em> and a positive number <em>k</em>, and define the weight function <em>w</em>′ by
 
-[答案](clrs-sup-3-s-21-1-10.md#b0) · [手册](clrs-sup-2-s-21-1-10.md#b0)
+[Solution](clrs-sup-3-s-21-1-10.md#b0) · [Manual](clrs-sup-2-s-21-1-10.md#b0)
 
 <a id="b42"></a>
 

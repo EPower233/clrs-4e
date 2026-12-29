@@ -2,6 +2,8 @@
 
 Source pages 1134–1142 · [中文](../zh/clrs-30-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-30-2.md#b0) · [Manual](clrs-sup-2-l-30-2.md#b0)
+
 参校 · 中文第 3 版 · 30.1 多项式的表示 · 第 542 页
 
 <a id="b0"></a>
@@ -257,7 +259,7 @@ Two polynomials of degree-bound <em>n</em> with both the input and output repres
 
 <strong>30.1-1</strong> Multiply the polynomials <em>A</em>(<em>x</em>) = 7<em>x</em><sup>3</sup> − <em>x</em><sup>2</sup> + <em>x</em> − 10 and <em>B</em>(<em>x</em>) = 8<em>x</em><sup>3</sup> − 6<em>x</em> + 3 using equations (30.1) and (30.2).
 
-[答案](clrs-sup-3-s-30-1-1.md#b0) · [手册](clrs-sup-2-s-30-1-1.md#b0)
+[Solution](clrs-sup-3-s-30-1-1.md#b0) · [Manual](clrs-sup-2-s-30-1-1.md#b0)
 
 <a id="b57"></a>
 
@@ -281,7 +283,7 @@ Then we have <em>A</em>(<em>x</em><sub>0</sub>) = <em>r</em>. Show how to comput
 
 <strong>30.1-4</strong> Prove that <em>n</em> distinct point-value pairs are necessary to uniquely specify a polynomial of degree-bound <em>n</em>, that is, if fewer than <em>n</em> distinct point-value pairs are given, they fail to specify a unique polynomial of degree-bound <em>n</em>. (<em>Hint:</em> Using [Theorem 30.1](clrs-30-1.md#b14), what can you say about a set of <em>n</em> − 1 point-value pairs to which you add one more arbitrarily chosen point-value pair?)
 
-[答案](clrs-sup-3-s-30-1-4.md#b0) · [手册](clrs-sup-2-s-30-1-4.md#b0)
+[Solution](clrs-sup-3-s-30-1-4.md#b0) · [Manual](clrs-sup-2-s-30-1-4.md#b0)
 
 <a id="b62"></a>
 
@@ -295,7 +297,7 @@ Then we have <em>A</em>(<em>x</em><sub>0</sub>) = <em>r</em>. Show how to comput
 
 <strong>30.1-7</strong> Consider two sets <em>A</em> and <em>B</em>, each having <em>n</em> integers in the range from 0 to 10<em>n</em>. The <strong><em>Cartesian sum</em></strong> of <em>A</em> and <em>B</em> is defined by
 
-[答案](clrs-sup-3-s-30-1-7.md#b0) · [手册](clrs-sup-2-s-30-1-7.md#b0)
+[Solution](clrs-sup-3-s-30-1-7.md#b0) · [Manual](clrs-sup-2-s-30-1-7.md#b0)
 
 <a id="b65"></a>
 

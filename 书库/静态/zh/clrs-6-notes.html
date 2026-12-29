@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>本章注记 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-6-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-6-notes"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-6-notes">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-6-notes.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 6 章 · 堆排序</h2><a href="clrs-6.html">6 堆排序</a>
+<a href="clrs-6-1.html">6.1 堆</a>
+<a href="clrs-6-2.html">6.2 维护堆性质</a>
+<a href="clrs-6-3.html">6.3 建堆</a>
+<a href="clrs-6-4.html">6.4 堆排序算法</a>
+<a href="clrs-6-5.html">6.5 优先队列</a>
+<a href="clrs-6-problems.html">思考题</a>
+<a href="clrs-6-notes.html" aria-current="page">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-6-notes">← 返回交互阅读版</a>
+<div class="meta">第 6 章 · 堆排序 · 原版第 253–254 页</div>
+<h1>本章注记</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Williams <a href="clrs-bibliography-451.html#b5">[456]</a> 发明了堆排序算法，还描述了如何用堆实现优先队列。BUILD-MAX-HEAP 过程由 Floyd <a href="clrs-bibliography-101.html#b44">[145]</a> 提出。Schaffer 和 Sedgewick <a href="clrs-bibliography-351.html#b44">[395]</a> 证明，在堆排序过程中，堆中元素的移动次数在最好情况下约为 <span class="math">(<em>n</em>/2) lg <em>n</em></span>，平均约为 <span class="math"><em>n</em> lg <em>n</em></span>。</p><a class="pair" href="../en/clrs-6-notes.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">第 15、21 和 22 章中，我们用最小堆实现最小优先队列。对于最小优先队列的某些操作，另一些更复杂的数据结构能给出更好的时间界。Fredman 和 Tarjan <a href="clrs-bibliography-151.html#b5">[156]</a> 提出了斐波那契堆，它支持以 <span class="math"><em>O</em>(1)</span> 的摊还时间执行 INSERT 和 DECREASE-KEY（见<a href="clrs-16.html">第 16 章</a>）。也就是说，这些操作在最坏情况下的平均运行时间为 <span class="math"><em>O</em>(1)</span>。后来，Brodal、Lagogiannis 和 Tarjan <a href="clrs-bibliography-51.html#b22">[73]</a> 设计了严格斐波那契堆，使每次操作的实际运行时间都能达到上述时间界。如果各键互不相同，且取自非负整数集合 <span class="math">{0, 1, … , <em>n</em> – 1}</span>，那么 van Emde Boas 树 <span class="math">[440, 441]</span> 能在 <span class="math"><em>O</em>(lg lg <em>n</em>)</span> 时间内支持 INSERT、DELETE、SEARCH、MINIMUM、MAXIMUM、PREDECESSOR 和 SUCCESSOR 操作。</p><a class="pair" href="../en/clrs-6-notes.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">当数据为 <span class="math"><em>b</em></span> 位整数，且计算机内存由可寻址的 <span class="math"><em>b</em></span> 位字组成时，Fredman 和 Willard <a href="clrs-bibliography-151.html#b6">[157]</a> 给出了在 <span class="math"><em>O</em>(1)</span> 时间内实现 MINIMUM、在 <span class="math"><span class="math">O(√(lg n))</span></span> 时间内实现 INSERT 和 EXTRACT-MIN 的方法。Thorup <a href="clrs-bibliography-401.html#b35">[436]</a> 利用随机化散列将 <span class="math"><span class="math">O(√(lg n))</span></span> 的时间界改进到 <span class="math"><em>O</em>(lg lg <em>n</em>)</span>，并且只需线性空间。</p><a class="pair" href="../en/clrs-6-notes.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">优先队列的一个重要特例是 EXTRACT-MIN 操作序列具有单调性，即连续执行 EXTRACT-MIN 操作所返回的值随时间单调递增。若干重要应用都会出现这种情况，例如<a href="clrs-22.html">第 22 章</a>讨论的 Dijkstra 单源最短路径算法，以及离散事件模拟。对于 Dijkstra 算法，高效地实现 DECREASE-KEY 操作尤其重要。在单调的情形下，若数据为范围 1，2，…，<span class="math"><em>C</em></span> 内的整数，Ahuja、Mehlhorn、Orlin 和 Tarjan <a href="clrs-bibliography.html#b7">[8]</a> 介绍了如何利用一种称为基数堆的数据结构，在 <span class="math"><em>O</em>(lg <em>C</em>)</span> 摊还时间内实现 EXTRACT-MIN 和 INSERT（<a href="clrs-16.html">第 16 章</a>介绍摊还分析），并在 <span class="math"><em>O</em>(1)</span> 时间内实现 DECREASE-KEY。将斐波那契堆与基数堆结合起来，可以把 <span class="math"><em>O</em>(lg <em>C</em>)</span> 的界改进到 <span class="math"><span class="math">O(√(lg C))</span></span>。Cherkassky、Goldberg 和 Silverstein <a href="clrs-bibliography-51.html#b39">[90]</a> 将 Denardo 和 Fox <a href="clrs-bibliography-101.html#b11">[112]</a> 的多级分桶结构与前面提到的 Thorup 的堆结合起来，进一步将这个界改进到 <span class="math"><em>O</em>(lg<sup>1/3+<em>ϵ</em></sup> <em>C</em>)</span> 的期望时间。Raman <a href="clrs-bibliography-351.html#b24">[375]</a> 又改进了这些结果，对任意固定的 <span class="math"><em>ϵ</em> &gt; 0</span>，得到了 <span class="math"><em>O</em>(min {lg<sup>1/4+<em>ϵ</em></sup> <em>C</em>, lg<sup>1/3+<em>ϵ</em></sup> <em>n</em>})</span> 的界。</p><a class="pair" href="../en/clrs-6-notes.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">人们还提出了堆的许多其他变体。Brodal <a href="clrs-bibliography-51.html#b21">[72]</a> 综述了其中一些进展。</p><a class="pair" href="../en/clrs-6-notes.html#b4" lang="en">English</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-6-5.html#b10" title="原版第 245 页"><sup>1</sup></a> 在 Python 中，字典用散列表实现。</aside><a class="pair" href="../en/clrs-6-notes.html#b5" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-6-problems.html" rel="prev"><small>← 上一节</small>思考题</a><a href="clrs-7.html" rel="next"><small>下一节 →</small>7 快速排序</a></nav>
+<footer><a href="../index.html#clrs-6-notes">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

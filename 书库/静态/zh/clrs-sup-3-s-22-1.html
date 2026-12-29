@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 22-1 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-22-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-22-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-22-1">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-22-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 22 章 · 单源最短路径</h2><a href="clrs-sup-3-s-22-1-2.html">练习 22.1-2 解答</a>
+<a href="clrs-sup-3-s-22-1-3.html">练习 22.1-3 解答</a>
+<a href="clrs-sup-3-s-22-1-4.html">练习 22.1-4 解答</a>
+<a href="clrs-sup-3-s-22-1-5.html">练习 22.1-5 解答</a>
+<a href="clrs-sup-3-s-22-1-6.html">练习 22.1-6 解答</a>
+<a href="clrs-sup-3-s-22-1-7.html">练习 22.1-7 解答</a>
+<a href="clrs-sup-3-s-22-2-2.html">练习 22.2-2 解答</a>
+<a href="clrs-sup-3-s-22-2-3.html">练习 22.2-3 解答</a>
+<a href="clrs-sup-3-s-22-2-4.html">练习 22.2-4 解答</a>
+<a href="clrs-sup-3-s-22-3-2.html">练习 22.3-2 解答</a>
+<a href="clrs-sup-3-s-22-3-3.html">练习 22.3-3 解答</a>
+<a href="clrs-sup-3-s-22-3-4.html">练习 22.3-4 解答</a>
+<a href="clrs-sup-3-s-22-3-5.html">练习 22.3-5 解答</a>
+<a href="clrs-sup-3-s-22-3-6.html">练习 22.3-6 解答</a>
+<a href="clrs-sup-3-s-22-3-7.html">练习 22.3-7 解答</a>
+<a href="clrs-sup-3-s-22-3-9.html">练习 22.3-9 解答</a>
+<a href="clrs-sup-3-s-22-3-10.html">练习 22.3-10 解答</a>
+<a href="clrs-sup-3-s-22-3-11.html">练习 22.3-11 解答</a>
+<a href="clrs-sup-3-s-22-3-12.html">练习 22.3-12 解答</a>
+<a href="clrs-sup-3-s-22-4-3.html">练习 22.4-3 解答</a>
+<a href="clrs-sup-3-s-22-4-4.html">练习 22.4-4 解答</a>
+<a href="clrs-sup-3-s-22-4-5.html">练习 22.4-5 解答</a>
+<a href="clrs-sup-3-s-22-4-6.html">练习 22.4-6 解答</a>
+<a href="clrs-sup-3-s-22-4-7.html">练习 22.4-7 解答</a>
+<a href="clrs-sup-3-s-22-4-10.html">练习 22.4-10 解答</a>
+<a href="clrs-sup-3-s-22-4-11.html">练习 22.4-11 解答</a>
+<a href="clrs-sup-3-s-22-5-2.html">练习 22.5-2 解答</a>
+<a href="clrs-sup-3-s-22-5-3.html">练习 22.5-3 解答</a>
+<a href="clrs-sup-3-s-22-5-4.html">练习 22.5-4 解答</a>
+<a href="clrs-sup-3-s-22-5-5.html">练习 22.5-5 解答</a>
+<a href="clrs-sup-3-s-22-5-6.html">练习 22.5-6 解答</a>
+<a href="clrs-sup-3-s-22-5-7.html">练习 22.5-7 解答</a>
+<a href="clrs-sup-3-s-22-5-8.html">练习 22.5-8 解答</a>
+<a href="clrs-sup-3-s-22-1.html" aria-current="page">思考题 22-1 解答</a>
+<a href="clrs-sup-3-s-22-2.html">思考题 22-2 解答</a>
+<a href="clrs-sup-3-s-22-3.html">思考题 22-3 解答</a>
+<a href="clrs-sup-3-s-22-4.html">思考题 22-4 解答</a>
+<a href="clrs-sup-3-s-22-6.html">思考题 22-6 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-22-1">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 22 章 · 单源最短路径 · 原版第 331–332 页</div>
+<h1>思考题 22-1 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-22-problems.html#b0" title="思考题">原题</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell">a. 用反证法，假设 <span class="math">G<sub>f</sub></span> 不是无环图，即 <span class="math">G<sub>f</sub></span> 含有一个环。环中必定至少有一条边 <span class="math">(u, v)</span> 满足 <span class="math">u</span> 的下标大于 <span class="math">v</span> 的下标。根据 <span class="math">E<sub>f</sub></span> 的定义，这条边不在 <span class="math">E<sub>f</sub></span> 中，与 <span class="math">G<sub>f</sub></span> 含有环的假设矛盾。因此 <span class="math">G<sub>f</sub></span> 无环。</div><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">序列 <span class="math">⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>|V|</sub>⟩</span> 是 <span class="math">G<sub>f</sub></span> 的一个拓扑排序，因为根据 <span class="math">E<sub>f</sub></span> 的定义，所有边都从下标较小的顶点指向下标较大的顶点。</p><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">对 <span class="math">E<sub>b</sub></span> 的证明类似。</p><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">b. 对所有顶点 <span class="math">v ∈ V</span>，我们知道要么 <span class="math">δ(s, v) = ∞</span>，要么 <span class="math">δ(s, v)</span> 有限。若 <span class="math">δ(s, v) = ∞</span>，则 <span class="math">v.d</span> 为 <span class="math">∞</span>。因此只需考虑 <span class="math">v.d</span> 有限的情况。从 <span class="math">s</span> 到 <span class="math">v</span> 必定存在一条最短路径。设该路径为 <span class="math">p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k −1</sub>, v<sub>k</sub>⟩</span>，其中 <span class="math">v<sub>0</sub> = s</span> 且 <span class="math">v<sub>k</sub> = v</span>。现在考察 <span class="math">p</span> 中有多少次方向改变，即 <span class="math">(v<sub>i −1</sub>, v<sub>i</sub>) ∈ E<sub>f</sub></span> 且 <span class="math">(v<sub>i</sub>, v<sub>i +1</sub>) ∈ E<sub>b</sub></span>，或者相反的情况。由于 <span class="math">p</span> 至多有 <span class="math">|V | − 1</span> 条边，方向改变至多有 <span class="math">|V | − 2</span> 次。对于路径中方向不变的任意一段，只要其起点的 <span class="math">d</span> 值正确，在一趟的前半趟或后半趟中就能算出这一段上正确的 <span class="math">d</span> 值，因为这些边是按这一段的方向依次松弛的。每次改变方向，都需要沿路径的新方向再处理半趟。下表根据 <span class="math">|V | − 1</span> 的奇偶性和第一条边的方向，给出所需的最大趟数。</div><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b3" lang="en">English</a></div>
+<div class="row k-table" id="b4"><div class="cell" tabindex="0" role="region" aria-label="表格"><table><tr><th><span class="math">|V | − 1</span></th><th>第一条边的方向</th><th>趟数</th></tr><tr><td>偶数</td><td>前向</td><td><span class="math">(|V | − 1)/2</span></td></tr><tr><td>偶数</td><td>后向</td><td><span class="math">(|V | − 1)/2 + 1</span></td></tr><tr><td>奇数</td><td>前向</td><td><span class="math">|V | /2</span></td></tr><tr><td>奇数</td><td>后向</td><td><span class="math">|V | /2</span></td></tr></table></div><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">无论哪种情况，所需的最大趟数都是 <span class="math">⌈|V | /2⌉</span>。</p><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">c. 这一方案不影响算法的渐近运行时间，因为尽管趟数从 <span class="math">|V | − 1</span> 减少到 <span class="math">⌈|V | /2⌉</span>，仍有 <span class="math">O(V)</span> 趟。每趟仍需 <span class="math">Θ(E)</span> 时间，所以运行时间仍是 <span class="math">O(VE)</span>。</div><a class="pair" href="../en/clrs-sup-3-s-22-1.html#b6" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-22-5-8.html" rel="prev"><small>← 上一节</small>练习 22.5-8 解答</a><a href="clrs-sup-3-s-22-2.html" rel="next"><small>下一节 →</small>思考题 22-2 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-22-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

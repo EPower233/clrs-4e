@@ -2,6 +2,8 @@
 
 Source pages 762–763 · [中文](../zh/clrs-21.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-21-1.md#b0) · [Manual](clrs-sup-2-l-21-1.md#b0)
+
 参校 · 中文第 3 版 · 第23章 最小生成树 · 第 376 页
 
 <a id="b0"></a>

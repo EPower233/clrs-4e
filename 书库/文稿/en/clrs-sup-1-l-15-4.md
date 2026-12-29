@@ -2,6 +2,8 @@
 
 Source pages 182–186 · [中文](../zh/clrs-sup-1-l-15-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-15-3.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>Goal:</em></strong> Compress a data file made up of characters. You know how often each character appears in the file—its <strong><em>frequency</em></strong>. Each character is represented by some bit sequence: a <strong><em>codeword</em></strong>. Use as few bits as possible to represent the file.
@@ -175,34 +177,10 @@ $$
 
 #### Proof of claim
 
-<a id="b37"></a>
+<a id="b37"></a><a id="b38"></a><a id="b39"></a><a id="b40"></a><a id="b41"></a>
 
 $$
-\begin{aligned}&B(T)-B(T^{\prime})\\&=\sum_{c\in C}c.\mathit{freq}\cdot d_{T}(c)-\sum_{c\in C}c.\mathit{freq}\cdot d_{T^{\prime}}(c)\end{aligned}
-$$
-
-<a id="b38"></a>
-
-$$
-= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}'(x) - a.\mathrm{freq} \cdot  d_{T}'(a)
-$$
-
-<a id="b39"></a>
-
-$$
-= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}(a) - a.\mathrm{freq} \cdot  d_{T}(x)
-$$
-
-<a id="b40"></a>
-
-$$
-= (a.\mathrm{freq} - x.\mathrm{freq})(d_{T}(a) - d_{T}(x))
-$$
-
-<a id="b41"></a>
-
-$$
-\ge  0.
+\begin{aligned}&B(T)-B(T^{\prime})\\&=\sum_{c\in C}c.\mathit{freq}\cdot d_{T}(c)-\sum_{c\in C}c.\mathit{freq}\cdot d_{T^{\prime}}(c)\\&= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}'(x) - a.\mathrm{freq} \cdot  d_{T}'(a)\\&= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}(a) - a.\mathrm{freq} \cdot  d_{T}(x)\\&= (a.\mathrm{freq} - x.\mathrm{freq})(d_{T}(a) - d_{T}(x))\\&\ge  0.\end{aligned}
 $$
 
 <a id="b42"></a>
@@ -235,16 +213,10 @@ $$
 d_{T}(x) = d_{T}(y) = d_{T}'(z) + 1 ⇒
 $$
 
-<a id="b49"></a>
+<a id="b49"></a><a id="b50"></a>
 
 $$
-x.\mathrm{freq} \cdot  d_{T}(x) + y.\mathrm{freq} \cdot  d_{T}(y) = (x.\mathrm{freq} + y.\mathrm{freq})(d_{T}'(z) + 1)
-$$
-
-<a id="b50"></a>
-
-$$
-= z.\mathrm{freq} \cdot  d_{T}'(z) + (x.\mathrm{freq} + y.\mathrm{freq}),\allowbreak
+\begin{aligned}x.\mathrm{freq} \cdot  d_{T}(x) + y.\mathrm{freq} \cdot  d_{T}(y) &= (x.\mathrm{freq} + y.\mathrm{freq})(d_{T}'(z) + 1)\\&= z.\mathrm{freq} \cdot  d_{T}'(z) + (x.\mathrm{freq} + y.\mathrm{freq}),\allowbreak\end{aligned}
 $$
 
 <a id="b51"></a>
@@ -255,22 +227,10 @@ so that B(T) = B(T′) + x.freq + y.freq, which is equivalent to B(T′) = B(T) 
 
 Now suppose T doesn’t represent an optimal prefix-free code for C. Then B(T′′) &lt; B(T) for some optimal tree T′′. By the previous lemma, without loss of generality, T′′ has x and y as siblings. Replace the common parent of x and y by a leaf z with z.freq = x.freq + y.freq and call the resulting tree T′′′. Then,
 
-<a id="b53"></a>
+<a id="b53"></a><a id="b54"></a><a id="b55"></a>
 
 $$
-B(T''') = B(T'') - x.\mathrm{freq} - y.\mathrm{freq}
-$$
-
-<a id="b54"></a>
-
-$$
-< B(T) - x.\mathrm{freq} - y.\mathrm{freq}
-$$
-
-<a id="b55"></a>
-
-$$
-= B(T'),\allowbreak
+\begin{aligned}B(T''') &= B(T'') - x.\mathrm{freq} - y.\mathrm{freq}\\&< B(T) - x.\mathrm{freq} - y.\mathrm{freq}\\&= B(T'),\allowbreak\end{aligned}
 $$
 
 <a id="b56"></a>

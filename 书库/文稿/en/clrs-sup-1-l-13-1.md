@@ -2,6 +2,8 @@
 
 Source page 138 · [中文](../zh/clrs-sup-1-l-13-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-13.md#b0)
+
 <a id="b0"></a>
 
 ### Red-black trees

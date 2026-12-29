@@ -2,6 +2,8 @@
 
 Source pages 692–693 · [中文](../zh/clrs-sup-2-s-30-2-7.md) · [目录](../目录.md)
 
+[Question](clrs-30-2.md#b97)
+
 <a id="b0"></a>
 
 From the hint, we know that the polynomial P(x) has a zero at z<sub>j</sub> if and only if P(x) is a multiple of (x − z<sub>j</sub>). Therefore, let P(x) = (x − z<sub>0</sub>)(x − z<sub>1</sub>) ⋯(x − z<sub>n−1</sub>).

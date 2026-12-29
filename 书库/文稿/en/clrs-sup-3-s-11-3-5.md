@@ -2,6 +2,8 @@
 
 Source pages 145–146 · [中文](../zh/clrs-sup-3-s-11-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-11-3.md#b108)
+
 <a id="b0"></a>
 
 Let q = |Q| and u = |U |. We start by showing that the total number of collisions is minimized by a hash function that maps u/q elements of U to each of the q values in Q. For a given hash function, let u<sub>j</sub> be the number of elements that map to j ∈ Q. We have $u=\sum_{j\in Q}u_{j}$. We also have that the number of collisions for a given value of j ∈ Q is $\binom{u_j}{2}=u_j(u_j-1)/2$.

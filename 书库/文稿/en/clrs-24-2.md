@@ -2,6 +2,8 @@
 
 Source pages 876–897 · [中文](../zh/clrs-24-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-24-3.md#b0) · [Manual](clrs-sup-2-l-24-3.md#b0)
+
 参校 · 中文第 3 版 · 26.2 Ford-Fulkerson方法 · 第 432 页
 
 <a id="b0"></a>
@@ -68,7 +70,7 @@ $$
 
 <a id="b13"></a>
 
-![Figure 24.4 (a) The flow network G and flow f of Figure 24.1(b). (b) The residual netwo…](../../assets/clrs/i13474.jpg)
+![Figure 24.4 · Flow, residual networks and augmenting path](../../assets/art4/i13474-en.svg)
 
 <a id="b14"></a>
 
@@ -124,7 +126,9 @@ For the capacity constraint, first observe that if (<em>u</em>, <em>v</em>) ∈ 
 
 <a id="b26"></a>
 
-(<em>f</em> ↑ <em>f</em>′)(<em>u</em>, <em>v</em>) = <em>f</em> (<em>u</em>, <em>v</em>) + <em>f</em> ′(<em>u</em>, <em>v</em>) − <em>f</em> ′(<em>v</em>, <em>u</em>) (by equation (24.4))<br>≥ <em>f</em> (<em>u</em>, <em>v</em>) + <em>f</em> ′(<em>u</em>, <em>v</em>) − <em>f</em> (<em>u</em>, <em>v</em>) (because <em>f</em> ′(<em>v</em>, <em>u</em>) ≤ <em>f</em> (<em>u</em>, <em>v</em>))<br>= <em>f</em> ′(<em>u</em>, <em>v</em>)<br>≥ 0.
+$$
+\begin{aligned}(f\uparrow f')(u,v)&=f(u,v)+f'(u,v)-f'(v,u)&&\text{(by equation (24.4))}\\&\ge f(u,v)+f'(u,v)-f(u,v)&&\text{(because }f'(v,u)\le f(u,v)\text{)}\\&=f'(u,v)\\&\ge 0.\end{aligned}
+$$
 
 <a id="b27"></a>
 
@@ -537,7 +541,23 @@ We claim that (<em>u</em>, <em>v</em>) ∉ <em>E</em><sub><em>f</em></sub>. Why?
 
 <a id="b118"></a>
 
-<em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) ≤ <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) + 1 (by [Lemma 22.10](clrs-22-5.md#b3), the triangle inequality)<br>≤ <em>δ</em><sub><em>f</em></sub>′ (<em>s</em>, <em>u</em>) + 1 (by inequality (24.12))<br>= <em>δ</em><sub><em>f</em></sub>′ (<em>s</em>, <em>v</em>) (by equation (24.11)),
+$$
+\delta_f(s,v)\le\delta_f(s,u)+1
+$$
+
+(by [Lemma 22.10](clrs-22-5.md#b3), the triangle inequality)
+
+$$
+\le\delta_{f'}(s,u)+1
+$$
+
+(by inequality (24.12))
+
+$$
+=\delta_{f'}(s,v)
+$$
+
+(by equation (24.11)),
 
 <a id="b119"></a>
 
@@ -549,7 +569,9 @@ How can we have (<em>u</em>, <em>v</em>) ∉ <em>E</em><sub><em>f</em></sub> and
 
 <a id="b121"></a>
 
-<em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) = <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) − 1<br>≤ <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>u</em>) − 1 (by inequality (24.12))<br>= <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>v</em>) − 2 (by equation (24.11)),
+$$
+\begin{aligned}\delta_f(s,v)&=\delta_f(s,u)-1\\&\le\delta_{f'}(s,u)-1&&\text{(by inequality (24.12))}\\&=\delta_{f'}(s,v)-2&&\text{(by equation (24.11))},\end{aligned}
+$$
 
 <a id="b122"></a>
 
@@ -617,13 +639,13 @@ Because each iteration of FORD-FULKERSON takes <em>O</em>(<em>E</em>) time when 
 
 <strong>24.2-1</strong> Prove that the summations in equation (24.6) equal the summations on the right-hand side of equation (24.5).
 
-[答案](clrs-sup-3-s-24-2-1.md#b0) · [手册](clrs-sup-2-s-24-2-1.md#b0)
+[Solution](clrs-sup-3-s-24-2-1.md#b0) · [Manual](clrs-sup-2-s-24-2-1.md#b0)
 
 <a id="b137"></a>
 
 <strong>24.2-2</strong> In [Figure 24.1](clrs-24-1.md#b3)(b), what is the net flow across the cut ({<em>s</em>, <em>v</em><sub>2</sub>, <em>v</em><sub>4</sub>}, {<em>v</em><sub>1</sub>, <em>v</em><sub>3</sub>, <em>t</em>})? What is the capacity of this cut?
 
-[答案](clrs-sup-3-s-24-2-2.md#b0) · [手册](clrs-sup-2-s-24-2-2.md#b0)
+[Solution](clrs-sup-3-s-24-2-2.md#b0) · [Manual](clrs-sup-2-s-24-2-2.md#b0)
 
 <a id="b138"></a>
 
@@ -633,7 +655,7 @@ Because each iteration of FORD-FULKERSON takes <em>O</em>(<em>E</em>) time when 
 
 <strong>24.2-4</strong> In the example of [Figure 24.6](clrs-24-2.md#b101), what is the minimum cut corresponding to the maximum flow shown? Of the augmenting paths appearing in the example, which one cancels flow?
 
-[答案](clrs-sup-3-s-24-2-4.md#b0) · [手册](clrs-sup-2-s-24-2-4.md#b0)
+[Solution](clrs-sup-3-s-24-2-4.md#b0) · [Manual](clrs-sup-2-s-24-2-4.md#b0)
 
 <a id="b140"></a>
 
@@ -643,46 +665,46 @@ Because each iteration of FORD-FULKERSON takes <em>O</em>(<em>E</em>) time when 
 
 <strong>24.2-6</strong> Suppose that each source <em>s</em><sub><em>i</em></sub> in a flow network with multiple sources and sinks produces exactly <em>p</em><sub><em>i</em></sub> units of flow, so that Σ<sub><em>v</em>∈<em>V</em></sub> <em>f</em> (<em>s</em><sub><em>i</em></sub>, <em>v</em>) = <em>p</em><sub><em>i</em></sub>. Suppose also that each sink <em>t</em><sub><em>j</em></sub> consumes exactly <em>q</em><sub><em>j</em></sub> units, so that Σ<sub><em>v</em>∈<em>V</em></sub> <em>f</em> (<em>v</em>, <em>t</em><sub><em>j</em></sub>) = <em>q</em><sub><em>j</em></sub>, where Σ<sub><em>i</em></sub> <em>p</em><sub><em>i</em></sub> = Σ<sub><em>j</em></sub> <em>q</em><sub><em>j</em></sub>. Show how to convert the problem of finding a flow <em>f</em> that obeys these additional constraints into the problem of finding a maximum flow in a single-source, single-sink flow network.
 
-[答案](clrs-sup-3-s-24-2-6.md#b0) · [手册](clrs-sup-2-s-24-2-6.md#b0)
+[Solution](clrs-sup-3-s-24-2-6.md#b0) · [Manual](clrs-sup-2-s-24-2-6.md#b0)
 
 <a id="b142"></a>
 
 <strong>24.2-7</strong> Prove [Lemma 24.2](clrs-24-2.md#b42).
 
-[答案](clrs-sup-3-s-24-2-7.md#b0) · [手册](clrs-sup-2-s-24-2-7.md#b0)
+[Solution](clrs-sup-3-s-24-2-7.md#b0) · [Manual](clrs-sup-2-s-24-2-7.md#b0)
 
 <a id="b143"></a>
 
 <strong>24.2-8</strong> Suppose that we redefine the residual network to disallow edges into <em>s</em>. Argue that the procedure FORD-FULKERSON still correctly computes a maximum flow.
 
-[答案](clrs-sup-3-s-24-2-8.md#b0) · [手册](clrs-sup-2-s-24-2-8.md#b0)
+[Solution](clrs-sup-3-s-24-2-8.md#b0) · [Manual](clrs-sup-2-s-24-2-8.md#b0)
 
 <a id="b144"></a>
 
 <strong>24.2-9</strong> Suppose that both <em>f</em> and <em>f</em> ′ are flows in a flow network. Does the augmented flow <em>f</em> ↑ <em>f</em> ′ satisfy the flow conservation property? Does it satisfy the capacity constraint?
 
-[答案](clrs-sup-3-s-24-2-9.md#b0) · [手册](clrs-sup-2-s-24-2-9.md#b0)
+[Solution](clrs-sup-3-s-24-2-9.md#b0) · [Manual](clrs-sup-2-s-24-2-9.md#b0)
 
 <a id="b145"></a>
 
 <strong>24.2-10</strong> Show how to find a maximum flow in a flow network <em>G</em> = (<em>V</em>, <em>E</em>) by a sequence of at most |<em>E</em>| augmenting paths. (<em>Hint:</em> Determine the paths <em>after</em> finding the maximum flow.)
 
-[答案](clrs-sup-3-s-24-2-10.md#b0) · [手册](clrs-sup-2-s-24-2-10.md#b0)
+[Solution](clrs-sup-3-s-24-2-10.md#b0) · [Manual](clrs-sup-2-s-24-2-10.md#b0)
 
 <a id="b146"></a>
 
 <strong>24.2-11</strong> The <strong><em>edge connectivity</em></strong> of an undirected graph is the minimum number <em>k</em> of edges that must be removed to disconnect the graph. For example, the edge connectivity of a tree is 1, and the edge connectivity of a cyclic chain of vertices is 2. Show how to determine the edge connectivity of an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>) by running a maximum-flow algorithm on at most |<em>V</em>| flow networks, each having <em>O</em>(<em>V</em> + <em>E</em>) vertices and <em>O</em>(<em>E</em>) edges.
 
-[答案](clrs-sup-3-s-24-2-11.md#b0) · [手册](clrs-sup-2-s-24-2-11.md#b0)
+[Solution](clrs-sup-3-s-24-2-11.md#b0) · [Manual](clrs-sup-2-s-24-2-11.md#b0)
 
 <a id="b147"></a>
 
 <strong>24.2-12</strong> You are given a flow network <em>G</em>, where <em>G</em> contains edges entering the source <em>s</em>. Let <em>f</em> be a flow in <em>G</em> with |<em>f</em>| ≥ 0 in which one of the edges (<em>v</em>, <em>s</em>) entering the source has <em>f</em> (<em>v</em>, <em>s</em>) = 1. Prove that there must exist another flow <em>f</em> ′ with <em>f</em> ′(<em>v</em>, <em>s</em>) = 0 such that |<em>f</em>| = |<em>f</em>′|. Give an <em>O</em>(<em>E</em>)-time algorithm to compute <em>f</em>′, given <em>f</em> and assuming that all edge capacities are integers.
 
-[答案](clrs-sup-3-s-24-2-12.md#b0) · [手册](clrs-sup-2-s-24-2-12.md#b0)
+[Solution](clrs-sup-3-s-24-2-12.md#b0) · [Manual](clrs-sup-2-s-24-2-12.md#b0)
 
 <a id="b148"></a>
 
 <strong>24.2-13</strong> Suppose that you wish to find, among all minimum cuts in a flow network <em>G</em> with integer capacities, one that contains the smallest number of edges. Show how to modify the capacities of <em>G</em> to create a new flow network <em>G</em>′ in which any minimum cut in <em>G</em>′ is a minimum cut with the smallest number of edges in <em>G</em>.
 
-[答案](clrs-sup-3-s-24-2-13.md#b0) · [手册](clrs-sup-2-s-24-2-13.md#b0)
+[Solution](clrs-sup-3-s-24-2-13.md#b0) · [Manual](clrs-sup-2-s-24-2-13.md#b0)

@@ -34,97 +34,49 @@
 
 SEARCH(<em>S</em>, <em>k</em>)
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a><a id="b10"></a>
 
-一种查询操作。给定集合 <em>S</em> 和键值 <em>k</em>，返回指针 <em>x</em>，它指向
-
-<a id="b9"></a>
-
-<em>S</em> 中满足 <em>x</em>.<em>key</em> = <em>k</em> 的一个元素，或者返回 NIL，如果这样的元素
-
-<a id="b10"></a>
-
-不属于 <em>S</em>。
+一种查询操作。给定集合 <em>S</em> 和键值 <em>k</em>，返回指针 <em>x</em>，它指向 <em>S</em> 中满足 <em>x</em>.<em>key</em> = <em>k</em> 的一个元素。如果 <em>S</em> 中没有这样的元素，则返回 NIL。
 
 <a id="b11"></a>
 
 INSERT(<em>S</em>, <em>x</em>)
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a><a id="b14"></a>
 
-一种修改操作，将 <em>x</em> 指向的元素添加到
-
-<a id="b13"></a>
-
-集合 <em>S</em> 中。通常假设元素 <em>x</em> 中集合的实现所需的各个属性
-
-<a id="b14"></a>
-
-都已初始化。
+一种修改操作，将 <em>x</em> 指向的元素添加到集合 <em>S</em> 中。通常假设元素 <em>x</em> 中集合的实现所需的各个属性都已初始化。
 
 <a id="b15"></a>
 
 DELETE(<em>S</em>, <em>x</em>)
 
-<a id="b16"></a>
+<a id="b16"></a><a id="b17"></a><a id="b18"></a>
 
-一种修改操作。给定指针 <em>x</em>，它指向
-
-<a id="b17"></a>
-
-集合 <em>S</em> 中的一个元素，该操作从 <em>S</em> 中删除 <em>x</em>。（注意，这个操作的参数是指向
-
-<a id="b18"></a>
-
-元素 <em>x</em> 的指针，而非键值。）
+一种修改操作。给定指针 <em>x</em>，它指向集合 <em>S</em> 中的一个元素，该操作从 <em>S</em> 中删除 <em>x</em>。（注意，这个操作的参数是指向元素 <em>x</em> 的指针，而非键值。）
 
 <a id="b19"></a>
 
 MINIMUM(<em>S</em>) 和 MAXIMUM(<em>S</em>)
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a><a id="b22"></a>
 
-对全序集 <em>S</em> 的查询操作，返回的指针指向
-
-<a id="b21"></a>
-
-<em>S</em> 中键最小（对于 MINIMUM）或键最大（对于
-
-<a id="b22"></a>
-
-MAXIMUM）的元素。
+对全序集 <em>S</em> 的查询操作，返回的指针指向 <em>S</em> 中键最小（对于 MINIMUM）或键最大（对于 MAXIMUM）的元素。
 
 <a id="b23"></a>
 
 SUCCESSOR(<em>S</em>, <em>x</em>)
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a><a id="b26"></a>
 
-一种查询操作。给定元素 <em>x</em>，其键取自全序
-
-<a id="b25"></a>
-
-集 <em>S</em>，返回指向 <em>S</em> 中下一个更大元素的指针，或者返回 NIL，如果 <em>x</em> 是
-
-<a id="b26"></a>
-
-最大元素。
+一种查询操作。给定元素 <em>x</em>，其键取自全序集 <em>S</em>，返回指向 <em>S</em> 中下一个更大元素的指针。如果 <em>x</em> 是最大元素，则返回 NIL。
 
 <a id="b27"></a>
 
 PREDECESSOR(<em>S</em>, <em>x</em>)
 
-<a id="b28"></a>
+<a id="b28"></a><a id="b29"></a><a id="b30"></a>
 
-一种查询操作。给定元素 <em>x</em>，其键取自全序
-
-<a id="b29"></a>
-
-集 <em>S</em>，返回指向 <em>S</em> 中下一个更小元素的指针，或者返回 NIL，如果 <em>x</em>
-
-<a id="b30"></a>
-
-是最小元素。
+一种查询操作。给定元素 <em>x</em>，其键取自全序集 <em>S</em>，返回指向 <em>S</em> 中下一个更小元素的指针。如果 <em>x</em> 是最小元素，则返回 NIL。
 
 <a id="b31"></a>
 

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 13-3 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-13-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-13-3"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-13-3">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-13-3.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 13 章 · 红黑树</h2><a href="clrs-sup-3-s-13-1-3.html">练习 13.1-3 解答</a>
+<a href="clrs-sup-3-s-13-1-4.html">练习 13.1-4 解答</a>
+<a href="clrs-sup-3-s-13-1-5.html">练习 13.1-5 解答</a>
+<a href="clrs-sup-3-s-13-1-6.html">练习 13.1-6 解答</a>
+<a href="clrs-sup-3-s-13-1-7.html">练习 13.1-7 解答</a>
+<a href="clrs-sup-3-s-13-1-8.html">练习 13.1-8 解答</a>
+<a href="clrs-sup-3-s-13-2-1.html">练习 13.2-1 解答</a>
+<a href="clrs-sup-3-s-13-2-2.html">练习 13.2-2 解答</a>
+<a href="clrs-sup-3-s-13-2-3.html">练习 13.2-3 解答</a>
+<a href="clrs-sup-3-s-13-2-4.html">练习 13.2-4 解答</a>
+<a href="clrs-sup-3-s-13-2-5.html">练习 13.2-5 解答</a>
+<a href="clrs-sup-3-s-13-3-1.html">练习 13.3-1 解答</a>
+<a href="clrs-sup-3-s-13-3-3.html">练习 13.3-3 解答</a>
+<a href="clrs-sup-3-s-13-3-4.html">练习 13.3-4 解答</a>
+<a href="clrs-sup-3-s-13-3-5.html">练习 13.3-5 解答</a>
+<a href="clrs-sup-3-s-13-4-1.html">练习 13.4-1 解答</a>
+<a href="clrs-sup-3-s-13-4-2.html">练习 13.4-2 解答</a>
+<a href="clrs-sup-3-s-13-4-3.html">练习 13.4-3 解答</a>
+<a href="clrs-sup-3-s-13-4-5.html">练习 13.4-5 解答</a>
+<a href="clrs-sup-3-s-13-4-7.html">练习 13.4-7 解答</a>
+<a href="clrs-sup-3-s-13-4-8.html">练习 13.4-8 解答</a>
+<a href="clrs-sup-3-s-13-4-9.html">练习 13.4-9 解答</a>
+<a href="clrs-sup-3-s-13-1.html">思考题 13-1 解答</a>
+<a href="clrs-sup-3-s-13-2.html">思考题 13-2 解答</a>
+<a href="clrs-sup-3-s-13-3.html" aria-current="page">思考题 13-3 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-13-3">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 13 章 · 红黑树 · 原版第 176–179 页</div>
+<h1>思考题 13-3 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-13-problems.html#b20" title="思考题">原题</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell">a. 设 <span class="math">N(h)</span> 为高度为 <span class="math">h</span> 的 AVL 树的最少结点数。我们将对 <span class="math">h</span> 用归纳法证明 <span class="math">N(h) ≥ F<sub>h</sub></span>。</div><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">基本情况为 <span class="math">h = 0</span> 和 <span class="math">h = 1</span>。高度为 <span class="math">0</span> 的树只有一个根，因此 <span class="math">N(0) = 1 &gt; 0 = F<sub>0</sub></span>。高度为 <span class="math">1</span> 的树至少有两个结点，因此</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b1" lang="en">English</a></div>
+<div class="row k-math" id="b2"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>N</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo>&gt;</mo><mn>1</mn><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">N(1) = 2 &gt; 1 = F_{1} .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">在归纳步骤中，高度为 <span class="math">h</span> 的 AVL 树的根有两个孩子。一个孩子的高度为 <span class="math">h − 1</span>，另一个的高度至少为 <span class="math">h − 2</span>。由归纳假设，<span class="math">N(h − 1) ≥ F<sub>h−1</sub></span> 且 <span class="math">N(h − 2) ≥ F<sub>h−2</sub></span>。因此，<span class="math">N(h) ≥ N(h − 1) + N(h − 2) ≥ F<sub>h−1</sub> + F<sub>h−2</sub> = F<sub>h</sub></span>。根据 <span class="math">N(h)</span> 的定义，对任何有 <span class="math">n</span> 个结点、高度为 <span class="math">h</span> 的 AVL 树，都有 <span class="math">N(h) ≤ n</span>，从而 <span class="math">n ≥ F<sub>h</sub></span>。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">由于 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>h</mi></msub><mo>≥</mo><msup><mi>φ</mi><mi>h</mi></msup><mi mathvariant="normal">/</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">F_h\ge\varphi^h/\sqrt{5}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1572em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">φ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span></span></span></span></span><span class="mord">/</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">5</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span>，我们有 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><msup><mi>φ</mi><mi>h</mi></msup><mi mathvariant="normal">/</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">n\ge\varphi^h/\sqrt{5}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1572em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">φ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span></span></span></span></span><span class="mord">/</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">5</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span>，或等价地，<span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>φ</mi></msub><msqrt><mn>5</mn></msqrt><mi>n</mi></mrow><annotation encoding="application/x-tex">h\le\log_\varphi\sqrt{5}n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8304em;vertical-align:-0.136em;"></span><span class="mord mathnormal">h</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2875em;vertical-align:-0.3802em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0573em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">φ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3802em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">5</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span><span class="mord mathnormal">n</span></span></span></span></span>。由式（3.19），<span class="math">h = O(lg n)</span>。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">b. 按照提示，我们用旋转来平衡子树的高度。属性 <span class="math">h</span> 应满足 <span class="math">x.h = 1 + max {x.left.h, x.right.h}</span>。按照这一规则，空子树的 <span class="math">h</span> 属性为 <span class="math">−1</span>，于是叶结点满足 <span class="math">h = 0</span>。</div><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">为说明各种可能性，我们只考察 <span class="math">x.left.h = x.right.h + 2</span> 的情形。<span class="math">x.right.h = x.left.h + 2</span> 的情形与此对称。在图中，<span class="math">k</span> 表示某些子树的高度，其他高度也用 <span class="math">k</span> 来表示。共有两种可能。令 <span class="math">y = x.left</span>。第一种可能是 <span class="math">y.left.h = y.right.h + 1</span>。对 <span class="math">x</span> 执行一次右旋即可恢复 AVL 性质。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b6" lang="en">English</a></div>
+<div class="row k-figure" id="b7"><figure class="cell"><a class="plate" href="../../assets/supfig/c161.svg"><img src="../../assets/supfig/c161.svg" class="paper diagram vector-art" alt="Diagram from Solution to Problem 13-3" width="925" height="356" style="width:19.271em;max-width:100%;height:auto;aspect-ratio:925.0 / 356.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">另一种可能是 <span class="math">y.right.h = y.left.h + 1</span>。先对 <span class="math">y</span> 执行一次左旋，再对 <span class="math">x</span> 执行一次右旋，即可恢复 AVL 性质。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b8" lang="en">English</a></div>
+<div class="row k-figure" id="b9"><figure class="cell"><a class="plate" href="../../assets/supfig/c162.svg"><img src="../../assets/supfig/c162.svg" class="paper diagram vector-art" alt="Diagram from Solution to Problem 13-3" width="1477" height="464" style="width:30.771em;max-width:100%;height:auto;aspect-ratio:1477.0 / 464.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">下面给出 <code>BALANCE</code> 过程。它假设如果 <span class="math">x.left.h</span> 和 <span class="math">x.right.h</span> 相差超过 <span class="math">1</span>，二者就相差 <span class="math">2</span>。它还假设根的父结点为 <code>NIL</code>。该过程返回一个指针，指向原来以 <span class="math">x</span> 为根的子树现在的根。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b10" lang="en">English</a></div>
+<div class="row k-code" id="b11"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">BALANCE(x)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if |x.left.h − x.right.h| &gt; 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if x.left.h &gt; x.right.h</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">y = x.left</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">if y.right.h &gt; y.left.h</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">RIGHT-ROTATE(x)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">x.h = x.h − 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">y.h = y.h + 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">return y</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">else w = y.right</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">LEFT-ROTATE(y)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">RIGHT-ROTATE(x)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">x.h = x.h − 2</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">y.h = y.h − 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">w.h = w.h + 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">return w</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else y = x.right</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">if y.left.h &gt; y.right.h</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">LEFT-ROTATE(x)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">x.h = x.h − 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">y.h = y.h + 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">return y</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">else w = y.left</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">RIGHT-ROTATE(y)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">LEFT-ROTATE(x)</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">x.h = x.h − 2</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">y.h = y.h − 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">w.h = w.h + 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">return w</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else return x  // 以 x 为根的子树没有改变</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">调用一次 <code>BALANCE</code> 需要 <span class="math">O(1)</span> 时间，执行 <span class="math">O(1)</span> 次旋转。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell">c. <code>AVL-INSERT</code> 的伪代码如下：</div><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b13" lang="en">English</a></div>
+<div class="row k-code" id="b14"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">AVL-INSERT(T, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">TREE-INSERT(T, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x = z.p</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if x.h == 0</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x.h = 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">repeat</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">x = x.p</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">subtree-height = x.h</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">x = BALANCE(x)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">until x == NIL or subtree-height == x.h</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">该过程通过 <code>TREE-INSERT</code> 插入 <span class="math">z</span> 后，把 <span class="math">x</span> 设为 <span class="math">z</span> 的父结点。调用 <code>TREE-INSERT</code> 之前，<span class="math">x</span> 要么是叶结点，要么只有一个孩子。若 <span class="math">x</span> 原来有一个孩子，则其高度原先必为 <span class="math">1</span>，添加 <span class="math">z</span> 作为 <span class="math">x</span> 的另一个孩子不会改变 <span class="math">x</span> 的高度。由于 <span class="math">x</span> 的高度不变，这棵树仍是 AVL 树。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">不过，如果 <span class="math">x</span> 原来是叶结点，它的高度就会从 <span class="math">0</span> 增至 <span class="math">1</span>。如果 <span class="math">x</span> 没有兄弟结点，则缺失的兄弟结点的高度为 <span class="math">−1</span>，此时 <span class="math">x</span> 的父结点的两个孩子的高度相差 <span class="math">2</span>。我们需要对 <span class="math">x</span> 的父结点运行 <code>BALANCE</code>。如果这次执行 <code>BALANCE</code> 没有改变 <span class="math">x</span> 的父结点的高度，就可以结束。否则，就必须沿树向上走一层。如此不断上移，直到某个结点的高度不再改变，或者已对根运行过 <code>BALANCE</code>。</p><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">d. 由于树高为 <span class="math">O(lg n)</span>，每次调用 <code>BALANCE</code> 需要 <span class="math">O(1)</span> 时间并执行 <span class="math">O(1)</span> 次旋转，因此调用一次 <code>AVL-INSERT</code> 需要 <span class="math">O(lg n)</span> 时间，并执行 <span class="math">O(lg n)</span> 次旋转。</div><a class="pair" href="../en/clrs-sup-3-s-13-3.html#b17" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-13-2.html" rel="prev"><small>← 上一节</small>思考题 13-2 解答</a><a href="clrs-sup-3-s-14-1-1.html" rel="next"><small>下一节 →</small>练习 14.1-1 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-13-3">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

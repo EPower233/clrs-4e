@@ -2,6 +2,8 @@
 
 Source pages 367–369 · [中文](../zh/clrs-sup-3-s-24-3.md) · [目录](../目录.md)
 
+[Question](clrs-24-problems.md#b13)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Assume for the sake of contradiction that C<sub>k</sub> ∉ T for some C<sub>k</sub> ∈ R<sub>i</sub>. Since C<sub>k</sub> ∉ T, we must have C<sub>k</sub> ∈ S. On the other hand, we have J<sub>i</sub> ∈ T. Thus, the edge (C<sub>k</sub>, J<sub>i</sub>) crosses the cut (S, T). But c(C<sub>k</sub>, J<sub>i</sub>) = ∞ by construction, which contradicts the assumption that (S, T) is a <em>finite</em>-capacity cut.

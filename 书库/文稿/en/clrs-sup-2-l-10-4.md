@@ -2,6 +2,8 @@
 
 Source pages 228–229 · [中文](../zh/clrs-sup-2-l-10-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-10-3.md#b0)
+
 <a id="b0"></a>
 
 For linear relationships, linked lists work well. But how to handle non-linear relationships?

@@ -2,48 +2,26 @@
 
 Source page 29 · [中文](../zh/clrs-sup-3-s-3-3-8.md) · [目录](../目录.md)
 
+[Question](clrs-3-3.md#b115)
+
 <a id="b0"></a>
 
 We have two base cases: i = 0 and i = 1. For i = 0, we have
 
-<a id="b1"></a>
+<a id="b1"></a><a id="b2"></a><a id="b3"></a>
 
 $$
-\frac{\varphi^0-\hat{\varphi}^0}{\sqrt{5}}=\frac{1-1}{\sqrt{5}}
-$$
-
-<a id="b2"></a>
-
-$$
-= 0
-$$
-
-<a id="b3"></a>
-
-$$
-= F_{0},\allowbreak
+\begin{aligned}\frac{\varphi^0-\hat{\varphi}^0}{\sqrt{5}}&=\frac{1-1}{\sqrt{5}}\\&= 0\\&= F_{0},\allowbreak\end{aligned}
 $$
 
 <a id="b4"></a>
 
 and for i = 1, we have
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a><a id="b7"></a>
 
 $$
-\begin{aligned}\frac{\phi^1-\hat\phi^1}{\sqrt5}&=\frac{(1+\sqrt5)-(1-\sqrt5)}{2\sqrt5}\\&=\frac{2\sqrt5}{2\sqrt5}\end{aligned}
-$$
-
-<a id="b6"></a>
-
-$$
-= 1
-$$
-
-<a id="b7"></a>
-
-$$
-= F_{1}.
+\begin{aligned}\frac{\phi^1-\hat\phi^1}{\sqrt5}&=\frac{(1+\sqrt5)-(1-\sqrt5)}{2\sqrt5}\\&=\frac{2\sqrt5}{2\sqrt5}\\&= 1\\&= F_{1}.\end{aligned}
 $$
 
 <a id="b8"></a>

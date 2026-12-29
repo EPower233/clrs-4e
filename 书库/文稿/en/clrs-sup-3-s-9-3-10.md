@@ -2,6 +2,8 @@
 
 Source pages 119–120 · [中文](../zh/clrs-sup-3-s-9-3-10.md) · [目录](../目录.md)
 
+[Question](clrs-9-3.md#b45)
+
 <a id="b0"></a>
 
 Let’s start out by supposing that the median (the lower median, since we know we have an even number of elements) is in X. Let’s call the median value m, and let’s suppose that it’s in X\[k\]. Then k elements of X are less than or equal to m and n − k elements of X are greater than or equal to m. We know that in the two arrays combined, there must be n elements less than or equal to m and n elements greater than or equal to m, and so there must be n − k elements of Y that are less than or equal to m and n − (n − k) = k elements of Y that are greater than or equal to m.

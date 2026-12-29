@@ -2,18 +2,20 @@
 
 原版第 273–275 页 · [English](../en/clrs-sup-3-s-19-2.md) · [目录](../目录.md)
 
+[原题](clrs-19-problems.md#b11)
+
 <a id="b0"></a>
 
 a. 用 n 表示结点数，令 n = (m + 1)/3，从而 m = 3n − 1。首先执行 n 次操作 `MAKE-TREE`(v<sub>1</sub>)、`MAKE-TREE`(v<sub>2</sub>)、…、`MAKE-TREE`(v<sub>n</sub>)。然后依次执行 n − 1 次 `GRAFT` 操作 `GRAFT`(v<sub>1</sub>, v<sub>2</sub>)、`GRAFT`(v<sub>2</sub>, v<sub>3</sub>)、…、`GRAFT`(v<sub>n−1</sub>, v<sub>n</sub>)。这一序列生成一棵不相交集合树，它是由 n 个结点构成的一条线性链，以 v<sub>n</sub> 为根，v<sub>1</sub> 为唯一的叶结点。然后反复执行 `FIND-DEPTH`(v<sub>1</sub>)，共 n 次。操作总次数为 n + (n − 1) + n = 3n − 1 = m。
 
 <a id="b1"></a>
 
-每次 `MAKE-TREE` 和 `GRAFT` 操作均花费 O(1) 时间。每次 `FIND-DEPTH` 操作必须沿着一条包含 n 个结点的查找路径前进，因此这 n 次 `FIND-DEPTH` 操作中每次都要花费 Θ(n) 时间。总时间为 n ⋅ Θ(n) + (2n − 1) ⋅ O(1) =
+每次 `MAKE-TREE` 和 `GRAFT` 操作均花费 O(1) 时间。每次 `FIND-DEPTH` 操作必须沿着一条包含 n 个结点的查找路径前进，因此这 n 次 `FIND-DEPTH` 操作中每次都要花费 Θ(n) 时间。总时间为
 
 <a id="b2"></a>
 
 $$
-\Theta (n^{2}) = \Theta (m^{2}) .
+\begin{aligned}n\cdot\Theta(n)+(2n-1)\cdot O(1)&=\Theta(n^2)\\&=\Theta(m^2).\end{aligned}
 $$
 
 <a id="b3"></a>

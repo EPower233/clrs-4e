@@ -2,6 +2,8 @@
 
 Source pages 71–74 · [中文](../zh/clrs-sup-2-l-4-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-4-3.md#b0)
+
 <a id="b0"></a>
 
 1\. Guess the solution.

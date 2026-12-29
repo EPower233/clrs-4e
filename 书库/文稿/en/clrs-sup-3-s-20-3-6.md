@@ -2,6 +2,8 @@
 
 Source page 286 · [中文](../zh/clrs-sup-3-s-20-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b66)
+
 <a id="b0"></a>
 
 The nonrecursive version of DFS needs to change the `DFS-VISIT` procedure, but not the DFS procedure.

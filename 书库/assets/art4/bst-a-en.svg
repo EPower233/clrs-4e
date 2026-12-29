@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="458" height="380" viewBox="0 0 458 380" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Binary search tree (a)</title>
+<desc id="desc">Root k₂ has right child k₄. Expected search cost is 2.80.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M177.41 53.76L97.59 104.24" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214.45 53.98L291.55 104.02" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294.55 131.66L252.45 174.34" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M325.34 131.77L366.66 174.23" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M372.38 209.78L355.73 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M391.19 209.99L406.81 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.16 135.68L52 170" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88.84 135.68L106 170" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M227.38 209.78L210.73 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246.62 209.78L263.27 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="196" cy="42" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="196" y="49.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">k₂</text>
+<circle cx="79" cy="116" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="79" y="123.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">k₁</text>
+<circle cx="310" cy="116" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="310" y="123.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">k₄</text>
+<rect x="20" y="170" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="42" y="197.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₀</text>
+<rect x="94" y="170" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="116" y="197.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₁</text>
+<circle cx="237" cy="190" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="237" y="197.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">k₃</text>
+<circle cx="382" cy="190" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="382" y="197.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">k₅</text>
+<rect x="179" y="244" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="201" y="271.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₂</text>
+<rect x="251" y="244" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="273" y="271.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₃</text>
+<rect x="324" y="244" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="346" y="271.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₄</text>
+<rect x="394" y="244" width="44" height="40" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="416" y="271.16" text-anchor="middle" font-size="24" font-weight="500" fill="var(--ink)" class="math">d₅</text>
+</svg>

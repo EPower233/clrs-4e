@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="827" height="260" viewBox="0 0 827 260" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 31.5 · Encryption in a public-key system</title>
+<desc id="desc">Figure 31.5 Encryption in a public key system. Bob encrypts the message M using Alice’s public key P_{A} and transmits the resulting ciphertext C = P_{A}(M) over a communication channel to Alice. An eavesdropper who captures the transmitted ciphertext gains no information about M. Alice receives C and decrypts it using her secret key to obtain the original message M = S_{A}(C).</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12sub" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--sub)"/></marker></defs>
+<text x="181" y="36.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">Bob</text>
+<text x="181" y="81.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">encrypt</text>
+<rect x="141" y="100" width="80" height="56" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.55"/>
+<text class="math" x="181" y="134.2" text-anchor="middle" font-size="24" fill="var(--ink)">P<tspan dy="5.76" font-size="17.28" font-style="normal">A</tspan><tspan dy="-5.76">​</tspan></text>
+<text x="646" y="36.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">Alice</text>
+<text x="646" y="81.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">decrypt</text>
+<rect x="606" y="100" width="80" height="56" rx="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.55"/>
+<text class="math" x="646" y="134.2" text-anchor="middle" font-size="24" fill="var(--ink)">S<tspan dy="5.76" font-size="17.28" font-style="normal">A</tspan><tspan dy="-5.76">​</tspan></text>
+<text x="414" y="60.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">communication channel</text>
+<text class="math" x="414" y="109.6" text-anchor="middle" font-size="22" fill="var(--ink)">C = P<tspan dy="5.28" font-size="15.84" font-style="normal">A</tspan><tspan dy="-5.28">​</tspan>(M)</text>
+<text class="math" x="37" y="133.9" text-anchor="middle" font-size="23" fill="var(--ink)">M</text>
+<text class="math" x="790" y="133.9" text-anchor="middle" font-size="23" fill="var(--ink)">M</text>
+<path d="M57 128L127 128" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M226 128L592 128" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M691 128L761 128" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<circle cx="501" cy="128" r="6.5" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<path d="M501 128 C554 159 477 193 519 219" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="486" y="201.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">eavesdropper</text>
+<text class="math" x="548" y="238.9" text-anchor="middle" font-size="23" fill="var(--ink)">C</text>
+</svg>

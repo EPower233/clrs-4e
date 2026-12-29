@@ -2,6 +2,8 @@
 
 原版第 46 页 · [English](../en/clrs-sup-3-s-4-5-4.md) · [目录](../目录.md)
 
+[原题](clrs-4-5.md#b45)
+
 <a id="b0"></a>
 
 当 a = 1、b = 2 且 f(n) = lg n 时，要使 af(n/b) ≤ cf(n) 成立，就需要 (lg(n/2))/ lg n &lt; c。因为 lg(n/2) = lg n − 1，所以需要 (lg n − 1)/ lg n &lt; c。而对于任意常数 c &lt; 1，都有无穷多个 n 值使这个不等式不成立。

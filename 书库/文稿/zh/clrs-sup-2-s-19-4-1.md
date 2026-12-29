@@ -2,6 +2,8 @@
 
 原版第 476–477 页 · [English](../en/clrs-sup-2-s-19-4-1.md) · [目录](../目录.md)
 
+[原题](clrs-19-4.md#b119)
+
 <a id="b0"></a>
 
 按正文的提示，对 `MAKE-SET`、`UNION` 和 `FIND-SET` 操作的总次数使用归纳法进行证明。

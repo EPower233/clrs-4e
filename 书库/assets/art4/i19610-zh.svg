@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="401" viewBox="0 0 456 401" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 34.11  布尔公式树</title>
+<desc id="desc">内部结点 y₁ 至 y₆ 分别表示 ∧、∨、→、¬、∨ 和 ↔。叶子从左至右为 x₁、x₂、¬x₁、x₃、x₄、¬x₂。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M302 21L302 58" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302 58L179 120" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 120L99 182" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 120L268 182" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M268 182L268 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M268 244L209 306" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99 182L50.02 232.49" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="255.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₁</text>
+<path d="M99 182L145.38 232.12" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="161" y="255.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₂</text>
+<path d="M209 306L169.4 349.92" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="373.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">¬x₁</text>
+<path d="M209 306L249.45 350.06" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="373.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₃</text>
+<path d="M268 244L310.42 290.08" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="326" y="313.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₄</text>
+<path d="M302 58L393.15 111.38" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413" y="129.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">¬x₂</text>
+<circle cx="302" cy="58" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="302" y="65.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">∧</text>
+<text x="334" y="33.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₁</text>
+<circle cx="179" cy="120" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="179" y="127.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">∨</text>
+<text x="211" y="86.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₂</text>
+<circle cx="99" cy="182" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="99" y="189.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">→</text>
+<text x="73" y="157.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₃</text>
+<circle cx="268" cy="182" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="268" y="189.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">¬</text>
+<text x="300" y="157.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₄</text>
+<circle cx="268" cy="244" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="268" y="251.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">∨</text>
+<text x="300" y="219.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₅</text>
+<circle cx="209" cy="306" r="21" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="209" y="313.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">↔</text>
+<text x="183" y="281.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--sub)" class="math">y₆</text>
+</svg>

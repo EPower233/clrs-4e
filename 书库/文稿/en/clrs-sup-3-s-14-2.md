@@ -2,6 +2,8 @@
 
 Source pages 194–196 · [中文](../zh/clrs-sup-3-s-14-2.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b2)
+
 <a id="b0"></a>
 
 We solve the longest palindrome subsequence (LPS) problem in a manner similar to how we compute the longest common subsequence in [Section 14.4](clrs-14-4.md).
@@ -38,13 +40,9 @@ Let X = ⟨x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub>⟩ be the input sequ
 
 3\. If n = 2 and x<sub>1</sub> ≠ x<sub>2</sub>, then m = 1 and z<sub>1</sub> is equal to either x<sub>1</sub> or x<sub>n</sub>.
 
-<a id="b9"></a>
+<a id="b9"></a><a id="b10"></a>
 
-4\. If n &gt; 2 and x<sub>1</sub> = x<sub>n</sub>, then m &gt; 2, z<sub>1</sub> = z<sub>m</sub> = x<sub>1</sub> = x<sub>n</sub>, and Z<sub>2, m−1</sub> is an LPS
-
-<a id="b10"></a>
-
-of X<sub>2, n−1</sub>.
+4\. If n &gt; 2 and x<sub>1</sub> = x<sub>n</sub>, then m &gt; 2, z<sub>1</sub> = z<sub>m</sub> = x<sub>1</sub> = x<sub>n</sub>, and Z<sub>2, m−1</sub> is an LPS of X<sub>2, n−1</sub>.
 
 <a id="b11"></a>
 

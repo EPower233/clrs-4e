@@ -2,6 +2,8 @@
 
 Source pages 60–61 · [中文](../zh/clrs-sup-3-s-5-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-5-2.md#b41)
+
 <a id="b0"></a>
 
 We make three observations:

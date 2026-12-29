@@ -2,6 +2,8 @@
 
 Source pages 117–118 · [中文](../zh/clrs-sup-3-s-9-3-7.md) · [目录](../目录.md)
 
+[Question](clrs-9-3.md#b42)
+
 <a id="b0"></a>
 
 The main pipeline should have a y-coordinate that is the median of the y-coordinates of the n wells. That is, the number of wells north of the pipeline should equal the number of wells south of the pipeline. If n is odd, then the pipeline should run through some well with the median y-coordinate. If n is even, the pipeline should run between the two middle wells or through one of them.

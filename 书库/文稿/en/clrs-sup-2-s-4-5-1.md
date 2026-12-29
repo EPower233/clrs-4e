@@ -2,6 +2,8 @@
 
 Source page 91 · [中文](../zh/clrs-sup-2-s-4-5-1.md) · [目录](../目录.md)
 
+[Question](clrs-4-5.md#b37)
+
 <a id="b0"></a>
 
 In all parts of this problem, we have a = 2 and b = 4, and thus $n^{\log_{b}a}=n^{\log_{4}2}=$

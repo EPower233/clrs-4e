@@ -2,6 +2,8 @@
 
 Source pages 747–750 · [中文](../zh/clrs-20-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-20-4.md#b0) · [Manual](clrs-sup-2-l-20-4.md#b0)
+
 参校 · 中文第 3 版 · 22.4 拓扑排序 · 第 369 页
 
 <a id="b0"></a>
@@ -43,7 +45,7 @@ A directed graph <em>G</em> is acyclic if and only if a depth-first search of <e
 
 <a id="b8"></a>
 
-![Figure 20.7 (a) Professor Bumstead topologically sorts his clothing when getting dresse…](../../assets/clrs/i11429.jpg)
+![20.7 · A topological order for getting dressed](../../assets/art4/i11429-en.svg)
 
 <a id="b9"></a>
 
@@ -85,28 +87,28 @@ TOPOLOGICAL-SORT produces a topological sort of the directed acyclic graph provi
 
 <strong>20.4-1</strong> Show the ordering of vertices produced by TOPOLOGICAL-SORT when it is run on the dag of [Figure 20.8](clrs-20-4.md#b15). Assume that the <strong>for</strong> loop of lines 5–7 of the DFS procedure considers the vertices in alphabetical order, and assume that each adjacency list is ordered alphabetically.
 
-[答案](clrs-sup-3-s-20-4-1.md#b0) · [手册](clrs-sup-2-s-20-4-1.md#b0)
+[Solution](clrs-sup-3-s-20-4-1.md#b0) · [Manual](clrs-sup-2-s-20-4-1.md#b0)
 
 <a id="b19"></a>
 
 <strong>20.4-2</strong> Give a linear-time algorithm that, given a directed acyclic graph <em>G</em> = (<em>V</em>, <em>E</em>) and two vertices <em>a</em>, <em>b</em> ∈ <em>V</em>, returns the number of simple paths from <em>a</em> to <em>b</em> in <em>G</em>. For example, the directed acyclic graph of [Figure 20.8](clrs-20-4.md#b15) contains exactly four simple paths from vertex <em>p</em> to vertex <em>v</em>: 〈<em>p</em>, <em>o</em>, <em>v</em>〉, 〈<em>p</em>, <em>o</em>, <em>r</em>, <em>y</em>, <em>v</em>〉, 〈<em>p</em>, <em>o</em>, <em>s</em>, <em>r</em>, <em>y</em>, <em>v</em>〉, and 〈<em>p</em>, <em>s</em>, <em>r</em>, <em>y</em>, <em>v</em>〉. Your algorithm needs only to count the simple paths, not list them.
 
-[答案](clrs-sup-3-s-20-4-2.md#b0) · [手册](clrs-sup-2-s-20-4-2.md#b0)
+[Solution](clrs-sup-3-s-20-4-2.md#b0) · [Manual](clrs-sup-2-s-20-4-2.md#b0)
 
 <a id="b20"></a>
 
 <strong>20.4-3</strong> Give an algorithm that determines whether an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>) contains a simple cycle. Your algorithm should run in <em>O</em>(<em>V</em>) time, independent of |<em>E</em>|.
 
-[答案](clrs-sup-3-s-20-4-3.md#b0) · [手册](clrs-sup-2-s-20-4-3.md#b0)
+[Solution](clrs-sup-3-s-20-4-3.md#b0) · [Manual](clrs-sup-2-s-20-4-3.md#b0)
 
 <a id="b21"></a>
 
 <strong>20.4-4</strong> Prove or disprove: If a directed graph <em>G</em> contains cycles, then the vertex ordering produced by TOPOLOGICAL-SORT(<em>G</em>) minimizes the number of “bad” edges that are inconsistent with the ordering produced.
 
-[答案](clrs-sup-3-s-20-4-4.md#b0) · [手册](clrs-sup-2-s-20-4-4.md#b0)
+[Solution](clrs-sup-3-s-20-4-4.md#b0) · [Manual](clrs-sup-2-s-20-4-4.md#b0)
 
 <a id="b22"></a>
 
 <strong>20.4-5</strong> Another way to topologically sort a directed acyclic graph <em>G</em> = (<em>V</em>, <em>E</em>) is to repeatedly find a vertex of in-degree 0, output it, and remove it and all of its outgoing edges from the graph. Explain how to implement this idea so that it runs in time <em>O</em>(<em>V</em> + <em>E</em>). What happens to this algorithm if <em>G</em> has cycles?
 
-[答案](clrs-sup-3-s-20-4-5.md#b0) · [手册](clrs-sup-2-s-20-4-5.md#b0)
+[Solution](clrs-sup-3-s-20-4-5.md#b0) · [Manual](clrs-sup-2-s-20-4-5.md#b0)

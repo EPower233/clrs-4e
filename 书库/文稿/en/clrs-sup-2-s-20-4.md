@@ -2,6 +2,8 @@
 
 Source page 525 · [中文](../zh/clrs-sup-2-s-20-4.md) · [目录](../目录.md)
 
+[Question](clrs-20-problems.md#b24)
+
 <a id="b0"></a>
 
 Compute G<sup>T</sup> in the usual way, so that G<sup>T</sup> is G with its edges reversed. Then do a depth-first search on G<sup>T</sup>, but in the main loop of DFS, consider the vertices in order of increasing values of L(v). If vertex u is in the depth-first tree with root v, then min(u) = v. Clearly, this algorithm takes O(V + E) time.

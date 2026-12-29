@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="887" height="587" viewBox="0 0 887 587" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 25.1　匹配与增广路径</title>
+<desc id="desc">图 25.1 一个二分图，其中 V = L ∪ R, L = {l₁, l₂, … , l₇}，且 R = {r₁, r₂, … , r₈}。(a) 蓝色突出显示的是基数为 4 的匹配 M。已匹配顶点为蓝色，未匹配顶点为棕色。(b) 橙色突出显示的五条边组成连接顶点 l₆ 和 r₈ 的一条 M-增广路径 P。(c) 蓝色突出显示的边集 M′ = M ⊕ P 是一个比 M 多一条边的匹配，使已匹配顶点中又增加了 l₆ 和 r₈。该匹配不是最大匹配（见练习 25.1-1）。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M59.78 76.78L235.22 104.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 81.65L236.7 165.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 132.35L236.7 48.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 194.91L238.82 52.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 208.78L235.22 236.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 213.65L236.7 297.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 217.09L238.82 359.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 260.91L238.82 118.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 264.35L236.7 180.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 283.09L238.82 425.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 330.35L236.7 246.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 335.22L235.22 307.78" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 340.78L235.22 368.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.14 390.71L240.86 186.29" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 406.78L235.22 434.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 472.78L235.22 500.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 137.22L235.22 109.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 137.22L235.22 109.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 203.22L235.22 175.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59.78 203.22L235.22 175.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 345.65L236.7 429.35" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3 345.65L236.7 429.35" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 458.91L238.82 316.09" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.18 458.91L238.82 316.09" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="74" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="41" y="79.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="140" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="41" y="145.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="206" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="41" y="211.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="272" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="41" y="277.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="338" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="41" y="343.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="404" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="41" y="409.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="42" cy="470" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="41" y="475.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="41" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="252" y="46.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="107" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="252" y="112.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="173" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="252" y="178.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="239" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="252" y="244.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="305" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="252" y="310.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="371" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="252" y="376.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="437" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="252" y="442.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="253" cy="503" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="252" y="508.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">8</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="42" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">L</text>
+<text class="math" x="253" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">R</text>
+<text x="147.5" y="564.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M355.78 76.78L531.22 104.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 81.65L532.7 165.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 132.35L532.7 48.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 194.91L534.82 52.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 208.78L531.22 236.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 213.65L532.7 297.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 217.09L534.82 359.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 260.91L534.82 118.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 264.35L532.7 180.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 283.09L534.82 425.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 330.35L532.7 246.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 340.78L531.22 368.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.14 390.71L536.86 186.29" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 137.22L531.22 109.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 137.22L531.22 109.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 203.22L531.22 175.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 203.22L531.22 175.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 335.22L531.22 307.78" fill="none" stroke="#ee8b38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 335.22L531.22 307.78" fill="none" stroke="var(--gold)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 406.78L531.22 434.22" fill="none" stroke="#ee8b38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 406.78L531.22 434.22" fill="none" stroke="var(--gold)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 472.78L531.22 500.22" fill="none" stroke="#ee8b38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.78 472.78L531.22 500.22" fill="none" stroke="var(--gold)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 345.65L532.7 429.35" fill="none" stroke="#ee8b38" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 345.65L532.7 429.35" fill="none" stroke="#5fc2ec" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.3 345.65L532.7 429.35" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 458.91L534.82 316.09" fill="none" stroke="#ee8b38" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 458.91L534.82 316.09" fill="none" stroke="#5fc2ec" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.18 458.91L534.82 316.09" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="74" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="337" y="79.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="140" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="337" y="145.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="206" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="337" y="211.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="272" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="337" y="277.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="338" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="337" y="343.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="404" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="337" y="409.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="338" cy="470" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="337" y="475.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="41" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="548" y="46.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="107" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="548" y="112.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="173" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="548" y="178.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="239" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="548" y="244.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="305" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="548" y="310.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="371" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="548" y="376.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="437" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="548" y="442.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="549" cy="503" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="548" y="508.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">8</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="338" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">L</text>
+<text class="math" x="549" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">R</text>
+<text x="443.5" y="564.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M651.78 76.78L827.22 104.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 81.65L828.7 165.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 132.35L828.7 48.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648.18 194.91L830.82 52.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 208.78L827.22 236.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 213.65L828.7 297.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648.18 217.09L830.82 359.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648.18 260.91L830.82 118.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 264.35L828.7 180.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648.18 283.09L830.82 425.91" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 330.35L828.7 246.65" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 340.78L827.22 368.22" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650.3 345.65L828.7 429.35" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646.14 390.71L832.86 186.29" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648.18 458.91L830.82 316.09" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 137.22L827.22 109.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 137.22L827.22 109.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 203.22L827.22 175.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 203.22L827.22 175.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 335.22L827.22 307.78" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 335.22L827.22 307.78" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 406.78L827.22 434.22" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 406.78L827.22 434.22" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 472.78L827.22 500.22" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.78 472.78L827.22 500.22" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="634" cy="74" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="633" y="79.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="140" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="633" y="145.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="206" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="633" y="211.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="272" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="633" y="277.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="338" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="633" y="343.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="404" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="633" y="409.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="634" cy="470" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="633" y="475.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="41" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="844" y="46.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="107" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="844" y="112.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="173" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="844" y="178.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="239" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="844" y="244.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="305" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="844" y="310.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="371" r="18" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="844" y="376.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="437" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="844" y="442.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="845" cy="503" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="844" y="508.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">8</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="634" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">L</text>
+<text class="math" x="845" y="554.9" text-anchor="middle" font-size="23" fill="var(--sub)">R</text>
+<text x="739.5" y="564.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(c)</text>
+</svg>

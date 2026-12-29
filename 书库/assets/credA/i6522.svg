@@ -1,46 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="236" height="720" viewBox="0 0 236 720" role="img" aria-labelledby="head detail">
-<title id="head">Figure 11.5 · Double hashing</title><desc id="detail">Probe slots 1 → 5 → 9 to insert 14.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 11.5 · Double hashing</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c171a20:#e4edf6;--cabdff7:#203f58;--cfce3b3:#543c24;}}</style><desc id="detail">Probe slots 1 → 5 → 9 to insert 14.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
-<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#171a20"/></marker></defs>
-<rect width="236" height="720" fill="#fff"/>
-<rect x="60" y="22" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="0"/>
+<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="var(--c171a20,#171a20)"/></marker></defs>
+
+<rect x="60" y="22" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="0"/>
 <text x="34" y="56.91" class="roman" font-size="27" data-index="0">0</text>
-<rect x="60" y="74" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="1"/>
+<rect x="60" y="74" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="1"/>
 <text x="34" y="108.91" class="roman" font-size="27" data-index="1">1</text>
 <text x="112" y="110.56" class="roman" font-size="32" data-item="1">79</text>
-<rect x="60" y="126" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="2"/>
+<rect x="60" y="126" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="2"/>
 <text x="34" y="160.91" class="roman" font-size="27" data-index="2">2</text>
-<rect x="60" y="178" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="3"/>
+<rect x="60" y="178" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="3"/>
 <text x="34" y="212.91" class="roman" font-size="27" data-index="3">3</text>
-<rect x="60" y="230" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="4"/>
+<rect x="60" y="230" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="4"/>
 <text x="34" y="264.91" class="roman" font-size="27" data-index="4">4</text>
 <text x="112" y="266.56" class="roman" font-size="32" data-item="4">69</text>
-<rect x="60" y="282" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="5"/>
+<rect x="60" y="282" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="5"/>
 <text x="34" y="316.91" class="roman" font-size="27" data-index="5">5</text>
 <text x="112" y="318.56" class="roman" font-size="32" data-item="5">98</text>
-<rect x="60" y="334" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="6"/>
+<rect x="60" y="334" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="6"/>
 <text x="34" y="368.91" class="roman" font-size="27" data-index="6">6</text>
-<rect x="60" y="386" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="7"/>
+<rect x="60" y="386" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="7"/>
 <text x="34" y="420.91" class="roman" font-size="27" data-index="7">7</text>
 <text x="112" y="422.56" class="roman" font-size="32" data-item="7">72</text>
-<rect x="60" y="438" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="8"/>
+<rect x="60" y="438" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="8"/>
 <text x="34" y="472.91" class="roman" font-size="27" data-index="8">8</text>
-<rect x="60" y="490" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="9"/>
+<rect x="60" y="490" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="9"/>
 <text x="34" y="524.91" class="roman" font-size="27" data-index="9">9</text>
 <text x="112" y="526.56" class="roman" font-size="32" data-item="9">14</text>
-<rect x="60" y="542" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="10"/>
+<rect x="60" y="542" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="10"/>
 <text x="34" y="576.91" class="roman" font-size="27" data-index="10">10</text>
-<rect x="60" y="594" width="104" height="52" fill="#fce3b3" stroke="none" stroke-width="0" data-cell="11"/>
+<rect x="60" y="594" width="104" height="52" fill="var(--cfce3b3,#fce3b3)" stroke="none" stroke-width="0" data-cell="11"/>
 <text x="34" y="628.91" class="roman" font-size="27" data-index="11">11</text>
 <text x="112" y="630.56" class="roman" font-size="32" data-item="11">50</text>
-<rect x="60" y="646" width="104" height="52" fill="#abdff7" stroke="none" stroke-width="0" data-cell="12"/>
+<rect x="60" y="646" width="104" height="52" fill="var(--cabdff7,#abdff7)" stroke="none" stroke-width="0" data-cell="12"/>
 <text x="34" y="680.91" class="roman" font-size="27" data-index="12">12</text>
-<path d="M60 22h104 M60 74h104 M60 126h104 M60 178h104 M60 230h104 M60 282h104 M60 334h104 M60 386h104 M60 438h104 M60 490h104 M60 542h104 M60 594h104 M60 646h104 M60 698h104 M60 22v676 M164 22v676" fill="none" stroke="#171a20" stroke-width="2.2"/>
-<path d="M169 100 C229 100 229 298 178 298" fill="none" stroke="#171a20" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-probe="1-5"/>
-<path d="M169 318 C229 318 229 516 178 516" fill="none" stroke="#171a20" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-probe="5-9"/>
+<path d="M60 22h104 M60 74h104 M60 126h104 M60 178h104 M60 230h104 M60 282h104 M60 334h104 M60 386h104 M60 438h104 M60 490h104 M60 542h104 M60 594h104 M60 646h104 M60 698h104 M60 22v676 M164 22v676" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.2"/>
+<path d="M169 100 C229 100 229 298 178 298" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-probe="1-5"/>
+<path d="M169 318 C229 318 229 516 178 516" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-probe="5-9"/>
 </svg>

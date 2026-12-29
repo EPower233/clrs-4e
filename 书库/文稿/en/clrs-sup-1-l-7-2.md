@@ -2,6 +2,8 @@
 
 Source pages 73–75 · [中文](../zh/clrs-sup-1-l-7-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-7-1.md#b0)
+
 <a id="b0"></a>
 
 Quicksort is based on the three-step process of divide-and-conquer.

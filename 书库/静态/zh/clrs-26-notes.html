@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>本章注记 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-26-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-26-notes"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-26-notes">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-26-notes.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 26 章 · 并行算法</h2><a href="clrs-26.html">26 并行算法</a>
+<a href="clrs-26-1.html">26.1 分叉–汇合并行模型基础</a>
+<a href="clrs-26-2.html">26.2 并行矩阵乘法</a>
+<a href="clrs-26-3.html">26.3 并行归并排序</a>
+<a href="clrs-26-problems.html">思考题</a>
+<a href="clrs-26-notes.html" aria-current="page">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-26-notes">← 返回交互阅读版</a>
+<div class="meta">第 26 章 · 并行算法 · 原版第 1023–1024 页</div>
+<h1>本章注记</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">多种形式的并行计算机和用于并行编程的算法模型已经存在多年。本书早期版本曾介绍排序网络和 PRAM（并行随机存取机）模型。数据并行模型 <span class="math">[58, 217]</span> 是另一种流行的算法编程模型，其特点是以向量和矩阵运算为原语。顺序一致性的概念由 Lamport <a href="clrs-bibliography-251.html#b24">[275]</a> 提出。</p><a class="pair" href="../en/clrs-26-notes.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">Graham <a href="clrs-bibliography-151.html#b46">[197]</a> 和 Brent <a href="clrs-bibliography-51.html#b20">[71]</a> 证明了存在达到<a href="clrs-26-1.html#b55">定理 26.1</a> 所给界的调度器。Eager、Zahorjan 和 Lazowska <a href="clrs-bibliography-101.html#b28">[129]</a> 证明了任意贪心调度器都能达到这个界，并提出用工作量和跨度分析并行算法的方法（尽管他们当时使用的并非这两个名称）。Blelloch <a href="clrs-bibliography-51.html#b6">[57]</a> 开发了一种用于数据并行编程的算法编程模型，以工作量和跨度（他称为“深度”）为基础。Blumofe 和 Leiserson <a href="clrs-bibliography-51.html#b12">[63]</a> 给出了一种基于随机化“工作窃取”的任务并行计算分布式调度算法，并证明它能达到界 <span class="math"><em>E</em>[<em>T</em><sub><em>P</em></sub>] ≤ <em>T</em><sub>1</sub>/<em>P</em> + <em>O</em>(<em>T</em><sub>∞</sub>)</span>。Arora、Blumofe 和 Plaxton <a href="clrs-bibliography.html#b19">[20]</a> 以及 Blelloch、Gibbons 和 Matias <a href="clrs-bibliography-51.html#b10">[61]</a> 也给出了可证明性能良好的任务并行计算调度算法。近年来的文献中有许多调度并行程序的算法和策略。</p><a class="pair" href="../en/clrs-26-notes.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">并行伪代码和编程模型受到了 Cilk <span class="math">[290, 291, 383, 396]</span> 的影响。开源项目 OpenCilk（www.opencilk.org）通过扩展 C 和 C<span class="math">++</span> 编程语言来支持 Cilk 编程。本章的所有并行算法都可以直接用 Cilk 编写。</p><a class="pair" href="../en/clrs-26-notes.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">Lee <a href="clrs-bibliography-251.html#b30">[281]</a> 以及 Bocchino、Adve、Adve 和 Snir <a href="clrs-bibliography-51.html#b13">[64]</a> 表达了对非确定性并行程序的担忧。算法研究文献中提出了许多用于检测竞争以及扩充分叉–汇合模型以避免或安全地容纳各种非确定性的算法策略（例如，见 <span class="math">[60, 85, 118, 140, 160, 282, 283, 412, 461]</span>）。Blelloch、Fineman、Gibbons 和 Shun <a href="clrs-bibliography-51.html#b8">[59]</a> 表明，确定性并行算法通常能与相应的非确定性算法一样快，甚至更快。</p><a class="pair" href="../en/clrs-26-notes.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">本章中的几个并行算法曾出现在 C. E. Leiserson 和 H. Prokop 未发表的讲义中，最初用 Cilk 实现。并行归并排序算法的灵感来自 Akl <a href="clrs-bibliography.html#b11">[12]</a> 提出的一种算法。</p><a class="pair" href="../en/clrs-26-notes.html#b4" lang="en">English</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-26-1.html#b18" title="原版第 975 页"><sup>1</sup></a> 在数学中，投影是一种幂等函数，即满足 <span class="math"><em>f</em></span> ○ <span class="math"><em>f</em> = <em>f</em></span> 的函数 <span class="math"><em>f</em></span>。这里，函数 <span class="math"><em>f</em></span> 将分叉–汇合程序的集合 <span class="math">𝒫</span> 映射到串行程序的集合 <span class="math">𝒫<sub><em>S</em></sub> ⊂ 𝒫</span>，这些串行程序本身也是没有并行性的分叉–汇合程序。对于分叉–汇合程序 <span class="math"><em>x</em> ∈ 𝒫</span>，由于 <span class="math"><em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>)</span>，因此我们所定义的串行投影确实是数学意义上的投影。</aside><a class="pair" href="../en/clrs-26-notes.html#b5" lang="en">English</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-2"><aside class="cell"><a href="clrs-26-1.html#b25" title="原版第 976 页"><sup>2</sup></a> 在文献中也称为计算有向无环图。</aside><a class="pair" href="../en/clrs-26-notes.html#b6" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-26-problems.html" rel="prev"><small>← 上一节</small>思考题</a><a href="clrs-27.html" rel="next"><small>下一节 →</small>27 在线算法</a></nav>
+<footer><a href="../index.html#clrs-26-notes">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

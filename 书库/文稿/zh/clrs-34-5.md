@@ -10,7 +10,7 @@ NP 完全问题出现在许多不同的领域，包括布尔逻辑、图、算�
 
 <a id="b1"></a>
 
-![Figure 34.13 The structure of NP-completeness proofs in Sections 34.4 and 34.5. All pro…](../../assets/clrs/i19631.jpg)
+![图 34.13  NP 完全性证明中的归约](../../assets/art4/i19631-zh.svg)
 
 <a id="b2"></a>
 
@@ -92,7 +92,7 @@ $$
 
 <a id="b21"></a>
 
-![Figure 34.14 The graph G derived from the 3-CNF formula ϕ = C1 ∧ C2 ∧ C3, where C1 = (x…](../../assets/clrs/i19656.jpg)
+![图 34.14  从 3-CNF-SAT 归约到 CLIQUE](../../assets/art4/i19656-zh.svg)
 
 <a id="b22"></a>
 
@@ -116,7 +116,7 @@ $$
 
 <a id="b27"></a>
 
-![Figure 34.15 Reducing CLIQUE to VERTEX-COVER. (a) An undirected graph G = (V, E)](../../assets/clrs/i19660.jpg)
+![图 34.15  从 CLIQUE 归约到 VERTEX-COVER](../../assets/art4/i19660-zh.svg)
 
 <a id="b28"></a>
 
@@ -230,19 +230,11 @@ VERTEX-COVER = {〈<em>G, k</em>〉：图 <em>G</em> 有大小为 <em>k</em> 的
 
 <em>E</em>′ 中最后一类边将每条这样的路径的首顶点 \[<em>u, u</em><sup>(1)</sup>, 1\] 和末顶点 \[<em>u, u</em><sup>(degree(<em>u</em>))</sup>, 6\] 分别与每个选择顶点相连。也就是说，<em>E</em>′ 包含以下各边
 
-<a id="b56"></a>
+<a id="b56"></a><a id="b57"></a><a id="b58"></a>
 
 $$
 \begin{aligned}&\{(s_j,[u,u^{(1)},1]):{u\in V}\ \text{且}\ {1\le j\le k}\}\\&\quad{}\cup\{(s_j,[u,u^{(\operatorname{degree}(u))},6]):{u\in V}\ \text{且}\ {1\le j\le k}\}.\end{aligned}
 $$
-
-<a id="b57"></a>
-
-
-
-<a id="b58"></a>
-
-
 
 <a id="b59"></a>
 

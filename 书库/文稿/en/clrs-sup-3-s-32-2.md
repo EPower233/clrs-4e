@@ -2,6 +2,8 @@
 
 Source pages 403–404 · [中文](../zh/clrs-sup-3-s-32-2.md) · [目录](../目录.md)
 
+[Question](clrs-32-problems.md#b6)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> First, we show that the order of suffixes of P is the same as the order of its nonempty suffixes. We use lowercase Greek letters to denote a substring, possibly empty, of P, and individual lowercase letters to denote single metacharacters of P. Each metacharacter of P is a triple of characters from T.

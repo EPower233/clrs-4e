@@ -2,6 +2,8 @@
 
 Source pages 211–214 · [中文](../zh/clrs-sup-3-s-14-11.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b56)
+
 <a id="b0"></a>
 
 We state the subproblem (k, s) as “What is the cheapest way to satisfy all the demands of months k, …, n when starting with a surplus of s before the kth month?” A <strong><em>plan</em></strong> for the subproblem (k, s) would specify the number of machines to manufacture for each month k, …, n such that demands are satisfied.
@@ -60,7 +62,7 @@ The recurrence suggests how to build an optimal plan in a bottom-up fashion. We 
 
 ```
 INVENTORY-PLANNING(d, n, m, c, h)
-  compute 
+  compute D=\sum^{n}_{i=1}d_{i}
   let cost[1 : n, 0 : D] and make[1 : n, 0 : D] be new tables
   // Compute cost[n, 0 : D] and make[n, 0 : D].
   for s = 0 to D

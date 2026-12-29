@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>31 Number-Theoretic Algorithms · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-31.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-31"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-31">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-31.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 31 · Number-Theoretic Algorithms</h2><a href="clrs-31.html" aria-current="page">31 Number-Theoretic Algorithms</a>
+<a href="clrs-31-1.html">31.1 Elementary number-theoretic notions</a>
+<a href="clrs-31-2.html">31.2 Greatest common divisor</a>
+<a href="clrs-31-3.html">31.3 Modular arithmetic</a>
+<a href="clrs-31-4.html">31.4 Solving modular linear equations</a>
+<a href="clrs-31-5.html">31.5 The Chinese remainder theorem</a>
+<a href="clrs-31-6.html">31.6 Powers of an element</a>
+<a href="clrs-31-7.html">31.7 The RSA public-key cryptosystem</a>
+<a href="clrs-31-8.html">★ 31.8 Primality testing</a>
+<a href="clrs-31-problems.html">Problems</a>
+<a href="clrs-31-notes.html">Chapter notes</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h3" href="#b2">Size of inputs and cost of arithmetic computations</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-31">← Interactive reader</a>
+<div class="meta">Chapter 31 · Number-Theoretic Algorithms · Original pages 1164–1165</div>
+<h1>31 Number-Theoretic Algorithms</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Number theory was once viewed as a beautiful but largely useless subject in pure mathematics. Today number-theoretic algorithms are used widely, due in large part to the invention of cryptographic schemes based on large prime numbers. These schemes are feasible because we can find large primes quickly, and they are secure because we do not know how to factor the product of large primes (or solve related problems, such as computing discrete logarithms) efficiently. This chapter presents some of the number theory and related algorithms that underlie such applications.</p><a class="pair" href="../zh/clrs-31.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">We start in <a href="clrs-31-1.html">Section 31.1</a> by introducing basic concepts of number theory, such as divisibility, modular equivalence, and unique prime factorization. <a href="clrs-31-2.html">Section 31.2</a> studies one of the world’s oldest algorithms: Euclid’s algorithm for computing the greatest common divisor of two integers, and <a href="clrs-31-3.html">Section 31.3</a> reviews concepts of modular arithmetic. <a href="clrs-31-4.html">Section 31.4</a> then explores the set of multiples of a given number <span class="math"><em>a</em></span>, modulo <span class="math"><em>n</em></span>, and shows how to find all solutions to the equation <span class="math"><em>ax</em> = <em>b</em> (mod <em>n</em>)</span> by using Euclid’s algorithm. The Chinese remainder theorem is presented in <a href="clrs-31-5.html">Section 31.5</a>. <a href="clrs-31-6.html">Section 31.6</a> considers powers of a given number <span class="math"><em>a</em></span>, modulo <span class="math"><em>n</em></span>, and presents a repeated-squaring algorithm for efficiently computing <span class="math"><em>a</em><sup><em>b</em></sup> mod <em>n</em></span>, given <span class="math"><em>a</em>, <em>b</em></span>, and <span class="math"><em>n</em></span>. This operation is at the heart of efficient primality testing and of much modern cryptography, such as the RSA public-key cryptosystem described in <a href="clrs-31-7.html">Section 31.7</a>. We wrap up in <a href="clrs-31-8.html">Section 31.8</a>, which examines a randomized primality test. This test finds large primes efficiently, an essential step in creating keys for the RSA cryptosystem.</p><a class="pair" href="../zh/clrs-31.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b2"><h3 class="cell">Size of inputs and cost of arithmetic computations</h3><a class="pair" href="../zh/clrs-31.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">Because we’ll be working with large integers, we need to adjust how to think about the size of an input and about the cost of elementary arithmetic operations.</p><a class="pair" href="../zh/clrs-31.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">In this chapter, a “large input” typically means an input containing “large integers” rather than an input containing “many integers” (as for sorting). Thus, the size of an input depends on the <em>number of bits</em> required to represent that input, not just the number of integers in the input. An algorithm with integer inputs <span class="math"><em>a</em><sub>1</sub>, <em>a</em><sub>2</sub></span>, …, <span class="math"><em>a</em><sub><em>k</em></sub></span> is a <strong><em>polynomial-time algorithm</em></strong> if it runs in time polynomial in <span class="math">lg <em>a</em><sub>1</sub>, lg <em>a</em><sub>2</sub></span>, …, <span class="math">lg <em>a</em><sub><em>k</em></sub></span>, that is, polynomial in the lengths of its binary-encoded inputs.</p><a class="pair" href="../zh/clrs-31.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">Most of this book considers the elementary arithmetic operations (multiplications, divisions, or computing remainders) as primitive operations that take one unit of time. Counting the number of such arithmetic operations that an algorithm performs provides a basis for making a reasonable estimate of the algorithm’s actual running time on a computer. Elementary operations can be time-consuming, however, when their inputs are large. It thus becomes appropriate to measure how many <strong><em>bit operations</em></strong> a number-theoretic algorithm requires. In this model, multiplying two <span class="math"><em>β</em></span>-bit integers by the ordinary method uses <span class="math">Θ(<em>β</em><sup>2</sup>)</span> bit operations. Similarly, dividing a <span class="math"><em>β</em></span>-bit integer by a shorter integer or taking the remainder of a <span class="math"><em>β</em></span>-bit integer when divided by a shorter integer requires <span class="math">Θ(<em>β</em><sup>2</sup>)</span> time by simple algorithms. (See <a href="clrs-31-1.html#b90">Exercise 31.1-12</a>.) Faster methods are known. For example, a simple divide-and-conquer method for multiplying two <span class="math"><em>β</em></span>-bit integers has a running time of <span class="math">Θ(<em>β</em><sup>lg 3</sup>)</span>, and <span class="math"><em>O</em>(<em>β</em> lg <em>β</em> lg lg <em>β</em>)</span> time is possible. For practical purposes, however, the <span class="math">Θ(<em>β</em><sup>2</sup>)</span> algorithm is often best, and we use this bound as a basis for our analyses. In this chapter, we’ll usually analyze algorithms in terms of both the number of arithmetic operations and the number of bit operations they require.</p><a class="pair" href="../zh/clrs-31.html#b5" lang="zh-Hans">中文</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第31章 数论算法 · 第 557 页</p></article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-30-notes.html" rel="prev"><small>← Previous</small>Chapter notes</a><a href="clrs-31-1.html" rel="next"><small>Next →</small>31.1 Elementary number-theoretic notions</a></nav>
+<footer><a href="../index.html#clrs-31">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

@@ -10,7 +10,7 @@ NP-complete problems arise in diverse domains: boolean logic, graphs, arithmetic
 
 <a id="b1"></a>
 
-![Figure 34.13 The structure of NP-completeness proofs in Sections 34.4 and 34.5. All pro…](../../assets/clrs/i19631.jpg)
+![Figure 34.13  Reductions in NP-completeness proofs](../../assets/art4/i19631-en.svg)
 
 <a id="b2"></a>
 
@@ -92,7 +92,7 @@ Conversely, suppose that <em>G</em> contains a clique <em>V</em>′ of size <em>
 
 <a id="b21"></a>
 
-![Figure 34.14 The graph G derived from the 3-CNF formula ϕ = C1 ∧ C2 ∧ C3, where C1 = (x…](../../assets/clrs/i19656.jpg)
+![Figure 34.14  From 3-CNF-SAT to CLIQUE](../../assets/art4/i19656-en.svg)
 
 <a id="b22"></a>
 
@@ -116,7 +116,7 @@ Moreover, the reduction uses the instance of 3-CNF-SAT, but not the solution. We
 
 <a id="b27"></a>
 
-![Figure 34.15 Reducing CLIQUE to VERTEX-COVER. (a) An undirected graph G = (V, E)](../../assets/clrs/i19660.jpg)
+![Figure 34.15  From CLIQUE to VERTEX-COVER](../../assets/art4/i19660-en.svg)
 
 <a id="b28"></a>
 
@@ -230,19 +230,11 @@ The intuition behind these edges is that if vertex <em>u</em> ∈ <em>V</em> bel
 
 The final type of edge in <em>E</em>′ joins the first vertex \[<em>u, u</em><sup>(1)</sup>, 1\] and the last vertex \[<em>u, u</em><sup>(degree(<em>u</em>))</sup>, 6\] of each of these paths to each of the selector vertices. That is, <em>E</em>′ includes the edges
 
-<a id="b56"></a>
+<a id="b56"></a><a id="b57"></a><a id="b58"></a>
 
 $$
 \begin{aligned}&\{(s_j,[u,u^{(1)},1]):{u\in V}\ \text{and}\ {1\le j\le k}\}\\&\quad{}\cup\{(s_j,[u,u^{(\operatorname{degree}(u))},6]):{u\in V}\ \text{and}\ {1\le j\le k}\}.\end{aligned}
 $$
-
-<a id="b57"></a>
-
-
-
-<a id="b58"></a>
-
-
 
 <a id="b59"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 800–804 · [中文](../zh/clrs-22-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-3.md#b0) · [Manual](clrs-sup-2-l-22-3.md#b0)
+
 参校 · 中文第 3 版 · 24.2 有向无环图中的单源最短路径问题 · 第 395 页
 
 <a id="b0"></a>
@@ -77,7 +79,7 @@ A useful application of this algorithm arises in determining critical paths in <
 
 <strong>22.2-2</strong> Suppose that you change line 3 of DAG-SHORTEST-PATHS to read
 
-[答案](clrs-sup-3-s-22-2-2.md#b0) · [手册](clrs-sup-2-s-22-2-2.md#b0)
+[Solution](clrs-sup-3-s-22-2-2.md#b0) · [Manual](clrs-sup-2-s-22-2-2.md#b0)
 
 <a id="b16"></a>
 
@@ -93,10 +95,10 @@ Show that the procedure remains correct.
 
 <strong>22.2-3</strong> An alternative way to represent a PERT chart looks more like the dag of [Figure 20.7](clrs-20-4.md#b8) on page 574. Vertices represent tasks and edges represent sequencing constraints, that is, edge (<em>u</em>, <em>v</em>) indicates that task <em>u</em> must be performed before task <em>v</em>. Vertices, not edges, have weights. Modify the DAG-SHORTEST-PATHS procedure so that it finds a longest path in a directed acyclic graph with weighted vertices in linear time.
 
-[答案](clrs-sup-3-s-22-2-3.md#b0) · [手册](clrs-sup-2-s-22-2-3.md#b0)
+[Solution](clrs-sup-3-s-22-2-3.md#b0) · [Manual](clrs-sup-2-s-22-2-3.md#b0)
 
 <a id="b19"></a>
 
 <strong>★ 22.2-4</strong> Give an efficient algorithm to count the total number of paths in a directed acyclic graph. The count should include all paths between all pairs of vertices and all paths with 0 edges. Analyze your algorithm.
 
-[答案](clrs-sup-3-s-22-2-4.md#b0) · [手册](clrs-sup-2-s-22-2-4.md#b0)
+[Solution](clrs-sup-3-s-22-2-4.md#b0) · [Manual](clrs-sup-2-s-22-2-4.md#b0)

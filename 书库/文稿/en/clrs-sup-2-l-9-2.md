@@ -2,6 +2,8 @@
 
 Source pages 195–196 · [中文](../zh/clrs-sup-2-l-9-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-9-1.md#b0)
+
 <a id="b0"></a>
 
 We can easily obtain an upper bound of n − 1 comparisons for finding the minimum of a set of n elements.

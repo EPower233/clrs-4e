@@ -2,6 +2,8 @@
 
 Source pages 1142–1152 · [中文](../zh/clrs-30-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-30-3.md#b0) · [Manual](clrs-sup-2-l-30-3.md#b0)
+
 参校 · 中文第 3 版 · 30.2 DFT与FFT · 第 545 页
 
 <a id="b0"></a>
@@ -441,13 +443,13 @@ where the vectors <em>a</em> and <em>b</em> are padded with 0s to length 2<em>n<
 
 <strong>30.2-1</strong> Prove [Corollary 30.4](clrs-30-2.md#b19).
 
-[答案](clrs-sup-3-s-30-2-1.md#b0) · [手册](clrs-sup-2-s-30-2-1.md#b0)
+[Solution](clrs-sup-3-s-30-2-1.md#b0) · [Manual](clrs-sup-2-s-30-2-1.md#b0)
 
 <a id="b92"></a>
 
 <strong>30.2-2</strong> Compute the DFT of the vector (0, 1, 2, 3).
 
-[答案](clrs-sup-3-s-30-2-2.md#b0) · [手册](clrs-sup-2-s-30-2-2.md#b0)
+[Solution](clrs-sup-3-s-30-2-2.md#b0) · [Manual](clrs-sup-2-s-30-2-2.md#b0)
 
 <a id="b93"></a>
 
@@ -469,7 +471,7 @@ where the vectors <em>a</em> and <em>b</em> are padded with 0s to length 2<em>n<
 
 <strong>30.2-7</strong> Given a list of values <em>z</em><sub>0</sub>, <em>z</em><sub>1</sub>, … , <em>z</em><sub><em>n</em>−1</sub> (possibly with repetitions), show how to find the coefficients of a polynomial <em>P</em>(<em>x</em>) of degree-bound <em>n</em> + 1 that has zeros only at <em>z</em><sub>0</sub>, <em>z</em><sub>1</sub>, … , <em>z</em><sub><em>n</em>−1</sub> (possibly with repetitions). Your procedure should run in <em>O</em>(<em>n</em> lg<sup>2</sup> <em>n</em>) time. (<em>Hint:</em> The polynomial <em>P</em>(<em>x</em>) has a zero at <em>z</em><sub><em>j</em></sub> if and only if <em>P</em>(<em>x</em>) is a multiple of (<em>x</em> − <em>z</em><sub><em>j</em></sub>).)
 
-[答案](clrs-sup-3-s-30-2-7.md#b0) · [手册](clrs-sup-2-s-30-2-7.md#b0)
+[Solution](clrs-sup-3-s-30-2-7.md#b0) · [Manual](clrs-sup-2-s-30-2-7.md#b0)
 
 <a id="b98"></a>
 

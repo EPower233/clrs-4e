@@ -2,6 +2,8 @@
 
 Source pages 324–332 · [中文](../zh/clrs-9-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-9-4.md#b0) · [Manual](clrs-sup-2-l-9-4.md#b0)
+
 参校 · 中文第 3 版 · 9.3 最坏情况为线性时间的选择算法 · 第 137 页
 
 <a id="b0"></a>
@@ -56,7 +58,7 @@ The pseudocode starts by executing the <strong>while</strong> loop in lines 1–
 
 <a id="b6"></a>
 
-![Figure 9.3 The relationships between elements (shown as circles) immediately after line…](../../assets/clrs/i5433.jpg)
+![Figure 9.3 · The median of medians](../../assets/art4/i5433-en.svg)
 
 <a id="b7"></a>
 
@@ -180,7 +182,7 @@ As in a comparison sort (see [Section 8.1](clrs-8-1.md)), SELECT and RANDOMIZED-
 
 <strong>9.3-1</strong> In the algorithm SELECT, the input elements are divided into groups of 5. Show that the algorithm works in linear time if the input elements are divided into groups of 7 instead of 5.
 
-[答案](clrs-sup-3-s-9-3-1.md#b0) · [手册](clrs-sup-2-s-9-3-1.md#b0)
+[Solution](clrs-sup-3-s-9-3-1.md#b0) · [Manual](clrs-sup-2-s-9-3-1.md#b0)
 
 <a id="b35"></a>
 
@@ -190,11 +192,11 @@ As in a comparison sort (see [Section 8.1](clrs-8-1.md)), SELECT and RANDOMIZED-
 
 <strong>9.3-3</strong> Show how to use SELECT as a subroutine to make quicksort run in <em>O</em>(<em>n</em> lg <em>n</em>) time in the worst case, assuming that all elements are distinct.
 
-[答案](clrs-sup-3-s-9-3-3.md#b0) · [手册](clrs-sup-2-s-9-3-3.md#b0)
+[Solution](clrs-sup-3-s-9-3-3.md#b0) · [Manual](clrs-sup-2-s-9-3-3.md#b0)
 
 <a id="b37"></a>
 
-![Figure 9.4 Professor Olay needs to determine the position of the east-west oil pipeline…](../../assets/clrs/i5453.jpg)
+![Figure 9.4 · East–west oil pipeline](../../assets/art4/i5453-en.svg)
 
 <a id="b38"></a>
 
@@ -212,28 +214,28 @@ As in a comparison sort (see [Section 8.1](clrs-8-1.md)), SELECT and RANDOMIZED-
 
 <strong>9.3-6</strong> You have a “black-box” worst-case linear-time median subroutine. Give a simple, linear-time algorithm that solves the selection problem for an arbitrary order statistic.
 
-[答案](clrs-sup-3-s-9-3-6.md#b0) · [手册](clrs-sup-2-s-9-3-6.md#b0)
+[Solution](clrs-sup-3-s-9-3-6.md#b0) · [Manual](clrs-sup-2-s-9-3-6.md#b0)
 
 <a id="b42"></a>
 
 <strong>9.3-7</strong> Professor Olay is consulting for an oil company, which is planning a large pipeline running east to west through an oil field of <em>n</em> wells. The company wants to connect a spur pipeline from each well directly to the main pipeline along a shortest route (either north or south), as shown in [Figure 9.4](clrs-9-3.md#b37). Given the <em>x</em>- and <em>y</em>-coordinates of the wells, how should the professor pick an optimal location of the main pipeline to minimize the total length of the spurs? Show how to determine an optimal location in linear time.
 
-[答案](clrs-sup-3-s-9-3-7.md#b0) · [手册](clrs-sup-2-s-9-3-7.md#b0)
+[Solution](clrs-sup-3-s-9-3-7.md#b0) · [Manual](clrs-sup-2-s-9-3-7.md#b0)
 
 <a id="b43"></a>
 
 <strong>9.3-8</strong> The <em>k</em>th <strong><em>quantiles</em></strong> of an <em>n</em>-element set are the <em>k</em> – 1 order statistics that divide the sorted set into <em>k</em> equal-sized sets (to within 1). Give an <em>O</em>(<em>n</em> lg <em>k</em>)-time algorithm to list the <em>k</em>th quantiles of a set.
 
-[答案](clrs-sup-3-s-9-3-8.md#b0) · [手册](clrs-sup-2-s-9-3-8.md#b0)
+[Solution](clrs-sup-3-s-9-3-8.md#b0) · [Manual](clrs-sup-2-s-9-3-8.md#b0)
 
 <a id="b44"></a>
 
 <strong>9.3-9</strong> Describe an <em>O</em>(<em>n</em>)-time algorithm that, given a set <em>S</em> of <em>n</em> distinct numbers and a positive integer <em>k</em> ≤ <em>n</em>, determines the <em>k</em> numbers in <em>S</em> that are closest to the median of <em>S</em>.
 
-[答案](clrs-sup-3-s-9-3-9.md#b0) · [手册](clrs-sup-2-s-9-3-9.md#b0)
+[Solution](clrs-sup-3-s-9-3-9.md#b0) · [Manual](clrs-sup-2-s-9-3-9.md#b0)
 
 <a id="b45"></a>
 
 <strong>9.3-10</strong> Let <em>X</em>\[1 : <em>n</em>\] and <em>Y</em> \[1 : <em>n</em>\] be two arrays, each containing <em>n</em> numbers already in sorted order. Give an <em>O</em>(lg <em>n</em>)-time algorithm to find the median of all 2<em>n</em> elements in arrays <em>X</em> and <em>Y</em>. Assume that all 2<em>n</em> numbers are distinct.
 
-[答案](clrs-sup-3-s-9-3-10.md#b0) · [手册](clrs-sup-2-s-9-3-10.md#b0)
+[Solution](clrs-sup-3-s-9-3-10.md#b0) · [Manual](clrs-sup-2-s-9-3-10.md#b0)

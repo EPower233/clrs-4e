@@ -2,6 +2,8 @@
 
 原版第 49–52 页 · [English](../en/clrs-sup-1-l-4-4.md) · [目录](../目录.md)
 
+[教材](clrs-4-4.md#b0)
+
 <a id="b0"></a>
 
 用递归树得到一个猜测，再用代入法验证。
@@ -22,7 +24,7 @@ $$
 
 <a id="b4"></a>
 
-![Diagram from Recursion trees](../../assets/supfig/c012.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c012-zh.svg)
 
 <a id="b5"></a>
 
@@ -100,7 +102,7 @@ $$
 
 <a id="b21"></a>
 
-![Diagram from Recursion trees](../../assets/supfig/c013.svg)
+![不等长递归分支的深度](../../assets/supfig/c013-zh.svg)
 
 <a id="b22"></a>
 

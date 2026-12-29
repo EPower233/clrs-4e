@@ -2,6 +2,8 @@
 
 原版第 300–305 页 · [English](../en/clrs-sup-2-l-13-5.md) · [目录](../目录.md)
 
+[教材](clrs-13-4.md#b0)
+
 <a id="b0"></a>
 
 > \[第 3 版修改了二叉搜索树的删除操作，因此红黑树的删除操作也随之改变。与二叉搜索树的删除操作一样，从红黑树中删除的结点 z 始终是传给删除过程的那个结点 z。\]
@@ -262,7 +264,7 @@ RB-DELETE-FIXUP(T, x)
 
 <a id="b50"></a>
 
-![Diagram from Deletion](../../assets/supfig/c050.svg)
+![红黑树修复的情形转换](../../assets/supfig/c050-zh.svg)
 
 <a id="b51"></a>
 
@@ -290,7 +292,7 @@ RB-DELETE-FIXUP(T, x)
 
 <a id="b57"></a>
 
-![Diagram from Deletion](../../assets/supfig/c051.svg)
+![红黑树修复的情形转换](../../assets/supfig/c051-zh.svg)
 
 <a id="b58"></a>
 
@@ -318,7 +320,7 @@ RB-DELETE-FIXUP(T, x)
 
 <a id="b64"></a>
 
-![Diagram from Deletion](../../assets/supfig/c052.svg)
+![红黑树修复的情形转换](../../assets/supfig/c052-zh.svg)
 
 <a id="b65"></a>
 
@@ -338,7 +340,7 @@ RB-DELETE-FIXUP(T, x)
 
 <a id="b69"></a>
 
-![Diagram from Deletion](../../assets/supfig/c053.svg)
+![红黑树修复的情形转换](../../assets/supfig/c053-zh.svg)
 
 <a id="b70"></a>
 

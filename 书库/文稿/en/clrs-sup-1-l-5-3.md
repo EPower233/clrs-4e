@@ -2,6 +2,8 @@
 
 Source pages 59–62 · [中文](../zh/clrs-sup-1-l-5-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-5-3.md#b0)
+
 <a id="b0"></a>
 
 Instead of assuming a distribution of the inputs, impose a distribution.

@@ -2,6 +2,8 @@
 
 Source pages 103–113 · [中文](../zh/clrs-3-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-3-4.md#b0) · [Manual](clrs-sup-2-l-3-4.md#b0)
+
 参校 · 中文第 3 版 · 3.2 标准记号与常用函数 · 第 44 页
 
 <a id="b0"></a>
@@ -529,7 +531,7 @@ which is to say that the <em>i</em>th Fibonacci number <em>F</em><sub><em>i</em>
 
 <strong>3.3-2</strong> Prove that ⌊<em>αn</em>⌋ + ⌈(1 – <em>α</em>)<em>n</em>⌉ = <em>n</em> for any integer <em>n</em> and real number <em>α</em> in the range 0 ≤ <em>α</em> ≤ 1.
 
-[答案](clrs-sup-3-s-3-3-2.md#b0) · [手册](clrs-sup-2-s-3-3-2.md#b0)
+[Solution](clrs-sup-3-s-3-3-2.md#b0) · [Manual](clrs-sup-2-s-3-3-2.md#b0)
 
 <a id="b107"></a>
 
@@ -559,25 +561,25 @@ $$
 
 <strong>★ 3.3-5</strong> Is the function ⌈lg <em>n</em>⌉! polynomially bounded? Is the function ⌈lg lg <em>n</em>⌉! polynomially bounded?
 
-[答案](clrs-sup-3-s-3-3-5.md#b0) · [手册](clrs-sup-2-s-3-3-5.md#b0)
+[Solution](clrs-sup-3-s-3-3-5.md#b0) · [Manual](clrs-sup-2-s-3-3-5.md#b0)
 
 <a id="b113"></a>
 
 <strong>★ 3.3-6</strong> Which is asymptotically larger: lg(lg<sup>\*</sup> <em>n</em>) or lg<sup>\*</sup>(lg <em>n</em>)?
 
-[答案](clrs-sup-3-s-3-3-6.md#b0) · [手册](clrs-sup-2-s-3-3-6.md#b0)
+[Solution](clrs-sup-3-s-3-3-6.md#b0) · [Manual](clrs-sup-2-s-3-3-6.md#b0)
 
 <a id="b114"></a>
 
 <strong>3.3-7</strong> Show that the golden ratio <em>ϕ</em> and its conjugate ϕ̂ both satisfy the equation <em>x</em><sup>2</sup> = <em>x</em> + 1.
 
-[答案](clrs-sup-3-s-3-3-7.md#b0) · [手册](clrs-sup-2-s-3-3-7.md#b0)
+[Solution](clrs-sup-3-s-3-3-7.md#b0) · [Manual](clrs-sup-2-s-3-3-7.md#b0)
 
 <a id="b115"></a>
 
 <strong>3.3-8</strong> Prove by induction that the <em>i</em>th Fibonacci number satisfies the equation
 
-[答案](clrs-sup-3-s-3-3-8.md#b0) · [手册](clrs-sup-2-s-3-3-8.md#b0)
+[Solution](clrs-sup-3-s-3-3-8.md#b0) · [Manual](clrs-sup-2-s-3-3-8.md#b0)
 
 <a id="b116"></a>
 
@@ -593,4 +595,4 @@ where <em>ϕ</em> is the golden ratio and ϕ̂ is its conjugate.
 
 <strong>3.3-9</strong> Show that <em>k</em> lg <em>k</em> = Θ(<em>n</em>) implies <em>k</em> = Θ(<em>n</em>/lg <em>n</em>).
 
-[答案](clrs-sup-3-s-3-3-9.md#b0) · [手册](clrs-sup-2-s-3-3-9.md#b0)
+[Solution](clrs-sup-3-s-3-3-9.md#b0) · [Manual](clrs-sup-2-s-3-3-9.md#b0)

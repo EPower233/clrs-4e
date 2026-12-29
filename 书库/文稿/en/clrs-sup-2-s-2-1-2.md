@@ -2,15 +2,11 @@
 
 Source page 32 · [中文](../zh/clrs-sup-2-s-2-1-2.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-2-1.md#b46)
 
-> <strong>Loop invariant:</strong> At the start of each iteration i of the <strong>for</strong> loop, sum =
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-$$
-A[1] + A[2] + \cdots  + A[i - 1] .
-$$
+> <strong>Loop invariant:</strong> At the start of each iteration i of the <strong>for</strong> loop, $\mathit{sum}=A[1]+A[2]+\cdots+A[i-1]$.
 
 <a id="b2"></a>
 

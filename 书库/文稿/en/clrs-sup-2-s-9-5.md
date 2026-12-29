@@ -2,6 +2,8 @@
 
 Source pages 217–219 · [中文](../zh/clrs-sup-2-s-9-5.md) · [目录](../目录.md)
 
+[Question](clrs-9-problems.md#b32)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> As in the analysis of [Section 7.4.2](clrs-7-4.md#b13), elements z<sub>j</sub> and z<sub>k</sub> are never compared with each other if any element in z<sub>j +1</sub>, …, z<sub>k −1</sub> is chosen as a pivot element before either z<sub>j</sub> or z<sub>k</sub>, since z<sub>j</sub> and z<sub>k</sub> would then lie in different partitions. There is another reason that z<sub>j</sub> and z<sub>k</sub> might not be compared with each other. Suppose that i &lt; j, so that z<sub>i</sub> &lt; z<sub>j</sub>, and suppose further that z<sub>l</sub> is chosen as a pivot, where i ≤ l &lt; j. In this case, because i ≤ l, all elements z<sub>l +1</sub>, …, z<sub>n</sub> are not even examined in any future recursive calls. That is, after partitioning with z<sub>l</sub> as the pivot, no future recursive call will ever examine z<sub>j</sub> or z<sub>k</sub>, and they will never be compared with each other. Likewise, if k &lt; i and the pivot element is z<sub>l</sub>, where k &lt; l ≤ i, then after partitioning with z<sub>l</sub> as the pivot, z<sub>j</sub> and z<sub>k</sub> will not be compared with each other in any future recursive call. The remaining case is when j ≤ i ≤ k, with at least one of these inequalities being strict, where the analysis is the same as for quicksort: z<sub>j</sub> and z<sub>k</sub> are compared with each other only if one of them becomes the pivot element.
@@ -34,15 +36,11 @@ $$
 
 Until an element from Z<sub>ijk</sub> is chosen as the pivot, the entire set Z<sub>ijk</sub> remains together in the same partition, so that each each element of Z<sub>ijk</sub> is equally likely to be the first one chosen as the pivot. We can now compute E \[X<sub>ijk</sub>\]. By [Lemma 5.1](clrs-5-2.md#b7), we have
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a>
 
 $$
 \mathrm{E}[X_{ijk}]=\Pr\{z_j\text{ is compared with }z_k\text{ sometime during the execution of the algorithm to find }z_i\}
 $$
-
-<a id="b8"></a>
-
-
 
 <a id="b9"></a>
 

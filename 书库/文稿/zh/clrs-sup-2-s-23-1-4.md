@@ -2,6 +2,8 @@
 
 原版第 586–587 页 · [English](../en/clrs-sup-2-s-23-1-4.md) · [目录](../目录.md)
 
+[原题](clrs-23-1.md#b52)
+
 <a id="b0"></a>
 
 要证明 `EXTEND-SHORTEST-PATHS` 中使用的矩阵乘法满足结合律，先说明相关运算的两个性质：

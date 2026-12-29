@@ -2,6 +2,8 @@
 
 Source pages 718–724 · [中文](../zh/clrs-20-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-20-1.md#b0) · [Manual](clrs-sup-2-l-20-1.md#b0)
+
 参校 · 中文第 3 版 · 22.1 图的表示 · 第 355 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@ You can choose between two standard ways to represent a graph <em>G</em> = (<em>
 
 <a id="b1"></a>
 
-![Undirected graph G, 5 vertices](../../assets/cfig/graph-91.png)(a)
+![20.1 (a) · An undirected graph](../../assets/art4/graph-91-en.svg)(a)
 
 <table><tbody><tr><th scope="row">1</th><td>→</td><td>2</td><td>→</td><td>5</td><td>∕</td><td colspan="4"></td></tr><tr><th scope="row">2</th><td>→</td><td>1</td><td>→</td><td>5</td><td>→</td><td>3</td><td>→</td><td>4</td><td>∕</td></tr><tr><th scope="row">3</th><td>→</td><td>2</td><td>→</td><td>4</td><td>∕</td><td colspan="4"></td></tr><tr><th scope="row">4</th><td>→</td><td>2</td><td>→</td><td>5</td><td>→</td><td>3</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">5</th><td>→</td><td>4</td><td>→</td><td>1</td><td>→</td><td>2</td><td>∕</td><td colspan="2"></td></tr></tbody></table>
 
@@ -32,7 +34,7 @@ You can choose between two standard ways to represent a graph <em>G</em> = (<em>
 
 <a id="b3"></a>
 
-![Directed graph G, 6 vertices](../../assets/cfig/graph-92.png)(a)
+![20.2 (a) · A directed graph](../../assets/art4/graph-92-en.svg)(a)
 
 <table><tbody><tr><th scope="row">1</th><td>→</td><td>2</td><td>→</td><td>4</td><td>∕</td></tr><tr><th scope="row">2</th><td>→</td><td>5</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">3</th><td>→</td><td>6</td><td>→</td><td>5</td><td>∕</td></tr><tr><th scope="row">4</th><td>→</td><td>2</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">5</th><td>→</td><td>4</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">6</th><td>→</td><td>6</td><td>∕</td><td colspan="2"></td></tr></tbody></table>
 
@@ -115,43 +117,43 @@ Implementing vertex and edge attributes in real programs can be another story en
 
 <strong>20.1-1</strong> Given an adjacency-list representation of a directed graph, how long does it take to compute the out-degree of every vertex? How long does it take to compute the in-degrees?
 
-[答案](clrs-sup-3-s-20-1-1.md#b0) · [手册](clrs-sup-2-s-20-1-1.md#b0)
+[Solution](clrs-sup-3-s-20-1-1.md#b0) · [Manual](clrs-sup-2-s-20-1-1.md#b0)
 
 <a id="b20"></a>
 
 <strong>20.1-2</strong> Give an adjacency-list representation for a complete binary tree on 7 vertices. Give an equivalent adjacency-matrix representation. Assume that the edges are undirected and that the vertices are numbered from 1 to 7 as in a binary heap.
 
-[答案](clrs-sup-3-s-20-1-2.md#b0) · [手册](clrs-sup-2-s-20-1-2.md#b0)
+[Solution](clrs-sup-3-s-20-1-2.md#b0) · [Manual](clrs-sup-2-s-20-1-2.md#b0)
 
 <a id="b21"></a>
 
 <strong>20.1-3</strong> The <strong><em>transpose</em></strong> of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) is the graph G<sup>T</sup> = (<em>V</em>, <em>E</em><sup>T</sup>), where <em>E</em><sup>T</sup> = {(<em>v</em>, <em>u</em>) ∈ <em>V</em> × <em>V</em> : (<em>u</em>, <em>v</em>) ∈ <em>E</em>}. That is, <em>G</em><sup>T</sup> is <em>G</em> with all its edges reversed. Describe efficient algorithms for computing <em>G</em><sup>T</sup> from <em>G</em>, for both the adjacency-list and adjacency-matrix representations of <em>G</em>. Analyze the running times of your algorithms.
 
-[答案](clrs-sup-3-s-20-1-3.md#b0) · [手册](clrs-sup-2-s-20-1-3.md#b0)
+[Solution](clrs-sup-3-s-20-1-3.md#b0) · [Manual](clrs-sup-2-s-20-1-3.md#b0)
 
 <a id="b22"></a>
 
 <strong>20.1-4</strong> Given an adjacency-list representation of a multigraph <em>G</em> = (<em>V</em>, <em>E</em>), describe an <em>O</em>(<em>V</em> + <em>E</em>)-time algorithm to compute the adjacency-list representation of the “equivalent” undirected graph <em>G</em>′ = (<em>V</em>, <em>E</em>′), where <em>E</em>′ consists of the edges in <em>E</em> with all multiple edges between two vertices replaced by a single edge and with all self-loops removed.
 
-[答案](clrs-sup-3-s-20-1-4.md#b0) · [手册](clrs-sup-2-s-20-1-4.md#b0)
+[Solution](clrs-sup-3-s-20-1-4.md#b0) · [Manual](clrs-sup-2-s-20-1-4.md#b0)
 
 <a id="b23"></a>
 
 <strong>20.1-5</strong> The <strong><em>square</em></strong> of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) is the graph <em>G</em><sup>2</sup> = (<em>V</em>, <em>E</em><sup>2</sup>) such that (<em>u</em>, <em>v</em>) ∈ <em>E</em><sup>2</sup> if and only if <em>G</em> contains a path with at most two edges between <em>u</em> and <em>v</em>. Describe efficient algorithms for computing <em>G</em><sup>2</sup> from <em>G</em> for both the adjacency-list and adjacency-matrix representations of <em>G</em>. Analyze the running times of your algorithms.
 
-[答案](clrs-sup-3-s-20-1-5.md#b0) · [手册](clrs-sup-2-s-20-1-5.md#b0)
+[Solution](clrs-sup-3-s-20-1-5.md#b0) · [Manual](clrs-sup-2-s-20-1-5.md#b0)
 
 <a id="b24"></a>
 
 <strong>20.1-6</strong> Most graph algorithms that take an adjacency-matrix representation as input require Ω(<em>V</em><sup>2</sup>) time, but there are some exceptions. Show how to determine whether a directed graph <em>G</em> contains a <strong><em>universal sink</em></strong>—a vertex with in-degree |<em>V</em>| – 1 and out-degree 0—in <em>O</em>(<em>V</em>) time, given an adjacency matrix for <em>G</em>.
 
-[答案](clrs-sup-3-s-20-1-6.md#b0) · [手册](clrs-sup-2-s-20-1-6.md#b0)
+[Solution](clrs-sup-3-s-20-1-6.md#b0) · [Manual](clrs-sup-2-s-20-1-6.md#b0)
 
 <a id="b25"></a>
 
 <strong>20.1-7</strong> The <strong><em>incidence matrix</em></strong> of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) with no self-loops is a |<em>V</em>| × |<em>E</em>| matrix <em>B</em> = (<em>b</em><sub><em>ij</em></sub>) such that
 
-[答案](clrs-sup-3-s-20-1-7.md#b0) · [手册](clrs-sup-2-s-20-1-7.md#b0)
+[Solution](clrs-sup-3-s-20-1-7.md#b0) · [Manual](clrs-sup-2-s-20-1-7.md#b0)
 
 <a id="b26"></a>
 
@@ -167,4 +169,4 @@ Describe what the entries of the matrix product <em>BB</em><sup>T</sup> represen
 
 <strong>20.1-8</strong> Suppose that instead of a linked list, each array entry <em>Adj</em>\[<em>u</em>\] is a hash table containing the vertices <em>v</em> for which (<em>u</em>, <em>v</em>) ∈ <em>E</em>, with collisions resolved by chaining. Under the assumption of uniform independent hashing, if all edge lookups are equally likely, what is the expected time to determine whether an edge is in the graph? What disadvantages does this scheme have? Suggest an alternate data structure for each edge list that solves these problems. Does your alternative have disadvantages compared with the hash table?
 
-[答案](clrs-sup-3-s-20-1-8.md#b0) · [手册](clrs-sup-2-s-20-1-8.md#b0)
+[Solution](clrs-sup-3-s-20-1-8.md#b0) · [Manual](clrs-sup-2-s-20-1-8.md#b0)

@@ -2,6 +2,8 @@
 
 Source pages 64–78 · [中文](../zh/clrs-2-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-2-4.md#b0) · [Manual](clrs-sup-2-l-2-4.md#b0)
+
 参校 · 中文第 3 版 · 2.3 设计算法 · 第 30 页
 
 <a id="b0"></a>
@@ -112,6 +114,8 @@ Lines 8–18, illustrated in [Figure 2.3](clrs-2-3.md#b19), perform the basic st
 <a id="b19"></a>
 
 ![Figure 2.3 The operation of the while loop in lines 8–18 in the call MERGE(A, 9, 12, 16…](../../assets/merge-redraw/i1698.svg)
+
+Panels　[(a)](../../assets/merge-redraw/i1698-a.svg) · [(b)](../../assets/merge-redraw/i1698-b.svg) · [(c)](../../assets/merge-redraw/i1698-c.svg) · [(d)](../../assets/merge-redraw/i1698-d.svg) · [(e)](../../assets/merge-redraw/i1698-e.svg) · [(f)](../../assets/merge-redraw/i1698-f.svg) · [(g)](../../assets/merge-redraw/i1698-g.svg) · [(h)](../../assets/merge-redraw/i1698-h.svg)
 
 <a id="b20"></a>
 
@@ -270,19 +274,19 @@ To compute the total cost represented by the recurrence [(2.4)](clrs-2-3.md#b44)
 
 <strong>2.3-2</strong> The test in line 1 of the MERGE-SORT procedure reads “<strong>if</strong> <em>p</em> ≥ <em>r</em>” rather than “<strong>if</strong> <em>p</em> ≠ <em>r</em>.” If MERGE-SORT is called with <em>p</em> &gt; <em>r</em>, then the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] is empty. Argue that as long as the initial call of MERGE-SORT(<em>A,</em> 1, <em>n</em>) has <em>n</em> ≥ 1, the test “<strong>if</strong> <em>p</em> ≠ <em>r</em>” suffices to ensure that no recursive call has <em>p</em> &gt; <em>r</em>.
 
-[答案](clrs-sup-3-s-2-3-2.md#b0) · [手册](clrs-sup-2-s-2-3-2.md#b0)
+[Solution](clrs-sup-3-s-2-3-2.md#b0) · [Manual](clrs-sup-2-s-2-3-2.md#b0)
 
 <a id="b55"></a>
 
 <strong>2.3-3</strong> State a loop invariant for the <strong>while</strong> loop of lines 12–18 of the MERGE procedure. Show how to use it, along with the <strong>while</strong> loops of lines 20–23 and 24–27, to prove that the MERGE procedure is correct.
 
-[答案](clrs-sup-3-s-2-3-3.md#b0) · [手册](clrs-sup-2-s-2-3-3.md#b0)
+[Solution](clrs-sup-3-s-2-3-3.md#b0) · [Manual](clrs-sup-2-s-2-3-3.md#b0)
 
 <a id="b56"></a>
 
 <strong>2.3-4</strong> Use mathematical induction to show that when <em>n</em> ≥ 2 is an exact power of 2, the solution of the recurrence
 
-[答案](clrs-sup-3-s-2-3-4.md#b0) · [手册](clrs-sup-2-s-2-3-4.md#b0)
+[Solution](clrs-sup-3-s-2-3-4.md#b0) · [Manual](clrs-sup-2-s-2-3-4.md#b0)
 
 <a id="b57"></a>
 
@@ -300,22 +304,22 @@ $$
 
 <strong>2.3-5</strong> You can also think of insertion sort as a recursive algorithm. In order to sort <em>A</em>\[1 : <em>n</em>\], recursively sort the subarray <em>A</em>\[1 : <em>n</em> – 1\] and then insert <em>A</em>\[<em>n</em>\] into the sorted subarray <em>A</em>\[1 : <em>n</em> – 1\]. Write pseudocode for this recursive version of insertion sort. Give a recurrence for its worst-case running time.
 
-[答案](clrs-sup-3-s-2-3-5.md#b0) · [手册](clrs-sup-2-s-2-3-5.md#b0)
+[Solution](clrs-sup-3-s-2-3-5.md#b0) · [Manual](clrs-sup-2-s-2-3-5.md#b0)
 
 <a id="b60"></a>
 
 <strong>2.3-6</strong> Referring back to the searching problem (see [Exercise 2.1-4](clrs-2-1.md#b49)), observe that if the subarray being searched is already sorted, the searching algorithm can check the midpoint of the subarray against <em>v</em> and eliminate half of the subarray from further consideration. The <strong><em>binary search</em></strong> algorithm repeats this procedure, halving the size of the remaining portion of the subarray each time. Write pseudocode, either iterative or recursive, for binary search. Argue that the worst-case running time of binary search is Θ(lg <em>n</em>).
 
-[答案](clrs-sup-3-s-2-3-6.md#b0) · [手册](clrs-sup-2-s-2-3-6.md#b0)
+[Solution](clrs-sup-3-s-2-3-6.md#b0) · [Manual](clrs-sup-2-s-2-3-6.md#b0)
 
 <a id="b61"></a>
 
 <strong>2.3-7</strong> The <strong>while</strong> loop of lines 5–7 of the INSERTION-SORT procedure in [Section 2.1](clrs-2-1.md) uses a linear search to scan (backward) through the sorted subarray <em>A</em>\[1 : <em>j</em> – 1\]. What if insertion sort used a binary search (see [Exercise 2.3-6](clrs-2-3.md#b60)) instead of a linear search? Would that improve the overall worst-case running time of insertion sort to Θ(<em>n</em> lg <em>n</em>)?
 
-[答案](clrs-sup-3-s-2-3-7.md#b0) · [手册](clrs-sup-2-s-2-3-7.md#b0)
+[Solution](clrs-sup-3-s-2-3-7.md#b0) · [Manual](clrs-sup-2-s-2-3-7.md#b0)
 
 <a id="b62"></a>
 
 <strong>2.3-8</strong> Describe an algorithm that, given a set <em>S</em> of <em>n</em> integers and another integer <em>x</em>, determines whether <em>S</em> contains two elements that sum to exactly <em>x</em>. Your algorithm should take Θ(<em>n</em> lg <em>n</em>) time in the worst case.
 
-[答案](clrs-sup-3-s-2-3-8.md#b0) · [手册](clrs-sup-2-s-2-3-8.md#b0)
+[Solution](clrs-sup-3-s-2-3-8.md#b0) · [Manual](clrs-sup-2-s-2-3-8.md#b0)

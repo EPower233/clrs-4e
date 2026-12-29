@@ -6,7 +6,7 @@ Source pages 902–908 · [中文](../zh/clrs-24-problems.md) · [目录](../目
 
 <strong><em>24-1 Escape problem</em></strong>
 
-[答案](clrs-sup-3-s-24-1.md#b0) · [手册](clrs-sup-2-s-24-1.md#b0)
+[Solution](clrs-sup-3-s-24-1.md#b0) · [Manual](clrs-sup-2-s-24-1.md#b0)
 
 <a id="b1"></a>
 
@@ -18,7 +18,7 @@ Given <em>m</em> ≤ <em>n</em><sup>2</sup> starting points (<em>x</em><sub>1</s
 
 <a id="b3"></a>
 
-![Figure 24.9 Grids for the escape problem. Starting points are blue, and other grid vert…](../../assets/clrs/i13580.jpg)
+![Figure 24.9 · Two grids for the escape problem](../../assets/art4/i13580-en.svg)
 
 <a id="b4"></a>
 
@@ -36,7 +36,7 @@ Given <em>m</em> ≤ <em>n</em><sup>2</sup> starting points (<em>x</em><sub>1</s
 
 <strong><em>24-2 Minimum path cover</em></strong>
 
-[答案](clrs-sup-3-s-24-2.md#b0) · [手册](clrs-sup-2-s-24-2.md#b0)
+[Solution](clrs-sup-3-s-24-2.md#b0) · [Manual](clrs-sup-2-s-24-2.md#b0)
 
 <a id="b8"></a>
 
@@ -64,7 +64,7 @@ and run a maximum-flow algorithm.)
 
 <strong><em>24-3 Hiring consulting experts</em></strong>
 
-[答案](clrs-sup-3-s-24-3.md#b0) · [手册](clrs-sup-2-s-24-3.md#b0)
+[Solution](clrs-sup-3-s-24-3.md#b0) · [Manual](clrs-sup-2-s-24-3.md#b0)
 
 <a id="b14"></a>
 
@@ -94,7 +94,7 @@ Consider the following flow network <em>G</em>. It contains a source vertex <em>
 
 <strong><em>24-4 Updating maximum flow</em></strong>
 
-[答案](clrs-sup-3-s-24-4.md#b0) · [手册](clrs-sup-2-s-24-4.md#b0)
+[Solution](clrs-sup-3-s-24-4.md#b0) · [Manual](clrs-sup-2-s-24-4.md#b0)
 
 <a id="b21"></a>
 
@@ -112,7 +112,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a flow network with source <em>s</e
 
 <strong><em>24-5 Maximum flow by scaling</em></strong>
 
-[答案](clrs-sup-3-s-24-5.md#b0) · [手册](clrs-sup-2-s-24-5.md#b0)
+[Solution](clrs-sup-3-s-24-5.md#b0) · [Manual](clrs-sup-2-s-24-5.md#b0)
 
 <a id="b25"></a>
 
@@ -164,7 +164,7 @@ MAX-FLOW-BY-SCALING (G, s, t)
 
 <strong><em>24-6 Widest augmenting path</em></strong>
 
-[答案](clrs-sup-3-s-24-6.md#b0) · [手册](clrs-sup-2-s-24-6.md#b0)
+[Solution](clrs-sup-3-s-24-6.md#b0) · [Manual](clrs-sup-2-s-24-6.md#b0)
 
 <a id="b35"></a>
 

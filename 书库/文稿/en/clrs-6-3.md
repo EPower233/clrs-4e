@@ -2,6 +2,8 @@
 
 Source pages 236–240 · [中文](../zh/clrs-6-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-6-4.md#b0) · [Manual](clrs-sup-2-l-6-4.md#b0)
+
 参校 · 中文第 3 版 · 6.3 建堆 · 第 101 页
 
 <a id="b0"></a>
@@ -87,16 +89,16 @@ To build a min-heap, use the procedure BUILD-MIN-HEAP, which is the same as BUIL
 
 <strong>6.3-2</strong> Show that ⌈<em>n</em>/2<sup><em>h</em> + 1</sup>⌉ ≥ 1/2 for 0 ≤ <em>h</em> ≤ ⌊lg <em>n</em>⌋.
 
-[答案](clrs-sup-3-s-6-3-2.md#b0) · [手册](clrs-sup-2-s-6-3-2.md#b0)
+[Solution](clrs-sup-3-s-6-3-2.md#b0) · [Manual](clrs-sup-2-s-6-3-2.md#b0)
 
 <a id="b19"></a>
 
 <strong>6.3-3</strong> Why does the loop index <em>i</em> in line 2 of BUILD-MAX-HEAP decrease from ⌊<em>n</em>/2⌋ to 1 rather than increase from 1 to ⌊<em>n</em>/2⌋?
 
-[答案](clrs-sup-3-s-6-3-3.md#b0) · [手册](clrs-sup-2-s-6-3-3.md#b0)
+[Solution](clrs-sup-3-s-6-3-3.md#b0) · [Manual](clrs-sup-2-s-6-3-3.md#b0)
 
 <a id="b20"></a>
 
 <strong>6.3-4</strong> Show that there are at most ⌈<em>n</em>/2<sup><em>h</em> + 1</sup>⌉ nodes of height <em>h</em> in any <em>n</em>-element heap.
 
-[答案](clrs-sup-3-s-6-3-4.md#b0) · [手册](clrs-sup-2-s-6-3-4.md#b0)
+[Solution](clrs-sup-3-s-6-3-4.md#b0) · [Manual](clrs-sup-2-s-6-3-4.md#b0)

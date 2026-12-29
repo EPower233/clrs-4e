@@ -2,6 +2,8 @@
 
 Source pages 95–98 · [中文](../zh/clrs-sup-1-l-9-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-9-3.md#b0)
+
 <a id="b0"></a>
 
 We can find the ith smallest element in O(n) time <em>in the worst case</em>. We’ll describe a procedure `SELECT` that does so. It’s not terribly practical—primarily of theoretical interest.
@@ -70,23 +72,13 @@ After the <strong>while</strong> loop, size of the subarray A\[p: r\] is divisib
 
 - First group is ⟨A\[p\], A\[p + g\], A\[p + 2g\], A\[p + 3g\], A\[3 + 4g\]⟩.
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-- Second group is ⟨A\[p + 1\], A\[p + g + 1\], A\[p + 2g + 1\], A\[p + 3g + 1\],
+- Second group is ⟨A\[p + 1\], A\[p + g + 1\], A\[p + 2g + 1\], A\[p + 3g + 1\], A\[p + 4g + 1\]⟩.
 
-<a id="b11"></a>
+<a id="b12"></a><a id="b13"></a>
 
-$$
-A[p + 4g + 1]\rangle .
-$$
-
-<a id="b12"></a>
-
-- And so on. Last group ((g − 1)st group) is ⟨A\[p + g − 1\], A\[p + 2g − 1\],
-
-<a id="b13"></a>
-
-A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩. (r = p + 5g − 1.)
+- And so on. Last group ((g − 1)st group) is ⟨A\[p + g − 1\], A\[p + 2g − 1\], A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩. (r = p + 5g − 1.)
 
 <a id="b14"></a>
 
@@ -200,16 +192,10 @@ For the upper bound of O(n):
 
 - Assuming that n ≥ 5 gives
 
-<a id="b42"></a>
+<a id="b42"></a><a id="b43"></a>
 
 $$
-\begin{aligned}T(n)&\le c\left(\frac{n}{5}\right)+c\left(\frac{7n}{10}\right)+\Theta(n)\\&\le\frac{9cn}{10}+\Theta(n)\\&=cn-\frac{cn}{10}+\Theta(n)\end{aligned}
-$$
-
-<a id="b43"></a>
-
-$$
-\le  cn
+\begin{aligned}T(n)&\le c\left(\frac{n}{5}\right)+c\left(\frac{7n}{10}\right)+\Theta(n)\\&\le\frac{9cn}{10}+\Theta(n)\\&=cn-\frac{cn}{10}+\Theta(n)\\&\le  cn\end{aligned}
 $$
 
 <a id="b44"></a>

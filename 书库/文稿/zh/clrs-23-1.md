@@ -2,6 +2,8 @@
 
 原版第 841–849 页 · [English](../en/clrs-23-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-23-2.md#b0) · [手册](clrs-sup-2-l-23-2.md#b0)
+
 参校 · 中文第 3 版 · 25.1 最短路径和矩阵乘法 · 第 414 页
 
 <a id="b0"></a>
@@ -169,7 +171,7 @@ $$
 
 <a id="b34"></a>
 
-![带权有向图，顶点 1 至 5](../../assets/cfig/graph-116.png)$L^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$L^{(2)}=\begin{bmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{bmatrix}$$L^{(3)}=\begin{bmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$L^{(4)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$
+![23.1 · 带权有向图](../../assets/art4/graph-116-zh.svg)$L^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$L^{(2)}=\begin{bmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{bmatrix}$$L^{(3)}=\begin{bmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$L^{(4)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$
 
 <a id="b35"></a>
 

@@ -2,13 +2,11 @@
 
 原版第 538 页 · [English](../en/clrs-sup-2-s-21-2-4.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[原题](clrs-21-2.md#b32)
 
-Kruskal 算法需要 O(V) 时间进行初始化，O(E lg E) 时间对边排序，O(E α(V)) 时间执行不相交集合操作，总运行时间
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-为 O(V + E lg E + E α(V)) = O(E lg E)。
+Kruskal 算法需要 O(V) 时间进行初始化，O(E lg E) 时间对边排序，O(E α(V)) 时间执行不相交集合操作，总运行时间为 O(V + E lg E + E α(V)) = O(E lg E)。
 
 <a id="b2"></a>
 

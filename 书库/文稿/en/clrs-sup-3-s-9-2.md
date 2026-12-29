@@ -2,6 +2,8 @@
 
 Source page 121 · [中文](../zh/clrs-sup-3-s-9-2.md) · [目录](../目录.md)
 
+[Question](clrs-9-problems.md#b5)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> If `RANDOMIZED-PARTITION` chooses the greatest element as the pivot, then it returns q = r, and the recursive call in line 6 has the parameters A, p, r, i, which are the same parameters as in the original call. In the worst case, therefore, `RANDOMIZED-PARTITION` always chooses the greatest element as the pivot, and the procedure infinitely recurses.

@@ -2,6 +2,8 @@
 
 原版第 608–609 页 · [English](../en/clrs-sup-2-l-24-4.md) · [目录](../目录.md)
 
+[教材](clrs-24-3.md#b0)
+
 <a id="b0"></a>
 
 下面举一个可以转化为流问题来求解的例子。
@@ -20,7 +22,7 @@
 
 <a id="b4"></a>
 
-![Diagram from Maximum bipartite matching](../../assets/supfig/c114.svg)
+![二分图中的匹配和最大匹配](../../assets/supfig/c114-zh.svg)
 
 <a id="b5"></a>
 

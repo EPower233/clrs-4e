@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 35 章 · 概述 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-1-l-35-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-35-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-1-l-35-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-sup-1-l-35-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>讲义 · 第 35 章 · 近似算法</h2><a href="clrs-sup-1-l-35-1.html" aria-current="page">第 35 章 · 概述</a>
+<a href="clrs-sup-1-l-35-2.html">顶点覆盖</a>
+<a href="clrs-sup-1-l-35-3.html">旅行商问题</a>
+<a href="clrs-sup-1-l-35-4.html">集合覆盖问题</a>
+<a href="clrs-sup-1-l-35-5.html">随机化与线性规划</a>
+<a href="clrs-sup-1-l-35-6.html">子集和问题</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b4">性能比</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-35-1">← 返回交互阅读版</a>
+<div class="meta">讲义 · 第 35 章 · 近似算法 · 原版第 320–321 页</div>
+<h1>第 35 章 · 概述</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-35.html#b0" title="35 近似算法">教材</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">对于 NP 完全问题的最优化版本，该怎么办？其中有些问题太重要了，不能置之不理，因此我们不能就此放弃。</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b0" lang="en">English</a></div>
+<div class="row k-li" id="b1"><div class="cell">• 只对小规模输入运行能得到最优解但需要指数时间的算法。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">• 找出能在多项式时间内求解的特殊情形。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• 使用能给出足够接近最优解、但未必最优的解的算法，即近似算法。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b3" lang="en">English</a></div>
+<div class="row k-h3" id="b4"><h3 class="cell">性能比</h3><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">近似算法产生的解有多好？它离最优解有多近？</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">• 问题可能是最大化问题，也可能是最小化问题。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b6" lang="en">English</a></div>
+<div class="row k-li" id="b7"><div class="cell">• 若输入规模为 <span class="math">n</span>，近似算法所得解的代价为 <span class="math">C</span>，最优解的代价为 <span class="math">C<sup>∗</sup></span>，则当下式成立时，称该算法的近似比为 <span class="math">ρ(n)</span>：</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b7" lang="en">English</a></div>
+<div class="row k-math" id="b8"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>max</mi><mo>⁡</mo><mrow><mo fence="true">{</mo><mfrac><mi>C</mi><msup><mi>C</mi><mo>∗</mo></msup></mfrac><mo separator="true">,</mo><mfrac><msup><mi>C</mi><mo>∗</mo></msup><mi>C</mi></mfrac><mo fence="true">}</mo></mrow><mo>≤</mo><mi>ρ</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\max\left\{\frac{C}{C^\ast},\frac{C^\ast}{C}\right\}\le\rho(n).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mop">max</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">{</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6147em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3657em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">}</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">ρ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">我们称这种算法为 <span class="math">ρ(n)</span> 近似算法。</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell">• 同时考虑这两个比值，就能保证无论是最大化问题还是最小化问题，都有 <span class="math">ρ(n) ≥ 1</span>。当且仅当 <span class="math">ρ(n) = 1</span> 时，所得解为最优解。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">我们将介绍两个求解最小化问题的近似算法，它们都是 <span class="math">2</span> 近似算法。［所以 <span class="math">ρ(n)</span> 是常数。］</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">教材还介绍了其他类型的近似算法。对这些算法，花更多时间就能获得更精确的近似。</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell">• 近似方案是一种近似算法，其输入包括问题的一个实例和一个参数 <span class="math">ϵ &gt; 0</span>。对于固定的 <span class="math">ϵ</span>，该方案是一个 <span class="math">(1 + ϵ)</span> 近似算法。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b13" lang="en">English</a></div>
+<div class="row k-li" id="b14"><div class="cell">• 如果对固定的 <span class="math">ϵ &gt; 0</span>，其运行时间是输入规模 <span class="math">n</span> 的多项式，就称它为多项式时间近似方案。</div><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">但随着 <span class="math">ϵ</span> 减小（近似越来越精确），运行时间可能迅速增长，例如 <span class="math">O(n<sup>2/ϵ</sup>)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-35-1.html#b15" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-1-l-32-5.html" rel="prev"><small>← 上一节</small>后缀数组</a><a href="clrs-sup-1-l-35-2.html" rel="next"><small>下一节 →</small>顶点覆盖</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-35-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

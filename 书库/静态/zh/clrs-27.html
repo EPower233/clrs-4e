@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>27 在线算法 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-27.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-27"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-27">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-27.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 27 章 · 在线算法</h2><a href="clrs-27.html" aria-current="page">27 在线算法</a>
+<a href="clrs-27-1.html">27.1 等待电梯</a>
+<a href="clrs-27-2.html">27.2 维护查找表</a>
+<a href="clrs-27-3.html">27.3 在线缓存</a>
+<a href="clrs-27-problems.html">思考题</a>
+<a href="clrs-27-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-27">← 返回交互阅读版</a>
+<div class="meta">第 27 章 · 在线算法 · 原版第 1025–1026 页</div>
+<h1>27 在线算法</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">本书描述的大多数问题都假设算法执行前已经可以获得全部输入。不过，在许多情况下，输入无法事先全部获得，只有在算法执行过程中才会陆续到来。第 III 部分关于数据结构的许多讨论中已经隐含了这个思想。例如，你之所以希望设计一种数据结构，能够以每次操作 <span class="math"><em>O</em>(lg <em>n</em>)</span> 的时间处理 <span class="math"><em>n</em></span> 次 INSERT、DELETE 和 SEARCH 操作，很可能是因为你将收到 <span class="math"><em>n</em></span> 个这样的操作请求，却无法事先知道将会收到哪些操作。<a href="clrs-16.html">第 16 章</a>的摊还分析中也隐含了这一思想。我们在那里看到了如何维护一个能随一系列插入和删除操作而扩张或收缩的表，且每次操作的摊还代价仍为常数。</p><a class="pair" href="../en/clrs-27.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">在线算法随时间推移逐步接收输入，而离线算法在一开始就能获得全部输入。许多信息逐渐到来的场景都涉及在线算法。股票交易员必须在不知道明天股价如何的情况下于今天做出决策，同时又希望获得良好的回报。计算机系统必须在不知道未来有哪些工作要做的情况下调度陆续到达的作业。商店必须在不知道未来需求如何的情况下决定何时订货补充库存。网约车司机必须在不知道未来谁会叫车的情况下决定是否接单。在这些以及其他许多情形中，都必须在无法预知未来的条件下做出算法决策。</p><a class="pair" href="../en/clrs-27.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">处理未知的未来输入有几种方法。一种方法是为未来输入建立概率模型，并在假设未来输入符合该模型的前提下设计算法。例如，这种技术在排队论领域很常见，它也与机器学习有关。当然，你可能无法建立一个可用的概率模型，即使能建立，有些输入也可能不符合这个模型。本章采用另一种方法。我们对未来输入不做任何假设，而是采取一种保守策略，给任何输入下解的质量设定一个下限。</p><a class="pair" href="../en/clrs-27.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">因此，本章采用最坏情况分析方法，设计能够对未来所有可能的输入都保证解的质量的在线算法。分析在线算法时，我们将它产生的解与能够预知未来输入的最优算法产生的解进行比较，并在所有可能的实例中取最坏情况下的比值。我们称这种方法为竞争分析。<a href="clrs-35.html">第 35 章</a>研究近似算法时也会采用类似的方法，将可能并非最优的算法返回的解的值与最优解的值进行比较，并确定所有可能实例中最坏情况下的比值。</p><a class="pair" href="../en/clrs-27.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">我们从一个“玩具”问题入手，即决定乘电梯还是走楼梯。通过这个问题，我们将介绍思考在线算法的基本方法，以及如何用竞争分析来分析在线算法。然后，我们将考察两个应用竞争分析的问题。第一个是如何维护查找表，使访问时间不至于太长。第二个是采用什么策略来决定从缓存或其他类型的高速计算机存储器中淘汰哪些缓存块。</p><a class="pair" href="../en/clrs-27.html#b4" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-26-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-27-1.html" rel="next"><small>下一节 →</small>27.1 等待电梯</a></nav>
+<footer><a href="../index.html#clrs-27">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

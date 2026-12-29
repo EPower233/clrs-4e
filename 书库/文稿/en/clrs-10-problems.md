@@ -46,7 +46,7 @@ A <strong><em>mergeable heap</em></strong> supports the following operations: MA
 
 <strong><em>10-3 Searching a sorted compact list</em></strong>
 
-[答案](clrs-sup-3-s-10-3.md#b0) · [手册](clrs-sup-2-s-10-3.md#b0)
+[Solution](clrs-sup-3-s-10-3.md#b0) · [Manual](clrs-sup-2-s-10-3.md#b0)
 
 <a id="b9"></a>
 

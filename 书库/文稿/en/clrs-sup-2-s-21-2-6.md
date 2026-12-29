@@ -2,6 +2,8 @@
 
 Source page 539 · [中文](../zh/clrs-sup-2-s-21-2-6.md) · [目录](../目录.md)
 
+[Question](clrs-21-2.md#b34)
+
 <a id="b0"></a>
 
 The algorithm does not work. Consider this graph:

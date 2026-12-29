@@ -2,6 +2,8 @@
 
 Source pages 618–619 · [中文](../zh/clrs-sup-2-s-24-2-10.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b145)
+
 <a id="b0"></a>
 
 > \[This solution is identical to the solution to [Problem 24-6](clrs-24-problems.md#b34), part (b).\]

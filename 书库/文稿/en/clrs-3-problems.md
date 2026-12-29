@@ -44,7 +44,7 @@ where <em>a</em><sub><em>d</em></sub> &gt; 0, be a degree-<em>d</em> polynomial 
 
 <strong><em>3-2 Relative asymptotic growths</em></strong>
 
-[答案](clrs-sup-3-s-3-2.md#b0) · [手册](clrs-sup-2-s-3-2.md#b0)
+[Solution](clrs-sup-3-s-3-2.md#b0) · [Manual](clrs-sup-2-s-3-2.md#b0)
 
 <a id="b10"></a>
 
@@ -65,7 +65,7 @@ Indicate, for each pair of expressions (<em>A</em>, <em>B</em>) in the table bel
 
 <strong><em>3-3 Ordering by asymptotic growth rates</em></strong>
 
-[答案](clrs-sup-3-s-3-3.md#b0) · [手册](clrs-sup-2-s-3-3.md#b0)
+[Solution](clrs-sup-3-s-3-3.md#b0) · [Manual](clrs-sup-2-s-3-3.md#b0)
 
 <a id="b13"></a>
 
@@ -89,7 +89,7 @@ Indicate, for each pair of expressions (<em>A</em>, <em>B</em>) in the table bel
 
 <strong><em>3-4 Asymptotic notation properties</em></strong>
 
-[答案](clrs-sup-3-s-3-4.md#b0) · [手册](clrs-sup-2-s-3-4.md#b0)
+[Solution](clrs-sup-3-s-3-4.md#b0) · [Manual](clrs-sup-2-s-3-4.md#b0)
 
 <a id="b17"></a>
 
@@ -261,7 +261,7 @@ Õ(g(n)) = {f(n) : there exist positive constants <em>c</em>, <em>k</em>, and <
 
 <strong><em>3-7 Iterated functions</em></strong>
 
-[答案](clrs-sup-3-s-3-7.md#b0) · [手册](clrs-sup-2-s-3-7.md#b0)
+[Solution](clrs-sup-3-s-3-7.md#b0) · [Manual](clrs-sup-2-s-3-7.md#b0)
 
 <a id="b50"></a>
 

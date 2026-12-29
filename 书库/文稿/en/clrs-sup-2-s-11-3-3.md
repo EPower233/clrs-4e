@@ -2,6 +2,8 @@
 
 Source pages 264–265 · [中文](../zh/clrs-sup-2-s-11-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-11-3.md#b106)
+
 <a id="b0"></a>
 
 First, we observe that we can generate any permutation by a sequence of interchanges of pairs of characters. It’s possible to prove this property formally, but informally, consider that both heapsort and quicksort work by interchanging pairs of elements and that they have to be able to produce any permutation of their input array. Thus, it suffices to show that if string x can be derived from string y by interchanging a single pair of characters, then x and y hash to the same value.
@@ -58,16 +60,10 @@ $$
 
 and multiplying both sides by 2<sup>p</sup> − 1, we get $2^{(a-b)p}-1=\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)$. Thus,
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a>
 
 $$
-\begin{aligned}&(h(x)-h(y))\bmod(2^p-1)\\&\;=\left((x_a-x_b)2^{bp}\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)\right)\bmod(2^p-1)\end{aligned}
-$$
-
-<a id="b13"></a>
-
-$$
-= 0,\allowbreak
+\begin{aligned}&(h(x)-h(y))\bmod(2^p-1)\\&\;=\left((x_a-x_b)2^{bp}\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)\right)\bmod(2^p-1)\\&= 0,\allowbreak\end{aligned}
 $$
 
 <a id="b14"></a>

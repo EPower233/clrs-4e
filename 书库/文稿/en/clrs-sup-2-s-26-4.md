@@ -2,6 +2,8 @@
 
 Source pages 671–674 · [中文](../zh/clrs-sup-2-s-26-4.md) · [目录](../目录.md)
 
+[Question](clrs-26-problems.md#b20)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Here is a multithreaded ⊗-reduction algorithm:
@@ -31,17 +33,13 @@ If we denote the length j − i + 1 of the subarray x\[i: j\] by n, then the wor
 
 As we noted earlier, the <strong>parallel for</strong> loop in `P-SCAN-1-AUX` undergoes n iterations; therefore, the span of `P-SCAN-1-AUX` is given by Θ(lg n) for the recursive splitting of the loop iterations plus the span of the iteration that has maximum span. Among the loop iterations, the call to `P-REDUCE` in the last iteration (when l = n) has the maximum span, equal to Θ(lg n). Thus, `P-SCAN-1` has Θ(lg n) span and Θ(n<sup>2</sup>/ lg n) parallelism.
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-<strong><em>c.</em></strong> In `P-SCAN-2-AUX`, before the <strong>parallel for</strong> loop in lines 7–8 executes, the following invariant is satisfied: y\[l\] = x\[i\] ⊗ x\[i + 1\] ⊗ ⋯ ⊗ x\[l\] for
-
-<a id="b6"></a>
-
-l = i, i + 1, …, k and y\[l\] = x\[k + 1\] ⊗ x\[k + 2\] ⊗ ⋯ ⊗ x\[l\] for
+<strong><em>c.</em></strong> In `P-SCAN-2-AUX`, before the <strong>parallel for</strong> loop in lines 7–8 executes, the following invariant is satisfied: y\[l\] = x\[i\] ⊗ x\[i + 1\] ⊗ ⋯ ⊗ x\[l\] for l = i, i + 1, …, k and y\[l\] = x\[k + 1\] ⊗ x\[k + 2\] ⊗ ⋯ ⊗ x\[l\] for l = k + 1, k + 2, …, j.
 
 <a id="b7"></a>
 
-l = k + 1, k + 2, …, j. The <strong>parallel for</strong> loop need not update y\[i\], …, y\[k\], since they have the correct values after the call to `P-SCAN-2-AUX`(x, y, i, k). For l = k + 1, k + 2, …, j, the <strong>parallel for</strong> loop sets
+The <strong>parallel for</strong> loop need not update y\[i\], …, y\[k\], since they have the correct values after the call to `P-SCAN-2-AUX`(x, y, i, k). For l = k + 1, k + 2, …, j, the <strong>parallel for</strong> loop sets
 
 <a id="b8"></a>
 
@@ -113,13 +111,9 @@ $$
 \mathrm{PSU}_{\infty }(n) = \mathrm{PSU}_{\infty }\left(\frac{n}{2}\right) + \Theta (1).
 $$
 
-<a id="b23"></a>
+<a id="b23"></a><a id="b24"></a>
 
-Using the master theorem to solve these recurrences, we get PSU<sub>1</sub>(n) = Θ(n)
-
-<a id="b24"></a>
-
-and PSU<sub>∞</sub>(n) = Θ(lg n).
+Using the master theorem to solve these recurrences, we get PSU<sub>1</sub>(n) = Θ(n) and PSU<sub>∞</sub>(n) = Θ(lg n).
 
 <a id="b25"></a>
 
@@ -131,13 +125,9 @@ $$
 \begin{aligned}PSD_{1}(n)&=2PSD_{1}\left(\frac{n}{2}\right)+\Theta(1),\\PSD_{\infty}(n)&=PSD_{\infty}\left(\frac{n}{2}\right)+\Theta(1)\end{aligned}
 $$
 
-<a id="b27"></a>
+<a id="b27"></a><a id="b28"></a>
 
-define the work and span of `P-SCAN-DOWN`, and they evaluate to PSD<sub>1</sub>(n) =
-
-<a id="b28"></a>
-
-Θ(n) and PSD<sub>∞</sub>(n) = Θ(lg n).
+define the work and span of `P-SCAN-DOWN`, and they evaluate to PSD<sub>1</sub>(n) = Θ(n) and PSD<sub>∞</sub>(n) = Θ(lg n).
 
 <a id="b29"></a>
 

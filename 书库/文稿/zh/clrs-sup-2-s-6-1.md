@@ -2,6 +2,8 @@
 
 原版第 146 页 · [English](../en/clrs-sup-2-s-6-1.md) · [目录](../目录.md)
 
+[原题](clrs-6-problems.md#b0)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布

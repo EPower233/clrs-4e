@@ -2,6 +2,8 @@
 
 Source pages 311–312 · [中文](../zh/clrs-sup-3-s-21-2-8.md) · [目录](../目录.md)
 
+[Question](clrs-21-2.md#b37)
+
 <a id="b0"></a>
 
 We start with the following lemma.

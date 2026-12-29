@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>19 Data Structures for Disjoint Sets · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-19.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-19"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-19">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-19.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 19 · Data Structures for Disjoint Sets</h2><a href="clrs-19.html" aria-current="page">19 Data Structures for Disjoint Sets</a>
+<a href="clrs-19-1.html">19.1 Disjoint-set operations</a>
+<a href="clrs-19-2.html">19.2 Linked-list representation of disjoint sets</a>
+<a href="clrs-19-3.html">19.3 Disjoint-set forests</a>
+<a href="clrs-19-4.html">★ 19.4 Analysis of union by rank with path compression</a>
+<a href="clrs-19-problems.html">Problems</a>
+<a href="clrs-19-notes.html">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-19">← Interactive reader</a>
+<div class="meta">Chapter 19 · Data Structures for Disjoint Sets · Original page 683</div>
+<h1>19 Data Structures for Disjoint Sets</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-sup-1-l-19-1.html#b0" title="Chapter 19 overview">Lecture notes</a><a href="clrs-sup-2-l-19-1.html#b0" title="Chapter 19 overview">Manual</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Some applications involve grouping <span class="math"><em>n</em></span> distinct elements into a collection of disjoint sets—sets with no elements in common. These applications often need to perform two operations in particular: finding the unique set that contains a given element and uniting two sets. This chapter explores methods for maintaining a data structure that supports these operations.</p><a class="pair" href="../zh/clrs-19.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell"><a href="clrs-19-1.html">Section 19.1</a> describes the operations supported by a disjoint-set data structure and presents a simple application. <a href="clrs-19-2.html">Section 19.2</a> looks at a simple linked-list implementation for disjoint sets. <a href="clrs-19-3.html">Section 19.3</a> presents a more efficient representation using rooted trees. The running time using the tree representation is theoretically superlinear, but for all practical purposes it is linear. <a href="clrs-19-4.html">Section 19.4</a> defines and discusses a very quickly growing function and its very slowly growing inverse, which appears in the running time of operations on the tree-based implementation, and then, by a complex amortized analysis, proves an upper bound on the running time that is just barely superlinear.</p><a class="pair" href="../zh/clrs-19.html#b1" lang="zh-Hans">中文</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第21章 用于不相交集合的数据结构 · 第 338 页</p></article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-18-notes.html" rel="prev"><small>← Previous</small>Chapter notes</a><a href="clrs-19-1.html" rel="next"><small>Next →</small>19.1 Disjoint-set operations</a></nav>
+<footer><a href="../index.html#clrs-19">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 原版第 398 页 · [English](../en/clrs-sup-3-s-32-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-32-2.md#b28)
+
 <a id="b0"></a>
 
 设各模式为 P<sub>1</sub>, P<sub>2</sub>, …, P<sub>k</sub>。

@@ -2,6 +2,8 @@
 
 Source pages 130–131 · [中文](../zh/clrs-sup-2-l-6-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-6-3.md#b0)
+
 <a id="b0"></a>
 
 The following procedure, given an unordered array A\[1: n\], will produce a max-heap of the n elements in A.
@@ -31,15 +33,9 @@ Building a max-heap by calling `BUILD-MAX-HEAP`(A, 10) on the following unsorted
 
 - i starts off as 5.
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-- `MAX-HEAPIFY` is applied to subtrees rooted at nodes (in order): A\[5\], A\[4\],
-
-<a id="b7"></a>
-
-$$
-A[3] ,  A[2] ,  A[1] .
-$$
+- `MAX-HEAPIFY` is applied to subtrees rooted at nodes (in order): A\[5\], A\[4\], $A[3] ,  A[2] ,  A[1]$.
 
 <a id="b8"></a>
 
@@ -91,16 +87,10 @@ $$
 
 Evaluate the last summation by substituting x = 1/2 in the formula (A.11) $\left(\sum_{k=0}^{\infty}kx^k\right)$, which yields
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a>
 
 $$
-\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}\end{aligned}
-$$
-
-<a id="b21"></a>
-
-$$
-= 2.
+\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}\\&= 2.\end{aligned}
 $$
 
 <a id="b22"></a>

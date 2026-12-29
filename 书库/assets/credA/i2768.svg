@@ -1,42 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1795" height="1743" viewBox="0 0 1795 1743" role="img" aria-labelledby="head detail">
-<title id="head">Figure 4.1 · Constructing a recursion tree</title><desc id="detail">T(n) = 3T(n/4) + cn². Height = log₄ n. Total = O(n²).</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 4.1 · Constructing a recursion tree</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--cef8725:#fba150;--c118dc4:#6dc2ed;--c171a20:#e4edf6;}}</style><desc id="detail">T(n) = 3T(n/4) + cn². Height = log₄ n. Total = O(n²).</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
-<defs><marker id="arrowef872516" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="#ef8725"/></marker><marker id="arrow118dc416" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="#118dc4"/></marker></defs>
-<rect width="1795" height="1743" fill="#fff"/>
+<defs><marker id="arrowef872516" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="var(--cef8725,#ef8725)"/></marker><marker id="arrow118dc416" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="var(--c118dc4,#118dc4)"/></marker></defs>
+
 <g transform="translate(0 0)" data-panel="a">
 <text x="54" y="59.21" class="roman" font-size="37" data-formula="root"><tspan font-style="italic">T</tspan>(<tspan font-style="italic">n</tspan>)</text>
 <text x="54" y="581.22" class="roman" font-size="34" data-letter="a">(a)</text>
 </g>
 <g transform="translate(0 0)" data-panel="b">
 <text x="340" y="59.21" class="roman" font-size="37" data-formula="root"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
-<path d="M314.71 86 L246.61 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M314.71 86 L246.61 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(209 249)" data-unit="T4">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-1 0 L27 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-1 0 L27 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">4</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M340 86 L340 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M340 86 L340 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(340 249)" data-unit="T4">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-1 0 L27 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-1 0 L27 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">4</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M365.29 86 L433.39 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M365.29 86 L433.39 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(471 249)" data-unit="T4">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-1 0 L27 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-1 0 L27 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">4</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
@@ -45,113 +46,113 @@
 </g>
 <g transform="translate(0 0)" data-panel="c">
 <text x="1171" y="59.21" class="roman" font-size="37" data-formula="root"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
-<path d="M1091.07 86 L875.87 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1091.07 86 L875.87 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(757 249)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M725.02 301 L661.67 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M725.02 301 L661.67 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(626 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M757 301 L757 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M757 301 L757 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(757 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M788.98 301 L852.33 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M788.98 301 L852.33 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(888 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1171 86 L1171 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1171 86 L1171 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1171 249)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1139.02 301 L1075.67 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1139.02 301 L1075.67 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1040 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1171 301 L1171 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1171 301 L1171 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1171 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1202.98 301 L1266.33 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1202.98 301 L1266.33 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1302 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1250.93 86 L1466.13 191" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1250.93 86 L1466.13 191" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1585 249)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1553.02 301 L1489.67 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1553.02 301 L1489.67 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1454 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1585 301 L1585 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1585 301 L1585 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1585 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
 </g>
-<path d="M1616.98 301 L1680.33 404" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1616.98 301 L1680.33 404" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1716 462)" data-unit="T16">
 <text x="-50" y="10.73" class="roman var" font-size="37">T</text>
 <text x="-21" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-4 0 L30 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-4 0 L30 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="13" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="13" y="30.9" class="roman" font-size="30">16</text>
 <text x="47" y="15.81" class="roman" font-size="57">)</text>
@@ -160,223 +161,223 @@
 </g>
 <g transform="translate(0 0)" data-panel="d">
 <text x="790" y="724.21" class="roman" font-size="37" data-formula="root"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
-<path d="M705.44 751 L477.76 856" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M705.44 751 L477.76 856" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(352 914)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M320.02 966 L256.67 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M320.02 966 L256.67 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(221 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M352 966 L352 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M352 966 L352 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(352 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M383.98 966 L447.33 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M383.98 966 L447.33 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(483 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M203 1181 L187 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M187 1263 L179.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M221 1181 L221 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M221 1263 L221 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M239 1181 L255 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M255 1263 L262.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M334 1181 L318 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M318 1263 L310.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M352 1181 L352 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M352 1263 L352 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M370 1181 L386 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M386 1263 L393.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M465 1181 L449 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M449 1263 L441.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M483 1181 L483 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M483 1263 L483 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M501 1181 L517 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M517 1263 L524.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M790 751 L790 856" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M203 1181 L187 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M187 1263 L179.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M221 1181 L221 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M221 1263 L221 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M239 1181 L255 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M255 1263 L262.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M334 1181 L318 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M318 1263 L310.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M352 1181 L352 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M352 1263 L352 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M370 1181 L386 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M386 1263 L393.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M465 1181 L449 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M449 1263 L441.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M483 1181 L483 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M483 1263 L483 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M501 1181 L517 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M517 1263 L524.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M790 751 L790 856" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(790 914)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M758.02 966 L694.67 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M758.02 966 L694.67 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(659 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M790 966 L790 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M790 966 L790 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(790 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M821.98 966 L885.33 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M821.98 966 L885.33 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(921 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M641 1181 L625 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M625 1263 L617.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M659 1181 L659 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M659 1263 L659 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M677 1181 L693 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M693 1263 L700.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M772 1181 L756 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M756 1263 L748.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M790 1181 L790 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M790 1263 L790 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M808 1181 L824 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M824 1263 L831.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M903 1181 L887 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M887 1263 L879.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M921 1181 L921 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M921 1263 L921 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M939 1181 L955 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M955 1263 L962.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M874.56 751 L1102.24 856" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M641 1181 L625 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M625 1263 L617.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M659 1181 L659 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M659 1263 L659 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M677 1181 L693 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M693 1263 L700.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M772 1181 L756 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M756 1263 L748.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M790 1181 L790 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M790 1263 L790 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M808 1181 L824 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M824 1263 L831.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M903 1181 L887 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M887 1263 L879.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M921 1181 L921 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M921 1263 L921 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M939 1181 L955 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M955 1263 L962.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M874.56 751 L1102.24 856" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1228 914)" data-unit="c4">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-8 0 L20 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-8 0 L20 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">4</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1196.02 966 L1132.67 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1196.02 966 L1132.67 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1097 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1228 966 L1228 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1228 966 L1228 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1228 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1259.98 966 L1323.33 1069" fill="none" stroke="#171a20" stroke-width="2.35" data-rule="tree"/>
+<path d="M1259.98 966 L1323.33 1069" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" data-rule="tree"/>
 <g transform="translate(1359 1127)" data-unit="c16">
 <text x="-54" y="10.73" class="roman var" font-size="37">c</text>
 <text x="-28" y="15.81" class="roman" font-size="57">(</text>
-<path d="M-11 0 L23 0" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M-11 0 L23 0" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="6" y="-12.3" class="roman var" font-size="30">n</text>
 <text x="6" y="30.9" class="roman" font-size="30">16</text>
 <text x="40" y="15.81" class="roman" font-size="57">)</text>
 <text x="58" y="-23.42" class="roman" font-size="26">2</text>
 </g>
-<path d="M1079 1181 L1063 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1063 1263 L1055.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1097 1181 L1097 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1097 1263 L1097 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1115 1181 L1131 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1131 1263 L1138.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1210 1181 L1194 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1194 1263 L1186.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1228 1181 L1228 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1228 1263 L1228 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1246 1181 L1262 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1262 1263 L1269.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1341 1181 L1325 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1325 1263 L1317.8 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1359 1181 L1359 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1359 1263 L1359 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M1377 1181 L1393 1263" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="stub"/>
-<path d="M1393 1263 L1400.2 1299.9" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
-<path d="M71 1052 L71 724" fill="none" stroke="#ef8725" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
-<path d="M71 1130 L71 1458" fill="none" stroke="#ef8725" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
+<path d="M1079 1181 L1063 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1063 1263 L1055.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1097 1181 L1097 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1097 1263 L1097 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1115 1181 L1131 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1131 1263 L1138.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1210 1181 L1194 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1194 1263 L1186.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1228 1181 L1228 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1228 1263 L1228 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1246 1181 L1262 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1262 1263 L1269.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1341 1181 L1325 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1325 1263 L1317.8 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1359 1181 L1359 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1359 1263 L1359 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M1377 1181 L1393 1263" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="stub"/>
+<path d="M1393 1263 L1400.2 1299.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="fade"/>
+<path d="M71 1052 L71 724" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
+<path d="M71 1130 L71 1458" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="3.25" marker-end="url(#arrowef872516)"/>
 <text x="71" y="1102.22" class="roman" font-size="34" data-formula="level-count">log<tspan baseline-shift="-7" font-size="76%">4</tspan> <tspan font-style="italic">n</tspan></text>
 <text x="136" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M136 1380 L136 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M136 1380 L136 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="236" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M236 1380 L236 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M236 1380 L236 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="336" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M336 1380 L336 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M336 1380 L336 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="436" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M436 1380 L436 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M436 1380 L436 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="536" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M536 1380 L536 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M536 1380 L536 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="636" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M636 1380 L636 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M636 1380 L636 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="736" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M736 1380 L736 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M736 1380 L736 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="836" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M836 1380 L836 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M836 1380 L836 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="936" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M936 1380 L936 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M936 1380 L936 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="1036" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M1036 1380 L1036 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M1036 1380 L1036 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="1136" y="1483.2" class="roman" font-size="40">⋯</text>
 <text x="1236" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M1236 1380 L1236 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M1236 1380 L1236 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="1336" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M1336 1380 L1336 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M1336 1380 L1336 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
 <text x="1436" y="1481.22" class="roman" font-size="34" data-formula="leaf">Θ(1)</text>
-<path d="M1436 1380 L1436 1434" fill="none" stroke="#171a20" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
-<path d="M96 1505 C96 1528 761.0 1512.6666666666667 786.0 1541.8 C811.0 1512.6666666666667 1476 1528 1476 1505" fill="none" stroke="#ef8725" stroke-width="1.9"/>
+<path d="M1436 1380 L1436 1434" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" stroke-dasharray="6 5" data-rule="leaf"/>
+<path d="M96 1505 C96 1528 761.0 1512.6666666666667 786.0 1541.8 C811.0 1512.6666666666667 1476 1528 1476 1505" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="1.9"/>
 <text x="786" y="1606.21" class="roman" font-size="37" data-formula="leaf-count">3<tspan baseline-shift="14" font-size="75%">log<tspan baseline-shift="-7" font-size="76%">4</tspan> <tspan font-style="italic">n</tspan></tspan> = <tspan font-style="italic">n</tspan><tspan baseline-shift="14" font-size="75%">log<tspan baseline-shift="-7" font-size="76%">4</tspan> 3</tspan></text>
-<path d="M858 712 L1540 712" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="712"/>
-<path d="M1318 914 L1540 914" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="914"/>
-<path d="M1448 1127 L1540 1127" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="1127"/>
-<path d="M1497 1470 L1540 1470" fill="none" stroke="#118dc4" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="1470"/>
+<path d="M858 712 L1540 712" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="712"/>
+<path d="M1318 914 L1540 914" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="914"/>
+<path d="M1448 1127 L1540 1127" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="1127"/>
+<path d="M1497 1470 L1540 1470" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3.25" marker-end="url(#arrow118dc416)" data-level="1470"/>
 <text x="1734" y="724.21" class="roman" font-size="37" data-formula="level-sum"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
-<path d="M1646 914 L1680 914" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M1646 914 L1680 914" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="1663" y="902.9" class="roman" font-size="30">3</text>
 <text x="1663" y="944.9" class="roman" font-size="30">16</text>
 <text x="1734" y="926.21" class="roman" font-size="37" data-formula="level-sum"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
 <text x="1581" y="1142.81" class="roman" font-size="57">(</text>
-<path d="M1598 1127 L1632 1127" fill="none" stroke="#171a20" stroke-width="2.1" data-rule="fraction"/>
+<path d="M1598 1127 L1632 1127" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.1" data-rule="fraction"/>
 <text x="1615" y="1115.9" class="roman" font-size="30">3</text>
 <text x="1615" y="1157.9" class="roman" font-size="30">16</text>
 <text x="1649" y="1142.81" class="roman" font-size="57">)</text>
@@ -384,7 +385,7 @@
 <text x="1734" y="1139.21" class="roman" font-size="37" data-formula="level-sum"><tspan font-style="italic">cn</tspan><tspan baseline-shift="14" font-size="75%">2</tspan></text>
 <text x="1710" y="1317.51" class="roman" font-size="47">⋮</text>
 <text x="1683" y="1481.88" class="roman" font-size="36" data-formula="bottom-sum">Θ(<tspan font-style="italic">n</tspan><tspan baseline-shift="14" font-size="75%">log<tspan baseline-shift="-7" font-size="76%">4</tspan> 3</tspan>)</text>
-<path d="M1260 1580 L1773 1580" fill="none" stroke="#171a20" stroke-width="2.5"/>
+<path d="M1260 1580 L1773 1580" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5"/>
 <text x="1585" y="1709.55" class="roman" font-size="35">Total:</text>
 <text x="1710" y="1710.21" class="roman" font-size="37" data-formula="total"><tspan font-style="italic">O</tspan>(<tspan font-style="italic">n</tspan><tspan baseline-shift="14" font-size="75%">2</tspan>)</text>
 <text x="786" y="1709.22" class="roman" font-size="34" data-letter="d">(d)</text>

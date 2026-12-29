@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 357" width="670" height="357" role="img" aria-labelledby="title">
 <title id="title">23.2 · Weighted directed graph / 带权有向图</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c233245:#e4edf6;--c0097c8:#6dc2ed;--cffebbd:#543c24;--cdc882c:#edaf6a;--c1e293b:#e4edf6;}}</style>
 <style>
-text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:var(--c1e293b,#1e293b); }
 .math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
 .italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
 </style>
 <defs>
-<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
-<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
-<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c233245,#233245)"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c233245,#233245)"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c0097c8,#0097c8)"/></marker>
 </defs>
-<rect width="670" height="357" fill="white"/>
+
 <g transform="translate(0,5)">
-<path d="M288.5,58 L109.5,58" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="21" data-w="1" marker-end="url(#arrL)"/>
-<path d="M535.5,58 L356.5,58" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="32" data-w="2" marker-end="url(#arrL)"/>
-<path d="M71,261.5 L71,96.5" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="41" data-w="-4" marker-end="url(#arrL)"/>
-<path d="M92.46,78.24 L289.99,264.58" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="15" data-w="-1" marker-end="url(#arrL)"/>
-<path d="M296.54,78.24 L99.01,264.58" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="24" data-w="2" marker-end="url(#arrL)"/>
-<path d="M100.5,291 L279.5,291" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="45" data-w="3" marker-end="url(#arrL)"/>
-<path d="M318,261.5 L318,96.5" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="52" data-w="7" marker-end="url(#arrL)"/>
-<path d="M543.54,270.76 L346.01,84.42" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="62" data-w="5" marker-end="url(#arrL)"/>
-<path d="M554.41,263.47 Q520,174 551.08,93.89" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="63" data-w="10" marker-end="url(#arrL)"/>
-<path d="M575.67,85.5 Q610,174 578.82,255.07" stroke="#233245" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="36" data-w="-8" marker-end="url(#arrL)"/>
+<path d="M288.5,58 L109.5,58" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="21" data-w="1" marker-end="url(#arrL)"/>
+<path d="M535.5,58 L356.5,58" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="32" data-w="2" marker-end="url(#arrL)"/>
+<path d="M71,261.5 L71,96.5" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="41" data-w="-4" marker-end="url(#arrL)"/>
+<path d="M92.46,78.24 L289.99,264.58" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="15" data-w="-1" marker-end="url(#arrL)"/>
+<path d="M296.54,78.24 L99.01,264.58" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="24" data-w="2" marker-end="url(#arrL)"/>
+<path d="M100.5,291 L279.5,291" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="45" data-w="3" marker-end="url(#arrL)"/>
+<path d="M318,261.5 L318,96.5" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="52" data-w="7" marker-end="url(#arrL)"/>
+<path d="M543.54,270.76 L346.01,84.42" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="62" data-w="5" marker-end="url(#arrL)"/>
+<path d="M554.41,263.47 Q520,174 551.08,93.89" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="63" data-w="10" marker-end="url(#arrL)"/>
+<path d="M575.67,85.5 Q610,174 578.82,255.07" stroke="var(--c233245,#233245)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="36" data-w="-8" marker-end="url(#arrL)"/>
 <text x="195" y="38.16" font-size="24" class="weight" data-for="21">1</text>
 <text x="441" y="38.16" font-size="24" class="weight" data-for="32">2</text>
 <text x="37" y="182.16" font-size="24" class="weight" data-for="41">−4</text>
@@ -33,27 +34,27 @@ text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,
 <text x="505" y="182.16" font-size="24" class="weight" data-for="63">10</text>
 <text x="633" y="182.16" font-size="24" class="weight" data-for="36">−8</text>
 <g data-node="1">
-<circle cx="71" cy="58" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="71" cy="58" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="71" y="66.84" font-size="26" class="math">1</text>
 </g>
 <g data-node="2">
-<circle cx="318" cy="58" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="318" cy="58" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="318" y="66.84" font-size="26" class="math">2</text>
 </g>
 <g data-node="3">
-<circle cx="565" cy="58" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="565" cy="58" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="565" y="66.84" font-size="26" class="math">3</text>
 </g>
 <g data-node="4">
-<circle cx="71" cy="291" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="71" cy="291" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="71" y="299.84" font-size="26" class="math">4</text>
 </g>
 <g data-node="5">
-<circle cx="318" cy="291" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="318" cy="291" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="318" y="299.84" font-size="26" class="math">5</text>
 </g>
 <g data-node="6">
-<circle cx="565" cy="291" r="25" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="565" cy="291" r="25" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="565" y="299.84" font-size="26" class="math">6</text>
 </g>
 </g>

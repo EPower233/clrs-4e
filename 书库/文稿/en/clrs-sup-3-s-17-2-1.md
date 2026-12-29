@@ -2,6 +2,8 @@
 
 Source page 254 · [中文](../zh/clrs-sup-3-s-17-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-17-2.md#b21)
+
 <a id="b0"></a>
 
 Keep the nodes in a doubly linked list that is sorted by the keys, and maintain pointers to the nodes with the minmum and maximum values. Each of the queries `MINIMUM`, `MAXIMUM`, `SUCCESSOR`, and `PREDECESSOR` then takes O(1) time. Since rotations don’t affect the key values in nodes, no changes to rotation code need to occur. Therefore, the procedures `RB-INSERT-FIXUP` and `RB-DELETE-FIXUP` don’t need to change.

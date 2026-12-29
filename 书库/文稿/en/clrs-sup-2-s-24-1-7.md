@@ -2,6 +2,8 @@
 
 Source pages 615–616 · [中文](../zh/clrs-sup-2-s-24-1-7.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b37)
+
 <a id="b0"></a>
 
 We construct G′ by splitting each vertex v of G into two vertices v<sub>1</sub>, v<sub>2</sub>, joined by an edge of capacity l(v). All incoming edges of v are now incoming edges to v<sub>1</sub>. All outgoing edges from v are now outgoing edges from v<sub>2</sub>.

@@ -2,6 +2,8 @@
 
 原版第 290–292 页 · [English](../en/clrs-sup-2-s-12-3.md) · [目录](../目录.md)
 
+[原题](clrs-12-problems.md#b15)
+
 <a id="b0"></a>
 
 a. 总路径长度 P(T) 定义为 $\sum_{x\in T}d(x,T)$。两边同除以 n 即得所求等式。

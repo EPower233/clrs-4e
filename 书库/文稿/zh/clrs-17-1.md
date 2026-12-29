@@ -2,6 +2,8 @@
 
 原版第 633–640 页 · [English](../en/clrs-17-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-17-2.md#b0) · [手册](clrs-sup-2-l-17-2.md#b0)
+
 参校 · 中文第 3 版 · 14.1 动态顺序统计 · 第 207 页
 
 <a id="b0"></a>
@@ -169,7 +171,7 @@ OS-RANK(T, x)
 
 <a id="b34"></a>
 
-![Figure 17.2 Updating subtree sizes during rotations. The updates are local, requiring o…](../../assets/clrs/i9905.jpg)
+![图 17.2 · 旋转中子树大小的更新](../../assets/art4/i9905-zh.svg)
 
 <a id="b35"></a>
 

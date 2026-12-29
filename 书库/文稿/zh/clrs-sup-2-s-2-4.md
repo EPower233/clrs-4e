@@ -2,6 +2,8 @@
 
 原版第 42–44 页 · [English](../en/clrs-sup-2-s-2-4.md) · [目录](../目录.md)
 
+[原题](clrs-2-problems.md#b28)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布

@@ -2,6 +2,8 @@
 
 原版第 131–132 页 · [English](../en/clrs-sup-3-s-10-2-1.md) · [目录](../目录.md)
 
+[原题](clrs-10-2.md#b31)
+
 <a id="b0"></a>
 
 对于单链表，`LIST-PREPEND` 和 `LIST-INSERT` 都很容易在 O(1) 时间内完成。

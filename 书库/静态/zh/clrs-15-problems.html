@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-15-problems.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-15-problems"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-15-problems">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-15-problems.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 15 章 · 贪心算法</h2><a href="clrs-15.html">15 贪心算法</a>
+<a href="clrs-15-1.html">15.1 活动选择问题</a>
+<a href="clrs-15-2.html">15.2 贪心策略的基本要素</a>
+<a href="clrs-15-3.html">15.3 哈夫曼编码</a>
+<a href="clrs-15-4.html">15.4 离线缓存</a>
+<a href="clrs-15-problems.html" aria-current="page">思考题</a>
+<a href="clrs-15-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-15-problems">← 返回交互阅读版</a>
+<div class="meta">第 15 章 · 贪心算法 · 原版第 590–591 页</div>
+<h1>思考题</h1>
+
+<div id="flow"><div class="row k-exercise" id="b0" data-a="problem-15-1"><div class="cell">15-1 硬币找零</div><a class="pair" href="../en/clrs-15-problems.html#b0" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-15-1.html#b0" title="思考题 15-1 解答">答案</a><a href="clrs-sup-2-s-15-1.html#b0" title="思考题 15-1 解答">手册</a></nav></div>
+<div class="row k-p" id="b1"><p class="cell">考虑用最少枚硬币找零 <span class="math"><em>n</em></span> 美分的问题。假设每种硬币的面值都是整数。</p><a class="pair" href="../en/clrs-15-problems.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">a. 描述一个贪心算法，用面值为 25 美分、10 美分、5 美分和 1 美分的硬币找零。证明算法能得到最优解。</div><a class="pair" href="../en/clrs-15-problems.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">b. 假设可用硬币的面值都是 <span class="math"><em>c</em></span> 的幂，即对某些整数 <span class="math"><em>c &gt;</em> 1</span> 和 <span class="math"><em>k</em> ≥ 1</span>，面值为 <span class="math"><em>c</em><sup>0</sup>, <em>c</em><sup>1</sup></span>, … , <span class="math"><em>c</em><sup><em>k</em></sup></span>。证明贪心算法总能得到最优解。</div><a class="pair" href="../en/clrs-15-problems.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">c. 给出一组使贪心算法无法得到最优解的硬币面值。这组面值应包括 1 美分，以保证 <span class="math"><em>n</em></span> 取任何值时都有解。</div><a class="pair" href="../en/clrs-15-problems.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">d. 给定任意一组 <span class="math"><em>k</em></span> 种不同面值的硬币，假设其中一种面值为 1 美分。给出一个运行时间为 <span class="math"><em>O</em>(<em>nk</em>)</span> 的算法，用最少枚硬币找零。</div><a class="pair" href="../en/clrs-15-problems.html#b5" lang="en">English</a></div>
+<div class="row k-exercise" id="b6" data-a="problem-15-2"><div class="cell">15-2 使平均完成时间最小的调度</div><a class="pair" href="../en/clrs-15-problems.html#b6" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-15-2.html#b0" title="思考题 15-2 解答">答案</a><a href="clrs-sup-2-s-15-2.html#b0" title="思考题 15-2 解答">手册</a></nav></div>
+<div class="row k-p" id="b7"><p class="cell">给定任务集合 <span class="math"><em>S</em> = {<em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub>}</span>，完成任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 需要 <span class="math"><em>p</em><sub><em>i</em></sub></span> 个单位的处理时间。设 <span class="math"><em>C</em><sub><em>i</em></sub></span> 为任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 的完成时间，即任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 处理完毕的时刻。你的目标是使平均完成时间最短，即最小化 <span class="math"><span class="math">(1/n) ∑<sub>i=1</sub><sup>n</sup> C<sub>i</sub></span></span>。例如，假设有两个任务 <span class="math"><em>a</em><sub>1</sub></span> 和 <span class="math"><em>a</em><sub>2</sub></span>，分别满足 <span class="math"><em>p</em><sub>1</sub> = 3</span> 和 <span class="math"><em>p</em><sub>2</sub> = 5</span>。考虑先运行 <span class="math"><em>a</em><sub>2</sub></span> 再运行 <span class="math"><em>a</em><sub>1</sub></span> 的调度。此时 <span class="math"><em>C</em><sub>2</sub> = 5, <em>C</em><sub>1</sub> = 8</span>，平均完成时间为 <span class="math">(5 + 8)/2 = 6</span>.5。不过，若先运行任务 <span class="math"><em>a</em><sub>1</sub></span>，则有 <span class="math"><em>C</em><sub>1</sub> = 3, <em>C</em><sub>2</sub> = 8</span>，平均完成时间为 <span class="math">(3 + 8)/2 = 5</span>.5。</p><a class="pair" href="../en/clrs-15-problems.html#b7" lang="en">English</a></div>
+<div class="row k-li" id="b8"><div class="cell">a. 给出一个调度任务的算法，使平均完成时间最小。每个任务必须以非抢占方式运行，即任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 一旦开始，就必须连续运行 <span class="math"><em>p</em><sub><em>i</em></sub></span> 个时间单位，直至完成。证明你的算法使平均完成时间最小，并分析其运行时间。</div><a class="pair" href="../en/clrs-15-problems.html#b8" lang="en">English</a></div>
+<div class="row k-li" id="b9"><div class="cell">b. 现在假设各任务并非同时就绪，即每个任务都要等到其释放时间 <span class="math"><em>b</em><sub><em>i</em></sub></span> 才能开始。再假设任务可被抢占，即可以暂停一个任务，稍后再恢复执行。例如，处理时间为 <span class="math"><em>p</em><sub><em>i</em></sub> = 6</span>、释放时间为 <span class="math"><em>b</em><sub><em>i</em></sub> = 1</span> 的任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 可以在时刻 1 开始运行，在时刻 4 被抢占。然后它可以在时刻 10 恢复运行，却在时刻 11 又被抢占，最后在时刻 13 恢复运行，在时刻 15 完成。任务 <span class="math"><em>a</em><sub><em>i</em></sub></span> 共运行了 6 个时间单位，但其运行时间分成了 3 段。给出一个在这种新情形下调度任务的算法，使平均完成时间最小。证明你的算法使平均完成时间最小，并分析其运行时间。</div><a class="pair" href="../en/clrs-15-problems.html#b9" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-15-4.html" rel="prev"><small>← 上一节</small>15.4 离线缓存</a><a href="clrs-15-notes.html" rel="next"><small>下一节 →</small>本章注记</a></nav>
+<footer><a href="../index.html#clrs-15-problems">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

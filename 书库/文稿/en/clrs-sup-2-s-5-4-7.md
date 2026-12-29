@@ -2,6 +2,8 @@
 
 Source pages 121–122 · [中文](../zh/clrs-sup-2-s-5-4-7.md) · [目录](../目录.md)
 
+[Question](clrs-5-4.md#b100)
+
 <a id="b0"></a>
 
 First we determine the expected number of empty bins. We define a random variable X to be the number of empty bins, so that we want to compute E \[X\]. Next, for i = 1, 2, …, n, we define the indicator random variable Y<sub>i</sub> = I {bin i is empty}. Thus,

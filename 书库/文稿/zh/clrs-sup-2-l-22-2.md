@@ -2,6 +2,8 @@
 
 原版第 551–553 页 · [English](../en/clrs-sup-2-l-22-2.md) · [目录](../目录.md)
 
+[教材](clrs-22-1.md#b0)
+
 <a id="b0"></a>
 
 - 允许存在负权边。
@@ -52,15 +54,9 @@ BELLMAN-FORD(G, w, s)
 
 证明　利用路径松弛性质。
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-设从 s 可以到达 v，且 p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩ 是从 s 到 v 的一条最短路径，其中 v<sub>0</sub> = s，v<sub>k</sub> = v。由于 p 不含环，其边数 ≤ |V | − 1，因而
-
-<a id="b11"></a>
-
-$$
-k \le  |V | - 1 .
-$$
+设从 s 可以到达 v，且 p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩ 是从 s 到 v 的一条最短路径，其中 v<sub>0</sub> = s，v<sub>k</sub> = v。由于 p 不含环，其边数 ≤ |V | − 1，因而 $k \le  |V | - 1$。
 
 <a id="b12"></a>
 

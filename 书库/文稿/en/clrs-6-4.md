@@ -2,6 +2,8 @@
 
 Source pages 240–243 · [中文](../zh/clrs-6-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-6-5.md#b0) · [Manual](clrs-sup-2-l-6-5.md#b0)
+
 参校 · 中文第 3 版 · 6.4 堆排序算法 · 第 103 页
 
 <a id="b0"></a>
@@ -43,13 +45,13 @@ The HEAPSORT procedure takes <em>O</em>(<em>n</em> lg <em>n</em>) time, since th
 
 <strong>6.4-1</strong> Using [Figure 6.4](clrs-6-4.md#b3) as a model, illustrate the operation of HEAPSORT on the array <em>A</em> = 〈5, 13, 2, 25, 7, 17, 20, 8, 4〉.
 
-[答案](clrs-sup-3-s-6-4-1.md#b0) · [手册](clrs-sup-2-s-6-4-1.md#b0)
+[Solution](clrs-sup-3-s-6-4-1.md#b0) · [Manual](clrs-sup-2-s-6-4-1.md#b0)
 
 <a id="b8"></a>
 
 <strong>6.4-2</strong> Argue the correctness of HEAPSORT using the following loop invariant:
 
-[答案](clrs-sup-3-s-6-4-2.md#b0) · [手册](clrs-sup-2-s-6-4-2.md#b0)
+[Solution](clrs-sup-3-s-6-4-2.md#b0) · [Manual](clrs-sup-2-s-6-4-2.md#b0)
 
 <a id="b9"></a>
 

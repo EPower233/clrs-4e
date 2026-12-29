@@ -2,6 +2,8 @@
 
 Source pages 284–288 · [中文](../zh/clrs-8-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-8-2.md#b0) · [Manual](clrs-sup-2-l-8-2.md#b0)
+
 参校 · 中文第 3 版 · 8.1 排序算法的下界 · 第 121 页
 
 <a id="b0"></a>
@@ -90,16 +92,16 @@ Heapsort and merge sort are asymptotically optimal comparison sorts.
 
 <strong>8.1-2</strong> Obtain asymptotically tight bounds on lg(<em>n</em>!) without using Stirling’s approximation. Instead, evaluate the summation ∑<sub>k=1</sub><sup>n</sup> lg k using techniques from [Section A.2](clrs-a-2.md).
 
-[答案](clrs-sup-3-s-8-1-2.md#b0) · [手册](clrs-sup-2-s-8-1-2.md#b0)
+[Solution](clrs-sup-3-s-8-1-2.md#b0) · [Manual](clrs-sup-2-s-8-1-2.md#b0)
 
 <a id="b21"></a>
 
 <strong>8.1-3</strong> Show that there is no comparison sort whose running time is linear for at least half of the <em>n</em>! inputs of length <em>n</em>. What about a fraction of 1/<em>n</em> of the inputs of length <em>n</em>? What about a fraction 1/2<sup><em>n</em></sup>?
 
-[答案](clrs-sup-3-s-8-1-3.md#b0) · [手册](clrs-sup-2-s-8-1-3.md#b0)
+[Solution](clrs-sup-3-s-8-1-3.md#b0) · [Manual](clrs-sup-2-s-8-1-3.md#b0)
 
 <a id="b22"></a>
 
 <strong>8.1-4</strong> You are given an <em>n</em>-element input sequence, and you know in advance that it is partly sorted in the following sense. Each element initially in position <em>i</em> such that <em>i</em> mod 4 = 0 is either already in its correct position, or it is one place away from its correct position. For example, you know that after sorting, the element initially in position 12 belongs in position 11, 12, or 13. You have no advance information about the other elements, in positions <em>i</em> where <em>i</em> mod 4 ≠ 0. Show that an Ω(<em>n</em> lg <em>n</em>) lower bound on comparison-based sorting still holds in this case.
 
-[答案](clrs-sup-3-s-8-1-4.md#b0) · [手册](clrs-sup-2-s-8-1-4.md#b0)
+[Solution](clrs-sup-3-s-8-1-4.md#b0) · [Manual](clrs-sup-2-s-8-1-4.md#b0)

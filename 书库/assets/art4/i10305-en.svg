@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="326" viewBox="0 0 880 326" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">18.6 · Splitting the root at t = 4</title>
+<desc id="desc">The median key H moves to the new root s. Roots A D F and L N P retain subtrees T₁ through T₄ and T₅ through T₈.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12ink" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--ink)"/></marker><marker id="m16sea" markerWidth="16" markerHeight="16" refX="4" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L4 8Z" fill="var(--sea)"/></marker></defs>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<text x="112" y="141.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">T.root</text>
+<path d="M129.64 151.42L148.8 169.41" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="182" y="159.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">r</text>
+<rect x="23" y="179" width="282" height="40" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="50" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">A</text>
+<text x="88" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">D</text>
+<text x="126" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">F</text>
+<text x="164" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">H</text>
+<text x="202" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">L</text>
+<text x="240" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">N</text>
+<text x="278" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">P</text>
+<path d="M31 219L31 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="31" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₁</text>
+<path d="M69 219L69 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₂</text>
+<path d="M107 219L107 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="107" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₃</text>
+<path d="M145 219L145 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₄</text>
+<path d="M183 219L183 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="183" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₅</text>
+<path d="M221 219L221 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="221" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₆</text>
+<path d="M259 219L259 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="259" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₇</text>
+<path d="M297 219L297 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="297" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₈</text>
+<path d="M336 199L439 199" fill="none" stroke="var(--sea)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m16sea)"/>
+<text x="609" y="42.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">T.root</text>
+<path d="M626.64 52.42L645.8 70.41" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="682" y="58.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">s</text>
+<rect x="639" y="81" width="44" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="661" y="106.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">H</text>
+<path d="M648 119L532 179" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M674 119L790 179" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="503" y="160.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">r</text>
+<rect x="467" y="179" width="130" height="40" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="494" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">A</text>
+<text x="532" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">D</text>
+<text x="570" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">F</text>
+<path d="M475 219L475 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="475" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₁</text>
+<path d="M513 219L513 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="513" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₂</text>
+<path d="M551 219L551 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="551" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₃</text>
+<path d="M589 219L589 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="589" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₄</text>
+<rect x="725" y="179" width="130" height="40" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="752" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">L</text>
+<text x="790" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">N</text>
+<text x="828" y="205.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">P</text>
+<path d="M733 219L733 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="733" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₅</text>
+<path d="M771 219L771 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="771" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₆</text>
+<path d="M809 219L809 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="809" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₇</text>
+<path d="M847 219L847 262" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="847" y="292.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="math">T₈</text>
+</svg>

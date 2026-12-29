@@ -26,7 +26,7 @@
 
 <a id="b5"></a>
 
-![Figure B.4 (a) A free tree. (b) A forest. (c) A graph that contains a cycle and is ther…](../../assets/clrs/i21452.jpg)
+![图 B.4  无根树、森林和含环图](../../assets/art4/i21452-zh.svg)
 
 <a id="b6"></a>
 
@@ -102,7 +102,7 @@
 
 <a id="b24"></a>
 
-![Figure B.6 Rooted and ordered trees. (a) A rooted tree with height 4. The tree is drawn…](../../assets/clrs/i21466.jpg)
+![图 B.6  有根树和有序树](../../assets/art4/i21466-zh.svg)
 
 <a id="b25"></a>
 
@@ -154,7 +154,7 @@
 
 <a id="b37"></a>
 
-![Figure B.7 Binary trees. (a) A binary tree drawn in a standard way. The left child of a…](../../assets/clrs/i21478.jpg)
+![图 B.7  二叉树与严格二叉树](../../assets/art4/i21478-zh.svg)
 
 <a id="b38"></a>
 
@@ -180,7 +180,7 @@ $$
 
 <a id="b43"></a>
 
-![Figure B.8 A complete binary tree of height 3 with 8 leaves and 7 internal nodes.](../../assets/clrs/i21483.jpg)
+![图 B.8  完美二叉树](../../assets/art4/i21483-zh.svg)
 
 <a id="b44"></a>
 

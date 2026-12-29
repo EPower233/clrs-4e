@@ -148,16 +148,16 @@ Let’s analyze this algorithm. Since the serial projection is the same as the o
 
 <strong>26.2-3</strong> Give pseudocode for a parallel algorithm that multiplies two <em>n</em> × <em>n</em> matrices with work Θ(<em>n</em><sup>3</sup>) but span only Θ(lg <em>n</em>). Analyze your algorithm.
 
-[答案](clrs-sup-3-s-26-2-3.md#b0) · [手册](clrs-sup-2-s-26-2-3.md#b0)
+[Solution](clrs-sup-3-s-26-2-3.md#b0) · [Manual](clrs-sup-2-s-26-2-3.md#b0)
 
 <a id="b28"></a>
 
 <strong>26.2-4</strong> Give pseudocode for an efficient parallel algorithm that multiplies a <em>p</em> × <em>q</em> matrix by a <em>q</em> × <em>r</em> matrix. Your algorithm should be highly parallel even if any of <em>p</em>, <em>q</em>, and <em>r</em> equal 1. Analyze your algorithm.
 
-[答案](clrs-sup-3-s-26-2-4.md#b0) · [手册](clrs-sup-2-s-26-2-4.md#b0)
+[Solution](clrs-sup-3-s-26-2-4.md#b0) · [Manual](clrs-sup-2-s-26-2-4.md#b0)
 
 <a id="b29"></a>
 
 <strong>26.2-5</strong> Give pseudocode for an efficient parallel version of the Floyd-Warshall algorithm (see [Section 23.2](clrs-23-2.md)), which computes shortest paths between all pairs of vertices in an edge-weighted graph. Analyze your algorithm.
 
-[答案](clrs-sup-3-s-26-2-5.md#b0) · [手册](clrs-sup-2-s-26-2-5.md#b0)
+[Solution](clrs-sup-3-s-26-2-5.md#b0) · [Manual](clrs-sup-2-s-26-2-5.md#b0)

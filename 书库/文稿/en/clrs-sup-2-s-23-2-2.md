@@ -2,6 +2,8 @@
 
 Source pages 592–593 · [中文](../zh/clrs-sup-2-s-23-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-23-2.md#b41)
+
 <a id="b0"></a>
 
 Instead of starting with the matrix W, the algorithm starts with a matrix T<sup>(1)</sup> = $\left(t_{ij}^{(1)}\right)$, indicating whether there is a path with at most 1 edge from vertex i to vertex j:
@@ -20,7 +22,7 @@ T<sup>(1)</sup> has the same values as T<sup>(0)</sup> in [Section 23.2](clrs-23
 
 ```
 INITIALIZE-TRANSITIVE-CLOSURE(G, n)
-  let  be a new n × n matrix
+  let T^{(1)}=\left(t_{ij}^{(1)}\right) be a new n × n matrix
   for i = 1 to n
     for j = 1 to n
       if i == j or (i, j) ∈ G.E

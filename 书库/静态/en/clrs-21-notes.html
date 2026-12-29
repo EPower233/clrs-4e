@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter notes · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-21-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-21-notes"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-21-notes">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-21-notes.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 21 · Minimum Spanning Trees</h2><a href="clrs-21.html">21 Minimum Spanning Trees</a>
+<a href="clrs-21-1.html">21.1 Growing a minimum spanning tree</a>
+<a href="clrs-21-2.html">21.2 The algorithms of Kruskal and Prim</a>
+<a href="clrs-21-problems.html">Problems</a>
+<a href="clrs-21-notes.html" aria-current="page">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-21-notes">← Interactive reader</a>
+<div class="meta">Chapter 21 · Minimum Spanning Trees · Original pages 783–784</div>
+<h1>Chapter notes</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Tarjan <a href="clrs-bibliography-401.html#b28">[429]</a> surveys the minimum-spanning-tree problem and provides excellent advanced material. Graham and Hell <a href="clrs-bibliography-151.html#b47">[198]</a> compiled a history of the minimum-spanning-tree problem.</p><a class="pair" href="../zh/clrs-21-notes.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">Tarjan attributes the first minimum-spanning-tree algorithm to a 1926 paper by O. Borůvka. Borůvka’s algorithm consists of running <span class="math"><em>O</em>(lg <em>V</em>)</span> iterations of the procedure MST-REDUCE described in <a href="clrs-21-problems.html#b7">Problem 21-2</a>. Kruskal’s algorithm was reported by Kruskal <a href="clrs-bibliography-251.html#b21">[272]</a> in 1956. The algorithm commonly known as Prim’s algorithm was indeed invented by Prim <a href="clrs-bibliography-351.html#b16">[367]</a>, but it was also invented earlier by V. Jarník in 1930.</p><a class="pair" href="../zh/clrs-21-notes.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">When |<span class="math"><em>E</em>| = Ω(<em>V</em> lg <em>V</em>)</span>, Prim’s algorithm, implemented with a Fibonacci heap, runs in <span class="math"><em>O</em>(<em>E</em>)</span> time. For sparser graphs, using a combination of the ideas from Prim’s algorithm, Kruskal’s algorithm, and Borůvka’s algorithm, together with advanced data structures, Fredman and Tarjan <a href="clrs-bibliography-151.html#b5">[156]</a> give an algorithm that runs in <span class="math"><em>O</em>(<em>E</em> lg* <em>V</em>)</span> time. Gabow, Galil, Spencer, and Tarjan <a href="clrs-bibliography-151.html#b14">[165]</a> improved this algorithm to run in <span class="math"><em>O</em>(<em>E</em> lg lg* <em>V</em>)</span> time. Chazelle <a href="clrs-bibliography-51.html#b32">[83]</a> gives an algorithm that runs in <span class="math"><em>O</em>(<em>E</em> <span class="math">α̂</span>(<em>E</em>, <em>V</em>))</span> time, where <span class="math"><span class="math">α̂</span>(<em>E</em>, <em>V</em>)</span> is the functional inverse of Ackermann’s function. (See the chapter notes for <a href="clrs-19.html">Chapter 19</a> for a brief discussion of Ackermann’s function and its inverse.) Unlike previous minimum-spanning-tree algorithms, Chazelle’s algorithm does not follow the greedy method. Pettie and Ramachandran <a href="clrs-bibliography-351.html#b5">[356]</a> give an algorithm based on precomputed “MST decision trees” that also runs in <span class="math"><em>O</em>(<em>E</em> <span class="math">α̂</span>(<em>E</em>, <em>V</em>))</span> time.</p><a class="pair" href="../zh/clrs-21-notes.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">A related problem is <strong><em>spanning-tree verification</em></strong>: given a graph <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span> and a tree <span class="math"><em>T</em> ⊆ <em>E</em></span>, determine whether <span class="math"><em>T</em></span> is a minimum spanning tree of <span class="math"><em>G</em></span>. King <a href="clrs-bibliography-251.html#b3">[254]</a> gives a linear-time algorithm to verify a spanning tree, building on earlier work of Komlós <a href="clrs-bibliography-251.html#b18">[269]</a> and Dixon, Rauch, and Tarjan <a href="clrs-bibliography-101.html#b19">[120]</a>.</p><a class="pair" href="../zh/clrs-21-notes.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">The above algorithms are all deterministic and fall into the comparison-based model described in <a href="clrs-8.html">Chapter 8</a>. Karger, Klein, and Tarjan <a href="clrs-bibliography-201.html#b42">[243]</a> give a randomized minimum-spanning-tree algorithm that runs in <span class="math"><em>O</em>(<em>V</em> + <em>E</em>)</span> expected time. This algorithm uses recursion in a manner similar to the linear-time selection algorithm in <a href="clrs-9-3.html">Section 9.3</a>: a recursive call on an auxiliary problem identifies a subset of the edges <span class="math"><em>E</em>′</span> that cannot be in any minimum spanning tree. Another recursive call on <span class="math"><em>E</em> – <em>E</em>′</span> then finds the minimum spanning tree. The algorithm also uses ideas from Borůvka’s algorithm and King’s algorithm for spanning-tree verification.</p><a class="pair" href="../zh/clrs-21-notes.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">Fredman and Willard <a href="clrs-bibliography-151.html#b7">[158]</a> showed how to find a minimum spanning tree in <span class="math"><em>O</em>(<em>V</em> + <em>E</em>)</span> time using a deterministic algorithm that is not comparison based. Their algorithm assumes that the data are <span class="math"><em>b</em></span>-bit integers and that the computer memory consists of addressable <span class="math"><em>b</em></span>-bit words.</p><a class="pair" href="../zh/clrs-21-notes.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-1"><aside class="cell"><a href="clrs-21.html#b3" title="Source p. 762"><sup>1</sup></a> The phrase “minimum spanning tree” is a shortened form of the phrase “minimum-weight spanning tree.” There is no point in minimizing the number of edges in <span class="math"><em>T</em></span>, since all spanning trees have exactly |<span class="math"><em>V</em>| − 1</span> edges by <a href="clrs-b-5.html#b4">Theorem B.2</a> on page 1169.</aside><a class="pair" href="../zh/clrs-21-notes.html#b6" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-21-problems.html" rel="prev"><small>← Previous</small>Problems</a><a href="clrs-22.html" rel="next"><small>Next →</small>22 Single-Source Shortest Paths</a></nav>
+<footer><a href="../index.html#clrs-21-notes">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

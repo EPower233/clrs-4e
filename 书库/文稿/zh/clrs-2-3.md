@@ -2,6 +2,8 @@
 
 原版第 64–78 页 · [English](../en/clrs-2-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-2-4.md#b0) · [手册](clrs-sup-2-l-2-4.md#b0)
+
 参校 · 中文第 3 版 · 2.3 设计算法 · 第 30 页
 
 <a id="b0"></a>
@@ -112,6 +114,8 @@ MERGE(A, p, q, r)
 <a id="b19"></a>
 
 ![Figure 2.3 The operation of the while loop in lines 8–18 in the call MERGE(A, 9, 12, 16…](../../assets/merge-redraw/i1698.svg)
+
+分步图　[(a)](../../assets/merge-redraw/i1698-a.svg) · [(b)](../../assets/merge-redraw/i1698-b.svg) · [(c)](../../assets/merge-redraw/i1698-c.svg) · [(d)](../../assets/merge-redraw/i1698-d.svg) · [(e)](../../assets/merge-redraw/i1698-e.svg) · [(f)](../../assets/merge-redraw/i1698-f.svg) · [(g)](../../assets/merge-redraw/i1698-g.svg) · [(h)](../../assets/merge-redraw/i1698-h.svg)
 
 <a id="b20"></a>
 

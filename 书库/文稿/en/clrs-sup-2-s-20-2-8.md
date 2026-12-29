@@ -2,6 +2,8 @@
 
 Source pages 504–506 · [中文](../zh/clrs-sup-2-s-20-2-8.md) · [目录](../目录.md)
 
+[Question](clrs-20-2.md#b73)
+
 <a id="b0"></a>
 
 To find the diameter of tree T, select any vertex x in T, and run BFS from x. Let y be the last vertex discovered in the BFS from x. Now run BFS from y, and let z be the last vertex discovered in this second BFS. We claim that the diameter of T is the value of z.d from the second BFS. In other words, since there is a unique simple path between each pair of vertices in T, we claim that the diameter equals δ(y, z).
@@ -48,15 +50,9 @@ Since w is farther from x than y is, we get the contradiction that y is not the 
 
 In this case, we have δ(w, y) ≥ δ(x, y). Since y is the last vertex discovered in the BFS from x, we have δ(x, y) ≥ δ(x, u). Since the path x ⇝ u includes the subpath w ⇝ u, we have δ(x, u) ≥ δ(w, u). Putting these inequalities together gives δ(w, y) ≥ δ(x, y) ≥ δ(x, u) ≥ δ(w, u), so that δ(w, y) ≥ δ(w, u). Since the path v ⇝ w is not a subpath of u ⇝ y, we can add δ(v, w) to both sides, giving δ(y, v) = δ(v, y) = δ(v, w) + δ(w, y) ≥ δ(v, w) + δ(w, u) = δ(v, u) = δ(u, v), so that δ(y, v) ≥ δ(u, v).
 
-<a id="b11"></a>
+<a id="b11"></a><a id="b12"></a>
 
-Since the diameter equals δ(u, v), we have δ(y, v) ≤ δ(u, v), and so δ(y, v) =
-
-<a id="b12"></a>
-
-$$
-δ(u,\allowbreak  v) .
-$$
+Since the diameter equals δ(u, v), we have δ(y, v) ≤ δ(u, v), and so $\delta(y,v)=\delta(u,v)$.
 
 <a id="b13"></a>
 
@@ -70,17 +66,13 @@ $$
 
 Since x ⇝ w is a subpath of both x ⇝ y and x ⇝ u and y is the last vertex discovered in the BFS from x, we must have δ(x, w) + δ(w, y) = δ(x, y) ≥ δ(x, u) = δ(x, w) + δ(w, u). Subtracting δ(x, w) from both sides gives δ(w, y) ≥ δ(w, u). Because the diameter equals δ(v, u), we have δ(v, u) ≥ δ(v, y). Then, we have δ(v, w) + δ(w, u) = δ(v, u) ≥ δ(v, y) = δ(v, w) + δ(w, y), and subtracting δ(v, w) from both sides gives δ(w, u) ≥ δ(w, y). Having both δ(w, y) ≥ δ(w, u) and δ(w, u) ≥ δ(w, y) means that δ(w, y) = δ(w, u). Now, adding back δ(v, w) to both sides gives
 
-<a id="b16"></a>
+<a id="b16"></a><a id="b17"></a>
 
 $$
 \begin{aligned}\delta(y,v)&=\delta(v,y)\\&=\delta(v,w)+\delta(w,y)\\&=\delta(v,w)+\delta(w,u)\\&=\delta(v,u)\\&=\delta(u,v).\end{aligned}
 $$
 
 (claim) ∎
-
-<a id="b17"></a>
-
-
 
 <a id="b18"></a>
 

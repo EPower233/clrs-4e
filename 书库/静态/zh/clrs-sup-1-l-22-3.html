@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>有向无环图中的单源最短路径 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-1-l-22-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-22-3"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-1-l-22-3">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-sup-1-l-22-3.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>讲义 · 第 22 章 · 单源最短路径</h2><a href="clrs-sup-1-l-22-1.html">最短路径</a>
+<a href="clrs-sup-1-l-22-2.html">Bellman–Ford 算法</a>
+<a href="clrs-sup-1-l-22-3.html" aria-current="page">有向无环图中的单源最短路径</a>
+<a href="clrs-sup-1-l-22-4.html">Dijkstra 算法</a>
+<a href="clrs-sup-1-l-22-5.html">差分约束</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h4" href="#b2">例</a>
+<a class="depth-h4" href="#b4">时间</a>
+<a class="depth-h4" href="#b6">正确性</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-22-3">← 返回交互阅读版</a>
+<div class="meta">讲义 · 第 22 章 · 单源最短路径 · 原版第 244 页</div>
+<h1>有向无环图中的单源最短路径</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-22-2.html#b0" title="22.2 有向无环图中的单源最短路径">教材</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">由于图是有向无环图，所以一定没有负权环。</p><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b0" lang="en">English</a></div>
+<div class="row k-code" id="b1"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DAG-SHORTEST-PATHS(G, w, s)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">topologically sort the vertices of G</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">INITIALIZE-SINGLE-SOURCE(G, s)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for each vertex u ∈ G.V, taken in topologically sorted order</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">for each vertex v in G.Adj[u]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">RELAX(u, v, w)</span></span></code></pre><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b1" lang="en">English</a></div>
+<div class="row k-h4" id="b2"><h4 class="cell">例</h4><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b2" lang="en">English</a></div>
+<div class="row k-figure" id="b3"><figure class="cell"><a class="plate" href="../../assets/supfig/c105.svg"><img src="../../assets/supfig/c105.svg" class="paper diagram vector-art" alt="Diagram from Single-source shortest paths in a directed acyclic graph" width="941" height="311" style="width:19.604em;max-width:100%;height:auto;aspect-ratio:941.0 / 311.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b3" lang="en">English</a></div>
+<div class="row k-h4" id="b4"><h4 class="cell">时间</h4><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b4" lang="en">English</a></div>
+<div class="row k-math" id="b5"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo stretchy="false">(</mo><mi>V</mi><mo>+</mo><mi>E</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\Theta (V + E) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Θ</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b5" lang="en">English</a></div>
+<div class="row k-h4" id="b6"><h4 class="cell">正确性</h4><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">由于按拓扑排序的次序处理顶点，任意一条路径上的边必定按它们在路径中出现的次序得到松弛。<span class="math">⇒</span> 任意最短路径上的边都按顺序得到松弛。<span class="math">⇒</span> 根据路径松弛性质，算法正确。<span class="math">∎</span></p><a class="pair" href="../en/clrs-sup-1-l-22-3.html#b7" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-1-l-22-2.html" rel="prev"><small>← 上一节</small>Bellman–Ford 算法</a><a href="clrs-sup-1-l-22-4.html" rel="next"><small>下一节 →</small>Dijkstra 算法</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-22-3">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

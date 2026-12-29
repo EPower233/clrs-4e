@@ -1,30 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="999" height="1437" viewBox="0 0 999 1437" role="img" aria-labelledby="title desc">
 <title id="title">Figure 2.4 · MERGE-SORT(A, 1, 8)</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--ce99837:#edaf6a;--cfce3b3:#543c24;--c171a20:#e4edf6;--c865747:#e2ba8a;}}</style>
 <desc id="desc">A = 12, 3, 7, 9, 14, 6, 11, 2 → 2, 3, 6, 7, 9, 11, 12, 14.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#171a20}
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:var(--c171a20,#171a20)}
 .array,.index,.number,.pointer,.panel-id,.label{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .array,.pointer{font-style:italic;font-size:32px}
 .index{font-size:27px}
 .number{font-size:34px}
 .panel-id,.label{font-size:30px}
-.number.used{fill:white;font-weight:bold;stroke:#865747;stroke-width:1.55;paint-order:stroke fill;stroke-linejoin:round}
-.grid{stroke:#171a20;fill:none;stroke-width:2.25;stroke-linecap:butt;stroke-linejoin:miter}
+.number.used{fill:white;font-weight:bold;stroke:var(--c865747,#865747);stroke-width:1.55;paint-order:stroke fill;stroke-linejoin:round}
+.grid{stroke:var(--c171a20,#171a20);fill:none;stroke-width:2.25;stroke-linecap:butt;stroke-linejoin:miter}
 .action{font-size:30px}</style>
-<defs><marker id="flow" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0L16 8L0 16L4 8Z" fill="#e99837"/></marker></defs>
-<rect width="999" height="1437" fill="#fff"/>
+<defs><marker id="flow" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0L16 8L0 16L4 8Z" fill="var(--ce99837,#e99837)"/></marker></defs>
+
 <g data-level="0">
-<path class="link" data-step="1" data-side="-1" d="M504 160 L440 209" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="11" data-side="1" d="M608 160 L672 209" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="1" data-side="-1" d="M504 160 L440 209" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="11" data-side="1" d="M608 160 L672 209" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=332..780, y=99..155 -->
 <g class="row" data-row="block" data-origin="1" data-x="332" data-y="99" data-cell="56">
-<rect class="cell" x="332" y="99" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="388" y="99" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
-<rect class="cell" x="444" y="99" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="500" y="99" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
-<rect class="cell" x="556" y="99" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="612" y="99" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
-<rect class="cell" x="668" y="99" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="724" y="99" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="332" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="388" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
+<rect class="cell" x="444" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="500" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
+<rect class="cell" x="556" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="612" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
+<rect class="cell" x="668" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="724" y="99" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M332 99H780 M332 155H780 M332 99V155 M388 99V155 M444 99V155 M500 99V155 M556 99V155 M612 99V155 M668 99V155 M724 99V155 M780 99V155"/>
 <text x="360" y="84" class="index" >1</text>
 <text x="360" y="137" class="number" data-index="1">12</text>
@@ -51,16 +52,16 @@
 <text x="705" y="198" class="pointer call" >11</text>
 </g>
 <g data-level="1">
-<path class="link" data-step="2" data-side="-1" d="M304 370 L260 419" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="6" data-side="1" d="M360 370 L404 419" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="12" data-side="-1" d="M752 370 L708 419" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="16" data-side="1" d="M808 370 L852 419" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="2" data-side="-1" d="M304 370 L260 419" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="6" data-side="1" d="M360 370 L404 419" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="12" data-side="-1" d="M752 370 L708 419" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="16" data-side="1" d="M808 370 L852 419" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=220..444, y=309..365 -->
 <g class="row" data-row="block" data-origin="1" data-x="220" data-y="309" data-cell="56">
-<rect class="cell" x="220" y="309" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="276" y="309" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
-<rect class="cell" x="332" y="309" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="388" y="309" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
+<rect class="cell" x="220" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="276" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
+<rect class="cell" x="332" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="388" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
 <path class="grid" d="M220 309H444 M220 365H444 M220 309V365 M276 309V365 M332 309V365 M388 309V365 M444 309V365"/>
 <text x="248" y="294" class="index" >1</text>
 <text x="248" y="347" class="number" data-index="1">12</text>
@@ -76,10 +77,10 @@
 <text x="416" y="246" class="pointer" data-index="4">r</text>
 <!-- block grid bounds x=668..892, y=309..365 -->
 <g class="row" data-row="block" data-origin="5" data-x="668" data-y="309" data-cell="56">
-<rect class="cell" x="668" y="309" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="724" y="309" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
-<rect class="cell" x="780" y="309" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="836" y="309" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="668" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="724" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
+<rect class="cell" x="780" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="836" y="309" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M668 309H892 M668 365H892 M668 309V365 M724 309V365 M780 309V365 M836 309V365 M892 309V365"/>
 <text x="696" y="294" class="index" >5</text>
 <text x="696" y="347" class="number" data-index="5">14</text>
@@ -100,18 +101,18 @@
 <text x="875" y="408" class="pointer call" >16</text>
 </g>
 <g data-level="2">
-<path class="link" data-step="3" data-side="-1" d="M195 580 L180 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="4" data-side="1" d="M245 580 L260 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="7" data-side="-1" d="M419 580 L404 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="8" data-side="1" d="M469 580 L484 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="13" data-side="-1" d="M643 580 L628 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="14" data-side="1" d="M693 580 L708 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="17" data-side="-1" d="M867 580 L852 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="18" data-side="1" d="M917 580 L932 629" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="3" data-side="-1" d="M195 580 L180 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="4" data-side="1" d="M245 580 L260 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="7" data-side="-1" d="M419 580 L404 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="8" data-side="1" d="M469 580 L484 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="13" data-side="-1" d="M643 580 L628 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="14" data-side="1" d="M693 580 L708 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="17" data-side="-1" d="M867 580 L852 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="18" data-side="1" d="M917 580 L932 629" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=164..276, y=519..575 -->
 <g class="row" data-row="block" data-origin="1" data-x="164" data-y="519" data-cell="56">
-<rect class="cell" x="164" y="519" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="220" y="519" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
+<rect class="cell" x="164" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="220" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
 <path class="grid" d="M164 519H276 M164 575H276 M164 519V575 M220 519V575 M276 519V575"/>
 <text x="192" y="504" class="index" >1</text>
 <text x="192" y="557" class="number" data-index="1">12</text>
@@ -122,8 +123,8 @@
 <text x="248" y="456" class="pointer" data-index="2">r</text>
 <!-- block grid bounds x=388..500, y=519..575 -->
 <g class="row" data-row="block" data-origin="3" data-x="388" data-y="519" data-cell="56">
-<rect class="cell" x="388" y="519" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="444" y="519" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
+<rect class="cell" x="388" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="444" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
 <path class="grid" d="M388 519H500 M388 575H500 M388 519V575 M444 519V575 M500 519V575"/>
 <text x="416" y="504" class="index" >3</text>
 <text x="416" y="557" class="number" data-index="3">7</text>
@@ -134,8 +135,8 @@
 <text x="472" y="456" class="pointer" data-index="4">r</text>
 <!-- block grid bounds x=612..724, y=519..575 -->
 <g class="row" data-row="block" data-origin="5" data-x="612" data-y="519" data-cell="56">
-<rect class="cell" x="612" y="519" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="668" y="519" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
+<rect class="cell" x="612" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="668" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
 <path class="grid" d="M612 519H724 M612 575H724 M612 519V575 M668 519V575 M724 519V575"/>
 <text x="640" y="504" class="index" >5</text>
 <text x="640" y="557" class="number" data-index="5">14</text>
@@ -146,8 +147,8 @@
 <text x="696" y="456" class="pointer" data-index="6">r</text>
 <!-- block grid bounds x=836..948, y=519..575 -->
 <g class="row" data-row="block" data-origin="7" data-x="836" data-y="519" data-cell="56">
-<rect class="cell" x="836" y="519" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="892" y="519" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="836" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="892" y="519" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M836 519H948 M836 575H948 M836 519V575 M892 519V575 M948 519V575"/>
 <text x="864" y="504" class="index" >7</text>
 <text x="864" y="557" class="number" data-index="7">11</text>
@@ -167,17 +168,17 @@
 <text x="961" y="618" class="pointer call" >18</text>
 </g>
 <g data-level="3">
-<path class="link" data-step="5" data-side="-1" d="M178 790 L189 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="5" data-side="1" d="M262 790 L251 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="9" data-side="-1" d="M402 790 L413 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="9" data-side="1" d="M486 790 L475 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="15" data-side="-1" d="M626 790 L637 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="15" data-side="1" d="M710 790 L699 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="19" data-side="-1" d="M850 790 L861 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="19" data-side="1" d="M934 790 L923 839" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="5" data-side="-1" d="M178 790 L189 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="5" data-side="1" d="M262 790 L251 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="9" data-side="-1" d="M402 790 L413 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="9" data-side="1" d="M486 790 L475 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="15" data-side="-1" d="M626 790 L637 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="15" data-side="1" d="M710 790 L699 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="19" data-side="-1" d="M850 790 L861 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="19" data-side="1" d="M934 790 L923 839" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=136..192, y=729..785 -->
 <g class="row" data-row="block" data-origin="1" data-x="136" data-y="729" data-cell="56">
-<rect class="cell" x="136" y="729" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
+<rect class="cell" x="136" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
 <path class="grid" d="M136 729H192 M136 785H192 M136 729V785 M192 729V785"/>
 <text x="164" y="714" class="index" >1</text>
 <text x="164" y="767" class="number" data-index="1">12</text>
@@ -185,7 +186,7 @@
 <text x="164" y="666" class="pointer" data-index="1">p,r</text>
 <!-- block grid bounds x=248..304, y=729..785 -->
 <g class="row" data-row="block" data-origin="2" data-x="248" data-y="729" data-cell="56">
-<rect class="cell" x="248" y="729" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
+<rect class="cell" x="248" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
 <path class="grid" d="M248 729H304 M248 785H304 M248 729V785 M304 729V785"/>
 <text x="276" y="714" class="index" >2</text>
 <text x="276" y="767" class="number" data-index="2">3</text>
@@ -193,7 +194,7 @@
 <text x="276" y="666" class="pointer" data-index="2">p,r</text>
 <!-- block grid bounds x=360..416, y=729..785 -->
 <g class="row" data-row="block" data-origin="3" data-x="360" data-y="729" data-cell="56">
-<rect class="cell" x="360" y="729" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
+<rect class="cell" x="360" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
 <path class="grid" d="M360 729H416 M360 785H416 M360 729V785 M416 729V785"/>
 <text x="388" y="714" class="index" >3</text>
 <text x="388" y="767" class="number" data-index="3">7</text>
@@ -201,7 +202,7 @@
 <text x="388" y="666" class="pointer" data-index="3">p,r</text>
 <!-- block grid bounds x=472..528, y=729..785 -->
 <g class="row" data-row="block" data-origin="4" data-x="472" data-y="729" data-cell="56">
-<rect class="cell" x="472" y="729" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
+<rect class="cell" x="472" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
 <path class="grid" d="M472 729H528 M472 785H528 M472 729V785 M528 729V785"/>
 <text x="500" y="714" class="index" >4</text>
 <text x="500" y="767" class="number" data-index="4">9</text>
@@ -209,7 +210,7 @@
 <text x="500" y="666" class="pointer" data-index="4">p,r</text>
 <!-- block grid bounds x=584..640, y=729..785 -->
 <g class="row" data-row="block" data-origin="5" data-x="584" data-y="729" data-cell="56">
-<rect class="cell" x="584" y="729" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
+<rect class="cell" x="584" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
 <path class="grid" d="M584 729H640 M584 785H640 M584 729V785 M640 729V785"/>
 <text x="612" y="714" class="index" >5</text>
 <text x="612" y="767" class="number" data-index="5">14</text>
@@ -217,7 +218,7 @@
 <text x="612" y="666" class="pointer" data-index="5">p,r</text>
 <!-- block grid bounds x=696..752, y=729..785 -->
 <g class="row" data-row="block" data-origin="6" data-x="696" data-y="729" data-cell="56">
-<rect class="cell" x="696" y="729" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
+<rect class="cell" x="696" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
 <path class="grid" d="M696 729H752 M696 785H752 M696 729V785 M752 729V785"/>
 <text x="724" y="714" class="index" >6</text>
 <text x="724" y="767" class="number" data-index="6">6</text>
@@ -225,7 +226,7 @@
 <text x="724" y="666" class="pointer" data-index="6">p,r</text>
 <!-- block grid bounds x=808..864, y=729..785 -->
 <g class="row" data-row="block" data-origin="7" data-x="808" data-y="729" data-cell="56">
-<rect class="cell" x="808" y="729" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
+<rect class="cell" x="808" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
 <path class="grid" d="M808 729H864 M808 785H864 M808 729V785 M864 729V785"/>
 <text x="836" y="714" class="index" >7</text>
 <text x="836" y="767" class="number" data-index="7">11</text>
@@ -233,7 +234,7 @@
 <text x="836" y="666" class="pointer" data-index="7">p,r</text>
 <!-- block grid bounds x=920..976, y=729..785 -->
 <g class="row" data-row="block" data-origin="8" data-x="920" data-y="729" data-cell="56">
-<rect class="cell" x="920" y="729" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="920" y="729" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M920 729H976 M920 785H976 M920 729V785 M976 729V785"/>
 <text x="948" y="714" class="index" >8</text>
 <text x="948" y="767" class="number" data-index="8">2</text>
@@ -246,14 +247,14 @@
 <text x="892" y="828" class="pointer call" >19</text>
 </g>
 <g data-level="4">
-<path class="link" data-step="10" data-side="-1" d="M231 1000 L274 1049" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="10" data-side="1" d="M433 1000 L390 1049" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="20" data-side="-1" d="M679 1000 L722 1049" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="20" data-side="1" d="M881 1000 L838 1049" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="10" data-side="-1" d="M231 1000 L274 1049" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="10" data-side="1" d="M433 1000 L390 1049" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="20" data-side="-1" d="M679 1000 L722 1049" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="20" data-side="1" d="M881 1000 L838 1049" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=164..276, y=939..995 -->
 <g class="row" data-row="block" data-origin="1" data-x="164" data-y="939" data-cell="56">
-<rect class="cell" x="164" y="939" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="220" y="939" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
+<rect class="cell" x="164" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="220" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
 <path class="grid" d="M164 939H276 M164 995H276 M164 939V995 M220 939V995 M276 939V995"/>
 <text x="192" y="924" class="index" >1</text>
 <text x="192" y="977" class="number" data-index="1">3</text>
@@ -264,8 +265,8 @@
 <text x="248" y="876" class="pointer" data-index="2">r</text>
 <!-- block grid bounds x=388..500, y=939..995 -->
 <g class="row" data-row="block" data-origin="3" data-x="388" data-y="939" data-cell="56">
-<rect class="cell" x="388" y="939" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="444" y="939" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
+<rect class="cell" x="388" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="444" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
 <path class="grid" d="M388 939H500 M388 995H500 M388 939V995 M444 939V995 M500 939V995"/>
 <text x="416" y="924" class="index" >3</text>
 <text x="416" y="977" class="number" data-index="3">7</text>
@@ -276,8 +277,8 @@
 <text x="472" y="876" class="pointer" data-index="4">r</text>
 <!-- block grid bounds x=612..724, y=939..995 -->
 <g class="row" data-row="block" data-origin="5" data-x="612" data-y="939" data-cell="56">
-<rect class="cell" x="612" y="939" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="668" y="939" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
+<rect class="cell" x="612" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="668" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
 <path class="grid" d="M612 939H724 M612 995H724 M612 939V995 M668 939V995 M724 939V995"/>
 <text x="640" y="924" class="index" >5</text>
 <text x="640" y="977" class="number" data-index="5">6</text>
@@ -288,8 +289,8 @@
 <text x="696" y="876" class="pointer" data-index="6">r</text>
 <!-- block grid bounds x=836..948, y=939..995 -->
 <g class="row" data-row="block" data-origin="7" data-x="836" data-y="939" data-cell="56">
-<rect class="cell" x="836" y="939" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="892" y="939" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="836" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="892" y="939" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M836 939H948 M836 995H948 M836 939V995 M892 939V995 M948 939V995"/>
 <text x="864" y="924" class="index" >7</text>
 <text x="864" y="977" class="number" data-index="7">2</text>
@@ -303,14 +304,14 @@
 <text x="780" y="1038" class="pointer call" >20</text>
 </g>
 <g data-level="5">
-<path class="link" data-step="21" data-side="-1" d="M390 1210 L450 1259" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
-<path class="link" data-step="21" data-side="1" d="M722 1210 L662 1259" stroke="#e99837" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="21" data-side="-1" d="M390 1210 L450 1259" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
+<path class="link" data-step="21" data-side="1" d="M722 1210 L662 1259" stroke="var(--ce99837,#e99837)" stroke-width="3" fill="none" marker-end="url(#flow)"/>
 <!-- block grid bounds x=220..444, y=1149..1205 -->
 <g class="row" data-row="block" data-origin="1" data-x="220" data-y="1149" data-cell="56">
-<rect class="cell" x="220" y="1149" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="276" y="1149" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
-<rect class="cell" x="332" y="1149" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="388" y="1149" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
+<rect class="cell" x="220" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="276" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
+<rect class="cell" x="332" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="388" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
 <path class="grid" d="M220 1149H444 M220 1205H444 M220 1149V1205 M276 1149V1205 M332 1149V1205 M388 1149V1205 M444 1149V1205"/>
 <text x="248" y="1134" class="index" >1</text>
 <text x="248" y="1187" class="number" data-index="1">3</text>
@@ -326,10 +327,10 @@
 <text x="416" y="1086" class="pointer" data-index="4">r</text>
 <!-- block grid bounds x=668..892, y=1149..1205 -->
 <g class="row" data-row="block" data-origin="5" data-x="668" data-y="1149" data-cell="56">
-<rect class="cell" x="668" y="1149" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="724" y="1149" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
-<rect class="cell" x="780" y="1149" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="836" y="1149" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="668" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="724" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
+<rect class="cell" x="780" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="836" y="1149" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M668 1149H892 M668 1205H892 M668 1149V1205 M724 1149V1205 M780 1149V1205 M836 1149V1205 M892 1149V1205"/>
 <text x="696" y="1134" class="index" >5</text>
 <text x="696" y="1187" class="number" data-index="5">2</text>
@@ -349,14 +350,14 @@
 <g data-level="6">
 <!-- block grid bounds x=332..780, y=1359..1415 -->
 <g class="row" data-row="block" data-origin="1" data-x="332" data-y="1359" data-cell="56">
-<rect class="cell" x="332" y="1359" width="56" height="56" fill="#fce3b3" data-index="1" data-state="T"/>
-<rect class="cell" x="388" y="1359" width="56" height="56" fill="#fce3b3" data-index="2" data-state="T"/>
-<rect class="cell" x="444" y="1359" width="56" height="56" fill="#fce3b3" data-index="3" data-state="T"/>
-<rect class="cell" x="500" y="1359" width="56" height="56" fill="#fce3b3" data-index="4" data-state="T"/>
-<rect class="cell" x="556" y="1359" width="56" height="56" fill="#fce3b3" data-index="5" data-state="T"/>
-<rect class="cell" x="612" y="1359" width="56" height="56" fill="#fce3b3" data-index="6" data-state="T"/>
-<rect class="cell" x="668" y="1359" width="56" height="56" fill="#fce3b3" data-index="7" data-state="T"/>
-<rect class="cell" x="724" y="1359" width="56" height="56" fill="#fce3b3" data-index="8" data-state="T"/>
+<rect class="cell" x="332" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="1" data-state="T"/>
+<rect class="cell" x="388" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="2" data-state="T"/>
+<rect class="cell" x="444" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="3" data-state="T"/>
+<rect class="cell" x="500" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="4" data-state="T"/>
+<rect class="cell" x="556" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="5" data-state="T"/>
+<rect class="cell" x="612" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="6" data-state="T"/>
+<rect class="cell" x="668" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="7" data-state="T"/>
+<rect class="cell" x="724" y="1359" width="56" height="56" fill="var(--cfce3b3,#fce3b3)" data-index="8" data-state="T"/>
 <path class="grid" d="M332 1359H780 M332 1415H780 M332 1359V1415 M388 1359V1415 M444 1359V1415 M500 1359V1415 M556 1359V1415 M612 1359V1415 M668 1359V1415 M724 1359V1415 M780 1359V1415"/>
 <text x="360" y="1344" class="index" >1</text>
 <text x="360" y="1397" class="number" data-index="1">2</text>

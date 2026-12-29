@@ -2,6 +2,8 @@
 
 Source page 354 · [中文](../zh/clrs-sup-3-s-24-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b35)
+
 <a id="b0"></a>
 
 For each pair of distinct vertices u, v, create variables x<sub>uv</sub> and x<sub>vu</sub>, which represent the flows f(u, v) and f(v, u), respectively. The objective function is to maximize $\sum_{v\in V-\{s\}}(x_{sv}-x_{vs})$. The capacity constraints are x<sub>uv</sub> ≤ c(u, v) for all u, v ∈ V such that u ≠ v. The flow conservation constraints are

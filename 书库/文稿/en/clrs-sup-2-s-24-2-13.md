@@ -2,6 +2,8 @@
 
 Source pages 621–622 · [中文](../zh/clrs-sup-2-s-24-2-13.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b148)
+
 <a id="b0"></a>
 
 Let (S, T) and (X, Y) be two cuts in G (and G′). Let c′ be the capacity function of G′. One way to define c′ is to add a small amount δ to the capacity of each edge in G. That is, if u and v are two vertices, we set

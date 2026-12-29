@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>21 最小生成树 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-21.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-21"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-21">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-21.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 21 章 · 最小生成树</h2><a href="clrs-21.html" aria-current="page">21 最小生成树</a>
+<a href="clrs-21-1.html">21.1 逐步构造最小生成树</a>
+<a href="clrs-21-2.html">21.2 Kruskal 算法和 Prim 算法</a>
+<a href="clrs-21-problems.html">思考题</a>
+<a href="clrs-21-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-21">← 返回交互阅读版</a>
+<div class="meta">第 21 章 · 最小生成树 · 原版第 762–763 页</div>
+<h1>21 最小生成树</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-21-1.html#b0" title="第 21 章 · 概述">讲义</a><a href="clrs-sup-2-l-21-1.html#b0" title="第 21 章 · 概述">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">在电子电路设计中，常常需要将若干元件的引脚用导线连接起来，使这些引脚在电气上等价。为了使 <span class="math"><em>n</em></span> 个引脚互连，设计者可以布置 <span class="math"><em>n</em> − 1</span> 根导线，每根连接两个引脚。在所有这样的布线方案中，通常最理想的是用线总量最少的方案。</p><a class="pair" href="../en/clrs-21.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">可以用一个连通无向图 <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span> 为这个布线问题建模，其中 <span class="math"><em>V</em></span> 是引脚集合，<span class="math"><em>E</em></span> 是各对引脚之间所有可能的连接构成的集合。对于每条边 <span class="math">(<em>u</em>, <em>v</em>) ∈ <em>E</em></span>，权重 <span class="math"><em>w</em>(<em>u</em>, <em>v</em>)</span> 表示连接 <span class="math"><em>u</em></span> 和 <span class="math"><em>v</em></span> 所需的代价（即所需的导线用量）。目标是找出一个连接所有顶点的无环子集 <span class="math"><em>T</em> ⊆ <em>E</em></span>，使其总权重</p><a class="pair" href="../en/clrs-21.html#b1" lang="en">English</a></div>
+<div class="row k-math" id="b2"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>w</mi><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mo stretchy="false">(</mo><mi>u</mi><mo separator="true">,</mo><mi>v</mi><mo stretchy="false">)</mo><mo>∈</mo><mi>T</mi></mrow></munder><mi>w</mi><mo stretchy="false">(</mo><mi>u</mi><mo separator="true">,</mo><mi>v</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">w(T)=\sum_{(u,v)\in T}w(u,v)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.566em;vertical-align:-1.516em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.809em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mathnormal mtight">u</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">v</span><span class="mclose mtight">)</span><span class="mrel mtight">∈</span><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.516em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mopen">(</span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mclose">)</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-21.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">最小。由于 <span class="math"><em>T</em></span> 无环且连接了所有顶点，因此必定形成一棵树。我们称它为生成树，因为它“张成”了图 <span class="math"><em>G</em></span>。确定这样一棵树 <span class="math"><em>T</em></span> 的问题称为最小生成树问题。<a href="clrs-21-notes.html#b6"><sup>1</sup></a> <a href="#b5">图 21.1</a> 给出了一个连通图及其一棵最小生成树的例子。</p><a class="pair" href="../en/clrs-21.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">本章研究求解最小生成树问题的两种方法。Kruskal 算法和 Prim 算法的运行时间都是 <span class="math"><em>O</em>(<em>E</em> lg <em>V</em>)</span>。Prim 算法使用二叉堆作为优先队列来达到这个时间界。如果改用斐波那契堆（见第 478 页），Prim 算法的运行时间为 <span class="math"><em>O</em>(<em>E</em> + <em>V</em> lg <em>V</em>)</span>。只要 |<span class="math"><em>E</em></span>| 的渐近增长速度快于 |<span class="math"><em>V</em></span>|，这个界就优于 <span class="math"><em>O</em>(<em>E</em> lg <em>V</em>)</span>。</p><a class="pair" href="../en/clrs-21.html#b4" lang="en">English</a></div>
+<div class="row k-figure" id="b5" data-a="fig-21-1"><figure class="cell"><a class="plate" href="../../assets/credC2/fig-21-1.svg"><img src="../../assets/credC2/fig-21-1.svg" class="natural diagram vector-art" alt="Figure 21.1 A minimum spanning tree for a connected graph. The weights on edges are sho…" width="670" height="319" style="width:45.000em;max-width:100%;height:auto;aspect-ratio:670.0 / 319.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-21.html#b5" lang="en">English</a></div>
+<div class="row k-caption" id="b6"><div class="cell"><strong><a href="#b5">图 21.1</a></strong> 一个连通图的一棵最小生成树。图中标出了各条边的权重，蓝色的边构成一棵最小生成树。图示生成树的总权重为 37。这棵最小生成树并不唯一，去掉边 <span class="math">(<em>b</em>, <em>c</em>)</span>，换上边 <span class="math">(<em>a</em>, <em>h</em>)</span>，就能得到另一棵权重为 37 的生成树。</div><a class="pair" href="../en/clrs-21.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">这两种算法都是<a href="clrs-15.html">第 15 章</a>所介绍的贪心算法。</p><a class="pair" href="../en/clrs-21.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">贪心算法的每一步都必须从若干种可能的选择中选出一种。贪心策略主张作出当前最好的选择。一般而言，这种策略无法保证总能找到问题的全局最优解。然而，对于最小生成树问题，可以证明有些贪心策略确实能得到权重最小的生成树。虽然不读<a href="clrs-15.html">第 15 章</a>也可以独立阅读本章，但这里介绍的贪心方法是该章所介绍的理论概念的经典应用。</p><a class="pair" href="../en/clrs-21.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell"><a href="clrs-21-1.html">第 21.1 节</a>介绍一种求最小生成树的“通用”方法，每次添加一条边，逐步构造一棵生成树。<a href="clrs-21-2.html">第 21.2 节</a>给出实现这种通用方法的两个算法。第一个算法由 Kruskal 提出，与<a href="clrs-19-1.html">第 19.1 节</a>的连通分量算法相似。第二个算法由 Prim 提出，与 Dijkstra 最短路径算法（<a href="clrs-22-3.html">第 22.3 节</a>）相似。</p><a class="pair" href="../en/clrs-21.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">由于树是一种图，严格地说，在定义树时，除了指定边，还必须指定顶点。本章主要从边的角度讨论树，因此我们默认树 <span class="math"><em>T</em></span> 的顶点就是与 <span class="math"><em>T</em></span> 中某条边关联的那些顶点。</p><a class="pair" href="../en/clrs-21.html#b10" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第23章 最小生成树 · 第 376 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-20-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-21-1.html" rel="next"><small>下一节 →</small>21.1 逐步构造最小生成树</a></nav>
+<footer><a href="../index.html#clrs-21">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

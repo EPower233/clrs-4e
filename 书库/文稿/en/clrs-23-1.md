@@ -2,6 +2,8 @@
 
 Source pages 841–849 · [中文](../zh/clrs-23-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-23-2.md#b0) · [Manual](clrs-sup-2-l-23-2.md#b0)
+
 参校 · 中文第 3 版 · 25.1 最短路径和矩阵乘法 · 第 414 页
 
 <a id="b0"></a>
@@ -169,7 +171,7 @@ The procedure [SLOW-APSP](clrs-23-1.md#b36) computes this sequence in Θ(<em>n</
 
 <a id="b34"></a>
 
-![Weighted directed graph, vertices 1–5](../../assets/cfig/graph-116.png)$L^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$L^{(2)}=\begin{bmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{bmatrix}$$L^{(3)}=\begin{bmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$L^{(4)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$
+![23.1 · Directed graph with weights](../../assets/art4/graph-116-en.svg)$L^{(1)}=\begin{bmatrix}0&3&8&\infty&-4\\\infty&0&\infty&1&7\\\infty&4&0&\infty&\infty\\2&\infty&-5&0&\infty\\\infty&\infty&\infty&6&0\end{bmatrix}$$L^{(2)}=\begin{bmatrix}0&3&8&2&-4\\3&0&-4&1&7\\\infty&4&0&5&11\\2&-1&-5&0&-2\\8&\infty&1&6&0\end{bmatrix}$$L^{(3)}=\begin{bmatrix}0&3&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&11\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$$L^{(4)}=\begin{bmatrix}0&1&-3&2&-4\\3&0&-4&1&-1\\7&4&0&5&3\\2&-1&-5&0&-2\\8&5&1&6&0\end{bmatrix}$
 
 <a id="b35"></a>
 
@@ -250,13 +252,13 @@ Because each of the ⌈lg(<em>n</em> – 1)⌉ matrix products takes Θ(<em>n</e
 
 <strong>23.1-2</strong> Why is it convenient for both SLOW-APSP and FASTER-APSP that <em>w</em><sub><em>ii</em></sub> = 0 for <em>i</em> = 1, 2, … , <em>n</em>?
 
-[答案](clrs-sup-3-s-23-1-2.md#b0) · [手册](clrs-sup-2-s-23-1-2.md#b0)
+[Solution](clrs-sup-3-s-23-1-2.md#b0) · [Manual](clrs-sup-2-s-23-1-2.md#b0)
 
 <a id="b49"></a>
 
 <strong>23.1-3</strong> What does the matrix
 
-[答案](clrs-sup-3-s-23-1-3.md#b0) · [手册](clrs-sup-2-s-23-1-3.md#b0)
+[Solution](clrs-sup-3-s-23-1-3.md#b0) · [Manual](clrs-sup-2-s-23-1-3.md#b0)
 
 <a id="b50"></a>
 
@@ -272,13 +274,13 @@ used in the shortest-paths algorithms correspond to in regular matrix multiplica
 
 <strong>23.1-4</strong> Show that matrix multiplication defined by EXTEND-SHORTEST-PATHS is associative.
 
-[答案](clrs-sup-3-s-23-1-4.md#b0) · [手册](clrs-sup-2-s-23-1-4.md#b0)
+[Solution](clrs-sup-3-s-23-1-4.md#b0) · [Manual](clrs-sup-2-s-23-1-4.md#b0)
 
 <a id="b53"></a>
 
 <strong>23.1-5</strong> Show how to express the single-source shortest-paths problem as a product of matrices and a vector. Describe how evaluating this product corresponds to a Bellman-Ford-like algorithm (see [Section 22.1](clrs-22-1.md)).
 
-[答案](clrs-sup-3-s-23-1-5.md#b0) · [手册](clrs-sup-2-s-23-1-5.md#b0)
+[Solution](clrs-sup-3-s-23-1-5.md#b0) · [Manual](clrs-sup-2-s-23-1-5.md#b0)
 
 <a id="b54"></a>
 
@@ -288,22 +290,22 @@ used in the shortest-paths algorithms correspond to in regular matrix multiplica
 
 <strong>23.1-7</strong> Suppose that you also want to compute the vertices on shortest paths in the algorithms of this section. Show how to compute the predecessor matrix Π from the completed matrix <em>L</em> of shortest-path weights in <em>O</em>(<em>n</em><sup>3</sup>) time.
 
-[答案](clrs-sup-3-s-23-1-7.md#b0) · [手册](clrs-sup-2-s-23-1-7.md#b0)
+[Solution](clrs-sup-3-s-23-1-7.md#b0) · [Manual](clrs-sup-2-s-23-1-7.md#b0)
 
 <a id="b56"></a>
 
 <strong>23.1-8</strong> You can also compute the vertices on shortest paths along with computing the shortest-path weights. Define π<sub>ij</sub><sup>(r)</sup> as the predecessor of vertex <em>j</em> on any minimum-weight path from vertex <em>i</em> to vertex <em>j</em> that contains at most <em>r</em> edges. Modify the EXTEND-SHORTEST-PATHS and SLOW-APSP procedures to compute the matrices Π<sup>(1)</sup>, Π<sup>(2)</sup>, … , Π<sup>(<em>n</em>−1)</sup> as they compute the matrices <em>L</em><sup>(1)</sup>, <em>L</em><sup>(2)</sup>, … , <em>L</em><sup>(<em>n</em>−1)</sup>.
 
-[答案](clrs-sup-3-s-23-1-8.md#b0) · [手册](clrs-sup-2-s-23-1-8.md#b0)
+[Solution](clrs-sup-3-s-23-1-8.md#b0) · [Manual](clrs-sup-2-s-23-1-8.md#b0)
 
 <a id="b57"></a>
 
 <strong>23.1-9</strong> Modify FASTER-APSP so that it can determine whether the graph contains a negative-weight cycle.
 
-[答案](clrs-sup-3-s-23-1-9.md#b0) · [手册](clrs-sup-2-s-23-1-9.md#b0)
+[Solution](clrs-sup-3-s-23-1-9.md#b0) · [Manual](clrs-sup-2-s-23-1-9.md#b0)
 
 <a id="b58"></a>
 
 <strong>23.1-10</strong> Give an efficient algorithm to find the length (number of edges) of a minimum-length negative-weight cycle in a graph.
 
-[答案](clrs-sup-3-s-23-1-10.md#b0) · [手册](clrs-sup-2-s-23-1-10.md#b0)
+[Solution](clrs-sup-3-s-23-1-10.md#b0) · [Manual](clrs-sup-2-s-23-1-10.md#b0)

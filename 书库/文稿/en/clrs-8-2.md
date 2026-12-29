@@ -2,6 +2,8 @@
 
 Source pages 288–292 · [中文](../zh/clrs-8-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-8-3.md#b1) · [Manual](clrs-sup-2-l-8-3.md#b1)
+
 参校 · 中文第 3 版 · 8.2 计数排序 · 第 122 页
 
 <a id="b0"></a>
@@ -134,13 +136,13 @@ An important property of counting sort is that it is <strong><em>stable</em></st
 
 <strong>8.2-2</strong> Prove that COUNTING-SORT is stable.
 
-[答案](clrs-sup-3-s-8-2-3.md#b0) · [手册](clrs-sup-2-s-8-2-3.md#b0)
+[Solution](clrs-sup-3-s-8-2-3.md#b0) · [Manual](clrs-sup-2-s-8-2-3.md#b0)
 
 <a id="b14"></a>
 
 <strong>8.2-3</strong> Suppose that we were to rewrite the <strong>for</strong> loop header in line 11 of the COUNTING-SORT as
 
-[答案](clrs-sup-3-s-8-2-3.md#b0) · [手册](clrs-sup-2-s-8-2-3.md#b0)
+[Solution](clrs-sup-3-s-8-2-3.md#b0) · [Manual](clrs-sup-2-s-8-2-3.md#b0)
 
 <a id="b15"></a>
 
@@ -156,7 +158,7 @@ Show that the algorithm still works properly, but that it is not stable. Then re
 
 <strong>8.2-4</strong> Prove the following loop invariant for COUNTING-SORT:
 
-[答案](clrs-sup-3-s-8-2-4.md#b0) · [手册](clrs-sup-2-s-8-2-4.md#b0)
+[Solution](clrs-sup-3-s-8-2-4.md#b0) · [Manual](clrs-sup-2-s-8-2-4.md#b0)
 
 <a id="b18"></a>
 
@@ -166,16 +168,16 @@ Show that the algorithm still works properly, but that it is not stable. Then re
 
 <strong>8.2-5</strong> Suppose that the array being sorted contains only integers in the range 0 to <em>k</em> and that there are no satellite data to move with those keys. Modify counting sort to use just the arrays <em>A</em> and <em>C</em>, putting the sorted result back into array <em>A</em> instead of into a new array <em>B</em>.
 
-[答案](clrs-sup-3-s-8-2-5.md#b0) · [手册](clrs-sup-2-s-8-2-5.md#b0)
+[Solution](clrs-sup-3-s-8-2-5.md#b0) · [Manual](clrs-sup-2-s-8-2-5.md#b0)
 
 <a id="b20"></a>
 
 <strong>8.2-6</strong> Describe an algorithm that, given <em>n</em> integers in the range 0 to <em>k</em>, preprocesses its input and then answers any query about how many of the <em>n</em> integers fall into a range \[<em>a</em> : <em>b</em>\] in <em>O</em>(1) time. Your algorithm should use Θ(<em>n</em> + <em>k</em>) preprocessing time.
 
-[答案](clrs-sup-3-s-8-2-6.md#b0) · [手册](clrs-sup-2-s-8-2-6.md#b0)
+[Solution](clrs-sup-3-s-8-2-6.md#b0) · [Manual](clrs-sup-2-s-8-2-6.md#b0)
 
 <a id="b21"></a>
 
 <strong>8.2-7</strong> Counting sort can also work efficiently if the input values have fractional parts, but the number of digits in the fractional part is small. Suppose that you are given <em>n</em> numbers in the range 0 to <em>k</em>, each with at most <em>d</em> decimal (base 10) digits to the right of the decimal point. Modify counting sort to run in Θ(<em>n</em> + 10<sup><em>d</em></sup> <em>k</em>) time.
 
-[答案](clrs-sup-3-s-8-2-7.md#b0) · [手册](clrs-sup-2-s-8-2-7.md#b0)
+[Solution](clrs-sup-3-s-8-2-7.md#b0) · [Manual](clrs-sup-2-s-8-2-7.md#b0)

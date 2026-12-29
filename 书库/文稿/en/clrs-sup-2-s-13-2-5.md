@@ -2,6 +2,8 @@
 
 Source pages 309–310 · [中文](../zh/clrs-sup-2-s-13-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-13-2.md#b13)
+
 <a id="b0"></a>
 
 Let T<sub>1</sub> and T<sub>2</sub> each contain nodes x and y. In T<sub>1</sub>, x is the root and y is its right child. In T<sub>2</sub>, y is the root and x is its left child. Although T<sub>1</sub> can be converted into T<sub>2</sub> by a left rotation on x, no right rotation applies to T<sub>1</sub>.

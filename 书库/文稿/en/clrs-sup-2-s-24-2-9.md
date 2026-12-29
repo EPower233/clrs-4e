@@ -2,6 +2,8 @@
 
 Source page 618 · [中文](../zh/clrs-sup-2-s-24-2-9.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b144)
+
 <a id="b0"></a>
 
 The augmented flow f ↑ f′ satisfies the flow conservation property but not the capacity constraint property.

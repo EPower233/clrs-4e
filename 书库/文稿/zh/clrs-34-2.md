@@ -30,7 +30,7 @@ HAM-CYCLE = {〈<em>G</em>〉 : <em>G</em> 是哈密顿图}。
 
 <a id="b6"></a>
 
-![Figure 34.2 (a) A graph representing the vertices, edges, and faces of a dodecahedron, …](../../assets/clrs/i19522.jpg)
+![图 34.2  哈密顿图与非哈密顿图](../../assets/art4/i19522-zh.svg)
 
 <a id="b7"></a>
 
@@ -82,7 +82,7 @@ HAM-CYCLE = {〈<em>G</em>〉 : <em>G</em> 是哈密顿图}。
 
 <a id="b19"></a>
 
-![Figure 34.3 Four possibilities for relationships among complexity classes. In each diag…](../../assets/clrs/i19528.jpg)
+![图 34.3  复杂性类之间的四种关系](../../assets/art4/i19528-zh.svg)
 
 <a id="b20"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 635–643 · [中文](../zh/clrs-sup-2-l-25-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-25-1.md#b0)
+
 <a id="b0"></a>
 
 [Section 24.3](clrs-24-3.md) uses maximum flow to find a maximum bipartite matching. Here, we see a more efficient method, the Hopcroft-Karp algorithm, which takes $O(\sqrt{V}E)$ time.
@@ -375,15 +377,9 @@ $$
 
 1\. Creating G<sub>M</sub>: Direct each edge of G. O(E). |V<sub>M</sub>| = |V |, |E<sub>M</sub>| = |E|.
 
-<a id="b88"></a>
+<a id="b88"></a><a id="b89"></a>
 
-2\. Creating H: Perform BFS on G<sub>M</sub>. Can stop once the first distance in the BFS queue exceeds q. Dag H has |V<sub>H</sub>| ≤ |V<sub>M</sub>|, |E<sub>H</sub>| ≤ |E<sub>M</sub>|. O(V<sub>M</sub> + E<sub>M</sub>) =
-
-<a id="b89"></a>
-
-$$
-O(E_{M}) = O(E) .
-$$
+2\. Creating H: Perform BFS on G<sub>M</sub>. Can stop once the first distance in the BFS queue exceeds q. Dag H has |V<sub>H</sub>| ≤ |V<sub>M</sub>|, |E<sub>H</sub>| ≤ |E<sub>M</sub>|. $O(V_M+E_M)=O(E_M)=O(E)$.
 
 <a id="b90"></a>
 

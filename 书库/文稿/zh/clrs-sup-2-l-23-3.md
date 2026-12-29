@@ -2,17 +2,15 @@
 
 原版第 581–583 页 · [English](../en/clrs-sup-2-l-23-3.md) · [目录](../目录.md)
 
+[教材](clrs-23-2.md#b0)
+
 <a id="b0"></a>
 
 另一种动态规划方法。
 
-<a id="b1"></a>
+<a id="b1"></a><a id="b2"></a>
 
-对于路径 p = ⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>l</sub>⟩，所谓中间顶点，就是 p 上除下列顶点外的任意顶点：
-
-<a id="b2"></a>
-
-v<sub>1</sub> 或 v<sub>l</sub>。
+对于路径 p = ⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>l</sub>⟩，所谓中间顶点，就是 p 上除 v<sub>1</sub> 或 v<sub>l</sub> 之外的任意顶点。
 
 <a id="b3"></a>
 
@@ -38,7 +36,7 @@ $$
 
 <a id="b8"></a>
 
-![Diagram from Floyd-Warshall algorithm](../../assets/supfig/c109.svg)
+![路径上的中间顶点](../../assets/supfig/c109-zh.svg)
 
 <a id="b9"></a>
 
@@ -72,10 +70,10 @@ $$
 FLOYD-WARSHALL(W, n)
   D^{(0)} = W
   for k = 1 to n
-    let  be a new n × n matrix
+    let D^{(k)}=\left(d_{ij}^{(k)}\right) be a new n × n matrix
     for i = 1 to n
       for j = 1 to n
-        
+        d_{ij}^{(k)}=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}
   return D^{(n)}
 ```
 
@@ -97,15 +95,9 @@ $$
 
 ### 计算前驱
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a>
 
-在计算各个 D 矩阵的同时，可以计算前驱矩阵 Π。令 Π<sup>(k)</sup> =
-
-<a id="b21"></a>
-
-$$
-\left(\pi_{ij}^{(k)}\right)\text{，其中 }k=0,1,\ldots,n.
-$$
+在计算各个 D 矩阵的同时，可以计算前驱矩阵 Π。令 $\Pi^{(k)}=(\pi_{ij}^{(k)})$，其中 $k=0,1,\ldots,n$。
 
 <a id="b22"></a>
 
@@ -121,21 +113,13 @@ $$
 
 对于 k ≥ 1，
 
-<a id="b25"></a>
+<a id="b25"></a><a id="b26"></a>
 
-- 如果从 i 到 j 的最短路径以 k 为中间顶点，那么这条路径的形式为 i ⇝ k ⇝ j，其中 k ≠ j。选取 j 的前驱时，就用 j 在下面这条最短路径上的前驱。
+- 如果从 i 到 j 的最短路径以 k 为中间顶点，那么这条路径的形式为 i ⇝ k ⇝ j，其中 k ≠ j。选取 j 的前驱时，就用 j 在下面这条最短路径上的前驱。这条路径从 k 到 j，所有中间顶点的编号都 &lt; k，即 π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>kj</sub>。
 
-<a id="b26"></a>
+<a id="b27"></a><a id="b28"></a>
 
-这条路径从 k 到 j，所有中间顶点的编号都 &lt; k，即 π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>kj</sub>。
-
-<a id="b27"></a>
-
-- 否则，从 i 到 j 的最短路径不以 k 为中间顶点。此时沿用从 i 到 j 的最短路径上的前驱，该路径的所有中间
-
-<a id="b28"></a>
-
-顶点的编号都 &lt; k，即 π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>ij</sub>。
+- 否则，从 i 到 j 的最短路径不以 k 为中间顶点。此时沿用从 i 到 j 的最短路径上的前驱，该路径的所有中间顶点的编号都 &lt; k，即 π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>ij</sub>。
 
 <a id="b29"></a>
 
@@ -199,17 +183,17 @@ $$
 
 ```
 TRANSITIVE-CLOSURE(G, n)
-  let  be a new n × n matrix
+  let T^{(0)}=\left(t_{ij}^{(0)}\right) be a new n × n matrix
   for i = 1 to n
     for j = 1 to n
       if i == j or (i, j) ∈ G.E
         t^{(0)}_{ij} = 1
       else t^{(0)}_{ij} = 0
   for k = 1 to n
-    let  be a new n × n matrix
+    let T^{(k)}=\left(t_{ij}^{(k)}\right) be a new n × n matrix
     for i = 1 to n
       for j = 1 to n
-        
+        t_{ij}^{(k)}=t_{ij}^{(k-1)}\lor\left(t_{ik}^{(k-1)}\land t_{kj}^{(k-1)}\right)
   return T^{(n)}
 ```
 

@@ -2,6 +2,8 @@
 
 原版第 667–668 页 · [English](../en/clrs-sup-2-s-26-2-4.md) · [目录](../目录.md)
 
+[原题](clrs-26-2.md#b28)
+
 <a id="b0"></a>
 
 以[练习 26.2-3](clrs-26-2.md#b27) 的解答为基础，可以高效地并行计算一个 p × q 矩阵与一个 q × r 矩阵的乘积。将两重嵌套的并行 for 循环的上限分别改为 p 和 r，并在调用 `MATRIX-MULT-SUBLOOP` 时将 q 作为最后一个实参传入。下面的过程 `P-GEN-MATRIX-MULTIPLY` 给出了计算一个 p × q 矩阵与一个 q × r 矩阵乘积的多线程算法的伪代码。由于 `P-GEN-MATRIX-MULTIPLY` 调用的过程 `MATRIX-MULT-SUBLOOP` 的伪代码与[练习 26.2-3](clrs-26-2.md#b27) 的解答中给出的完全相同，这里不再重复。

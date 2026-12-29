@@ -2,6 +2,8 @@
 
 Source pages 315–324 · [中文](../zh/clrs-9-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-9-3.md#b0) · [Manual](clrs-sup-2-l-9-3.md#b0)
+
 参校 · 中文第 3 版 · 9.2 期望为线性时间的选择算法 · 第 134 页
 
 <a id="b0"></a>
@@ -120,13 +122,13 @@ The procedure RANDOMIZED-SELECT on an input array of <em>n</em> distinct element
 
 <a id="b22"></a>
 
-![Figure 9.2 The sets within each generation in the proof of Theorem 9.2. Vertical lines …](../../assets/clrs/i5407.jpg)
+![Figure 9.2 · Generations in RANDOMIZED-SELECT](../../assets/art4/i5407-en.svg)
 
 <a id="b23"></a>
 
-<strong>[Figure 9.2](clrs-9-2.md#b22)</strong> The sets within each generation in the proof of [Theorem 9.2](clrs-9-2.md#b19). Vertical lines represent the sets, with the height of each line indicating the size of the set, which equals the number of elements in play. Each generation starts with a set A<sup>(h<sub>k</sub>)</sup>, which is the result of a helpful partitioning. These sets are drawn in black and are at most 3/4 the size of the sets to their immediate left. Sets drawn in orange are not the first within a generation. A generation may contain just one set. The sets in generation <em>k</em> are A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k+1</sub>−1)</sup>. The sets A<sup>(h<sub>k</sub>)</sup> are defined so that |A<sup>(h<sub>k</sub>)</sup>| ≤ (3/4)|A<sup>(h<sub>k−1</sub>)</sup>|. If the partitioning gets all the way to generation <em>h</em><sub><em>m</em></sub>, set A<sup>(h<sub>m</sub>)</sup> has at most one element in play.
+<strong>[Figure 9.2](clrs-9-2.md#b22)</strong> The sets within each generation in the proof of [Theorem 9.2](clrs-9-2.md#b19). Vertical lines represent the sets, with the height of each line indicating the size of the set, which equals the number of elements in play. Each generation starts with a set A<sup>(h<sub>k</sub>)</sup>, which is the result of a helpful partitioning. These sets are drawn in black and are at most 3/4 the size of the sets to their immediate left. Sets drawn in orange are not the first within a generation. A generation may contain just one set. The sets in generation <em>k</em> are A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k+1</sub>−1)</sup>. The sets A<sup>(h<sub>k</sub>)</sup> are defined so that |A<sup>(h<sub>k</sub>)</sup>| ≤ (3/4)|A<sup>(h<sub>k−1</sub>)</sup>|. If the partitioning gets all the way to generation <em>h</em><sub><em>m</em></sub>, set A<sup>(h<sub>m</sub>)</sup> has at most one element in play.
 
-> 校注　图 9.2 的图注在列举第 k 代的集合时，把首项 A^(hₖ) 连印了两次。按图下第一段的定义，首项只列一次，下一项是 A^(hₖ + 1)。
+> 校注　图 9.2 的原图注在列举第 k 代的集合时，把首项 A^(hₖ) 连印了两次。这里按图下第一段的定义只列一次，下一项是 A^(hₖ + 1)。
 
 <a id="b24"></a>
 
@@ -144,9 +146,9 @@ $$
 
 <a id="b27"></a>
 
-for <em>k</em> = 0, 1, 2, … , <em>m</em> – 1. That is, <em>X</em><sub><em>k</em></sub> is the number of sets in the <em>k</em>th generation, so that the sets in the <em>k</em>th generation are A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k</sub>+X<sub>k</sub>−1)</sup>.
+for <em>k</em> = 0, 1, 2, … , <em>m</em> – 1. That is, <em>X</em><sub><em>k</em></sub> is the number of sets in the <em>k</em>th generation, so that the sets in the <em>k</em>th generation are A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k</sub>+X<sub>k</sub>−1)</sup>.
 
-> 校注　本段列举第 k 代的集合时也重印了首项 A^(hₖ)。由上式可知，这一代共有 Xₖ 个集合，编号从 hₖ 到 hₖ + Xₖ − 1，首项只计一次。
+> 校注　原文列举第 k 代的集合时也重印了首项 A^(hₖ)。由上式可知，这一代共有 Xₖ 个集合，编号从 hₖ 到 hₖ + Xₖ − 1。这里将首项只列一次。
 
 <a id="b28"></a>
 
@@ -184,13 +186,13 @@ Since <em>n</em><sub>0</sub> is the size of the original array <em>A</em>, we co
 
 <strong>9.2-1</strong> Show that RANDOMIZED-SELECT never makes a recursive call to a 0-length array.
 
-[答案](clrs-sup-3-s-9-2-1.md#b0) · [手册](clrs-sup-2-s-9-2-1.md#b0)
+[Solution](clrs-sup-3-s-9-2-1.md#b0) · [Manual](clrs-sup-2-s-9-2-1.md#b0)
 
 <a id="b36"></a>
 
 <strong>9.2-2</strong> Write an iterative version of RANDOMIZED-SELECT.
 
-[答案](clrs-sup-3-s-9-2-2.md#b0) · [手册](clrs-sup-2-s-9-2-2.md#b0)
+[Solution](clrs-sup-3-s-9-2-2.md#b0) · [Manual](clrs-sup-2-s-9-2-2.md#b0)
 
 <a id="b37"></a>
 
@@ -200,4 +202,4 @@ Since <em>n</em><sub>0</sub> is the size of the original array <em>A</em>, we co
 
 <strong>9.2-4</strong> Argue that the expected running time of RANDOMIZED-SELECT does not depend on the order of the elements in its input array <em>A</em>\[<em>p</em> : <em>r</em>\]. That is, the expected running time is the same for any permutation of the input array <em>A</em>\[<em>p</em> : <em>r</em>\]. (<em>Hint:</em> Argue by induction on the length <em>n</em> of the input array.)
 
-[答案](clrs-sup-3-s-9-2-4.md#b0) · [手册](clrs-sup-2-s-9-2-4.md#b0)
+[Solution](clrs-sup-3-s-9-2-4.md#b0) · [Manual](clrs-sup-2-s-9-2-4.md#b0)

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 13-1 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-3-s-13-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-13-1"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-3-s-13-1">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-3-s-13-1.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Solutions · Chapter 13 · Red-Black Trees</h2><a href="clrs-sup-3-s-13-1-3.html">Solution to Exercise 13.1-3</a>
+<a href="clrs-sup-3-s-13-1-4.html">Solution to Exercise 13.1-4</a>
+<a href="clrs-sup-3-s-13-1-5.html">Solution to Exercise 13.1-5</a>
+<a href="clrs-sup-3-s-13-1-6.html">Solution to Exercise 13.1-6</a>
+<a href="clrs-sup-3-s-13-1-7.html">Solution to Exercise 13.1-7</a>
+<a href="clrs-sup-3-s-13-1-8.html">Solution to Exercise 13.1-8</a>
+<a href="clrs-sup-3-s-13-2-1.html">Solution to Exercise 13.2-1</a>
+<a href="clrs-sup-3-s-13-2-2.html">Solution to Exercise 13.2-2</a>
+<a href="clrs-sup-3-s-13-2-3.html">Solution to Exercise 13.2-3</a>
+<a href="clrs-sup-3-s-13-2-4.html">Solution to Exercise 13.2-4</a>
+<a href="clrs-sup-3-s-13-2-5.html">Solution to Exercise 13.2-5</a>
+<a href="clrs-sup-3-s-13-3-1.html">Solution to Exercise 13.3-1</a>
+<a href="clrs-sup-3-s-13-3-3.html">Solution to Exercise 13.3-3</a>
+<a href="clrs-sup-3-s-13-3-4.html">Solution to Exercise 13.3-4</a>
+<a href="clrs-sup-3-s-13-3-5.html">Solution to Exercise 13.3-5</a>
+<a href="clrs-sup-3-s-13-4-1.html">Solution to Exercise 13.4-1</a>
+<a href="clrs-sup-3-s-13-4-2.html">Solution to Exercise 13.4-2</a>
+<a href="clrs-sup-3-s-13-4-3.html">Solution to Exercise 13.4-3</a>
+<a href="clrs-sup-3-s-13-4-5.html">Solution to Exercise 13.4-5</a>
+<a href="clrs-sup-3-s-13-4-7.html">Solution to Exercise 13.4-7</a>
+<a href="clrs-sup-3-s-13-4-8.html">Solution to Exercise 13.4-8</a>
+<a href="clrs-sup-3-s-13-4-9.html">Solution to Exercise 13.4-9</a>
+<a href="clrs-sup-3-s-13-1.html" aria-current="page">Solution to Problem 13-1</a>
+<a href="clrs-sup-3-s-13-2.html">Solution to Problem 13-2</a>
+<a href="clrs-sup-3-s-13-3.html">Solution to Problem 13-3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-13-1">← Interactive reader</a>
+<div class="meta">Solutions · Chapter 13 · Red-Black Trees · Original pages 173–175</div>
+<h1>Solution to Problem 13-1</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-13-problems.html#b0" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-note" id="b0"><aside class="cell"><strong><em>This solution is also posted publicly</em></strong></aside><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b1"><div class="cell"><strong><em>a.</em></strong> When inserting a node, all nodes on the path from the root to the added node (a new leaf) must change, since the need for a new child pointer propagates up from the new node to all of its ancestors.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">When deleting node <span class="math">z</span>, three possibilities may occur:</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell">• If <span class="math">z</span> has at most one child, then <span class="math">z</span> will be spliced out, so that all ancestors of <span class="math">z</span> must be changed. (As with insertion, the need for a new child pointer propagates up from the removed node.)</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell">• If <span class="math">z</span> has two children and its successor <span class="math">y</span> is <span class="math">z</span>’s right child, then replace <span class="math">z</span> by <span class="math">y</span>, so that all ancestors of <span class="math">z</span> must be changed (i.e., the same as if <span class="math">z</span> has at most one child).</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell">• If <span class="math">z</span> has two children and its successor <span class="math">y</span> is not <span class="math">z</span>’s right child, then replace <span class="math">z</span> by <span class="math">y</span> and replace <span class="math">y</span> by <span class="math">y</span>’s right child <span class="math">x</span>. Since <span class="math">y</span> and <span class="math">z</span> are ancestors of <span class="math">x</span>, all ancestors of <span class="math">y</span> must be changed.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">Since there is no parent attribute, no other nodes need to be changed.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b7"><div class="cell"><strong><em>b.</em></strong> Here are two ways to write <code>PERSISTENT-TREE-INSERT</code>. The first is a version of <code>TREE-INSERT</code>, modified to create new nodes along the path to where the new node will go without using parent attributes.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b8"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">PERSISTENT-TREE-INSERT(T, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">create a new persistent binary search tree T′</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">T′.root = COPY-NODE(T.root)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">y = NIL</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x = T′.root</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while x ≠ NIL</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">y = x</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if z.key &lt; x.key</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">x = COPY-NODE(x.left)</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">y.left = x</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else x = COPY-NODE(x.right)</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">y.right = x</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if y == NIL</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">new-root = z</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">elseif z.key &lt; y.key</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">y.left = z</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else y.right = z</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return T′</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b9"><p class="cell">The second uses a recursive subroutine, <code>PERSISTENT-SUBTREE-INSERT</code><span class="math">(r, z)</span> that inserts node <span class="math">z</span> into the subtree rooted at node <span class="math">r</span> in <span class="math">T</span>, copying nodes as needed, and returning either node <span class="math">z</span> or the copy in <span class="math">T′</span> of node <span class="math">r</span>.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b10"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">PERSISTENT-TREE-INSERT(T, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">create a new persistent binary search tree T′</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">T′.root = PERSISTENT-SUBTREE-INSERT(T.root, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return T′</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b11"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">PERSISTENT-SUBTREE-INSERT(r, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if r == NIL</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x = z</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else x = COPY-NODE(r)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if z.key &lt; r.key</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">x.left = PERSISTENT-SUBTREE-INSERT(r.left, z)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else x.right = PERSISTENT-SUBTREE-INSERT(r.right, z)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return x</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell"><strong><em>c.</em></strong> Like <code>TREE-INSERT</code>, <code>PERSISTENT-TREE-INSERT</code> does a constant amount of work at each node along the path from the root to the new node. Since the length of the path is at most <span class="math">h</span>, it takes <span class="math">O(h)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b13"><p class="cell">Since it allocates a new node (a constant amount of space) for each ancestor of the inserted node, it also needs <span class="math">O(h)</span> space.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b14"><div class="cell"><strong><em>d.</em></strong> If there were parent attributes, then because of the new root, every node of the tree would have to be copied when a new node is inserted. To see why, observe that the children of the root would change to point to the new root, then their children would change to point to them, and so on. Since there are <span class="math">n</span> nodes, this change would cause insertion to create <span class="math">Ω(n)</span> new nodes and to take <span class="math">Ω(n)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b15"><div class="cell"><strong><em>e.</em></strong> From parts (a) and (c), we know that insertion into a persistent binary search tree of height <span class="math">h</span>, like insertion into an ordinary binary search tree, takes worst-case time <span class="math">O(h)</span>. A red-black tree has <span class="math">h = O(lg n)</span>, so that insertion into an ordinary red-black tree takes <span class="math">O(lg n)</span> time. We need to show that if the red-black tree is persistent, insertion can still be done in <span class="math">O(lg n)</span> time. (We’ll look at deletion a little later.) To do so, we will need to show two things:</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b16"><div class="cell">• How to still find the parent pointers that are needed in <span class="math">O(1)</span> time without using a parent attribute. We cannot use a parent attribute because a persistent tree with parent attributes requires <span class="math">Ω(n)</span> time for insertion (by part (d)).</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b17"><div class="cell">• That the additional node changes made during red-black tree operations (by rotation and recoloring) don’t cause more than <span class="math">O(lg n)</span> additional nodes to change.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b18"><p class="cell">Here is how to find each parent pointer needed during insertion in <span class="math">O(1)</span> time without having a parent attribute. To insert into a red-black tree, we call RB-<code>INSERT</code>, which in turn calls <code>RB-INSERT-FIXUP</code>. Make the same changes to <code>RB-INSERT</code> as we made to <code>TREE-INSERT</code> for persistence. Additionally, as <code>RB-INSERT</code> walks down the tree to find the place to insert the new node, have it build a stack of the nodes it traverses and pass this stack to <code>RB-INSERT-FIXUP</code>. <code>RB-INSERT-FIXUP</code> needs parent pointers to walk back up the same path, and at any given time it needs parent pointers only to find the parent and grandparent of the node it is working on. As <code>RB-INSERT-FIXUP</code> moves up the stack of parents, it needs only parent pointers that are at known locations a constant distance away in the stack. Thus, the parent information can be found in <span class="math">O(1)</span> time, just as if it were stored in a parent attribute.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b19"><p class="cell">Rotation and recoloring change nodes as follows:</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b20"><div class="cell">• <code>RB-INSERT-FIXUP</code> performs at most two rotations, and each rotation updates the child pointers in three nodes (the node being rotated around, that node’s parent, and one of the children of the node being rotated around). Thus, at most six nodes are directly modified by rotation during <code>RB-INSERT-FIXUP</code>. In a persistent tree, all ancestors of a changed node are copied, so that <code>RB-INSERT-FIXUP</code>’s rotations take <span class="math">O(lg n)</span> time to change nodes due to rotation. (Actually, the changed nodes in this case share a single <span class="math">O(lg n)</span>-length path of ancestors.)</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b21"><div class="cell">• <code>RB-INSERT-FIXUP</code> recolors some of the inserted node’s ancestors, which are being changed anyway in persistent insertion, and some children of ancestors (the “uncles” referred to in the algorithm description). There are <span class="math">O(lg n)</span> ancestors, hence <span class="math">O(lg n)</span> color changes of uncles. Recoloring uncles doesn’t cause any additional node changes due to persistence, because the ancestors of the uncles are the same nodes (ancestors of the inserted node) that are being changed anyway due to persistence. Thus, recoloring does not affect the <span class="math">O(lg n)</span> running time, even with persistence.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b22"><p class="cell">We could show similarly that deletion in a persistent tree also takes worst-case time <span class="math">O(h)</span>.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b23"><div class="cell">• We already saw in part (a) that <span class="math">O(h)</span> nodes change.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b23" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b24"><div class="cell">• We could write a persistent <code>RB-DELETE</code> procedure that runs in <span class="math">O(h)</span> time, analogous to the changes we made for persistence in insertion. But to do so without using parent pointers, the procedure needs to walk down the tree to the deepest node being changed, to build up a stack of parents as discussed above for insertion. This walk relies on keys being distinct.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b25"><p class="cell">Then the problem of showing that deletion needs only <span class="math">O(lg n)</span> time in a persistent red-black tree is the same as for insertion.</p><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b25" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b26"><div class="cell">• As for insertion, we can show that the parents needed by <code>RB-DELETE-FIXUP</code> can be found in <span class="math">O(1)</span> time (using the same technique as for insertion).</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b26" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b27"><div class="cell">• Also, <code>RB-DELETE-FIXUP</code> performs at most three rotations, which as discussed above for insertion requires <span class="math">O(lg n)</span> time to change nodes due to persistence. It also makes <span class="math">O(lg n)</span> color changes, which (as for insertion) take only <span class="math">O(lg n)</span> time to change ancestors due to persistence, because the number of copied nodes is <span class="math">O(lg n)</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-13-1.html#b27" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-3-s-13-4-9.html" rel="prev"><small>← Previous</small>Solution to Exercise 13.4-9</a><a href="clrs-sup-3-s-13-2.html" rel="next"><small>Next →</small>Solution to Problem 13-2</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-13-1">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

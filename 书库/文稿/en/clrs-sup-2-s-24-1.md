@@ -2,6 +2,8 @@
 
 Source pages 622–624 · [中文](../zh/clrs-sup-2-s-24-1.md) · [目录](../目录.md)
 
+[Question](clrs-24-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> \[This part of the problem is the same as [Exercise 24.1-7](clrs-24-1.md#b37). The solution to the exercise is repeated here with minor changes at the beginning.\]
@@ -16,12 +18,12 @@ More formally, construct G′ = (V′, E′) with capacity function c′ as foll
 
 <a id="b3"></a>
 
-Let f be a flow in G that respects vertex capacities. Create a flow function f′ in G′ as follows. For each edge (u, v) ∈ G, let f′(u<sub>2</sub>, v<sub>1</sub>) = f(u, v). For each vertex u ∈ V − {t}, let $f^{\prime}(u_{1},u_{2})=\sum_{v\in V}f(u,v)$. Let f′(t<sub>1</sub>, t<sub>2</sub>) =
+Let f be a flow in G that respects vertex capacities. Create a flow function f′ in G′ as follows. For each edge (u, v) ∈ G, let f′(u<sub>2</sub>, v<sub>1</sub>) = f(u, v). For each vertex u ∈ V − {t}, let $f^{\prime}(u_{1},u_{2})=\sum_{v\in V}f(u,v)$. Let
 
 <a id="b4"></a>
 
 $$
-\textstyle \sum_{v\in V}f(v,t).
+f'(t_1,t_2)=\sum_{v\in V}f(v,t).
 $$
 
 <a id="b5"></a>
@@ -74,15 +76,9 @@ $$
 =\text{outgoing flow}.
 $$
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
-Vertices of the form u<sub>2</sub> have exactly one incoming edge (u<sub>1</sub>, u<sub>2</sub>), and every outgoing edge of u<sub>2</sub> corresponds to an outgoing edge of u ∈ G. Thus, for
-
-<a id="b15"></a>
-
-$$
-u_{2} \ne  t_{2} ,
-$$
+Vertices of the form u<sub>2</sub> have exactly one incoming edge (u<sub>1</sub>, u<sub>2</sub>), and every outgoing edge of u<sub>2</sub> corresponds to an outgoing edge of u ∈ G. Thus, for $u_{2} \ne  t_{2}$,
 
 <a id="b16"></a>
 
@@ -130,13 +126,9 @@ $$
 
 <strong><em>b.</em></strong> To solve the escape problem, convert the grid to a multiple-source, multiple-sink maximum-flow problem as follows:
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a>
 
-- Number the rows and columns from 1 to n and denote the vertex in row i and column j by v<sub>ij</sub>. The undirected grid has vertical edges (v<sub>ij</sub>, v<sub>i +1, j</sub>) for i = 1, …, n − 1 and j = 1, …, n and horizontal edges (v<sub>ij</sub>, v<sub>i, j +1</sub>) for
-
-<a id="b25"></a>
-
-i = 1, …, n and j = 1, …, n − 1.
+- Number the rows and columns from 1 to n and denote the vertex in row i and column j by v<sub>ij</sub>. The undirected grid has vertical edges (v<sub>ij</sub>, v<sub>i +1, j</sub>) for i = 1, …, n − 1 and j = 1, …, n and horizontal edges (v<sub>ij</sub>, v<sub>i, j +1</sub>) for i = 1, …, n and j = 1, …, n − 1.
 
 <a id="b26"></a>
 

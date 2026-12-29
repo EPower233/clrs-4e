@@ -1,258 +1,259 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="882" height="552" viewBox="0 0 882 552" role="img" aria-labelledby="title">
 <title id="title">30.6 · FFT</title>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:#172331}
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c172331:#e4edf6;--cffe6b8:#543c24;--cd18839:#edaf6a;--c77542c:#e2ba8a;}}</style>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;text-anchor:middle;fill:var(--c172331,#172331)}
  .math,.roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif}
  .math{font-style:italic}</style>
  <defs>
- <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="#172331"/></marker>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="var(--c172331,#172331)"/></marker>
  </defs>
-<rect width="882" height="552" fill="#fff"/>
+
 <text x="22" y="41.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">0</tspan></text>
 <text x="859" y="41.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">0</tspan></text>
-<path d="M47 37L76 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 37L66 37" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 37L170 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M170 37L838 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 37L828 37" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 37L76 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 37L66 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 37L170 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M170 37L838 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 37L828 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="102.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">1</tspan></text>
 <text x="859" y="102.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">1</tspan></text>
-<path d="M47 98L76 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 98L66 98" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 98C99 98 144 281 170 281" fill="none" stroke="#172331" stroke-width="1.18" stroke-linejoin="round" />
-<path d="M170 281L838 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 281L828 281" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 98L76 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 98L66 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 98C99 98 144 281 170 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.18" stroke-linejoin="round" />
+<path d="M170 281L838 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 281L828 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="163.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">2</tspan></text>
 <text x="859" y="163.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">2</tspan></text>
-<path d="M47 159L76 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 159L66 159" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 159L170 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M170 159L838 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 159L828 159" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 159L76 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 159L66 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 159L170 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M170 159L838 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 159L828 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="224.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">3</tspan></text>
 <text x="859" y="224.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">3</tspan></text>
-<path d="M47 220L76 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 220L66 220" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 220C99 220 144 403 170 403" fill="none" stroke="#172331" stroke-width="1.18" stroke-linejoin="round" />
-<path d="M170 403L838 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 403L828 403" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 220L76 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 220L66 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 220C99 220 144 403 170 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.18" stroke-linejoin="round" />
+<path d="M170 403L838 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 403L828 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="285.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">4</tspan></text>
 <text x="859" y="285.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">4</tspan></text>
-<path d="M47 281L76 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 281L66 281" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 281C99 281 144 98 170 98" fill="none" stroke="#172331" stroke-width="1.18" stroke-linejoin="round" />
-<path d="M170 98L838 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 98L828 98" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 281L76 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 281L66 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 281C99 281 144 98 170 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.18" stroke-linejoin="round" />
+<path d="M170 98L838 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 98L828 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="346.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">5</tspan></text>
 <text x="859" y="346.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">5</tspan></text>
-<path d="M47 342L76 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 342L66 342" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 342L170 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M170 342L838 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 342L828 342" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 342L76 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 342L66 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 342L170 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M170 342L838 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 342L828 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="407.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">6</tspan></text>
 <text x="859" y="407.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">6</tspan></text>
-<path d="M47 403L76 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 403L66 403" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 403C99 403 144 220 170 220" fill="none" stroke="#172331" stroke-width="1.18" stroke-linejoin="round" />
-<path d="M170 220L838 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 220L828 220" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 403L76 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 403L66 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 403C99 403 144 220 170 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.18" stroke-linejoin="round" />
+<path d="M170 220L838 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 220L828 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <text x="22" y="468.825" class="math" font-size="17.5" >a<tspan dy="4.375" font-size="12.95" font-style="normal">7</tspan></text>
 <text x="859" y="468.825" class="math" font-size="17.5" >y<tspan dy="4.375" font-size="12.95" font-style="normal">7</tspan></text>
-<path d="M47 464L76 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M57 464L66 464" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M76 464L170 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M170 464L838 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M819 464L828 464" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M47 464L76 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M57 464L66 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M76 464L170 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M170 464L838 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M819 464L828 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
 <g id="stage-1">
 <g id="pair-6-7">
-<rect x="211.0" y="393" width="32" height="81" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M216.0 403L238.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M238.0 403L216.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="211.0" y="393" width="32" height="81" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M216.0 403L238.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M238.0 403L216.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="163" y="439.08" class="math" font-size="18" >ω</text>
 <text x="173" y="431.22" class="roman" font-size="12" >0</text>
 <text x="173" y="444.22" class="roman" font-size="12" >2</text>
-<path d="M184.0 433.5L203.0 433.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M189 403L211 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 403L201 403" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 403L243 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M189 464L211 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 464L201 464" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 464L243 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M184.0 433.5L203.0 433.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M189 403L211 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 403L201 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 403L243 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M189 464L211 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 464L201 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 464L243 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-4-5">
-<rect x="211.0" y="271" width="32" height="81" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M216.0 281L238.0 342" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M238.0 281L216.0 342" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="211.0" y="271" width="32" height="81" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M216.0 281L238.0 342" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M238.0 281L216.0 342" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="163" y="317.08" class="math" font-size="18" >ω</text>
 <text x="173" y="309.22" class="roman" font-size="12" >0</text>
 <text x="173" y="322.22" class="roman" font-size="12" >2</text>
-<path d="M184.0 311.5L203.0 311.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M189 281L211 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 281L201 281" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 281L243 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M189 342L211 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 342L201 342" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 342L243 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M184.0 311.5L203.0 311.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M189 281L211 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 281L201 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 281L243 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M189 342L211 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 342L201 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 342L243 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-2-3">
-<rect x="211.0" y="149" width="32" height="81" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M216.0 159L238.0 220" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M238.0 159L216.0 220" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="211.0" y="149" width="32" height="81" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M216.0 159L238.0 220" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M238.0 159L216.0 220" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="163" y="195.08" class="math" font-size="18" >ω</text>
 <text x="173" y="187.22" class="roman" font-size="12" >0</text>
 <text x="173" y="200.22" class="roman" font-size="12" >2</text>
-<path d="M184.0 189.5L203.0 189.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M189 159L211 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 159L201 159" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 159L243 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M189 220L211 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 220L201 220" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 220L243 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M184.0 189.5L203.0 189.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M189 159L211 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 159L201 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 159L243 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M189 220L211 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 220L201 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 220L243 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-0-1">
-<rect x="211.0" y="27" width="32" height="81" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M216.0 37L238.0 98" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M238.0 37L216.0 98" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="211.0" y="27" width="32" height="81" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M216.0 37L238.0 98" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M238.0 37L216.0 98" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="163" y="73.08" class="math" font-size="18" >ω</text>
 <text x="173" y="65.22" class="roman" font-size="12" >0</text>
 <text x="173" y="78.22" class="roman" font-size="12" >2</text>
-<path d="M184.0 67.5L203.0 67.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M189 37L211 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 37L201 37" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 37L243 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M189 98L211 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M192 98L201 98" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M211 98L243 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M184.0 67.5L203.0 67.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M189 37L211 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 37L201 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 37L243 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M189 98L211 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M192 98L201 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M211 98L243 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
-<path d="M211 485Q211 490 219 490H219.0Q227.0 490 227.0 496Q227.0 490 235.0 490H235Q243 490 243 485" fill="none" stroke="#172331" stroke-width="1.25" stroke-linejoin="round" />
+<path d="M211 485Q211 490 219 490H219.0Q227.0 490 227.0 496Q227.0 490 235.0 490H235Q243 490 243 485" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.25" stroke-linejoin="round" />
 <text x="227.0" y="525.27" class="label" font-size="17" >级 s = 1</text>
 </g>
 <g id="stage-2">
 <g id="pair-5-7">
-<rect x="428.0" y="332" width="32" height="142" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M433.0 342L455.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M455.0 342L433.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="428.0" y="332" width="32" height="142" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M433.0 342L455.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M455.0 342L433.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="314" y="378.08" class="math" font-size="18" >ω</text>
 <text x="324" y="370.22" class="roman" font-size="12" >1</text>
 <text x="324" y="383.22" class="roman" font-size="12" >4</text>
-<path d="M335.0 372.5L420.0 372.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M406 342L428 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M409 342L418 342" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M428 342L460 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M406 464L428 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M409 464L418 464" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M428 464L460 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M335.0 372.5L420.0 372.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M406 342L428 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M409 342L418 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M428 342L460 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M406 464L428 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M409 464L418 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M428 464L460 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-4-6">
-<rect x="366.0" y="271" width="32" height="142" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M371.0 281L393.0 403" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M393.0 281L371.0 403" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="366.0" y="271" width="32" height="142" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M371.0 281L393.0 403" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M393.0 281L371.0 403" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="314" y="317.08" class="math" font-size="18" >ω</text>
 <text x="324" y="309.22" class="roman" font-size="12" >0</text>
 <text x="324" y="322.22" class="roman" font-size="12" >4</text>
-<path d="M335.0 311.5L358.0 311.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M344 281L366 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M347 281L356 281" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M366 281L398 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M344 403L366 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M347 403L356 403" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M366 403L398 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M335.0 311.5L358.0 311.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M344 281L366 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M347 281L356 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M366 281L398 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M344 403L366 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M347 403L356 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M366 403L398 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-1-3">
-<rect x="428.0" y="88" width="32" height="142" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M433.0 98L455.0 220" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M455.0 98L433.0 220" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="428.0" y="88" width="32" height="142" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M433.0 98L455.0 220" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M455.0 98L433.0 220" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="314" y="134.08" class="math" font-size="18" >ω</text>
 <text x="324" y="126.22" class="roman" font-size="12" >1</text>
 <text x="324" y="139.22" class="roman" font-size="12" >4</text>
-<path d="M335.0 128.5L420.0 128.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M406 98L428 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M409 98L418 98" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M428 98L460 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M406 220L428 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M409 220L418 220" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M428 220L460 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M335.0 128.5L420.0 128.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M406 98L428 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M409 98L418 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M428 98L460 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M406 220L428 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M409 220L418 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M428 220L460 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-0-2">
-<rect x="366.0" y="27" width="32" height="142" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M371.0 37L393.0 159" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M393.0 37L371.0 159" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="366.0" y="27" width="32" height="142" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M371.0 37L393.0 159" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M393.0 37L371.0 159" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="314" y="73.08" class="math" font-size="18" >ω</text>
 <text x="324" y="65.22" class="roman" font-size="12" >0</text>
 <text x="324" y="78.22" class="roman" font-size="12" >4</text>
-<path d="M335.0 67.5L358.0 67.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M344 37L366 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M347 37L356 37" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M366 37L398 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M344 159L366 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M347 159L356 159" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M366 159L398 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M335.0 67.5L358.0 67.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M344 37L366 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M347 37L356 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M366 37L398 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M344 159L366 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M347 159L356 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M366 159L398 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
-<path d="M366 485Q366 490 374 490H405.0Q413.0 490 413.0 496Q413.0 490 421.0 490H452Q460 490 460 485" fill="none" stroke="#172331" stroke-width="1.25" stroke-linejoin="round" />
+<path d="M366 485Q366 490 374 490H405.0Q413.0 490 413.0 496Q413.0 490 421.0 490H452Q460 490 460 485" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.25" stroke-linejoin="round" />
 <text x="413.0" y="525.27" class="label" font-size="17" >级 s = 2</text>
 </g>
 <g id="stage-3">
 <g id="pair-3-7">
-<rect x="748.0" y="210" width="32" height="264" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M753.0 220L775.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M775.0 220L753.0 464" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="748.0" y="210" width="32" height="264" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M753.0 220L775.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M775.0 220L753.0 464" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="504" y="439.08" class="math" font-size="18" >ω</text>
 <text x="514" y="431.22" class="roman" font-size="12" >3</text>
 <text x="514" y="444.22" class="roman" font-size="12" >8</text>
-<path d="M525.0 433.5L740.0 433.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M726 220L748 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M729 220L738 220" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M748 220L780 220" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M726 464L748 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M729 464L738 464" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M748 464L780 464" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M525.0 433.5L740.0 433.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M726 220L748 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M729 220L738 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M748 220L780 220" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M726 464L748 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M729 464L738 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M748 464L780 464" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-2-6">
-<rect x="688.0" y="149" width="32" height="264" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M693.0 159L715.0 403" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M715.0 159L693.0 403" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="688.0" y="149" width="32" height="264" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M693.0 159L715.0 403" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M715.0 159L693.0 403" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="504" y="378.08" class="math" font-size="18" >ω</text>
 <text x="514" y="370.22" class="roman" font-size="12" >2</text>
 <text x="514" y="383.22" class="roman" font-size="12" >8</text>
-<path d="M525.0 372.5L680.0 372.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M666 159L688 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M669 159L678 159" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M688 159L720 159" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M666 403L688 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M669 403L678 403" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M688 403L720 403" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M525.0 372.5L680.0 372.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M666 159L688 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M669 159L678 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M688 159L720 159" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M666 403L688 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M669 403L678 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M688 403L720 403" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-1-5">
-<rect x="628.0" y="88" width="32" height="264" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M633.0 98L655.0 342" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M655.0 98L633.0 342" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="628.0" y="88" width="32" height="264" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M633.0 98L655.0 342" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M655.0 98L633.0 342" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="504" y="317.08" class="math" font-size="18" >ω</text>
 <text x="514" y="309.22" class="roman" font-size="12" >1</text>
 <text x="514" y="322.22" class="roman" font-size="12" >8</text>
-<path d="M525.0 311.5L620.0 311.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M606 98L628 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M609 98L618 98" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M628 98L660 98" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M606 342L628 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M609 342L618 342" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M628 342L660 342" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M525.0 311.5L620.0 311.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M606 98L628 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M609 98L618 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M628 98L660 98" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M606 342L628 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M609 342L618 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M628 342L660 342" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
 <g id="pair-0-4">
-<rect x="568.0" y="27" width="32" height="264" fill="#ffe6b8" stroke="#d18839" stroke-width="1.1"/>
-<path d="M573.0 37L595.0 281" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
-<path d="M595.0 37L573.0 281" fill="none" stroke="#77542c" stroke-width="0.94" stroke-linejoin="round" />
+<rect x="568.0" y="27" width="32" height="264" fill="var(--cffe6b8,#ffe6b8)" stroke="var(--cd18839,#d18839)" stroke-width="1.1"/>
+<path d="M573.0 37L595.0 281" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
+<path d="M595.0 37L573.0 281" fill="none" stroke="var(--c77542c,#77542c)" stroke-width="0.94" stroke-linejoin="round" />
 <text x="504" y="256.08" class="math" font-size="18" >ω</text>
 <text x="514" y="248.22" class="roman" font-size="12" >0</text>
 <text x="514" y="261.22" class="roman" font-size="12" >8</text>
-<path d="M525.0 250.5L560.0 250.5" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M546 37L568 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M549 37L558 37" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M568 37L600 37" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M546 281L568 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
-<path d="M549 281L558 281" fill="none" stroke="#172331" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
-<path d="M568 281L600 281" fill="none" stroke="#172331" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M525.0 250.5L560.0 250.5" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M546 37L568 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M549 37L558 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M568 37L600 37" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M546 281L568 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M549 281L558 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.35" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M568 281L600 281" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.2" stroke-linejoin="round" />
 </g>
-<path d="M568 485Q568 490 576 490H666.0Q674.0 490 674.0 496Q674.0 490 682.0 490H772Q780 490 780 485" fill="none" stroke="#172331" stroke-width="1.25" stroke-linejoin="round" />
+<path d="M568 485Q568 490 576 490H666.0Q674.0 490 674.0 496Q674.0 490 682.0 490H772Q780 490 780 485" fill="none" stroke="var(--c172331,#172331)" stroke-width="1.25" stroke-linejoin="round" />
 <text x="674.0" y="525.27" class="label" font-size="17" >级 s = 3</text>
 </g>
 </svg>

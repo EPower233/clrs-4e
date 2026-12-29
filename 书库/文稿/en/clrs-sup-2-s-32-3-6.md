@@ -2,6 +2,8 @@
 
 Source page 713 · [中文](../zh/clrs-sup-2-s-32-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-32-3.md#b64)
+
 <a id="b0"></a>
 
 As in the solution to [Exercise 32.1-4](clrs-32-1.md#b13), decompose the pattern P as $P_1\diamond P_2\allowbreak\diamond P_3\diamond\ldots\diamond P_k$. Look for the first occurrence of P<sub>1</sub> in the text. If found, start looking for the first occurrence of P<sub>2</sub> after the end of the first occurrence of P<sub>1</sub>. If P<sub>2</sub> is found, start looking for the first occurrence of P<sub>3</sub> after the end of the first occurrence of P<sub>2</sub>, and so on.

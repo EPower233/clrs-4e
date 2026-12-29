@@ -2,6 +2,8 @@
 
 Source page 514 · [中文](../zh/clrs-sup-2-s-20-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-20-4.md#b18)
+
 <a id="b0"></a>
 
 The depth-first search produces the following discovery and finish times:

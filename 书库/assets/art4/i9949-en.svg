@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="273" viewBox="0 0 890 273" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">The two branches of interval search</title>
+<desc id="desc">The dashed line marks x.left.max. In (a) all left intervals precede i. In (b), if the left subtree misses i, all right intervals lie to its right.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12edge" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--edge)"/></marker></defs>
+<path d="M22 210L361 210" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12edge)"/>
+<path d="M196 22L196 210" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="196" y="247.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M442 210L859 210" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12edge)"/>
+<path d="M710 22L710 210" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="655" y="247.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M51 172L142 172" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 164L51 180" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 164L142 180" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96.5" y="159.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--teal)" class="math">i′</text>
+<path d="M106 131L196 131" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 123L106 139" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 123L196 139" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="151" y="118.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--teal)" class="math">i′</text>
+<path d="M235 172L341 172" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M235 164L235 180" fill="none" stroke="var(--blue)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M341 164L341 180" fill="none" stroke="var(--blue)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288" y="159.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--blue)" class="math">i</text>
+<path d="M476 172L566 172" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476 164L476 180" fill="none" stroke="var(--blue)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M566 164L566 180" fill="none" stroke="var(--blue)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="521" y="159.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--blue)" class="math">i</text>
+<path d="M601 172L710 172" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 164L601 180" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M710 164L710 180" fill="none" stroke="var(--teal)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="655.5" y="159.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--teal)" class="math">i′</text>
+<path d="M610 131L685 131" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 123L610 139" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M685 123L685 139" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="647.5" y="118.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--purple)" class="math">i″</text>
+<path d="M617 90L750 90" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M617 82L617 98" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 82L750 98" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="683.5" y="77.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--purple)" class="math">i″</text>
+<path d="M747 49L833 49" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M747 41L747 57" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M833 41L833 57" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="36.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--purple)" class="math">i″</text>
+</svg>

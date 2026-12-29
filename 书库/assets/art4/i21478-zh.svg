@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="271" viewBox="0 0 826 271" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 B.7  二叉树与严格二叉树</title>
+<desc id="desc">前两棵树的区别是 5 分别为 7 的左孩子和右孩子。第三棵树用 8 个方形叶结点补齐第一棵树所有缺失的孩子。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M142 36L72 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 36L212 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 86L36 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 86L108 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 86L176 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 136L72 186" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="142" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="142" y="41.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">3</text>
+<circle cx="72" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="72" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">2</text>
+<circle cx="212" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="212" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">7</text>
+<circle cx="36" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="36" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">4</text>
+<circle cx="108" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="108" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">1</text>
+<circle cx="176" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="176" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">5</text>
+<circle cx="72" cy="186" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="72" y="191.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">6</text>
+<text x="142" y="253.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M394 36L324 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M394 36L464 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 86L288 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 86L360 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M464 86L500 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 136L324 186" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="394" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="394" y="41.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">3</text>
+<circle cx="324" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="324" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">2</text>
+<circle cx="464" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="464" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">7</text>
+<circle cx="288" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="288" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">4</text>
+<circle cx="360" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="360" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">1</text>
+<circle cx="500" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="500" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">5</text>
+<circle cx="324" cy="186" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="324" y="191.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">6</text>
+<text x="394" y="253.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M675 36L605 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675 36L745 86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M605 86L569 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M605 86L641 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M745 86L709 136" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641 136L605 186" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569 136L550 167" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="543" y="160" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M569 136L588 167" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="581" y="160" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M641 136L660 167" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="653" y="160" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M605 186L586 217" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="579" y="210" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M605 186L624 217" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="617" y="210" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M709 136L690 167" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="683" y="160" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M709 136L728 167" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="721" y="160" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M745 86L764 117" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="757" y="110" width="14" height="14" rx="0.5" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.5"/>
+<circle cx="675" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="675" y="41.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">3</text>
+<circle cx="605" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="605" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">2</text>
+<circle cx="745" cy="86" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="745" y="91.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">7</text>
+<circle cx="569" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="569" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">4</text>
+<circle cx="641" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="641" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">1</text>
+<circle cx="709" cy="136" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="709" y="141.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">5</text>
+<circle cx="605" cy="186" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="605" y="191.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">6</text>
+<text x="675" y="253.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(c)</text>
+</svg>

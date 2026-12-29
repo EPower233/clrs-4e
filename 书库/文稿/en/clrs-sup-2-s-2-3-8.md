@@ -2,6 +2,8 @@
 
 Source pages 38–39 · [中文](../zh/clrs-sup-2-s-2-3-8.md) · [目录](../目录.md)
 
+[Question](clrs-2-3.md#b62)
+
 <a id="b0"></a>
 
 The following algorithm solves the problem. First, observe that since S is a set, if x/2 ∈ S, then x/2 appears just once, and so it cannot be a solution. Therefore, if x/2 ∈ S, first remove it from S. Then do the following:

@@ -2,6 +2,8 @@
 
 Source pages 482–495 · [中文](../zh/clrs-14-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-14-2.md#b0) · [Manual](clrs-sup-2-l-14-2.md#b0)
+
 参校 · 中文第 3 版 · 15.1 钢条切割 · 第 218 页
 
 <a id="b0"></a>
@@ -42,7 +44,7 @@ $$
 
 <a id="b8"></a>
 
-![Figure 14.2 The 8 possible ways of cutting up a rod of length 4. Above each piece is th…](../../assets/clrs/i7994.jpg)
+![Figure 14.2 · Eight ways to cut a rod of length 4](../../assets/art4/i7994-en.svg)
 
 <a id="b9"></a>
 
@@ -167,7 +169,7 @@ In retrospect, this exponential running time is not so surprising. CUT-ROD expli
 
 <a id="b32"></a>
 
-![Figure 14.3 The recursion tree showing recursive calls resulting from a call CUT-ROD(p,…](../../assets/clrs/i8013.jpg)
+![Figure 14.3 · Recursion tree for CUT-ROD(p, 4)](../../assets/art4/i8013-en.svg)
 
 <a id="b33"></a>
 
@@ -262,7 +264,7 @@ The bottom-up and top-down versions have the same asymptotic running time. The r
 
 <a id="b49"></a>
 
-![Figure 14.4 The subproblem graph for the rod-cutting problem with n = 4. The vertex lab…](../../assets/clrs/i8025.jpg)
+![Figure 14.4 · Rod-cutting subproblem graph](../../assets/art4/i8025-en.svg)
 
 <a id="b50"></a>
 
@@ -349,34 +351,34 @@ PRINT-CUT-ROD-SOLUTION(p, n)
 
 <strong>14.1-1</strong> Show that equation (14.4) follows from equation (14.3) and the initial condition <em>T</em>(0) = 1.
 
-[答案](clrs-sup-3-s-14-1-1.md#b0) · [手册](clrs-sup-2-s-14-1-1.md#b0)
+[Solution](clrs-sup-3-s-14-1-1.md#b0) · [Manual](clrs-sup-2-s-14-1-1.md#b0)
 
 <a id="b66"></a>
 
 <strong>14.1-2</strong> Show, by means of a counterexample, that the following “greedy” strategy does not always determine an optimal way to cut rods. Define the <strong><em>density</em></strong> of a rod of length <em>i</em> to be <em>p</em><sub><em>i</em></sub>/<em>i</em>, that is, its value per inch. The greedy strategy for a rod of length <em>n</em> cuts off a first piece of length <em>i</em>, where 1 ≤ <em>i</em> ≤ <em>n</em>, having maximum density. It then continues by applying the greedy strategy to the remaining piece of length <em>n</em> − <em>i</em>.
 
-[答案](clrs-sup-3-s-14-1-2.md#b0) · [手册](clrs-sup-2-s-14-1-2.md#b0)
+[Solution](clrs-sup-3-s-14-1-2.md#b0) · [Manual](clrs-sup-2-s-14-1-2.md#b0)
 
 <a id="b67"></a>
 
 <strong>14.1-3</strong> Consider a modification of the rod-cutting problem in which, in addition to a price <em>p</em><sub><em>i</em></sub> for each rod, each cut incurs a fixed cost of <em>c</em>. The revenue associated with a solution is now the sum of the prices of the pieces minus the costs of making the cuts. Give a dynamic-programming algorithm to solve this modified problem.
 
-[答案](clrs-sup-3-s-14-1-3.md#b0) · [手册](clrs-sup-2-s-14-1-3.md#b0)
+[Solution](clrs-sup-3-s-14-1-3.md#b0) · [Manual](clrs-sup-2-s-14-1-3.md#b0)
 
 <a id="b68"></a>
 
 <strong>14.1-4</strong> Modify CUT-ROD and MEMOIZED-CUT-ROD-AUX so that their <strong>for</strong> loops go up to only ⌊<em>n</em>/2⌋, rather than up to <em>n</em>. What other changes to the procedures do you need to make? How are their running times affected?
 
-[答案](clrs-sup-3-s-14-1-4.md#b0) · [手册](clrs-sup-2-s-14-1-4.md#b0)
+[Solution](clrs-sup-3-s-14-1-4.md#b0) · [Manual](clrs-sup-2-s-14-1-4.md#b0)
 
 <a id="b69"></a>
 
 <strong>14.1-5</strong> Modify MEMOIZED-CUT-ROD to return not only the value but the actual solution.
 
-[答案](clrs-sup-3-s-14-1-5.md#b0) · [手册](clrs-sup-2-s-14-1-5.md#b0)
+[Solution](clrs-sup-3-s-14-1-5.md#b0) · [Manual](clrs-sup-2-s-14-1-5.md#b0)
 
 <a id="b70"></a>
 
 <strong>14.1-6</strong> The Fibonacci numbers are defined by recurrence (3.31) on page 69. Give an <em>O</em>(<em>n</em>)-time dynamic-programming algorithm to compute the <em>n</em>th Fibonacci number. Draw the subproblem graph. How many vertices and edges does the graph contain?
 
-[答案](clrs-sup-3-s-14-1-6.md#b0) · [手册](clrs-sup-2-s-14-1-6.md#b0)
+[Solution](clrs-sup-3-s-14-1-6.md#b0) · [Manual](clrs-sup-2-s-14-1-6.md#b0)

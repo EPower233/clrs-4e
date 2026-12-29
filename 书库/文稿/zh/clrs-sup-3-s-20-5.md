@@ -2,6 +2,8 @@
 
 原版第 304 页 · [English](../en/clrs-sup-3-s-20-5.md) · [目录](../目录.md)
 
+[原题](clrs-20-problems.md#b26)
+
 <a id="b0"></a>
 
 使用邻接表，但为每个顶点增加两个属性。v.number 表示从 1 开始计数时顶点 v 的插入次序，v.newest = max {u.number: (u, v) ∈ E} 表示 v 最新邻接顶点的 number 值（若 v 没有邻接顶点，则为 `NIL`）。
@@ -14,22 +16,10 @@
 
 为分析 `INSERT` 的摊还代价，采用势函数 Φ(G) = 3 |V | − |E|。其初值为 0，且由于 |E| &lt; 3 |V |，它永远不会为负，因而是有效的势函数。设 G<sub>i</sub> 为第 i 次操作后的图。若第 i 次操作为 `NEWEST-NEIGHBOR`，则 c<sub>i</sub> = O(1) 且 G<sub>i</sub> = G<sub>i −1</sub>，从而 Φ(G<sub>i</sub>) = Φ(G<sub>i −1</sub>)。此时摊还代价为
 
-<a id="b3"></a>
+<a id="b3"></a><a id="b4"></a><a id="b5"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Phi(G_{i})-\Phi(G_{i-1})
-$$
-
-<a id="b4"></a>
-
-$$
-= c_{i}
-$$
-
-<a id="b5"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(G_{i})-\Phi(G_{i-1})\\&= c_{i}\\&= O(1).\end{aligned}
 $$
 
 <a id="b6"></a>

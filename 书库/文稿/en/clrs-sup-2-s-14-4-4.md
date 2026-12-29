@@ -2,6 +2,8 @@
 
 Source pages 355–356 · [中文](../zh/clrs-sup-2-s-14-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-14-4.md#b40)
+
 <a id="b0"></a>
 
 > <strong><em>This solution is also posted publicly</em></strong>
@@ -54,13 +56,9 @@ We can thus do away with the c table as follows:
 
 - Initialize a to all 0 and compute the entries from left to right.
 
-<a id="b13"></a>
+<a id="b13"></a><a id="b14"></a>
 
-- Note that the three values needed to compute c\[i, j\] for j &gt; 1 are in a\[0\] =
-
-<a id="b14"></a>
-
-c\[i, j − 1\], a\[j − 1\] = c\[i − 1, j − 1\], and a\[j\] = c\[i − 1, j\].
+- Note that the three values needed to compute c\[i, j\] for j &gt; 1 are in a\[0\] = c\[i, j − 1\], a\[j − 1\] = c\[i − 1, j − 1\], and a\[j\] = c\[i − 1, j\].
 
 <a id="b15"></a>
 

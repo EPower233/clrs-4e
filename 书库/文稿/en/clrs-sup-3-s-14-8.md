@@ -2,6 +2,8 @@
 
 Source pages 206–209 · [中文](../zh/clrs-sup-3-s-14-8.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b42)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Let us set up a recurrence for the number of valid seams as a function of m. Suppose we are in the process of carving out a seam row by row, starting from the first row. Let the last pixel carved out be A\[i, j\]. How many choices do we have for the pixel in row i + 1 such that the pixel continues the seam? If the last pixel A\[i, j\] is in the first or last column (j = 1 or j = n), then there are two choices for the next pixel. When j = 1, the two choices for the next pixel are A\[i + 1, j\] and A\[i + 1, j + 1\]. When j = n, the two choices for the next pixel are A\[i + 1, j − 1\] and A\[i + 1, j\]. Otherwise—when the last pixel is not in the first or last column—there are three choices for the next pixel: A\[i + 1, j − 1\], A\[i + 1, j\], and A\[i + 1, j + 1\]. Thus, for a general pixel A\[i, j\], there are at least two possible choices for a pixel p in the next row such that p continues a seam ending in A\[i, j\]. Let T(i) denote the number of possible seams from row 1 to row i. Then, we have T(1) = n (since the seam can start at any column in row 1) and T(i) ≥ 2T(i − 1) for i &gt; 1.

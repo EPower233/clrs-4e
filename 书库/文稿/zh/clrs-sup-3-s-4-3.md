@@ -2,6 +2,8 @@
 
 原版第 47–49 页 · [English](../en/clrs-sup-3-s-4-3.md) · [目录](../目录.md)
 
+[原题](clrs-4-problems.md#b20)
+
 <a id="b0"></a>
 
 a. 由于 m = lg n，故也有 n = 2<sup>m</sup>。递归式变为 T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m)。写成关于 S(m) 的递归式，得到
@@ -26,7 +28,7 @@ d. 递归树如下图所示。
 
 <a id="b5"></a>
 
-![Diagram from Solution to Problem 4-3](../../assets/supfig/c143.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c143-zh.svg)
 
 <a id="b6"></a>
 

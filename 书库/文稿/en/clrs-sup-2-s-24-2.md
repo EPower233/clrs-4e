@@ -2,6 +2,8 @@
 
 Source pages 625–626 · [中文](../zh/clrs-sup-2-s-24-2.md) · [目录](../目录.md)
 
+[Question](clrs-24-problems.md#b7)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The idea is to use a maximum-flow algorithm to find a maximum bipartite matching that selects the edges to use in a minimum path cover. We must show how to formulate the max-flow problem and how to construct the path cover from the resulting matching, and we must prove that the algorithm indeed finds a minimum path cover.

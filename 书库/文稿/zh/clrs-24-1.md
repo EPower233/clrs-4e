@@ -2,6 +2,8 @@
 
 原版第 870–876 页 · [English](../en/clrs-24-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-24-2.md#b0) · [手册](clrs-sup-2-l-24-2.md#b0)
+
 参校 · 中文第 3 版 · 26.1 流网络 · 第 428 页
 
 <a id="b0"></a>
@@ -18,7 +20,7 @@
 
 <a id="b3"></a>
 
-![Figure 24.1 (a) A flow network G = (V, E) for the Lucky Puck Company’s trucking problem…](../../assets/clrs/i13441.jpg)
+![图 24.1　运输网络及其流量](../../assets/art4/i13441-zh.svg)
 
 <a id="b4"></a>
 
@@ -82,7 +84,7 @@ $$
 
 <a id="b18"></a>
 
-![Figure 24.2 Converting a network with antiparallel edges to an equivalent one with no](../../assets/clrs/i13452.jpg)
+![图 24.2　反向平行边的转换](../../assets/art4/i13452-zh.svg)
 
 <a id="b19"></a>
 

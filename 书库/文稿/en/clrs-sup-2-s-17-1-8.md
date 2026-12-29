@@ -2,6 +2,8 @@
 
 Source pages 454–455 · [中文](../zh/clrs-sup-2-s-17-1-8.md) · [目录](../目录.md)
 
+[Question](clrs-17-1.md#b45)
+
 <a id="b0"></a>
 
 Start by using an O(n lg n)-time algorithm to sort the endpoints of the chords according to the angles at which they intersect the circle, relative to the positive x-axis that starts at the circle’s center. Then go around the circle, starting from the rightmost point on the circle until arriving back at the starting point. (Either direction works; assume counterclockwise.) The trip around the circle encounters both endpoints of each chord. Number the chords according to the first time the trip encounters an endpoint of the chord. Call the first endpoint encountered of the ith chord a<sub>i</sub>, and call the second endpoint encountered of this chord b<sub>i</sub>. Two chords i and j, where i &lt; j, intersect if and only if their endpoints are encountered in the order a<sub>i</sub> a<sub>j</sub> b<sub>i</sub> b<sub>j</sub>.

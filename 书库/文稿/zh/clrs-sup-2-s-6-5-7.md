@@ -2,6 +2,8 @@
 
 原版第 144 页 · [English](../en/clrs-sup-2-s-6-5-7.md) · [目录](../目录.md)
 
+[原题](clrs-6-5.md#b29)
+
 <a id="b0"></a>
 
 <strong>初始化：</strong> 调用 `MAX-HEAP-INCREASE-KEY` 时，子数组 A\[1: A.heap-size\] 满足最大堆性质，因此此时循环不变式的三个部分都成立。假设相应结点存在，增大 A\[i\].key 不会改变 A\[`PARENT`(i)\].key 与 A\[`LEFT`(i)\].key 之间的关系，也不会改变 A\[`PARENT`(i)\].key 与 A\[`RIGHT`(i)\].key 之间的关系。增大 A\[i\].key 可能导致进入循环第一次迭代时，A\[i\].key 大于 A\[`PARENT`(i)\].key。

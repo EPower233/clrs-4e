@@ -2,6 +2,8 @@
 
 Source pages 608–622 · [中文](../zh/clrs-16-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-16-5.md#b0) · [Manual](clrs-sup-2-l-16-5.md#b0)
+
 参校 · 中文第 3 版 · 17.4 动态表 · 第 278 页
 
 <a id="b0"></a>
@@ -155,7 +157,7 @@ $$
 
 <a id="b31"></a>
 
-![Figure 16.4 The effect of a sequence of n TABLE-INSERT operations on the number numi of](../../assets/clrs/i9309.jpg)
+![Figure 16.4 · Successive insertions in a dynamic table](../../assets/art4/i9309-en.svg)
 
 <a id="b32"></a>
 
@@ -237,7 +239,9 @@ Likewise, when <em>α</em> &lt; 1/2, each call of TABLE-INSERT should decrease t
 
 <a id="b51"></a>
 
-Φ(<em>T</em>) = <em>T</em>.<em>size</em>/2 − <em>T</em>.<em>num</em>
+$$
+\Phi(T)=\frac{T.\mathit{size}}2-T.\mathit{num}
+$$
 
 <a id="b52"></a>
 
@@ -279,7 +283,7 @@ In each of these cases, the actual cost <em>c</em><sub><em>i</em></sub> of the <
 
 <a id="b61"></a>
 
-![Figure 16.6 The effect of a sequence of n TABLE-INSERT and TABLE-DELETE operations](../../assets/clrs/i9325.jpg)
+![Figure 16.6 · Insertions and deletions in a dynamic table](../../assets/art4/i9325-en.svg)
 
 <a id="b62"></a>
 
@@ -357,29 +361,31 @@ In summary, since the amortized cost of each operation is bounded above by a con
 
 <strong>16.4-1</strong> Using the potential method, analyze the amortized cost of the first table insertion.
 
-[答案](clrs-sup-3-s-16-4-1.md#b0) · [手册](clrs-sup-2-s-16-4-1.md#b0)
+[Solution](clrs-sup-3-s-16-4-1.md#b0) · [Manual](clrs-sup-2-s-16-4-1.md#b0)
 
 <a id="b79"></a>
 
 <strong>16.4-2</strong> You wish to implement a dynamic, open-address hash table. Why might you consider the table to be full when its load factor reaches some value <em>α</em> that is strictly less than 1? Describe briefly how to make insertion into a dynamic, open-address hash table run in such a way that the expected value of the amortized cost per insertion is <em>O</em>(1). Why is the expected value of the actual cost per insertion not necessarily <em>O</em>(1) for all insertions?
 
-[答案](clrs-sup-3-s-16-4-2.md#b0) · [手册](clrs-sup-2-s-16-4-2.md#b0)
+[Solution](clrs-sup-3-s-16-4-2.md#b0) · [Manual](clrs-sup-2-s-16-4-2.md#b0)
 
 <a id="b80"></a>
 
 <strong>16.4-3</strong> Discuss how to use the accounting method to analyze both the insertion and deletion operations, assuming that the table doubles in size when its load factor exceeds 1 and the table halves in size when its load factor goes below 1/4.
 
-[答案](clrs-sup-3-s-16-4-3.md#b0) · [手册](clrs-sup-2-s-16-4-3.md#b0)
+[Solution](clrs-sup-3-s-16-4-3.md#b0) · [Manual](clrs-sup-2-s-16-4-3.md#b0)
 
 <a id="b81"></a>
 
 <strong>16.4-4</strong> Suppose that instead of contracting a table by halving its size when its load factor drops below 1/4, you contract the table by multiplying its size by 2/3 when its load factor drops below 1/3. Using the potential function
 
-[答案](clrs-sup-3-s-16-4-4.md#b0) · [手册](clrs-sup-2-s-16-4-4.md#b0)
+[Solution](clrs-sup-3-s-16-4-4.md#b0) · [Manual](clrs-sup-2-s-16-4-4.md#b0)
 
 <a id="b82"></a>
 
-Φ(<em>T</em>) = |2(<em>T</em>.<em>num</em> − <em>T</em>.<em>size</em>/2)|,
+$$
+\Phi(T)=\left|2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)\right|,
+$$
 
 <a id="b83"></a>
 

@@ -1,56 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1107" height="528" viewBox="0 0 1107 528" role="img" aria-labelledby="head detail">
-<title id="head">Figure 8.1 · Insertion sort on three elements</title><desc id="detail">Highlighted path for 6, 8, 5. The final permutation is ⟨3,1,2⟩.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 8.1 · Insertion sort on three elements</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--cef8725:#fba150;--c171a20:#e4edf6;--cabdff7:#203f58;--c118dc4:#6dc2ed;--cfce3b3:#543c24;--ccf7d39:#edaf6a;}}</style><desc id="detail">Highlighted path for 6, 8, 5. The final permutation is ⟨3,1,2⟩.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
 <defs></defs>
-<rect width="1107" height="528" fill="#fff"/>
-<path d="M503.98 76.5 L322.02 169.5" fill="none" stroke="#ef8725" stroke-width="16" data-active="l"/>
-<path d="M503.98 76.5 L322.02 169.5" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="l"/>
+
+<path d="M503.98 76.5 L322.02 169.5" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="16" data-active="l"/>
+<path d="M503.98 76.5 L322.02 169.5" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="l"/>
 <text x="396.62" y="100.84" class="roman" font-size="30" data-branch="l">≤</text>
-<path d="M592.02 76.5 L773.98 169.5" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="r"/>
+<path d="M592.02 76.5 L773.98 169.5" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="r"/>
 <text x="699.38" y="100.84" class="roman" font-size="30" data-branch="r">&gt;</text>
-<path d="M243.68 218.17 L136.35 300" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="ll"/>
+<path d="M243.68 218.17 L136.35 300" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="ll"/>
 <text x="168.19" y="240.35" class="roman" font-size="30" data-branch="ll">≤</text>
-<path d="M305.57 219.98 L386.43 302.02" fill="none" stroke="#ef8725" stroke-width="16" data-active="lr"/>
-<path d="M305.57 219.98 L386.43 302.02" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="lr"/>
+<path d="M305.57 219.98 L386.43 302.02" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="16" data-active="lr"/>
+<path d="M305.57 219.98 L386.43 302.02" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="lr"/>
 <text x="371.64" y="245.63" class="roman" font-size="30" data-branch="lr">&gt;</text>
-<path d="M783.68 218.17 L676.35 300" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="rl"/>
+<path d="M783.68 218.17 L676.35 300" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="rl"/>
 <text x="708.19" y="240.35" class="roman" font-size="30" data-branch="rl">≤</text>
-<path d="M838.82 221.31 L895.18 300.69" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="rr"/>
+<path d="M838.82 221.31 L895.18 300.69" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="rr"/>
 <text x="896.35" y="250.06" class="roman" font-size="30" data-branch="rr">&gt;</text>
-<path d="M388.18 358.36 L309.31 445" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="lrl"/>
+<path d="M388.18 358.36 L309.31 445" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="lrl"/>
 <text x="322.12" y="387.35" class="roman" font-size="30" data-branch="lrl">≤</text>
-<path d="M439.82 358.36 L518.69 445" fill="none" stroke="#ef8725" stroke-width="16" data-active="lrr"/>
-<path d="M439.82 358.36 L518.69 445" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="lrr"/>
+<path d="M439.82 358.36 L518.69 445" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="16" data-active="lrr"/>
+<path d="M439.82 358.36 L518.69 445" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="lrr"/>
 <text x="505.88" y="387.35" class="roman" font-size="30" data-branch="lrr">&gt;</text>
-<path d="M896.64 359.55 L840.66 445" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="rrl"/>
+<path d="M896.64 359.55 L840.66 445" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="rrl"/>
 <text x="838.54" y="392.44" class="roman" font-size="30" data-branch="rrl">≤</text>
-<path d="M935.17 359.58 L990.55 445" fill="none" stroke="#171a20" stroke-width="2.4" data-edge="rrr"/>
+<path d="M935.17 359.58 L990.55 445" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.4" data-edge="rrr"/>
 <text x="993.07" y="392.61" class="roman" font-size="30" data-branch="rrr">&gt;</text>
-<ellipse cx="548" cy="54" rx="64" ry="31" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-node="o"/>
+<ellipse cx="548" cy="54" rx="64" ry="31" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-node="o"/>
 <text x="548" y="64.23" class="roman" font-size="31" data-value="o">1:2</text>
-<ellipse cx="278" cy="192" rx="64" ry="31" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-node="l"/>
+<ellipse cx="278" cy="192" rx="64" ry="31" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-node="l"/>
 <text x="278" y="202.23" class="roman" font-size="31" data-value="l">2:3</text>
-<ellipse cx="818" cy="192" rx="64" ry="31" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-node="r"/>
+<ellipse cx="818" cy="192" rx="64" ry="31" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-node="r"/>
 <text x="818" y="202.23" class="roman" font-size="31" data-value="r">1:3</text>
-<rect x="22" y="300" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="ll"/>
+<rect x="22" y="300" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="ll"/>
 <text x="97" y="340.23" class="roman" font-size="31" data-value="ll">⟨1,2,3⟩</text>
-<ellipse cx="414" cy="330" rx="64" ry="31" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-node="lr"/>
+<ellipse cx="414" cy="330" rx="64" ry="31" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-node="lr"/>
 <text x="414" y="340.23" class="roman" font-size="31" data-value="lr">1:3</text>
-<rect x="562" y="300" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="rl"/>
+<rect x="562" y="300" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="rl"/>
 <text x="637" y="340.23" class="roman" font-size="31" data-value="rl">⟨2,1,3⟩</text>
-<ellipse cx="916" cy="330" rx="64" ry="31" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-node="rr"/>
+<ellipse cx="916" cy="330" rx="64" ry="31" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-node="rr"/>
 <text x="916" y="340.23" class="roman" font-size="31" data-value="rr">2:3</text>
-<rect x="207" y="445" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="lrl"/>
+<rect x="207" y="445" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="lrl"/>
 <text x="282" y="485.23" class="roman" font-size="31" data-value="lrl">⟨1,3,2⟩</text>
-<rect x="471" y="445" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="lrr"/>
+<rect x="471" y="445" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="lrr"/>
 <text x="546" y="485.23" class="roman" font-size="31" data-value="lrr">⟨3,1,2⟩</text>
-<rect x="746" y="445" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="rrl"/>
+<rect x="746" y="445" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="rrl"/>
 <text x="821" y="485.23" class="roman" font-size="31" data-value="rrl">⟨2,3,1⟩</text>
-<rect x="935" y="445" width="150" height="60" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.3" rx="9" data-leaf="rrr"/>
+<rect x="935" y="445" width="150" height="60" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.3" rx="9" data-leaf="rrr"/>
 <text x="1010" y="485.23" class="roman" font-size="31" data-value="rrr">⟨3,2,1⟩</text>
 </svg>

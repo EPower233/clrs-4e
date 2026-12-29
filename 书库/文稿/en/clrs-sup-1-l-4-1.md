@@ -2,6 +2,8 @@
 
 Source pages 40–42 · [中文](../zh/clrs-sup-1-l-4-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-4.md#b0)
+
 <a id="b0"></a>
 
 Recall the divide-and-conquer paradigm, which we used for merge sort:
@@ -96,15 +98,9 @@ Some recurrences are inequalities rather than equations. <em>Example:</em> T(n) 
 
 - n × n matrix multiplication by breaking into 8 subproblems of size n/2 × n/2: T(n) = 8T(n/2) + Θ(1). Solution: T(n) = Θ(n<sup>3</sup>). \[The first printing of the fourth edition says 4 subproblems. That is an error.\]
 
-<a id="b23"></a>
+<a id="b23"></a><a id="b24"></a>
 
-- Strassen’s algorithm for n × n matrix multiplication by breaking into 7 subproblems of size n/2 × n/2: T(n) = 7T(n/2) + Θ(1). Solution: T(n) =
-
-<a id="b24"></a>
-
-$$
-\Theta (n^{\lg 7}) = O(n^{2.81}) .
-$$
+- Strassen’s algorithm for n × n matrix multiplication by breaking into 7 subproblems of size n/2 × n/2: T(n) = 7T(n/2) + Θ(1). Solution: $T(n)=\Theta(n^{\lg 7})=O(n^{2.81})$.
 
 <a id="b25"></a>
 

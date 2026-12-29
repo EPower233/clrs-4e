@@ -2,17 +2,15 @@
 
 Source pages 253–255 · [中文](../zh/clrs-sup-1-l-23-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-23-2.md#b0)
+
 <a id="b0"></a>
 
 A different dynamic-programming approach.
 
-<a id="b1"></a>
+<a id="b1"></a><a id="b2"></a>
 
-For path p = ⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>l</sub>⟩, an <strong><em>intermediate vertex</em></strong> is any vertex of p other than
-
-<a id="b2"></a>
-
-v<sub>1</sub> or v<sub>l</sub>.
+For path p = ⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>l</sub>⟩, an <strong><em>intermediate vertex</em></strong> is any vertex of p other than v<sub>1</sub> or v<sub>l</sub>.
 
 <a id="b3"></a>
 
@@ -72,10 +70,10 @@ Compute in increasing order of k:
 FLOYD-WARSHALL(W, n)
   D^{(0)} = W
   for k = 1 to n
-    let  be a new n × n matrix
+    let D^{(k)}=\left(d_{ij}^{(k)}\right) be a new n × n matrix
     for i = 1 to n
       for j = 1 to n
-        
+        d_{ij}^{(k)}=\min\left\{d_{ij}^{(k-1)},d_{ik}^{(k-1)}+d_{kj}^{(k-1)}\right\}
   return D^{(n)}
 ```
 
@@ -97,15 +95,9 @@ $$
 
 ### Computing predecessors
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a>
 
-Can compute predecessor matrix Π while computing the D matrices. Let Π<sup>(k)</sup> =
-
-<a id="b21"></a>
-
-$$
-\left(\pi_{ij}^{(k)}\right)\text{ for }k=0,1,\ldots,n.
-$$
+Can compute predecessor matrix Π while computing the D matrices. Let $\Pi^{(k)}=(\pi_{ij}^{(k)})$ for $k=0,1,\ldots,n$.
 
 <a id="b22"></a>
 
@@ -121,21 +113,13 @@ $$
 
 For k ≥ 1:
 
-<a id="b25"></a>
+<a id="b25"></a><a id="b26"></a>
 
-- If shortest path from i to j has k as an intermediate vertex, then it’s i ⇝ k ⇝ j where k ≠ j. Choose j’s predecessor to be the predecessor of j on a shortest
+- If shortest path from i to j has k as an intermediate vertex, then it’s i ⇝ k ⇝ j where k ≠ j. Choose j’s predecessor to be the predecessor of j on a shortest path from k to j with all intermediate vertices &lt; k: π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>kj</sub>.
 
-<a id="b26"></a>
+<a id="b27"></a><a id="b28"></a>
 
-path from k to j with all intermediate vertices &lt; k: π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>kj</sub>.
-
-<a id="b27"></a>
-
-- Otherwise, shortest path from i to j does not have k as an intermediate vertex. Keep the same predecessor as shortest path from i to j with all intermediate
-
-<a id="b28"></a>
-
-vertices &lt; k: π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>ij</sub>.
+- Otherwise, shortest path from i to j does not have k as an intermediate vertex. Keep the same predecessor as shortest path from i to j with all intermediate vertices &lt; k: π<sup>(k)</sup><sub>ij</sub> = π<sup>(k −1)</sup><sub>ij</sub>.
 
 <a id="b29"></a>
 
@@ -199,17 +183,17 @@ $$
 
 ```
 TRANSITIVE-CLOSURE(G, n)
-  let  be a new n × n matrix
+  let T^{(0)}=\left(t_{ij}^{(0)}\right) be a new n × n matrix
   for i = 1 to n
     for j = 1 to n
       if i == j or (i, j) ∈ G.E
         t^{(0)}_{ij} = 1
       else t^{(0)}_{ij} = 0
   for k = 1 to n
-    let  be a new n × n matrix
+    let T^{(k)}=\left(t_{ij}^{(k)}\right) be a new n × n matrix
     for i = 1 to n
       for j = 1 to n
-        
+        t_{ij}^{(k)}=t_{ij}^{(k-1)}\lor\left(t_{ik}^{(k-1)}\land t_{kj}^{(k-1)}\right)
   return T^{(n)}
 ```
 

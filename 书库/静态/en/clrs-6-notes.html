@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter notes · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-6-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-6-notes"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-6-notes">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-6-notes.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 6 · Heapsort</h2><a href="clrs-6.html">6 Heapsort</a>
+<a href="clrs-6-1.html">6.1 Heaps</a>
+<a href="clrs-6-2.html">6.2 Maintaining the heap property</a>
+<a href="clrs-6-3.html">6.3 Building a heap</a>
+<a href="clrs-6-4.html">6.4 The heapsort algorithm</a>
+<a href="clrs-6-5.html">6.5 Priority queues</a>
+<a href="clrs-6-problems.html">Problems</a>
+<a href="clrs-6-notes.html" aria-current="page">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-6-notes">← Interactive reader</a>
+<div class="meta">Chapter 6 · Heapsort · Original pages 253–254</div>
+<h1>Chapter notes</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">The heapsort algorithm was invented by Williams <a href="clrs-bibliography-451.html#b5">[456]</a>, who also described how to implement a priority queue with a heap. The BUILD-MAX-HEAP procedure was suggested by Floyd <a href="clrs-bibliography-101.html#b44">[145]</a>. Schaffer and Sedgewick <a href="clrs-bibliography-351.html#b44">[395]</a> showed that in the best case, the number of times elements move in the heap during heapsort is approximately <span class="math">(<em>n</em>/2) lg <em>n</em></span> and that the average number of moves is approximately <span class="math"><em>n</em> lg <em>n</em></span>.</p><a class="pair" href="../zh/clrs-6-notes.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">We use min-heaps to implement min-priority queues in Chapters 15, 21, and 22. Other, more complicated, data structures give better time bounds for certain min-priority queue operations. Fredman and Tarjan <a href="clrs-bibliography-151.html#b5">[156]</a> developed Fibonacci heaps, which support INSERT and DECREASE-KEY in <span class="math"><em>O</em>(1)</span> amortized time (see <a href="clrs-16.html">Chapter 16</a>). That is, the average worst-case running time for these operations is <span class="math"><em>O</em>(1)</span>. Brodal, Lagogiannis, and Tarjan <a href="clrs-bibliography-51.html#b22">[73]</a> subsequently devised strict Fibonacci heaps, which make these time bounds the actual running times. If the keys are unique and drawn from the set <span class="math">{0, 1, … , <em>n</em> – 1}</span> of nonnegative integers, van Emde Boas trees <span class="math">[440, 441]</span> support the operations INSERT, DELETE, SEARCH, MINIMUM, MAXIMUM, PREDECESSOR, and SUCCESSOR in <span class="math"><em>O</em>(lg lg <em>n</em>)</span> time.</p><a class="pair" href="../zh/clrs-6-notes.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">If the data are <span class="math"><em>b</em></span>-bit integers, and the computer memory consists of addressable <span class="math"><em>b</em></span>-bit words, Fredman and Willard <a href="clrs-bibliography-151.html#b6">[157]</a> showed how to implement MINIMUM in <span class="math"><em>O</em>(1)</span> time and INSERT and EXTRACT-MIN in <span class="math"><span class="math">O(√(lg n))</span></span> time. Thorup <a href="clrs-bibliography-401.html#b35">[436]</a> has improved the <span class="math"><span class="math">O(√(lg n))</span></span> bound to <span class="math"><em>O</em>(lg lg <em>n</em>)</span> time by using randomized hashing, requiring only linear space.</p><a class="pair" href="../zh/clrs-6-notes.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">An important special case of priority queues occurs when the sequence of EXTRACT-MIN operations is <strong><em>monotone</em></strong>, that is, the values returned by successive EXTRACT-MIN operations are monotonically increasing over time. This case arises in several important applications, such as Dijkstra’s single-source shortest-paths algorithm, which we discuss in <a href="clrs-22.html">Chapter 22</a>, and in discrete-event simulation. For Dijkstra’s algorithm it is particularly important that the DECREASE-KEY operation be implemented efficiently. For the monotone case, if the data are integers in the range 1, 2, … , <span class="math"><em>C</em></span>, Ahuja, Mehlhorn, Orlin, and Tarjan <a href="clrs-bibliography.html#b7">[8]</a> describe how to implement EXTRACT-MIN and INSERT in <span class="math"><em>O</em>(lg <em>C</em>)</span> amortized time (<a href="clrs-16.html">Chapter 16</a> presents amortized analysis) and DECREASE-KEY in <span class="math"><em>O</em>(1)</span> time, using a data structure called a radix heap. The <span class="math"><em>O</em>(lg <em>C</em>)</span> bound can be improved to <span class="math"><span class="math">O(√(lg C))</span></span> using Fibonacci heaps in conjunction with radix heaps. Cherkassky, Goldberg, and Silverstein <a href="clrs-bibliography-51.html#b39">[90]</a> further improved the bound to <span class="math"><em>O</em>(lg<sup>1/3+<em>ϵ</em></sup> <em>C</em>)</span> expected time by combining the multilevel bucketing structure of Denardo and Fox <a href="clrs-bibliography-101.html#b11">[112]</a> with the heap of Thorup mentioned earlier. Raman <a href="clrs-bibliography-351.html#b24">[375]</a> further improved these results to obtain a bound of <span class="math"><em>O</em>(min {lg<sup>1/4+<em>ϵ</em></sup> <em>C</em>, lg<sup>1/3+<em>ϵ</em></sup> <em>n</em>})</span>, for any fixed <span class="math"><em>ϵ</em> &gt; 0</span>.</p><a class="pair" href="../zh/clrs-6-notes.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">Many other variants of heaps have been proposed. Brodal <a href="clrs-bibliography-51.html#b21">[72]</a> surveys some of these developments.</p><a class="pair" href="../zh/clrs-6-notes.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-6-5.html#b10" title="Source p. 245"><sup>1</sup></a> In Python, dictionaries are implemented with hash tables.</aside><a class="pair" href="../zh/clrs-6-notes.html#b5" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-6-problems.html" rel="prev"><small>← Previous</small>Problems</a><a href="clrs-7.html" rel="next"><small>Next →</small>7 Quicksort</a></nav>
+<footer><a href="../index.html#clrs-6-notes">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

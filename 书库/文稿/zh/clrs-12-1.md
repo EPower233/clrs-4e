@@ -2,6 +2,8 @@
 
 原版第 418–423 页 · [English](../en/clrs-12-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-12-2.md#b0) · [手册](clrs-sup-2-l-12-2.md#b0)
+
 参校 · 中文第 3 版 · 12.1 什么是二叉搜索树 · 第 175 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@
 
 <a id="b1"></a>
 
-![Figure 12.1 Binary search trees. For any node x, the keys in the left subtree of x are …](../../assets/clrs/i7000.jpg)
+![图 12.1 · 同组键的两棵二叉搜索树](../../assets/art4/i7000-zh.svg)
 
 <a id="b2"></a>
 

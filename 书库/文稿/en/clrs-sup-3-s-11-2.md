@@ -2,6 +2,8 @@
 
 Source pages 147–148 · [中文](../zh/clrs-sup-3-s-11-2.md) · [目录](../目录.md)
 
+[Question](clrs-11-problems.md#b7)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Store the n elements in an array. Preprocess by using an in-place sorting algorithm to sort the elements in the array. Either insertion sort or heapsort works for preprocessing. Then, `SEARCH` is just binary search, taking O(lg n) worst-case time.

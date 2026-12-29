@@ -2,6 +2,8 @@
 
 Source pages 553–563 · [中文](../zh/clrs-15-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-15-2.md#b0) · [Manual](clrs-sup-2-l-15-2.md#b0)
+
 参校 · 中文第 3 版 · 16.1 活动选择问题 · 第 251 页
 
 <a id="b0"></a>
@@ -200,25 +202,25 @@ Like the recursive version, GREEDY-ACTIVITY-SELECTOR schedules a set of <em>n</e
 
 <strong>15.1-1</strong> Give a dynamic-programming algorithm for the activity-selection problem, based on recurrence (15.2). Have your algorithm compute the sizes <em>c</em>\[<em>i</em>, <em>j</em>\] as defined above and also produce the maximum-size subset of mutually compatible activities. Assume that the inputs have been sorted as in equation (15.1). Compare the running time of your solution to the running time of GREEDY-ACTIVITY-SELECTOR.
 
-[答案](clrs-sup-3-s-15-1-1.md#b0) · [手册](clrs-sup-2-s-15-1-1.md#b0)
+[Solution](clrs-sup-3-s-15-1-1.md#b0) · [Manual](clrs-sup-2-s-15-1-1.md#b0)
 
 <a id="b42"></a>
 
 <strong>15.1-2</strong> Suppose that instead of always selecting the first activity to finish, you instead select the last activity to start that is compatible with all previously selected activities. Describe how this approach is a greedy algorithm, and prove that it yields an optimal solution.
 
-[答案](clrs-sup-3-s-15-1-2.md#b0) · [手册](clrs-sup-2-s-15-1-2.md#b0)
+[Solution](clrs-sup-3-s-15-1-2.md#b0) · [Manual](clrs-sup-2-s-15-1-2.md#b0)
 
 <a id="b43"></a>
 
 <strong>15.1-3</strong> Not just any greedy approach to the activity-selection problem produces a maximum-size set of mutually compatible activities. Give an example to show that the approach of selecting the activity of least duration from among those that are compatible with previously selected activities does not work. Do the same for the approaches of always selecting the compatible activity that overlaps the fewest other remaining activities and always selecting the compatible remaining activity with the earliest start time.
 
-[答案](clrs-sup-3-s-15-1-3.md#b0) · [手册](clrs-sup-2-s-15-1-3.md#b0)
+[Solution](clrs-sup-3-s-15-1-3.md#b0) · [Manual](clrs-sup-2-s-15-1-3.md#b0)
 
 <a id="b44"></a>
 
 <strong>15.1-4</strong> You are given a set of activities to schedule among a large number of lecture halls, where any activity can take place in any lecture hall. You wish to schedule all the activities using as few lecture halls as possible. Give an efficient greedy algorithm to determine which activity should use which lecture hall.
 
-[答案](clrs-sup-3-s-15-1-4.md#b0) · [手册](clrs-sup-2-s-15-1-4.md#b0)
+[Solution](clrs-sup-3-s-15-1-4.md#b0) · [Manual](clrs-sup-2-s-15-1-4.md#b0)
 
 <a id="b45"></a>
 
@@ -228,4 +230,4 @@ Like the recursive version, GREEDY-ACTIVITY-SELECTOR schedules a set of <em>n</e
 
 <strong>15.1-5</strong> Consider a modification to the activity-selection problem in which each activity <em>a</em><sub><em>i</em></sub> has, in addition to a start and finish time, a value <em>v</em><sub><em>i</em></sub>. The objective is no longer to maximize the number of activities scheduled, but instead to maximize the total value of the activities scheduled. That is, the goal is to choose a set <em>A</em> of compatible activities such that ∑<sub>a<sub>k</sub>∈A</sub> v<sub>k</sub> is maximized. Give a polynomial-time algorithm for this problem.
 
-[答案](clrs-sup-3-s-15-1-5.md#b0) · [手册](clrs-sup-2-s-15-1-5.md#b0)
+[Solution](clrs-sup-3-s-15-1-5.md#b0) · [Manual](clrs-sup-2-s-15-1-5.md#b0)

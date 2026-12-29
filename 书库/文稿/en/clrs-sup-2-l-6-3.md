@@ -2,6 +2,8 @@
 
 Source pages 128–130 · [中文](../zh/clrs-sup-2-l-6-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-6-2.md#b0)
+
 <a id="b0"></a>
 
 `MAX-HEAPIFY` is important for manipulating max-heaps. It is used to maintain the max-heap property.

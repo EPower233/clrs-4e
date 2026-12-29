@@ -2,6 +2,8 @@
 
 Source page 93 · [中文](../zh/clrs-sup-3-s-7-2.md) · [目录](../目录.md)
 
+[Question](clrs-7-problems.md#b11)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> If all elements are equal, then when `PARTITION` returns, q = r and all elements in A\[p: q − 1\] are equal. We get the recurrence T(n) = T(n − 1) + Θ(n) for the running time, and so T(n) = Θ(n<sup>2</sup>).

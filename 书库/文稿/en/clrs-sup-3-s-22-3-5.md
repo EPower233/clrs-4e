@@ -2,6 +2,8 @@
 
 Source page 322 · [中文](../zh/clrs-sup-3-s-22-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-22-3.md#b36)
+
 <a id="b0"></a>
 
 1\. Verify that s.d = 0 and s.π = `NIL`.

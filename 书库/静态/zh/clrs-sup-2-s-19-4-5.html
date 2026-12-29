@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 19.4-5 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-19-4-5.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-19-4-5"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-19-4-5">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-19-4-5.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 19 章 · 不相交集合的数据结构</h2><a href="clrs-sup-2-l-19-1.html">第 19 章 · 概述</a>
+<a href="clrs-sup-2-l-19-2.html">操作</a>
+<a href="clrs-sup-2-l-19-3.html">链表表示</a>
+<a href="clrs-sup-2-l-19-4.html">不相交集合森林</a>
+<a href="clrs-sup-2-s-19-1-2.html">练习 19.1-2 解答</a>
+<a href="clrs-sup-2-s-19-1-3.html">练习 19.1-3 解答</a>
+<a href="clrs-sup-2-s-19-2-1.html">练习 19.2-1 解答</a>
+<a href="clrs-sup-2-s-19-2-2.html">练习 19.2-2 解答</a>
+<a href="clrs-sup-2-s-19-2-3.html">练习 19.2-3 解答</a>
+<a href="clrs-sup-2-s-19-2-4.html">练习 19.2-4 解答</a>
+<a href="clrs-sup-2-s-19-2-5.html">练习 19.2-5 解答</a>
+<a href="clrs-sup-2-s-19-2-6.html">练习 19.2-6 解答</a>
+<a href="clrs-sup-2-s-19-3-1.html">练习 19.3-1 解答</a>
+<a href="clrs-sup-2-s-19-3-2.html">练习 19.3-2 解答</a>
+<a href="clrs-sup-2-s-19-3-3.html">练习 19.3-3 解答</a>
+<a href="clrs-sup-2-s-19-3-4.html">练习 19.3-4 解答</a>
+<a href="clrs-sup-2-s-19-3-5.html">练习 19.3-5 解答</a>
+<a href="clrs-sup-2-s-19-4-1.html">练习 19.4-1 解答</a>
+<a href="clrs-sup-2-s-19-4-2.html">练习 19.4-2 解答</a>
+<a href="clrs-sup-2-s-19-4-3.html">练习 19.4-3 解答</a>
+<a href="clrs-sup-2-s-19-4-4.html">练习 19.4-4 解答</a>
+<a href="clrs-sup-2-s-19-4-5.html" aria-current="page">练习 19.4-5 解答</a>
+<a href="clrs-sup-2-s-19-4-6.html">练习 19.4-6 解答</a>
+<a href="clrs-sup-2-s-19-4-7.html">练习 19.4-7 解答</a>
+<a href="clrs-sup-2-s-19-1.html">思考题 19-1 解答</a>
+<a href="clrs-sup-2-s-19-2.html">思考题 19-2 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-19-4-5">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 19 章 · 不相交集合的数据结构 · 原版第 479 页</div>
+<h1>练习 19.4-5 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-19-4.html#b123" title="★ 19.4 结合路径压缩的按秩合并分析">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">但丁教授错了。考虑以下情形。令 <span class="math">n = 16</span>，用 <code>MAKE-SET</code> 创建 16 个彼此独立的单元素集合。接着执行 8 次 <code>UNION</code> 操作，将这些集合两两链接成 8 对，每对中根的秩为 0，孩子的秩为 1。再执行 4 次 <code>UNIONs</code>，将这些树两两链接，得到 4 棵树。每棵树都有一个秩为 2 的根，根的两个孩子的秩分别为 1 和 0，秩为 1 的结点还有一个秩为 0 的孩子。现在再将这些树两两链接，得到两棵树，每棵树的根的秩为 3，并且都包含一条从叶结点到根、秩依次为 0、1、3 的路径。最后，将这两棵树链接起来，于是有一条从叶结点到根、秩依次为 0、1、3、4 的路径。设 <span class="math">x</span> 和 <span class="math">y</span> 分别是这条路径上秩为 1 和 3 的结点。由于 <span class="math">A<sub>1</sub>(1) = 3</span>，有 level<span class="math">(x) = 1</span>，又由于 <span class="math">A<sub>0</sub>(3) = 4</span>，有 level<span class="math">(y) = 0</span>。然而在查找路径上，<span class="math">y</span> 紧跟在 <span class="math">x</span> 之后。</p><a class="pair" href="../en/clrs-sup-2-s-19-4-5.html#b0" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-19-4-4.html" rel="prev"><small>← 上一节</small>练习 19.4-4 解答</a><a href="clrs-sup-2-s-19-4-6.html" rel="next"><small>下一节 →</small>练习 19.4-6 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-19-4-5">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

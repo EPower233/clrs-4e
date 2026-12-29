@@ -2,6 +2,8 @@
 
 Source pages 279–280 · [中文](../zh/clrs-sup-3-s-20-1-6.md) · [目录](../目录.md)
 
+[Question](clrs-20-1.md#b24)
+
 <a id="b0"></a>
 
 We start by observing that if a<sub>ij</sub> = 1, so that (i, j) ∈ E, then vertex i cannot be a universal sink, for it has an outgoing edge. Thus, if row i contains a 1, then vertex i cannot be a universal sink. This observation also means that if there is a self-loop (i, i), then vertex i is not a universal sink. Now suppose that a<sub>ij</sub> = 0, so that (i, j) ∉ E, and also that i ≠ j. Then vertex j cannot be a universal sink, for either its in-degree must be strictly less than |V | − 1 or it has a self-loop. Thus if column j contains a 0 in any position other than the diagonal entry (j, j), then vertex j cannot be a universal sink.

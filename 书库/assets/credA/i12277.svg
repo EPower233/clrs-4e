@@ -1,73 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1081" height="442" viewBox="0 0 1081 442" role="img" aria-labelledby="head detail">
-<title id="head">Figure 22.1 · Negative edge weights</title><desc id="detail">Source s. The distances of e, f and g are −∞. The distances of h, i and j are ∞.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 22.1 · Negative edge weights</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c171a20:#e4edf6;--cfce3b3:#543c24;--ccf7d39:#edaf6a;}}</style><desc id="detail">Source s. The distances of e, f and g are −∞. The distances of h, i and j are ∞.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
-<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#171a20"/></marker></defs>
-<rect width="1081" height="442" fill="#fff"/>
+<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="var(--c171a20,#171a20)"/></marker></defs>
+
 <g transform="translate(0 18)" data-panel="main">
-<path d="M107.66 181.6 L229.92 97.5" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sa"/>
+<path d="M107.66 181.6 L229.92 97.5" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sa"/>
 <text x="149" y="120.9" class="roman" font-size="30" data-weight="sa">3</text>
-<path d="M114 202 L222 202" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sc"/>
+<path d="M114 202 L222 202" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="sc"/>
 <text x="171" y="182.9" class="roman" font-size="30" data-weight="sc">5</text>
-<path d="M107.81 222.19 L229.74 304.77" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="se"/>
+<path d="M107.81 222.19 L229.74 304.77" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="se"/>
 <text x="148" y="299.9" class="roman" font-size="30" data-weight="se">2</text>
-<path d="M303 72 L416 72" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ab"/>
+<path d="M303 72 L416 72" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ab"/>
 <text x="364" y="50.9" class="roman" font-size="30" data-weight="ab">−4</text>
-<path d="M490.91 92.04 L617.62 176.95" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="bg"/>
+<path d="M490.91 92.04 L617.62 176.95" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="bg"/>
 <text x="582" y="116.9" class="roman" font-size="30" data-weight="bg">4</text>
-<path d="M301.19 190.72 Q364 170 418.27 187.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="cd"/>
+<path d="M301.19 190.72 Q364 170 418.27 187.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="cd"/>
 <text x="364" y="159.9" class="roman" font-size="30" data-weight="cd">6</text>
-<path d="M426.81 213.28 Q364 234 309.73 216.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="dc"/>
+<path d="M426.81 213.28 Q364 234 309.73 216.1" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="dc"/>
 <text x="346" y="258.9" class="roman" font-size="30" data-weight="dc">−3</text>
-<path d="M497 202 L610 202" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="dg"/>
+<path d="M497 202 L610 202" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="dg"/>
 <text x="557" y="181.9" class="roman" font-size="30" data-weight="dg">8</text>
-<path d="M301.19 318.72 Q364 298 418.27 315.9" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ef"/>
+<path d="M301.19 318.72 Q364 298 418.27 315.9" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ef"/>
 <text x="380" y="291.9" class="roman" font-size="30" data-weight="ef">3</text>
-<path d="M426.81 341.28 Q364 362 309.73 344.1" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="fe"/>
+<path d="M426.81 341.28 Q364 362 309.73 344.1" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="fe"/>
 <text x="364" y="392.9" class="roman" font-size="30" data-weight="fe">−6</text>
-<path d="M491.05 310.17 L617.44 226.78" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="fg"/>
+<path d="M491.05 310.17 L617.44 226.78" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="fg"/>
 <text x="584" y="303.9" class="roman" font-size="30" data-weight="fg">7</text>
-<path d="M877 132 L983 132" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="hi"/>
+<path d="M877 132 L983 132" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="hi"/>
 <text x="934" y="111.9" class="roman" font-size="30" data-weight="hi">2</text>
-<path d="M1010.08 163.22 L957.4 254.97" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ij"/>
+<path d="M1010.08 163.22 L957.4 254.97" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="ij"/>
 <text x="1007" y="240.9" class="roman" font-size="30" data-weight="ij">3</text>
-<path d="M916.93 262.86 L863.58 170.92" fill="none" stroke="#171a20" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="jh"/>
+<path d="M916.93 262.86 L863.58 170.92" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.35" marker-end="url(#arrow171a2012)" data-edge="jh"/>
 <text x="856" y="238.9" class="roman" font-size="30" data-weight="jh">−8</text>
-<circle cx="78" cy="202" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="s" data-settled="0" data-marked="0"/>
+<circle cx="78" cy="202" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="s" data-settled="0" data-marked="0"/>
 <text x="78" y="211.57" class="roman" font-size="29" data-value="s">0</text>
 <text x="29" y="210.7" class="roman var" font-size="30" data-name="s">s</text>
-<circle cx="267" cy="72" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="a" data-settled="0" data-marked="0"/>
+<circle cx="267" cy="72" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="a" data-settled="0" data-marked="0"/>
 <text x="267" y="81.57" class="roman" font-size="29" data-value="a">3</text>
 <text x="267" y="25.7" class="roman var" font-size="30" data-name="a">a</text>
-<circle cx="461" cy="72" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="b" data-settled="0" data-marked="0"/>
+<circle cx="461" cy="72" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="b" data-settled="0" data-marked="0"/>
 <text x="461" y="81.57" class="roman" font-size="29" data-value="b">−1</text>
 <text x="461" y="25.7" class="roman var" font-size="30" data-name="b">b</text>
-<circle cx="267" cy="202" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="c" data-settled="0" data-marked="0"/>
+<circle cx="267" cy="202" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="c" data-settled="0" data-marked="0"/>
 <text x="267" y="211.57" class="roman" font-size="29" data-value="c">5</text>
 <text x="267" y="154.7" class="roman var" font-size="30" data-name="c">c</text>
-<circle cx="461" cy="202" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="d" data-settled="0" data-marked="0"/>
+<circle cx="461" cy="202" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="d" data-settled="0" data-marked="0"/>
 <text x="461" y="211.57" class="roman" font-size="29" data-value="d">11</text>
 <text x="461" y="154.7" class="roman var" font-size="30" data-name="d">d</text>
-<circle cx="267" cy="330" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="e" data-settled="0" data-marked="0"/>
+<circle cx="267" cy="330" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="e" data-settled="0" data-marked="0"/>
 <text x="267" y="339.24" class="roman" font-size="28" data-value="e">−∞</text>
 <text x="267" y="394.7" class="roman var" font-size="30" data-name="e">e</text>
-<circle cx="461" cy="330" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="f" data-settled="0" data-marked="0"/>
+<circle cx="461" cy="330" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="f" data-settled="0" data-marked="0"/>
 <text x="461" y="339.24" class="roman" font-size="28" data-value="f">−∞</text>
 <text x="461" y="394.7" class="roman var" font-size="30" data-name="f">f</text>
-<circle cx="655" cy="202" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="g" data-settled="0" data-marked="0"/>
+<circle cx="655" cy="202" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="g" data-settled="0" data-marked="0"/>
 <text x="655" y="211.24" class="roman" font-size="28" data-value="g">−∞</text>
 <text x="655" y="152.7" class="roman var" font-size="30" data-name="g">g</text>
-<circle cx="841" cy="132" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="h" data-settled="0" data-marked="0"/>
+<circle cx="841" cy="132" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="h" data-settled="0" data-marked="0"/>
 <text x="841" y="143.55" class="roman" font-size="35" data-value="h">∞</text>
 <text x="841" y="84.7" class="roman var" font-size="30" data-name="h">h</text>
-<circle cx="1028" cy="132" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="i" data-settled="0" data-marked="0"/>
+<circle cx="1028" cy="132" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="i" data-settled="0" data-marked="0"/>
 <text x="1028" y="143.55" class="roman" font-size="35" data-value="i">∞</text>
 <text x="1028" y="84.7" class="roman var" font-size="30" data-name="i">i</text>
-<circle cx="935" cy="294" r="31" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.2" data-vertex="j" data-settled="0" data-marked="0"/>
+<circle cx="935" cy="294" r="31" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.2" data-vertex="j" data-settled="0" data-marked="0"/>
 <text x="935" y="305.55" class="roman" font-size="35" data-value="j">∞</text>
 <text x="935" y="360.7" class="roman var" font-size="30" data-name="j">j</text>
 </g>

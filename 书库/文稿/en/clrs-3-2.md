@@ -2,6 +2,8 @@
 
 Source pages 91–103 · [中文](../zh/clrs-3-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-3-3.md#b0) · [Manual](clrs-sup-2-l-3-3.md#b0)
+
 参校 · 中文第 3 版 · 3.1 渐近记号 · 第 39 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@ Having seen asymptotic notation informally, let’s get more formal. The notatio
 
 <a id="b1"></a>
 
-![Figure 3.2 Graphic examples of the O, Ω, and Θ notations. In each part, the value of n0…](../../assets/clrs/i2178.jpg)
+![Figure 3.2 · Asymptotic bounds](../../assets/art4/i2178-en.svg)
 
 <a id="b2"></a>
 
@@ -405,43 +407,43 @@ Although any two real numbers can be compared, not all functions are asymptotica
 
 <strong>3.2-1</strong> Let <em>f</em> (<em>n</em>) and <em>g</em>(<em>n</em>) be asymptotically nonnegative functions. Using the basic definition of Θ-notation, prove that max {<em>f</em> (<em>n</em>), <em>g</em>(<em>n</em>)} = Θ(<em>f</em> (<em>n</em>) + <em>g</em>(<em>n</em>)).
 
-[答案](clrs-sup-3-s-3-2-1.md#b0) · [手册](clrs-sup-2-s-3-2-1.md#b0)
+[Solution](clrs-sup-3-s-3-2-1.md#b0) · [Manual](clrs-sup-2-s-3-2-1.md#b0)
 
 <a id="b92"></a>
 
 <strong>3.2-2</strong> Explain why the statement, “The running time of algorithm <em>A</em> is at least <em>O</em>(<em>n</em><sup>2</sup>),” is meaningless.
 
-[答案](clrs-sup-3-s-3-2-2.md#b0) · [手册](clrs-sup-2-s-3-2-2.md#b0)
+[Solution](clrs-sup-3-s-3-2-2.md#b0) · [Manual](clrs-sup-2-s-3-2-2.md#b0)
 
 <a id="b93"></a>
 
 <strong>3.2-3</strong> Is 2<sup><em>n</em> + 1</sup> = <em>O</em>(2<sup><em>n</em></sup>)? Is 2<sup>2<em>n</em></sup> = <em>O</em>(2<sup><em>n</em></sup>)?
 
-[答案](clrs-sup-3-s-3-2-3.md#b0) · [手册](clrs-sup-2-s-3-2-3.md#b0)
+[Solution](clrs-sup-3-s-3-2-3.md#b0) · [Manual](clrs-sup-2-s-3-2-3.md#b0)
 
 <a id="b94"></a>
 
 <strong>3.2-4</strong> Prove [Theorem 3.1](clrs-3-2.md#b24).
 
-[答案](clrs-sup-3-s-3-2-4.md#b0) · [手册](clrs-sup-2-s-3-2-4.md#b0)
+[Solution](clrs-sup-3-s-3-2-4.md#b0) · [Manual](clrs-sup-2-s-3-2-4.md#b0)
 
 <a id="b95"></a>
 
 <strong>3.2-5</strong> Prove that the running time of an algorithm is Θ(<em>g</em>(<em>n</em>)) if and only if its worst-case running time is <em>O</em>(<em>g</em>(<em>n</em>)) and its best-case running time is Ω(<em>g</em>(<em>n</em>)).
 
-[答案](clrs-sup-3-s-3-2-5.md#b0) · [手册](clrs-sup-2-s-3-2-5.md#b0)
+[Solution](clrs-sup-3-s-3-2-5.md#b0) · [Manual](clrs-sup-2-s-3-2-5.md#b0)
 
 <a id="b96"></a>
 
 <strong>3.2-6</strong> Prove that <em>o</em>(<em>g</em>(<em>n</em>)) ∩ <em>ω</em>(<em>g</em>(<em>n</em>)) is the empty set.
 
-[答案](clrs-sup-3-s-3-2-6.md#b0) · [手册](clrs-sup-2-s-3-2-6.md#b0)
+[Solution](clrs-sup-3-s-3-2-6.md#b0) · [Manual](clrs-sup-2-s-3-2-6.md#b0)
 
 <a id="b97"></a>
 
 <strong>3.2-7</strong> We can extend our notation to the case of two parameters <em>n</em> and <em>m</em> that can go to ∞ independently at different rates. For a given function <em>g</em>(<em>n</em>, <em>m</em>), we denote by <em>O</em>(<em>g</em>(<em>n</em>, <em>m</em>)) the set of functions
 
-[答案](clrs-sup-3-s-3-2-7.md#b0) · [手册](clrs-sup-2-s-3-2-7.md#b0)
+[Solution](clrs-sup-3-s-3-2-7.md#b0) · [Manual](clrs-sup-2-s-3-2-7.md#b0)
 
 <a id="b98"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 572–573 页 · [English](../en/clrs-sup-2-s-22-1.md) · [目录](../目录.md)
 
+[原题](clrs-22-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 用反证法，假设 G<sub>f</sub> 不是无环图，即 G<sub>f</sub> 含有一个环。环中必定至少有一条边 (u, v) 满足 u 的下标大于 v 的下标。根据 E<sub>f</sub> 的定义，这条边不在 E<sub>f</sub> 中，与 G<sub>f</sub> 含有环的假设矛盾。因此 G<sub>f</sub> 无环。

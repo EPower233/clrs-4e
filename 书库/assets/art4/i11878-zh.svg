@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="414" viewBox="0 0 466 414" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">21.3 · 交换横跨割的边</title>
+<desc id="desc">从 u 到 v 的树路径 p 经过边 (x, y)，由橙色集合 S 进入其补集。用虚线边 (u, v) 替换 (x, y)。蓝色边属于 A。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12ink" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--ink)"/></marker></defs>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<path d="M158.85 120.59L254.15 108.41" fill="none" stroke="var(--sea)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290.96 99.81L406.04 60.19" fill="none" stroke="var(--sea)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327.5 222.37L252.5 296.63" fill="none" stroke="var(--sea)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.04 318.57L156.96 351.43" fill="none" stroke="var(--sea)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.82 318.84L340.18 363.16" fill="none" stroke="var(--sea)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72.44 55.44L126.56 109.56" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57.91 176.61L124.09 133.39" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158.85 120.59L254.15 108.41" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290.96 99.81L406.04 60.19" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M283.47 121.86L330.53 193.14" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327.5 222.37L252.5 296.63" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.04 318.57L156.96 351.43" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.82 318.84L340.18 363.16" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 204L130 343" fill="none" stroke="var(--sub)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M81 190 C178 125 254 128 276 172 C309 234 246 272 158 333" fill="none" stroke="var(--ink)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="245" y="204.5" text-anchor="middle" font-size="25" font-weight="400" fill="var(--ink)" class="math">p</text>
+<circle cx="59" cy="42" r="19" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="140" cy="123" r="19" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="273" cy="106" r="19" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="273" y="112.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--deep)" class="math">x</text>
+<circle cx="424" cy="54" r="19" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="42" cy="187" r="19" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="42" y="193.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--deep)" class="math">u</text>
+<circle cx="341" cy="209" r="19" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="341" y="215.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">y</text>
+<circle cx="239" cy="310" r="19" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="140" cy="360" r="19" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="140" y="366.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">v</text>
+<circle cx="357" cy="372" r="19" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+</svg>

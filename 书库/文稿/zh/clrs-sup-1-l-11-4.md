@@ -2,6 +2,8 @@
 
 原版第 115–120 页 · [English](../en/clrs-sup-1-l-11-4.md) · [目录](../目录.md)
 
+[教材](clrs-11-3.md#b0)
+
 <a id="b0"></a>
 
 下面讨论散列函数的性质以及设计散列函数的几种方法。
@@ -142,7 +144,7 @@ m 的一个好选择是与 2 的任何整数次幂都不太接近的素数。
 
 <a id="b34"></a>
 
-![Diagram from Hash functions](../../assets/supfig/c034.svg)
+![乘法散列的位段](../../assets/supfig/c034-zh.svg)
 
 <a id="b35"></a>
 
@@ -164,15 +166,9 @@ m 的一个好选择是与 2 的任何整数次幂都不太接近的素数。
 
 - 计算 h<sub>a</sub>(k) 只需三条机器指令：乘法、减法和逻辑右移。
 
-<a id="b40"></a>
+<a id="b40"></a><a id="b41"></a>
 
-- 例：k = 123456，ℓ = 14，m = 2<sup>14</sup> = 16384，w = 32。选择 a = 2654435759。于是 $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864\Rightarrow r_1=76300$，且 r<sub>0</sub> = 17612864。取 r<sub>0</sub> 的最高 14 位，得到
-
-<a id="b41"></a>
-
-$$
-h_{a}(k) = 67 .
-$$
+- 例：k = 123456，ℓ = 14，m = 2<sup>14</sup> = 16384，w = 32。选择 a = 2654435759。于是 $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864\Rightarrow r_1=76300$，且 r<sub>0</sub> = 17612864。取 r<sub>0</sub> 的最高 14 位，得到 $h_{a}(k) = 67$。
 
 <a id="b42"></a>
 
@@ -280,16 +276,10 @@ $$
 
 例：p = 17，m = 6，a = 3，b = 4 ⇒
 
-<a id="b68"></a>
+<a id="b68"></a><a id="b69"></a>
 
 $$
-\begin{aligned}h_{3,4}(8)&=((3\cdot8+4)\bmod17)\bmod6\\&=(28\bmod17)\bmod6\\&=11\bmod6\end{aligned}
-$$
-
-<a id="b69"></a>
-
-$$
-= 5.
+\begin{aligned}h_{3,4}(8)&=((3\cdot8+4)\bmod17)\bmod6\\&=(28\bmod17)\bmod6\\&=11\bmod6\\&= 5.\end{aligned}
 $$
 
 <a id="b70"></a>
@@ -318,15 +308,9 @@ $$
 
 上面定义的散列函数族 𝓗<sub>pm</sub> 是全域的。
 
-<a id="b76"></a>
+<a id="b76"></a><a id="b77"></a>
 
-证明　设 k<sub>1</sub>, k<sub>2</sub> ∈ ℤ<sub>p</sub>，k<sub>1</sub> ≠ k<sub>2</sub>。对于散列函数 h<sub>ab</sub>，令 r<sub>1</sub> = (ak<sub>1</sub> + b) mod p，
-
-<a id="b77"></a>
-
-$$
-r_{2} = (ak_{2} + b) \bmod  p .
-$$
+证明　设 k<sub>1</sub>, k<sub>2</sub> ∈ ℤ<sub>p</sub>，k<sub>1</sub> ≠ k<sub>2</sub>。对于散列函数 h<sub>ab</sub>，令 r<sub>1</sub> = (ak<sub>1</sub> + b) mod p，$r_{2} = (ak_{2} + b) \bmod  p$。
 
 <a id="b78"></a>
 

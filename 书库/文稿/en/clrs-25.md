@@ -2,6 +2,8 @@
 
 Source pages 911–912 · [中文](../zh/clrs-25.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-25-0.md#b0) · [Manual](clrs-sup-2-l-25-0.md#b0)
+
 <a id="b0"></a>
 
 Many real-world problems can be modeled as finding matchings in an undirected graph. For an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>), a <strong><em>matching</em></strong> is a subset of edges <em>M</em> ⊆ <em>E</em> such that every vertex in <em>V</em> has at most one incident edge in <em>M</em>.

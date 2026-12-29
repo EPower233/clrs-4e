@@ -2,6 +2,8 @@
 
 Source pages 63–64 · [中文](../zh/clrs-sup-1-l-6-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-6-1.md#b0)
+
 <a id="b0"></a>
 
 ### Heap data structure

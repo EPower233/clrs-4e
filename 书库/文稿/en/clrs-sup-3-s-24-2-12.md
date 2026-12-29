@@ -2,6 +2,8 @@
 
 Source pages 360–361 · [中文](../zh/clrs-sup-3-s-24-2-12.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b147)
+
 <a id="b0"></a>
 
 The idea of the proof is that if f(v, s) = 1, then there must exist a cycle containing the edge (v, s) and for which each edge carries one unit of flow. If we reduce the flow on each edge in the cycle by one unit, we can reduce f(v, s) to 0 without affecting the value of the flow.
@@ -18,13 +20,9 @@ We start by proving the following lemma:
 
 #### Lemma
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
-Let G = (V, E) be a flow network and f be a flow in G. If s is not flow-connected
-
-<a id="b5"></a>
-
-to v, then f(v, s) = 0.
+Let G = (V, E) be a flow network and f be a flow in G. If s is not flow-connected to v, then f(v, s) = 0.
 
 <a id="b6"></a>
 
@@ -88,20 +86,10 @@ The above equation implies that f(z, x) = 0 for each z ∈ V − Y and x ∈ Y. 
 
 Now, we show how to construct the required flow f′. By the contrapositive of the lemma, f(v, s) &gt; 0 implies that s is flow-connected to v through some path p.
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
-Let path p′ be the path s<sup>p</sup>⇝ v → s. Path p′ is a cycle that has positive flow on each edge. Because we assume that all edge capacities are integers, the flow on each edge of p′ is at least 1. If we subtract 1 from each edge of the cycle to obtain a flow f′, then f′ still satisfies the properties of a flow network and has the same value as |f |. Because edge (v, s) is in the cycle, we have that f′(v, s) =
+Let path p′ be the path s<sup>p</sup>⇝ v → s. Path p′ is a cycle that has positive flow on each edge. Because we assume that all edge capacities are integers, the flow on each edge of p′ is at least 1. If we subtract 1 from each edge of the cycle to obtain a flow f′, then f′ still satisfies the properties of a flow network and has the same value as |f |. Because edge (v, s) is in the cycle, we have that $f'(v,s)=f(v,s)-1=0$.
 
-<a id="b20"></a>
+<a id="b21"></a><a id="b22"></a>
 
-$$
-f(v,\allowbreak  s) - 1 = 0 .
-$$
-
-<a id="b21"></a>
-
-The algorithm, therefore, is to find a path p from s to v in which each edge carries positive flow, using either breadth-first search or depth-first search. Assuming that each vertex has at least one entering edge or one leaving edge, the undirected version of the residual graph G<sub>f</sub> is connected, and so |E<sub>f</sub> | ≥ |V | − 1. The search for
-
-<a id="b22"></a>
-
-path p then takes O(E) time. Since the cycle s<sup>p</sup>⇝ v → s has at most |E| edges, we can reduce the flow on all edges in the cycle in O(E) time.
+The algorithm, therefore, is to find a path p from s to v in which each edge carries positive flow, using either breadth-first search or depth-first search. Assuming that each vertex has at least one entering edge or one leaving edge, the undirected version of the residual graph G<sub>f</sub> is connected, and so |E<sub>f</sub> | ≥ |V | − 1. The search for path p then takes O(E) time. Since the cycle s<sup>p</sup>⇝ v → s has at most |E| edges, we can reduce the flow on all edges in the cycle in O(E) time.

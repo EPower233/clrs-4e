@@ -2,6 +2,8 @@
 
 Source pages 267–268 · [中文](../zh/clrs-7-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-7-4.md#b0) · [Manual](clrs-sup-2-l-7-4.md#b0)
+
 参校 · 中文第 3 版 · 7.3 快速排序的随机化版本 · 第 114 页
 
 <a id="b0"></a>
@@ -43,10 +45,10 @@ RANDOMIZED-QUICKSORT(A, p, r)
 
 <strong>7.3-1</strong> Why do we analyze the expected running time of a randomized algorithm and not its worst-case running time?
 
-[答案](clrs-sup-3-s-7-3-1.md#b0) · [手册](clrs-sup-2-s-7-3-1.md#b0)
+[Solution](clrs-sup-3-s-7-3-1.md#b0) · [Manual](clrs-sup-2-s-7-3-1.md#b0)
 
 <a id="b7"></a>
 
 <strong>7.3-2</strong> When RANDOMIZED-QUICKSORT runs, how many calls are made to the random-number generator RANDOM in the worst case? How about in the best case? Give your answer in terms of Θ-notation.
 
-[答案](clrs-sup-3-s-7-3-2.md#b0) · [手册](clrs-sup-2-s-7-3-2.md#b0)
+[Solution](clrs-sup-3-s-7-3-2.md#b0) · [Manual](clrs-sup-2-s-7-3-2.md#b0)

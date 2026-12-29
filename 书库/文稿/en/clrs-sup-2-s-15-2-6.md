@@ -2,6 +2,8 @@
 
 Source pages 405–406 · [中文](../zh/clrs-sup-2-s-15-2-6.md) · [目录](../目录.md)
 
+[Question](clrs-15-2.md#b39)
+
 <a id="b0"></a>
 
 Use a linear-time median algorithm to calculate the median m of the v<sub>i</sub>/w<sub>i</sub> ratios. Next, partition the items into three sets: G = {i: v<sub>i</sub>/w<sub>i</sub> &gt; m}, E = {i: v<sub>i</sub>/w<sub>i</sub> = m}, and L = {i: v<sub>i</sub>/w<sub>i</sub> &lt; m}; this step takes linear time. Compute $W_{G}=\sum_{i\in G}w_{i}$ and $W_{E}=\sum_{i\in E}w_{i}$, the total weight of the items in sets G and E, respectively.

@@ -2,6 +2,8 @@
 
 原版第 451–461 页 · [English](../en/clrs-13-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-13-4.md#b0) · [手册](clrs-sup-2-l-13-4.md#b0)
+
 参校 · 中文第 3 版 · 13.3 插入 · 第 192 页
 
 <a id="b0"></a>
@@ -153,7 +155,7 @@ c. 我们已经看到，调用 RB-INSERTFIXUP 时，性质 1、3 和 5 均成立
 
 <a id="b24"></a>
 
-![Figure 13.5 Case 1 of the procedure RB-INSERT-FIXUP. Both z and its parent z.p are red,](../../assets/clrs/i7439.jpg)
+![图 13.5 · 插入修复的情况 1](../../assets/art4/i7439-zh.svg)
 
 <a id="b25"></a>
 
@@ -161,7 +163,7 @@ c. 我们已经看到，调用 RB-INSERTFIXUP 时，性质 1、3 和 5 均成立
 
 <a id="b26"></a>
 
-![Figure 13.6 Cases 2 and 3 of the procedure RB-INSERT-FIXUP. As in case 1, property 4 is](../../assets/clrs/i7443.jpg)
+![图 13.6 · 插入修复的情况 2 和 3](../../assets/art4/i7443-zh.svg)
 
 <a id="b27"></a>
 

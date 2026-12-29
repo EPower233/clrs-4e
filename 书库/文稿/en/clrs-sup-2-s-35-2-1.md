@@ -2,6 +2,8 @@
 
 Source pages 735–736 · [中文](../zh/clrs-sup-2-s-35-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-35-2.md#b50)
+
 <a id="b0"></a>
 
 If G satisfies the triangle inequality, then we have c(u, w) ≤ c(u, v) + c(v, w) for all vertices u, v, w ∈ V.

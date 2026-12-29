@@ -2,6 +2,8 @@
 
 原版第 433–435 页 · [English](../en/clrs-sup-2-s-16-3-3.md) · [目录](../目录.md)
 
+[原题](clrs-16-3.md#b38)
+
 <a id="b0"></a>
 
 设 D<sub>i</sub> 为第 i 次操作后的堆，D<sub>i</sub> 含有 n<sub>i</sub> 个元素。另设 k 为一个常数，使每次 `INSERT` 或 `EXTRACT-MIN` 操作所需的时间至多为 k ln n，其中 n = max(n<sub>i −1</sub>, n<sub>i</sub>)。（我们不想涉及对 0 取对数的问题，而 n<sub>i −1</sub> 和 n<sub>i</sub> 中至少有一个不小于 1。稍后将说明使用自然对数的原因。）
@@ -38,16 +40,10 @@ $$
 
 若第 i 次操作是 `INSERT`，则 n<sub>i</sub> = n<sub>i −1</sub> + 1。若第 i 次操作向空堆中插入元素，则 n<sub>i</sub> = 1，n<sub>i −1</sub> = 0，摊还代价为
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+k\cdot1\ln1-0\end{aligned}
-$$
-
-<a id="b9"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+k\cdot1\ln1-0\\&= 0.\end{aligned}
 $$
 
 <a id="b10"></a>
@@ -78,16 +74,10 @@ $$
 
 若第 i 次操作是 `EXTRACT-MIN`，则 n<sub>i</sub> = n<sub>i −1</sub> − 1。若第 i 次操作取出堆中唯一的元素，则 n<sub>i</sub> = 0，n<sub>i −1</sub> = 1，摊还代价为
 
-<a id="b15"></a>
+<a id="b15"></a><a id="b16"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+0-k\cdot1\ln1\end{aligned}
-$$
-
-<a id="b16"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+0-k\cdot1\ln1\\&= 0.\end{aligned}
 $$
 
 <a id="b17"></a>

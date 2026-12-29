@@ -2,6 +2,8 @@
 
 Source pages 323–324 · [中文](../zh/clrs-sup-3-s-22-3-7.md) · [目录](../目录.md)
 
+[Question](clrs-22-3.md#b38)
+
 <a id="b0"></a>
 
 > <strong><em>This solution is also posted publicly</em></strong>

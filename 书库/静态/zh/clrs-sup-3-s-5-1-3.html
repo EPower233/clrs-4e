@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 5.1-3 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-5-1-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-5-1-3"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-5-1-3">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-5-1-3.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 5 章 · 概率分析与随机化算法</h2><a href="clrs-sup-3-s-5-1-3.html" aria-current="page">练习 5.1-3 解答</a>
+<a href="clrs-sup-3-s-5-2-1.html">练习 5.2-1 解答</a>
+<a href="clrs-sup-3-s-5-2-2.html">练习 5.2-2 解答</a>
+<a href="clrs-sup-3-s-5-2-3.html">练习 5.2-3 解答</a>
+<a href="clrs-sup-3-s-5-2-4.html">练习 5.2-4 解答</a>
+<a href="clrs-sup-3-s-5-2-5.html">练习 5.2-5 解答</a>
+<a href="clrs-sup-3-s-5-2-6.html">练习 5.2-6 解答</a>
+<a href="clrs-sup-3-s-5-3-1.html">练习 5.3-1 解答</a>
+<a href="clrs-sup-3-s-5-3-2.html">练习 5.3-2 解答</a>
+<a href="clrs-sup-3-s-5-3-3.html">练习 5.3-3 解答</a>
+<a href="clrs-sup-3-s-5-3-4.html">练习 5.3-4 解答</a>
+<a href="clrs-sup-3-s-5-3-5.html">练习 5.3-5 解答</a>
+<a href="clrs-sup-3-s-5-4-7.html">练习 5.4-7 解答</a>
+<a href="clrs-sup-3-s-5-1.html">思考题 5-1 解答</a>
+<a href="clrs-sup-3-s-5-2.html">思考题 5-2 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-5-1-3">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 5 章 · 概率分析与随机化算法 · 原版第 59 页</div>
+<h1>练习 5.1-3 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-5-1.html#b22" title="5.1 雇用问题">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">若只能调用 <code>BIASED-RANDOM</code>，要得到一个无偏随机比特，可连续调用 <code>BIASED-RANDOM</code> 两次。反复这样做，直到两次调用返回不同的值，此时返回两个比特中的第一个：</p><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b0" lang="en">English</a></div>
+<div class="row k-code" id="b1"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">UNBIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while TRUE</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x = BIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">y = BIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if x ≠ y</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">return x</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">为说明 <code>UNBIASED-RANDOM</code> 返回 <span class="math">0</span> 和 <span class="math">1</span> 的概率均为 <span class="math">1/2</span>，注意到给定一次迭代，它返回 <span class="math">0</span> 的概率为</p><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b2" lang="en">English</a></div>
+<div class="row k-math" id="b3"><div class="cell"><span class="math">Pr {x = 0</span> 且 <span class="math">y = 1} = (1 − p)p,</span></div><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">而给定一次迭代，它返回 <span class="math">1</span> 的概率为</p><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b4" lang="en">English</a></div>
+<div class="row k-math" id="b5"><div class="cell"><span class="math">Pr {x = 1</span> 且 <span class="math">y = 0} = p(1 − p).</span></div><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">（这里用到了 <code>BIASED-RANDOM</code> 返回的各个比特相互独立这一条件。）因此，给定一次迭代，它返回 <span class="math">0</span> 的概率与返回 <span class="math">1</span> 的概率相等。由于 <code>UNBIASED-RANDOM</code> 没有其他返回值的途径，它返回 <span class="math">0</span> 和 <span class="math">1</span> 的概率均为 <span class="math">1/2</span>。</p><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">假设每次迭代耗时 <span class="math">O(1)</span>，则 <code>UNBIASED-RANDOM</code> 的期望运行时间与期望迭代次数成线性关系。可以将每次迭代看作一次伯努利试验，其中“成功”指该次迭代返回了一个值。成功概率等于返回 <span class="math">0</span> 的概率加上返回 <span class="math">1</span> 的概率，即 <span class="math">2p(1 − p)</span>。直至首次成功所需的试验次数服从几何分布，由式 (C.36) 可知，此时的期望试验次数为 <span class="math">1/(2p(1 − p))</span>。因此，<code>UNBIASED-RANDOM</code> 的期望运行时间为 <span class="math">Θ(1/(2p(1 − p))</span>。</p><a class="pair" href="../en/clrs-sup-3-s-5-1-3.html#b7" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-4-6.html" rel="prev"><small>← 上一节</small>思考题 4-6 解答</a><a href="clrs-sup-3-s-5-2-1.html" rel="next"><small>下一节 →</small>练习 5.2-1 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-5-1-3">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

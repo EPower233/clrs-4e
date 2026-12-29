@@ -2,6 +2,8 @@
 
 Source pages 820–829 · [中文](../zh/clrs-22-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-1.md#b72) · [Manual](clrs-sup-2-l-22-1.md#b72)
+
 参校 · 中文第 3 版 · 24.5 最短路径性质的证明 · 第 405 页
 
 <a id="b0"></a>
@@ -68,7 +70,9 @@ For the inductive step, consider the relaxation of an edge (<em>u</em>, <em>v</e
 
 <a id="b15"></a>
 
-<em>v</em><em>.</em><em>d</em> = <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)<br>≥ δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>) (by the inductive hypothesis)<br>≥ δ(<em>s</em>, <em>v</em>) (by the triangle inequality),
+$$
+\begin{aligned}v.d&=u.d+w(u,v)\\&\ge\delta(s,u)+w(u,v)&&\text{(by the inductive hypothesis)}\\&\ge\delta(s,v)&&\text{(by the triangle inequality)},\end{aligned}
+$$
 
 <a id="b16"></a>
 
@@ -216,7 +220,7 @@ $$
 
 <a id="b47"></a>
 
-![Figure 22.9 Showing that a simple path in Gπ from source vertex s to vertex v is unique…](../../assets/clrs/i12415.jpg)
+![22.9 · Two candidate paths in a predecessor graph](../../assets/art4/i12415-en.svg)
 
 <a id="b48"></a>
 
@@ -294,40 +298,40 @@ Thus, we have <em>w</em>(<em>p</em>) ≤ δ(<em>s</em>, <em>v</em><sub><em>k</em
 
 <strong>22.5-2</strong> Give an example of a weighted, directed graph <em>G</em> = (<em>V</em>, <em>E</em>) with weight function <em>w</em> : <em>E</em> → ℝ and source vertex <em>s</em> such that <em>G</em> satisfies the following property: For every edge (<em>u</em>, <em>v</em>) ∈ <em>E</em>, there is a shortest-paths tree rooted at <em>s</em> that contains (<em>u</em>, <em>v</em>) and another shortest-paths tree rooted at <em>s</em> that does not contain (<em>u</em>, <em>v</em>).
 
-[答案](clrs-sup-3-s-22-5-2.md#b0) · [手册](clrs-sup-2-s-22-5-2.md#b0)
+[Solution](clrs-sup-3-s-22-5-2.md#b0) · [Manual](clrs-sup-2-s-22-5-2.md#b0)
 
 <a id="b66"></a>
 
 <strong>22.5-3</strong> Modify the proof of [Lemma 22.10](clrs-22-5.md#b3) to handle cases in which shortest-path weights are ∞ or −∞.
 
-[答案](clrs-sup-3-s-22-5-3.md#b0) · [手册](clrs-sup-2-s-22-5-3.md#b0)
+[Solution](clrs-sup-3-s-22-5-3.md#b0) · [Manual](clrs-sup-2-s-22-5-3.md#b0)
 
 <a id="b67"></a>
 
 <strong>22.5-4</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with source vertex <em>s</em>, and let <em>G</em> be initialized by INITIALIZE-SINGLE-SOURCE(<em>G</em>, <em>s</em>). Prove that if a sequence of relaxation steps sets <em>s</em>.π to a non-NIL value, then <em>G</em> contains a negative-weight cycle.
 
-[答案](clrs-sup-3-s-22-5-4.md#b0) · [手册](clrs-sup-2-s-22-5-4.md#b0)
+[Solution](clrs-sup-3-s-22-5-4.md#b0) · [Manual](clrs-sup-2-s-22-5-4.md#b0)
 
 <a id="b68"></a>
 
 <strong>22.5-5</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with no negative-weight edges. Let <em>s</em> ∈ <em>V</em> be the source vertex, and suppose that <em>v</em>.π is allowed to be the predecessor of <em>v</em> on <em>any</em> shortest path to <em>v</em> from source <em>s</em> if <em>v</em> ∈ <em>V</em> − {<em>s</em>} is reachable from <em>s</em>, and NIL otherwise. Give an example of such a graph <em>G</em> and an assignment of π values that produces a cycle in <em>G</em><sub>π</sub>. (By [Lemma 22.16](clrs-22-5.md#b35), such an assignment cannot be produced by a sequence of relaxation steps.)
 
-[答案](clrs-sup-3-s-22-5-5.md#b0) · [手册](clrs-sup-2-s-22-5-5.md#b0)
+[Solution](clrs-sup-3-s-22-5-5.md#b0) · [Manual](clrs-sup-2-s-22-5-5.md#b0)
 
 <a id="b69"></a>
 
 <strong>22.5-6</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with weight function <em>w</em> : <em>E</em> → ℝ and no negative-weight cycles. Let <em>s</em> ∈ <em>V</em> be the source vertex, and let <em>G</em> be initialized by INITIALIZE-SINGLE-SOURCE(<em>G</em>, <em>s</em>). Use induction to prove that for every vertex <em>v</em> ∈ <em>V</em><sub>π</sub>, there exists a path from <em>s</em> to <em>v</em> in <em>G</em><sub>π</sub> and that this property is maintained as an invariant over any sequence of relaxations.
 
-[答案](clrs-sup-3-s-22-5-6.md#b0) · [手册](clrs-sup-2-s-22-5-6.md#b0)
+[Solution](clrs-sup-3-s-22-5-6.md#b0) · [Manual](clrs-sup-2-s-22-5-6.md#b0)
 
 <a id="b70"></a>
 
 <strong>22.5-7</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph that contains no negative-weight cycles. Let <em>s</em> ∈ <em>V</em> be the source vertex, and let <em>G</em> be initialized by INITIALIZESINGLE-SOURCE(<em>G</em>, <em>s</em>). Prove that there exists a sequence of |<em>V</em>| − 1 relaxation steps that produces <em>v</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>v</em>) for all <em>v</em> ∈ <em>V</em>.
 
-[答案](clrs-sup-3-s-22-5-7.md#b0) · [手册](clrs-sup-2-s-22-5-7.md#b0)
+[Solution](clrs-sup-3-s-22-5-7.md#b0) · [Manual](clrs-sup-2-s-22-5-7.md#b0)
 
 <a id="b71"></a>
 
 <strong>22.5-8</strong> Let <em>G</em> be an arbitrary weighted, directed graph with a negative-weight cycle reachable from the source vertex s. Show how to construct an infinite sequence of relaxations of the edges of <em>G</em> such that every relaxation causes a shortest-path estimate to change.
 
-[答案](clrs-sup-3-s-22-5-8.md#b0) · [手册](clrs-sup-2-s-22-5-8.md#b0)
+[Solution](clrs-sup-3-s-22-5-8.md#b0) · [Manual](clrs-sup-2-s-22-5-8.md#b0)

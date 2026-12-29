@@ -2,6 +2,8 @@
 
 Source page 438 · [中文](../zh/clrs-sup-2-s-16-4-3.md) · [目录](../目录.md)
 
+[Question](clrs-16-4.md#b80)
+
 <a id="b0"></a>
 
 Take a cue from the potential function. When deleting from a table with α ≥ 1/2, if the item being deleted has 1 dollar on it, then remove 1 dollar from the slot of the item being deleted and remove 1 dollar from some other item currently in the table that has 1 dollar on it. Otherwise, remove 1 from two items that each have 1 dollar on them. When deleting from a table with α &lt; 1/2, leave 1 dollar in the vacated slot.

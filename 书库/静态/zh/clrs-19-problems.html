@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-19-problems.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-19-problems"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-19-problems">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-19-problems.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 19 章 · 不相交集合的数据结构</h2><a href="clrs-19.html">19 不相交集合的数据结构</a>
+<a href="clrs-19-1.html">19.1 不相交集合的操作</a>
+<a href="clrs-19-2.html">19.2 不相交集合的链表表示</a>
+<a href="clrs-19-3.html">19.3 不相交集合森林</a>
+<a href="clrs-19-4.html">★ 19.4 结合路径压缩的按秩合并分析</a>
+<a href="clrs-19-problems.html" aria-current="page">思考题</a>
+<a href="clrs-19-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-19-problems">← 返回交互阅读版</a>
+<div class="meta">第 19 章 · 不相交集合的数据结构 · 原版第 709–713 页</div>
+<h1>思考题</h1>
+
+<div id="flow"><div class="row k-exercise" id="b0" data-a="problem-19-1"><div class="cell">19-1 离线最小值</div><a class="pair" href="../en/clrs-19-problems.html#b0" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-19-1.html#b0" title="思考题 19-1 解答">答案</a><a href="clrs-sup-2-s-19-1.html#b0" title="思考题 19-1 解答">手册</a></nav></div>
+<div class="row k-p" id="b1"><p class="cell">在离线最小值问题中，需要在 INSERT 和 EXTRACT-MIN 操作下维护一个动态集合 <span class="math"><em>T</em></span>，其元素取自域 <span class="math">{1, 2, … , <em>n</em>}</span>。输入是一个由 <span class="math"><em>n</em></span> 次 INSERT 调用和 <span class="math"><em>m</em></span> 次 EXTRACT-MIN 调用组成的序列 <span class="math"><em>S</em></span>，其中 <span class="math">{1, 2, … , <em>n</em>}</span> 中的每个键都恰好插入一次。目标是确定每次 EXTRACT-MIN 调用返回哪个键。具体地说，必须填写一个数组 extracted<span class="math">[1: <em>m</em>]</span>，其中对 <span class="math"><em>i</em> = 1, 2</span>, … , <span class="math"><em>m</em></span>，extracted<span class="math">[<em>i</em>]</span> 为第 <span class="math"><em>i</em></span> 次 EXTRACT-MIN 调用返回的键。称该问题为“离线”问题，是因为在确定任何一个返回的键之前，允许先处理整个序列 <span class="math"><em>S</em></span>。</p><a class="pair" href="../en/clrs-19-problems.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">a. 考虑离线最小值问题的以下实例，其中用 <span class="math"><em>i</em></span> 的值表示每个 INSERT<span class="math">(<em>i</em>)</span> 操作，用字母 E 表示每个 EXTRACT-MIN 操作：</div><a class="pair" href="../en/clrs-19-problems.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">4, 8, E, 3, E, 9, 2, 6, E, E, E, 1, 7, E, 5.</p><a class="pair" href="../en/clrs-19-problems.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">在数组 extracted 中填入正确的值。</p><a class="pair" href="../en/clrs-19-problems.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">为了设计求解这一问题的算法，将序列 <span class="math"><em>S</em></span> 分解为由同类操作组成的子序列。也就是说，将 <span class="math"><em>S</em></span> 表示为</p><a class="pair" href="../en/clrs-19-problems.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">I<span class="math"><sub>1</sub></span>, E, I<span class="math"><sub>2</sub></span>, E, I<span class="math"><sub>3</sub></span>, … , I<span class="math"><sub><em>m</em></sub></span>, E, I<span class="math"><sub><em>m</em>+1</sub></span>,</p><a class="pair" href="../en/clrs-19-problems.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">其中每个 E 表示一次 EXTRACT-MIN 调用，每个 I<span class="math"><sub><em>j</em></sub></span> 表示一段（可能为空的）INSERT 调用序列。对每个子序列 I<span class="math"><sub><em>j</em></sub></span>，先把这些操作插入的键放入集合 <span class="math"><em>K</em><sub><em>j</em></sub></span>，若 I<span class="math"><sub><em>j</em></sub></span> 为空，则该集合也为空。随后执行 OFFLINE-MINIMUM 过程。</p><a class="pair" href="../en/clrs-19-problems.html#b7" lang="en">English</a></div>
+<div class="row k-code" id="b8"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">OFFLINE-MINIMUM(<em>m</em>, <em>n</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><strong>for</strong> <em>i</em> = 1 <strong>to</strong> <em>n</em></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">2</span><span>      </span></span><span class="statement">determine <em>j</em> such that <em>i</em> ∈ <em>K</em><sub><em>j</em></sub></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">3</span><span>      </span></span><span class="statement"><strong>if</strong> <em>j</em> ≠ <em>m</em> + 1</span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">4</span><span>          </span></span><span class="statement"><em>extracted</em>[<em>j</em>] = <em>i</em></span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">5</span><span>          </span></span><span class="statement">let <em>l</em> be the smallest value greater than <em>j</em> for which set <em>K</em><sub><em>l</em></sub> exists</span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">6</span><span>          </span></span><span class="statement"><em>K</em><sub><em>l</em></sub> = <em>K</em><sub><em>j</em></sub> ∪ <em>K</em><sub><em>l</em></sub>, destroying <em>K</em><sub><em>j</em></sub></span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">7</span><span>  </span></span><span class="statement"><strong>return</strong> <em>extracted</em></span></span></code></pre><a class="pair" href="../en/clrs-19-problems.html#b8" lang="en">English</a></div>
+<div class="row k-li" id="b9"><div class="cell">b. 论证 OFFLINE-MINIMUM 返回的数组 extracted 是正确的。</div><a class="pair" href="../en/clrs-19-problems.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell">c. 描述如何用不相交集合数据结构高效实现 OFFLINE-MINIMUM。给出你的实现的最坏情况运行时间的尽可能紧的界。</div><a class="pair" href="../en/clrs-19-problems.html#b10" lang="en">English</a></div>
+<div class="row k-exercise" id="b11" data-a="problem-19-2"><div class="cell">19-2 确定深度</div><a class="pair" href="../en/clrs-19-problems.html#b11" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-19-2.html#b0" title="思考题 19-2 解答">答案</a><a href="clrs-sup-2-s-19-2.html#b0" title="思考题 19-2 解答">手册</a></nav></div>
+<div class="row k-p" id="b12"><p class="cell">在深度确定问题中，需要在以下 3 种操作下维护一个由有根树组成的森林 <span class="math">ℱ = {<em>T</em><sub><em>i</em></sub>}</span>。</p><a class="pair" href="../en/clrs-19-problems.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">MAKE-TREE<span class="math">(<em>v</em>)</span> 创建一棵只有结点 <span class="math"><em>v</em></span> 的树。</p><a class="pair" href="../en/clrs-19-problems.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">FIND-DEPTH<span class="math">(<em>v</em>)</span> 返回结点 <span class="math"><em>v</em></span> 在其所在树中的深度。</p><a class="pair" href="../en/clrs-19-problems.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">GRAFT<span class="math">(<em>r</em>, <em>v</em>)</span> 使结点 <span class="math"><em>r</em></span> 成为结点 <span class="math"><em>v</em></span> 的孩子，假设前者是一棵树的根，后者与 <span class="math"><em>r</em></span> 位于不同的树中，且后者本身可以是根，也可以不是根。</p><a class="pair" href="../en/clrs-19-problems.html#b15" lang="en">English</a></div>
+<div class="row k-li" id="b16"><div class="cell">a. 假设采用类似于不相交集合森林的树表示法：<span class="math"><em>v</em></span>.<span class="math"><em>p</em></span> 是结点 <span class="math"><em>v</em></span> 的双亲，唯一的例外是当 <span class="math"><em>v</em></span> 为根时，<span class="math"><em>v</em></span>.<span class="math"><em>p</em> = <em>v</em></span>。再假设通过设置 <span class="math"><em>r</em></span>.<span class="math"><em>p</em> = <em>v</em></span> 来实现 GRAFT<span class="math">(<em>r</em>, <em>v</em>)</span>，并通过从 <span class="math"><em>v</em></span> 沿查找路径向上走到根、返回沿途所遇到的除 <span class="math"><em>v</em></span> 之外的全部结点的个数来实现 FIND-DEPTH<span class="math">(<em>v</em>)</span>。证明由 <span class="math"><em>m</em></span> 次 MAKE-TREE、FIND-DEPTH 和 GRAFT 操作组成的序列的最坏情况运行时间为 <span class="math">Θ(<em>m</em><sup>2</sup>)</span>。</div><a class="pair" href="../en/clrs-19-problems.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">使用按秩合并和路径压缩这两种启发式策略可以缩短最坏情况运行时间。采用不相交集合森林 <span class="math">𝒮 = {<em>S</em><sub><em>i</em></sub>}</span>，其中每个集合 <span class="math"><em>S</em><sub><em>i</em></sub></span>（它本身是一棵树）对应于森林 <span class="math">ℱ</span> 中的一棵树 <span class="math"><em>T</em><sub><em>i</em></sub></span>。然而，集合 <span class="math"><em>S</em><sub><em>i</em></sub></span> 内部的树结构与 <span class="math"><em>T</em><sub><em>i</em></sub></span> 的结构不一定一致。实际上，<span class="math"><em>S</em><sub><em>i</em></sub></span> 的实现并不记录确切的双亲与孩子关系，却仍能据此确定任意结点在 <span class="math"><em>T</em><sub><em>i</em></sub></span> 中的深度。</p><a class="pair" href="../en/clrs-19-problems.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">关键思想是在每个结点 <span class="math"><em>v</em></span> 中维护一个“伪距离”<span class="math"><em>v</em></span>.<span class="math"><em>d</em></span>。定义这个量，使得从 <span class="math"><em>v</em></span> 到它所在集合 <span class="math"><em>S</em><sub><em>i</em></sub></span> 的根的简单路径上，各个伪距离之和等于 <span class="math"><em>v</em></span> 在 <span class="math"><em>T</em><sub><em>i</em></sub></span> 中的深度。也就是说，如果在 <span class="math"><em>S</em><sub><em>i</em></sub></span> 中从 <span class="math"><em>v</em></span> 到根的简单路径为 <span class="math"><em>v</em><sub>0</sub>, <em>v</em><sub>1</sub></span>，…，<span class="math"><em>v</em><sub><em>k</em></sub></span>，其中 <span class="math"><em>v</em><sub>0</sub> = <em>v</em></span>，且 <span class="math"><em>v</em><sub><em>k</em></sub></span> 是 <span class="math"><em>S</em><sub><em>i</em></sub></span> 的根，那么 <span class="math"><em>v</em></span> 在 <span class="math"><em>T</em><sub><em>i</em></sub></span> 中的深度为 <span class="math"><span class="math">∑<sub>j=0</sub><sup>k</sup> v<sub>j</sub>.d</span></span>。</p><a class="pair" href="../en/clrs-19-problems.html#b18" lang="en">English</a></div>
+<div class="row k-li" id="b19"><div class="cell">b. 给出 MAKE-TREE 的一种实现。</div><a class="pair" href="../en/clrs-19-problems.html#b19" lang="en">English</a></div>
+<div class="row k-li" id="b20"><div class="cell">c. 说明如何修改 FIND-SET 来实现 FIND-DEPTH。你的实现应进行路径压缩，运行时间应与查找路径的长度成线性关系。确保你的实现能正确更新伪距离。</div><a class="pair" href="../en/clrs-19-problems.html#b20" lang="en">English</a></div>
+<div class="row k-li" id="b21"><div class="cell">d. 说明如何通过修改 UNION 和 LINK 过程来实现 GRAFT<span class="math">(<em>r</em>, <em>v</em>)</span>，它将分别包含 <span class="math"><em>r</em></span> 和 <span class="math"><em>v</em></span> 的集合合并。确保你的实现能正确更新伪距离。注意，集合 <span class="math"><em>S</em><sub><em>i</em></sub></span> 的根未必是对应的树 <span class="math"><em>T</em><sub><em>i</em></sub></span> 的根。</div><a class="pair" href="../en/clrs-19-problems.html#b21" lang="en">English</a></div>
+<div class="row k-li" id="b22"><div class="cell">e. 给出一个由 <span class="math"><em>m</em></span> 次 MAKE-TREE、FIND-DEPTH 和 GRAFT 操作组成的序列的最坏情况运行时间的紧确界，其中有 <span class="math"><em>n</em></span> 次 MAKE-TREE 操作。</div><a class="pair" href="../en/clrs-19-problems.html#b22" lang="en">English</a></div>
+<div class="row k-exercise" id="b23" data-a="problem-19-3"><div class="cell">19-3 Tarjan 离线最近公共祖先算法</div><a class="pair" href="../en/clrs-19-problems.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">有根树 <span class="math"><em>T</em></span> 中两个结点 <span class="math"><em>u</em></span> 和 <span class="math"><em>v</em></span> 的最近公共祖先是这样一个结点 <span class="math"><em>w</em></span>，它既是 <span class="math"><em>u</em></span> 的祖先，又是 <span class="math"><em>v</em></span> 的祖先，并且在所有这样的祖先中，它在 <span class="math"><em>T</em></span> 中的深度最大。在离线最近公共祖先问题中，给定一棵有根树 <span class="math"><em>T</em></span> 和由 <span class="math"><em>T</em></span> 中的无序结点对组成的任意集合 <span class="math"><em>P</em> = {{<em>u</em>, <em>v</em>}}</span>，要求确定 <span class="math"><em>P</em></span> 中每对结点的最近公共祖先。</p><a class="pair" href="../en/clrs-19-problems.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">为了解决离线最近公共祖先问题，<a href="#b28">LCA</a> 过程通过初始调用 LCA<span class="math">(<em>T</em>.<em>root</em>)</span> 遍历树 <span class="math"><em>T</em></span>。假设遍历之前每个结点的颜色都是 WHITE。</p><a class="pair" href="../en/clrs-19-problems.html#b25" lang="en">English</a></div>
+<div class="row k-li" id="b26"><div class="cell">a. 论证对于每一对 <span class="math">{<em>u</em>, <em>v</em>} ∈ <em>P</em></span>，第 10 行恰好执行一次。</div><a class="pair" href="../en/clrs-19-problems.html#b26" lang="en">English</a></div>
+<div class="row k-li" id="b27"><div class="cell">b. 论证在调用 LCA<span class="math">(<em>u</em>)</span> 的时刻，不相交集合数据结构中集合的个数等于 <span class="math"><em>u</em></span> 在 <span class="math"><em>T</em></span> 中的深度。</div><a class="pair" href="../en/clrs-19-problems.html#b27" lang="en">English</a></div>
+<div class="row k-code" id="b28"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">LCA(<em>u</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln"> 1</span><span>  </span></span><span class="statement">MAKE-SET(<em>u</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln"> 2</span><span>  </span></span><span class="statement">FIND-SET(<em>u</em>).<em>ancestor</em> = <em>u</em></span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln"> 3</span><span>  </span></span><span class="statement"><strong>for</strong> each child <em>v</em> of <em>u</em> in <em>T</em></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln"> 4</span><span>      </span></span><span class="statement">LCA(<em>v</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln"> 5</span><span>      </span></span><span class="statement">UNION(<em>u</em>, <em>v</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln"> 6</span><span>      </span></span><span class="statement">FIND-SET(<em>u</em>).<em>ancestor</em> = <em>u</em></span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln"> 7</span><span>  </span></span><span class="statement"><em>u</em>.<em>color</em> = BLACK</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln"> 8</span><span>  </span></span><span class="statement"><strong>for</strong> each node <em>v</em> such that {<em>u</em>, <em>v</em>} ∈ <em>P</em></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln"> 9</span><span>      </span></span><span class="statement"><strong>if</strong> <em>v</em>.<em>color</em> == BLACK</span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">10</span><span>          </span></span><span class="statement">print “The lowest common ancestor of” <em>u</em> “and” <em>v</em> “is” FIND-SET(<em>v</em>).<em>ancestor</em></span></span></code></pre><a class="pair" href="../en/clrs-19-problems.html#b28" lang="en">English</a></div>
+<div class="row k-li" id="b29"><div class="cell">c. 证明对于每一对 <span class="math">{<em>u</em>, <em>v</em>} ∈ <em>P</em></span>，LCA 都能正确打印出 <span class="math"><em>u</em></span> 和 <span class="math"><em>v</em></span> 的最近公共祖先。</div><a class="pair" href="../en/clrs-19-problems.html#b29" lang="en">English</a></div>
+<div class="row k-li" id="b30"><div class="cell">d. 假设使用<a href="clrs-19-3.html">第 19.3 节</a>给出的不相交集合数据结构的实现，分析 LCA 的运行时间。</div><a class="pair" href="../en/clrs-19-problems.html#b30" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-19-4.html" rel="prev"><small>← 上一节</small>★ 19.4 结合路径压缩的按秩合并分析</a><a href="clrs-19-notes.html" rel="next"><small>下一节 →</small>本章注记</a></nav>
+<footer><a href="../index.html#clrs-19-problems">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

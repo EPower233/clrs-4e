@@ -2,6 +2,8 @@
 
 Source pages 513–514 · [中文](../zh/clrs-sup-2-s-20-3-13.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b73)
+
 <a id="b0"></a>
 
 To determine whether a directed graph is singly connected, run `DFS-VISIT` once from each vertex and classify the edges in each execution. If any edge in any execution of `DFS-VISIT` is classified as a forward or cross edge, then the graph is not singly connected. If every edge in every execution of `DFS-VISIT` is classified as either a tree or back edge, then the graph is singly connected. Obviously, you can stop calling `DFS-VISIT` as soon as any edge is classified as a forward or cross edge. The running time for this algorithm is O(V<sup>2</sup> + VE).
@@ -22,13 +24,9 @@ Directed graph G = (V, E) is not singly connected if and only if for some vertex
 
 <strong><em>Proof</em></strong> Suppose that G is not singly connected. Then there are vertices u and v such that G contains more than one simple path u ⇝ v. When `DFS-VISIT`(G, u)
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-executes, it creates a simple path p<sub>1</sub> of tree edges $u\overset{p_1}{\rightsquigarrow}v$. Let p<sub>2</sub> be another simple
-
-<a id="b6"></a>
-
-path $u\overset{p_2}{\rightsquigarrow}v$. Path p<sub>2</sub> must contain some edge e not in p<sub>1</sub>. Edge e cannot be a tree edge, for otherwise the depth-first tree would not be a tree. Nor can edge e be a back edge, for otherwise path p<sub>2</sub> would not be simple. Therefore, e must be either a forward edge or a cross edge.
+executes, it creates a simple path p<sub>1</sub> of tree edges $u\overset{p_1}{\rightsquigarrow}v$. Let p<sub>2</sub> be another simple path $u\overset{p_2}{\rightsquigarrow}v$. Path p<sub>2</sub> must contain some edge e not in p<sub>1</sub>. Edge e cannot be a tree edge, for otherwise the depth-first tree would not be a tree. Nor can edge e be a back edge, for otherwise path p<sub>2</sub> would not be simple. Therefore, e must be either a forward edge or a cross edge.
 
 <a id="b7"></a>
 

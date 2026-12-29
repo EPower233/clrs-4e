@@ -2,17 +2,15 @@
 
 Source pages 575–576 · [中文](../zh/clrs-sup-2-s-22-4.md) · [目录](../目录.md)
 
+[Question](clrs-22-problems.md#b18)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Since all weights are nonnegative, use Dijkstra’s algorithm. Implement the priority queue as an array Q\[0: |E| + 1\], where Q\[i\] is a list of vertices v for which v.d = i. Initialize v.d for v ≠ s to |E| + 1 instead of to ∞, so that all vertices have a place in Q. (Any initial v.d &gt; δ(s, v) works in the algorithm, since v.d decreases until it reaches δ(s, v).)
 
-<a id="b1"></a>
+<a id="b1"></a><a id="b2"></a>
 
-The |V | `EXTRACT-MINs` can be done in O(E) total time, and decreasing a d value during relaxation can be done in O(1) time, for a total running time
-
-<a id="b2"></a>
-
-of O(E).
+The |V | `EXTRACT-MINs` can be done in O(E) total time, and decreasing a d value during relaxation can be done in O(1) time, for a total running time of O(E).
 
 <a id="b3"></a>
 
@@ -66,16 +64,10 @@ $$
 
 <strong><em>d.</em></strong> We have
 
-<a id="b15"></a>
+<a id="b15"></a><a id="b16"></a>
 
 $$
-\begin{aligned}\widehat w_i(u,v)&=w_i(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\ &\ge2w_{i-1}(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\end{aligned}
-$$
-
-<a id="b16"></a>
-
-$$
-\ge  0.
+\begin{aligned}\widehat w_i(u,v)&=w_i(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\ &\ge2w_{i-1}(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\&\ge  0.\end{aligned}
 $$
 
 <a id="b17"></a>
@@ -130,12 +122,6 @@ To compute all δ(s, v) in O(E lg W) time:
 
 1\. Compute δ<sub>1</sub>(s, v) for all v ∈ V. As shown in part (b), this takes O(E) time.
 
-<a id="b29"></a>
+<a id="b29"></a><a id="b30"></a>
 
-2\. For each i = 2, 3, …, k, compute all δ<sub>i</sub>(s, v) from δ<sub>i −1</sub>(s, v) in O(E) time as shown above. This procedure computes δ(s, v) = δ<sub>k</sub>(s, v) in time
-
-<a id="b30"></a>
-
-$$
-O(Ek) = O(E \lg  W) .
-$$
+2\. For each i = 2, 3, …, k, compute all δ<sub>i</sub>(s, v) from δ<sub>i −1</sub>(s, v) in O(E) time as shown above. This procedure computes δ(s, v) = δ<sub>k</sub>(s, v) in time $O(Ek) = O(E \lg  W)$.

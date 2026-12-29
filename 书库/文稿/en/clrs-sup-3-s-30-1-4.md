@@ -2,6 +2,8 @@
 
 Source page 394 · [中文](../zh/clrs-sup-3-s-30-1-4.md) · [目录](../目录.md)
 
+[Question](clrs-30-1.md#b61)
+
 <a id="b0"></a>
 
 Assume for sake of contradiction that we have a set S of n − 1 point-value pairs that specify a unique polynomial of degree-bound n.

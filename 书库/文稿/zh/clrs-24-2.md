@@ -2,6 +2,8 @@
 
 原版第 876–897 页 · [English](../en/clrs-24-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-24-3.md#b0) · [手册](clrs-sup-2-l-24-3.md#b0)
+
 参校 · 中文第 3 版 · 26.2 Ford-Fulkerson方法 · 第 432 页
 
 <a id="b0"></a>
@@ -68,7 +70,7 @@ $$
 
 <a id="b13"></a>
 
-![Figure 24.4 (a) The flow network G and flow f of Figure 24.1(b). (b) The residual netwo…](../../assets/clrs/i13474.jpg)
+![图 24.4　流、残量网络与增广路径](../../assets/art4/i13474-zh.svg)
 
 <a id="b14"></a>
 
@@ -124,7 +126,9 @@ $$
 
 <a id="b26"></a>
 
-(<em>f</em> ↑ <em>f</em>′)(<em>u</em>, <em>v</em>) = <em>f</em> (<em>u</em>, <em>v</em>) + <em>f</em> ′(<em>u</em>, <em>v</em>) − <em>f</em> ′(<em>v</em>, <em>u</em>)（根据式 (24.4)）<br> ≥ <em>f</em> (<em>u</em>, <em>v</em>) + <em>f</em> ′(<em>u</em>, <em>v</em>) − <em>f</em> (<em>u</em>, <em>v</em>)（因为 <em>f</em> ′(<em>v</em>, <em>u</em>) ≤ <em>f</em> (<em>u</em>, <em>v</em>)）<br> = <em>f</em> ′(<em>u</em>, <em>v</em>) <br> ≥ 0。
+$$
+\begin{aligned}(f\uparrow f')(u,v)&=f(u,v)+f'(u,v)-f'(v,u)&&\text{(由式 (24.4))}\\&\ge f(u,v)+f'(u,v)-f(u,v)&&\text{(因为 }f'(v,u)\le f(u,v)\text{)}\\&=f'(u,v)\\&\ge 0.\end{aligned}
+$$
 
 <a id="b27"></a>
 
@@ -537,7 +541,23 @@ $$
 
 <a id="b118"></a>
 
-<em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) ≤ <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) + 1（由[引理 22.10](clrs-22-5.md#b3)，即三角不等式）<br> ≤ <em>δ</em><sub><em>f</em></sub>′ (<em>s</em>, <em>u</em>) + 1（由不等式 (24.12)）<br> = <em>δ</em><sub><em>f</em></sub>′ (<em>s</em>, <em>v</em>)（由式 (24.11)），
+$$
+\delta_f(s,v)\le\delta_f(s,u)+1
+$$
+
+（由[引理 22.10](clrs-22-5.md#b3)，即三角不等式）
+
+$$
+\le\delta_{f'}(s,u)+1
+$$
+
+（由不等式 (24.12)）
+
+$$
+=\delta_{f'}(s,v)
+$$
+
+（由式 (24.11)），
 
 <a id="b119"></a>
 
@@ -549,7 +569,9 @@ $$
 
 <a id="b121"></a>
 
-<em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>v</em>) = <em>δ</em><sub><em>f</em></sub> (<em>s</em>, <em>u</em>) − 1 <br> ≤ <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>u</em>) − 1（由不等式 (24.12)）<br> = <em>δ</em><sub><em>f</em>′</sub> (<em>s</em>, <em>v</em>) − 2（由式 (24.11)），
+$$
+\begin{aligned}\delta_f(s,v)&=\delta_f(s,u)-1\\&\le\delta_{f'}(s,u)-1&&\text{(由不等式 (24.12))}\\&=\delta_{f'}(s,v)-2&&\text{(由式 (24.11))},\end{aligned}
+$$
 
 <a id="b122"></a>
 

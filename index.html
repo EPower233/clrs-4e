@@ -7,7 +7,8 @@
 <meta name="color-scheme" content="light dark">
 <meta name="generator" content="VitePress 1.6.4, Teek 1.6.3">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-src 'none';">
-<title>双语书架</title>
+<title>算法导论（第 4 版）</title>
+<script src="书库/paper-init.js"></script>
 <link rel="stylesheet" href="书库/theme/book.css">
 <link rel="stylesheet" href="书库/katex/katex.min.css">
 <link rel="stylesheet" href="书库/reader.css">
@@ -17,22 +18,40 @@
 <script src="书库/theme/book.js" defer></script>
 <script src="书库/katex/katex.min.js" defer></script>
 <script src="书库/shelf.js" defer></script>
+<script src="书库/guide-data.js" defer></script>
+<script src="书库/layout.js" defer></script>
 <script src="书库/markdown.js" defer></script>
 <script src="书库/reflow.js" defer></script>
 <script src="书库/tables.js" defer></script>
 <script src="书库/typeset.js" defer></script>
 <script src="书库/study.js" defer></script>
+<script src="书库/reading-state.js" defer></script>
 <script src="书库/reader.js" defer></script>
-<script src="书库/beam.js" defer></script>
 <link rel="stylesheet" href="书库/home.css">
 <link rel="stylesheet" href="书库/study.css">
-<link rel="stylesheet" href="书库/beam.css">
+<link rel="stylesheet" href="书库/media.css">
+<link rel="stylesheet" href="书库/print.css" media="print">
 </head>
 <body>
+<section id="reader-help" class="startup" aria-label="无脚本版">
+<h1>算法导论 · 第 4 版</h1>
+<p lang="en">Introduction to Algorithms · Fourth Edition</p>
+<p><a href="书库/静态/index.html">无脚本版全书目录 <span lang="en">· HTML without JavaScript</span></a></p>
+<noscript>
+<style>#app{display:none}#reader-help{animation:none;opacity:1;visibility:visible}</style>
+<nav aria-label="分册入口"><ol>
+<li><a href="书库/静态/zh/clrs-title.html">教材</a> · <a lang="en" href="书库/静态/en/clrs-title.html">Textbook</a></li>
+<li><a href="书库/静态/zh/clrs-sup-1-imprint.html">讲义</a> · <a lang="en" href="书库/静态/en/clrs-sup-1-imprint.html">Lecture Notes</a></li>
+<li><a href="书库/静态/zh/clrs-sup-2-imprint.html">教师手册</a> · <a lang="en" href="书库/静态/en/clrs-sup-2-imprint.html">Instructor’s Manual</a></li>
+<li><a href="书库/静态/zh/clrs-sup-3-imprint.html">习题解答</a> · <a lang="en" href="书库/静态/en/clrs-sup-3-imprint.html">Solutions</a></li>
+</ol></nav>
+</noscript>
+</section>
 <div id="app"><p class="loading">正在打开书架…</p></div>
+<dialog id="section-panel" class="reading-panel" aria-label="本节目录"></dialog>
 <dialog id="modal"></dialog>
 <dialog id="media"></dialog>
 <div id="hint" role="status" aria-live="polite"></div>
-<noscript>请使用浏览器打开，并允许载入同一文件夹内的 JavaScript。</noscript>
+
 </body>
 </html>

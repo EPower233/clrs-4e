@@ -2,6 +2,8 @@
 
 Source page 43 · [中文](../zh/clrs-sup-3-s-4-4-3.md) · [目录](../目录.md)
 
+[Question](clrs-4-4.md#b47)
+
 <a id="b0"></a>
 
 To show by substitution that T(n) = Ω(n lg n), we guess that T(n) ≥ dn lg n, where d &gt; 0 is a constant that we will choose. Let c &gt; 0 be the constant in the Θ(n) term of the recurrence, so that we have

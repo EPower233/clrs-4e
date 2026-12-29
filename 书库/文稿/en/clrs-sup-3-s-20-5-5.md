@@ -2,6 +2,8 @@
 
 Source pages 296–297 · [中文](../zh/clrs-sup-3-s-20-5-5.md) · [目录](../目录.md)
 
+[Question](clrs-20-5.md#b34)
+
 <a id="b0"></a>
 
 We have at our disposal an O(V + E)-time algorithm that computes strongly connected components. Let us assume that the output of this algorithm is a mapping u.scc, giving the number of the strongly connected component containing vertex u, for each vertex u. Without loss of generality, assume that u.scc is an integer in the set {1, 2, …, |V |}.
@@ -26,13 +28,9 @@ Construct this set in Θ(E) time by going through all edges in E and looking up 
 
 Having constructed S, remove all elements of the form (x, x). Alternatively, when constructing S, do not put an element in S when there is an edge (u, v) for which u.scc = v.scc. S now has at most |E| elements.
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-Now sort the elements of S using radix sort. Sort on one component at a time. The order does not matter. In other words, perform two passes of counting sort. The time to do so is O(V + E), since the values being sorted are integers in the range
-
-<a id="b7"></a>
-
-1 to |V |.
+Now sort the elements of S using radix sort. Sort on one component at a time. The order does not matter. In other words, perform two passes of counting sort. The time to do so is O(V + E), since the values being sorted are integers in the range 1 to |V |.
 
 <a id="b8"></a>
 

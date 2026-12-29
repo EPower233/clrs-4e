@@ -6,7 +6,7 @@ Source pages 623–627 · [中文](../zh/clrs-16-problems.md) · [目录](../目
 
 <strong><em>16-1 Binary reflected Gray code</em></strong>
 
-[答案](clrs-sup-3-s-16-1.md#b0) · [手册](clrs-sup-2-s-16-1.md#b0)
+[Solution](clrs-sup-3-s-16-1.md#b0) · [Manual](clrs-sup-2-s-16-1.md#b0)
 
 <a id="b1"></a>
 
@@ -36,7 +36,7 @@ For example, for <em>k</em> = 2, first form the binary reflected Gray code 〈0,
 
 <strong><em>16-2 Making binary search dynamic</em></strong>
 
-[答案](clrs-sup-3-s-16-2.md#b0) · [手册](clrs-sup-2-s-16-2.md#b0)
+[Solution](clrs-sup-3-s-16-2.md#b0) · [Manual](clrs-sup-2-s-16-2.md#b0)
 
 <a id="b8"></a>
 
@@ -118,7 +118,7 @@ where <em>c</em> is a sufficiently large constant that depends on <em>α</em>.
 
 <strong><em>16-4 The cost of restructuring red-black trees</em></strong>
 
-[答案](clrs-sup-3-s-16-4.md#b0) · [手册](clrs-sup-2-s-16-4.md#b0)
+[Solution](clrs-sup-3-s-16-4.md#b0) · [Manual](clrs-sup-2-s-16-4.md#b0)
 
 <a id="b27"></a>
 

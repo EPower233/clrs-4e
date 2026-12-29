@@ -2,6 +2,8 @@
 
 Source pages 632–633 · [中文](../zh/clrs-sup-2-s-24-6.md) · [目录](../目录.md)
 
+[Question](clrs-24-problems.md#b34)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Start with simple changes to the `INITIALIZE-SINGLE-SOURCE` and `RELAX` procedures:
@@ -67,12 +69,12 @@ $$
 
 <a id="b9"></a>
 
-Let r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|, so that r<sub>i +1</sub> ≤ r<sub>i</sub>(1 − 1/ |E|) and r<sub>0</sub> = |f<sup>∗</sup>|. Iterating this formula starting from f<sub>0</sub> gives r<sub>i</sub> ≤ r<sub>0</sub>(1 − 1/ |E|)<sup>i</sup>, so that |f<sup>∗</sup>| − |f<sub>i</sub>| ≤
+Let r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|, so that r<sub>i +1</sub> ≤ r<sub>i</sub>(1 − 1/ |E|) and r<sub>0</sub> = |f<sup>∗</sup>|. Iterating this formula starting from f<sub>0</sub> gives r<sub>i</sub> ≤ r<sub>0</sub>(1 − 1/ |E|)<sup>i</sup>, so that
 
 <a id="b10"></a>
 
 $$
-|f^{∗}|\left(1 - \frac{1}{|E|}\right)^{i} .
+|f^{\ast}|-|f_i|\le |f^{\ast}|\left(1-\frac{1}{|E|}\right)^i.
 $$
 
 <a id="b11"></a>
@@ -89,16 +91,10 @@ $$
 
 <strong><em>f.</em></strong> Letting i = |E| ln |f<sup>∗</sup>| gives
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
 $$
-\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-\frac{|E|\ln |f^{\ast}|}{|E|}}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot\frac{1}{|f^{\ast}|}\end{aligned}
-$$
-
-<a id="b15"></a>
-
-$$
-= 1.
+\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-\frac{|E|\ln |f^{\ast}|}{|E|}}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot\frac{1}{|f^{\ast}|}\\&= 1.\end{aligned}
 $$
 
 <a id="b16"></a>

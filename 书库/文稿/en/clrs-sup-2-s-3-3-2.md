@@ -2,6 +2,8 @@
 
 Source page 58 · [中文](../zh/clrs-sup-2-s-3-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-3-3.md#b106)
+
 <a id="b0"></a>
 
 Equation (3.3) gives ⌊αn⌋ = − ⌈−αn⌉, so that ⌊αn⌋ + ⌈−αn⌉ = 0. Thus, we have

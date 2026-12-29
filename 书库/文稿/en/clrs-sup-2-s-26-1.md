@@ -2,6 +2,8 @@
 
 Source pages 669–670 · [中文](../zh/clrs-sup-2-s-26-1.md) · [目录](../目录.md)
 
+[Question](clrs-26-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Similar to `MAT-VEC-MAIN-LOOP`, the required procedure, which we name `NESTED-SUM-ARRAYS`, will take parameters i and j to specify the range of the array that is being computed in parallel. In order to perform the pairwise addition of two n-element arrays A and B and store the result into array C, we call `NESTED-SUM-ARRAYS`(A, B, C, 1, n).

@@ -2,6 +2,8 @@
 
 Source pages 442–447 · [中文](../zh/clrs-13-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-13-2.md#b0) · [Manual](clrs-sup-2-l-13-2.md#b0)
+
 参校 · 中文第 3 版 · 13.1 红黑树的性质 · 第 188 页
 
 <a id="b0"></a>
@@ -114,34 +116,34 @@ As an immediate consequence of this lemma, each of the dynamic-set operations SE
 
 <strong>13.1-3</strong> Define a <strong><em>relaxed red-black tree</em></strong> as a binary search tree that satisfies red-black properties 1, 3, 4, and 5, but whose root may be either red or black. Consider a relaxed red-black tree <em>T</em> whose root is red. If the root of <em>T</em> is changed to black but no other changes occur, is the resulting tree a red-black tree?
 
-[答案](clrs-sup-3-s-13-1-3.md#b0) · [手册](clrs-sup-2-s-13-1-3.md#b0)
+[Solution](clrs-sup-3-s-13-1-3.md#b0) · [Manual](clrs-sup-2-s-13-1-3.md#b0)
 
 <a id="b27"></a>
 
 <strong>13.1-4</strong> Suppose that every black node in a red-black tree “absorbs” all of its red children, so that the children of any red node become children of the black parent. (Ignore what happens to the keys.) What are the possible degrees of a black node after all its red children are absorbed? What can you say about the depths of the leaves of the resulting tree?
 
-[答案](clrs-sup-3-s-13-1-4.md#b0) · [手册](clrs-sup-2-s-13-1-4.md#b0)
+[Solution](clrs-sup-3-s-13-1-4.md#b0) · [Manual](clrs-sup-2-s-13-1-4.md#b0)
 
 <a id="b28"></a>
 
 <strong>13.1-5</strong> Show that the longest simple path from a node <em>x</em> in a red-black tree to a descendant leaf has length at most twice that of the shortest simple path from node <em>x</em> to a descendant leaf.
 
-[答案](clrs-sup-3-s-13-1-5.md#b0) · [手册](clrs-sup-2-s-13-1-5.md#b0)
+[Solution](clrs-sup-3-s-13-1-5.md#b0) · [Manual](clrs-sup-2-s-13-1-5.md#b0)
 
 <a id="b29"></a>
 
 <strong>13.1-6</strong> What is the largest possible number of internal nodes in a red-black tree with black-height <em>k</em>? What is the smallest possible number?
 
-[答案](clrs-sup-3-s-13-1-6.md#b0) · [手册](clrs-sup-2-s-13-1-6.md#b0)
+[Solution](clrs-sup-3-s-13-1-6.md#b0) · [Manual](clrs-sup-2-s-13-1-6.md#b0)
 
 <a id="b30"></a>
 
 <strong>13.1-7</strong> Describe a red-black tree on <em>n</em> keys that realizes the largest possible ratio of red internal nodes to black internal nodes. What is this ratio? What tree has the smallest possible ratio, and what is the ratio?
 
-[答案](clrs-sup-3-s-13-1-7.md#b0) · [手册](clrs-sup-2-s-13-1-7.md#b0)
+[Solution](clrs-sup-3-s-13-1-7.md#b0) · [Manual](clrs-sup-2-s-13-1-7.md#b0)
 
 <a id="b31"></a>
 
 <strong>13.1-8</strong> Argue that in a red-black tree, a red node cannot have exactly one non-NIL child.
 
-[答案](clrs-sup-3-s-13-1-8.md#b0) · [手册](clrs-sup-2-s-13-1-8.md#b0)
+[Solution](clrs-sup-3-s-13-1-8.md#b0) · [Manual](clrs-sup-2-s-13-1-8.md#b0)

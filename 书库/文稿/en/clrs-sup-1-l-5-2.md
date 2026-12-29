@@ -2,6 +2,8 @@
 
 Source pages 57–59 · [中文](../zh/clrs-sup-1-l-5-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-5-2.md#b0)
+
 <a id="b0"></a>
 
 A simple yet powerful technique for computing the expected value of a random variable. Provides an easy way to convert a probability to an expectation.
@@ -64,7 +66,11 @@ Determine the expected number of heads from one flip of a fair coin.
 
 <a id="b12"></a>
 
-- Pr {H} = Pr {T} = 1/2.
+•
+
+$$
+\Pr\{H\}=\Pr\{T\}=\frac12.
+$$
 
 <a id="b13"></a>
 
@@ -110,13 +116,9 @@ Determine the expected number of heads in n coin flips.
 
 - Expected number of heads is E \[X\] = E $[\sum^{n}_{i=1}X_{i}]$.
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a>
 
-- <strong><em>Problem:</em></strong> We want E $[\sum^{n}_{i=1}X_{i}]$. We have only the individual expectations
-
-<a id="b25"></a>
-
-E \[X<sub>1</sub>\], E \[X<sub>2</sub>\], …, E \[X<sub>n</sub>\].
+- <strong><em>Problem:</em></strong> We want E $[\sum^{n}_{i=1}X_{i}]$. We have only the individual expectations $\mathrm E[X_1],\allowbreak\mathrm E[X_2],\ldots,\mathrm E[X_n]$.
 
 <a id="b26"></a>
 

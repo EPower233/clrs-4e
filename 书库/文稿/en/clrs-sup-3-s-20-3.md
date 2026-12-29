@@ -2,6 +2,8 @@
 
 Source pages 300–303 · [中文](../zh/clrs-sup-3-s-20-3.md) · [目录](../目录.md)
 
+[Question](clrs-20-problems.md#b20)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> An Euler tour is a single cycle that traverses each edge of G exactly once, but it might not be a simple cycle. An Euler tour can be decomposed into a set of edge-disjoint simple cycles, however.

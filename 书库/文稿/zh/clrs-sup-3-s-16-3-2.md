@@ -2,6 +2,8 @@
 
 原版第 239–240 页 · [English](../en/clrs-sup-3-s-16-3-2.md) · [目录](../目录.md)
 
+[原题](clrs-16-3.md#b37)
+
 <a id="b0"></a>
 
 将 D<sub>i</sub> 的势能定义为
@@ -20,30 +22,18 @@ $$
 
 若 i 不是 2 的幂，则第 i 次操作的摊还代价为
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
 $$
-\begin{aligned}\widehat c_i&=c_i+\Phi(D_i)-\Phi(D_{i-1})\\ &=1+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg(i-1)\rfloor+1})\\ &=1+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg i\rfloor+1})\end{aligned}
-$$
-
-<a id="b5"></a>
-
-$$
-= 3.
+\begin{aligned}\widehat c_i&=c_i+\Phi(D_i)-\Phi(D_{i-1})\\ &=1+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg(i-1)\rfloor+1})\\ &=1+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg i\rfloor+1})\\&= 3.\end{aligned}
 $$
 
 <a id="b6"></a>
 
 若对某个非负整数 k 有 i = 2<sup>k</sup>，则第 i 次操作的摊还代价为
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a>
 
 $$
-\begin{aligned}\widehat c_i&=c_i+\Phi(D_i)-\Phi(D_{i-1})\\ &=i+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg(i-1)\rfloor+1})\\ &=2^k+(2\cdot2^k-2^{\left\lfloor\lg 2^k\right\rfloor+1})-(2(2^k-1)-2^{\left\lfloor\lg(2^k-1)\right\rfloor+1})\\ &=2^k+(2^{k+1}-2^{k+1})-(2^{k+1}-2-2^{(k-1)+1})\\ &=2^k-(2^k-2)\end{aligned}
-$$
-
-<a id="b8"></a>
-
-$$
-= 2.
+\begin{aligned}\widehat c_i&=c_i+\Phi(D_i)-\Phi(D_{i-1})\\ &=i+(2i-2^{\lfloor\lg i\rfloor+1})-(2(i-1)-2^{\lfloor\lg(i-1)\rfloor+1})\\ &=2^k+(2\cdot2^k-2^{\left\lfloor\lg 2^k\right\rfloor+1})-(2(2^k-1)-2^{\left\lfloor\lg(2^k-1)\right\rfloor+1})\\ &=2^k+(2^{k+1}-2^{k+1})-(2^{k+1}-2-2^{(k-1)+1})\\ &=2^k-(2^k-2)\\&= 2.\end{aligned}
 $$

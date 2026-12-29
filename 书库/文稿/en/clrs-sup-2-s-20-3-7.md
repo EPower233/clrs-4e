@@ -2,6 +2,8 @@
 
 Source page 509 · [中文](../zh/clrs-sup-2-s-20-3-7.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b67)
+
 <a id="b0"></a>
 
 Consider the example graph and depth-first search below.

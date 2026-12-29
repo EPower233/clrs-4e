@@ -2,6 +2,8 @@
 
 Source pages 1247–1257 · [中文](../zh/clrs-32-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-32-4.md#b0) · [Manual](clrs-sup-2-l-32-4.md#b0)
+
 参校 · 中文第 3 版 · 32.3 利用有限自动机进行字符串匹配 · 第 597 页
 
 <a id="b0"></a>
@@ -284,34 +286,34 @@ The running time of COMPUTE-TRANSITION-FUNCTION is <em>O</em>(<em>m</em><sup>3</
 
 <strong>32.3-1</strong> Draw a state-transition diagram for the string-matching automaton for the pattern <em>P</em> = `aabab` over the alphabet Σ = {`a`, `b`} and illustrate its operation on the text string <em>T</em> = `aaababaabaababaab`.
 
-[答案](clrs-sup-3-s-32-3-1.md#b0) · [手册](clrs-sup-2-s-32-3-1.md#b0)
+[Solution](clrs-sup-3-s-32-3-1.md#b0) · [Manual](clrs-sup-2-s-32-3-1.md#b0)
 
 <a id="b60"></a>
 
 <strong>32.3-2</strong> Draw a state-transition diagram for the string-matching automaton for the pattern <em>P</em> = `ababbabbababbababbabb` over the alphabet Σ = {`a`, `b`}.
 
-[答案](clrs-sup-3-s-32-3-2.md#b0) · [手册](clrs-sup-2-s-32-3-2.md#b0)
+[Solution](clrs-sup-3-s-32-3-2.md#b0) · [Manual](clrs-sup-2-s-32-3-2.md#b0)
 
 <a id="b61"></a>
 
 <strong>32.3-3</strong> A pattern <em>P</em> is <strong><em>nonoverlappable</em></strong> if <em>P</em>\[:<em>k</em>\] ⊐ <em>P</em>\[:<em>q</em>\] implies <em>k</em> = 0 or <em>k</em> = <em>q</em>. Describe the state-transition diagram of the string-matching automaton for a nonoverlappable pattern.
 
-[答案](clrs-sup-3-s-32-3-3.md#b0) · [手册](clrs-sup-2-s-32-3-3.md#b0)
+[Solution](clrs-sup-3-s-32-3-3.md#b0) · [Manual](clrs-sup-2-s-32-3-3.md#b0)
 
 <a id="b62"></a>
 
 <strong>32.3-4</strong> Let <em>x</em> and <em>y</em> be prefixes of the pattern <em>P</em>. Prove that <em>x</em> ⊐ <em>y</em> implies <em>σ</em>(<em>x</em>) ≤ <em>σ</em>(<em>y</em>).
 
-[答案](clrs-sup-3-s-32-3-4.md#b0) · [手册](clrs-sup-2-s-32-3-4.md#b0)
+[Solution](clrs-sup-3-s-32-3-4.md#b0) · [Manual](clrs-sup-2-s-32-3-4.md#b0)
 
 <a id="b63"></a>
 
 <strong>★ 32.3-5</strong> Given two patterns <em>P</em> and <em>P</em>′, describe how to construct a finite automaton that determines all occurrences of <em>either</em> pattern. Try to minimize the number of states in your automaton.
 
-[答案](clrs-sup-3-s-32-3-5.md#b0) · [手册](clrs-sup-2-s-32-3-5.md#b0)
+[Solution](clrs-sup-3-s-32-3-5.md#b0) · [Manual](clrs-sup-2-s-32-3-5.md#b0)
 
 <a id="b64"></a>
 
 <strong>32.3-6</strong> Given a pattern <em>P</em> containing gap characters (see [Exercise 32.1-4](clrs-32-1.md#b13)), show how to build a finite automaton that can find an occurrence of <em>P</em> in a text <em>T</em> in <em>O</em>(<em>n</em>) matching time, where <em>n</em> = |<em>T</em>|.
 
-[答案](clrs-sup-3-s-32-3-6.md#b0) · [手册](clrs-sup-2-s-32-3-6.md#b0)
+[Solution](clrs-sup-3-s-32-3-6.md#b0) · [Manual](clrs-sup-2-s-32-3-6.md#b0)

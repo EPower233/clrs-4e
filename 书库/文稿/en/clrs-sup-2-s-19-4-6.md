@@ -2,6 +2,8 @@
 
 Source pages 479–480 · [中文](../zh/clrs-sup-2-s-19-4-6.md) · [目录](../目录.md)
 
+[Question](clrs-19-4.md#b124)
+
 <a id="b0"></a>
 
 Make the following changes:

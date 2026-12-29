@@ -2,6 +2,8 @@
 
 原版第 25 页 · [English](../en/clrs-sup-3-s-3-2-1.md) · [目录](../目录.md)
 
+[原题](clrs-3-2.md#b91)
+
 <a id="b0"></a>
 
 首先明确函数 max {f(n), g(n)} 的含义。定义函数 h(n) = max {f(n), g(n)}，则

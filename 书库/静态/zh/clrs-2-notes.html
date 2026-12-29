@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>本章注记 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-2-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-2-notes"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-2-notes">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-2-notes.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 2 章 · 入门</h2><a href="clrs-2.html">2 入门</a>
+<a href="clrs-2-1.html">2.1 插入排序</a>
+<a href="clrs-2-2.html">2.2 算法分析</a>
+<a href="clrs-2-3.html">2.3 算法设计</a>
+<a href="clrs-2-problems.html">思考题</a>
+<a href="clrs-2-notes.html" aria-current="page">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-2-notes">← 返回交互阅读版</a>
+<div class="meta">第 2 章 · 入门 · 原版第 81–84 页</div>
+<h1>本章注记</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">1968 年，Knuth 出版了总题为《计算机程序设计艺术》的三卷本著作 <span class="math">[259, 260, 261]</span> 的第 1 卷。第 1 卷以运行时间分析为重点，开创了现代计算机算法研究的先河。对于本书介绍的许多主题，这套著作至今仍是引人入胜、值得参考的读物。据 Knuth 介绍，英文单词“algorithm”（算法）源于 9 世纪波斯数学家“al-Khowârizmî”的名字。</p><a class="pair" href="../en/clrs-2-notes.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">Aho、Hopcroft 和 Ullman <a href="clrs-bibliography.html#b4">[5]</a> 提倡用算法的渐近分析来比较算法的相对性能，其所用记号包括<a href="clrs-3.html">第 3 章</a>将要介绍的 <span class="math">Θ</span> 记号等。他们还推广了用递归关系描述递归算法运行时间的做法。</p><a class="pair" href="../en/clrs-2-notes.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">Knuth <a href="clrs-bibliography-251.html#b10">[261]</a> 对众多排序算法作了百科全书式的论述。他对排序算法的比较（第 381 页）包括精确计算执行步数的分析，就像我们在本章中对插入排序所做的分析一样。Knuth 在讨论插入排序时介绍了这一算法的几种变体。其中最重要的是 D. L. Shell 提出的希尔排序，它对输入中按固定间隔取出的子数组进行插入排序，从而得到了一种更快的排序算法。</p><a class="pair" href="../en/clrs-2-notes.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">Knuth 也介绍了归并排序。他提到，早在 1938 年，人们就发明了一种机械式卡片整理机，只需扫描一遍就能将两叠穿孔卡片归并为一叠。计算机科学的先驱之一 J. von Neumann 似乎早在 1945 年就为 EDVAC 计算机编写了归并排序程序。</p><a class="pair" href="../en/clrs-2-notes.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">Gries <a href="clrs-bibliography-151.html#b49">[200]</a> 叙述了程序正确性证明的早期历史。他认为 P. Naur 撰写了这一领域的第一篇文章，并将循环不变式的提出归功于 R. W. Floyd。在如何证明程序正确性方面，Mitchell 的教材 <a href="clrs-bibliography-301.html#b28">[329]</a> 是一本很好的参考书。</p><a class="pair" href="../en/clrs-2-notes.html#b4" lang="en">English</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-2-1.html#b4" title="原版第 45 页"><sup>1</sup></a> 如果你只熟悉 Python，可以把数组看作类似于 Python 列表的结构。</aside><a class="pair" href="../en/clrs-2-notes.html#b5" lang="en">English</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-2"><aside class="cell"><a href="clrs-2-1.html#b22" title="原版第 48 页"><sup>2</sup></a> 对于 <strong>for</strong> 循环，第一次迭代前检查循环不变式的时刻，恰好在给循环计数变量赋初值之后、首次检测循环头中的条件之前。对于 INSERTION-SORT，这一时刻在给变量 <span class="math"><em>i</em></span> 赋值 2 之后、首次检测是否满足 <span class="math"><em>i</em> ≤ <em>n</em></span> 之前。</aside><a class="pair" href="../en/clrs-2-notes.html#b6" lang="en">English</a></div>
+<div class="row k-footnote" id="b7" data-a="fn-3"><aside class="cell"><a href="clrs-2-1.html#b29" title="原版第 49 页"><sup>3</sup></a> 在 <strong>if-else</strong> 语句中，<strong>else</strong> 与其配对的 <strong>if</strong> 缩进相同。<strong>else</strong> 子句的第一条可执行语句与关键字 <strong>else</strong> 写在同一行。对于多路条件判断，我们从第 2 个判断起使用 <strong>elseif</strong>。如果 <strong>else</strong> 子句的第一条语句是 <strong>if</strong> 语句，就将它写在 <strong>else</strong> 的下一行，以免误读为 <strong>elseif</strong>。</aside><a class="pair" href="../en/clrs-2-notes.html#b7" lang="en">English</a></div>
+<div class="row k-footnote" id="b8" data-a="fn-4"><aside class="cell"><a href="clrs-2-1.html#b29" title="原版第 49 页"><sup>4</sup></a> 纸质版把每个过程的伪代码完整地排在同一页上，便于读者辨认各层缩进。</aside><a class="pair" href="../en/clrs-2-notes.html#b8" lang="en">English</a></div>
+<div class="row k-footnote" id="b9" data-a="fn-5"><aside class="cell"><a href="clrs-2-1.html#b30" title="原版第 49 页"><sup>5</sup></a> 大多数分块结构的语言都有等价的结构，尽管具体语法可能有所不同。Python 没有 <strong>repeat-until</strong> 循环，它的 <strong>for</strong> 循环与本书中的 <strong>for</strong> 循环的工作方式也不同。可以把伪代码行“<strong>for</strong> <span class="math"><em>i</em> = 1</span> <strong>to</strong> <span class="math"><em>n</em></span>”看作相当于 Python 中的“for i in range(1, n<span class="math">+1</span>)”。</aside><a class="pair" href="../en/clrs-2-notes.html#b9" lang="en">English</a></div>
+<div class="row k-footnote" id="b10" data-a="fn-6"><aside class="cell"><a href="clrs-2-1.html#b30" title="原版第 50 页"><sup>6</sup></a> 在 Python 中，循环计数器在退出循环后会保留其值，但它保留的是 <strong>for</strong> 循环最后一次迭代时的值，并非超出循环界限的值。这是因为 Python 的 <strong>for</strong> 循环遍历的是一个列表，其中可能含有非数值的元素。</aside><a class="pair" href="../en/clrs-2-notes.html#b10" lang="en">English</a></div>
+<div class="row k-footnote" id="b11" data-a="fn-7"><aside class="cell"><a href="clrs-2-1.html#b35" title="原版第 50 页"><sup>7</sup></a> 如果你习惯用 Python 编程，请记住，在本书中，子数组 <span class="math"><em>A</em>[<em>i</em> : <em>j</em>]</span> 包括元素 <span class="math"><em>A</em>[<em>j</em>]</span>。而在 Python 中，<span class="math"><em>A</em>[<em>i</em> : <em>j</em>]</span> 的最后一个元素是 <span class="math"><em>A</em>[<em>j</em> – 1]</span>。Python 允许使用负下标，从列表末尾开始计数。本书不使用负数组下标。</aside><a class="pair" href="../en/clrs-2-notes.html#b11" lang="en">English</a></div>
+<div class="row k-footnote" id="b12" data-a="fn-8"><aside class="cell"><a href="clrs-2-1.html#b41" title="原版第 52 页"><sup>8</sup></a> 借助 Python 的元组记法，<strong>return</strong> 语句可以返回多个值，无须创建由程序员自定义的类的对象。</aside><a class="pair" href="../en/clrs-2-notes.html#b12" lang="en">English</a></div>
+<div class="row k-footnote" id="b13" data-a="fn-9"><aside class="cell"><a href="clrs-2-2.html#b1" title="原版第 54 页"><sup>9</sup></a> 我们假设同一数组中的每个元素占用相同的字节数，而且这些元素存储在连续的内存位置上。例如，如果数组 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 的起始内存地址为 1000，每个元素占 4 个字节，那么元素 <span class="math"><em>A</em>[<em>i</em>]</span> 的地址就是 <span class="math">1000 + 4(<em>i</em> – 1)</span>。一般而言，计算某个特定数组元素的内存地址至多需要一次减法（下标从 0 开始的数组无须减法）、一次乘法（如果元素的大小恰为 2 的整数次幂，通常用移位操作实现）和一次加法。此外，对于按顺序遍历数组元素的代码，优化编译器只需生成一次加法操作，就能算出每个元素的地址，即把元素的大小加到前一个元素的地址上。</aside><a class="pair" href="../en/clrs-2-notes.html#b13" lang="en">English</a></div>
+<div class="row k-footnote" id="b14" data-a="fn-10"><aside class="cell"><a href="clrs-2-2.html#b12" title="原版第 58 页"><sup>10</sup></a> 这里有一些细节需要注意。我们用自然语言描述的计算步骤，往往是某种耗时超过常量时间的过程的变体。例如，在 <a href="clrs-8-3.html#b9">RADIX-SORT</a> 过程中，有一行写着“用稳定的排序算法按第 <span class="math"><em>i</em></span> 位对数组 <span class="math"><em>A</em></span> 排序”，我们将会看到，这一步所花的时间超过了常量时间。另外，尽管调用子程序的语句只花费常量时间，但子程序一经调用，其执行本身可能花费更长的时间。也就是说，我们将调用子程序的过程（向它传递参数等）与执行子程序的过程分开考虑。</aside><a class="pair" href="../en/clrs-2-notes.html#b14" lang="en">English</a></div>
+<div class="row k-footnote" id="b15" data-a="fn-11"><aside class="cell"><a href="clrs-2-2.html#b15" title="原版第 58 页"><sup>11</sup></a> 对于内存等资源，这一特性未必成立。一条访问 <span class="math"><em>m</em></span> 个存储字的语句执行 <span class="math"><em>n</em></span> 次，并不一定会访问 <span class="math"><em>mn</em></span> 个不同的存储字。</aside><a class="pair" href="../en/clrs-2-notes.html#b15" lang="en">English</a></div>
+<div class="row k-footnote" id="b16" data-a="fn-12"><aside class="cell"><a href="clrs-2-3.html#b16" title="原版第 66 页"><sup>12</sup></a> 这个过程很少见，它同时使用了从 1 开始的下标（用于数组 <span class="math"><em>A</em></span>）和从 0 开始的下标（用于数组 <span class="math"><em>L</em></span> 和 <span class="math"><em>R</em></span>）。让 <span class="math"><em>L</em></span> 和 <span class="math"><em>R</em></span> 的下标从 0 开始，可以使<a href="clrs-2-3.html#b55">练习 2.3-3</a> 中的循环不变式更简单。</aside><a class="pair" href="../en/clrs-2-notes.html#b16" lang="en">English</a></div>
+<div class="row k-footnote" id="b17" data-a="fn-13"><aside class="cell"><a href="clrs-2-3.html#b21" title="原版第 69 页"><sup>13</sup></a> 如果你不明白“<span class="math">+1</span>”从何而来，不妨设想 <span class="math"><em>r</em> = <em>p</em> + 1</span>。此时子数组 <span class="math"><em>A</em>[<em>p</em> : <em>r</em>]</span> 含有两个元素，并且 <span class="math"><em>r</em> – <em>p</em> + 1 = 2</span>。</aside><a class="pair" href="../en/clrs-2-notes.html#b17" lang="en">English</a></div>
+<div class="row k-footnote" id="b18" data-a="fn-14"><aside class="cell"><a href="clrs-2-3.html#b21" title="原版第 69 页"><sup>14</sup></a> <a href="clrs-3.html">第 3 章</a>将说明如何从形式上解释含有 <span class="math">Θ</span> 记号的等式。</aside><a class="pair" href="../en/clrs-2-notes.html#b18" lang="en">English</a></div>
+<div class="row k-footnote" id="b19" data-a="fn-15"><aside class="cell"><a href="clrs-2-3.html#b22" title="原版第 70 页"><sup>15</sup></a> 表达式 <span class="math">⌈<em>x</em>⌉</span> 表示大于或等于 <span class="math"><em>x</em></span> 的最小整数，<span class="math">⌊<em>x</em>⌋</span> 表示小于或等于 <span class="math"><em>x</em></span> 的最大整数。<a href="clrs-3-3.html">第 3.3 节</a>给出了这些记号的定义。要验证把 <span class="math"><em>q</em></span> 设为 <span class="math">⌊(<em>p</em> + <em>r</em>)/2⌋</span> 后，得到的子数组 <span class="math"><em>A</em>[<em>p</em> : <em>q</em>]</span> 和 <span class="math"><em>A</em>[<em>q</em> + 1 : <em>r</em>]</span> 的规模分别为 <span class="math">⌈<em>n</em>/2⌉</span> 和 <span class="math">⌊<em>n</em>/2⌋</span>，最简单的办法就是根据 <span class="math"><em>p</em></span> 和 <span class="math"><em>r</em></span> 各自的奇偶性，分别考察由此产生的 4 种情况。</aside><a class="pair" href="../en/clrs-2-notes.html#b19" lang="en">English</a></div>
+<div class="row k-footnote" id="b20" data-a="fn-16"><aside class="cell"><a href="clrs-2-3.html#b27" title="原版第 71 页"><sup>16</sup></a> 如果你想知道 <span class="math">Θ(1)</span> 是怎么来的，可以这样想。我们说 <span class="math"><em>n</em><sup>2</sup>/100</span> 是 <span class="math">Θ(<em>n</em><sup>2</sup>)</span> 时，忽略了因子 <span class="math"><em>n</em><sup>2</sup></span> 的系数 1/100。同理，我们说常数 <span class="math"><em>c</em></span> 是 <span class="math">Θ(1)</span> 时，也忽略了因子 1（也可以看作 <span class="math"><em>n</em><sup>0</sup></span>）的系数 <span class="math"><em>c</em></span>。</aside><a class="pair" href="../en/clrs-2-notes.html#b20" lang="en">English</a></div>
+<div class="row k-footnote" id="b21" data-a="fn-17"><aside class="cell"><a href="clrs-2-3.html#b42" title="原版第 73 页"><sup>17</sup></a> 记号 <span class="math">lg <em>n</em></span> 代表 <span class="math">log<sub>2</sub> <em>n</em></span>。虽然这里对数的底数无关紧要，但作为计算机科学家，我们偏爱以 2 为底的对数。<a href="clrs-3-3.html">第 3.3 节</a>还讨论了其他标准记号。</aside><a class="pair" href="../en/clrs-2-notes.html#b21" lang="en">English</a></div>
+<div class="row k-footnote" id="b22" data-a="fn-18"><aside class="cell"><a href="clrs-2-3.html#b45" title="原版第 74 页"><sup>18</sup></a> 求解规模为 1 的问题所需的时间不大可能恰好是 <span class="math"><em>c</em><sub>1</sub></span>，分解与合并步骤所需的时间也不大可能恰好是 <span class="math"><em>c</em><sub>2</sub><em>n</em></span>。<a href="clrs-4.html">第 4 章</a>将更深入地考察如何给出递归式的界，届时我们会更严谨地处理这类细节。</aside><a class="pair" href="../en/clrs-2-notes.html#b22" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-2-problems.html" rel="prev"><small>← 上一节</small>思考题</a><a href="clrs-3.html" rel="next"><small>下一节 →</small>3 如何描述运行时间</a></nav>
+<footer><a href="../index.html#clrs-2-notes">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

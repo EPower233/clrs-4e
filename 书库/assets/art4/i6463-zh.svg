@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="341" viewBox="0 0 626 341" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">用乘移法计算散列值</title>
+<desc id="desc">乘积由 r₁ 和 r₀ 两个 w 位字组成。取 r₀ 最左端的 ℓ 位作为散列值。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+    text.formula{font-family:"Cambria Math","Times New Roman","Noto Sans CJK SC",serif}
+    svg{--tan:#f6dfbf;--orange:#ed8d32;--red:#b92536;--ivory:#fff}
+    @media(prefers-color-scheme:dark){svg{--tan:#533e29;--orange:#ffa245;--red:#d03848}}
+    </style>
+<path d="M322 65C322 57 452.5 65 462.5 49C472.5 65 603 57 603 65" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="36.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)">𝑤 位</text>
+<rect x="322" y="75" width="281" height="41" rx="0" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.45"/>
+<rect x="322" y="136" width="281" height="41" rx="0" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.45"/>
+<rect x="23" y="215" width="281" height="41" rx="0" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.45"/>
+<rect x="322" y="215" width="281" height="41" rx="0" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.45"/>
+<rect x="322" y="278" width="106" height="41" rx="0" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="463" y="103.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="formula">𝑘</text>
+<text x="463" y="162.72" class="formula" text-anchor="middle" font-size="21" fill="var(--ink)">𝑎 = 𝐴 · 2<tspan font-size="72%" dy="-7">𝑤</tspan><tspan dy="7">&#8203;</tspan></text>
+<text x="288" y="164.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="formula">×</text>
+<path d="M23 196L603 196" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="243.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="formula">𝑟₁</text>
+<text x="463" y="243.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="formula">𝑟₀</text>
+<path d="M322 260C322 268 365.0 260 375.0 276C385.0 260 428 268 428 260" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="286.12" text-anchor="start" font-size="18" font-weight="400" fill="var(--ink)">取出 ℓ 位</text>
+<text x="375" y="305.72" class="formula" text-anchor="middle" font-size="21" fill="var(--ink)">ℎ<tspan font-size="72%" dy="4">𝑎</tspan><tspan dy="-4">&#8203;</tspan>(𝑘)</text>
+</svg>

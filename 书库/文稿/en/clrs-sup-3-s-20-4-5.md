@@ -2,6 +2,8 @@
 
 Source pages 294–295 · [中文](../zh/clrs-sup-3-s-20-4-5.md) · [目录](../目录.md)
 
+[Question](clrs-20-4.md#b22)
+
 <a id="b0"></a>
 
 ```

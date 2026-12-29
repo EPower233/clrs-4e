@@ -112,7 +112,7 @@ The real power of linear programming comes from the ability to solve new problem
 
 <a id="b25"></a>
 
-![Figure 29.3 (a) An example of a minimum-cost-flow problem. Capacities are denoted by c …](../../assets/clrs/i16423.jpg)
+![Figure 29.3 · Minimum-cost flow](../../assets/art4/i16423-en.svg)
 
 <a id="b26"></a>
 

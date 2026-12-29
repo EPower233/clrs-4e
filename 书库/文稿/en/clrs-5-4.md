@@ -480,7 +480,7 @@ Setting this derivative equal to 0, we see that you maximize the lower bound on 
 
 <strong>★ 5.4-7</strong> You toss <em>n</em> balls into <em>n</em> bins, where each toss is independent and the ball is equally likely to end up in any bin. What is the expected number of empty bins? What is the expected number of bins with exactly one ball?
 
-[答案](clrs-sup-3-s-5-4-7.md#b0) · [手册](clrs-sup-2-s-5-4-7.md#b0)
+[Solution](clrs-sup-3-s-5-4-7.md#b0) · [Manual](clrs-sup-2-s-5-4-7.md#b0)
 
 <a id="b101"></a>
 

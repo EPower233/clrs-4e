@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 B.8  完美二叉树</title>
+<desc id="desc">根的深度为 0。深度 1、2、3 分别有 2、4、8 个结点，所有叶结点都在深度 3。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12edge" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--edge)"/></marker></defs>
+<path d="M58 100L58 45" fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12edge)"/>
+<path d="M58 140L58 195" fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12edge)"/>
+<text x="58" y="125.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--sub)">高度 = 3</text>
+<text x="548" y="41.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--sub)">深度 0</text>
+<text x="548" y="97.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--sub)">深度 1</text>
+<path d="M298 36L194 92" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M298 36L402 92" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="548" y="153.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--sub)">深度 2</text>
+<path d="M194 92L142 148" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194 92L246 148" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M402 92L350 148" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M402 92L454 148" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="548" y="209.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--sub)">深度 3</text>
+<path d="M142 148L116 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 148L168 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 148L220 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 148L272 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 148L324 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 148L376 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 148L428 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 148L480 204" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="298" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="194" cy="92" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="402" cy="92" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="142" cy="148" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="246" cy="148" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="350" cy="148" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="454" cy="148" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="116" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="168" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="220" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="272" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="324" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="376" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="428" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="480" cy="204" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+</svg>

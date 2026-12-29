@@ -2,6 +2,8 @@
 
 Source pages 317–318 · [中文](../zh/clrs-sup-2-s-13-2.md) · [目录](../目录.md)
 
+[Question](clrs-13-problems.md#b11)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> An empty red-black tree has T.bh = 0. A red-black tree’s black-height increases only upon an `RB-INSERT` operation that has to recolor a red root to black, in which case T.bh increases by 1. A red-black tree’s black-height decreases only upon an `RB-DELETE` operation in which the node x with the extra black goes all the way up to the root, when T.bh decreases by 1. In these cases, the additional running time is just a constant.

@@ -2,18 +2,16 @@
 
 原版第 61 页 · [English](../en/clrs-sup-3-s-5-2-3.md) · [目录](../目录.md)
 
+[原题](clrs-5-2.md#b42)
+
 <a id="b0"></a>
 
 对于 i = 1, 2, …, 6，定义指示器随机变量
 
-<a id="b1"></a>
-
-X<sub>i</sub> = I {i 为掷出的点数}
-
-<a id="b2"></a>
+<a id="b1"></a><a id="b2"></a>
 
 $$
-=\begin{cases}1&\text{若掷出 }i,\\0&\text{若未掷出 }i.\end{cases}
+\begin{aligned}X_i&=\mathrm I\{i\text{ 为掷出的点数}\}\\&=\begin{cases}1&\text{若掷出 }i,\\0&\text{若未掷出 }i.\end{cases}\end{aligned}
 $$
 
 <a id="b3"></a>

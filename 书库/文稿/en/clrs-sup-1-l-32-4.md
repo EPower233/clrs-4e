@@ -2,6 +2,8 @@
 
 Source pages 309–312 · [中文](../zh/clrs-sup-1-l-32-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-32-3.md#b0)
+
 <a id="b0"></a>
 
 Efficient: examines each text character exactly one time. Preprocessing time will be Θ(m<sup>3</sup> |Σ|) but matching time will be just Θ(n).

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 13.4-8 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-13-4-8.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-13-4-8"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-13-4-8">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-13-4-8.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 13 章 · 红黑树</h2><a href="clrs-sup-3-s-13-1-3.html">练习 13.1-3 解答</a>
+<a href="clrs-sup-3-s-13-1-4.html">练习 13.1-4 解答</a>
+<a href="clrs-sup-3-s-13-1-5.html">练习 13.1-5 解答</a>
+<a href="clrs-sup-3-s-13-1-6.html">练习 13.1-6 解答</a>
+<a href="clrs-sup-3-s-13-1-7.html">练习 13.1-7 解答</a>
+<a href="clrs-sup-3-s-13-1-8.html">练习 13.1-8 解答</a>
+<a href="clrs-sup-3-s-13-2-1.html">练习 13.2-1 解答</a>
+<a href="clrs-sup-3-s-13-2-2.html">练习 13.2-2 解答</a>
+<a href="clrs-sup-3-s-13-2-3.html">练习 13.2-3 解答</a>
+<a href="clrs-sup-3-s-13-2-4.html">练习 13.2-4 解答</a>
+<a href="clrs-sup-3-s-13-2-5.html">练习 13.2-5 解答</a>
+<a href="clrs-sup-3-s-13-3-1.html">练习 13.3-1 解答</a>
+<a href="clrs-sup-3-s-13-3-3.html">练习 13.3-3 解答</a>
+<a href="clrs-sup-3-s-13-3-4.html">练习 13.3-4 解答</a>
+<a href="clrs-sup-3-s-13-3-5.html">练习 13.3-5 解答</a>
+<a href="clrs-sup-3-s-13-4-1.html">练习 13.4-1 解答</a>
+<a href="clrs-sup-3-s-13-4-2.html">练习 13.4-2 解答</a>
+<a href="clrs-sup-3-s-13-4-3.html">练习 13.4-3 解答</a>
+<a href="clrs-sup-3-s-13-4-5.html">练习 13.4-5 解答</a>
+<a href="clrs-sup-3-s-13-4-7.html">练习 13.4-7 解答</a>
+<a href="clrs-sup-3-s-13-4-8.html" aria-current="page">练习 13.4-8 解答</a>
+<a href="clrs-sup-3-s-13-4-9.html">练习 13.4-9 解答</a>
+<a href="clrs-sup-3-s-13-1.html">思考题 13-1 解答</a>
+<a href="clrs-sup-3-s-13-2.html">思考题 13-2 解答</a>
+<a href="clrs-sup-3-s-13-3.html">思考题 13-3 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-13-4-8">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 13 章 · 红黑树 · 原版第 170–171 页</div>
+<h1>练习 13.4-8 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-13-4.html#b48" title="13.4 删除">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">注意，下面各图中的粗线框结点为黑色，普通线框结点为红色。</p><a class="pair" href="../en/clrs-sup-3-s-13-4-8.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">不一定，红黑树可能发生变化。下面给出两个例子。第一个例子中树的形状发生了变化，第二个例子中形状不变，但结点的颜色发生了变化。</p><a class="pair" href="../en/clrs-sup-3-s-13-4-8.html#b1" lang="en">English</a></div>
+<div class="row k-figure" id="b2"><figure class="cell"><a class="plate" href="../../assets/supfig/c160-zh.svg"><img src="../../assets/supfig/c160-zh.svg" class="paper diagram vector-art" alt="红黑树的插入和删除" width="1467" height="549" style="width:40.750em;max-width:100%;height:auto;aspect-ratio:1467.0 / 549.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-3-s-13-4-8.html#b2" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-13-4-7.html" rel="prev"><small>← 上一节</small>练习 13.4-7 解答</a><a href="clrs-sup-3-s-13-4-9.html" rel="next"><small>下一节 →</small>练习 13.4-9 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-13-4-8">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

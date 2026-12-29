@@ -2,6 +2,8 @@
 
 Source page 299 · [中文](../zh/clrs-sup-3-s-20-5-8.md) · [目录](../目录.md)
 
+[Question](clrs-20-5.md#b37)
+
 <a id="b0"></a>
 
 The algorithm relies on finding the strongly connected components of G and, using [Exercise 20.5-5](clrs-20-5.md#b34), computing its component graph G<sup>SCC</sup>. For each component C, we need to find a path ending in C that achieves the greatest Δ value. To do so, we find a vertex C<sub>max</sub> within C with the maximum label and a vertex C<sub>min</sub> in G that can reach C<sub>max</sub> and has the minimum label. Vertices s and t that achieve Δl(s, t) are those with the greatest difference l(C<sub>max</sub>) − l(C<sub>min</sub>).

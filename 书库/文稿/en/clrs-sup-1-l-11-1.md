@@ -2,6 +2,8 @@
 
 Source page 109 · [中文](../zh/clrs-sup-1-l-11-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-11.md#b0)
+
 <a id="b0"></a>
 
 Many applications require a dynamic set that supports only the <strong><em>dictionary opera</em><em>tions</em></strong> `INSERT`, `SEARCH`, and `DELETE`. Example: a symbol table in a compiler.

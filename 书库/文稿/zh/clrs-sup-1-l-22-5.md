@@ -2,6 +2,8 @@
 
 原版第 246–249 页 · [English](../en/clrs-sup-1-l-22-5.md) · [目录](../目录.md)
 
+[教材](clrs-22-4.md#b0)
+
 <a id="b0"></a>
 
 线性规划的一种特殊情形。
@@ -60,13 +62,9 @@ $$
 
 x<sub>i</sub> 表示各事件预定发生的时刻。
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
-- 假设事件 x<sub>j</sub> 必须在事件 x<sub>i</sub> 发生之后发生，但至多比事件 x<sub>i</sub> 晚 b<sub>k</sub> 个时间单位。得到约束 x<sub>j</sub> − x<sub>i</sub> ≥ 0，等价于
-
-<a id="b15"></a>
-
-x<sub>i</sub> − x<sub>j</sub> ≤ 0 且 x<sub>j</sub> − x<sub>i</sub> ≤ b<sub>k</sub>。
+- 假设事件 x<sub>j</sub> 必须在事件 x<sub>i</sub> 发生之后发生，但至多比事件 x<sub>i</sub> 晚 b<sub>k</sub> 个时间单位。得到约束 x<sub>j</sub> − x<sub>i</sub> ≥ 0，等价于 x<sub>i</sub> − x<sub>j</sub> ≤ 0 且 x<sub>j</sub> − x<sub>i</sub> ≤ b<sub>k</sub>。
 
 <a id="b16"></a>
 

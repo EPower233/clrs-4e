@@ -2,6 +2,8 @@
 
 原版第 344–352 页 · [English](../en/clrs-10-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-10-2.md#b0) · [手册](clrs-sup-2-l-10-2.md#b0)
+
 参校 · 中文第 3 版 · 10.1 栈和队列 · 第 143 页
 
 <a id="b0"></a>
@@ -65,7 +67,7 @@ $$
 <a id="b14"></a>
 
 $$
-\left(\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline9&10&11&12\\13&14&15&16\end{array}\right)
+\left[\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline9&10&11&12\\13&14&15&16\end{array}\right]
 $$
 
 <a id="b15"></a>

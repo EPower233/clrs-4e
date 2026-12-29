@@ -2,6 +2,8 @@
 
 Source pages 154–155 · [中文](../zh/clrs-sup-3-s-12-2-6.md) · [目录](../目录.md)
 
+[Question](clrs-12-2.md#b35)
+
 <a id="b0"></a>
 
 We claim that y must be an ancestor of x. We prove this claim by contradiction. Suppose that y is not an ancestor of x. Since y is x’s successor, it cannot be in x’s left subtree, and since x’s right subtree is empty, the only other possibility is that x and y have a lowest common ancestor z with x and y in different subtrees rooted at z. But then we would have x &lt; z &lt; y, so that y would not be x’s successor.

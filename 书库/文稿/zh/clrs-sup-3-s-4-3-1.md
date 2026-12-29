@@ -2,6 +2,8 @@
 
 原版第 37–39 页 · [English](../en/clrs-sup-3-s-4-3-1.md) · [目录](../目录.md)
 
+[原题](clrs-4-3.md#b44)
+
 <a id="b0"></a>
 
 a. 我们猜测，存在某个常数 c &gt; 0，使得 T(n) ≤ cn<sup>2</sup>。有
@@ -92,22 +94,10 @@ $$
 
 e. 设 c 是 Θ(n) 项中的常数。我们只需证明上界 O(n)，因为下界 Ω(n) 由递归式中的 Θ(n) 项即可直接得出。我们猜测 T(n) ≤ dn，其中 d 是待选取的常数。有
 
-<a id="b18"></a>
+<a id="b18"></a><a id="b19"></a><a id="b20"></a>
 
 $$
-\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\end{aligned}
-$$
-
-<a id="b19"></a>
-
-$$
-= n\left(\frac{2d}{3} + c\right)
-$$
-
-<a id="b20"></a>
-
-$$
-\le  dn
+\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\\&= n\left(\frac{2d}{3} + c\right)\\&\le  dn\end{aligned}
 $$
 
 <a id="b21"></a>

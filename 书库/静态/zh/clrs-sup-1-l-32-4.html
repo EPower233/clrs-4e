@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>用有限自动机进行字符串匹配 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-1-l-32-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-32-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-1-l-32-4">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-sup-1-l-32-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>讲义 · 第 32 章 · 字符串匹配</h2><a href="clrs-sup-1-l-32-1.html">第 32 章 · 概述</a>
+<a href="clrs-sup-1-l-32-2.html">朴素字符串匹配算法</a>
+<a href="clrs-sup-1-l-32-3.html">Rabin-Karp 算法</a>
+<a href="clrs-sup-1-l-32-4.html" aria-current="page">用有限自动机进行字符串匹配</a>
+<a href="clrs-sup-1-l-32-5.html">后缀数组</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h4" href="#b40">预处理时间：</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-32-4">← 返回交互阅读版</a>
+<div class="meta">讲义 · 第 32 章 · 字符串匹配 · 原版第 309–312 页</div>
+<h1>用有限自动机进行字符串匹配</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-32-3.html#b0" title="32.3 用有限自动机进行字符串匹配">教材</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">效率很高，每个文本字符都恰好检查一次。预处理时间为 <span class="math">Θ(m<sup>3</sup> |Σ|)</span>，匹配时间仅为 <span class="math">Θ(n)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">有限自动机（FA）由一组状态以及根据输入字符序列在状态之间转移的方法组成。有限自动机从给定状态出发，每次读入一个字符，然后根据当前状态和刚读入的字符转移到新的状态。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">形式化地，有限自动机 <span class="math">M</span> 是一个 <span class="math">5</span> 元组 <span class="math">(Q, q<sub>0</sub>, A, Σ, δ)</span>，其中</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• <span class="math">Q</span> 是一个有限状态集合，</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">• <span class="math">q<sub>0</sub> ∈ Q</span> 是初始状态，</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">• <span class="math">A ⊆ Q</span> 是一个指定的接受状态集合，</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">• <span class="math">Σ</span> 是有限输入字母表，</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b6" lang="en">English</a></div>
+<div class="row k-li" id="b7"><div class="cell">• <span class="math">δ</span> 是一个函数 <span class="math">Q × Σ → Q</span>，称为 <span class="math">M</span> 的转移函数。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">有限自动机从状态 <span class="math">q<sub>0</sub></span> 出发，逐个读取输入串中的字符。处于状态 <span class="math">q</span> 时，若读到字符 <span class="math">a</span>，就转移到状态 <span class="math">δ(q, a)</span>。如果当前状态属于 <span class="math">A</span>，有限自动机就接受了迄今为止读入的字符串。未被接受的输入称为被拒绝。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">用于字符串匹配的有限自动机有 <span class="math">m + 1</span> 个状态，编号从 <span class="math">0</span> 到 <span class="math">m</span>。有限自动机从状态 <span class="math">0</span> 出发。处于状态 <span class="math">k</span> 时，最近读入的 <span class="math">k</span> 个文本字符与模式的前 <span class="math">k</span> 个字符匹配。有限自动机一旦到达状态 <span class="math">m</span>，就找到了一个匹配。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">例如，采用 DNA 测序所用的字母表 <span class="math">Σ = {</span> <code>A</code> <span class="math">,</span> <code>C</code> <span class="math">,</span> <code>G</code> <span class="math">,</span> <code>T</code> <span class="math">}</span>。若 <span class="math">P =</span> <code>ACACAGA</code>，且 <span class="math">m = 7</span>，则有限自动机如下图所示。[将此图保留在黑板上。]</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b10" lang="en">English</a></div>
+<div class="row k-figure" id="b11"><figure class="cell"><a class="plate" href="../../assets/supfig/c132.svg"><img src="../../assets/supfig/c132.svg" class="paper diagram vector-art" alt="Diagram from String matching with finite automata" width="1211" height="353" style="width:25.229em;max-width:100%;height:auto;aspect-ratio:1211.0 / 353.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">水平主干上的各条边依次标有 <span class="math">P</span> 的各个字符。每当文本中出现 <span class="math">P</span> 时，有限自动机就沿主干向右逐步转移到下一个状态。到达最右端的状态时，就找到了一个匹配。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">对所有状态 <span class="math">q ∈ Q</span> 和所有字符 <span class="math">a ∈ Σ</span>，转移函数 <span class="math">δ</span> 都有定义。省略的箭头均表示向状态 <span class="math">0</span> 的转移。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">如果文本中的某个字符不能使匹配取得进展，有限自动机就转移到编号较小的状态，或停留在当前状态。只有主干上的箭头指向右侧。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">稍后我们将介绍如何计算转移函数 <span class="math">δ</span>。假设这一函数已知，就可以按如下方式进行字符串匹配。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b15" lang="en">English</a></div>
+<div class="row k-code" id="b16"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">FA-MATCHER(T, δ, n, m)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">q = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 1 to n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">q = δ(q, T[i])</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if q == m</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">print “Pattern occurs with shift” i − m</span></span></code></pre><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">例如，<span class="math">P =</span> <code>AAC</code>，<span class="math">T =</span> <code>GTAACAGTAAACG</code>。有限自动机如下图所示。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b17" lang="en">English</a></div>
+<div class="row k-figure" id="b18"><figure class="cell"><a class="plate" href="../../assets/supfig/c133.svg"><img src="../../assets/supfig/c133.svg" class="paper diagram vector-art" alt="Diagram from String matching with finite automata" width="562" height="224" style="width:11.708em;max-width:100%;height:auto;aspect-ratio:562.0 / 224.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">状态、输入字符和输出偏移量的序列如下。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b19" lang="en">English</a></div>
+<div class="row k-table" id="b20"><div class="cell" tabindex="0" role="region" aria-label="表格"><table><tr><th><span class="math">i</span></th><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th></tr><tr><td>字符</td><td></td><td><code>G</code></td><td><code>T</code></td><td><code>A</code></td><td><code>A</code></td><td><code>C</code></td><td><code>A</code></td><td><code>G</code></td><td><code>T</code></td><td><code>A</code></td><td><code>A</code></td><td><code>A</code></td><td><code>C</code></td><td><code>G</code></td></tr><tr><td>状态</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>0</td></tr><tr><td>输出偏移量</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td>9</td><td></td></tr></table></div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">匹配时间仅为 <span class="math">Θ(n)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">怎样构造这个有限自动机？已知它的状态从 <span class="math">0</span> 到 <span class="math">m</span>，初始状态为 <span class="math">0</span>，唯一的接受状态为 <span class="math">m</span>。难点在于转移函数 <span class="math">δ</span>。基本思路如下。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">当有限自动机处于状态 <span class="math">k</span> 时，从文本中最近读入的 <span class="math">k</span> 个字符就是模式的前 <span class="math">k</span> 个字符。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">对于模式 <code>ACACAGA</code> 的有限自动机，为什么有 <span class="math">δ(5,</span> <code>C</code> <span class="math">) = 4</span>？若有限自动机到达状态 <span class="math">5</span>，则最近读入的 5 个字符是 <code>ACACA</code>。（见有限自动机的主干。）若下一个读入的字符是 <code>C</code>，就会失配，因此有限自动机不能进入状态 <span class="math">6</span>。不过，它也无须退回状态 <span class="math">0</span>，因为此时最近读入的 4 个字符是 <code>ACAC</code>，正好是模式的前 4 个字符。所以有限自动机转移到状态 <span class="math">4</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">字符串 <span class="math">P</span> 的前缀 <span class="math">P[: i]</span> 是由 <span class="math">P</span> 的前 <span class="math">i</span> 个字符组成的子串。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b25" lang="en">English</a></div>
+<div class="row k-aside" id="b26"><div class="cell">[习惯用 Python 编程的学生会认为 <span class="math">P[: i]</span> 包含下标从 <span class="math">0</span> 到 <span class="math">i − 1</span> 的字符。这里，<span class="math">P[: i] = P[1: i]</span>，因此它包括 <span class="math">P[i]</span>。] 后缀是由字符串末尾若干字符组成的子串。对于字符串 <span class="math">X</span> 和字符 <span class="math">a</span>，用 <span class="math">Xa</span> 表示把 <span class="math">a</span> 连接到 <span class="math">X</span> 末尾所得的字符串。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b26" lang="en">English</a></div>
+<div class="row k-p" id="b27"><p class="cell">因此，处于状态 <span class="math">k</span> 时，我们刚从文本中读入了 <span class="math">P[: k]</span>。接着查看文本的下一个字符 <span class="math">a</span>，于是到目前为止读入的就是 <span class="math">P[: k]a</span>。我们刚刚读入了 <span class="math">P</span> 的多长一个前缀？</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">找出 <span class="math">P</span> 的所有同时也是 <span class="math">P[: k]a</span> 的后缀的前缀中最长的一个。<span class="math">δ(k, a)</span> 的值就应当是这个最长前缀的长度。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">在上例中，如何确定 <span class="math">δ(5,</span> <code>C</code> <span class="math">) = 4</span>？</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b29" lang="en">English</a></div>
+<div class="row k-li" id="b30"><div class="cell">• 取前缀 <span class="math">P[: 5] =</span> <code>ACACA</code>。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b30" lang="en">English</a></div>
+<div class="row k-li" id="b31"><div class="cell">• 在末尾连接 <code>C</code>，得到 <code>ACACAC</code>。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b31" lang="en">English</a></div>
+<div class="row k-li" id="b32"><div class="cell">• 要找出模式 <code>ACACAGA</code> 的最长前缀，使它同时也是 <code>ACACAC</code> 的后缀。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b32" lang="en">English</a></div>
+<div class="row k-li" id="b33"><div class="cell">• 因为 <code>ACACAC</code> 的长度为 6，后缀不可能比它更长，所以从 <span class="math">P[: 6]</span> 开始检查。然后依次检查更短的前缀，直至找到一个同时也是 <code>ACACAC</code> 的后缀的前缀。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b33" lang="en">English</a></div>
+<div class="row k-li" id="b34"><div class="cell">• <span class="math">P[: 6]</span> 为 <code>ACACAG</code>，它不是 <code>ACACAC</code> 的后缀。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b34" lang="en">English</a></div>
+<div class="row k-li" id="b35"><div class="cell">• <span class="math">P[: 5]</span> 为 <code>ACACA</code>，它不是 <code>ACACAC</code> 的后缀。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b35" lang="en">English</a></div>
+<div class="row k-li" id="b36"><div class="cell">• <span class="math">P[: 4]</span> 为 <code>ACAC</code>，它是 <code>ACACAC</code> 的后缀，因此停止并置 <span class="math">δ(5,</span> <code>C</code> <span class="math">) = 4</span>。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b36" lang="en">English</a></div>
+<div class="row k-p" id="b37"><p class="cell">这个过程一定会停止，因为 <span class="math">P[: 0]</span> 为空串，而空串是任意字符串的后缀。因此，如果在 <span class="math">P[: k], P[: k − 1], P[: k − 2], …, P[: 1]</span> 中找不到 <span class="math">P[: k]a</span> 的后缀，就置 <span class="math">δ(k, a) = 0</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b37" lang="en">English</a></div>
+<div class="row k-code" id="b38"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">COMPUTE-TRANSITION-FUNCTION(P, Σ, m)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for q = 0 to m</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">for each character a ∈ Σ</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">k = min {m, q + 1}</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">while P[: k] is not a suffix of P[: q]a</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">k = k − 1</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">δ(q, a) = k</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return δ</span></span></code></pre><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b38" lang="en">English</a></div>
+<div class="row k-p" id="b39"><p class="cell"><span class="math">k</span> 的最大值为 <span class="math">min {m, q + 1}</span>。若置 <span class="math">δ(q, a) = q + 1</span>，则 <span class="math">P[: q + 1]</span> 是 <span class="math">P[: q]a</span> 的后缀，因此我们找到了模式中的下一个字符。将 <span class="math">k</span> 的上限设为 <span class="math">m</span>，是因为不能转移到编号大于 <span class="math">m</span> 的状态。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b39" lang="en">English</a></div>
+<div class="row k-h4" id="b40"><h4 class="cell">预处理时间：</h4><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b40" lang="en">English</a></div>
+<div class="row k-li" id="b41"><div class="cell">• 最外层的 <strong>for</strong> 循环迭代 <span class="math">m + 1</span> 次。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b41" lang="en">English</a></div>
+<div class="row k-li" id="b42"><div class="cell">• 中间层循环迭代 <span class="math">|Σ|</span> 次。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b42" lang="en">English</a></div>
+<div class="row k-li" id="b43"><div class="cell">• 最内层的 <strong>while</strong> 循环至多迭代 <span class="math">m + 1</span> 次。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b43" lang="en">English</a></div>
+<div class="row k-li" id="b44"><div class="cell">• <strong>while</strong> 循环的条件测试中，每次检查后缀至多要检查模式中的 <span class="math">m</span> 个字符（因为 <span class="math">k ≤ m</span>）。因此，每次检查后缀需要 <span class="math">O(m)</span> 时间。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b44" lang="en">English</a></div>
+<div class="row k-li" id="b45"><div class="cell">• 预处理总时间为 <span class="math">O(m<sup>3</sup> |Σ|)</span>。</div><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b45" lang="en">English</a></div>
+<div class="row k-p" id="b46"><p class="cell">因此，使用有限自动机进行字符串匹配，预处理时间为 <span class="math">O(m<sup>3</sup> |Σ|)</span>，匹配时间为 <span class="math">Θ(n)</span>。预处理时间还可以降至 <span class="math">O(m |Σ|)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b46" lang="en">English</a></div>
+<div class="row k-p" id="b47"><p class="cell"><a href="clrs-32-4.html">第 32.4 节</a>介绍 Knuth-Morris-Pratt（KMP）算法。该算法保留了使用有限自动机时 <span class="math">Θ(n)</span> 的匹配时间，又避免了计算转移函数 <span class="math">δ</span>，将预处理时间降至 <span class="math">Θ(m)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-32-4.html#b47" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-1-l-32-3.html" rel="prev"><small>← 上一节</small>Rabin-Karp 算法</a><a href="clrs-sup-1-l-32-5.html" rel="next"><small>下一节 →</small>后缀数组</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-32-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

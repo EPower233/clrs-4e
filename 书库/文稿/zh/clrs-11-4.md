@@ -2,6 +2,8 @@
 
 原版第 394–404 页 · [English](../en/clrs-11-4.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-11-5.md#b0) · [手册](clrs-sup-2-l-11-5.md#b0)
+
 参校 · 中文第 3 版 · 11.4 开放寻址法 · 第 165 页
 
 <a id="b0"></a>
@@ -187,15 +189,11 @@ $$
 
 证明　在一次不成功查找中，除最后一次探查外，每次探查都访问一个已被占用且不含所查键的槽，最后探查的槽则为空。令随机变量 <em>X</em> 表示一次不成功查找中的探查次数。对于 <em>i</em> = 1, 2，…，定义事件 <em>A</em><sub><em>i</em></sub> 为发生了第 <em>i</em> 次探查且探查到的槽已被占用。于是，事件 {<em>X</em> ≥ <em>i</em>} 就是各事件的交 $A_1\cap A_2\cap\cdots\cap A_{i-1}$。我们通过求 $\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}$ 的上界来确定 $\Pr\{X\ge i\}$ 的上界。由第 1190 页的[练习 C.2-5](clrs-c-2.md#b62) 可知
 
-<a id="b38"></a>
+<a id="b38"></a><a id="b39"></a>
 
 $$
 \begin{aligned}\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}&=\Pr\{A_1\}\cdot\Pr\{A_2\mid A_1\}\\&\quad{}\cdot\Pr\{A_3\mid A_1\cap A_2\}\cdots\\&\quad\Pr\{A_{i-1}\mid A_1\cap A_2\cap\cdots\cap A_{i-2}\}\,.\end{aligned}
 $$
-
-<a id="b39"></a>
-
-
 
 <a id="b40"></a>
 

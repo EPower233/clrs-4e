@@ -2,6 +2,8 @@
 
 原版第 362–364 页 · [English](../en/clrs-sup-3-s-24-1.md) · [目录](../目录.md)
 
+[原题](clrs-24-problems.md#b0)
+
 <a id="b0"></a>
 
 a. ［本题的这一问与[练习 24.1-7](clrs-24-1.md#b37) 相同。这里重述该练习的解答，仅在开头略作改动。］
@@ -16,12 +18,12 @@ a. ［本题的这一问与[练习 24.1-7](clrs-24-1.md#b37) 相同。这里重�
 
 <a id="b3"></a>
 
-设 f 是 G 中满足顶点容量限制的一个流。按以下方式在 G′ 中构造流函数 f′。对每条边 (u, v) ∈ G，令 f′(u<sub>2</sub>, v<sub>1</sub>) = f(u, v)。对每个顶点 u ∈ V − {t}，令 $f^{\prime}(u_{1},u_{2})=\sum_{v\in V}f(u,v)$。再令 f′(t<sub>1</sub>, t<sub>2</sub>) =
+设 f 是 G 中满足顶点容量限制的一个流。按以下方式在 G′ 中构造流函数 f′。对每条边 (u, v) ∈ G，令 f′(u<sub>2</sub>, v<sub>1</sub>) = f(u, v)。对每个顶点 u ∈ V − {t}，令 $f^{\prime}(u_{1},u_{2})=\sum_{v\in V}f(u,v)$。再令
 
 <a id="b4"></a>
 
 $$
-\textstyle \sum_{v\in V}f(v,t).
+f'(t_1,t_2)=\sum_{v\in V}f(v,t).
 $$
 
 <a id="b5"></a>
@@ -74,15 +76,9 @@ $$
 =\text{流出量。}
 $$
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
-形如 u<sub>2</sub> 的顶点恰有一条入边 (u<sub>1</sub>, u<sub>2</sub>)，且 u<sub>2</sub> 的每条出边都对应于 u ∈ G 的一条出边。因此，对于
-
-<a id="b15"></a>
-
-$$
-u_{2} \ne  t_{2} ,
-$$
+形如 u<sub>2</sub> 的顶点恰有一条入边 (u<sub>1</sub>, u<sub>2</sub>)，且 u<sub>2</sub> 的每条出边都对应于 u ∈ G 的一条出边。因此，对于 $u_{2} \ne  t_{2}$，
 
 <a id="b16"></a>
 
@@ -130,13 +126,9 @@ $$
 
 b. 要解决逃逸问题，按下述方法将网格转换为一个多源多汇最大流问题：
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a>
 
-- 将行和列均从 1 到 n 编号，用 v<sub>ij</sub> 表示第 i 行第 j 列的顶点。无向网格中的竖边为 (v<sub>ij</sub>, v<sub>i +1, j</sub>)，其中 i = 1, …, n − 1 且 j = 1, …, n，横边为 (v<sub>ij</sub>, v<sub>i, j +1</sub>)，其中
-
-<a id="b25"></a>
-
-i = 1, …, n 且 j = 1, …, n − 1。
+- 将行和列均从 1 到 n 编号，用 v<sub>ij</sub> 表示第 i 行第 j 列的顶点。无向网格中的竖边为 (v<sub>ij</sub>, v<sub>i +1, j</sub>)，其中 i = 1, …, n − 1 且 j = 1, …, n，横边为 (v<sub>ij</sub>, v<sub>i, j +1</sub>)，其中 i = 1, …, n 且 j = 1, …, n − 1。
 
 <a id="b26"></a>
 

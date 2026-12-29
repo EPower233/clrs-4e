@@ -2,6 +2,8 @@
 
 Source page 183 · [中文](../zh/clrs-sup-2-s-8-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-8-4.md#b20)
+
 <a id="b0"></a>
 
 | i | $A[i]$ | j | $B[j]$ linked list |

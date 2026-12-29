@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="392" viewBox="0 0 716 392" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 34.3  复杂性类之间的四种关系</title>
+<desc id="desc">前两幅中 NP 和 co-NP 相同。后两幅中它们相交，P 分别等于或真包含于交集。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<text x="181" y="173.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+<ellipse cx="181" cy="78" rx="130" ry="57" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="181" y="84.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)">P = NP = co-NP</text>
+<text x="535" y="173.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+<ellipse cx="535" cy="78" rx="130" ry="57" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="535" y="63.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)">NP = co-NP</text>
+<ellipse cx="535" cy="101" rx="36" ry="21" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="535" y="107.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)">P</text>
+<text x="181" y="368.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(c)</text>
+<ellipse cx="141" cy="273" rx="117" ry="57" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<path d="M181 219.43 A117 57 0 1 1 181 326.57 A117 57 0 0 0 181 219.43Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181 219.43 A117 57 0 1 1 181 326.57 A117 57 0 0 0 181 219.43Z" fill="var(--gold)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".22"/>
+<path d="M181 219.43 A117 57 0 0 1 181 326.57 A117 57 0 0 1 181 219.43Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="275.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">co-NP</text>
+<text x="295" y="275.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">NP</text>
+<text x="181" y="278.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">P = NP ∩ co-NP</text>
+<text x="535" y="368.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(d)</text>
+<ellipse cx="495" cy="273" rx="117" ry="57" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<path d="M535 219.43 A117 57 0 1 1 535 326.57 A117 57 0 0 0 535 219.43Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 219.43 A117 57 0 1 1 535 326.57 A117 57 0 0 0 535 219.43Z" fill="var(--gold)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".22"/>
+<path d="M535 219.43 A117 57 0 0 1 535 326.57 A117 57 0 0 1 535 219.43Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="421" y="275.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">co-NP</text>
+<text x="649" y="275.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">NP</text>
+<text x="535" y="261.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">NP ∩ co-NP</text>
+<ellipse cx="535" cy="295" rx="31" ry="18" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="535" y="301.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)">P</text>
+</svg>

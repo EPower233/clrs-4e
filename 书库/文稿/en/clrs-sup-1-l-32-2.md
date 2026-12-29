@@ -2,6 +2,8 @@
 
 Source page 307 · [中文](../zh/clrs-sup-1-l-32-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-32-1.md#b0)
+
 <a id="b0"></a>
 
 Just try each shift.

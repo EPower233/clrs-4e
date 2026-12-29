@@ -2,6 +2,8 @@
 
 Source pages 295–296 · [中文](../zh/clrs-sup-3-s-20-5-2.md) · [目录](../目录.md)
 
+[Question](clrs-20-5.md#b31)
+
 <a id="b0"></a>
 
 The finish times, as computed in line 1 of `STRONGLY-CONNECTED-COMPONENTS` on the graph of [Figure 20.6](clrs-20-3.md#b55), in order of decreasing finish times:

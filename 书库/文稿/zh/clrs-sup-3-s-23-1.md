@@ -2,6 +2,8 @@
 
 原版第 347–349 页 · [English](../en/clrs-sup-3-s-23-1.md) · [目录](../目录.md)
 
+[原题](clrs-23-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 设 T = (t<sub>ij</sub>) 是表示传递闭包的 |V | × |V | 矩阵。若存在从 i 到 j 的路径，则 t<sub>ij</sub> 为 1，否则为 0。
@@ -43,15 +45,9 @@ TRANSITIVE-CLOSURE-UPDATE(T, u, v)
 
 - 由于有两层嵌套循环，该过程需要 Θ(V<sup>2</sup>) 时间。
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a>
 
-b. 考虑把边 (v<sub>|V|</sub>, v<sub>1</sub>) 插入下面的链状图 v<sub>1</sub> → v<sub>2</sub> →
-
-<a id="b9"></a>
-
-$$
-\cdots  → v_{|V|} .
-$$
+b. 考虑把边 (v<sub>|V|</sub>, v<sub>1</sub>) 插入下面的链状图 $v_1\to v_2\to\cdots\to v_{|V|}$。
 
 <a id="b10"></a>
 

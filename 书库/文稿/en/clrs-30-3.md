@@ -2,6 +2,8 @@
 
 Source pages 1152–1157 · [中文](../zh/clrs-30-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-30-4.md#b0) · [Manual](clrs-sup-2-l-30-4.md#b0)
+
 参校 · 中文第 3 版 · 30.3 高效FFT实现 · 第 550 页
 
 <a id="b0"></a>
@@ -116,7 +118,7 @@ Let’s think about the permutation that rearranges the input vector. The order 
 
 <strong>30.3-3</strong> Consider a <em>b</em>-bit integer <em>k</em> in the range 0 ≤ <em>k</em> &lt; 2<sup><em>b</em></sup>. Treating <em>k</em> as a <em>b</em>-element vector over {0, 1}, describe a <em>b</em> × <em>b</em> matrix <em>M</em> such that the matrix-vector product <em>Mk</em> is the binary representation of rev(<em>k</em>).
 
-[答案](clrs-sup-3-s-30-3-3.md#b0) · [手册](clrs-sup-2-s-30-3-3.md#b0)
+[Solution](clrs-sup-3-s-30-3-3.md#b0) · [Manual](clrs-sup-2-s-30-3-3.md#b0)
 
 <a id="b27"></a>
 
@@ -130,7 +132,7 @@ Let’s think about the permutation that rearranges the input vector. The order 
 
 <strong>30.3-4</strong> Write pseudocode for the procedure BIT-REVERSE-PERMUTATION(<em>a</em>, <em>n</em>), which performs the bit-reversal permutation on a vector <em>a</em> of length <em>n</em> in-place. Assume that you may call the procedure BIT-REVERSE-OF(<em>k</em>, <em>b</em>), which returns an integer that is the <em>b</em>-bit reversal of the nonnegative integer <em>k</em>, where 0 ≤ <em>k</em> &lt; 2<sup><em>b</em></sup>.
 
-[答案](clrs-sup-3-s-30-3-4.md#b0) · [手册](clrs-sup-2-s-30-3-4.md#b0)
+[Solution](clrs-sup-3-s-30-3-4.md#b0) · [Manual](clrs-sup-2-s-30-3-4.md#b0)
 
 <a id="b30"></a>
 

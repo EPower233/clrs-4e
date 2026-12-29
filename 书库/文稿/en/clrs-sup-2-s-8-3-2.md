@@ -2,6 +2,8 @@
 
 Source page 181 · [中文](../zh/clrs-sup-2-s-8-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-8-3.md#b22)
+
 <a id="b0"></a>
 
 Insertion sort is stable. When inserting A\[j\] into the sorted sequence A\[1: j − 1\], the procedure compares A\[j\] with each A\[i\], starting with i = j − 1 and going down to i = 1. It continues at long as A\[j\] &lt; A\[i\].

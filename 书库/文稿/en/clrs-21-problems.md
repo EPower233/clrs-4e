@@ -6,7 +6,7 @@ Source pages 778–783 · [中文](../zh/clrs-21-problems.md) · [目录](../目
 
 <strong><em>21-1 Second-best minimum spanning tree</em></strong>
 
-[答案](clrs-sup-3-s-21-1.md#b0) · [手册](clrs-sup-2-s-21-1.md#b0)
+[Solution](clrs-sup-3-s-21-1.md#b0) · [Manual](clrs-sup-2-s-21-1.md#b0)
 
 <a id="b1"></a>
 
@@ -103,7 +103,7 @@ MST-REDUCE(G, T)
 
 <strong><em>21-3 Alternative minimum-spanning-tree algorithms</em></strong>
 
-[答案](clrs-sup-3-s-21-3.md#b0) · [手册](clrs-sup-2-s-21-3.md#b0)
+[Solution](clrs-sup-3-s-21-3.md#b0) · [Manual](clrs-sup-2-s-21-3.md#b0)
 
 <a id="b18"></a>
 

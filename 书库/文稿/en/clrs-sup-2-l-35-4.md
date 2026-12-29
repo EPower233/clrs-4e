@@ -2,6 +2,8 @@
 
 Source pages 724–726 · [中文](../zh/clrs-sup-2-l-35-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-35-3.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> X, a finite set, and 𝓕, a family of subsets of X such that every element of X belongs to at least one subset in 𝓕: $X=\bigcup_{S\in\mathcal{F}}S$.

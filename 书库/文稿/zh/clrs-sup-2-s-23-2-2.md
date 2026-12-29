@@ -2,6 +2,8 @@
 
 原版第 592–593 页 · [English](../en/clrs-sup-2-s-23-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-23-2.md#b41)
+
 <a id="b0"></a>
 
 算法不再以矩阵 W 为起点，而是从矩阵 T<sup>(1)</sup> = $\left(t_{ij}^{(1)}\right)$ 开始，该矩阵表示从顶点 i 到顶点 j 是否存在一条至多包含 1 条边的路径。
@@ -20,7 +22,7 @@ T<sup>(1)</sup> 的各项取值与[第 23.2 节](clrs-23-2.md)中 T<sup>(0)</sup
 
 ```
 INITIALIZE-TRANSITIVE-CLOSURE(G, n)
-  let  be a new n × n matrix
+  let T^{(1)}=\left(t_{ij}^{(1)}\right) be a new n × n matrix
   for i = 1 to n
     for j = 1 to n
       if i == j or (i, j) ∈ G.E

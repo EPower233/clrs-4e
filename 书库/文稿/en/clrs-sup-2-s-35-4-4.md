@@ -2,6 +2,8 @@
 
 Source page 737 · [中文](../zh/clrs-sup-2-s-35-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-35-4.md#b42)
+
 <a id="b0"></a>
 
 Assume for sake of contradiction that we have an optimal solution x to the linear program in which there is a vertex u ∈ V that has x(u) &gt; 1.

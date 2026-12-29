@@ -2,6 +2,8 @@
 
 原版第 447–451 页 · [English](../en/clrs-13-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-13-3.md#b0) · [手册](clrs-sup-2-l-13-3.md#b0)
+
 参校 · 中文第 3 版 · 13.2 旋转 · 第 190 页
 
 <a id="b0"></a>
@@ -54,7 +56,7 @@ LEFT-ROTATE(T, x)
 
 <a id="b8"></a>
 
-![Figure 13.3 An example of how the procedure LEFT-ROTATE(T, x) modifies a binary search](../../assets/clrs/i7415.jpg)
+![图 13.3 · 对结点 11 做左旋](../../assets/art4/i7415-zh.svg)
 
 <a id="b9"></a>
 

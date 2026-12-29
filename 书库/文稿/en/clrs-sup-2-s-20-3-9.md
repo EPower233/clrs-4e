@@ -2,6 +2,8 @@
 
 Source pages 509–511 · [中文](../zh/clrs-sup-2-s-20-3-9.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b69)
+
 <a id="b0"></a>
 
 For a directed graph, the DFS procedure does not need to change, but `DFS-VISIT` does:

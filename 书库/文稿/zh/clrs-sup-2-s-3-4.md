@@ -2,6 +2,8 @@
 
 原版第 63–64 页 · [English](../en/clrs-sup-2-s-3-4.md) · [目录](../目录.md)
 
+[原题](clrs-3-problems.md#b16)
+
 <a id="b0"></a>
 
 a. 猜想不成立。例如，令 f(n) = n，g(n) = n<sup>2</sup>。则 f(n) = O(g(n))，但 g(n) 不属于 O(f(n))。

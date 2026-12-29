@@ -254,7 +254,7 @@ $$
 
 <a id="b52"></a>
 
-![Figure A.1 Approximation of @21103 by integrals. The area of each rectangle is shown wi…](../../assets/clrs/i21102.jpg)
+![图 A.1  用积分近似求和](../../assets/art4/i21102-zh.svg)
 
 <a id="b53"></a>
 

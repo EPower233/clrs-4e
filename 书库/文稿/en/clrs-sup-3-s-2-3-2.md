@@ -2,6 +2,8 @@
 
 Source pages 13–14 · [中文](../zh/clrs-sup-3-s-2-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-2-3.md#b54)
+
 <a id="b0"></a>
 
 In order for p ≠ r to suffice, we need to show that a call of `MERGE-SORT`(A, 1, n) with n ≥ 1 will never result in a recursive call that leads to p &gt; r. In this initial call, p ≤ r. We’ll look at any call with p ≤ r and show that it cannot lead to a recursive call with p &gt; r.

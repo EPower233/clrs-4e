@@ -356,7 +356,7 @@ $$
 
 <a id="b69"></a>
 
-![Figure 28.3 The least-squares fit of a quadratic polynomial to the set of five data poi…](../../assets/clrs/i15966.jpg)
+![图 28.3　二次多项式的最小二乘拟合](../../assets/art4/i15966-zh.svg)
 
 <a id="b70"></a>
 

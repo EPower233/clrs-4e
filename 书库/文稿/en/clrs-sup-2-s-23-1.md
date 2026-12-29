@@ -2,6 +2,8 @@
 
 Source pages 596–598 · [中文](../zh/clrs-sup-2-s-23-1.md) · [目录](../目录.md)
 
+[Question](clrs-23-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Let T = (t<sub>ij</sub>) be the |V | × |V | matrix representing the transitive closure, such that t<sub>ij</sub> is 1 if there is a path from i to j, and 0 otherwise.
@@ -43,15 +45,9 @@ TRANSITIVE-CLOSURE-UPDATE(T, u, v)
 
 - This procedure takes Θ(V<sup>2</sup>) time because of the two nested loops.
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a>
 
-<strong><em>b.</em></strong> Consider inserting the edge (v<sub>|V|</sub>, v<sub>1</sub>) into the straight-line graph v<sub>1</sub> → v<sub>2</sub> →
-
-<a id="b9"></a>
-
-$$
-\cdots  → v_{|V|} .
-$$
+<strong><em>b.</em></strong> Consider inserting the edge (v<sub>|V|</sub>, v<sub>1</sub>) into the straight-line graph $v_1\to v_2\to\cdots\to v_{|V|}$.
 
 <a id="b10"></a>
 

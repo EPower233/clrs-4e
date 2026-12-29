@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="218" viewBox="0 0 294 218" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">20.1 (a) · 无向图</title>
+<desc id="desc">顶点 1 至 5 之间有 7 条边。顶点 2 与其余 4 个顶点均相邻。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<g data-edge="1 2">
+<path d="M64 44L151 44" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="1 5">
+<path d="M44 64L44 154" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="2 5">
+<path d="M157.02 58.31L57.98 159.69" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="2 3">
+<path d="M186.44 56.71L234.56 96.29" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="2 4">
+<path d="M171 64L171 154" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="3 4">
+<path d="M234.56 121.71L186.44 161.29" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-edge="4 5">
+<path d="M151 174L64 174" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="44" cy="44" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="44" y="50.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)">1</text>
+<circle cx="171" cy="44" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="171" y="50.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)">2</text>
+<circle cx="250" cy="109" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="250" y="115.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)">3</text>
+<circle cx="171" cy="174" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="171" y="180.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)">4</text>
+<circle cx="44" cy="174" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="44" y="180.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)">5</text>
+</svg>

@@ -2,6 +2,8 @@
 
 原版第 163 页 · [English](../en/clrs-sup-2-s-7-3-2.md) · [目录](../目录.md)
 
+[原题](clrs-7-3.md#b7)
+
 <a id="b0"></a>
 
 在最好情况下，递归树的每一层都尽可能均衡。设想一棵有 n 个叶结点的严格二叉树，每个内部结点代表一次会调用 `RANDOMIZED-PARTITION` 的 `RANDOMIZED-QUICKSORT` 调用。由于具有 n 个叶结点的严格二叉树有 Θ(n) 个内部结点，因此在最好情况下会调用 `RANDOM` 共 Θ(n) 次。

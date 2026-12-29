@@ -228,19 +228,17 @@ RADIX-SORT(A, n, d)
 
 - 采用计数排序，k = 2<sup>r</sup> − 1。
 
-<a id="b47"></a>
+<a id="b47"></a><a id="b48"></a>
 
-例如，字长为 32 比特，每位数字占 8 比特。b = 32，r = 8，d = ⌈32/8⌉ = 4，
-
-<a id="b48"></a>
-
-$$
-k = 2^{8} - 1 = 255 .
-$$
+例如，字长为 32 比特，每位数字占 8 比特。b = 32，r = 8，d = ⌈32/8⌉ = 4，$k = 2^{8} - 1 = 255$。
 
 <a id="b49"></a>
 
-- 时间 = Θ((b/r)(n + 2<sup>r</sup>))。
+•
+
+$$
+\text{时间}=\Theta\left(\frac br(n+2^r)\right).
+$$
 
 <a id="b50"></a>
 
@@ -260,12 +258,12 @@ $$
 
 <a id="b54"></a>
 
-- 选择 r &gt; lg n ⇒ n + 2<sup>r</sup> 这一项会变大。例如，r = 2 lg n ⇒ 2<sup>r</sup> =
+- 选择 r &gt; lg n ⇒ n + 2<sup>r</sup> 这一项会变大。例如，
 
 <a id="b55"></a>
 
 $$
-2^{2\lg  n} = (2^{\lg  n})^{2} = n^{2} .
+\begin{aligned}r=2\lg n\quad\Rightarrow\quad 2^r&=2^{2\lg n}\\&=(2^{\lg n})^2\\&=n^2.\end{aligned}
 $$
 
 <a id="b56"></a>
@@ -478,16 +476,10 @@ $$
 
 n 次试验中的成功次数服从二项分布：E \[n<sub>i</sub>\] = np = n(1/n) = 1，Var \[n<sub>i</sub>\] = npq = 1 − 1/n（见式 (C.41) 和式 (C.44)）。由式 (C.31) 得：
 
-<a id="b101"></a>
+<a id="b101"></a><a id="b102"></a>
 
 $$
-\mathrm{E}[n_i^2]=\operatorname{Var}[n_i]+\mathrm{E}^2[n_i]
-$$
-
-<a id="b102"></a>
-
-$$
-= \left(1 - \frac{1}{n}\right) + 1^{2}
+\begin{aligned}\mathrm{E}[n_i^2]&=\operatorname{Var}[n_i]+\mathrm{E}^2[n_i]\\&= \left(1 - \frac{1}{n}\right) + 1^{2}\end{aligned}
 $$
 
 <a id="b103"></a>

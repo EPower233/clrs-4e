@@ -2,6 +2,8 @@
 
 原版第 439 页 · [English](../en/clrs-sup-2-s-16-1.md) · [目录](../目录.md)
 
+[原题](clrs-16-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 要翻转的位是 i 的二进制表示中最右边的 1。

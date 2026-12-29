@@ -2,6 +2,8 @@
 
 Source pages 169–170 · [中文](../zh/clrs-sup-3-s-13-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-13-4.md#b41)
+
 <a id="b0"></a>
 
 If y = z, then z has either zero or one `non-NIL` child. Because y is red, then by [Exercise 13.1-8](clrs-13-1.md#b31), if y = z, then z has no `non-NIL` children. In this case, z is replaced by T.nil and the black-height of z.p does not change, and therefore no other black-heights change.

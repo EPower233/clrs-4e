@@ -2,6 +2,8 @@
 
 Source pages 92–93 · [中文](../zh/clrs-sup-2-s-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-4-problems.md#b0)
+
 <a id="b0"></a>
 
 Note: In parts (a), (b), and (e) below, we are applying case 3 of the master theorem, which requires the regularity condition that af(n/b) ≤ cf(n) for some constant c &lt; 1. In each of these parts, f(n) has the form n<sup>k</sup>. The regularity condition is satisfied because af(n/b) = an<sup>k</sup>/b<sup>k</sup> = (a/b<sup>k</sup>)n<sup>k</sup> = (a/b<sup>k</sup>)f(n), and in each of the cases below, a/b<sup>k</sup> is a constant strictly less than 1.
@@ -20,25 +22,13 @@ $$
 
 <strong><em>b.</em></strong> T(n) = T(8n/11) + n = Θ(n). This is a divide-and-conquer recurrence with a = 1, b = 11/8, f(n) = n, and <math style="font-family:Cambria Math,math;font-size:1em"><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mi>b</mi></msub><mspace width=".15em"></mspace><mi>a</mi></mrow></msup></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">=</mo><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mrow><mn>11</mn><mo stretchy="false" lspace="0" rspace="0">/</mo><mn>8</mn></mrow></msub><mspace width=".15em"></mspace><mn>1</mn></mrow></msup></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">=</mo><msup><mi>n</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>. Since <math style="font-family:Cambria Math,math;font-size:1em"><mi>n</mi><mo>=</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mrow><mn>11</mn><mo stretchy="false" lspace="0" rspace="0">/</mo><mn>8</mn></mrow></msub><mspace width=".15em"></mspace><mn>1</mn><mo>+</mo><mn>1</mn></mrow></msup><mo stretchy="false" lspace="0" rspace="0">)</mo></math> and a/b<sup>k</sup> = 1/(11/8)<sup>1</sup> = 8/11 &lt; 1, case 3 of the master theorem applies, and T(n) = Θ(n).
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
-<strong><em>c.</em></strong> T(n) = 16T(n/4) + n<sup>2</sup> = Θ(n<sup>2</sup> lg n). This is a divide-and-conquer recurrence with a = 16, b = 4, f(n) = n<sup>2</sup>, and $n^{\log_{b}a}=n^{\log_{4}16}=n^{2}$. Since n<sup>2</sup> = $\Theta(n^{\log_{4}16})$, case 2 of the master theorem applies with k = 0, and T(n) =
+<strong><em>c.</em></strong> T(n) = 16T(n/4) + n<sup>2</sup> = Θ(n<sup>2</sup> lg n). This is a divide-and-conquer recurrence with a = 16, b = 4, f(n) = n<sup>2</sup>, and $n^{\log_{b}a}=n^{\log_{4}16}=n^{2}$. Since n<sup>2</sup> = $\Theta(n^{\log_{4}16})$, case 2 of the master theorem applies with k = 0, and $T(n)=\Theta(n^2\lg n)$.
 
-<a id="b5"></a>
+<a id="b6"></a><a id="b7"></a>
 
-$$
-\Theta (n^{2} \lg  n) .
-$$
-
-<a id="b6"></a>
-
-<strong><em>d.</em></strong> T(n) = 4T(n/2) + n<sup>2</sup> lg n = Θ(n<sup>2</sup> lg<sup>2</sup> n). This is a divide-and-conquer recurrence with a = 4, b = 2, f(n) = n<sup>2</sup> lg n, and $n^{\log_{b}a}=n^{\log_{2}4}=n^{2}$. Again, case 2 of the master theorem applies, this time with k = 1, and T(n) =
-
-<a id="b7"></a>
-
-$$
-\Theta (n^{2} \lg ^{2} n) .
-$$
+<strong><em>d.</em></strong> T(n) = 4T(n/2) + n<sup>2</sup> lg n = Θ(n<sup>2</sup> lg<sup>2</sup> n). This is a divide-and-conquer recurrence with a = 4, b = 2, f(n) = n<sup>2</sup> lg n, and $n^{\log_{b}a}=n^{\log_{2}4}=n^{2}$. Again, case 2 of the master theorem applies, this time with k = 1, and $T(n)=\Theta(n^2\lg^2 n)$.
 
 <a id="b8"></a>
 

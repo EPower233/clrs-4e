@@ -2,6 +2,8 @@
 
 Source pages 207–210 · [中文](../zh/clrs-sup-1-l-17-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-17-3.md#b0)
+
 <a id="b0"></a>
 
 Maintain a set of intervals. For instance, time intervals.

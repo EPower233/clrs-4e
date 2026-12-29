@@ -2,6 +2,8 @@
 
 Source pages 240–242 · [中文](../zh/clrs-sup-3-s-16-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-16-3.md#b38)
+
 <a id="b0"></a>
 
 Let D<sub>i</sub> be the heap after the ith operation, and let D<sub>i</sub> consist of n<sub>i</sub> elements. Also, let k be a constant such that each `INSERT` or `EXTRACT-MIN` operation takes at most k ln n time, where n = max(n<sub>i −1</sub>, n<sub>i</sub>). (We don’t want to worry about taking the log of 0, and at least one of n<sub>i −1</sub> and n<sub>i</sub> is at least 1. We’ll see later why we use the natural log.)
@@ -38,16 +40,10 @@ assuming that n ≥ 2. (The equation $\ln e^{\frac{n}{n-1}}=\frac{n}{n-1}$ is wh
 
 If the ith operation is an `INSERT`, then n<sub>i</sub> = n<sub>i −1</sub> + 1. If the ith operation inserts into an empty heap, then n<sub>i</sub> = 1, n<sub>i −1</sub> = 0, and the amortized cost is
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+k\cdot1\ln1-0\end{aligned}
-$$
-
-<a id="b9"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+k\cdot1\ln1-0\\&= 0.\end{aligned}
 $$
 
 <a id="b10"></a>
@@ -78,16 +74,10 @@ $$
 
 If the ith operation is an `EXTRACT-MIN`, then n<sub>i</sub> = n<sub>i −1</sub> − 1. If the ith operation extracts the one and only heap item, then n<sub>i</sub> = 0, n<sub>i −1</sub> = 1, and the amortized cost is
 
-<a id="b15"></a>
+<a id="b15"></a><a id="b16"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+0-k\cdot1\ln1\end{aligned}
-$$
-
-<a id="b16"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k\ln1+0-k\cdot1\ln1\\&= 0.\end{aligned}
 $$
 
 <a id="b17"></a>

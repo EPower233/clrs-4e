@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="606" viewBox="0 0 830 606" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 26.2　P-FIB(4) 的执行轨迹与关键路径</title>
+<desc id="desc">图 26.2 与图 26.1 中阴影部分对应的 P-FIB (4) 的执行轨迹。每个圆圈表示一条指令链。蓝色圆圈表示从过程（实例）开始到第 3 行派生 P-FIB (n − 1) 为止所执行的指令。橙色圆圈表示从第 4 行调用 P-FIB (n − 2) 到第 5 行的 sync 为止所执行的指令，过程在 sync 处暂停，直到派生的 P-FIB (n − 1) 返回。白色圆圈表示在 sync 之后将 x 和 y 相加、直至返回结果为止所执行的指令。属于同一过程的指令链用一个圆角矩形框在一起，蓝色矩形表示派生的过程，棕色矩形表示普通调用的过程。假设每条指令链耗时一个单位，由于共有 17 条指令链，工作量为 17 个时间单位；由于关键路径（用蓝色边表示）包含 8 条指令链，跨度为 8 个时间单位。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12sub" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--sub)"/></marker><marker id="m12blue" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--blue)"/></marker></defs>
+<rect x="358" y="23" width="254" height="110" rx="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.35"/>
+<text x="444" y="110.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(4)</text>
+<rect x="193.5" y="173" width="254" height="110" rx="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.35"/>
+<text x="279.5" y="260.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(3)</text>
+<rect x="546" y="173" width="254" height="110" rx="24" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.35"/>
+<text x="632" y="260.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(2)</text>
+<rect x="29" y="323" width="254" height="110" rx="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.35"/>
+<text x="115" y="410.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(2)</text>
+<rect x="349" y="323" width="84" height="110" rx="24" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.35"/>
+<text x="391" y="410.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(1)</text>
+<rect x="537" y="323" width="84" height="110" rx="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.35"/>
+<text x="579" y="410.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(1)</text>
+<rect x="725" y="323" width="84" height="110" rx="24" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.35"/>
+<text x="767" y="410.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(0)</text>
+<rect x="20" y="473" width="84" height="110" rx="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.35"/>
+<text x="62" y="560.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(1)</text>
+<rect x="208" y="473" width="84" height="110" rx="24" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.35"/>
+<text x="250" y="560.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)">P-FIB(0)</text>
+<path d="M414 57L453 57" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M497.21 76.49L562.01 179.88" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M749.02 192.66L604.01 76.96" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M249.5 207L288.5 207" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M330.28 227.82L377.39 328.04" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M394.56 334.28L409.55 238.61" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M602 207L641 207" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M579 230L579 325" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M685.21 226.49L750.01 329.88" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M767 334L767 239" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M596.98 342.66L741.99 226.96" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M62 380L62 475" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M79.98 492.66L224.99 376.96" fill="none" stroke="var(--sub)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M374 72.5L250.15 185.44" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M374 72.5L250.15 185.44" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M431.5 191.5L555.35 78.56" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M431.5 191.5L555.35 78.56" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M209.5 222.5L85.65 335.44" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.5 222.5L85.65 335.44" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M267 341.5L390.85 228.56" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267 341.5L390.85 228.56" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M85 357L124 357" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 357L124 357" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M168.21 376.49L233.01 479.88" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.21 376.49L233.01 479.88" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M250 484L250 389" fill="none" stroke="#5fc2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 484L250 389" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<circle cx="391" cy="57" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="485" cy="57" r="19" fill="#f18738" stroke="var(--gold)" stroke-width="1.6"/>
+<circle cx="579" cy="57" r="19" fill="#ffffff" stroke="var(--sub)" stroke-width="1.6"/>
+<circle cx="226.5" cy="207" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="320.5" cy="207" r="19" fill="#f18738" stroke="var(--gold)" stroke-width="1.6"/>
+<circle cx="414.5" cy="207" r="19" fill="#ffffff" stroke="var(--sub)" stroke-width="1.6"/>
+<circle cx="579" cy="207" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="673" cy="207" r="19" fill="#f18738" stroke="var(--gold)" stroke-width="1.6"/>
+<circle cx="767" cy="207" r="19" fill="#ffffff" stroke="var(--sub)" stroke-width="1.6"/>
+<circle cx="62" cy="357" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="156" cy="357" r="19" fill="#f18738" stroke="var(--gold)" stroke-width="1.6"/>
+<circle cx="250" cy="357" r="19" fill="#ffffff" stroke="var(--sub)" stroke-width="1.6"/>
+<circle cx="391" cy="357" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="579" cy="357" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="767" cy="357" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="62" cy="507" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="250" cy="507" r="19" fill="#27b3de" stroke="var(--blue)" stroke-width="1.6"/>
+</svg>

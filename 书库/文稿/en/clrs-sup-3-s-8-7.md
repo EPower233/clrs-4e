@@ -2,6 +2,8 @@
 
 Source pages 112–113 · [中文](../zh/clrs-sup-3-s-8-7.md) · [目录](../目录.md)
 
+[Question](clrs-8-problems.md#b45)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> A\[q\] must go the wrong place, because it goes where A\[p\] should go. Since A\[p\] is the smallest value in array A that goes to the wrong array location, A\[p\] must be smaller than A\[q\].

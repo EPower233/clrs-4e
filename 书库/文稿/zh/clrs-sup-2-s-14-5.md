@@ -2,6 +2,8 @@
 
 原版第 367–370 页 · [English](../en/clrs-sup-2-s-14-5.md) · [目录](../目录.md)
 
+[原题](clrs-14-problems.md#b14)
+
 <a id="b0"></a>
 
 a. 这个问题与最长公共子序列问题有些相似。事实上，为方便起见，我们像求解 LCS 问题时那样定义记号 X<sub>i</sub> 和 Y<sub>j</sub>，即 X<sub>i</sub> = x\[1: i\] 和 Y<sub>j</sub> = y\[1: j\]。

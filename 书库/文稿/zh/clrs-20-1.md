@@ -2,6 +2,8 @@
 
 原版第 718–724 页 · [English](../en/clrs-20-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-20-1.md#b0) · [手册](clrs-sup-2-l-20-1.md#b0)
+
 参校 · 中文第 3 版 · 22.1 图的表示 · 第 355 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@
 
 <a id="b1"></a>
 
-![无向图 G，5 个顶点](../../assets/cfig/graph-91.png)(a)
+![20.1 (a) · 无向图](../../assets/art4/graph-91-zh.svg)(a)
 
 <table><tbody><tr><th scope="row">1</th><td>→</td><td>2</td><td>→</td><td>5</td><td>∕</td><td colspan="4"></td></tr><tr><th scope="row">2</th><td>→</td><td>1</td><td>→</td><td>5</td><td>→</td><td>3</td><td>→</td><td>4</td><td>∕</td></tr><tr><th scope="row">3</th><td>→</td><td>2</td><td>→</td><td>4</td><td>∕</td><td colspan="4"></td></tr><tr><th scope="row">4</th><td>→</td><td>2</td><td>→</td><td>5</td><td>→</td><td>3</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">5</th><td>→</td><td>4</td><td>→</td><td>1</td><td>→</td><td>2</td><td>∕</td><td colspan="2"></td></tr></tbody></table>
 
@@ -32,7 +34,7 @@
 
 <a id="b3"></a>
 
-![有向图 G，6 个顶点](../../assets/cfig/graph-92.png)(a)
+![20.2 (a) · 有向图](../../assets/art4/graph-92-zh.svg)(a)
 
 <table><tbody><tr><th scope="row">1</th><td>→</td><td>2</td><td>→</td><td>4</td><td>∕</td></tr><tr><th scope="row">2</th><td>→</td><td>5</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">3</th><td>→</td><td>6</td><td>→</td><td>5</td><td>∕</td></tr><tr><th scope="row">4</th><td>→</td><td>2</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">5</th><td>→</td><td>4</td><td>∕</td><td colspan="2"></td></tr><tr><th scope="row">6</th><td>→</td><td>6</td><td>∕</td><td colspan="2"></td></tr></tbody></table>
 

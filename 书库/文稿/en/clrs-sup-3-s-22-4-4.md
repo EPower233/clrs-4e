@@ -2,6 +2,8 @@
 
 Source page 327 · [中文](../zh/clrs-sup-3-s-22-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-22-4.md#b49)
+
 <a id="b0"></a>
 
 Let δ(u) be the shortest-path weight from s to u. Then we want to find δ(t).

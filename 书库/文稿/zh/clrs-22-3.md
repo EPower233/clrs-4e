@@ -2,6 +2,8 @@
 
 原版第 804–812 页 · [English](../en/clrs-22-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-22-4.md#b0) · [手册](clrs-sup-2-l-22-4.md#b0)
+
 参校 · 中文第 3 版 · 24.3 Dijkstra算法 · 第 397 页
 
 <a id="b0"></a>
@@ -52,7 +54,7 @@ Dijkstra 算法总是选择 <em>V</em> − <em>S</em> 中“最轻”或“最�
 
 <a id="b8"></a>
 
-![Figure 22.7 The proof of Theorem 22.6. Vertex u is selected to be added into set S in l…](../../assets/clrs/i12353.jpg)
+![22.7 · 最短路径上首个不属于 S 的顶点](../../assets/art4/i12353-zh.svg)
 
 <a id="b9"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 60 页 · [English](../en/clrs-sup-2-s-3-3-9.md) · [目录](../目录.md)
 
+[原题](clrs-3-3.md#b118)
+
 <a id="b0"></a>
 
 若 k lg k = Θ(n)，则由第 61 页的对称性可得 n = Θ(k lg k)。两边取自然对数得 lg n = Θ(lg(k lg k)) = Θ(lg k + lg lg k) = Θ(lg k)（略去低阶项 lg lg k）。于是有

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter notes · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-27-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-27-notes"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-27-notes">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-27-notes.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 27 · Online Algorithms</h2><a href="clrs-27.html">27 Online Algorithms</a>
+<a href="clrs-27-1.html">27.1 Waiting for an elevator</a>
+<a href="clrs-27-2.html">27.2 Maintaining a search list</a>
+<a href="clrs-27-3.html">27.3 Online caching</a>
+<a href="clrs-27-problems.html">Problems</a>
+<a href="clrs-27-notes.html" aria-current="page">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-27-notes">← Interactive reader</a>
+<div class="meta">Chapter 27 · Online Algorithms · Original pages 1058–1059</div>
+<h1>Chapter notes</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Online algorithms are widely used in many domains. Some good overviews include the textbook by Borodin and El-Yaniv <a href="clrs-bibliography-51.html#b17">[68]</a>, the collection of surveys edited by Fiat and Woeginger <a href="clrs-bibliography-101.html#b41">[142]</a>, and the survey by Albers <a href="clrs-bibliography.html#b13">[14]</a>.</p><a class="pair" href="../zh/clrs-27-notes.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">The move-to-front heuristic from <a href="clrs-27-2.html">Section 27.2</a> was analyzed by Sleator and Tarjan <span class="math">[416, 417]</span> as part of their early work on amortized analysis. This rule works quite well in practice.</p><a class="pair" href="../zh/clrs-27-notes.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">Competitive analysis of online caching also originated with Sleator and Tarjan <a href="clrs-bibliography-401.html#b16">[417]</a>. The randomized marking algorithm was proposed and analyzed by Fiat et al. <a href="clrs-bibliography-101.html#b40">[141]</a>. Young <a href="clrs-bibliography-451.html#b13">[464]</a> surveys online caching and paging algorithms, and Buchbinder and Naor <a href="clrs-bibliography-51.html#b25">[76]</a> survey primal-dual online algorithms.</p><a class="pair" href="../zh/clrs-27-notes.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">Specific types of online algorithms are described using other names. <strong><em>Dynamic graph algorithms</em></strong> are online algorithms on graphs, where at each step a vertex or edge undergoes modification. Typically a vertex or edge is either inserted or deleted, or some associated property, such as edge weight, changes. Some graph problems need to be solved again after each change to the graph, and a good dynamic graph algorithm will not need to solve from scratch. For example, edges are inserted and deleted, and after each change to the graph, the minimum spanning tree is recomputed. <a href="clrs-21-2.html#b37">Exercise 21.2-8</a> asks such a question. Similar questions can be asked for other graph algorithms, such as shortest paths, connectivity, or matching. The first paper in this field is credited to Even and Shiloach <a href="clrs-bibliography-101.html#b37">[138]</a>, who study how to maintain a shortest-path tree as edges are being deleted from a graph. Since then hundreds of papers have been published. Demetrescu et al. <a href="clrs-bibliography-101.html#b9">[110]</a> survey early developments in dynamic graph algorithms.</p><a class="pair" href="../zh/clrs-27-notes.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">For massive data sets, the input data might be too large to store. <strong><em>Streaming algorithms</em></strong> model this situation by requiring the memory used by an algorithm to be significantly smaller than the input size. For example, you may have a graph with <span class="math"><em>n</em></span> vertices and <span class="math"><em>m</em></span> edges with <span class="math"><em>m</em> ≫ <em>n</em></span>, but the memory allowed may be only <span class="math"><em>O</em>(<em>n</em>)</span>. Or you may have <span class="math"><em>n</em></span> numbers, but the memory allowed may only be <span class="math"><em>O</em>(lg <em>n</em>)</span> or <span class="math"><span class="math">O(√n)</span></span>. A streaming algorithm is measured by the number of passes made over the data in addition to the running time of the algorithm. McGregor <a href="clrs-bibliography-301.html#b21">[322]</a> surveys streaming algorithms for graphs and Muthukrishnan <a href="clrs-bibliography-301.html#b40">[341]</a> surveys general streaming algorithms.</p><a class="pair" href="../zh/clrs-27-notes.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-27-2.html#b6" title="Source p. 1032"><sup>1</sup></a> The path-compression heuristic in <a href="clrs-19-3.html">Section 19.3</a> resembles MOVE-TO-FRONT, although it would be more accurately expressed as “move-to-next-to-front.” Unlike MOVE-TO-FRONT in a doubly linked list, path compression can relocate multiple elements to become “next-to-front.”</aside><a class="pair" href="../zh/clrs-27-notes.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-2"><aside class="cell"><a href="clrs-27-problems.html#b1" title="Source p. 1055"><sup>2</sup></a> This book is heavy. We do not recommend that you carry it on a long hike.</aside><a class="pair" href="../zh/clrs-27-notes.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b7" data-a="fn-3"><aside class="cell"><a href="clrs-27-problems.html#b1" title="Source p. 1056"><sup>3</sup></a> In case you’re wondering what this problem has to do with cows, some papers about it frame the problem as a cow looking for a field in which to graze.</aside><a class="pair" href="../zh/clrs-27-notes.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-27-problems.html" rel="prev"><small>← Previous</small>Problems</a><a href="clrs-28.html" rel="next"><small>Next →</small>28 Matrix Operations</a></nav>
+<footer><a href="../index.html#clrs-27-notes">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

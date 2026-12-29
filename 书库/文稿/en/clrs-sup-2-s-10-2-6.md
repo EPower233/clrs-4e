@@ -2,6 +2,8 @@
 
 Source pages 233–235 · [中文](../zh/clrs-sup-2-s-10-2-6.md) · [目录](../目录.md)
 
+[Question](clrs-10-2.md#b36)
+
 <a id="b0"></a>
 
 We describe how to implement a doubly linked list with only one pointer. The list has the following attributes: <em>head</em>—a pointer to the first element, and <em>tail</em>—a pointer to the last element. (The <em>tail</em> attribute comes in handy when reversing the list.) Observe that since the first element does not have a previous element, its <em>np</em> attribute is a pointer to the second element, because XORing some pointer p with `NIL` yields back the value of p. Similarly, the <em>np</em> attribute of the last element is a pointer to the next-to-last element.

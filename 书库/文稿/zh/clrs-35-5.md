@@ -2,6 +2,8 @@
 
 原版第 1449–1457 页 · [English](../en/clrs-35-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-35-6.md#b0) · [手册](clrs-sup-2-l-35-6.md#b0)
+
 参校 · 中文第 3 版 · 35.5 子集和问题 · 第 677 页
 
 <a id="b0"></a>
@@ -182,19 +184,27 @@ APPROX-SUBSET-SUM (S, n, t, ϵ)
 
 <a id="b34"></a>
 
-行 3: <em>L</em><sub>1</sub> = 〈0, 104〉，<br> 行 4: <em>L</em><sub>1</sub> = 〈0, 104〉，<br> 行 5: <em>L</em><sub>1</sub> = 〈0, 104〉，
+$$
+\begin{aligned}\text{行 3:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\\\text{行 4:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\\\text{行 5:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\end{aligned}
+$$
 
 <a id="b35"></a>
 
-行 3: <em>L</em><sub>2</sub> = 〈0, 102, 104, 206〉，<br> 行 4: <em>L</em><sub>2</sub> = 〈0, 102, 206〉，<br> 行 5: <em>L</em><sub>2</sub> = 〈0, 102, 206〉，
+$$
+\begin{aligned}\text{行 3:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 104,\allowbreak 206\rangle,\\\text{行 4:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 206\rangle,\\\text{行 5:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 206\rangle,\end{aligned}
+$$
 
 <a id="b36"></a>
 
-行 3: <em>L</em><sub>3</sub> = 〈0, 102, 201, 206, 303, 407〉，<br> 行 4: <em>L</em><sub>3</sub> = 〈0, 102, 201, 303, 407〉，<br> 行 5: <em>L</em><sub>3</sub> = 〈0, 102, 201, 303〉，
+$$
+\begin{aligned}\text{行 3:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 206,\allowbreak 303,\allowbreak 407\rangle,\\\text{行 4:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 303,\allowbreak 407\rangle,\\\text{行 5:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 303\rangle,\end{aligned}
+$$
 
 <a id="b37"></a>
 
-行 3: <em>L</em><sub>4</sub> = 〈0, 101, 102, 201, 203, 302, 303, 404〉，<br> 行 4: <em>L</em><sub>4</sub> = 〈0, 101, 201, 302, 404〉，<br> 行 5: <em>L</em><sub>4</sub> = 〈0, 101, 201, 302〉。
+$$
+\begin{aligned}\text{行 3:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 102,\allowbreak 201,\allowbreak 203,\allowbreak 302,\allowbreak 303,\allowbreak 404\rangle,\\\text{行 4:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 201,\allowbreak 302,\allowbreak 404\rangle,\\\text{行 5:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 201,\allowbreak 302\rangle.\end{aligned}
+$$
 
 <a id="b38"></a>
 

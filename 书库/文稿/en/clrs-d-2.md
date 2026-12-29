@@ -178,7 +178,15 @@ For any matrix <em>A</em> with full column rank, the matrix <em>A</em><sup>T</su
 
 <a id="b40"></a>
 
-<em>x</em><sup>T</sup>(<em>A</em><sup>T</sup><em>A</em>)<em>x</em> = (<em>Ax</em>)<sup>T</sup>(<em>Ax</em>) (by [Exercise D.1-2](clrs-d-1.md#b65))<br>= ∥<em>Ax</em>∥<sup>2</sup>.
+$$
+x^{\mathrm T}(A^{\mathrm T}A)x=(Ax)^{\mathrm T}(Ax)
+$$
+
+(by [Exercise D.1-2](clrs-d-1.md#b65))
+
+$$
+=\lVert Ax\rVert^2.
+$$
 
 <a id="b41"></a>
 

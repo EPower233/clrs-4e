@@ -2,6 +2,8 @@
 
 Source pages 103–107 · [中文](../zh/clrs-sup-1-l-10-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-10-2.md#b0)
+
 <a id="b0"></a>
 
 A <strong><em>linked list</em></strong> has

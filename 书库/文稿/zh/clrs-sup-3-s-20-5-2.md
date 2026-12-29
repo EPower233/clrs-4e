@@ -2,6 +2,8 @@
 
 原版第 295–296 页 · [English](../en/clrs-sup-3-s-20-5-2.md) · [目录](../目录.md)
 
+[原题](clrs-20-5.md#b31)
+
 <a id="b0"></a>
 
 对[图 20.6](clrs-20-3.md#b55) 中的图执行 `STRONGLY-CONNECTED-COMPONENTS` 时，第 1 行算出的完成时间按递减顺序排列如下：

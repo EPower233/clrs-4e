@@ -2,13 +2,11 @@
 
 Source page 309 · [中文](../zh/clrs-sup-3-s-21-2-4.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-21-2.md#b32)
 
-Kruskal’s algorithm takes O(V) time for initialization, O(E lg E) time to sort the edges, and O(E α(V)) time for the disjoint-set operations, for a total running time
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-of O(V + E lg E + E α(V)) = O(E lg E).
+Kruskal’s algorithm takes O(V) time for initialization, O(E lg E) time to sort the edges, and O(E α(V)) time for the disjoint-set operations, for a total running time of O(V + E lg E + E α(V)) = O(E lg E).
 
 <a id="b2"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 569–570 · [中文](../zh/clrs-sup-2-s-22-4-10.md) · [目录](../目录.md)
 
+[Question](clrs-22-4.md#b55)
+
 <a id="b0"></a>
 
 To allow for single-variable constraints, add the variable x<sub>0</sub> and let it correspond to the source vertex v<sub>0</sub> of the constraint graph. The idea is that, if there are no negative-weight cycles containing v<sub>0</sub>, we will find that δ(v<sub>0</sub>, v<sub>0</sub>) = 0. In this case, we set x<sub>0</sub> = 0, and so we can treat any single-variable constraint using x<sub>i</sub> as if it were a 2-variable constraint with x<sub>0</sub> as the other variable.

@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="670" height="285" viewBox="0 0 670 285" role="img" aria-labelledby="title">
 <title id="title">Figure B.5</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c202934:#e4edf6;--cffe4b1:#543c24;--cd57c24:#edaf6a;}}</style>
 <defs></defs>
-<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
-<path d="M44 218 C63 222 53 177 76 184 S94 156 111 151 S135 164 143 137 Q148 129 162 132" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M162,132 L282,96" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M162,132 L248,190" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M282 96 C306 84 319 108 327 123 S353 105 366 118 S374 147 393 139 S414 163 441 174" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M248 190 C270 181 280 212 297 195 S321 204 339 202 S365 184 381 196 S411 185 424 188 L441 174" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M441 174 C460 151 478 209 492 172 S516 141 536 163 S568 156 579 141 S603 162 626 151" fill="none" stroke="#202934" stroke-width="2"/>
-<path d="M162 63 C171.3 47.0 273.6 60.2 301.5 43 C329.4 60.2 431.7 47.0 441 63" fill="none" stroke="#202934" stroke-width="1.6"/>
-<path d="M162 225 C171.3 241.0 273.6 227.8 301.5 245 C329.4 227.8 431.7 241.0 441 225" fill="none" stroke="#202934" stroke-width="1.6"/>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="var(--c202934,#202934)" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M44 218 C63 222 53 177 76 184 S94 156 111 151 S135 164 143 137 Q148 129 162 132" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M162,132 L282,96" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M162,132 L248,190" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M282 96 C306 84 319 108 327 123 S353 105 366 118 S374 147 393 139 S414 163 441 174" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M248 190 C270 181 280 212 297 195 S321 204 339 202 S365 184 381 196 S411 185 424 188 L441 174" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M441 174 C460 151 478 209 492 172 S516 141 536 163 S568 156 579 141 S603 162 626 151" fill="none" stroke="var(--c202934,#202934)" stroke-width="2"/>
+<path d="M162 63 C171.3 47.0 273.6 60.2 301.5 43 C329.4 60.2 431.7 47.0 441 63" fill="none" stroke="var(--c202934,#202934)" stroke-width="1.6"/>
+<path d="M162 225 C171.3 241.0 273.6 227.8 301.5 245 C329.4 227.8 431.7 241.0 441 225" fill="none" stroke="var(--c202934,#202934)" stroke-width="1.6"/>
 <text x="301.5" y="33" font-size="23" font-style="italic" font-weight="400">p′</text>
 <text x="301.5" y="269" font-size="23" font-style="italic" font-weight="400">p″</text>
-<circle cx="44" cy="218" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="44" cy="218" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="44" y="225.75" font-size="25" font-style="italic" font-weight="400">u</text>
-<circle cx="162" cy="132" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="162" cy="132" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="162" y="139.75" font-size="25" font-style="italic" font-weight="400">w</text>
-<circle cx="282" cy="96" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="282" cy="96" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="282" y="103.75" font-size="25" font-style="italic" font-weight="400">x</text>
-<circle cx="248" cy="190" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="248" cy="190" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="248" y="197.75" font-size="25" font-style="italic" font-weight="400">y</text>
-<circle cx="441" cy="174" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="441" cy="174" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="441" y="181.75" font-size="25" font-style="italic" font-weight="400">z</text>
-<circle cx="626" cy="151" r="20" fill="#ffe4b1" stroke="#d57c24" stroke-width="1.5"/>
+<circle cx="626" cy="151" r="20" fill="var(--cffe4b1,#ffe4b1)" stroke="var(--cd57c24,#d57c24)" stroke-width="1.5"/>
 <text x="626" y="158.75" font-size="25" font-style="italic" font-weight="400">v</text>
 </g>
 </svg>

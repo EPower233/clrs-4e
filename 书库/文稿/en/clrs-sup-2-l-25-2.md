@@ -2,6 +2,8 @@
 
 Source pages 643–647 · [中文](../zh/clrs-sup-2-l-25-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-25-2.md#b0)
+
 <a id="b0"></a>
 
 Input is a <strong><em>complete bipartite graph</em></strong>: contains an edge from every vertex in L to every vertex in R. Assume that |L| = |R| = n.

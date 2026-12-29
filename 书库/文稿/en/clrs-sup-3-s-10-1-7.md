@@ -2,6 +2,8 @@
 
 Source page 131 · [中文](../zh/clrs-sup-3-s-10-1-7.md) · [目录](../目录.md)
 
+[Question](clrs-10-1.md#b43)
+
 <a id="b0"></a>
 
 Call the two stacks S<sub>1</sub> and S<sub>2</sub>.

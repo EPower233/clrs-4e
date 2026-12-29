@@ -2,13 +2,11 @@
 
 Source page 346 · [中文](../zh/clrs-sup-3-s-23-2-9.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-23-2.md#b51)
 
-Start by computing the component graph G<sup>SCC</sup> = (V<sup>SCC</sup>, E<sup>SCC</sup>), which takes Θ(V + E) time. While computing the component graph, keep track of which vertices are in each strongly connected component by making a linked list of vertices for each component. Because G<sup>SCC</sup> is a directed acyclic graph, we can compute its transitive closure G<sup>SCC∗</sup> in f(|V<sup>SCC</sup>|, |E<sup>SCC</sup>|) time, which is O(f(|V |, |E|)) since
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-|V<sup>SCC</sup>| ≤ |V | and |E<sup>SCC</sup>| ≤ |E|.
+Start by computing the component graph G<sup>SCC</sup> = (V<sup>SCC</sup>, E<sup>SCC</sup>), which takes Θ(V + E) time. While computing the component graph, keep track of which vertices are in each strongly connected component by making a linked list of vertices for each component. Because G<sup>SCC</sup> is a directed acyclic graph, we can compute its transitive closure G<sup>SCC∗</sup> in f(|V<sup>SCC</sup>|, |E<sup>SCC</sup>|) time, which is O(f(|V |, |E|)) since |V<sup>SCC</sup>| ≤ |V | and |E<sup>SCC</sup>| ≤ |E|.
 
 <a id="b2"></a>
 

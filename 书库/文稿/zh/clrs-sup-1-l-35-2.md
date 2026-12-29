@@ -2,6 +2,8 @@
 
 原版第 321–322 页 · [English](../en/clrs-sup-1-l-35-2.md) · [目录](../目录.md)
 
+[教材](clrs-35-1.md#b0)
+
 <a id="b0"></a>
 
 <strong>输入：</strong> 无向图 G = (V, E)。
@@ -33,7 +35,7 @@ APPROX-VERTEX-COVER(G)
 
 <a id="b5"></a>
 
-![Diagram from Vertex cover](../../assets/supfig/c134.svg)
+![近似顶点覆盖与最优顶点覆盖](../../assets/supfig/c134-zh.svg)
 
 <a id="b6"></a>
 

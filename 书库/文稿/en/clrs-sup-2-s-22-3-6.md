@@ -2,6 +2,8 @@
 
 Source page 564 · [中文](../zh/clrs-sup-2-s-22-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-22-3.md#b37)
+
 <a id="b0"></a>
 
 Consider this graph:

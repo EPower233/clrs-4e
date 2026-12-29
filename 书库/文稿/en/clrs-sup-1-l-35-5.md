@@ -2,6 +2,8 @@
 
 Source pages 328–331 · [中文](../zh/clrs-sup-1-l-35-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-35-4.md#b0)
+
 <a id="b0"></a>
 
 This section presents two useful techniques for designing approximation algorithms:

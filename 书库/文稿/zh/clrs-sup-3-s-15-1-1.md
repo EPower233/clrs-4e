@@ -2,6 +2,8 @@
 
 原版第 217–218 页 · [English](../en/clrs-sup-3-s-15-1-1.md) · [目录](../目录.md)
 
+[原题](clrs-15-1.md#b41)
+
 <a id="b0"></a>
 
 难点在于确定哪些活动属于集合 S<sub>ij</sub>。若活动 k 属于 S<sub>ij</sub>，则必有 i &lt; k &lt; j，这意味着 j − i ≥ 2。此外，还必须有 f<sub>i</sub> ≤ s<sub>k</sub> 且 f<sub>k</sub> ≤ s<sub>j</sub>。若让 k 从 j − 1 开始，并逐次将 k 减 1，则当 k 达到 i 时即可停止。也可以在发现 f<sub>k</sub> ≤ f<sub>i</sub> 时立即停止，因为此时从 i + 1 到 k 的活动都不可能与活动 i 兼容。

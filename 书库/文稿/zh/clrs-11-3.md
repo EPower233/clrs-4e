@@ -2,6 +2,8 @@
 
 原版第 380–394 页 · [English](../en/clrs-11-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-11-4.md#b0) · [手册](clrs-sup-2-l-11-4.md#b0)
+
 参校 · 中文第 3 版 · 11.3 散列函数 · 第 161 页
 
 <a id="b0"></a>
@@ -120,7 +122,7 @@ $$
 
 <a id="b27"></a>
 
-![Figure 11.4 The multiply-shift method to compute a hash function. The w-bit representat…](../../assets/clrs/i6463.jpg)
+![图 11.4 · 用乘移法计算散列值](../../assets/art4/i6463-zh.svg)
 
 <a id="b28"></a>
 

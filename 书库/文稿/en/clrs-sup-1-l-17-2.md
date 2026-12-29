@@ -2,6 +2,8 @@
 
 Source pages 202–206 · [中文](../zh/clrs-sup-1-l-17-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-17-1.md#b0)
+
 <a id="b0"></a>
 
 We want to support the usual dynamic-set operations from red-black trees, plus:

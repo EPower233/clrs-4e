@@ -2,6 +2,8 @@
 
 Source pages 146–147 · [中文](../zh/clrs-sup-2-s-6-2.md) · [目录](../目录.md)
 
+[Question](clrs-6-problems.md#b5)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Represent a d-ary heap in a 1-dimensional array as follows. The root resides in A\[1\], its d children reside in order in A\[2\] through A\[d + 1\], their children reside in order in A\[d + 2\] through A\[d<sup>2</sup> + d + 1\], and so on. Nodes at depth k start at index $\left(\sum_{i=0}^{k-1}d^i\right)+1$ and end at index $\sum^{k}_{i=0}d^{i}$. The following two procedures map a node with index i to its parent and to its j th child (for 1 ≤ j ≤ d), respectively.
@@ -68,12 +70,12 @@ The running time of `MAX-HEAP-EXTRACT-MAX` is still the running time for `MAX-HE
 
 <a id="b11"></a>
 
-<strong><em>d.</em></strong> The procedure `MAX-HEAP-INCREASE-KEY` given in the text for binary heaps works fine for d-ary heaps too, with calls to `PARENT` changed to calls to `D-ARY-PARENT`. The worst-case running time is still Θ(h), where h is the height of the heap. For a d-ary heap, this running time is Θ(log<sub>d</sub> n) =
+<strong><em>d.</em></strong> The procedure `MAX-HEAP-INCREASE-KEY` given in the text for binary heaps works fine for d-ary heaps too, with calls to `PARENT` changed to calls to `D-ARY-PARENT`. The worst-case running time is still Θ(h), where h is the height of the heap. For a d-ary heap, this running time is
 
 <a id="b12"></a>
 
 $$
-\Theta \left(\frac{\lg n}{\lg d}\right) .
+\Theta(\log_d n)=\Theta\left(\frac{\lg n}{\lg d}\right).
 $$
 
 <a id="b13"></a>

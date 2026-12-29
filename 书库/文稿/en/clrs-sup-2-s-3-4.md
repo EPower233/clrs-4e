@@ -2,6 +2,8 @@
 
 Source pages 63–64 · [中文](../zh/clrs-sup-2-s-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-3-problems.md#b16)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The conjecture is false. For example, let f(n) = n and g(n) = n<sup>2</sup>. Then f(n) = O(g(n)), but g(n) is not O(f(n)).

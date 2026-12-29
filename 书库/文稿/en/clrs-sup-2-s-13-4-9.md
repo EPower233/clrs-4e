@@ -2,6 +2,8 @@
 
 Source pages 313–315 · [中文](../zh/clrs-sup-2-s-13-4-9.md) · [目录](../目录.md)
 
+[Question](clrs-13-4.md#b49)
+
 <a id="b0"></a>
 
 Assume that the procedures `TREE-MINIMUM` and `TREE-SEARCH` have been modified to use T.nil in place of `NIL`.

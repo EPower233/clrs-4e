@@ -2,6 +2,8 @@
 
 Source pages 106–108 · [中文](../zh/clrs-sup-3-s-8-2.md) · [目录](../目录.md)
 
+[Question](clrs-8-problems.md#b9)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> `COUNTING-SORT` sorts records with keys 0 and 1 in O(n) time and is stable.

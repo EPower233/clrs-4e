@@ -1,11 +1,33 @@
 'use strict'
 // The same serializer is used for the copy buttons, per-section downloads and portable manuscript.
 const mdDOM=document.implementation.createHTMLDocument('')
+// A plate with data-steps also supplies a separate drawing for each
+// printed panel. Keep the same paths in all three editions.
+function diagramSteps(source){
+ const match=source?.match(/<img\b[^>]*\bsrc="(书库\/assets\/[^"]+)\.svg"[^>]*\bdata-steps="(\d+)"/)
+ if(!match||+match[2]<1||+match[2]>26)return []
+ return Array.from({length:+match[2]},(_,i)=>{
+  const letter=String.fromCharCode(97+i)
+  return [letter,match[1]+'-'+letter+'.svg']
+ })
+}
+function materialName(name,lang){
+ const labels={原题:'Question',答案:'Solution',教材:'Textbook',讲义:'Lecture notes',手册:'Manual'}
+ return lang==='en'?name.replace(/^(原题|答案|教材|讲义|手册)/,word=>labels[word]):name
+}
 function mdPath(path,local=false){
  const hit=path.match(/^#read\/([^/]+)(?:\/(\d+))?$/)
  if(hit&&local)return hit[1]+'.md'+(hit[2]===undefined?'':'#b'+hit[2])
  if(local&&path.startsWith('书库/'))return '../../'+path.slice(3)
- return new URL(path,document.baseURI).href.replaceAll('(','%28').replaceAll(')','%29')
+ // A downloaded file is portable beside the offline reader. Never embed the
+ // machine's absolute path. The prebuilt manuscript has its own paths above.
+ const href=new URL(path,document.baseURI).href
+ if(!local&&href.startsWith('file:')){
+  const base=new URL('.',document.baseURI).href
+  if(!href.startsWith(base))return null
+  return './'+href.slice(base.length).replaceAll('(','%28').replaceAll(')','%29')
+ }
+ return href.replaceAll('(','%28').replaceAll(')','%29')
 }
 function mdEscape(s,cell=false){
  let v=s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
@@ -108,6 +130,9 @@ function markdownTable(t,local=false){
 }
 function readableCode(el){
  const c=el.cloneNode(true)
+ // KaTeX emits accessible and visual trees. Both, and the unrendered
+ // placeholder in the manuscript, stand for one source expression.
+ for(const t of c.querySelectorAll('[data-tex]'))t.replaceWith(t.dataset.tex)
  for(const t of c.querySelectorAll('sub,sup')){
   const letters=t.tagName==='SUB'?'₀₁₂₃₄₅₆₇₈₉':'⁰¹²³⁴⁵⁶⁷⁸⁹'
   t.replaceWith(/^\d+$/.test(t.textContent)?t.textContent.replace(/\d/g,n=>letters[n]):(t.tagName==='SUB'?'_':'^')+'{'+t.textContent+'}')
@@ -139,35 +164,32 @@ function mdRow(b,lang,local=false){
  return body
 }
 function mdOf(row,lang){return mdRow(blocks[row],lang)}
-function readingOrder(s,rows){
- const order=rows.map((b,i)=>i)
- if(s.k==='net'){
-  for(let i=0;i<rows.length-1;i++){
-   if(rows[i].k!=='caption'||rows[i+1].k!=='figure')continue
-   if(rows[i+1].a==='fig-5-4'&&rows[i+2]?.k==='table'){
-    order[i]=i+1;order[i+1]=i+2;order[i+2]=i;i+=2
-   }else{order[i]=i+1;order[i+1]=i;i++}
-  }
- }
- return order
-}
+function readingOrder(s,rows){return rows.map((b,i)=>i)}
 function mdDocument(s,rows,lang='bi',local=false){
  const title=lang==='en'?s.e:lang==='bi'&&s.t!==s.e?s.t+' · '+s.e:s.t
  const pages=s.p===s.z?String(s.p):s.p+'–'+s.z
  const resources=lang==='en'?(s.p===s.z?'Source page ':'Source pages ')+pages:'原版第 '+pages+' 页'
  const pair=local?' · ['+(lang==='zh'?'English':'中文')+'](../'+(lang==='zh'?'en':'zh')+'/'+s.id+'.md) · [目录](../目录.md)':''
  const parts=['# '+mdEscape(title),resources+pair]
- const routePrefix=local?'../../../双语书架.html':new URL(location.pathname,location.href).href.split('#')[0]
- if(rows.some(x=>x.e.includes('data-gap=')))parts.push('> '+(lang==='en'?'[…] marks a gap in the source file. Dotted text is an editorial reading based on another passage.':'〔…〕表示原件缺口。点线内容是按同册文字或图表校补的读法。')+' ['+(lang==='en'?'Check in the reader':'在阅读版中核对依据')+']('+routePrefix+jump(s.id)+')')
- const order=readingOrder(s,rows)
+ if(!local&&location.protocol==='file:'){
+  const online='https://epower233.github.io/clrs-4e/'+jump(s.id)
+  parts.push(lang==='en'?
+   '> For offline images and links, place this file beside 双语书架.html. [Read online]('+online+')':
+   '> 离线查看插图和章节链接时，请把本文件放在「双语书架.html」旁。[在线阅读本节]('+online+')')
+ }
+ if(s.l?.length)parts.push(s.l.map(([name,id,n])=>'['+mdEscape(materialName(name,lang))+']('+mdPath(jump(id,n),local)+')').join(' · '))
+ const order=readingOrder(s,rows),slots=mergedSlots(rows)
  const key=s.k.split('-')[0],edition=window.SHELF?.versions?.[key]?.edition
  if(s.ref&&edition)parts.push(mdEscape('参校 · 中文第 '+edition+' 版 · '+s.ref[1]+' · 第 '+s.ref[0]+' 页'))
  for(const i of order){
+  if(rows[i].merged!=null)continue
   const b=rows[i],body=mdRow(b,lang,local)
   let v=body
   if(lang==='bi'&&b.z&&b.z!==b.e){const en=mdRow(b,'en',local);if(en!==v)v+='\n\n'+en}
-  if(local)parts.push('<a id="b'+i+'"></a>')
+  if(local)parts.push(slots[i].map(n=>'<a id="b'+n+'"></a>').join(''))
   parts.push(v)
+  const steps=diagramSteps(lang==='en'?b.e:b.z||b.e)
+  if(steps.length)parts.push((lang==='en'?'Panels　':'分步图　')+steps.map(([letter,path])=>'[('+letter+')]('+mdPath(path,local)+')').join(' · '))
   if(b.tab){
    parts.push(lang==='en'?'**Data from the figure**':'**图中表格**')
    parts.push(mdRow(b.tab,lang,local))
@@ -177,7 +199,7 @@ function mdDocument(s,rows,lang='bi',local=false){
   for(const [p,body] of b.comparison||[]){
    parts.push('> 中文第 '+edition+' 版第 '+p+' 页　'+mdEscape(body))
   }
-  if(b.l?.length)parts.push(b.l.map(([label,id,n])=>'['+mdEscape(label)+']('+mdPath(jump(id,n),local)+')').join(' · '))
+  if(b.l?.length)parts.push(b.l.map(([label,id,n])=>'['+mdEscape(materialName(label,lang))+']('+mdPath(jump(id,n),local)+')').join(' · '))
  }
  return parts.join('\n\n')+'\n'
 }

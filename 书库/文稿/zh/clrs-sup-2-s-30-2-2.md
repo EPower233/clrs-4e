@@ -2,6 +2,8 @@
 
 原版第 692 页 · [English](../en/clrs-sup-2-s-30-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-30-2.md#b92)
+
 <a id="b0"></a>
 
 逐项计算 y<sub>k</sub>，得到

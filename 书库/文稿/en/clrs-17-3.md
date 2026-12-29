@@ -2,6 +2,8 @@
 
 Source pages 645–652 · [中文](../zh/clrs-17-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-17-4.md#b0) · [Manual](clrs-sup-2-l-17-4.md#b0)
+
 参校 · 中文第 3 版 · 14.3 区间树 · 第 212 页
 
 <a id="b0"></a>
@@ -18,7 +20,7 @@ A simple way to represent an interval \[<em>t</em><sub>1</sub>, <em>t</em><sub>2
 
 <a id="b3"></a>
 
-![Figure 17.3 The interval trichotomy for two closed intervals i and i′. (a) If i and i′ …](../../assets/clrs/i9932.jpg)
+![Figure 17.3 · Trichotomy for closed intervals](../../assets/art4/i9932-en.svg)
 
 <a id="b4"></a>
 
@@ -70,7 +72,7 @@ A red-black tree serves as the underlying data structure. Each node <em>x</em> c
 
 <a id="b16"></a>
 
-![Figure 17.4 An interval tree. (a) A set of 10 intervals, shown sorted bottom to top by …](../../assets/clrs/i9940.jpg)
+![Figure 17.4 · Ten closed intervals and their interval tree](../../assets/art4/i9940-en.svg)
 
 <a id="b17"></a>
 
@@ -176,7 +178,7 @@ By the interval trichotomy, therefore, intervals <em>i</em> and <em>i</em>′ do
 
 <a id="b40"></a>
 
-![Figure 17.5 Intervals in the proof of Theorem 17.2. The value of x.left.max is shown in…](../../assets/clrs/i9949.jpg)
+![Figure 17.5 · The two branches of interval search](../../assets/art4/i9949-en.svg)
 
 <a id="b41"></a>
 
@@ -218,13 +220,13 @@ Thus, the INTERVAL-SEARCH procedure works correctly.
 
 <strong>17.3-1</strong> Write pseudocode for LEFT-ROTATE that operates on nodes in an interval tree and updates all the <em>max</em> attributes that change in <em>O</em>(1) time.
 
-[答案](clrs-sup-3-s-17-3-1.md#b0) · [手册](clrs-sup-2-s-17-3-1.md#b0)
+[Solution](clrs-sup-3-s-17-3-1.md#b0) · [Manual](clrs-sup-2-s-17-3-1.md#b0)
 
 <a id="b50"></a>
 
 <strong>17.3-2</strong> Describe an efficient algorithm that, given an interval <em>i</em>, returns an interval overlapping <em>i</em> that has the minimum low endpoint, or <em>T</em>.<em>nil</em> if no such interval exists.
 
-[答案](clrs-sup-3-s-17-3-2.md#b0) · [手册](clrs-sup-2-s-17-3-2.md#b0)
+[Solution](clrs-sup-3-s-17-3-2.md#b0) · [Manual](clrs-sup-2-s-17-3-2.md#b0)
 
 <a id="b51"></a>
 
@@ -238,10 +240,10 @@ Thus, the INTERVAL-SEARCH procedure works correctly.
 
 <strong>17.3-5</strong> Show how to maintain a dynamic set <em>Q</em> of numbers that supports the operation MIN-GAP, which gives the absolute value of the difference of the two closest numbers in <em>Q</em>. For example, if we have <em>Q</em> = {1, 5, 9, 15, 18, 22}, then MIN-GAP(<em>Q</em>) returns 3, since 15 and 18 are the two closest numbers in <em>Q</em>. Make the operations INSERT, DELETE, SEARCH, and MIN-GAP as efficient as possible, and analyze their running times.
 
-[答案](clrs-sup-3-s-17-3-5.md#b0) · [手册](clrs-sup-2-s-17-3-5.md#b0)
+[Solution](clrs-sup-3-s-17-3-5.md#b0) · [Manual](clrs-sup-2-s-17-3-5.md#b0)
 
 <a id="b54"></a>
 
 <strong>★ 17.3-6</strong> VLSI databases commonly represent an integrated circuit as a list of rectangles. Assume that each rectangle is rectilinearly oriented (sides parallel to the <em>x</em>- and <em>y</em>-axes), so that each rectangle is represented by four values: its minimum and maximum <em>x</em>- and <em>y</em>-coordinates. Give an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm to decide whether a set of <em>n</em> rectangles so represented contains two rectangles that overlap. Your algorithm need not report all intersecting pairs, but it must report that an overlap exists if one rectangle entirely covers another, even if the boundary lines do not intersect. (<em>Hint</em>: Move a “sweep” line across the set of rectangles.)
 
-[答案](clrs-sup-3-s-17-3-6.md#b0) · [手册](clrs-sup-2-s-17-3-6.md#b0)
+[Solution](clrs-sup-3-s-17-3-6.md#b0) · [Manual](clrs-sup-2-s-17-3-6.md#b0)

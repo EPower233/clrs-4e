@@ -2,6 +2,8 @@
 
 原版第 91–93 页 · [English](../en/clrs-sup-3-s-7-4-2.md) · [目录](../目录.md)
 
+[原题](clrs-7-4.md#b48)
+
 <a id="b0"></a>
 
 为证明快速排序的最好情况运行时间为 Ω(n lg n)，我们采用与[第 7.4.1 节](clrs-7-4.md#b1)中证明其最坏情况运行时间为 O(n<sup>2</sup>) 所用方法类似的技巧。
@@ -64,15 +66,9 @@ $$
 \begin{aligned}&=cn\lg n-cn-c\lg(n-1)-cn+c+\Theta(n)\\&=cn\lg n-(2cn+c\lg(n-1)-c)+\Theta(n)\\&\ge cn\lg n,\end{aligned}
 $$
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a>
 
-这是因为可以将常数 c 取得足够小，使得 Θ(n) 项占优于 2cn + c lg(n − 1) − c。因此，快速排序的最好情况运行时间为
-
-<a id="b13"></a>
-
-$$
-\Omega (n \lg  n) .
-$$
+这是因为可以将常数 c 取得足够小，使得 Θ(n) 项占优于 2cn + c lg(n − 1) − c。因此，快速排序的最好情况运行时间为 $\Omega (n \lg  n)$。
 
 <a id="b14"></a>
 

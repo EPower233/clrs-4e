@@ -2,6 +2,8 @@
 
 Source pages 24–25 · [中文](../zh/clrs-sup-3-s-3-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-3-1.md#b24)
+
 <a id="b0"></a>
 
 Recall the pseudocode for selection sort, from [Exercise 2.2-2](clrs-2-2.md#b42):

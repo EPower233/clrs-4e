@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 9-1 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-9-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-9-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-9-1">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-9-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 9 章 · 中位数与顺序统计量</h2><a href="clrs-sup-3-s-9-1-1.html">练习 9.1-1 解答</a>
+<a href="clrs-sup-3-s-9-1-2.html">练习 9.1-2 解答</a>
+<a href="clrs-sup-3-s-9-2-1.html">练习 9.2-1 解答</a>
+<a href="clrs-sup-3-s-9-2-2.html">练习 9.2-2 解答</a>
+<a href="clrs-sup-3-s-9-2-4.html">练习 9.2-4 解答</a>
+<a href="clrs-sup-3-s-9-3-1.html">练习 9.3-1 解答</a>
+<a href="clrs-sup-3-s-9-3-3.html">练习 9.3-3 解答</a>
+<a href="clrs-sup-3-s-9-3-6.html">练习 9.3-6 解答</a>
+<a href="clrs-sup-3-s-9-3-7.html">练习 9.3-7 解答</a>
+<a href="clrs-sup-3-s-9-3-8.html">练习 9.3-8 解答</a>
+<a href="clrs-sup-3-s-9-3-9.html">练习 9.3-9 解答</a>
+<a href="clrs-sup-3-s-9-3-10.html">练习 9.3-10 解答</a>
+<a href="clrs-sup-3-s-9-1.html" aria-current="page">思考题 9-1 解答</a>
+<a href="clrs-sup-3-s-9-2.html">思考题 9-2 解答</a>
+<a href="clrs-sup-3-s-9-3.html">思考题 9-3 解答</a>
+<a href="clrs-sup-3-s-9-4.html">思考题 9-4 解答</a>
+<a href="clrs-sup-3-s-9-5.html">思考题 9-5 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-9-1">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 9 章 · 中位数与顺序统计量 · 原版第 120–121 页</div>
+<h1>思考题 9-1 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-9-problems.html#b0" title="思考题">原题</a></nav>
+<div id="flow"><div class="row k-note" id="b0"><aside class="cell">本解答也已公开发布</aside><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">假设这些数最初存放在一个数组中。</p><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">a. 用归并排序或堆排序对这些数排序，最坏情况下需要 <span class="math">Θ(n lg n)</span> 时间。（不要用快速排序或插入排序，它们可能需要 <span class="math">Θ(n<sup>2</sup>)</span> 时间。）将最大的 <span class="math">i</span> 个元素放入输出数组，这一步需要 <span class="math">Θ(i)</span> 时间，因为可以从已排序的数组中直接访问这些元素。</div><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">最坏情况下的总运行时间为 <span class="math">Θ(n lg n + i) = Θ(n lg n)</span>（因为 <span class="math">i ≤ n</span>）。</p><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">b. 用堆实现优先队列。先用 <code>BUILD-HEAP</code> 建堆，这需要 <span class="math">Θ(n)</span> 时间。然后调用 <span class="math">i</span> 次 <code>HEAP-EXTRACT-MAX</code>，在最坏情况下用 <span class="math">Θ(i lg n)</span> 时间得到最大的 <span class="math">i</span> 个元素，并按提取顺序的逆序将它们存入输出数组。最坏情况下提取操作所用的时间为 <span class="math">Θ(i lg n)</span>，理由如下。</div><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">• 从含 <span class="math">O(n)</span> 个元素的堆中进行 <span class="math">i</span> 次提取需要 <span class="math">i ⋅ O(lg n) = O(i lg n)</span> 时间，并且</div><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">• 在 <span class="math">i</span> 次提取中，有一半是从元素个数 <span class="math">≥ n/2</span> 的堆中提取，因此这 <span class="math">i/2</span> 次提取在最坏情况下需要 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>i</mi><mi mathvariant="normal">/</mi><mn>2</mn><mo stretchy="false">)</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false">(</mo><mi>lg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>n</mi><mi mathvariant="normal">/</mi><mn>2</mn><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mspace></mspace><mrow></mrow><mo>=</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false">(</mo><mi>i</mi><mi>lg</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(i/2)\Omega(\lg(n/2))\allowbreak{}=\Omega(i\lg n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">i</span><span class="mord">/2</span><span class="mclose">)</span><span class="mord">Ω</span><span class="mopen">(</span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mord">/2</span><span class="mclose">))</span><span class="mspace allowbreak"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Ω</span><span class="mopen">(</span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></span> 时间。</div><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">最坏情况下的总运行时间为 <span class="math">Θ(n + i lg n)</span>。</p><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b7" lang="en">English</a></div>
+<div class="row k-li" id="b8"><div class="cell">c. 使用<a href="clrs-9-3.html">第 9.3 节</a>的 <code>SELECT</code> 算法，在 <span class="math">Θ(n)</span> 时间内找出第 <span class="math">i</span> 大的数。在 <span class="math">Θ(n)</span> 时间内以该数为主元进行划分。对最大的 <span class="math">i</span> 个数排序，最坏情况下需要 <span class="math">Θ(i lg i)</span> 时间（使用归并排序或堆排序）。</div><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">最坏情况下的总运行时间为 <span class="math">Θ(n + i lg i)</span>。</p><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">注意，从渐近意义上说，方法 (c) 总是至少与另外两种方法一样好，而方法 (b) 至少与方法 (a) 一样好。</p><a class="pair" href="../en/clrs-sup-3-s-9-1.html#b10" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-9-3-10.html" rel="prev"><small>← 上一节</small>练习 9.3-10 解答</a><a href="clrs-sup-3-s-9-2.html" rel="next"><small>下一节 →</small>思考题 9-2 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-9-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

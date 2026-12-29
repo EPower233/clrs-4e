@@ -2,6 +2,8 @@
 
 Source pages 750–757 · [中文](../zh/clrs-20-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-20-5.md#b0) · [Manual](clrs-sup-2-l-20-5.md#b0)
+
 参校 · 中文第 3 版 · 22.5 强连通分量 · 第 371 页
 
 <a id="b0"></a>
@@ -26,7 +28,7 @@ The idea behind this algorithm comes from a key property of the <strong><em>comp
 
 <a id="b5"></a>
 
-![Figure 20.9 (a) A directed graph G. Each region shaded light blue is a strongly connect…](../../assets/clrs/i11448.jpg)
+![20.9 · Strongly connected components](../../assets/art4/i11448-en.svg)
 
 <a id="b6"></a>
 
@@ -136,49 +138,49 @@ Here is another way to look at how the second depth-first search operates. Consi
 
 <strong>20.5-1</strong> How can the number of strongly connected components of a graph change if a new edge is added?
 
-[答案](clrs-sup-3-s-20-5-1.md#b0) · [手册](clrs-sup-2-s-20-5-1.md#b0)
+[Solution](clrs-sup-3-s-20-5-1.md#b0) · [Manual](clrs-sup-2-s-20-5-1.md#b0)
 
 <a id="b31"></a>
 
 <strong>20.5-2</strong> Show how the procedure STRONGLY-CONNECTED-COMPONENTS works on the graph of [Figure 20.6](clrs-20-3.md#b55). Specifically, show the finish times computed in line 1 and the forest produced in line 3. Assume that the loop of lines 5–7 of DFS considers vertices in alphabetical order and that the adjacency lists are in alphabetical order.
 
-[答案](clrs-sup-3-s-20-5-2.md#b0) · [手册](clrs-sup-2-s-20-5-2.md#b0)
+[Solution](clrs-sup-3-s-20-5-2.md#b0) · [Manual](clrs-sup-2-s-20-5-2.md#b0)
 
 <a id="b32"></a>
 
 <strong>20.5-3</strong> Professor Bacon rewrites the algorithm for strongly connected components to use the original (instead of the transpose) graph in the second depth-first search and scan the vertices in order of <em>increasing</em> finish times. Does this modified algorithm always produce correct results?
 
-[答案](clrs-sup-3-s-20-5-3.md#b0) · [手册](clrs-sup-2-s-20-5-3.md#b0)
+[Solution](clrs-sup-3-s-20-5-3.md#b0) · [Manual](clrs-sup-2-s-20-5-3.md#b0)
 
 <a id="b33"></a>
 
 <strong>20.5-4</strong> Prove that for any directed graph <em>G</em>, the transpose of the component graph of <em>G</em><sup>T</sup> is the same as the component graph of <em>G</em>. That is, ((<em>G</em><sup>T</sup>)<sup>SCC</sup>)<sup>T</sup> = <em>G</em><sup>SCC</sup>.
 
-[答案](clrs-sup-3-s-20-5-4.md#b0) · [手册](clrs-sup-2-s-20-5-4.md#b0)
+[Solution](clrs-sup-3-s-20-5-4.md#b0) · [Manual](clrs-sup-2-s-20-5-4.md#b0)
 
 <a id="b34"></a>
 
 <strong>20.5-5</strong> Give an <em>O</em>(<em>V</em> + <em>E</em>)-time algorithm to compute the component graph of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>). Make sure that there is at most one edge between two vertices in the component graph your algorithm produces.
 
-[答案](clrs-sup-3-s-20-5-5.md#b0) · [手册](clrs-sup-2-s-20-5-5.md#b0)
+[Solution](clrs-sup-3-s-20-5-5.md#b0) · [Manual](clrs-sup-2-s-20-5-5.md#b0)
 
 <a id="b35"></a>
 
 <strong>20.5-6</strong> Give an <em>O</em>(<em>V</em> + <em>E</em>)-time algorithm that, given a directed graph <em>G</em> = (<em>V</em>, <em>E</em>), constructs another graph <em>G</em>′ = (<em>V</em>, <em>E</em>′) such that <em>G</em> and <em>G</em>′ have the same strongly connected components, <em>G</em>′ has the same component graph as <em>G</em>, and |<em>E</em>′| is as small as possible.
 
-[答案](clrs-sup-3-s-20-5-6.md#b0) · [手册](clrs-sup-2-s-20-5-6.md#b0)
+[Solution](clrs-sup-3-s-20-5-6.md#b0) · [Manual](clrs-sup-2-s-20-5-6.md#b0)
 
 <a id="b36"></a>
 
 <strong>20.5-7</strong> A directed graph <em>G</em> = (<em>V</em>, <em>E</em>) is <strong><em>semiconnected</em></strong> if, for all pairs of vertices <em>u</em>, <em>v</em> ∈ <em>V</em>, we have <em>u</em> ⇝ <em>v</em> or <em>v</em> ⇝ <em>u</em>. Give an efficient algorithm to determine whether <em>G</em> is semiconnected. Prove that your algorithm is correct, and analyze its running time.
 
-[答案](clrs-sup-3-s-20-5-7.md#b0) · [手册](clrs-sup-2-s-20-5-7.md#b0)
+[Solution](clrs-sup-3-s-20-5-7.md#b0) · [Manual](clrs-sup-2-s-20-5-7.md#b0)
 
 <a id="b37"></a>
 
 <strong>20.5-8</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a directed graph, and let <em>l</em> : <em>V</em> → ℝ be a function that assigns a real-valued label <em>l</em> to each vertex. For vertices <em>s</em>, <em>t</em> ∈ <em>V</em>, define
 
-[答案](clrs-sup-3-s-20-5-8.md#b0) · [手册](clrs-sup-2-s-20-5-8.md#b0)
+[Solution](clrs-sup-3-s-20-5-8.md#b0) · [Manual](clrs-sup-2-s-20-5-8.md#b0)
 
 <a id="b38"></a>
 

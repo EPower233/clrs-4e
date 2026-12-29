@@ -2,6 +2,8 @@
 
 Source pages 54–64 · [中文](../zh/clrs-2-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-2-3.md#b0) · [Manual](clrs-sup-2-l-2-3.md#b0)
+
 参校 · 中文第 3 版 · 2.2 分析算法 · 第 27 页
 
 <a id="b0"></a>
@@ -191,22 +193,22 @@ We usually consider one algorithm to be more efficient than another if its worst
 
 <strong>2.2-1</strong> Express the function <em>n</em><sup>3</sup>/1000 + 100<em>n</em><sup>2</sup> – 100<em>n</em> + 3 in terms of Θ-notation.
 
-[答案](clrs-sup-3-s-2-2-1.md#b0) · [手册](clrs-sup-2-s-2-2-1.md#b0)
+[Solution](clrs-sup-3-s-2-2-1.md#b0) · [Manual](clrs-sup-2-s-2-2-1.md#b0)
 
 <a id="b42"></a>
 
 <strong>2.2-2</strong> Consider sorting <em>n</em> numbers stored in array <em>A</em>\[1 : <em>n</em>\] by first finding the smallest element of <em>A</em>\[1 : <em>n</em>\] and exchanging it with the element in <em>A</em>\[1\]. Then find the smallest element of <em>A</em>\[2 : <em>n</em>\], and exchange it with <em>A</em>\[2\]. Then find the smallest element of <em>A</em>\[3 : <em>n</em>\], and exchange it with <em>A</em>\[3\]. Continue in this manner for the first <em>n</em> – 1 elements of <em>A</em>. Write pseudocode for this algorithm, which is known as <strong><em>selection sort</em></strong>. What loop invariant does this algorithm maintain? Why does it need to run for only the first <em>n</em> – 1 elements, rather than for all <em>n</em> elements? Give the worst-case running time of selection sort in Θ-notation. Is the best-case running time any better?
 
-[答案](clrs-sup-3-s-2-2-2.md#b0) · [手册](clrs-sup-2-s-2-2-2.md#b0)
+[Solution](clrs-sup-3-s-2-2-2.md#b0) · [Manual](clrs-sup-2-s-2-2-2.md#b0)
 
 <a id="b43"></a>
 
 <strong>2.2-3</strong> Consider linear search again (see [Exercise 2.1-4](clrs-2-1.md#b49)). How many elements of the input array need to be checked on the average, assuming that the element being searched for is equally likely to be any element in the array? How about in the worst case? Using Θ-notation, give the average-case and worst-case running times of linear search. Justify your answers.
 
-[答案](clrs-sup-3-s-2-2-3.md#b0) · [手册](clrs-sup-2-s-2-2-3.md#b0)
+[Solution](clrs-sup-3-s-2-2-3.md#b0) · [Manual](clrs-sup-2-s-2-2-3.md#b0)
 
 <a id="b44"></a>
 
 <strong>2.2-4</strong> How can you modify any sorting algorithm to have a good best-case running time?
 
-[答案](clrs-sup-3-s-2-2-4.md#b0) · [手册](clrs-sup-2-s-2-2-4.md#b0)
+[Solution](clrs-sup-3-s-2-2-4.md#b0) · [Manual](clrs-sup-2-s-2-2-4.md#b0)

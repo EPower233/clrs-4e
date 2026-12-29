@@ -22,7 +22,7 @@ We describe how the procedure B-TREE-DELETE(<em>T</em>, <em>k</em>) deletes a ke
 
 <a id="b4"></a>
 
-![Figure 18.8 Deleting keys from a B-tree. The minimum degree for this B-tree is t = 3, s…](../../assets/clrs/i10321.jpg)
+![18.8 (a)–(c) · B-tree deletion](../../assets/art4/i10321-en.svg)
 
 <a id="b5"></a>
 

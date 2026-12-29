@@ -2,6 +2,8 @@
 
 Source page 284 · [中文](../zh/clrs-sup-3-s-20-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b58)
+
 <a id="b0"></a>
 
 The entries in the charts show the edge types that may occur at some point during DFS.

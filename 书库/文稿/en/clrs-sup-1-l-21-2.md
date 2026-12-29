@@ -2,6 +2,8 @@
 
 Source pages 232–234 · [中文](../zh/clrs-sup-1-l-21-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-21-1.md#b0)
+
 <a id="b0"></a>
 
 Some properties of an MST:

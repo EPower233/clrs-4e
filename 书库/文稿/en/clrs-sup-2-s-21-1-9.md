@@ -2,6 +2,8 @@
 
 Source pages 536–537 · [中文](../zh/clrs-sup-2-s-21-1-9.md) · [目录](../目录.md)
 
+[Question](clrs-21-1.md#b40)
+
 <a id="b0"></a>
 
 Because T′ is a subgraph of T and T is a tree, T′ must be a forest. Moreover, because T′ is connected and is the subgraph induced by V′, it must be a spanning tree of G′.

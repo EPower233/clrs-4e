@@ -2,6 +2,8 @@
 
 原版第 168–174 页 · [English](../en/clrs-sup-1-l-14-6.md) · [目录](../目录.md)
 
+[教材](clrs-14-3.md#b0)
+
 <a id="b0"></a>
 
 前面已经提到：
@@ -124,13 +126,9 @@ $$
 
 ### 最长公共子序列
 
-<a id="b30"></a>
+<a id="b30"></a><a id="b31"></a>
 
-- 对于 ⟨x<sub>1</sub>, …, x<sub>i</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j</sub>⟩，子问题空间仅为 ⟨x<sub>1</sub>, …,
-
-<a id="b31"></a>
-
-x<sub>i −1</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩。
+- 对于 ⟨x<sub>1</sub>, …, x<sub>i</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j</sub>⟩，子问题空间仅为 ⟨x<sub>1</sub>, …, x<sub>i −1</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩。
 
 <a id="b32"></a>
 
@@ -340,13 +338,9 @@ x<sub>i −1</sub>⟩ 和 ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩。
 
 - 则 p<sub>1</sub> 是一条最短路径 u ⇝ w。
 
-<a id="b84"></a>
+<a id="b84"></a><a id="b85"></a>
 
-证明　假设存在一条更短的路径 p′<sub>1</sub>，其起点和终点为 u ⇝ w。剪掉 p<sub>1</sub>，
-
-<a id="b85"></a>
-
-换成 p′<sub>1</sub>，就得到一条比 p 边数更少的路径 $u\overset{p'_1}{\rightsquigarrow}w\overset{p_2}{\rightsquigarrow}v$。∎
+证明　假设存在一条更短的路径 p′<sub>1</sub>，其起点和终点为 u ⇝ w。剪掉 p<sub>1</sub>，换成 p′<sub>1</sub>，就得到一条比 p 边数更少的路径 $u\overset{p'_1}{\rightsquigarrow}w\overset{p_2}{\rightsquigarrow}v$。∎
 
 <a id="b86"></a>
 

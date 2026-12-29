@@ -2,6 +2,8 @@
 
 原版第 480 页 · [English](../en/clrs-sup-2-s-19-4-7.md) · [目录](../目录.md)
 
+[原题](clrs-19-4.md#b125)
+
 <a id="b0"></a>
 
 首先，α′(2<sup>2047</sup> − 1) = min {k: A<sub>k</sub>(1) ≥ 2047} = 3 且 2<sup>2047</sup> − 1 ≫ 10<sup>80</sup>。

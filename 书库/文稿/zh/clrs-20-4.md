@@ -2,6 +2,8 @@
 
 原版第 747–750 页 · [English](../en/clrs-20-4.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-20-4.md#b0) · [手册](clrs-sup-2-l-20-4.md#b0)
+
 参校 · 中文第 3 版 · 22.4 拓扑排序 · 第 369 页
 
 <a id="b0"></a>
@@ -43,7 +45,7 @@ TOPOLOGICAL-SORT(G)
 
 <a id="b8"></a>
 
-![Figure 20.7 (a) Professor Bumstead topologically sorts his clothing when getting dresse…](../../assets/clrs/i11429.jpg)
+![20.7 · 穿衣顺序的拓扑排序](../../assets/art4/i11429-zh.svg)
 
 <a id="b9"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 513–514 页 · [English](../en/clrs-sup-2-s-20-3-13.md) · [目录](../目录.md)
 
+[原题](clrs-20-3.md#b73)
+
 <a id="b0"></a>
 
 要判断有向图是否单连通，从每个顶点出发各运行一次 `DFS-VISIT`，并在每次执行中对边进行分类。只要有一次执行 `DFS-VISIT` 时将某条边归为前向边或横叉边，该图就不是单连通的。若每次执行 `DFS-VISIT` 时，每条边都被归为树边或回边，则该图是单连通的。显然，一旦有边被归为前向边或横叉边，就可以停止调用 `DFS-VISIT`。该算法的运行时间为 O(V<sup>2</sup> + VE)。
@@ -22,13 +24,9 @@
 
 证明　假设 G 不是单连通的。那么存在顶点 u 和 v，使得 G 包含不止一条简单路径 u ⇝ v。当 `DFS-VISIT`(G, u)
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-执行时，它会创建一条由树边构成的简单路径 p<sub>1</sub>，即 $u\overset{p_1}{\rightsquigarrow}v$。设 p<sub>2</sub> 是另一条简单
-
-<a id="b6"></a>
-
-路径 $u\overset{p_2}{\rightsquigarrow}v$。路径 p<sub>2</sub> 必定包含某条不在 p<sub>1</sub> 中的边 e。边 e 不可能是树边，否则深度优先树就不是一棵树。边 e 也不可能是回边，否则路径 p<sub>2</sub> 就不是简单路径。因此，e 必为前向边或横叉边。
+执行时，它会创建一条由树边构成的简单路径 p<sub>1</sub>，即 $u\overset{p_1}{\rightsquigarrow}v$。设 p<sub>2</sub> 是另一条简单路径 $u\overset{p_2}{\rightsquigarrow}v$。路径 p<sub>2</sub> 必定包含某条不在 p<sub>1</sub> 中的边 e。边 e 不可能是树边，否则深度优先树就不是一棵树。边 e 也不可能是回边，否则路径 p<sub>2</sub> 就不是简单路径。因此，e 必为前向边或横叉边。
 
 <a id="b7"></a>
 

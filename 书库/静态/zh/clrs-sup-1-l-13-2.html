@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>红黑树 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-1-l-13-2.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-13-2"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-1-l-13-2">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-sup-1-l-13-2.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>讲义 · 第 13 章 · 红黑树</h2><a href="clrs-sup-1-l-13-1.html">第 13 章 · 概述</a>
+<a href="clrs-sup-1-l-13-2.html" aria-current="page">红黑树</a>
+<a href="clrs-sup-1-l-13-3.html">旋转</a>
+<a href="clrs-sup-1-l-13-4.html">插入</a>
+<a href="clrs-sup-1-l-13-5.html">删除</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b6">红黑性质</a>
+<a class="depth-h3" href="#b16">红黑树的高度</a>
+<a class="depth-h4" href="#b20">断言</a>
+<a class="depth-h4" href="#b23">断言</a>
+<a class="depth-h4" href="#b28">引理</a>
+<a class="depth-h3" href="#b33">红黑树上的操作</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-13-2">← 返回交互阅读版</a>
+<div class="meta">讲义 · 第 13 章 · 红黑树 · 原版第 138–140 页</div>
+<h1>红黑树</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-13-1.html#b0" title="13.1 红黑树的性质">教材</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">红黑树就是一棵二叉搜索树，每个结点多用 1 比特存放属性 color，取值为红色或黑色。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">所有叶结点都为空（nil），且为黑色。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">• 只用一个哨兵 <span class="math">T.nil</span> 表示红黑树 <span class="math">T</span> 的所有叶结点。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• <span class="math">T.nil.color</span> 为黑色。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">• 根结点的父结点也是 <span class="math">T.nil</span>。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">红黑树继承了二叉搜索树的其他所有属性（key、left、right 和 <span class="math">p</span>）。我们不关心 <span class="math">T.nil</span> 中的键。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6"><h3 class="cell">红黑性质</h3><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b6" lang="en">English</a></div>
+<div class="row k-aside" id="b7"><div class="cell">［把这些性质保留在黑板上。］</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b7" lang="en">English</a></div>
+<div class="row k-li" id="b8"><div class="cell">1. 每个结点要么是红色，要么是黑色。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b8" lang="en">English</a></div>
+<div class="row k-li" id="b9"><div class="cell">2. 根结点是黑色的。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell">3. 每个叶结点（<span class="math">T.nil</span>）都是黑色的。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b10" lang="en">English</a></div>
+<div class="row k-li" id="b11"><div class="cell">4. 若一个结点是红色的，则它的两个孩子都是黑色的。（因此，从根到叶结点的简单路径上不会连续出现两个红色结点。）</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b11" lang="en">English</a></div>
+<div class="row k-li" id="b12"><div class="cell">5. 对每个结点，从该结点到其后代叶结点的所有路径都包含相同数目的黑色结点。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">例</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b13" lang="en">English</a></div>
+<div class="row k-figure" id="b14"><figure class="cell"><a class="plate" href="../../assets/supfig/c045.svg"><img src="../../assets/supfig/c045.svg" class="paper diagram vector-art" alt="Diagram from Red-black trees" width="1090" height="743" style="width:22.708em;max-width:100%;height:auto;aspect-ratio:1090.0 / 743.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b14" lang="en">English</a></div>
+<div class="row k-aside" id="b15"><div class="cell">［粗线框表示黑色结点。暂时不要标注高度和黑高。以后不再画出 <span class="math">T.nil</span>。］</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b15" lang="en">English</a></div>
+<div class="row k-h3" id="b16"><h3 class="cell">红黑树的高度</h3><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">• 结点的高度是从该结点到叶结点的最长路径上的边数。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b17" lang="en">English</a></div>
+<div class="row k-li" id="b18"><div class="cell">• 结点 <span class="math">x</span> 的黑高：bh<span class="math">(x)</span> 是从 <span class="math">x</span> 到叶结点的路径上的黑色结点个数，计入 <span class="math">T.nil</span>，但不计 <span class="math">x</span>。由性质 5 可知，黑高的定义是明确的。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b18" lang="en">English</a></div>
+<div class="row k-aside" id="b19"><div class="cell">［现在在示例树上标注高度 <span class="math">h</span> 和黑高 bh 的值。］</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b19" lang="en">English</a></div>
+<div class="row k-h4" id="b20"><h4 class="cell">断言</h4><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">高度为 <span class="math">h</span> 的任意结点，其黑高都 <span class="math">≥ h/2</span>。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b21" lang="en">English</a></div>
+<div class="row k-proof" id="b22"><div class="cell">断言的证明　由性质 4，从该结点到叶结点的路径上，红色结点个数 <span class="math">≤ h/2</span>。因此黑色结点个数 <span class="math">≥ h/2</span>。（断言）<span class="math">∎</span></div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b22" lang="en">English</a></div>
+<div class="row k-h4" id="b23"><h4 class="cell">断言</h4><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">以任意结点 <span class="math">x</span> 为根的子树，其内部结点个数 <span class="math">≥ 2<sup>bh(x)</sup> − 1</span>。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b24" lang="en">English</a></div>
+<div class="row k-proof" id="b25"><div class="cell">断言的证明　对 <span class="math">x</span> 的高度使用归纳法。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">基础情形：高度为零，即结点 <span class="math">x = 0 ⇒ x</span> 是叶结点 <span class="math">⇒</span> bh<span class="math">(x) = 0</span>。以 <span class="math">x</span> 为根的子树有 <span class="math">0</span> 个内部结点。<span class="math">2<sup>0</sup> − 1 = 0</span>。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b26" lang="en">English</a></div>
+<div class="row k-p" id="b27"><p class="cell"><strong>归纳步骤：</strong> 设 <span class="math">x</span> 的高度为 <span class="math">h</span>，且 bh<span class="math">(x) = b</span>。<span class="math">x</span> 的任一孩子高度为 <span class="math">h − 1</span>，黑高为 <span class="math">b</span>（若孩子为红色）或 <span class="math">b − 1</span>（若孩子为黑色）。由归纳假设，以每个孩子为根的子树的内部结点个数都 <span class="math">≥ 2<sup>bh(x)−1</sup> − 1</span>。因此，以 <span class="math">x</span> 为根的子树的内部结点个数 <span class="math">≥ 2 ⋅(2<sup>bh(x)−1</sup> − 1) + 1 = 2<sup>bh(x)</sup> − 1</span>。（其中 <span class="math">+1</span> 对应 <span class="math">x</span> 本身。）（断言）<span class="math">∎</span></p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b27" lang="en">English</a></div>
+<div class="row k-h4" id="b28"><h4 class="cell">引理</h4><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">含 <span class="math">n</span> 个内部结点的红黑树，其高度 <span class="math">≤ 2 lg(n + 1)</span>。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b29" lang="en">English</a></div>
+<div class="row k-proof" id="b30"><div class="cell">证明　分别用 <span class="math">h</span> 和 <span class="math">b</span> 表示根结点的高度和黑高。由上面两个断言，</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b30" lang="en">English</a></div>
+<div class="row k-math" id="b31"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>n</mi><mo>≥</mo><msup><mn>2</mn><mi>b</mi></msup><mo>−</mo><mn>1</mn><mo>≥</mo><msup><mn>2</mn><mfrac><mi>h</mi><mn>2</mn></mfrac></msup><mo>−</mo><mn>1.</mn></mrow><annotation encoding="application/x-tex">n \ge 2^{b} - 1 \ge 2^{\frac{h}{2}} - 1.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9824em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">b</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1123em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.029em;"><span style="top:-3.413em;margin-right:0.05em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mopen nulldelimiter katex-sizing reset-size3 size6"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.88em;"><span style="top:-2.656em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.2255em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line mtight" style="border-bottom-width:0.049em;"></span></span><span style="top:-3.384em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">h</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.344em;"><span></span></span></span></span></span><span class="mclose nulldelimiter katex-sizing reset-size3 size6"></span></span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b31" lang="en">English</a></div>
+<div class="row k-p" id="b32"><p class="cell">两边都加 <span class="math">1</span> 再取对数，得 <span class="math">lg(n + 1) ≥ h/2</span>，从而 <span class="math">h ≤ 2 lg(n + 1)</span>。（定理）<span class="math">∎</span></p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b32" lang="en">English</a></div>
+<div class="row k-h3" id="b33"><h3 class="cell">红黑树上的操作</h3><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b33" lang="en">English</a></div>
+<div class="row k-p" id="b34"><p class="cell">不修改二叉搜索树的操作 <code>MINIMUM</code>、<code>MAXIMUM</code>、<code>SUCCESSOR</code>、<code>PREDECESSOR</code> 和 <code>SEARCH</code> 的运行时间均为 <span class="math">O(</span>height<span class="math">)</span>。因此，在红黑树上它们都需要 <span class="math">O(lg n)</span> 时间。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">插入和删除就没那么容易了。</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b35" lang="en">English</a></div>
+<div class="row k-p" id="b36"><p class="cell">插入时，应把新结点染成什么颜色？</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b36" lang="en">English</a></div>
+<div class="row k-li" id="b37"><div class="cell">• 红色？可能违反性质 4。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b37" lang="en">English</a></div>
+<div class="row k-li" id="b38"><div class="cell">• 黑色？可能违反性质 5。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b38" lang="en">English</a></div>
+<div class="row k-p" id="b39"><p class="cell">删除操作会移除一个结点。被移除的结点原来是什么颜色？</p><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b39" lang="en">English</a></div>
+<div class="row k-li" id="b40"><div class="cell">• 红色？没问题，因为这既不会改变任何结点的黑高，也不会造成两个红结点相邻。性质 2 也不会被违反，因为被移除的结点若为红色，就不可能是根。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b40" lang="en">English</a></div>
+<div class="row k-li" id="b41"><div class="cell">• 黑色？可能导致两个红结点相邻（违反性质 4），也可能违反性质 5。如果被移除的是根，而取代它成为新根的孩子原来是红色的，还可能违反性质 2。</div><a class="pair" href="../en/clrs-sup-1-l-13-2.html#b41" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-1-l-13-1.html" rel="prev"><small>← 上一节</small>第 13 章 · 概述</a><a href="clrs-sup-1-l-13-3.html" rel="next"><small>下一节 →</small>旋转</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-13-2">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

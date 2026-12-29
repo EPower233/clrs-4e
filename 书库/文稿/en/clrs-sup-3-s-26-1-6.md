@@ -2,6 +2,8 @@
 
 Source page 381 · [中文](../zh/clrs-sup-3-s-26-1-6.md) · [目录](../目录.md)
 
+[Question](clrs-26-1.md#b132)
+
 <a id="b0"></a>
 
 By the work law for P = 4, we have 80 = T<sub>4</sub> ≥ T<sub>1</sub>/4, or T<sub>1</sub> ≤ 320. By the span law for P = 64, we have T<sub>∞</sub> ≤ T<sub>64</sub> = 10. Now we will use inequality (26.5) from [Exercise 26.1-4](clrs-26-1.md#b129) to derive a contradiction. For P = 10, we have

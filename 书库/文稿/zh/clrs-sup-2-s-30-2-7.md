@@ -2,6 +2,8 @@
 
 原版第 692–693 页 · [English](../en/clrs-sup-2-s-30-2-7.md) · [目录](../目录.md)
 
+[原题](clrs-30-2.md#b97)
+
 <a id="b0"></a>
 
 由提示可知，多项式 P(x) 在 z<sub>j</sub> 处有零点，当且仅当 P(x) 是 (x − z<sub>j</sub>) 的倍式。因此，令 P(x) = (x − z<sub>0</sub>)(x − z<sub>1</sub>) ⋯(x − z<sub>n−1</sub>)。

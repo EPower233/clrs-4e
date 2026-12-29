@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Heaps · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-1-l-6-2.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-6-2"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-1-l-6-2">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-1-l-6-2.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Lecture Notes · Chapter 6 · Heapsort</h2><a href="clrs-sup-1-l-6-1.html">Chapter 6 overview</a>
+<a href="clrs-sup-1-l-6-2.html" aria-current="page">Heaps</a>
+<a href="clrs-sup-1-l-6-3.html">Maintaining the heap property</a>
+<a href="clrs-sup-1-l-6-4.html">Building a heap</a>
+<a href="clrs-sup-1-l-6-5.html">The heapsort algorithm</a>
+<a href="clrs-sup-1-l-6-6.html">Priority queues</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h3" href="#b0">Heap data structure</a>
+<a class="depth-h4" href="#b14">Example</a>
+<a class="depth-h3" href="#b17">Heap property</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-6-2">← Interactive reader</a>
+<div class="meta">Lecture Notes · Chapter 6 · Heapsort · Original pages 63–64</div>
+<h1>Heaps</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-6-1.html#b0" title="6.1 Heaps">Textbook</a></nav>
+<div id="flow"><div class="row k-h3" id="b0"><h3 class="cell">Heap data structure</h3><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b1"><div class="cell">• A heap (<em>not</em> garbage-collected storage) is a nearly complete binary tree.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell">• <strong><em>Height</em></strong> of node = # of edges on a longest simple path from the node down to a leaf.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell">• <strong><em>Height</em></strong> of heap <span class="math">=</span> height of root <span class="math">= Θ(lg n)</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell">• A heap can be stored as an array <span class="math">A</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell">• Root of tree is <span class="math">A[1]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell">• Parent of <span class="math">A[i] = A[⌊i/2⌋]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b7"><div class="cell">• Left child of <span class="math">A[i] = A[2i]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b8"><div class="cell">• Right child of <span class="math">A[i] = A[2i + 1]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b9"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">PARENT(i)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return ⌊i/2⌋</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b10"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">LEFT(i)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return 2i</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b11"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">RIGHT(i)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return 2i + 1</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell">• Computing is fast with binary representation implementation.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b13"><div class="cell">• Attribute <span class="math">A.heap</span>-<em>size</em> says how many elements are stored in <span class="math">A</span>. Only the elements in <span class="math">A[1: A.heap</span>-<span class="math">size]</span> are in the heap.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b14"><h4 class="cell">Example</h4><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b15"><p class="cell">Of a max-heap in array with <em>heap</em>-<span class="math">size = 10</span>. [Arcs above and below the array on the right go between parents and children. There is no significance to whether an arc is drawn above or below the array.]</p><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b16"><figure class="cell"><a class="plate" href="../../assets/supfig/c014.svg"><img src="../../assets/supfig/c014.svg" class="paper diagram vector-art" alt="Diagram from Heaps" width="1328" height="446" style="width:27.667em;max-width:100%;height:auto;aspect-ratio:1328.0 / 446.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b17"><h3 class="cell">Heap property</h3><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b18"><div class="cell">• For max-heaps (largest element at root), <strong><em>max-heap property:</em></strong> for all nodes <span class="math">i</span>, excluding the root, <span class="math">A[</span><code>PARENT</code><span class="math">(i)] ≥ A[i]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b19"><div class="cell">• For min-heaps (smallest element at root), <strong><em>min-heap property:</em></strong> for all nodes <span class="math">i</span>, excluding the root, <span class="math">A[</span><code>PARENT</code><span class="math">(i)] ≤ A[i]</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell">By induction and transitivity of <span class="math">≤</span>, the max-heap property guarantees that the maximum element of a max-heap is at the root. Similar argument for min-heaps.</p><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b21"><p class="cell">The heapsort algorithm we’ll show uses max-heaps.</p><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-aside" id="b22"><div class="cell">[In general, heaps can be <span class="math">k</span>-ary trees instead of binary trees.]</div><a class="pair" href="../zh/clrs-sup-1-l-6-2.html#b22" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-1-l-6-1.html" rel="prev"><small>← Previous</small>Chapter 6 overview</a><a href="clrs-sup-1-l-6-3.html" rel="next"><small>Next →</small>Maintaining the heap property</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-6-2">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

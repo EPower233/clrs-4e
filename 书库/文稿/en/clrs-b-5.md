@@ -26,7 +26,7 @@ The following theorem captures many important facts about free trees.
 
 <a id="b5"></a>
 
-![Figure B.4 (a) A free tree. (b) A forest. (c) A graph that contains a cycle and is ther…](../../assets/clrs/i21452.jpg)
+![Figure B.4  Free tree, forest, and graph with a cycle](../../assets/art4/i21452-en.svg)
 
 <a id="b6"></a>
 
@@ -102,7 +102,7 @@ A <strong><em>rooted tree</em></strong> is a free tree in which one of the verti
 
 <a id="b24"></a>
 
-![Figure B.6 Rooted and ordered trees. (a) A rooted tree with height 4. The tree is drawn…](../../assets/clrs/i21466.jpg)
+![Figure B.6  Rooted and ordered trees](../../assets/art4/i21466-en.svg)
 
 <a id="b25"></a>
 
@@ -154,7 +154,7 @@ One way to represent the positioning information in a binary tree is by the inte
 
 <a id="b37"></a>
 
-![Figure B.7 Binary trees. (a) A binary tree drawn in a standard way. The left child of a…](../../assets/clrs/i21478.jpg)
+![Figure B.7  Binary and full binary trees](../../assets/art4/i21478-en.svg)
 
 <a id="b38"></a>
 
@@ -180,7 +180,7 @@ internal nodes. Thus, a complete binary tree has 2<sup><em>h</em></sup> − 1 in
 
 <a id="b43"></a>
 
-![Figure B.8 A complete binary tree of height 3 with 8 leaves and 7 internal nodes.](../../assets/clrs/i21483.jpg)
+![Figure B.8  Perfect binary tree](../../assets/art4/i21483-en.svg)
 
 <a id="b44"></a>
 

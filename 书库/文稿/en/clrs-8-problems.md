@@ -6,7 +6,7 @@ Source pages 301–309 · [中文](../zh/clrs-8-problems.md) · [目录](../目�
 
 <strong><em>8-1 Probabilistic lower bounds on comparison sorting</em></strong>
 
-[答案](clrs-sup-3-s-8-1.md#b0) · [手册](clrs-sup-2-s-8-1.md#b0)
+[Solution](clrs-sup-3-s-8-1.md#b0) · [Manual](clrs-sup-2-s-8-1.md#b0)
 
 <a id="b1"></a>
 
@@ -44,7 +44,7 @@ Now consider a <em>randomized</em> comparison sort <em>B</em>. We can extend the
 
 <strong><em>8-2 Sorting in place in linear time</em></strong>
 
-[答案](clrs-sup-3-s-8-2.md#b0) · [手册](clrs-sup-2-s-8-2.md#b0)
+[Solution](clrs-sup-3-s-8-2.md#b0) · [Manual](clrs-sup-2-s-8-2.md#b0)
 
 <a id="b10"></a>
 
@@ -86,7 +86,7 @@ You have an array of <em>n</em> data records to sort, each with a key of 0 or 1.
 
 <strong><em>8-3 Sorting variable-length items</em></strong>
 
-[答案](clrs-sup-3-s-8-3.md#b0) · [手册](clrs-sup-2-s-8-3.md#b0)
+[Solution](clrs-sup-3-s-8-3.md#b0) · [Manual](clrs-sup-2-s-8-3.md#b0)
 
 <a id="b20"></a>
 
@@ -100,7 +100,7 @@ You have an array of <em>n</em> data records to sort, each with a key of 0 or 1.
 
 <strong><em>8-4 Water jugs</em></strong>
 
-[答案](clrs-sup-3-s-8-4.md#b0) · [手册](clrs-sup-2-s-8-4.md#b0)
+[Solution](clrs-sup-3-s-8-4.md#b0) · [Manual](clrs-sup-2-s-8-4.md#b0)
 
 <a id="b23"></a>
 
@@ -196,7 +196,7 @@ Now you will show a slightly tighter 2<em>n</em> – 1 bound.
 
 <strong><em>8-7 The 0-1 sorting lemma and columnsort</em></strong>
 
-[答案](clrs-sup-3-s-8-7.md#b0) · [手册](clrs-sup-2-s-8-7.md#b0)
+[Solution](clrs-sup-3-s-8-7.md#b0) · [Manual](clrs-sup-2-s-8-7.md#b0)
 
 <a id="b46"></a>
 

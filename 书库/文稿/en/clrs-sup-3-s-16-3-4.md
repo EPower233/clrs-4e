@@ -2,6 +2,8 @@
 
 Source page 242 · [中文](../zh/clrs-sup-3-s-16-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-16-3.md#b39)
+
 <a id="b0"></a>
 
 Starting with

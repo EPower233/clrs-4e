@@ -76,7 +76,7 @@ c. 设语言 3-COLOR 为所有可以 3 着色的图组成的集合。证明如�
 
 <a id="b18"></a>
 
-![Figure 34.20 The subgraph of G in Problem 34-3 formed by the literal edges. The special…](../../assets/clrs/i19753.jpg)
+![图 34.20  文字边与特殊顶点](../../assets/art4/i19753-zh.svg)
 
 <a id="b19"></a>
 
@@ -84,7 +84,7 @@ c. 设语言 3-COLOR 为所有可以 3 着色的图组成的集合。证明如�
 
 <a id="b20"></a>
 
-![Figure 34.21 The gadget corresponding to a clause (x ∨ y ∨ z), used in Problem 34-3.](../../assets/clrs/i19754.jpg)
+![图 34.21  子句构件](../../assets/art4/i19754-zh.svg)
 
 <a id="b21"></a>
 

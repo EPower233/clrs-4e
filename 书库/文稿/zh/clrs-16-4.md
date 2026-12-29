@@ -2,6 +2,8 @@
 
 原版第 608–622 页 · [English](../en/clrs-16-4.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-16-5.md#b0) · [手册](clrs-sup-2-l-16-5.md#b0)
+
 参校 · 中文第 3 版 · 17.4 动态表 · 第 278 页
 
 <a id="b0"></a>
@@ -155,7 +157,7 @@ $$
 
 <a id="b31"></a>
 
-![Figure 16.4 The effect of a sequence of n TABLE-INSERT operations on the number numi of](../../assets/clrs/i9309.jpg)
+![图 16.4 · 动态表中的连续插入](../../assets/art4/i9309-zh.svg)
 
 <a id="b32"></a>
 
@@ -237,7 +239,9 @@ $$
 
 <a id="b51"></a>
 
-Φ(<em>T</em>) = <em>T</em>.<em>size</em>/2 − <em>T</em>.num
+$$
+\Phi(T)=\frac{T.\mathit{size}}2-T.\mathit{num}
+$$
 
 <a id="b52"></a>
 
@@ -279,7 +283,7 @@ $$
 
 <a id="b61"></a>
 
-![Figure 16.6 The effect of a sequence of n TABLE-INSERT and TABLE-DELETE operations](../../assets/clrs/i9325.jpg)
+![图 16.6 · 动态表中的插入和删除](../../assets/art4/i9325-zh.svg)
 
 <a id="b62"></a>
 
@@ -379,7 +383,9 @@ $$
 
 <a id="b82"></a>
 
-Φ(<em>T</em>) = |2(<em>T</em>.num − <em>T</em>.<em>size</em>/2)|，
+$$
+\Phi(T)=\left|2\left(T.\mathit{num}-\frac{T.\mathit{size}}{2}\right)\right|,
+$$
 
 <a id="b83"></a>
 

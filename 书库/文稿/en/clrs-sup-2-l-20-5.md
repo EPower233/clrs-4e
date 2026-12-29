@@ -2,6 +2,8 @@
 
 Source pages 493–497 · [中文](../zh/clrs-sup-2-l-20-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-20-5.md#b0)
+
 <a id="b0"></a>
 
 Given directed graph G = (V, E).

@@ -2,6 +2,8 @@
 
 Source pages 353–354 · [中文](../zh/clrs-sup-3-s-24-1-4.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b32)
+
 <a id="b0"></a>
 
 To see that the flows form a convex set, we show that if f<sub>1</sub> and f<sub>2</sub> are flows, then so is αf<sub>1</sub> + (1 − α)f<sub>2</sub> for all α such that 0 ≤ α ≤ 1.
@@ -10,16 +12,10 @@ To see that the flows form a convex set, we show that if f<sub>1</sub> and f<sub
 
 For the capacity constraint, first observe that α ≤ 1 implies that 1 − α ≥ 0. Thus, for any u, v ∈ V, we have
 
-<a id="b2"></a>
+<a id="b2"></a><a id="b3"></a>
 
 $$
-\alpha f_{1}(u,\allowbreak  v) + (1 - \alpha )f_{2}(u,\allowbreak  v) \ge  0 \cdot  f_{1}(u,\allowbreak  v) + 0 \cdot  (1 - \alpha )f_{2}(u,\allowbreak  v)
-$$
-
-<a id="b3"></a>
-
-$$
-= 0.
+\begin{aligned}\alpha f_{1}(u,\allowbreak  v) + (1 - \alpha )f_{2}(u,\allowbreak  v) &\ge  0 \cdot  f_{1}(u,\allowbreak  v) + 0 \cdot  (1 - \alpha )f_{2}(u,\allowbreak  v)\\&= 0.\end{aligned}
 $$
 
 <a id="b4"></a>

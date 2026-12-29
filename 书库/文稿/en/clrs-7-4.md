@@ -2,6 +2,8 @@
 
 Source pages 268–276 · [中文](../zh/clrs-7-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-7-5.md#b0) · [Manual](clrs-sup-2-l-7-5.md#b0)
+
 参校 · 中文第 3 版 · 7.4 快速排序分析 · 第 115 页
 
 <a id="b0"></a>
@@ -218,7 +220,7 @@ has a lower bound of <em>T</em> (<em>n</em>) = Ω (<em>n</em><sup>2</sup>).
 
 <strong>7.4-2</strong> Show that quicksort’s best-case running time is Ω(<em>n</em> lg <em>n</em>).
 
-[答案](clrs-sup-3-s-7-4-2.md#b0) · [手册](clrs-sup-2-s-7-4-2.md#b0)
+[Solution](clrs-sup-3-s-7-4-2.md#b0) · [Manual](clrs-sup-2-s-7-4-2.md#b0)
 
 <a id="b49"></a>
 

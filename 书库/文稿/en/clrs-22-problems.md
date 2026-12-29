@@ -6,7 +6,7 @@ Source pages 829–835 · [中文](../zh/clrs-22-problems.md) · [目录](../目
 
 <strong><em>22-1 Yen’s improvement to Bellman-Ford</em></strong>
 
-[答案](clrs-sup-3-s-22-1.md#b0) · [手册](clrs-sup-2-s-22-1.md#b0)
+[Solution](clrs-sup-3-s-22-1.md#b0) · [Manual](clrs-sup-2-s-22-1.md#b0)
 
 <a id="b1"></a>
 
@@ -32,7 +32,7 @@ Suppose that each pass of the Bellman-Ford algorithm relaxes edges in the follow
 
 <strong><em>22-2 Nesting boxes</em></strong>
 
-[答案](clrs-sup-3-s-22-2.md#b0) · [手册](clrs-sup-2-s-22-2.md#b0)
+[Solution](clrs-sup-3-s-22-2.md#b0) · [Manual](clrs-sup-2-s-22-2.md#b0)
 
 <a id="b7"></a>
 
@@ -54,7 +54,7 @@ A <em>d</em>-dimensional box with dimensions (<em>x</em><sub>1</sub>, <em>x</em>
 
 <strong><em>22-3 Arbitrage</em></strong>
 
-[答案](clrs-sup-3-s-22-3.md#b0) · [手册](clrs-sup-2-s-22-3.md#b0)
+[Solution](clrs-sup-3-s-22-3.md#b0) · [Manual](clrs-sup-2-s-22-3.md#b0)
 
 <a id="b12"></a>
 
@@ -86,7 +86,7 @@ Analyze the running time of your algorithm.
 
 <strong><em>22-4 Gabow’s scaling algorithm for single-source shortest paths</em></strong>
 
-[答案](clrs-sup-3-s-22-4.md#b0) · [手册](clrs-sup-2-s-22-4.md#b0)
+[Solution](clrs-sup-3-s-22-4.md#b0) · [Manual](clrs-sup-2-s-22-4.md#b0)
 
 <a id="b19"></a>
 
@@ -252,7 +252,7 @@ taken over all vertices <em>v</em> ∈ <em>V</em>.
 
 <strong><em>22-6 Bitonic shortest paths</em></strong>
 
-[答案](clrs-sup-3-s-22-6.md#b0) · [手册](clrs-sup-2-s-22-6.md#b0)
+[Solution](clrs-sup-3-s-22-6.md#b0) · [Manual](clrs-sup-2-s-22-6.md#b0)
 
 <a id="b56"></a>
 

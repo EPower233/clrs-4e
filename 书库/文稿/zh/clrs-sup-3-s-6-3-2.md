@@ -2,6 +2,8 @@
 
 原版第 76 页 · [English](../en/clrs-sup-3-s-6-3-2.md) · [目录](../目录.md)
 
+[原题](clrs-6-3.md#b18)
+
 <a id="b0"></a>
 
 对于 0 ≤ h ≤ ⌈lg n⌉，有

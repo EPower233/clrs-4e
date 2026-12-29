@@ -72,7 +72,7 @@ B 树上的大多数操作所需的磁盘访问次数与 B 树的高度成正比
 
 <a id="b16"></a>
 
-![Figure 18.4 A B-tree of height 3 containing a minimum possible number of keys. Shown in…](../../assets/clrs/i10277.jpg)
+![18.4 · 高度为 3 时的最少键数](../../assets/art4/i10277-zh.svg)
 
 <a id="b17"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 936–958 · [中文](../zh/clrs-25-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-25-3.md#b0) · [Manual](clrs-sup-2-l-25-3.md#b0)
+
 <a id="b0"></a>
 
 Let us once again add some information to a complete bipartite graph <em>G</em> = (<em>V</em>, <em>E</em>), where <em>V</em> = <em>L</em> ∪ <em>R</em>. This time, instead of having the vertices of each side rank the vertices on the other side, we assign a weight to each edge. Again, let’s assume that the vertex sets <em>L</em> and <em>R</em> each contain <em>n</em> vertices, so that the graph contains <em>n</em><sup>2</sup> edges. For <em>l</em> ∈ <em>L</em> and <em>r</em> ∈ <em>R</em>, denote the weight of edge (<em>l</em>, <em>r</em>) by <em>w</em>(<em>l</em>, <em>r</em>), which represents the utility gained by matching vertex <em>l</em> with vertex <em>r</em>.
@@ -154,7 +156,7 @@ GREEDY-BIPARTITE-MATCHING (G)
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td><span>l<sub>1</sub></span></td><td>10</td><td>4</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td>9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>12</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td>15</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td>9</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td>6</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td>5</td><td>3</td><td>2</td><td>4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="color: rgb(176, 22, 29);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td style="color: rgb(176, 22, 29);">11</td></tr><tr><td><span>l<sub>7</sub></span></td><td>8</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.4](../../assets/audit-clrs-native/matching-25-4.png)
+![Figure 25.4 · Initial equality subgraph and matching](../../assets/art4/matching-25-4-en.svg)
 
 <a id="b34"></a>
 
@@ -174,7 +176,7 @@ To find an <em>M</em>-augmenting path in the equality subgraph <em>G</em><sub><e
 
 <a id="b38"></a>
 
-Because an <em>M</em>-augmenting path in the directed equality subgraph <em>G</em><sub><em>M.h</em></sub> is also an <em>M</em>-augmenting path in the equality subgraph <em>G</em><sub><em>h</em></sub>, it suffices to find <em>M</em>-augmenting paths in <em>G</em><sub><em>M.h</em></sub>. [Figure 25.4](clrs-25-3.md#b33)(c) shows the directed equality subgraph <em>G</em><sub><em>M,h</em></sub> corresponding to the equality subgraph <em>G</em><sub><em>h</em></sub> and matching <em>M</em> from part (b) of the figure.
+Because an <em>M</em>-augmenting path in the directed equality subgraph <em>G</em><sub><em>M,h</em></sub> is also an <em>M</em>-augmenting path in the equality subgraph <em>G</em><sub><em>h</em></sub>, it suffices to find <em>M</em>-augmenting paths in <em>G</em><sub><em>M,h</em></sub>. [Figure 25.4](clrs-25-3.md#b33)(c) shows the directed equality subgraph <em>G</em><sub><em>M,h</em></sub> corresponding to the equality subgraph <em>G</em><sub><em>h</em></sub> and matching <em>M</em> from part (b) of the figure.
 
 <a id="b39"></a>
 
@@ -226,11 +228,13 @@ Thus, at least one new edge enters the directed equality subgraph, and any edge 
 
 <a id="b51"></a>
 
-![Figure 25.6 (a) The new matching M and the new directed equality subgraph GM.h after](../../assets/clrs/i14110.jpg)
+![Figure 25.6 · Breadth-first forest after updating the matching](../../assets/art4/i14110-en.svg)
 
 <a id="b52"></a>
 
-<strong>[Figure 25.6](clrs-25-3.md#b51) (a)</strong> The new matching <em>M</em> and the new directed equality subgraph <em>G</em><sub><em>M.h</em></sub> after updating the matching in [Figure 25.5](clrs-25-3.md#b49)(a) with the <em>M</em>-augmenting path in [Figure 25.5](clrs-25-3.md#b49)(g). <strong>(b)–(d)</strong> Successive versions of the breadth-first forest <em>F</em> in a new breadth-first search with roots <em>l</em><sub>5</sub> and <em>l</em><sub>7</sub>. After the vertices <em>l</em><sub>4</sub> and <em>l</em><sub>3</sub> in part (d) have been removed from the queue, the queue becomes empty before the search can discover an unmatched vertex in <em>R</em>.
+<strong>[Figure 25.6](clrs-25-3.md#b51) (a)</strong> The new matching <em>M</em> and the new directed equality subgraph <em>G</em><sub><em>M,h</em></sub> after updating the matching in [Figure 25.5](clrs-25-3.md#b49)(a) with the <em>M</em>-augmenting path in [Figure 25.5](clrs-25-3.md#b49)(g). <strong>(b)–(d)</strong> Successive versions of the breadth-first forest <em>F</em> in a new breadth-first search with roots <em>l</em><sub>5</sub> and <em>l</em><sub>7</sub>. After the vertices <em>l</em><sub>4</sub> and <em>l</em><sub>3</sub> in part (d) have been removed from the queue, the queue becomes empty before the search can discover an unmatched vertex in <em>R</em>.
+
+> 校注　原书在图 25.6 的图注和第 942 页说明图 25.4(c) 的段落中，把有向相等子图 G 的下标 M,h 印作 M.h。这里按该子图的定义及图 25.6(a) 的标记，统一用逗号分隔匹配 M 与标号 h。
 
 <a id="b53"></a>
 
@@ -332,7 +336,7 @@ As [Figure 25.8](clrs-25-3.md#b79) shows in parts (a) and (b), these edges enter
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">1</td><td>0</td><td>0</td><td>0</td><td>0</td><td style="background-color: rgb(255, 241, 163);">1</td></tr><tr><td><span>l<sub>1</sub></span></td><td>10</td><td>4</td><td style="background-color: rgb(255, 241, 163);">10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td>9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>12</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">14</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">8</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">5</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">5</td><td>3</td><td>2</td><td>4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="color: rgb(176, 22, 29);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td style="background-color: rgb(255, 241, 163);">11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.7](../../assets/audit-clrs-native/matching-25-7.png)
+![Figure 25.7 · Continuing the search after relabeling](../../assets/art4/matching-25-7-en.svg)
 
 <a id="b76"></a>
 
@@ -350,7 +354,7 @@ The weight of the maximum-weight matching equals the sum of all the feasible ver
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163);">1</td><td style="background-color: rgb(255, 241, 163);">1</td><td>0</td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td></tr><tr><td><span>l<sub>1</sub></span></td><td style="background-color: rgb(255, 241, 163);">9</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td style="background-color: rgb(255, 241, 163);">11</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">13</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">4</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">5</td><td>3</td><td>2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="background-color: rgb(255, 241, 163);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">6</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.8](../../assets/audit-clrs-native/matching-25-8.png)
+![Figure 25.8 · Augmenting path to the unmatched vertex r₆](../../assets/art4/matching-25-8-en.svg)
 
 <a id="b80"></a>
 
@@ -384,7 +388,7 @@ To achieve the <em>O</em>(<em>n</em><sup>4</sup>) time bound, it remains to show
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">4</td><td style="background-color: rgb(255, 241, 163);">3</td><td style="background-color: rgb(255, 241, 163);">3</td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163);">4</td></tr><tr><td><span>l<sub>1</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="color: rgb(176, 22, 29);">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td style="background-color: rgb(255, 241, 163);">9</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">11</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">5</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">5</td><td>3</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td>11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">4</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.10](../../assets/audit-clrs-native/matching-25-10.png)
+![Figure 25.10 · Augmenting path to the unmatched vertex r₁](../../assets/art4/matching-25-10-en.svg)
 
 <a id="b88"></a>
 
@@ -398,7 +402,7 @@ To achieve the <em>O</em>(<em>n</em><sup>4</sup>) time bound, it remains to show
 
 <table><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td>4</td><td>3</td><td>3</td><td>0</td><td>2</td><td>4</td></tr><tr><td><span>l<sub>1</sub></span></td><td>7</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="color: rgb(0, 93, 170); font-weight: bold;">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>9</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(0, 93, 170); font-weight: bold;">12</td><td style="color: rgb(176, 22, 29);">9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td>11</td><td style="color: rgb(0, 93, 170); font-weight: bold;">11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td>5</td><td>3</td><td style="color: rgb(0, 93, 170); font-weight: bold;">9</td><td>6</td><td>7</td><td style="color: rgb(176, 22, 29);">5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td>2</td><td style="color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(0, 93, 170); font-weight: bold;">5</td><td>3</td><td style="color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td>11</td><td>4</td><td style="color: rgb(0, 93, 170); font-weight: bold;">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td>4</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(0, 93, 170); font-weight: bold;">8</td></tr></tbody></table>
 
-![Figure 25.11](../../assets/audit-clrs-native/matching-25-11.png)
+![Figure 25.11 · Final equality subgraph and maximum-weight matching](../../assets/art4/matching-25-11-en.svg)
 
 <a id="b91"></a>
 
@@ -444,8 +448,7 @@ FIND-AUGMENTING-PATH (G_{M,h})
 17              if r ∉ F_{R}
 18                  r.π = l   // discover r, add it to F
 19                  if r is unmatched
-20                      an M-augmenting path has been found
-20                          (exit the repeat loop)
+20                      an M-augmenting path has been found (exit the repeat loop)
 21                  else ENQUEUE (Q, r)   // can search from r later
 22                      F_{R} = F_{R} ∪ {r}
 23      u = DEQUEUE (Q)   // search from u
@@ -473,40 +476,40 @@ FIND-AUGMENTING-PATH (G_{M,h})
 
 <strong>25.3-1</strong> The FIND-AUGMENTING-PATH procedure checks in two places (lines 19 and 31) whether a vertex it discovers in <em>R</em> is unmatched. Show how to rewrite the pseudocode so that it checks for an unmatched vertex in <em>R</em> in only one place. What is the downside of doing so?
 
-[答案](clrs-sup-3-s-25-3-1.md#b0) · [手册](clrs-sup-2-s-25-3-1.md#b0)
+[Solution](clrs-sup-3-s-25-3-1.md#b0) · [Manual](clrs-sup-2-s-25-3-1.md#b0)
 
 <a id="b96"></a>
 
 <strong>25.3-2</strong> Show that for any bipartite graph, the [GREEDY-BIPARTITE-MATCHING](clrs-25-3.md#b32) procedure returns a matching at least half the size of a maximum matching.
 
-[答案](clrs-sup-3-s-25-3-2.md#b0) · [手册](clrs-sup-2-s-25-3-2.md#b0)
+[Solution](clrs-sup-3-s-25-3-2.md#b0) · [Manual](clrs-sup-2-s-25-3-2.md#b0)
 
 <a id="b97"></a>
 
 <strong>25.3-3</strong> Show that if an edge (<em>l</em>, <em>r</em>) belongs to the directed equality subgraph <em>G</em><sub><em>M,h</em></sub> but is not a member of <em>G</em><sub><em>M,h</em>′</sub>, where <em>h</em>′ is given by equation (25.5), then <em>l</em> ∈ <em>L</em> − <em>F</em><sub><em>L</em></sub> and <em>r</em> ∈ <em>F</em><sub><em>R</em></sub> at the time that <em>h</em>′ is computed.
 
-[答案](clrs-sup-3-s-25-3-3.md#b0) · [手册](clrs-sup-2-s-25-3-3.md#b0)
+[Solution](clrs-sup-3-s-25-3-3.md#b0) · [Manual](clrs-sup-2-s-25-3-3.md#b0)
 
 <a id="b98"></a>
 
 <strong>25.3-4</strong> At line 29 in the FIND-AUGMENTING-PATH procedure, it has already been established that <em>v</em> ∈ <em>R</em>. This line checks to see whether <em>v</em> is already discovered by testing whether <em>v</em> ∈ <em>F</em><sub><em>R</em></sub>. Why doesn’t the procedure need to check whether <em>v</em> is already discovered for the case when <em>v</em> ∈ <em>L</em>, in lines 26–28?
 
-[答案](clrs-sup-3-s-25-3-4.md#b0) · [手册](clrs-sup-2-s-25-3-4.md#b0)
+[Solution](clrs-sup-3-s-25-3-4.md#b0) · [Manual](clrs-sup-2-s-25-3-4.md#b0)
 
 <a id="b99"></a>
 
 <strong>25.3-5</strong> Professor Hrabosky asserts that the directed equality subgraph <em>G</em><sub><em>M,h</em></sub> must be constructed and maintained by the Hungarian algorithm, so that line 6 of HUNGARIAN and line 15 of FIND-AUGMENTING-PATH are required. Argue that the professor is incorrect by showing how to determine whether an edge belongs to <em>E</em><sub><em>M,h</em></sub> without explicitly constructing <em>G</em><sub><em>M,h</em></sub>.
 
-[答案](clrs-sup-3-s-25-3-5.md#b0) · [手册](clrs-sup-2-s-25-3-5.md#b0)
+[Solution](clrs-sup-3-s-25-3-5.md#b0) · [Manual](clrs-sup-2-s-25-3-5.md#b0)
 
 <a id="b100"></a>
 
 <strong>25.3-6</strong> How can you modify the Hungarian algorithm to find a matching of vertices in <em>L</em> to vertices in <em>R</em> that minimizes, rather than maximizes, the sum of the edge weights in the matching?
 
-[答案](clrs-sup-3-s-25-3-6.md#b0) · [手册](clrs-sup-2-s-25-3-6.md#b0)
+[Solution](clrs-sup-3-s-25-3-6.md#b0) · [Manual](clrs-sup-2-s-25-3-6.md#b0)
 
 <a id="b101"></a>
 
 <strong>25.3-7</strong> How can an assignment problem with |<em>L</em>| ≠ |<em>R</em>| be modified so that the Hungarian algorithm solves it?
 
-[答案](clrs-sup-3-s-25-3-7.md#b0) · [手册](clrs-sup-2-s-25-3-7.md#b0)
+[Solution](clrs-sup-3-s-25-3-7.md#b0) · [Manual](clrs-sup-2-s-25-3-7.md#b0)

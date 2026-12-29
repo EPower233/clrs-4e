@@ -2,6 +2,8 @@
 
 原版第 529–539 页 · [English](../en/clrs-14-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-14-5.md#b0) · [手册](clrs-sup-2-l-14-5.md#b0)
+
 参校 · 中文第 3 版 · 15.5 最优二叉搜索树 · 第 240 页
 
 <a id="b0"></a>
@@ -20,7 +22,7 @@ $$
 
 <a id="b3"></a>
 
-(a)<br>![Tree (a)](../../assets/audit-clrs-native/bst-a.png)
+(a)<br>![图 14.9 · 二叉搜索树 (a)](../../assets/art4/bst-a-zh.svg)
 
 | 结点 | 深度 | 概率 | 贡献 |
 | --- | --- | --- | --- |
@@ -39,7 +41,7 @@ $$
 
 
 
-(b)<br>![Tree (b)](../../assets/audit-clrs-native/bst-b.png)
+(b)<br>![图 14.9 · 二叉搜索树 (b)](../../assets/art4/bst-b-zh.svg)
 
 | 结点 | 深度 | 概率 | 贡献 |
 | --- | --- | --- | --- |

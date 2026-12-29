@@ -2,6 +2,8 @@
 
 Source pages 261–267 · [中文](../zh/clrs-7-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-7-3.md#b0) · [Manual](clrs-sup-2-l-7-3.md#b0)
+
 参校 · 中文第 3 版 · 7.2 快速排序的性能 · 第 111 页
 
 <a id="b0"></a>
@@ -96,7 +98,7 @@ When quicksort runs on a random input array, the partitioning is highly unlikely
 
 <a id="b21"></a>
 
-![Figure 7.5 (a) Two levels of a recursion tree for quicksort. The partitioning at the ro…](../../assets/clrs/i4545.jpg)
+![Figure 7.5 · Comparing quicksort partitions](../../assets/art4/i4545-en.svg)
 
 <a id="b22"></a>
 
@@ -118,34 +120,34 @@ The combination of the bad split followed by the good split produces three subar
 
 <strong>7.2-1</strong> Use the substitution method to prove that the recurrence <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em> – 1) + Θ(<em>n</em>) has the solution <em>T</em> (<em>n</em>) = Θ(<em>n</em><sup>2</sup>), as claimed at the beginning of Section 7.2.
 
-[答案](clrs-sup-3-s-7-2-1.md#b0) · [手册](clrs-sup-2-s-7-2-1.md#b0)
+[Solution](clrs-sup-3-s-7-2-1.md#b0) · [Manual](clrs-sup-2-s-7-2-1.md#b0)
 
 <a id="b27"></a>
 
 <strong>7.2-2</strong> What is the running time of QUICKSORT when all elements of array <em>A</em> have the same value?
 
-[答案](clrs-sup-3-s-7-2-2.md#b0) · [手册](clrs-sup-2-s-7-2-2.md#b0)
+[Solution](clrs-sup-3-s-7-2-2.md#b0) · [Manual](clrs-sup-2-s-7-2-2.md#b0)
 
 <a id="b28"></a>
 
 <strong>7.2-3</strong> Show that the running time of QUICKSORT is Θ(<em>n</em><sup>2</sup>) when the array <em>A</em> contains distinct elements and is sorted in decreasing order.
 
-[答案](clrs-sup-3-s-7-2-3.md#b0) · [手册](clrs-sup-2-s-7-2-3.md#b0)
+[Solution](clrs-sup-3-s-7-2-3.md#b0) · [Manual](clrs-sup-2-s-7-2-3.md#b0)
 
 <a id="b29"></a>
 
 <strong>7.2-4</strong> Banks often record transactions on an account in order of the times of the transactions, but many people like to receive their bank statements with checks listed in order by check number. People usually write checks in order by check number, and merchants usually cash them with reasonable dispatch. The problem of converting time-of-transaction ordering to check-number ordering is therefore the problem of sorting almost-sorted input. Explain persuasively why the procedure INSERTION-SORT might tend to beat the procedure QUICKSORT on this problem.
 
-[答案](clrs-sup-3-s-7-2-4.md#b0) · [手册](clrs-sup-2-s-7-2-4.md#b0)
+[Solution](clrs-sup-3-s-7-2-4.md#b0) · [Manual](clrs-sup-2-s-7-2-4.md#b0)
 
 <a id="b30"></a>
 
 <strong>7.2-5</strong> Suppose that the splits at every level of quicksort are in the constant proportion <em>α</em> to <em>β</em>, where <em>α</em> + <em>β</em> = 1 and 0 &lt; <em>α</em> ≤ <em>β</em> &lt; 1. Show that the minimum depth of a leaf in the recursion tree is approximately log<sub>1/<em>α</em></sub> <em>n</em> and that the maximum depth is approximately log<sub>1/<em>β</em></sub> <em>n</em>. (Don’t worry about integer round-off.)
 
-[答案](clrs-sup-3-s-7-2-5.md#b0) · [手册](clrs-sup-2-s-7-2-5.md#b0)
+[Solution](clrs-sup-3-s-7-2-5.md#b0) · [Manual](clrs-sup-2-s-7-2-5.md#b0)
 
 <a id="b31"></a>
 
 <strong>7.2-6</strong> Consider an array with distinct elements and for which all permutations of the elements are equally likely. Argue that for any constant 0 &lt; <em>α</em> ≤ 1/2, the probability is approximately 1 – 2<em>α</em> that PARTITION produces a split at least as balanced as 1 – <em>α</em> to <em>α</em>.
 
-[答案](clrs-sup-3-s-7-2-6.md#b0) · [手册](clrs-sup-2-s-7-2-6.md#b0)
+[Solution](clrs-sup-3-s-7-2-6.md#b0) · [Manual](clrs-sup-2-s-7-2-6.md#b0)

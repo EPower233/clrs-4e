@@ -2,6 +2,8 @@
 
 原版第 682–687 页 · [English](../en/clrs-sup-2-l-30-3.md) · [目录](../目录.md)
 
+[教材](clrs-30-2.md#b0)
+
 <a id="b0"></a>
 
 ### 复单位根
@@ -118,16 +120,10 @@ $$
 
 证明　等比级数求和公式对复数和实数都适用 ⇒
 
-<a id="b27"></a>
+<a id="b27"></a><a id="b28"></a>
 
 $$
-\begin{aligned}\sum_{j=0}^{n-1}\left(\omega_n^k\right)^j&=\frac{(\omega_n^k)^n-1}{\omega_n^k-1}\\&=\frac{(\omega_n^n)^k-1}{\omega_n^k-1}\\&=\frac{(1)^k-1}{\omega_n^k-1}\end{aligned}
-$$
-
-<a id="b28"></a>
-
-$$
-= 0.
+\begin{aligned}\sum_{j=0}^{n-1}\left(\omega_n^k\right)^j&=\frac{(\omega_n^k)^n-1}{\omega_n^k-1}\\&=\frac{(\omega_n^n)^k-1}{\omega_n^k-1}\\&=\frac{(1)^k-1}{\omega_n^k-1}\\&= 0.\end{aligned}
 $$
 
 <a id="b29"></a>

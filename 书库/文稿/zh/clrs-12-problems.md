@@ -58,7 +58,7 @@ d. 随机地把 <em>x</em> 设为 <em>x</em>.<em>left</em> 或 <em>x</em>.<em>ri
 
 <a id="b13"></a>
 
-![Figure 12.5 A radix tree storing the bit strings 1011, 10, 011, 100, and 0. To determin…](../../assets/clrs/i7062.jpg)
+![图 12.5 · 存储位串的基数树](../../assets/art4/i7062-zh.svg)
 
 <a id="b14"></a>
 

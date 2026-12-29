@@ -2,6 +2,8 @@
 
 原版第 542–544 页 · [English](../en/clrs-sup-2-s-21-1.md) · [目录](../目录.md)
 
+[原题](clrs-21-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 要看出最小生成树是唯一的，只需注意，图连通且所有边的权重互不相同，因此每个割都只有唯一一条轻边横跨它。由[练习 21.1-6](clrs-21-1.md#b37)，最小生成树唯一。
@@ -12,7 +14,7 @@ a. 要看出最小生成树是唯一的，只需注意，图连通且所有边�
 
 <a id="b2"></a>
 
-![Diagram from Solution to Problem 21-1](../../assets/supfig/c185.svg)
+![最小生成树与次优生成树](../../assets/supfig/c185-zh.svg)
 
 <a id="b3"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 302–305 · [中文](../zh/clrs-sup-1-l-30-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-30-3.md#b0)
+
 <a id="b0"></a>
 
 - Because FFT’s applications in signal processing require fast speed, often implemented as a circuit in hardware.
@@ -170,15 +172,9 @@ The above figure shows the entire FFT circuit for n = 8.
 
 - Then, there are lg n stages, each consisting of n/2 butterflies executed in parallel, which is possible since the butterfly operations at each level of recursion are independent.
 
-<a id="b41"></a>
+<a id="b41"></a><a id="b42"></a>
 
-- Assuming each butterfly circuit has constant depth, the full circuit has depth
-
-<a id="b42"></a>
-
-$$
-\Theta (\lg  n) .
-$$
+- Assuming each butterfly circuit has constant depth, the full circuit has depth $\Theta (\lg  n)$.
 
 <a id="b43"></a>
 

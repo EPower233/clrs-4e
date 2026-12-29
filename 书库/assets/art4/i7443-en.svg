@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="297" viewBox="0 0 902 297" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Insertion fix-up, cases 2 and 3</title>
+<desc id="desc">Rotate left at A, recolor B black and C red, then rotate right at C. No two red nodes are adjacent.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12blue" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--blue)"/></marker></defs>
+<path d="M230 63L343 63" fill="none" stroke="var(--blue)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M548 63L661 63" fill="none" stroke="var(--blue)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M154 21L154 43" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137.11 73.71L88.89 104.29" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87.32 127.85L118.68 154.15" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.11 131.08L38 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">α</text>
+<path d="M122.11 183.08L100 213" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="235.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">β</text>
+<path d="M145.89 183.08L168 213" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168" y="235.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">γ</text>
+<path d="M165.89 79.08L188 109" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188" y="131.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">δ</text>
+<circle cx="154" cy="63" r="20" fill="#252632" stroke="var(--minor)" stroke-width="1"/>
+<text x="154" y="69.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">C</text>
+<circle cx="72" cy="115" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="72" y="121.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">A</text>
+<circle cx="134" cy="167" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="134" y="173.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">B</text>
+<text x="169" y="173.46" text-anchor="middle" font-size="19" font-weight="500" fill="var(--blue)" class="math">z</text>
+<text x="209" y="131.46" text-anchor="middle" font-size="19" font-weight="500" fill="var(--blue)" class="math">y</text>
+<text x="129" y="273.12" text-anchor="middle" font-size="18" font-weight="550" fill="var(--sub)">Case 2</text>
+<path d="M472 21L472 43" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M455.79 74.71L416.21 103.29" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384.68 127.85L353.32 154.15" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326.11 183.08L304 213" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="304" y="235.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">α</text>
+<path d="M349.89 183.08L372 213" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="235.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">β</text>
+<path d="M411.89 131.08L434 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="434" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">γ</text>
+<path d="M483.89 79.08L506 109" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="506" y="131.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">δ</text>
+<circle cx="472" cy="63" r="20" fill="#252632" stroke="var(--minor)" stroke-width="1"/>
+<text x="472" y="69.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">C</text>
+<circle cx="400" cy="115" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="400" y="121.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">B</text>
+<circle cx="338" cy="167" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="338" y="173.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">A</text>
+<text x="303" y="173.46" text-anchor="middle" font-size="19" font-weight="500" fill="var(--blue)" class="math">z</text>
+<text x="527" y="131.46" text-anchor="middle" font-size="19" font-weight="500" fill="var(--blue)" class="math">y</text>
+<text x="393" y="273.12" text-anchor="middle" font-size="18" font-weight="550" fill="var(--sub)">Case 3</text>
+<path d="M785 21L785 43" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M769.29 75.38L734.71 102.62" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800.71 75.38L835.29 102.62" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707.11 131.08L685 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="685" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">α</text>
+<path d="M730.89 131.08L753 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="753" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">β</text>
+<path d="M839.11 131.08L817 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="817" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">γ</text>
+<path d="M862.89 131.08L885 161" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="885" y="183.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">δ</text>
+<circle cx="785" cy="63" r="20" fill="#252632" stroke="var(--minor)" stroke-width="1"/>
+<text x="785" y="69.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">B</text>
+<circle cx="719" cy="115" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="719" y="121.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">A</text>
+<circle cx="851" cy="115" r="20" fill="#bb263a" stroke="var(--minor)" stroke-width="1"/>
+<text x="851" y="121.46" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">C</text>
+<text x="684" y="121.46" text-anchor="middle" font-size="19" font-weight="500" fill="var(--blue)" class="math">z</text>
+</svg>

@@ -2,6 +2,8 @@
 
 原版第 40–41 页 · [English](../en/clrs-sup-2-s-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-2-problems.md#b6)
+
 <a id="b0"></a>
 
 a. 需要证明 A′ 中的元素构成 A 中元素的一个排列。

@@ -2,6 +2,8 @@
 
 Source pages 667–668 · [中文](../zh/clrs-sup-2-s-26-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-26-2.md#b28)
+
 <a id="b0"></a>
 
 We can efficiently multiply a p × q matrix by a q × r matrix in parallel by using the solution to [Exercise 26.2-3](clrs-26-2.md#b27) as a base. We will replace the upper limits of the nested <strong>parallel for</strong> loops with p and r respectively and we will pass q as the last argument to the call of `MATRIX-MULT-SUBLOOP`. We present the pseudocode for a multithreaded algorithm for multiplying a p × q matrix by a q × r matrix in procedure `P-GEN-MATRIX-MULTIPLY` below. Because the pseudocode for procedure `MATRIX-MULT-SUBLOOP` (which `P-GEN-MATRIX-MULTIPLY` calls) remains the same as was presented in the solution to [Exercise 26.2-3](clrs-26-2.md#b27), we do not repeat it here.

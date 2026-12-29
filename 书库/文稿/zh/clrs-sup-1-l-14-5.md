@@ -2,13 +2,11 @@
 
 原版第 163–168 页 · [English](../en/clrs-sup-1-l-14-5.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[教材](clrs-14-5.md#b0)
 
-- 给定由 n 个互不相同且已排序的键构成的序列 K = ⟨k<sub>1</sub>, k<sub>2</sub>, …, k<sub>n</sub>⟩（k<sub>1</sub> &lt; k<sub>2</sub> &lt;
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-⋯ &lt; k<sub>n</sub>).
+- 给定由 n 个互不相同且已排序的键构成的序列 K = ⟨k<sub>1</sub>, k<sub>2</sub>, …, k<sub>n</sub>⟩（$k_1<k_2<\cdots<k_n$）。
 
 <a id="b2"></a>
 

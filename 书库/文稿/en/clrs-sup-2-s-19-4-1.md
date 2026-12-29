@@ -2,6 +2,8 @@
 
 Source pages 476–477 · [中文](../zh/clrs-sup-2-s-19-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-19-4.md#b119)
+
 <a id="b0"></a>
 
 As the text suggests, the proof is an induction on the number of `MAKE-SET`, `UNION`, and `FIND-SET` operations.

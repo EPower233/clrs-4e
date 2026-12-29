@@ -2,6 +2,8 @@
 
 原版第 326–328 页 · [English](../en/clrs-sup-1-l-35-4.md) · [目录](../目录.md)
 
+[教材](clrs-35-3.md#b0)
+
 <a id="b0"></a>
 
 <strong>输入：</strong> 有限集合 X 和 X 的一个子集族 𝓕，使得 X 中的每个元素都至少属于 𝓕 中的一个子集：$X=\bigcup_{S\in\mathcal{F}}S$。

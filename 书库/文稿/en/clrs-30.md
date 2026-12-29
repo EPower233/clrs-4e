@@ -2,6 +2,8 @@
 
 Source pages 1132–1134 · [中文](../zh/clrs-30.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-30-1.md#b0) · [Manual](clrs-sup-2-l-30-1.md#b0)
+
 参校 · 中文第 3 版 · 第30章 多项式与快速傅里叶变换 · 第 541 页
 
 <a id="b0"></a>

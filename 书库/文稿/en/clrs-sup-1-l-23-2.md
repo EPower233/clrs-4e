@@ -2,6 +2,8 @@
 
 Source pages 250–253 · [中文](../zh/clrs-sup-1-l-23-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-23-1.md#b0)
+
 <a id="b0"></a>
 
 Assume that G is given as adjacency matrix of weights: W = (w<sub>ij</sub>), with vertices numbered 1 to n.
@@ -132,7 +134,7 @@ EXTEND-SHORTEST-PATHS(L^{(r −1)}, W, L^{(r)}, n)
   for i = 1 to n
     for j = 1 to n
       for k = 1 to n
-        
+        l_{ij}^{(r)}=\min\left\{l_{ij}^{(r)},l_{ik}^{(r-1)}+w_{kj}\right\}
 ```
 
 <a id="b27"></a>

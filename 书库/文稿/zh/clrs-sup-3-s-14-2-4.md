@@ -2,6 +2,8 @@
 
 原版第 184 页 · [English](../en/clrs-sup-3-s-14-2-4.md) · [目录](../目录.md)
 
+[原题](clrs-14-2.md#b54)
+
 <a id="b0"></a>
 
 子问题图的顶点为有序对 v<sub>ij</sub>，其中 i ≤ j。若 i = j，则 v<sub>ij</sub> 没有出边。若 i &lt; j，则对每个满足 i ≤ k &lt; j 的 k，子问题图都包含边 (v<sub>ij</sub>, v<sub>ik</sub>) 和 (v<sub>ij</sub>, v<sub>k +1, j</sub>)。这些边表示，要解决对乘积 A<sub>i</sub> ⋯ A<sub>j</sub> 最优加括号的子问题，就需要解决对乘积 A<sub>i</sub> ⋯ A<sub>k</sub> 和 A<sub>k +1</sub> ⋯ A<sub>j</sub> 分别最优加括号的子问题。顶点数为

@@ -2,6 +2,8 @@
 
 Source page 118 · [中文](../zh/clrs-sup-2-s-5-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-5-3.md#b31)
+
 <a id="b0"></a>
 
 Here’s the rewritten procedure:

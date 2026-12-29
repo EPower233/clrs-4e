@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Exercise 30.3-4 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-30-3-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-30-3-4"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-30-3-4">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-30-3-4.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 30 · Polynomials and the FFT</h2><a href="clrs-sup-2-l-30-1.html">Chapter 30 overview</a>
+<a href="clrs-sup-2-l-30-2.html">Representing polynomials</a>
+<a href="clrs-sup-2-l-30-3.html">The DFT and FFT</a>
+<a href="clrs-sup-2-l-30-4.html">FFT circuits</a>
+<a href="clrs-sup-2-s-30-1-1.html">Solution to Exercise 30.1-1</a>
+<a href="clrs-sup-2-s-30-1-4.html">Solution to Exercise 30.1-4</a>
+<a href="clrs-sup-2-s-30-1-7.html">Solution to Exercise 30.1-7</a>
+<a href="clrs-sup-2-s-30-2-1.html">Solution to Exercise 30.2-1</a>
+<a href="clrs-sup-2-s-30-2-2.html">Solution to Exercise 30.2-2</a>
+<a href="clrs-sup-2-s-30-2-7.html">Solution to Exercise 30.2-7</a>
+<a href="clrs-sup-2-s-30-3-3.html">Solution to Exercise 30.3-3</a>
+<a href="clrs-sup-2-s-30-3-4.html" aria-current="page">Solution to Exercise 30.3-4</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-30-3-4">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 30 · Polynomials and the FFT · Original page 693</div>
+<h1>Solution to Exercise 30.3-4</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-30-3.html#b29" title="30.3 FFT circuits">Question</a></nav>
+<div id="flow"><div class="row k-code" id="b0"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">BIT-REVERSE-PERMUTATION(a, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">b = lg n</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = 0 to n − 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">r = BIT-REVERSE-OF(j, b)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if j &lt; r</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">exchange a<sub>j</sub> with a<sub>r</sub></span></span></code></pre><a class="pair" href="../zh/clrs-sup-2-s-30-3-4.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">The test for <span class="math">j &lt; r</span> ensures that we don’t exchange <span class="math">a<sub>j</sub></span> with <span class="math">a<sub>r</sub></span> and then later exchange them again, which would nullify the original exchange.</p><a class="pair" href="../zh/clrs-sup-2-s-30-3-4.html#b1" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-30-3-3.html" rel="prev"><small>← Previous</small>Solution to Exercise 30.3-3</a><a href="clrs-sup-2-l-32-1.html" rel="next"><small>Next →</small>Chapter 32 overview</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-30-3-4">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

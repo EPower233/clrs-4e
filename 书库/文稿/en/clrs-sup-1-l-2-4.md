@@ -2,6 +2,8 @@
 
 Source pages 19–29 · [中文](../zh/clrs-sup-1-l-2-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-2-3.md#b0)
+
 <a id="b0"></a>
 
 There are many ways to design algorithms.

@@ -2,6 +2,8 @@
 
 Source pages 131–137 · [中文](../zh/clrs-4-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-4-2.md#b29) · [Manual](clrs-sup-2-l-4-2.md#b29)
+
 参校 · 中文第 3 版 · 4.2 矩阵乘法的Strassen算法 · 第 57 页
 
 <a id="b0"></a>
@@ -178,7 +180,7 @@ We can see that Strassen’s remarkable algorithm, comprising steps 1– 4, prod
 
 <strong>4.2-1</strong> Use Strassen’s algorithm to compute the matrix product
 
-[答案](clrs-sup-3-s-4-2-1.md#b0) · [手册](clrs-sup-2-s-4-2-1.md#b0)
+[Solution](clrs-sup-3-s-4-2-1.md#b0) · [Manual](clrs-sup-2-s-4-2-1.md#b0)
 
 <a id="b38"></a>
 
@@ -194,28 +196,28 @@ Show your work.
 
 <strong>4.2-2</strong> Write pseudocode for Strassen’s algorithm.
 
-[答案](clrs-sup-3-s-4-2-2.md#b0) · [手册](clrs-sup-2-s-4-2-2.md#b0)
+[Solution](clrs-sup-3-s-4-2-2.md#b0) · [Manual](clrs-sup-2-s-4-2-2.md#b0)
 
 <a id="b41"></a>
 
 <strong>4.2-3</strong> What is the largest <em>k</em> such that if you can multiply 3 × 3 matrices using <em>k</em> multiplications (not assuming commutativity of multiplication), then you can multiply <em>n</em> × <em>n</em> matrices in <em>o</em>(<em>n</em><sup>lg 7</sup>) time? What is the running time of this algorithm?
 
-[答案](clrs-sup-3-s-4-2-3.md#b0) · [手册](clrs-sup-2-s-4-2-3.md#b0)
+[Solution](clrs-sup-3-s-4-2-3.md#b0) · [Manual](clrs-sup-2-s-4-2-3.md#b0)
 
 <a id="b42"></a>
 
 <strong>4.2-4</strong> V. Pan discovered a way of multiplying 68 × 68 matrices using 132,464 multiplications, a way of multiplying 70 × 70 matrices using 143,640 multiplications, and a way of multiplying 72 × 72 matrices using 155,424 multiplications. Which method yields the best asymptotic running time when used in a divide-and-conquer matrix-multiplication algorithm? How does it compare with Strassen’s algorithm?
 
-[答案](clrs-sup-3-s-4-2-4.md#b0) · [手册](clrs-sup-2-s-4-2-4.md#b0)
+[Solution](clrs-sup-3-s-4-2-4.md#b0) · [Manual](clrs-sup-2-s-4-2-4.md#b0)
 
 <a id="b43"></a>
 
 <strong>4.2-5</strong> Show how to multiply the complex numbers <em>a</em> + <em>bi</em> and <em>c</em> + <em>d i</em> using only three multiplications of real numbers. The algorithm should take <em>a</em>, <em>b</em>, <em>c</em>, and <em>d</em> as input and produce the real component <em>ac</em> – <em>bd</em> and the imaginary component <em>ad</em> + <em>bc</em> separately.
 
-[答案](clrs-sup-3-s-4-2-5.md#b0) · [手册](clrs-sup-2-s-4-2-5.md#b0)
+[Solution](clrs-sup-3-s-4-2-5.md#b0) · [Manual](clrs-sup-2-s-4-2-5.md#b0)
 
 <a id="b44"></a>
 
 <strong>4.2-6</strong> Suppose that you have a Θ(<em>n</em><sup><em>α</em></sup>)-time algorithm for squaring <em>n</em> × <em>n</em> matrices, where <em>α</em> ≥ 2. Show how to use that algorithm to multiply two different <em>n</em> × <em>n</em> matrices in Θ(<em>n</em><sup><em>α</em></sup>) time.
 
-[答案](clrs-sup-3-s-4-2-6.md#b0) · [手册](clrs-sup-2-s-4-2-6.md#b0)
+[Solution](clrs-sup-3-s-4-2-6.md#b0) · [Manual](clrs-sup-2-s-4-2-6.md#b0)

@@ -2,6 +2,8 @@
 
 Source pages 258–259 · [中文](../zh/clrs-sup-3-s-17-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-17-3.md#b53)
+
 <a id="b0"></a>
 
 1\. Underlying data structure: A red-black tree in which the numbers in the set are stored simply as the keys of the nodes.

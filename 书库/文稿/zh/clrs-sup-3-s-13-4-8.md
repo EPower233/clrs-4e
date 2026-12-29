@@ -2,6 +2,8 @@
 
 原版第 170–171 页 · [English](../en/clrs-sup-3-s-13-4-8.md) · [目录](../目录.md)
 
+[原题](clrs-13-4.md#b48)
+
 <a id="b0"></a>
 
 注意，下面各图中的粗线框结点为黑色，普通线框结点为红色。
@@ -12,4 +14,4 @@
 
 <a id="b2"></a>
 
-![Diagram from Solution to Exercise 13.4-8](../../assets/supfig/c160.svg)
+![红黑树的插入和删除](../../assets/supfig/c160-zh.svg)

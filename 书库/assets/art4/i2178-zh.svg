@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="963" height="352" viewBox="0 0 963 352" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">渐近上界、下界与紧确界</title>
+<desc id="desc">从 n₀ 起，(a) 的 f 不大于 cg，(b) 的 f 不小于 cg，(c) 的 f 介于 c₁g 和 c₂g 之间，含两端。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+    text.formula{font-family:"Cambria Math","Times New Roman","Noto Sans CJK SC",serif}
+    svg{--tan:#f6dfbf;--orange:#ed8d32;--red:#b92536;--ivory:#fff}
+    @media(prefers-color-scheme:dark){svg{--tan:#533e29;--orange:#ffa245;--red:#d03848}}
+    </style>
+<g id="plot-1" transform="translate(31,21)">
+<path d="M0 0L0 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 227L250 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69 130L69 227" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="248.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--gold)" class="formula">𝑛₀</text>
+<text x="265" y="233.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑛</text>
+<text x="133" y="271.14" text-anchor="middle" font-size="21" font-weight="400" fill="var(--ink)" class="formula">𝑓(𝑛) = O(𝑔(𝑛))</text>
+<text x="133" y="304.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M0 183C35 164 42 148 69 130C113 96 151 119 229 28" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 163C17 176 21 218 32 171S49 89 69 130S96 149 118 137S176 106 229 95" fill="none" stroke="var(--blue)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="231" y="15.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑐𝑔(𝑛)</text>
+<text x="232" y="83.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--blue)" class="formula">𝑓(𝑛)</text>
+</g>
+<g id="plot-2" transform="translate(346,21)">
+<path d="M0 0L0 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 227L250 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69 142L69 227" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="248.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--gold)" class="formula">𝑛₀</text>
+<text x="265" y="233.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑛</text>
+<text x="133" y="271.14" text-anchor="middle" font-size="21" font-weight="400" fill="var(--ink)" class="formula">𝑓(𝑛) = Ω(𝑔(𝑛))</text>
+<text x="133" y="304.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M0 170C42 157 40 165 54 151Q61 145 69 142C111 148 113 129 229 115" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 183C19 130 21 137 33 163S53 182 69 142S93 98 120 94S186 79 229 62" fill="none" stroke="var(--blue)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="101.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑐𝑔(𝑛)</text>
+<text x="231" y="50.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--blue)" class="formula">𝑓(𝑛)</text>
+</g>
+<g id="plot-3" transform="translate(661,21)">
+<path d="M0 0L0 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 227L250 227" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 135L60 227" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="248.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--gold)" class="formula">𝑛₀</text>
+<text x="265" y="233.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑛</text>
+<text x="133" y="271.14" text-anchor="middle" font-size="21" font-weight="400" fill="var(--ink)" class="formula">𝑓(𝑛) = Θ(𝑔(𝑛))</text>
+<text x="133" y="304.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(c)</text>
+<path d="M0 227C24 187 30 143 60 135C102 119 91 143 122 94S174 55 230 27" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 227C24 207 30 185 60 181C102 173 91 185 122 160.5S174 141 230 127" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 185C36 185 39 217 60 181S98 145 145 116S206 94 230 74" fill="none" stroke="var(--blue)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232" y="14.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑐₂𝑔(𝑛)</text>
+<text x="234" y="62.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--blue)" class="formula">𝑓(𝑛)</text>
+<text x="244" y="114.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="formula">𝑐₁𝑔(𝑛)</text>
+</g>
+</svg>

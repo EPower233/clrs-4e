@@ -2,6 +2,8 @@
 
 Source page 569 · [中文](../zh/clrs-sup-2-s-22-4-6.md) · [目录](../目录.md)
 
+[Question](clrs-22-4.md#b51)
+
 <a id="b0"></a>
 
 For each equality constraint x<sub>j</sub> − x<sub>i</sub> = b<sub>k</sub>, add two difference constraints:

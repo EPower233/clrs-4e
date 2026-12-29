@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 22.3-9 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-22-3-9.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-22-3-9"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-22-3-9">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-22-3-9.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 22 章 · 单源最短路径</h2><a href="clrs-sup-2-l-22-1.html">最短路径</a>
+<a href="clrs-sup-2-l-22-2.html">Bellman–Ford 算法</a>
+<a href="clrs-sup-2-l-22-3.html">有向无环图中的单源最短路径</a>
+<a href="clrs-sup-2-l-22-4.html">Dijkstra 算法</a>
+<a href="clrs-sup-2-l-22-5.html">差分约束</a>
+<a href="clrs-sup-2-s-22-1-2.html">练习 22.1-2 解答</a>
+<a href="clrs-sup-2-s-22-1-3.html">练习 22.1-3 解答</a>
+<a href="clrs-sup-2-s-22-1-4.html">练习 22.1-4 解答</a>
+<a href="clrs-sup-2-s-22-1-5.html">练习 22.1-5 解答</a>
+<a href="clrs-sup-2-s-22-1-6.html">练习 22.1-6 解答</a>
+<a href="clrs-sup-2-s-22-1-7.html">练习 22.1-7 解答</a>
+<a href="clrs-sup-2-s-22-2-2.html">练习 22.2-2 解答</a>
+<a href="clrs-sup-2-s-22-2-3.html">练习 22.2-3 解答</a>
+<a href="clrs-sup-2-s-22-2-4.html">练习 22.2-4 解答</a>
+<a href="clrs-sup-2-s-22-3-2.html">练习 22.3-2 解答</a>
+<a href="clrs-sup-2-s-22-3-3.html">练习 22.3-3 解答</a>
+<a href="clrs-sup-2-s-22-3-4.html">练习 22.3-4 解答</a>
+<a href="clrs-sup-2-s-22-3-5.html">练习 22.3-5 解答</a>
+<a href="clrs-sup-2-s-22-3-6.html">练习 22.3-6 解答</a>
+<a href="clrs-sup-2-s-22-3-7.html">练习 22.3-7 解答</a>
+<a href="clrs-sup-2-s-22-3-9.html" aria-current="page">练习 22.3-9 解答</a>
+<a href="clrs-sup-2-s-22-3-10.html">练习 22.3-10 解答</a>
+<a href="clrs-sup-2-s-22-3-11.html">练习 22.3-11 解答</a>
+<a href="clrs-sup-2-s-22-3-12.html">练习 22.3-12 解答</a>
+<a href="clrs-sup-2-s-22-4-3.html">练习 22.4-3 解答</a>
+<a href="clrs-sup-2-s-22-4-4.html">练习 22.4-4 解答</a>
+<a href="clrs-sup-2-s-22-4-5.html">练习 22.4-5 解答</a>
+<a href="clrs-sup-2-s-22-4-6.html">练习 22.4-6 解答</a>
+<a href="clrs-sup-2-s-22-4-7.html">练习 22.4-7 解答</a>
+<a href="clrs-sup-2-s-22-4-10.html">练习 22.4-10 解答</a>
+<a href="clrs-sup-2-s-22-4-11.html">练习 22.4-11 解答</a>
+<a href="clrs-sup-2-s-22-5-2.html">练习 22.5-2 解答</a>
+<a href="clrs-sup-2-s-22-5-3.html">练习 22.5-3 解答</a>
+<a href="clrs-sup-2-s-22-5-4.html">练习 22.5-4 解答</a>
+<a href="clrs-sup-2-s-22-5-5.html">练习 22.5-5 解答</a>
+<a href="clrs-sup-2-s-22-5-6.html">练习 22.5-6 解答</a>
+<a href="clrs-sup-2-s-22-5-7.html">练习 22.5-7 解答</a>
+<a href="clrs-sup-2-s-22-5-8.html">练习 22.5-8 解答</a>
+<a href="clrs-sup-2-s-22-1.html">思考题 22-1 解答</a>
+<a href="clrs-sup-2-s-22-2.html">思考题 22-2 解答</a>
+<a href="clrs-sup-2-s-22-3.html">思考题 22-3 解答</a>
+<a href="clrs-sup-2-s-22-4.html">思考题 22-4 解答</a>
+<a href="clrs-sup-2-s-22-6.html">思考题 22-6 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-22-3-9">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 22 章 · 单源最短路径 · 原版第 565–566 页</div>
+<h1>练习 22.3-9 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-22-3.html#b40" title="22.3 Dijkstra 算法">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">注意，若一个最短路径估计值不等于 <span class="math">∞</span>，就至多为 <span class="math">(|V | − 1)W</span>。为什么？要使 <span class="math">v.d &lt; ∞</span> 成立，算法必定松弛过一条满足 <span class="math">u.d &lt; ∞</span> 的边 <span class="math">(u, v)</span>。用归纳法可以证明，若边 <span class="math">(u, v)</span> 被松弛，则 <span class="math">v.d</span> 至多等于从 <span class="math">s</span> 到 <span class="math">v</span> 的一条路径上的边数乘以最大边权。由于任一无环路径至多有 <span class="math">|V | − 1</span> 条边，且最大边权为 <span class="math">W</span>，可知 <span class="math">v.d ≤ (|V | − 1)W</span>。还要注意，除非 <span class="math">v.d</span> 为 <span class="math">∞</span>，否则它一定是整数。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">还可以观察到，在 Dijkstra 算法中，调用 <code>EXTRACT-MIN</code> 返回的值随时间单调递增。为什么？最初的 <span class="math">|V |</span> 次 <code>INSERT</code> 操作之后，再也不会发生插入操作。此后，只有 <code>DECREASE-KEY</code> 操作能改变键值。由于边权非负，松弛边 <span class="math">(u, v)</span> 后有 <span class="math">u.d ≤ v.d</span>。因为 <span class="math">u</span> 是刚刚提取的最小顶点，之后提取的其他任一顶点的键值都至少为 <span class="math">u.d</span>。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">若已知所有键都是从 <span class="math">0</span> 到 <span class="math">k</span> 的整数，且提取出的键值随时间单调递增，就可以这样实现最小优先队列，使得由 <span class="math">m</span> 次 <code>INSERT</code>、<code>EXTRACT-MIN</code> 和 <code>DECREASE-KEY</code> 操作组成的任意序列只需 <span class="math">O(m + k)</span> 时间。具体做法如下。使用一个数组，记为 <span class="math">A[0: k]</span>，其中 <span class="math">A[j]</span> 是包含所有键为 <span class="math">j</span> 的元素的链表。可以把 <span class="math">A[j]</span> 看成存放所有键为 <span class="math">j</span> 的元素的桶。用带哨兵的循环双向链表实现每个桶，这样就能在 <span class="math">O(1)</span> 时间内向桶中插入一个顶点或从中删除一个顶点。按如下方式执行最小优先队列的各项操作。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• 执行 <code>INSERT</code> 时，要插入键为 <span class="math">j</span> 的元素，只需将它插入 <span class="math">A[j]</span> 中的链表。每次 <code>INSERT</code> 需要 <span class="math">O(1)</span> 时间。</div><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">• 执行 <code>EXTRACT-MIN</code> 时，维护下标 min，记录所提取的最小键的值。初始时，min 为 <span class="math">0</span>。要找出最小键，先查看 <span class="math">A[min]</span>，若该表非空，则任选其中一个元素，将其从表中删除并返回给调用者。否则，利用单调性逐次将 min 加 1，直到找到一个非空表 <span class="math">A[min]</span>（仍然任选 <span class="math">A[min]</span> 中的一个元素），或越过数组 <span class="math">A</span> 的末尾（此时最小优先队列为空）。</div><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">由于 <code>INSERT</code> 操作至多执行 <span class="math">m</span> 次，最小优先队列中至多有 <span class="math">m</span> 个元素。min 至多递增 <span class="math">k</span> 次，移除并返回某个元素的操作至多执行 <span class="math">m</span> 次。因此，所有 <code>EXTRACT-MIN</code> 操作的总时间为 <span class="math">O(m + k)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">• <code>DECREASE-KEY</code>：要将一个元素的键从 <span class="math">j</span> 减小到 <span class="math">i</span>，先检查是否满足 <span class="math">i ≤ j</span>，若不满足则报告错误。否则，用 <span class="math">O(1)</span> 时间将该元素从所在的链表 <span class="math">A[j]</span> 中移除，再用 <span class="math">O(1)</span> 时间将它插入链表 <span class="math">A[i]</span>。每次 <code>DECREASE-KEY</code> 耗时 <span class="math">O(1)</span>。</div><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">要将这种最小优先队列用于 Dijkstra 算法，需要令 <span class="math">k = (|V | − 1)W</span>，另外还需用一个单独的链表存放键值为 <span class="math">∞</span> 的元素。操作次数 <span class="math">m</span> 为 <span class="math">O(V + E)</span>（因为共有 <span class="math">|V |</span> 次 <code>INSERT</code> 操作、<span class="math">|V |</span> 次 <code>EXTRACT-MIN</code> 操作以及至多 <span class="math">|E|</span> 次 <code>DECREASE-KEY</code> 操作），因此总时间为 <span class="math">O(V + E + V W) = O(V W + E)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-9.html#b7" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-22-3-7.html" rel="prev"><small>← 上一节</small>练习 22.3-7 解答</a><a href="clrs-sup-2-s-22-3-10.html" rel="next"><small>下一节 →</small>练习 22.3-10 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-22-3-9">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

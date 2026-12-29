@@ -2,21 +2,15 @@
 
 原版第 395 页 · [English](../en/clrs-sup-3-s-30-1-7.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[原题](clrs-30-1.md#b64)
 
-构造次数界为 10n 的多项式 $A(x)=\sum^{10n-1}_{j=0}a_{j}x^{j}$，其中 a<sub>j</sub> = 1
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
+构造次数界为 10n 的多项式 $A(x)=\sum^{10n-1}_{j=0}a_{j}x^{j}$，其中 a<sub>j</sub> = 1 的条件是 j ∈ A，否则 a<sub>j</sub> = 0。
 
-的条件是 j ∈ A，否则 a<sub>j</sub> = 0。
+<a id="b2"></a><a id="b3"></a>
 
-<a id="b2"></a>
-
-用同样的方法构造 B(x)，令 $B(x)=\sum^{10n-1}_{j=0}b_{j}x^{j}$，其中若 j ∈ B，则 b<sub>j</sub> = 1，
-
-<a id="b3"></a>
-
-否则 b<sub>j</sub> = 0。
+用同样的方法构造 B(x)，令 $B(x)=\sum^{10n-1}_{j=0}b_{j}x^{j}$，其中若 j ∈ B，则 b<sub>j</sub> = 1，否则 b<sub>j</sub> = 0。
 
 <a id="b4"></a>
 

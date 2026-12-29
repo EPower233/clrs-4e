@@ -2,6 +2,8 @@
 
 原版第 109 页 · [English](../en/clrs-sup-1-l-11-1.md) · [目录](../目录.md)
 
+[教材](clrs-11.md#b0)
+
 <a id="b0"></a>
 
 许多应用需要的动态集合只须支持字典操作 `INSERT`、`SEARCH` 和 `DELETE`。例如，编译器中的符号表。

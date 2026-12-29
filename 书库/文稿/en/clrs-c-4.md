@@ -18,7 +18,7 @@ Consider a sequence of Bernoulli trials, each with a probability <em>p</em> of s
 
 <a id="b3"></a>
 
-![Figure C.1 A geometric distribution with probability p = 1/3 of success and a probabili…](../../assets/clrs/i21982.jpg)
+![Figure C.1  Geometric distribution](../../assets/art4/i21982-en.svg)
 
 <a id="b4"></a>
 
@@ -102,7 +102,7 @@ We can compute the expectation of a random variable having a binomial distributi
 
 <a id="b21"></a>
 
-![Figure C.2 The binomial distribution b(k; 15, 1/3) resulting from n = 15 Bernoulli tria…](../../assets/clrs/i21996.jpg)
+![Figure C.2  Binomial distribution](../../assets/art4/i21996-en.svg)
 
 <a id="b22"></a>
 

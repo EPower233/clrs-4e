@@ -2,6 +2,8 @@
 
 Source pages 156–159 · [中文](../zh/clrs-sup-1-l-14-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-14-2.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>Problem:</em></strong> Given a sequence (chain) ⟨A<sub>1</sub>, A<sub>2</sub>, …, A<sub>n</sub>⟩ of n matrices, compute the product A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub> using standard matrix multiplication (not Strassen’s method) while minimizing the number of scalar multiplications.
@@ -14,15 +16,9 @@ How to parenthesize the product to minimize the number of scalar multiplications
 
 Suppose multiplying matrices A and B: C = A ⋅ B. \[The textbook has a procedure to compute C = C + A ⋅ B, but it’s easier in a lecture situation to just use C = A ⋅ B.\] The matrices must be compatible: number of columns of A equals number of rows of B. If A is p × q and B is q × r, then C is p × r and takes pqr scalar multiplications.
 
-<a id="b3"></a>
+<a id="b3"></a><a id="b4"></a>
 
-<strong><em>Example:</em></strong> A<sub>1</sub>: 10 × 100, A<sub>2</sub>: 100 × 5, A<sub>3</sub>: 5 × 50. Compute A<sub>1</sub>A<sub>2</sub>A<sub>3</sub>, which is
-
-<a id="b4"></a>
-
-$$
-10 \times  50 .
-$$
+<strong><em>Example:</em></strong> A<sub>1</sub>: 10 × 100, A<sub>2</sub>: 100 × 5, A<sub>3</sub>: 5 × 50. Compute A<sub>1</sub>A<sub>2</sub>A<sub>3</sub>, which is $10 \times  50$.
 
 <a id="b5"></a>
 

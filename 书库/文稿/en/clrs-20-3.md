@@ -2,6 +2,8 @@
 
 Source pages 736–746 · [中文](../zh/clrs-20-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-20-3.md#b0) · [Manual](clrs-sup-2-l-20-3.md#b0)
+
 参校 · 中文第 3 版 · 22.3 深度优先搜索 · 第 363 页
 
 <a id="b0"></a>
@@ -251,7 +253,7 @@ The next two sections apply the above theorems about depth-first search.
 
 <a id="b55"></a>
 
-![Figure 20.6 A directed graph for use in Exercises 20.3-2 and 20.5-2.](../../assets/clrs/i11412.jpg)
+![20.6 · Directed graph for exercises](../../assets/art4/i11412-en.svg)
 
 <a id="b56"></a>
 
@@ -265,31 +267,31 @@ The next two sections apply the above theorems about depth-first search.
 
 <strong>20.3-1</strong> Make a 3-by-3 chart with row and column labels WHITE, GRAY, and BLACK. In each cell (<em>i</em>, <em>j</em>), indicate whether, at any point during a depth-first search of a directed graph, there can be an edge from a vertex of color <em>i</em> to a vertex of color <em>j</em>. For each possible edge, indicate what edge types it can be. Make a second such chart for depth-first search of an undirected graph.
 
-[答案](clrs-sup-3-s-20-3-1.md#b0) · [手册](clrs-sup-2-s-20-3-1.md#b0)
+[Solution](clrs-sup-3-s-20-3-1.md#b0) · [Manual](clrs-sup-2-s-20-3-1.md#b0)
 
 <a id="b59"></a>
 
 <strong>20.3-2</strong> Show how depth-first search works on the graph of [Figure 20.6](clrs-20-3.md#b55). Assume that the <strong>for</strong> loop of lines 5–7 of the DFS procedure considers the vertices in alphabetical order, and assume that each adjacency list is ordered alphabetically. Show the discovery and finish times for each vertex, and show the classification of each edge.
 
-[答案](clrs-sup-3-s-20-3-2.md#b0) · [手册](clrs-sup-2-s-20-3-2.md#b0)
+[Solution](clrs-sup-3-s-20-3-2.md#b0) · [Manual](clrs-sup-2-s-20-3-2.md#b0)
 
 <a id="b60"></a>
 
 <strong>20.3-3</strong> Show the parenthesis structure of the depth-first search of [Figure 20.4](clrs-20-3.md#b14).
 
-[答案](clrs-sup-3-s-20-3-3.md#b0) · [手册](clrs-sup-2-s-20-3-3.md#b0)
+[Solution](clrs-sup-3-s-20-3-3.md#b0) · [Manual](clrs-sup-2-s-20-3-3.md#b0)
 
 <a id="b61"></a>
 
 <strong>20.3-4</strong> Show that using a single bit to store each vertex color suffices by arguing that the DFS procedure produces the same result if line 10 of DFS-VISIT is removed.
 
-[答案](clrs-sup-3-s-20-3-4.md#b0) · [手册](clrs-sup-2-s-20-3-4.md#b0)
+[Solution](clrs-sup-3-s-20-3-4.md#b0) · [Manual](clrs-sup-2-s-20-3-4.md#b0)
 
 <a id="b62"></a>
 
 <strong>20.3-5</strong> Show that in a directed graph, edge (<em>u</em>, <em>v</em>) is
 
-[答案](clrs-sup-3-s-20-3-5.md#b0) · [手册](clrs-sup-2-s-20-3-5.md#b0)
+[Solution](clrs-sup-3-s-20-3-5.md#b0) · [Manual](clrs-sup-2-s-20-3-5.md#b0)
 
 <a id="b63"></a>
 
@@ -307,46 +309,46 @@ The next two sections apply the above theorems about depth-first search.
 
 <strong>20.3-6</strong> Rewrite the procedure DFS, using a stack to eliminate recursion.
 
-[答案](clrs-sup-3-s-20-3-6.md#b0) · [手册](clrs-sup-2-s-20-3-6.md#b0)
+[Solution](clrs-sup-3-s-20-3-6.md#b0) · [Manual](clrs-sup-2-s-20-3-6.md#b0)
 
 <a id="b67"></a>
 
 <strong>20.3-7</strong> Give a counterexample to the conjecture that if a directed graph <em>G</em> contains a path from <em>u</em> to <em>v</em>, and if <em>u</em><em>.</em><em>d</em> &lt; <em>v</em><em>.</em><em>d</em> in a depth-first search of <em>G</em>, then <em>v</em> is a descendant of <em>u</em> in the depth-first forest produced.
 
-[答案](clrs-sup-3-s-20-3-7.md#b0) · [手册](clrs-sup-2-s-20-3-7.md#b0)
+[Solution](clrs-sup-3-s-20-3-7.md#b0) · [Manual](clrs-sup-2-s-20-3-7.md#b0)
 
 <a id="b68"></a>
 
 <strong>20.3-8</strong> Give a counterexample to the conjecture that if a directed graph <em>G</em> contains a path from <em>u</em> to <em>v</em>, then any depth-first search must result in <em>v</em><em>.</em><em>d</em> ≤ <em>u</em><em>.</em><em>f</em>.
 
-[答案](clrs-sup-3-s-20-3-8.md#b0) · [手册](clrs-sup-2-s-20-3-8.md#b0)
+[Solution](clrs-sup-3-s-20-3-8.md#b0) · [Manual](clrs-sup-2-s-20-3-8.md#b0)
 
 <a id="b69"></a>
 
 <strong>20.3-9</strong> Modify the pseudocode for depth-first search so that it prints out every edge in the directed graph <em>G</em>, together with its type. Show what modifications, if any, you need to make if <em>G</em> is undirected.
 
-[答案](clrs-sup-3-s-20-3-9.md#b0) · [手册](clrs-sup-2-s-20-3-9.md#b0)
+[Solution](clrs-sup-3-s-20-3-9.md#b0) · [Manual](clrs-sup-2-s-20-3-9.md#b0)
 
 <a id="b70"></a>
 
 <strong>20.3-10</strong> Explain how a vertex <em>u</em> of a directed graph can end up in a depth-first tree containing only <em>u</em>, even though <em>u</em> has both incoming and outgoing edges in <em>G</em>.
 
-[答案](clrs-sup-3-s-20-3-10.md#b0) · [手册](clrs-sup-2-s-20-3-10.md#b0)
+[Solution](clrs-sup-3-s-20-3-10.md#b0) · [Manual](clrs-sup-2-s-20-3-10.md#b0)
 
 <a id="b71"></a>
 
 <strong>20.3-11</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a connected, undirected graph. Give an <em>O</em>(<em>V</em> + <em>E</em>)-time algorithm to compute a path in <em>G</em> that traverses each edge in <em>E</em> exactly once in each direction. Describe how you can find your way out of a maze if you are given a large supply of pennies.
 
-[答案](clrs-sup-3-s-20-3-11.md#b0) · [手册](clrs-sup-2-s-20-3-11.md#b0)
+[Solution](clrs-sup-3-s-20-3-11.md#b0) · [Manual](clrs-sup-2-s-20-3-11.md#b0)
 
 <a id="b72"></a>
 
 <strong>20.3-12</strong> Show how to use a depth-first search of an undirected graph <em>G</em> to identify the connected components of <em>G</em>, so that the depth-first forest contains as many trees as <em>G</em> has connected components. More precisely, show how to modify depth-first search so that it assigns to each vertex <em>v</em> an integer label <em>v</em><em>.</em><em>cc</em> between 1 and <em>k</em>, where <em>k</em> is the number of connected components of <em>G</em>, such that <em>u</em><em>.</em><em>cc</em> = <em>v</em><em>.</em><em>cc</em> if and only if <em>u</em> and <em>v</em> belong to the same connected component.
 
-[答案](clrs-sup-3-s-20-3-12.md#b0) · [手册](clrs-sup-2-s-20-3-12.md#b0)
+[Solution](clrs-sup-3-s-20-3-12.md#b0) · [Manual](clrs-sup-2-s-20-3-12.md#b0)
 
 <a id="b73"></a>
 
 <strong>★ 20.3-13</strong> A directed graph <em>G</em> = (<em>V</em>, <em>E</em>) is <strong><em>singly connected</em></strong> if <em>u</em> ⇝ <em>v</em> implies that <em>G</em> contains at most one simple path from <em>u</em> to <em>v</em> for all vertices <em>u</em>, <em>v</em> ∈ <em>V</em>. Give an efficient algorithm to determine whether a directed graph is singly connected.
 
-[答案](clrs-sup-3-s-20-3-13.md#b0) · [手册](clrs-sup-2-s-20-3-13.md#b0)
+[Solution](clrs-sup-3-s-20-3-13.md#b0) · [Manual](clrs-sup-2-s-20-3-13.md#b0)

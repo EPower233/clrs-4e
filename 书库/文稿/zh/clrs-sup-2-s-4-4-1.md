@@ -2,6 +2,8 @@
 
 原版第 86–89 页 · [English](../en/clrs-sup-2-s-4-4-1.md) · [目录](../目录.md)
 
+[原题](clrs-4-4.md#b41)
+
 <a id="b0"></a>
 
 #### <strong><em>a.</em></strong>
@@ -50,7 +52,7 @@ $$
 
 <a id="b8"></a>
 
-![Diagram from Solution to Exercise 4.4-1](../../assets/supfig/c139.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c139-zh.svg)
 
 <a id="b9"></a>
 
@@ -88,7 +90,7 @@ $$
 
 <a id="b15"></a>
 
-![Diagram from Solution to Exercise 4.4-1](../../assets/supfig/c140.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c140-zh.svg)
 
 <a id="b16"></a>
 
@@ -128,7 +130,7 @@ $$
 
 <a id="b22"></a>
 
-![Diagram from Solution to Exercise 4.4-1](../../assets/supfig/c141.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c141-zh.svg)
 
 <a id="b23"></a>
 

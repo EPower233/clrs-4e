@@ -2,6 +2,8 @@
 
 原版第 735 页 · [English](../en/clrs-sup-2-s-35-1-2.md) · [目录](../目录.md)
 
+[原题](clrs-35-1.md#b21)
+
 <a id="b0"></a>
 
 为证明 `APPROX-VERTEX-COVER` 第 4 行选取的边集 A 构成 G 的一个极大匹配，先证明 A 构成一个匹配。

@@ -2,6 +2,8 @@
 
 Source pages 161–163 · [中文](../zh/clrs-sup-3-s-12-3.md) · [目录](../目录.md)
 
+[Question](clrs-12-problems.md#b15)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The total path length P(T) is defined as $\sum_{x\in T}d(x,T)$. Dividing both quantities by n gives the desired equation.

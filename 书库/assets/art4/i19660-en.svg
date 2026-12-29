@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="263" viewBox="0 0 684 263" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 34.15  From CLIQUE to VERTEX-COVER</title>
+<desc id="desc">The clique u, v, x, y in the left graph corresponds to the vertex cover w, z in the complement at right.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M103 39L212 39" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 39L212 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 39L103 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 39L35 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 39L212 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 39L103 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 118L103 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 118L35 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 197L103 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 197L35 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="103" cy="39" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="103" y="45.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">u</text>
+<circle cx="212" cy="39" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="212" y="45.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">v</text>
+<circle cx="284" cy="118" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="284" y="124.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">w</text>
+<circle cx="212" cy="197" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="212" y="203.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">x</text>
+<circle cx="103" cy="197" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="103" y="203.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">y</text>
+<circle cx="35" cy="118" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="35" y="124.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">z</text>
+<text x="159.5" y="242.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M467 39L648 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 39L399 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 39L648 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 118L576 197" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M467 197L399 118" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="467" cy="39" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="467" y="45.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">u</text>
+<circle cx="576" cy="39" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="576" y="45.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">v</text>
+<circle cx="648" cy="118" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="648" y="124.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">w</text>
+<circle cx="576" cy="197" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="576" y="203.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">x</text>
+<circle cx="467" cy="197" r="16" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="467" y="203.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">y</text>
+<circle cx="399" cy="118" r="16" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="399" y="124.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">z</text>
+<text x="523.5" y="242.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

@@ -26,7 +26,7 @@
 
 <a id="b5"></a>
 
-![Figure 34.4 A function f that reduces language L1 to language L2. For any input x ∈ {0,…](../../assets/clrs/i19546.jpg)
+![图 34.4  语言之间的归约](../../assets/art4/i19546-zh.svg)
 
 <a id="b6"></a>
 
@@ -122,7 +122,7 @@ $$
 
 <a id="b28"></a>
 
-![Figure 34.6 How most theoretical computer scientists view the relationships among P, NP…](../../assets/clrs/i19556.jpg)
+![图 34.6  P、NP 和 NPC](../../assets/art4/i19556-zh.svg)
 
 <a id="b29"></a>
 
@@ -154,7 +154,7 @@ $$
 
 <a id="b36"></a>
 
-(a)<br>![NOT](../../assets/audit-clrs-native/gate-not.png)
+(a)<br>![Figure 34.7 (a)  NOT gate](../../assets/art4/gate-not-en.svg)
 
 | x | ¬x |
 | --- | --- |
@@ -163,7 +163,7 @@ $$
 
 
 
-(b)<br>![AND](../../assets/audit-clrs-native/gate-and.png)
+(b)<br>![Figure 34.7 (b)  AND gate](../../assets/art4/gate-and-en.svg)
 
 | x | y | x ∧ y |
 | --- | --- | --- |
@@ -174,7 +174,7 @@ $$
 
 
 
-(c)<br>![OR](../../assets/audit-clrs-native/gate-or.png)
+(c)<br>![Figure 34.7 (c)  OR gate](../../assets/art4/gate-or-en.svg)
 
 | x | y | x ∨ y |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ $$
 
 <a id="b43"></a>
 
-![Figure 34.8 Two instances of the circuit-satisfiability problem. (a) The assignment 〈x1…](../../assets/clrs/i19568.jpg)
+![图 34.8  两个电路可满足性实例](../../assets/art4/i19568-zh.svg)
 
 <a id="b44"></a>
 

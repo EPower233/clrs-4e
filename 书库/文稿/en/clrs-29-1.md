@@ -168,7 +168,7 @@ In two dimensions, you can optimize via a graphical procedure. The set of points
 
 <a id="b30"></a>
 
-![Figure 29.2 (a) The linear program given in (29.18)–(29.21). Each constraint is represe…](../../assets/clrs/i16388.jpg)
+![Figure 29.2 · Feasible region and objective values](../../assets/art4/i16388-en.svg)
 
 <a id="b31"></a>
 

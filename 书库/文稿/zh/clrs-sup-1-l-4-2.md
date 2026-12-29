@@ -2,6 +2,8 @@
 
 原版第 42–46 页 · [English](../en/clrs-sup-1-l-4-2.md) · [目录](../目录.md)
 
+[教材](clrs-4-1.md#b0)
+
 <a id="b0"></a>
 
 <strong>输入：</strong> 三个 n × n 矩阵（方阵）A = (a<sub>ij</sub>)、B = (b<sub>ij</sub>) 和 C = (c<sub>ij</sub>)。

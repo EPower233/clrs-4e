@@ -2,6 +2,8 @@
 
 Source pages 267–268 · [中文](../zh/clrs-sup-1-l-24-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-24-3.md#b0)
+
 <a id="b0"></a>
 
 Example of a problem that can be solved by turning it into a flow problem.

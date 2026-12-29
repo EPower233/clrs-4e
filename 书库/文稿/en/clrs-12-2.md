@@ -2,6 +2,8 @@
 
 Source pages 423–429 · [中文](../zh/clrs-12-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-12-3.md#b0) · [Manual](clrs-sup-2-l-12-3.md#b0)
+
 参校 · 中文第 3 版 · 12.2 查询二叉搜索树 · 第 177 页
 
 <a id="b0"></a>
@@ -44,7 +46,7 @@ The TREE-SEARCH procedure begins its search at the root and traces a simple path
 
 <a id="b6"></a>
 
-![Figure 12.2 Queries on a binary search tree. Nodes and paths followed in each query are…](../../assets/clrs/i7018.jpg)
+![Figure 12.2 · Queries on a binary search tree](../../assets/art4/i7018-en.svg)
 
 <a id="b7"></a>
 
@@ -142,7 +144,7 @@ The dynamic-set operations SEARCH, MINIMUM, MAXIMUM, SUCCESSOR, and PREDECESSOR 
 
 <strong>12.2-1</strong> You are searching for the number 363 in a binary search tree containing numbers between 1 and 1000. Which of the following sequences <em>cannot</em> be the sequence of nodes examined?
 
-[答案](clrs-sup-3-s-12-2-1.md#b0) · [手册](clrs-sup-2-s-12-2-1.md#b0)
+[Solution](clrs-sup-3-s-12-2-1.md#b0) · [Manual](clrs-sup-2-s-12-2-1.md#b0)
 
 <a id="b26"></a>
 
@@ -168,46 +170,46 @@ The dynamic-set operations SEARCH, MINIMUM, MAXIMUM, SUCCESSOR, and PREDECESSOR 
 
 <strong>12.2-2</strong> Write recursive versions of TREE-MINIMUM and TREE-MAXIMUM.
 
-[答案](clrs-sup-3-s-12-2-2.md#b0) · [手册](clrs-sup-2-s-12-2-2.md#b0)
+[Solution](clrs-sup-3-s-12-2-2.md#b0) · [Manual](clrs-sup-2-s-12-2-2.md#b0)
 
 <a id="b32"></a>
 
 <strong>12.2-3</strong> Write the TREE-PREDECESSOR procedure.
 
-[答案](clrs-sup-3-s-12-2-3.md#b0) · [手册](clrs-sup-2-s-12-2-3.md#b0)
+[Solution](clrs-sup-3-s-12-2-3.md#b0) · [Manual](clrs-sup-2-s-12-2-3.md#b0)
 
 <a id="b33"></a>
 
 <strong>12.2-4</strong> Professor Kilmer claims to have discovered a remarkable property of binary search trees. Suppose that the search for key <em>k</em> in a binary search tree ends up at a leaf. Consider three sets: <em>A</em>, the keys to the left of the search path; <em>B</em>, the keys on the search path; and <em>C</em>, the keys to the right of the search path. Professor Kilmer claims that any three keys <em>a</em> ∈ <em>A</em>, <em>b</em> ∈ <em>B</em>, and <em>c</em> ∈ <em>C</em> must satisfy <em>a</em> ≤ <em>b</em> ≤ <em>c</em>. Give a smallest possible counterexample to the professor’s claim.
 
-[答案](clrs-sup-3-s-12-2-4.md#b0) · [手册](clrs-sup-2-s-12-2-4.md#b0)
+[Solution](clrs-sup-3-s-12-2-4.md#b0) · [Manual](clrs-sup-2-s-12-2-4.md#b0)
 
 <a id="b34"></a>
 
 <strong>12.2-5</strong> Show that if a node in a binary search tree has two children, then its successor has no left child and its predecessor has no right child.
 
-[答案](clrs-sup-3-s-12-2-5.md#b0) · [手册](clrs-sup-2-s-12-2-5.md#b0)
+[Solution](clrs-sup-3-s-12-2-5.md#b0) · [Manual](clrs-sup-2-s-12-2-5.md#b0)
 
 <a id="b35"></a>
 
 <strong>12.2-6</strong> Consider a binary search tree <em>T</em> whose keys are distinct. Show that if the right subtree of a node <em>x</em> in <em>T</em> is empty and <em>x</em> has a successor <em>y</em>, then <em>y</em> is the lowest ancestor of <em>x</em> whose left child is also an ancestor of <em>x</em>. (Recall that every node is its own ancestor.)
 
-[答案](clrs-sup-3-s-12-2-6.md#b0) · [手册](clrs-sup-2-s-12-2-6.md#b0)
+[Solution](clrs-sup-3-s-12-2-6.md#b0) · [Manual](clrs-sup-2-s-12-2-6.md#b0)
 
 <a id="b36"></a>
 
 <strong>12.2-7</strong> An alternative method of performing an inorder tree walk of an <em>n</em>-node binary search tree finds the minimum element in the tree by calling TREE-MINIMUM and then making <em>n</em> − 1 calls to TREE-SUCCESSOR. Prove that this algorithm runs in Θ(<em>n</em>) time.
 
-[答案](clrs-sup-3-s-12-2-7.md#b0) · [手册](clrs-sup-2-s-12-2-7.md#b0)
+[Solution](clrs-sup-3-s-12-2-7.md#b0) · [Manual](clrs-sup-2-s-12-2-7.md#b0)
 
 <a id="b37"></a>
 
 <strong>12.2-8</strong> Prove that no matter what node you start at in a height-<em>h</em> binary search tree, <em>k</em> successive calls to TREE-SUCCESSOR take <em>O</em>(<em>k</em> + <em>h</em>) time.
 
-[答案](clrs-sup-3-s-12-2-8.md#b0) · [手册](clrs-sup-2-s-12-2-8.md#b0)
+[Solution](clrs-sup-3-s-12-2-8.md#b0) · [Manual](clrs-sup-2-s-12-2-8.md#b0)
 
 <a id="b38"></a>
 
 <strong>12.2-9</strong> Let <em>T</em> be a binary search tree whose keys are distinct, let <em>x</em> be a leaf node, and let <em>y</em> be its parent. Show that <em>y</em><em>.</em><em>key</em> is either the smallest key in <em>T</em> larger than <em>x</em><em>.</em><em>key</em> or the largest key in <em>T</em> smaller than <em>x</em><em>.</em><em>key</em>.
 
-[答案](clrs-sup-3-s-12-2-9.md#b0) · [手册](clrs-sup-2-s-12-2-9.md#b0)
+[Solution](clrs-sup-3-s-12-2-9.md#b0) · [Manual](clrs-sup-2-s-12-2-9.md#b0)

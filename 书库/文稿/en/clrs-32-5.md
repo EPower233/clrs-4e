@@ -2,6 +2,8 @@
 
 Source pages 1270–1283 · [中文](../zh/clrs-32-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-32-5.md#b0) · [Manual](clrs-sup-2-l-32-5.md#b0)
+
 <a id="b0"></a>
 
 The algorithms we have seen thus far in this chapter can efficiently find all occurrences of a pattern in a text. That is, however, all they can do. This section presents a different approach—suffix arrays—with which you can find all occurrences of a pattern in a text, but also quite a bit more. A suffix array won’t find all occurrences of a pattern as quickly as, say, the Knuth-Morris-Pratt algorithm, but its additional flexibility makes it well worth studying.
@@ -379,19 +381,19 @@ Then show the <em>LCP</em> array after each iteration of the <strong>for</strong
 
 <strong>32.5-2</strong> For some inputs, the COMPUTE-SUFFIX-ARRAY procedure can produce the correct result with fewer than ⌈lg <em>n</em>⌉ – 1 iterations of the <strong>while</strong> loop of lines 10–19. Modify COMPUTE-SUFFIX-ARRAY (and, if necessary, MAKE-RANKS) so that the procedure can stop before making all ⌈lg <em>n</em>⌉ – 1 iterations in some cases. Describe an input that allows the procedure to make <em>O</em>(1) iterations. Describe an input that forces the procedure to make the maximum number of iterations.
 
-[答案](clrs-sup-3-s-32-5-2.md#b0) · [手册](clrs-sup-2-s-32-5-2.md#b0)
+[Solution](clrs-sup-3-s-32-5-2.md#b0) · [Manual](clrs-sup-2-s-32-5-2.md#b0)
 
 <a id="b53"></a>
 
 <strong>32.5-3</strong> Given two texts, <em>T</em><sub>1</sub> of length <em>n</em><sub>1</sub> and <em>T</em><sub>2</sub> of length <em>n</em><sub>2</sub>, show how to use the suffix array and longest common prefix array to find all of the <strong><em>longest common substrings</em></strong>, that is, the longest substrings that appear in both <em>T</em><sub>1</sub> and <em>T</em><sub>2</sub>. Your algorithm should run in <em>O</em>(<em>n</em> lg <em>n</em> + <em>kl</em>) time, where <em>n</em> = <em>n</em><sub>1</sub> + <em>n</em><sub>2</sub> and there are <em>k</em> such longest substrings, each with length <em>l</em>.
 
-[答案](clrs-sup-3-s-32-5-3.md#b0) · [手册](clrs-sup-2-s-32-5-3.md#b0)
+[Solution](clrs-sup-3-s-32-5-3.md#b0) · [Manual](clrs-sup-2-s-32-5-3.md#b0)
 
 <a id="b54"></a>
 
 <strong>32.5-4</strong> Professor Markram proposes the following method to find the longest palindromes in a string <em>T</em>\[1:<em>n</em>\] by using its suffix array and LCP array. (Recall from [Problem 14-2](clrs-14-problems.md#b2) that a palindrome is a nonempty string that reads the same forward and backward.)
 
-[答案](clrs-sup-3-s-32-5-4.md#b0) · [手册](clrs-sup-2-s-32-5-4.md#b0)
+[Solution](clrs-sup-3-s-32-5-4.md#b0) · [Manual](clrs-sup-2-s-32-5-4.md#b0)
 
 <a id="b55"></a>
 

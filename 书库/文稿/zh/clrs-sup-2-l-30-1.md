@@ -2,6 +2,8 @@
 
 原版第 677–678 页 · [English](../en/clrs-sup-2-l-30-1.md) · [目录](../目录.md)
 
+[教材](clrs-30.md#b0)
+
 <a id="b0"></a>
 
 ### 本章提纲
@@ -70,13 +72,9 @@
 
 多项式加法：若 A(x) 和 B(x) 都是次数界为 n 的多项式，则它们的和也是一个次数界为 n 的多项式 C(x)，且对所在域中的所有 x 都有 C(x) = A(x) + B(x)。
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a>
 
-若 $A(x)=\sum^{n-1}_{j=0}a_{j}x^{j}$ 且 $B(x)=\sum^{n-1}_{j=0}b_{j}x^{j}$，则 $C(x)=\sum^{n-1}_{j=0}c_{j}x^{j}$，其中
-
-<a id="b18"></a>
-
-对 j = 0, 1, …, n − 1，有 c<sub>j</sub> = a<sub>j</sub> + b<sub>j</sub>。
+若 $A(x)=\sum^{n-1}_{j=0}a_{j}x^{j}$ 且 $B(x)=\sum^{n-1}_{j=0}b_{j}x^{j}$，则 $C(x)=\sum^{n-1}_{j=0}c_{j}x^{j}$，其中对 j = 0, 1, …, n − 1，有 c<sub>j</sub> = a<sub>j</sub> + b<sub>j</sub>。
 
 <a id="b19"></a>
 

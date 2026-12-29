@@ -2,6 +2,8 @@
 
 Source pages 215–217 · [中文](../zh/clrs-sup-2-s-9-4.md) · [目录](../目录.md)
 
+[Question](clrs-9-problems.md#b24)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Our algorithm relies on a particular property of `SELECT`: that not only does it return the ith smallest element, but that it also partitions the input array so that the first i positions contain the i smallest elements (though not necessarily in sorted order). To see that `SELECT` has this property, observe that there are only two ways in which returns a value: in lines 7 and 21. If `SELECT` returns in line 7, it has placed the i − 1 smallest elements into A\[1: i − 1\], in order, and then placed the ith smallest element into A\[i\]. If `SELECT` returns in line 21, then lines 1–10 placed the n mod 5 smallest elements into the beginning positions of A, and the prior calls to `PARTITION-AROUND` have placed the remaining elements smaller than A\[q\] into positions before A\[q\].

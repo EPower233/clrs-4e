@@ -2,6 +2,8 @@
 
 Source pages 404–405 · [中文](../zh/clrs-sup-2-s-15-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-15-2.md#b38)
+
 <a id="b0"></a>
 
 A simple greedy algorithm solves the problem. The following procedure takes as input a set P = {x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub>} of points on the real line and returns a set S, which is the smallest set of unit-length closed intervals that contains all the points in P. Because P is a set, we assume that the x<sub>i</sub> values are unique.

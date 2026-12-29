@@ -2,6 +2,8 @@
 
 Source pages 351–353 · [中文](../zh/clrs-sup-3-s-24-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b31)
+
 <a id="b0"></a>
 
 We show that, given any flow f′ in the flow network G = (V, E), we can construct a flow f as stated in the exercise. The result will follow when f′ is a maximum flow. The idea is that even if there is a path from s to the strongly connected component of u, no flow can enter the component, since the flow has no path to reach t. Thus, all the flow inside the strongly connected component must be cyclic, which can be made zero without affecting the net value of the flow.
@@ -90,15 +92,9 @@ $$
 
 We note that f satisfies the requirements of the exercise. We now prove that f also satisfies the requirements of a flow function.
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
-The capacity constraint is satisfied, since whenever f(u, v) = f′(u, v), we have f(u, v) = f′(u, v) ≤ c(u, v) and whenever f(u, v) = 0, we have f(u, v) = 0 ≤
-
-<a id="b20"></a>
-
-$$
-c(u,\allowbreak  v) .
-$$
+The capacity constraint is satisfied, since whenever f(u, v) = f′(u, v), we have f(u, v) = f′(u, v) ≤ c(u, v) and whenever f(u, v) = 0, we have $f(u,v)=0\le c(u,v)$.
 
 <a id="b21"></a>
 

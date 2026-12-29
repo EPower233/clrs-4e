@@ -2,6 +2,8 @@
 
 Source page 209 · [中文](../zh/clrs-sup-2-s-9-3-8.md) · [目录](../目录.md)
 
+[Question](clrs-9-3.md#b43)
+
 <a id="b0"></a>
 
 To find the k quantiles of an n-element set, take advantage of the `SELECT` procedure’s property that it partitions the elements into those less than and those greater than the order statistic it finds.

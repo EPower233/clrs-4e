@@ -2,6 +2,8 @@
 
 原版第 122–124 页 · [English](../en/clrs-sup-2-s-5-1.md) · [目录](../目录.md)
 
+[原题](clrs-5-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 为确定执行 n 次 `INCREMENT` 操作后计数器所表示的值的期望，我们定义以下随机变量：
@@ -20,15 +22,13 @@ a. 为确定执行 n 次 `INCREMENT` 操作后计数器所表示的值的期望�
 
 <a id="b4"></a>
 
-E \[V<sub>n</sub>\] = E \[X<sub>1</sub> + X<sub>2</sub> + ⋯ + X<sub>n</sub>\] = E \[X<sub>1</sub>\] + E \[X<sub>2</sub>\] + ⋯ + E \[X<sub>n</sub>\].
+$$
+\begin{aligned}\mathrm E[V_n]&=\mathrm E[X_1+X_2+\cdots+X_n]\\&=\mathrm E[X_1]+\mathrm E[X_2]+\cdots+\mathrm E[X_n].\end{aligned}
+$$
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-我们将说明对 j = 1, 2, …, n 有 E \[X<sub>j</sub>\] = 1，从而证明
-
-<a id="b6"></a>
-
-E \[V<sub>n</sub>\] = n.
+我们将说明对 j = 1, 2, …, n 有 E \[X<sub>j</sub>\] = 1，从而证明 $\mathrm E[V_n]=n$。
 
 <a id="b7"></a>
 
@@ -38,24 +38,10 @@ E \[V<sub>n</sub>\] = n.
 
 1\. 假设在第 j 次 `INCREMENT` 操作开始时，计数器中存储的值为 i，表示 n<sub>i</sub>。如果这次 `INCREMENT` 操作使计数器递增，那么它所表示的值就增加 n<sub>i +1</sub> − n<sub>i</sub>。计数器递增的概率为 1/(n<sub>i +1</sub> − n<sub>i</sub>)，因此
 
-<a id="b9"></a>
-
-E \[X<sub>j</sub>\] = (0 ⋅ Pr { 计数器不递增})
-
-<a id="b10"></a>
-
-\+ ((n<sub>i +1</sub> − n<sub>i</sub>) ⋅ Pr { 计数器递增})
-
-<a id="b11"></a>
+<a id="b9"></a><a id="b10"></a><a id="b11"></a><a id="b12"></a>
 
 $$
-=\left(0\cdot\left(1-\frac1{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac1{n_{i+1}-n_i}\right)
-$$
-
-<a id="b12"></a>
-
-$$
-= 1,\allowbreak
+\begin{aligned}\mathrm E[X_j]&=0\cdot\Pr\{\text{计数器不递增}\}\\&\quad+(n_{i+1}-n_i)\cdot\Pr\{\text{计数器递增}\}\\&=0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\\&\quad+(n_{i+1}-n_i)\cdot\frac1{n_{i+1}-n_i}\\&=1,\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -78,11 +64,19 @@ $$
 
 <a id="b17"></a>
 
-- Pr {X<sub>j</sub> = 0 | C<sub>j</sub> = i} = 1 − 1/(n<sub>i +1</sub> − n<sub>i</sub>),
+•
+
+$$
+\Pr\{X_j=0\mid C_j=i\}=1-\frac1{n_{i+1}-n_i},
+$$
 
 <a id="b18"></a>
 
-- Pr {X<sub>j</sub> = n<sub>i +1</sub> − n<sub>i</sub> | C<sub>j</sub> = i} = 1/(n<sub>i +1</sub> − n<sub>i</sub>)，并且
+•
+
+$$
+\Pr\{X_j=n_{i+1}-n_i\mid C_j=i\}=\frac1{n_{i+1}-n_i},\text{并且}
+$$
 
 <a id="b19"></a>
 
@@ -92,16 +86,10 @@ $$
 
 因此，
 
-<a id="b21"></a>
+<a id="b21"></a><a id="b22"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X_j\mid C_j=i]&=\sum_k k\cdot\Pr\{X_j=k\mid C_j=i\}\\&=\left(0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac{1}{n_{i+1}-n_i}\right)\end{aligned}
-$$
-
-<a id="b22"></a>
-
-$$
-= 1.
+\begin{aligned}\mathrm{E}[X_j\mid C_j=i]&=\sum_k k\cdot\Pr\{X_j=k\mid C_j=i\}\\&=\left(0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac{1}{n_{i+1}-n_i}\right)\\&= 1.\end{aligned}
 $$
 
 <a id="b23"></a>
@@ -118,16 +106,10 @@ $$
 
 可得
 
-<a id="b26"></a>
+<a id="b26"></a><a id="b27"></a>
 
 $$
-\mathrm{E}[X_{j}]=\sum^{2^{b}-1}_{i=0}1\cdot\Pr\{C_{j}=i\}
-$$
-
-<a id="b27"></a>
-
-$$
-= 1.
+\begin{aligned}\mathrm{E}[X_{j}]&=\sum^{2^{b}-1}_{i=0}1\cdot\Pr\{C_{j}=i\}\\&= 1.\end{aligned}
 $$
 
 <a id="b28"></a>

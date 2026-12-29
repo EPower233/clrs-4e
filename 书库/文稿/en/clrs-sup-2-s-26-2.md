@@ -2,6 +2,8 @@
 
 Source pages 670–671 · [中文](../zh/clrs-sup-2-s-26-2.md) · [目录](../目录.md)
 
+[Question](clrs-26-problems.md#b9)
+
 <a id="b0"></a>
 
 ```

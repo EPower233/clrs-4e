@@ -2,6 +2,8 @@
 
 原版第 372–373 页 · [English](../en/clrs-sup-3-s-24-6.md) · [目录](../目录.md)
 
+[原题](clrs-24-problems.md#b34)
+
 <a id="b0"></a>
 
 a. 先对 `INITIALIZE-SINGLE-SOURCE` 和 `RELAX` 过程做如下简单修改：
@@ -67,12 +69,12 @@ $$
 
 <a id="b9"></a>
 
-令 r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|，则 r<sub>i +1</sub> ≤ r<sub>i</sub>(1 − 1/ |E|) 且 r<sub>0</sub> = |f<sup>∗</sup>|。从 f<sub>0</sub> 开始迭代使用此公式，得到 r<sub>i</sub> ≤ r<sub>0</sub>(1 − 1/ |E|)<sup>i</sup>，因此 |f<sup>∗</sup>| − |f<sub>i</sub>| ≤
+令 r<sub>i</sub> = |f<sup>∗</sup>| − |f<sub>i</sub>|，则 r<sub>i +1</sub> ≤ r<sub>i</sub>(1 − 1/ |E|) 且 r<sub>0</sub> = |f<sup>∗</sup>|。从 f<sub>0</sub> 开始迭代使用此公式，得到 r<sub>i</sub> ≤ r<sub>0</sub>(1 − 1/ |E|)<sup>i</sup>，因此
 
 <a id="b10"></a>
 
 $$
-|f^{∗}|\left(1 - \frac{1}{|E|}\right)^{i} .
+|f^{\ast}|-|f_i|\le |f^{\ast}|\left(1-\frac{1}{|E|}\right)^i.
 $$
 
 <a id="b11"></a>
@@ -89,16 +91,10 @@ $$
 
 f. 令 i = |E| ln |f<sup>∗</sup>|，得到
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
 $$
-\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-\frac{|E|\ln |f^{\ast}|}{|E|}}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot\frac{1}{|f^{\ast}|}\end{aligned}
-$$
-
-<a id="b15"></a>
-
-$$
-= 1.
+\begin{aligned}|f^{\ast}|-|f_{|E|\ln |f^{\ast}|}|&<|f^{\ast}|e^{-\frac{|E|\ln |f^{\ast}|}{|E|}}\\&=|f^{\ast}|e^{-\ln |f^{\ast}|}\\&=|f^{\ast}|\cdot\frac{1}{|f^{\ast}|}\\&= 1.\end{aligned}
 $$
 
 <a id="b16"></a>

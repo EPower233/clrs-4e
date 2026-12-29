@@ -2,6 +2,8 @@
 
 Source page 140 · [中文](../zh/clrs-sup-2-s-6-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-6-3.md#b18)
+
 <a id="b0"></a>
 
 For 0 ≤ h ≤ ⌈lg n⌉, we have

@@ -18,7 +18,7 @@ In an <strong><em>undirected graph</em></strong> <em>G</em> = (<em>V</em>, <em>E
 
 <a id="b3"></a>
 
-![Figure B.2 Directed and undirected graphs. (a) A directed graph G = (V, E), where V = {…](../../assets/clrs/i21406.jpg)
+![Figure B.2  Directed, undirected, and induced graphs](../../assets/art4/i21406-en.svg)
 
 <a id="b4"></a>
 
@@ -76,7 +76,7 @@ Given an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>), the <strong><em
 
 <a id="b17"></a>
 
-![Figure B.3 (a) A pair of isomorphic graphs. The vertices of the top graph are mapped to…](../../assets/clrs/i21433.jpg)
+![Figure B.3  Graph isomorphism](../../assets/art4/i21433-en.svg)
 
 <a id="b18"></a>
 

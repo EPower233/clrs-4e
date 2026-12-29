@@ -2,6 +2,8 @@
 
 Source page 536 · [中文](../zh/clrs-sup-2-s-21-1-7.md) · [目录](../目录.md)
 
+[Question](clrs-21-1.md#b38)
+
 <a id="b0"></a>
 
 Let A ⊆ E be a minimum-weight set of edges that connects all the vertices, but is not a tree. Then, A contains a cycle. Choose some edge e on the cycle and consider the set A′ = A − {e}. Since w(e) &gt; 0, we have w(A′) &lt; w(A). But A′ still connects all the vertices and has weight less than A, contradicting the assumption that A is a minimum-weight set of edges that connects all the vertices.

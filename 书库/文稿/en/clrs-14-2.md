@@ -2,6 +2,8 @@
 
 Source pages 495–506 · [中文](../zh/clrs-14-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-14-3.md#b0) · [Manual](clrs-sup-2-l-14-3.md#b0)
+
 参校 · 中文第 3 版 · 15.2 矩阵链乘法 · 第 224 页
 
 <a id="b0"></a>
@@ -259,31 +261,31 @@ PRINT-OPTIMAL-PARENS(s, i, j)
 
 <strong>14.2-1</strong> Find an optimal parenthesization of a matrix-chain product whose sequence of dimensions is 〈5, 10, 3, 12, 5, 50, 6〉.
 
-[答案](clrs-sup-3-s-14-2-1.md#b0) · [手册](clrs-sup-2-s-14-2-1.md#b0)
+[Solution](clrs-sup-3-s-14-2-1.md#b0) · [Manual](clrs-sup-2-s-14-2-1.md#b0)
 
 <a id="b52"></a>
 
 <strong>14.2-2</strong> Give a recursive algorithm MATRIX-CHAIN-MULTIPLY(<em>A</em>, <em>s</em>, <em>i</em>, <em>j</em>) that actually performs the optimal matrix-chain multiplication, given the sequence of matrices 〈<em>A</em><sub>1</sub>, <em>A</em><sub>2</sub>, …, <em>A</em><sub><em>n</em></sub>〉, the <em>s</em> table computed by MATRIX-CHAIN-ORDER, and the indices <em>i</em> and <em>j</em>. (The initial call is MATRIX-CHAIN-MULTIPLY(<em>A</em>, <em>s</em>, 1, <em>n</em>).) Assume that the call RECTANGULAR-MATRIX-MULTIPLY(<em>A</em>, <em>B</em>) returns the product of matrices <em>A</em> and <em>B</em>.
 
-[答案](clrs-sup-3-s-14-2-2.md#b0) · [手册](clrs-sup-2-s-14-2-2.md#b0)
+[Solution](clrs-sup-3-s-14-2-2.md#b0) · [Manual](clrs-sup-2-s-14-2-2.md#b0)
 
 <a id="b53"></a>
 
 <strong>14.2-3</strong> Use the substitution method to show that the solution to the recurrence (14.6) is Ω(2<sup><em>n</em></sup>).
 
-[答案](clrs-sup-3-s-14-2-3.md#b0) · [手册](clrs-sup-2-s-14-2-3.md#b0)
+[Solution](clrs-sup-3-s-14-2-3.md#b0) · [Manual](clrs-sup-2-s-14-2-3.md#b0)
 
 <a id="b54"></a>
 
 <strong>14.2-4</strong> Describe the subproblem graph for matrix-chain multiplication with an input chain of length <em>n</em>. How many vertices does it have? How many edges does it have, and which edges are they?
 
-[答案](clrs-sup-3-s-14-2-4.md#b0) · [手册](clrs-sup-2-s-14-2-4.md#b0)
+[Solution](clrs-sup-3-s-14-2-4.md#b0) · [Manual](clrs-sup-2-s-14-2-4.md#b0)
 
 <a id="b55"></a>
 
 <strong>14.2-5</strong> Let <em>R</em>(<em>i</em>, <em>j</em>) be the number of times that table entry <em>m</em>\[<em>i</em>, <em>j</em>\] is referenced while computing other table entries in a call of MATRIX-CHAIN-ORDER. Show that the total number of references for the entire table is
 
-[答案](clrs-sup-3-s-14-2-5.md#b0) · [手册](clrs-sup-2-s-14-2-5.md#b0)
+[Solution](clrs-sup-3-s-14-2-5.md#b0) · [Manual](clrs-sup-2-s-14-2-5.md#b0)
 
 <a id="b56"></a>
 
@@ -299,4 +301,4 @@ $$
 
 <strong>14.2-6</strong> Show that a full parenthesization of an <em>n</em>-element expression has exactly <em>n</em> − 1 pairs of parentheses.
 
-[答案](clrs-sup-3-s-14-2-6.md#b0) · [手册](clrs-sup-2-s-14-2-6.md#b0)
+[Solution](clrs-sup-3-s-14-2-6.md#b0) · [Manual](clrs-sup-2-s-14-2-6.md#b0)

@@ -2,6 +2,8 @@
 
 原版第 73–75 页 · [English](../en/clrs-sup-1-l-7-2.md) · [目录](../目录.md)
 
+[教材](clrs-7-1.md#b0)
+
 <a id="b0"></a>
 
 快速排序基于分治法的三个步骤。
@@ -101,7 +103,7 @@ PARTITION(A, p, r)
 
 <a id="b20"></a>
 
-![Diagram from Description of quicksort](../../assets/supfig/c018.svg)
+![数组划分及各个子区间](../../assets/supfig/c018-zh.svg)
 
 <a id="b21"></a>
 

@@ -2,6 +2,8 @@
 
 Source page 219 · [中文](../zh/clrs-sup-3-s-15-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-15-1.md#b43)
+
 <a id="b0"></a>
 
 - For the approach of selecting the activity of least duration from those that are compatible with previously selected activities:

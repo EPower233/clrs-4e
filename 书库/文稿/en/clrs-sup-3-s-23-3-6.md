@@ -2,6 +2,8 @@
 
 Source page 347 · [中文](../zh/clrs-sup-3-s-23-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-23-3.md#b35)
+
 <a id="b0"></a>
 
 Let G = (V, E), where V = {s, u}, E = {(u, s)}, and w(u, s) = 0. There is only one edge, and it enters s. Running Bellman-Ford from s gives h(s) = δ(s, s) = 0 and h(u) = δ(s, u) = ∞. Reweighting produces ŵ(u, s) = 0 + ∞ − 0 = ∞.

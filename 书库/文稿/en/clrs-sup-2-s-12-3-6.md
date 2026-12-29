@@ -2,6 +2,8 @@
 
 Source pages 287–289 · [中文](../zh/clrs-sup-2-s-12-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-12-3.md#b36)
+
 <a id="b0"></a>
 
 When using the <em>succ</em> attribute instead of the p attribute, the pseudocode for `TREE-SEARCH`, `TREE-MINIMUM`, and `TREE-MAXIMUM` does not change, but the pseudocode for all other procedures in the chapter must be updated. Because many of the procedures need to access the root of the binary search tree, we include it as a parameter.

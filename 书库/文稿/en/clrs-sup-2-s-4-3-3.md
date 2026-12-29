@@ -2,6 +2,8 @@
 
 Source pages 85–86 · [中文](../zh/clrs-sup-2-s-4-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-4-3.md#b52)
+
 <a id="b0"></a>
 
 For the recurrence T(n) = 2T(n − 1) + 1, if we use the guess that T(n) ≤ c2<sup>n</sup>, the proof will fail:

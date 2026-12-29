@@ -2,6 +2,8 @@
 
 Source page 96 · [中文](../zh/clrs-sup-3-s-7-4.md) · [目录](../目录.md)
 
+[Question](clrs-7-problems.md#b32)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> We first demonstrate that we always have p ≤ r in line 1, so that if line 2 executes, then the greater element moves to a higher index. In the initial call, n ≥ 1, so that p = 1 ≤ n = r. Now, consider any recursive call. Recursive calls occur only if line 3 finds that p + 1 &lt; r, so that the subarray A\[p: r\] has r − p + 1 ≥ 3 elements. The value of k computed in line 4 is at least 1 and at most (r − p + 1)/3 and so we have that p &lt; r − k in lines 5 and 7 and that p + k &lt; r in line 6. Therefore, all three recursive calls have the second parameter strictly less than the third parameter.

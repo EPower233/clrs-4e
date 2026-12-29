@@ -2,6 +2,8 @@
 
 原版第 456 页 · [English](../en/clrs-sup-2-s-17-2-1.md) · [目录](../目录.md)
 
+[原题](clrs-17-2.md#b21)
+
 <a id="b0"></a>
 
 将各结点存放在一个按键排序的双向链表中，并维护分别指向具有最小值和最大值的结点的指针。这样，`MINIMUM`、`MAXIMUM`、`SUCCESSOR` 和 `PREDECESSOR` 这几种查询各需 O(1) 时间。由于旋转不影响结点中的键值，无须修改旋转代码。因此，也无须修改 `RB-INSERT-FIXUP` 和 `RB-DELETE-FIXUP` 过程。

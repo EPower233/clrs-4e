@@ -14,7 +14,7 @@
 
 <a id="b2"></a>
 
-![Figure 20.10 The articulation points, bridges, and biconnected components of a connecte…](../../assets/clrs/i11463.jpg)
+![20.10 · 割点、桥和双连通分量](../../assets/art4/i11463-zh.svg)
 
 <a id="b3"></a>
 

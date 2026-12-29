@@ -2,6 +2,8 @@
 
 Source pages 368–369 · [中文](../zh/clrs-11.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-1.md#b0) · [Manual](clrs-sup-2-l-11-1.md#b0)
+
 参校 · 中文第 3 版 · 第11章 散列表 · 第 156 页
 
 <a id="b0"></a>

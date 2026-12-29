@@ -2,6 +2,8 @@
 
 原版第 319 页 · [English](../en/clrs-sup-3-s-22-1-5.md) · [目录](../目录.md)
 
+[原题](clrs-22-1.md#b33)
+
 <a id="b0"></a>
 
 第 3–4 行和第 5–7 行的 <strong>for</strong> 循环都遍历所有边，因此各自都需要 O(E) 时间来遍历全部 |E| 条边。于是第 2–4 行的 <strong>for</strong> 循环的运行时间为 O(VE)。

@@ -1,9 +1,7 @@
+@import url("./listings.css");
+
 /* KaTeX math typography, one-page fit tables, and crisp SVG/dark-mode presentation. */
 
-/* Prevent KaTeX hidden MathML / wide sub-boxes from widening document viewport */
-#flow {
-  overflow-x: clip;
-}
 
 :is(#flow,.preview-body) [data-tex] .katex {
   position: relative;
@@ -267,27 +265,16 @@
   font-size: 0.94em;
 }
 
-/* Crisp SVG diagrams (redrawn with svg-diagram skill & vector artwork) */
-#flow .k-figure .cell img.vector-art {
-  background: #ffffff;
-  border-radius: 8px;
-}
-
-html.dark #flow .k-figure .cell img.vector-art,
-:root[data-tone=dark] #flow .k-figure .cell img.vector-art {
-  background: #f8fafc;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  filter: brightness(0.95);
-}
-
-html.dark #flow .k-figure .cell img.paper.vector-art,
-:root[data-tone=dark] #flow .k-figure .cell img.paper.vector-art {
-  background: #ffffff;
-  padding: 6px 8px;
-  filter: invert(0.92) hue-rotate(180deg);
-  mix-blend-mode: screen;
+/* SVGs define their own dark palette. Embedded documents inherit the
+   reader's explicit paper choice, even inside the full-screen viewer. */
+@media screen {
+  :root[data-tone] :is(#flow,#media,#modal) img[src$=".svg"] {
+    color-scheme: light;
+    background: transparent;
+    filter: none;
+    mix-blend-mode: normal;
+  }
+  :root[data-tone=dark] :is(#flow,#media,#modal) img[src$=".svg"] { color-scheme: dark }
 }
 
 /* Ensure figure captions sit nicely with diagrams */
@@ -617,4 +604,31 @@ html.dark #flow .k-figure .cell img.paper.vector-art,
 }
 :is(#flow,.preview-body) .k-math .cell .eq-why [data-tex] {
   cursor: pointer;
+}
+
+/* Short data tables attached to a plate should leave room for both copy
+   buttons on the same line, including at a 320px viewport. */
+@media screen and (max-width:460px) {
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools {
+    padding-inline:0;
+    column-gap:.16rem;
+  }
+  #flow .row.k-figure .diagram-tables .data-cells {padding-inline:.18em}
+  #flow .row.k-figure .diagram-tables .block-tools {margin-inline:.25em}
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button {
+    padding-inline:.12rem;
+    min-height:32px;
+    gap:.15rem;
+  }
+}
+@media screen and (max-width:350px) {
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button:is([data-act$=":zh"],[data-act$=":en"]) svg {display:none}
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button {min-width:2.3rem;justify-content:center}
+}
+#flow :is(a,button,[data-tex],summary,img[tabindex]) {
+  scroll-margin-block-start:90px;
+  scroll-margin-block-end:24px;
+}
+@media(max-width:959px) {
+  #flow :is(a,button,[data-tex],summary,img[tabindex]) {scroll-margin-block-start:64px}
 }

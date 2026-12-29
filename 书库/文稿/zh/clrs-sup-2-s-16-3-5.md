@@ -2,6 +2,8 @@
 
 原版第 435–436 页 · [English](../en/clrs-sup-2-s-16-3-5.md) · [目录](../目录.md)
 
+[原题](clrs-16-3.md#b40)
+
 <a id="b0"></a>
 
 实现方法与[练习 10.1-7](clrs-10-1.md#b43) 的解答相同：
@@ -30,44 +32,20 @@
 
 - 执行 `ENQUEUE` 时，c<sub>i</sub> ≤ k、p<sub>i</sub> = p<sub>i −1</sub> + 1 且 q<sub>i</sub> = q<sub>i −1</sub>。于是，Φ(D<sub>i</sub>) − Φ(D<sub>i −1</sub>) = 4k，从而
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a><a id="b9"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})
-$$
-
-<a id="b8"></a>
-
-$$
-\le  5k
-$$
-
-<a id="b9"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le  5k\\&= O(1).\end{aligned}
 $$
 
 <a id="b10"></a>
 
 - 栈 S<sub>2</sub> 非空时执行 `DEQUEUE`，有 c<sub>i</sub> ≤ k、p<sub>i</sub> = p<sub>i −1</sub> 且 q<sub>i</sub> = q<sub>i −1</sub> + 1。于是，Φ(D<sub>i</sub>) − Φ(D<sub>i −1</sub>) = −2k，从而
 
-<a id="b11"></a>
+<a id="b11"></a><a id="b12"></a><a id="b13"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k-2k\end{aligned}
-$$
-
-<a id="b12"></a>
-
-$$
-= -k
-$$
-
-<a id="b13"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k-2k\\&= -k\\&= O(1).\end{aligned}
 $$
 
 <a id="b14"></a>
@@ -84,20 +62,8 @@ $$
 
 从而
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a><a id="b19"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le(2kp_{i-1}+1)-2kp_{i-1}\end{aligned}
-$$
-
-<a id="b18"></a>
-
-$$
-= 1
-$$
-
-<a id="b19"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le(2kp_{i-1}+1)-2kp_{i-1}\\&= 1\\&= O(1).\end{aligned}
 $$

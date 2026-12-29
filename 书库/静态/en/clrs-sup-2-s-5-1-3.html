@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Exercise 5.1-3 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-5-1-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-5-1-3"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-5-1-3">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-5-1-3.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 5 · Probabilistic Analysis and Randomized Algorithms</h2><a href="clrs-sup-2-l-5-0.html">Chapter 5 introduction</a>
+<a href="clrs-sup-2-l-5-1.html">The hiring problem</a>
+<a href="clrs-sup-2-l-5-2.html">Indicator random variables</a>
+<a href="clrs-sup-2-l-5-3.html">Randomized algorithms</a>
+<a href="clrs-sup-2-s-5-1-3.html" aria-current="page">Solution to Exercise 5.1-3</a>
+<a href="clrs-sup-2-s-5-2-1.html">Solution to Exercise 5.2-1</a>
+<a href="clrs-sup-2-s-5-2-2.html">Solution to Exercise 5.2-2</a>
+<a href="clrs-sup-2-s-5-2-3.html">Solution to Exercise 5.2-3</a>
+<a href="clrs-sup-2-s-5-2-4.html">Solution to Exercise 5.2-4</a>
+<a href="clrs-sup-2-s-5-2-5.html">Solution to Exercise 5.2-5</a>
+<a href="clrs-sup-2-s-5-2-6.html">Solution to Exercise 5.2-6</a>
+<a href="clrs-sup-2-s-5-3-1.html">Solution to Exercise 5.3-1</a>
+<a href="clrs-sup-2-s-5-3-2.html">Solution to Exercise 5.3-2</a>
+<a href="clrs-sup-2-s-5-3-3.html">Solution to Exercise 5.3-3</a>
+<a href="clrs-sup-2-s-5-3-4.html">Solution to Exercise 5.3-4</a>
+<a href="clrs-sup-2-s-5-3-5.html">Solution to Exercise 5.3-5</a>
+<a href="clrs-sup-2-s-5-4-7.html">Solution to Exercise 5.4-7</a>
+<a href="clrs-sup-2-s-5-1.html">Solution to Problem 5-1</a>
+<a href="clrs-sup-2-s-5-2.html">Solution to Problem 5-2</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-5-1-3">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 5 · Probabilistic Analysis and Randomized Algorithms · Original page 113</div>
+<h1>Solution to Exercise 5.1-3</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-5-1.html#b22" title="5.1 The hiring problem">Question</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">To get an unbiased random bit, given only calls to <code>BIASED-RANDOM</code>, call <code>BIASED-RANDOM</code> twice. Repeatedly do so until the two calls return different values, and when this occurs, return the first of the two bits:</p><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b1"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">UNBIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while TRUE</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x = BIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">y = BIASED-RANDOM()</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if x ≠ y</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">return x</span></span></code></pre><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">To see that <code>UNBIASED-RANDOM</code> returns <span class="math">0</span> and <span class="math">1</span> each with probability <span class="math">1/2</span>, observe that the probability that a given iteration returns <span class="math">0</span> is</p><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b3"><div class="cell"><span class="math">Pr {x = 0</span> and <span class="math">y = 1} = (1 − p)p,</span></div><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">and the probability that a given iteration returns <span class="math">1</span> is</p><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b5"><div class="cell"><span class="math">Pr {x = 1</span> and <span class="math">y = 0} = p(1 − p).</span></div><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">(We rely on the bits returned by <code>BIASED-RANDOM</code> being independent.) Thus, the probability that a given iteration returns <span class="math">0</span> equals the probability that it returns <span class="math">1</span>. Since there is no other way for <code>UNBIASED-RANDOM</code> to return a value, it returns <span class="math">0</span> and <span class="math">1</span> each with probability <span class="math">1/2</span>.</p><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Assuming that each iteration takes <span class="math">O(1)</span> time, the expected running time of <code>UNBIASED-RANDOM</code> is linear in the expected number of iterations. We can view each iteration as a Bernoulli trial, where “success” means that the iteration returns a value. The probability of success equals the probability that <span class="math">0</span> is returned plus the probability that <span class="math">1</span> is returned, or <span class="math">2p(1 − p)</span>. The number of trials until a success occurs is given by the geometric distribution, and by equation (C.36), the expected number of trials for this scenario is <span class="math">1/(2p(1 − p))</span>. Thus, the expected running time of <code>UNBIASED-RANDOM</code> is <span class="math">Θ(1/(2p(1 − p))</span>.</p><a class="pair" href="../zh/clrs-sup-2-s-5-1-3.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-l-5-3.html" rel="prev"><small>← Previous</small>Randomized algorithms</a><a href="clrs-sup-2-s-5-2-1.html" rel="next"><small>Next →</small>Solution to Exercise 5.2-1</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-5-1-3">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

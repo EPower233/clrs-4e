@@ -2,6 +2,8 @@
 
 Source pages 243–244 · [中文](../zh/clrs-sup-3-s-16-3-6.md) · [目录](../目录.md)
 
+[Question](clrs-16-3.md#b41)
+
 <a id="b0"></a>
 
 The data structure is as simple as it gets: an unsorted array. The `INSERT` operation takes O(1) actual worst-case time. Outputting the elements of multiset S consists of just printing the elements in the array, taking O(|S|) time. To perform `DELETE-LARGER-HALF`, first use the linear-time median-finding algorithm to find the median. Then use the `PARTITION` procedure to partition the array around the median, and just delete the larger side.
@@ -24,16 +26,10 @@ $$
 
 For the `DELETE-LARGER-HALF` operation, we have c<sub>i</sub> = kn<sub>i −1</sub> and n<sub>i</sub> = n<sub>i −1</sub>/2, so that
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k\left(\frac{n_{i-1}}{2}\right)-2kn_{i-1}\end{aligned}
-$$
-
-<a id="b6"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k\left(\frac{n_{i-1}}{2}\right)-2kn_{i-1}\\&= 0.\end{aligned}
 $$
 
 <a id="b7"></a>

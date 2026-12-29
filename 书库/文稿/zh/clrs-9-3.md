@@ -2,6 +2,8 @@
 
 原版第 324–332 页 · [English](../en/clrs-9-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-9-4.md#b0) · [手册](clrs-sup-2-l-9-4.md#b0)
+
 参校 · 中文第 3 版 · 9.3 最坏情况为线性时间的选择算法 · 第 137 页
 
 <a id="b0"></a>
@@ -56,7 +58,7 @@ SELECT(A, p, r, i)
 
 <a id="b6"></a>
 
-![Figure 9.3 The relationships between elements (shown as circles) immediately after line…](../../assets/clrs/i5433.jpg)
+![图 9.3 · 中位数的中位数](../../assets/art4/i5433-zh.svg)
 
 <a id="b7"></a>
 
@@ -194,7 +196,7 @@ $$
 
 <a id="b37"></a>
 
-![Figure 9.4 Professor Olay needs to determine the position of the east-west oil pipeline…](../../assets/clrs/i5453.jpg)
+![图 9.4 · 东西走向的输油管道](../../assets/art4/i5453-zh.svg)
 
 <a id="b38"></a>
 

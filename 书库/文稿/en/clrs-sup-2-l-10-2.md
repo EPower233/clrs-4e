@@ -2,6 +2,8 @@
 
 Source pages 220–224 · [中文](../zh/clrs-sup-2-l-10-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-10-1.md#b0)
+
 <a id="b0"></a>
 
 ### Arrays
@@ -152,18 +154,12 @@ There are other ways to store matrices. In the <strong><em>block representation<
 <a id="b29"></a>
 
 $$
-\left(\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline 9&10&11&12\\13&14&15&16\end{array}\right)
+\left[\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline 9&10&11&12\\13&14&15&16\end{array}\right]
 $$
 
-<a id="b30"></a>
+<a id="b30"></a><a id="b31"></a>
 
-and store the matrix in a single array in the order ⟨1, 2, 5, 6, 3, 4, 7, 8, 9, 10, 13, 14,
-
-<a id="b31"></a>
-
-$$
-11,\allowbreak  12,\allowbreak  15,\allowbreak  16\rangle .
-$$
+and store the matrix in a single array in the order ⟨1, 2, 5, 6, 3, 4, 7, 8, 9, 10, 13, 14, 11, 12, 15, 16⟩.
 
 <a id="b32"></a>
 

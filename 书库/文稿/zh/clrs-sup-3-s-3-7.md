@@ -2,6 +2,8 @@
 
 原版第 33 页 · [English](../en/clrs-sup-3-s-3-7.md) · [目录](../目录.md)
 
+[原题](clrs-3-problems.md#b49)
+
 <a id="b0"></a>
 
 a. f<sub>0</sub>(n) = n。由于 f(n) 只是减去 1，答案就是从 n 开始反复减 1，直到达到 0 所需的次数，即 n。

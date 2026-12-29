@@ -2,6 +2,8 @@
 
 Source page 711 · [中文](../zh/clrs-sup-2-s-32-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-32-3.md#b59)
+
 <a id="b0"></a>
 
 Instead of drawing a diagram, here is a table of the state transitions:

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>9 中位数与顺序统计量 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-9.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-9"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-9">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-9.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 9 章 · 中位数与顺序统计量</h2><a href="clrs-9.html" aria-current="page">9 中位数与顺序统计量</a>
+<a href="clrs-9-1.html">9.1 最小值与最大值</a>
+<a href="clrs-9-2.html">9.2 期望线性时间选择算法</a>
+<a href="clrs-9-3.html">9.3 最坏情况下的线性时间选择算法</a>
+<a href="clrs-9-problems.html">思考题</a>
+<a href="clrs-9-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-9">← 返回交互阅读版</a>
+<div class="meta">第 9 章 · 中位数与顺序统计量 · 原版第 312–313 页</div>
+<h1>9 中位数与顺序统计量</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-9-1.html#b0" title="第 9 章 · 概述">讲义</a><a href="clrs-sup-2-l-9-1.html#b0" title="第 9 章 · 概述">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">在含 <span class="math"><em>n</em></span> 个元素的集合中，第 <span class="math"><em>i</em></span> 个顺序统计量就是第 <span class="math"><em>i</em></span> 小的元素。例如，集合的最小值是第一个顺序统计量 <span class="math">(<em>i</em> = 1)</span>，最大值是第 <span class="math"><em>n</em></span> 个顺序统计量 <span class="math">(<em>i</em> = <em>n</em>)</span>。通俗地说，中位数是集合的“中点”。当 <span class="math"><em>n</em></span> 为奇数时，中位数唯一，位于 <span class="math"><em>i</em> = (<em>n</em> + 1)/2</span> 处。当 <span class="math"><em>n</em></span> 为偶数时，有两个中位数，下中位数位于 <span class="math"><em>i</em> = <em>n</em>/2</span> 处，上中位数位于 <span class="math"><em>i</em> = <em>n</em>/2 + 1</span> 处。因此，无论 <span class="math"><em>n</em></span> 是奇数还是偶数，中位数都位于 <span class="math"><em>i</em> = ⌊(<em>n</em> + 1)/2⌋</span> 和 <span class="math"><em>i</em> = ⌈(<em>n</em> + 1)/2⌉</span> 处。不过，为了简便，本书一律用“中位数”指下中位数。</p><a class="pair" href="../en/clrs-9.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">给定一个含有 <span class="math"><em>n</em></span> 个互异的数的集合，本章研究如何从中选出第 <span class="math"><em>i</em></span> 个顺序统计量。为方便起见，我们假定集合中的数互不相同，不过本章所做的几乎所有工作都可以推广到集合中含有重复值的情形。下面给出选择问题的形式化描述。</p><a class="pair" href="../en/clrs-9.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell"><strong>输入：</strong> 一个由 <span class="math"><em>n</em></span> 个互异的数构成的集合 <span class="math"><em>A</em></span> <a href="clrs-9-notes.html#b4"><sup>1</sup></a>，以及一个整数 <span class="math"><em>i</em></span>，其中 <span class="math">1 ≤ <em>i</em> ≤ <em>n</em></span>。</p><a class="pair" href="../en/clrs-9.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell"><strong>输出：</strong> 满足下述条件的元素 <span class="math"><em>x</em> ∈ <em>A</em></span>，即 <span class="math"><em>A</em></span> 中恰有 <span class="math"><em>i</em> – 1</span> 个其他元素比它小。</p><a class="pair" href="../en/clrs-9.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">只需用堆排序或归并排序把这些数排好序，再输出有序数组中的第 <span class="math"><em>i</em></span> 个元素，就可以在 <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span> 时间内解决选择问题。本章将介绍渐近意义下更快的算法。</p><a class="pair" href="../en/clrs-9.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell"><a href="clrs-9-1.html">第 9.1 节</a>研究如何从一组元素中选出最小值和最大值。更有趣的是一般选择问题，我们将在接下来的两节中研究它。<a href="clrs-9-2.html">第 9.2 节</a>分析一种实用的随机算法，在元素互异的假设下，其期望运行时间为 <span class="math"><em>O</em>(<em>n</em>)</span>。<a href="clrs-9-3.html">第 9.3 节</a>给出一种更具理论意义的算法，它在最坏情况下也能达到 <span class="math"><em>O</em>(<em>n</em>)</span> 的运行时间。</p><a class="pair" href="../en/clrs-9.html#b5" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第9章 中位数和顺序统计量 · 第 133 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-8-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-9-1.html" rel="next"><small>下一节 →</small>9.1 最小值与最大值</a></nav>
+<footer><a href="../index.html#clrs-9">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

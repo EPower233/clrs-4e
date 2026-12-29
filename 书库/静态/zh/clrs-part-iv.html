@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>引言 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-part-iv.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-part-iv"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-part-iv">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-part-iv.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 IV 部分 · 高级设计与分析技术</h2><a href="clrs-part-iv.html" aria-current="page">引言</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-part-iv">← 返回交互阅读版</a>
+<div class="meta">第 IV 部分 · 高级设计与分析技术 · 原版第 479–480 页</div>
+<h1>引言</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">本部分介绍设计和分析高效算法的三种重要技术，即动态规划（<a href="clrs-14.html">第 14 章</a>）、贪心算法（<a href="clrs-15.html">第 15 章</a>）和摊还分析（<a href="clrs-16.html">第 16 章</a>）。前面几个部分已经介绍了其他一些适用范围很广的技术，如分治法、随机化以及求解递归式的方法。本部分的技术稍微复杂一些，但你可以用它们解决许多计算问题。本部分介绍的主题还将在本书后面反复出现。</p><a class="pair" href="../en/clrs-part-iv.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">动态规划通常适用于这样一类最优化问题。为了得到最优解，需要作出一系列选择，每个选择都会产生与原问题形式相同的子问题，而且相同的子问题会反复出现。关键策略是存储每个这样的子问题的解，以免重复计算。<a href="clrs-14.html">第 14 章</a>将说明，这个简单的思想有时能将指数时间算法变成多项式时间算法。</p><a class="pair" href="../en/clrs-part-iv.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">和动态规划算法一样，贪心算法通常也适用于需要作出一系列选择才能得到最优解的最优化问题。贪心算法的思想是每次都作出局部最优的选择，从而得到比动态规划更快的算法。<a href="clrs-15.html">第 15 章</a>将帮助你判断贪心法在什么情况下有效。</p><a class="pair" href="../en/clrs-part-iv.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">摊还分析技术适用于某些执行一系列相似操作的算法。摊还分析直接给出整个操作序列实际代价的最坏情况界，无须先分别求出每次操作实际代价的界，再据此求出整个操作序列的代价界。这样做的一个好处是能考虑到，虽然有些操作的代价可能很高，但许多其他操作的代价可能很低。由于算法的设计与运行时间的分析往往密切相关，因此在设计算法时也可以运用摊还分析。<a href="clrs-16.html">第 16 章</a>介绍对算法进行摊还分析的三种方法。</p><a class="pair" href="../en/clrs-part-iv.html#b3" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-13-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-14.html" rel="next"><small>下一节 →</small>14 动态规划</a></nav>
+<footer><a href="../index.html#clrs-part-iv">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 Source pages 570–581 · [中文](../zh/clrs-15-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-15-4.md#b0) · [Manual](clrs-sup-2-l-15-4.md#b0)
+
 参校 · 中文第 3 版 · 16.3 赫夫曼编码 · 第 259 页
 
 <a id="b0"></a>
@@ -62,7 +64,7 @@ Prefix-free codes are desirable because they simplify decoding. Since no codewor
 
 <a id="b13"></a>
 
-![Figure 15.5 Trees corresponding to the coding schemes in Figure 15.4. Each leaf is labe…](../../assets/clrs/i8807.jpg)
+![Figure 15.5 · Fixed-length and optimal prefix-code trees](../../assets/art4/i8807-en.svg)
 
 <a id="b14"></a>
 
@@ -123,7 +125,7 @@ For our example, Huffman’s algorithm proceeds as shown in [Figure 15.6](clrs-1
 
 <a id="b25"></a>
 
-![Figure 15.6 The steps of Huffman’s algorithm for the frequencies given in Figure 15.4. …](../../assets/clrs/i8821.jpg)
+![Figure 15.6 · The six stages of Huffman coding](../../assets/art4/i8821-en.svg)
 
 <a id="b26"></a>
 
@@ -171,7 +173,7 @@ In the remainder of the proof, it is possible that we could have <em>x</em>.<em>
 
 <a id="b37"></a>
 
-![Figure 15.7 An illustration of the key step in the proof of Lemma 15.2. In the optimal …](../../assets/clrs/i8829.jpg)
+![Figure 15.7 · Exchanging leaves of an optimal tree](../../assets/art4/i8829-en.svg)
 
 <a id="b38"></a>
 
@@ -271,19 +273,19 @@ Procedure HUFFMAN produces an optimal prefix-free code.
 
 <strong>15.3-1</strong> Explain why, in the proof of [Lemma 15.2](clrs-15-3.md#b32), if <em>x</em>.<em>freq</em> = <em>b</em>.<em>freq</em>, then we must have <em>a</em>.<em>freq</em> = <em>b</em>.<em>freq</em> = <em>x</em>.<em>freq</em> = <em>y</em>.<em>freq</em>.
 
-[答案](clrs-sup-3-s-15-3-1.md#b0) · [手册](clrs-sup-2-s-15-3-1.md#b0)
+[Solution](clrs-sup-3-s-15-3-1.md#b0) · [Manual](clrs-sup-2-s-15-3-1.md#b0)
 
 <a id="b61"></a>
 
 <strong>15.3-2</strong> Prove that a non-full binary tree cannot correspond to an optimal prefix-free code.
 
-[答案](clrs-sup-3-s-15-3-2.md#b0) · [手册](clrs-sup-2-s-15-3-2.md#b0)
+[Solution](clrs-sup-3-s-15-3-2.md#b0) · [Manual](clrs-sup-2-s-15-3-2.md#b0)
 
 <a id="b62"></a>
 
 <strong>15.3-3</strong> What is an optimal Huffman code for the following set of frequencies, based on the first 8 Fibonacci numbers?
 
-[答案](clrs-sup-3-s-15-3-3.md#b0) · [手册](clrs-sup-2-s-15-3-3.md#b0)
+[Solution](clrs-sup-3-s-15-3-3.md#b0) · [Manual](clrs-sup-2-s-15-3-3.md#b0)
 
 <a id="b63"></a>
 
@@ -297,28 +299,28 @@ Can you generalize your answer to find the optimal code when the frequencies are
 
 <strong>15.3-4</strong> Prove that the total cost <em>B</em>(<em>T</em>) of a full binary tree <em>T</em> for a code equals the sum, over all internal nodes, of the combined frequencies of the two children of the node.
 
-[答案](clrs-sup-3-s-15-3-4.md#b0) · [手册](clrs-sup-2-s-15-3-4.md#b0)
+[Solution](clrs-sup-3-s-15-3-4.md#b0) · [Manual](clrs-sup-2-s-15-3-4.md#b0)
 
 <a id="b66"></a>
 
 <strong>15.3-5</strong> Given an optimal prefix-free code on a set <em>C</em> of <em>n</em> characters, you wish to transmit the code itself using as few bits as possible. Show how to represent any optimal prefix-free code on <em>C</em> using only 2<em>n</em> − 1 + <em>n</em> ⌈lg <em>n</em>⌉ bits. (<em>Hint</em>: Use 2<em>n</em> − 1 bits to specify the structure of the tree, as discovered by a walk of the tree.)
 
-[答案](clrs-sup-3-s-15-3-5.md#b0) · [手册](clrs-sup-2-s-15-3-5.md#b0)
+[Solution](clrs-sup-3-s-15-3-5.md#b0) · [Manual](clrs-sup-2-s-15-3-5.md#b0)
 
 <a id="b67"></a>
 
 <strong>15.3-6</strong> Generalize Huffman’s algorithm to ternary codewords (i.e., codewords using the symbols 0, 1, and 2), and prove that it yields optimal ternary codes.
 
-[答案](clrs-sup-3-s-15-3-6.md#b0) · [手册](clrs-sup-2-s-15-3-6.md#b0)
+[Solution](clrs-sup-3-s-15-3-6.md#b0) · [Manual](clrs-sup-2-s-15-3-6.md#b0)
 
 <a id="b68"></a>
 
 <strong>15.3-7</strong> A data file contains a sequence of 8-bit characters such that all 256 characters are about equally common: the maximum character frequency is less than twice the minimum character frequency. Prove that Huffman coding in this case is no more efficient than using an ordinary 8-bit fixed-length code.
 
-[答案](clrs-sup-3-s-15-3-7.md#b0) · [手册](clrs-sup-2-s-15-3-7.md#b0)
+[Solution](clrs-sup-3-s-15-3-7.md#b0) · [Manual](clrs-sup-2-s-15-3-7.md#b0)
 
 <a id="b69"></a>
 
 <strong>15.3-8</strong> Show that no lossless (invertible) compression scheme can guarantee that for every input file, the corresponding output file is shorter. (<em>Hint</em>: Compare the number of possible files with the number of possible encoded files.)
 
-[答案](clrs-sup-3-s-15-3-8.md#b0) · [手册](clrs-sup-2-s-15-3-8.md#b0)
+[Solution](clrs-sup-3-s-15-3-8.md#b0) · [Manual](clrs-sup-2-s-15-3-8.md#b0)

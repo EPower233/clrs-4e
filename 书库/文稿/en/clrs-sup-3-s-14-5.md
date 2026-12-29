@@ -2,6 +2,8 @@
 
 Source pages 201–204 · [中文](../zh/clrs-sup-3-s-14-5.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b14)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> This problem is a little like the longest-common-subsequence problem. In fact, we define the notational conveniences X<sub>i</sub> and Y<sub>j</sub> in the similar manner as we did for the LCS problem: X<sub>i</sub> = x\[1: i\] and Y<sub>j</sub> = y\[1: j\].

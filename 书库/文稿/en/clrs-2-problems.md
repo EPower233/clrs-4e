@@ -6,7 +6,7 @@ Source pages 78–81 · [中文](../zh/clrs-2-problems.md) · [目录](../目录
 
 <strong><em>2-1 Insertion sort on small arrays in merge sort</em></strong>
 
-[答案](clrs-sup-3-s-2-1.md#b0) · [手册](clrs-sup-2-s-2-1.md#b0)
+[Solution](clrs-sup-3-s-2-1.md#b0) · [Manual](clrs-sup-2-s-2-1.md#b0)
 
 <a id="b1"></a>
 
@@ -32,7 +32,7 @@ Although merge sort runs in Θ(<em>n</em> lg <em>n</em>) worst-case time and ins
 
 <strong><em>2-2 Correctness of bubblesort</em></strong>
 
-[答案](clrs-sup-3-s-2-2.md#b0) · [手册](clrs-sup-2-s-2-2.md#b0)
+[Solution](clrs-sup-3-s-2-2.md#b0) · [Manual](clrs-sup-2-s-2-2.md#b0)
 
 <a id="b7"></a>
 
@@ -82,7 +82,7 @@ The next two parts prove inequality [(2.5)](clrs-2-problems.md#b10).
 
 <strong><em>2-3 Correctness of Horner’s rule</em></strong>
 
-[答案](clrs-sup-3-s-2-3.md#b0) · [手册](clrs-sup-2-s-2-3.md#b0)
+[Solution](clrs-sup-3-s-2-3.md#b0) · [Manual](clrs-sup-2-s-2-3.md#b0)
 
 <a id="b17"></a>
 
@@ -144,7 +144,7 @@ Interpret a summation with no terms as equaling 0. Following the structure of th
 
 <strong><em>2-4 Inversions</em></strong>
 
-[答案](clrs-sup-3-s-2-4.md#b0) · [手册](clrs-sup-2-s-2-4.md#b0)
+[Solution](clrs-sup-3-s-2-4.md#b0) · [Manual](clrs-sup-2-s-2-4.md#b0)
 
 <a id="b29"></a>
 

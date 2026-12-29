@@ -2,6 +2,8 @@
 
 Source pages 729–734 · [中文](../zh/clrs-sup-2-l-35-6.md) · [目录](../目录.md)
 
+[Textbook](clrs-35-5.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> Pair (S, t), where S is a set {x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub>} of positive integers and t is a positive integer.
@@ -388,7 +390,11 @@ $$
 
 <a id="b85"></a>
 
-- 0 &lt; ϵ &lt; 1 ⇒ (ϵ/2)<sup>2</sup> ≤ ϵ/2.
+•
+
+$$
+0<\epsilon<1\Rightarrow\left(\frac{\epsilon}{2}\right)^2\le\frac{\epsilon}{2}.
+$$
 
 <a id="b86"></a>
 

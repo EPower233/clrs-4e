@@ -2,6 +2,8 @@
 
 原版第 794–800 页 · [English](../en/clrs-22-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-22-2.md#b0) · [手册](clrs-sup-2-l-22-2.md#b0)
+
 参校 · 中文第 3 版 · 24.1 Bellman-Ford算法 · 第 393 页
 
 <a id="b0"></a>
@@ -84,7 +86,9 @@ BELLMAN-FORD(G, w, s)
 
 <a id="b17"></a>
 
-<em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>) <br> ≤ δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>)（由三角不等式）<br> = <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>)，
+$$
+\begin{aligned}v.d&=\delta(s,v)\\&\le\delta(s,u)+w(u,v)&&\text{(由三角不等式)}\\&=u.d+w(u,v),\end{aligned}
+$$
 
 <a id="b18"></a>
 

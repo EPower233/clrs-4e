@@ -73,7 +73,7 @@ Let’s see why the algorithm is inefficient. [Figure 26.1](clrs-26-1.md#b13) sh
 
 <a id="b13"></a>
 
-![Figure 26.1 The invocation tree for FIB(6). Each node in the tree represents a procedur…](../../assets/clrs/i14760.jpg)
+![Figure 26.1 · Invocation tree for FIB(6)](../../assets/art4/i14760-en.svg)
 
 <a id="b14"></a>
 
@@ -141,7 +141,7 @@ When a parent procedure calls a child, the trace contains an edge (<em>u</em>, <
 
 <a id="b28"></a>
 
-![Figure 26.2 The trace of P-FIB(4) corresponding to the shaded portion of Figure 26.1. E…](../../assets/clrs/i14777.jpg)
+![Figure 26.2 · Trace and critical path of P-FIB(4)](../../assets/art4/i14777-en.svg)
 
 <a id="b29"></a>
 
@@ -476,7 +476,7 @@ When a processor increments <em>x</em>, the operation is not indivisible, but is
 
 <a id="b102"></a>
 
-![Trace (a)](../../assets/audit-clrs-native/race.png)
+![Figure 26.5 · Instruction dependencies in a determinacy race](../../assets/art4/race-en.svg)
 
 (b)
 
@@ -601,7 +601,7 @@ The moral of the story is that work/span analysis, and measurements of work and 
 
 <strong>26.1-2</strong> Suppose that line 4 of P-FIB spawns P-FIB (<em>n</em> − 2), rather than calling it as is done in the pseudocode. How would the trace of P-FIB(4) in [Figure 26.2](clrs-26-1.md#b28) change? What is the impact on the asymptotic work, span, and parallelism?
 
-[答案](clrs-sup-3-s-26-1-2.md#b0) · [手册](clrs-sup-2-s-26-1-2.md#b0)
+[Solution](clrs-sup-3-s-26-1-2.md#b0) · [Manual](clrs-sup-2-s-26-1-2.md#b0)
 
 <a id="b128"></a>
 
@@ -623,19 +623,19 @@ The moral of the story is that work/span analysis, and measurements of work and 
 
 <strong>26.1-6</strong> Professor Karan measures her deterministic task-parallel algorithm on 4, 10, and 64 processors of an ideal parallel computer using a greedy scheduler. She claims that the three runs yielded <em>T</em><sub>4</sub> = 80 seconds, <em>T</em><sub>10</sub> = 42 seconds, and <em>T</em><sub>64</sub> = 10 seconds. Argue that the professor is either lying or incompetent. (<em>Hint:</em> Use the work law (26.2), the span law (26.3), and inequality (26.5) from [Exercise 26.1-4](clrs-26-1.md#b129).)
 
-[答案](clrs-sup-3-s-26-1-6.md#b0) · [手册](clrs-sup-2-s-26-1-6.md#b0)
+[Solution](clrs-sup-3-s-26-1-6.md#b0) · [Manual](clrs-sup-2-s-26-1-6.md#b0)
 
 <a id="b133"></a>
 
 <strong>26.1-7</strong> Give a parallel algorithm to multiply an <em>n</em> × <em>n</em> matrix by an <em>n</em>-vector that achieves Θ(<em>n</em><sup>2</sup>/lg <em>n</em>) parallelism while maintaining Θ(<em>n</em><sup>2</sup>) work.
 
-[答案](clrs-sup-3-s-26-1-7.md#b0) · [手册](clrs-sup-2-s-26-1-7.md#b0)
+[Solution](clrs-sup-3-s-26-1-7.md#b0) · [Manual](clrs-sup-2-s-26-1-7.md#b0)
 
 <a id="b134"></a>
 
 <strong>26.1-8</strong> Analyze the work, span, and parallelism of the procedure P-TRANSPOSE, which transposes an <em>n</em> × <em>n</em> matrix <em>A</em> in place.
 
-[答案](clrs-sup-3-s-26-1-8.md#b0) · [手册](clrs-sup-2-s-26-1-8.md#b0)
+[Solution](clrs-sup-3-s-26-1-8.md#b0) · [Manual](clrs-sup-2-s-26-1-8.md#b0)
 
 <a id="b135"></a>
 
@@ -650,10 +650,10 @@ P-TRANSPOSE (A, n)
 
 <strong>26.1-9</strong> Suppose that instead of a <strong>parallel for</strong> loop in line 2, the P-TRANSPOSE procedure in [Exercise 26.1-8](clrs-26-1.md#b134) had an ordinary <strong>for</strong> loop. Analyze the work, span, and parallelism of the resulting algorithm.
 
-[答案](clrs-sup-3-s-26-1-9.md#b0) · [手册](clrs-sup-2-s-26-1-9.md#b0)
+[Solution](clrs-sup-3-s-26-1-9.md#b0) · [Manual](clrs-sup-2-s-26-1-9.md#b0)
 
 <a id="b137"></a>
 
 <strong>26.1-10</strong> For what number of processors do the two versions of the chess program run equally fast, assuming that <em>T</em><sub><em>P</em></sub> = <em>T</em><sub>1</sub>/<em>P</em> + <em>T</em><sub>∞</sub>?
 
-[答案](clrs-sup-3-s-26-1-10.md#b0) · [手册](clrs-sup-2-s-26-1-10.md#b0)
+[Solution](clrs-sup-3-s-26-1-10.md#b0) · [Manual](clrs-sup-2-s-26-1-10.md#b0)

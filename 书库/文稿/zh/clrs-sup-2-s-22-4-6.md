@@ -2,6 +2,8 @@
 
 原版第 569 页 · [English](../en/clrs-sup-2-s-22-4-6.md) · [目录](../目录.md)
 
+[原题](clrs-22-4.md#b51)
+
 <a id="b0"></a>
 
 对每个等式约束 x<sub>j</sub> − x<sub>i</sub> = b<sub>k</sub>，添加以下两个差分约束。

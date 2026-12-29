@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>5.1 雇用问题 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-5-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-5-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-5-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-5-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 5 章 · 概率分析与随机化算法</h2><a href="clrs-5.html">5 概率分析与随机化算法</a>
+<a href="clrs-5-1.html" aria-current="page">5.1 雇用问题</a>
+<a href="clrs-5-2.html">5.2 指示随机变量</a>
+<a href="clrs-5-3.html">5.3 随机化算法</a>
+<a href="clrs-5-4.html">★ 5.4 概率分析与指示随机变量的进一步应用</a>
+<a href="clrs-5-problems.html">思考题</a>
+<a href="clrs-5-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b6">最坏情况分析</a>
+<a class="depth-h3" href="#b9">概率分析</a>
+<a class="depth-h3" href="#b14">随机化算法</a>
+<a class="depth-h3" href="#b19">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-5-1">← 返回交互阅读版</a>
+<div class="meta">第 5 章 · 概率分析与随机化算法 · 原版第 184–189 页</div>
+<h1>5.1 雇用问题</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-5-1.html#b0" title="雇用问题">讲义</a><a href="clrs-sup-2-l-5-1.html#b0" title="雇用问题">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">假设你需要雇用一名新的办公室助理。你先前几次招聘都不成功，于是决定求助于职业介绍所。职业介绍所每天派来一名候选人。你对其进行面试，然后决定是否雇用。每面试一名应聘者，你都必须向职业介绍所支付一小笔费用。不过，真正雇用一名应聘者的代价要高得多，因为你必须解雇现任办公室助理，还得向职业介绍所支付一大笔雇用费。你决心始终让能找到的最佳人选担任这一职务。因此，你决定每面试完一名应聘者，如果发现此人比现任办公室助理更胜任这份工作，就解雇现任助理，改聘这名应聘者。你愿意为这一策略付出相应的代价，但希望估算一下代价会有多大。</p><a class="pair" href="../en/clrs-5-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell"><a href="#b3">HIRE-ASSISTANT</a> 过程用伪代码表述了这一雇用策略。办公室助理一职的候选人编号从 1 到 <span class="math"><em>n</em></span>，并按编号顺序接受面试。该过程假设，面试完候选人 <span class="math"><em>i</em></span> 后，你能判断候选人 <span class="math"><em>i</em></span> 是否是你迄今见过的最佳人选。过程一开始先创建一名编号为 0 的虚拟候选人，其他任何候选人都比此人更胜任这份工作。</p><a class="pair" href="../en/clrs-5-1.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">这个问题的代价模型与<a href="clrs-2.html">第 2 章</a>介绍的模型有所不同。这里我们关心的是面试费和雇用费，至于 HIRE-ASSISTANT 的运行时间则不予考虑。表面看来，分析这个算法的代价与分析归并排序之类的算法的运行时间似乎大不相同。然而，无论分析代价还是运行时间，所用的分析技术完全一样。在这两种情况下，我们都是在计算某些基本操作的执行次数。</p><a class="pair" href="../en/clrs-5-1.html#b2" lang="en">English</a></div>
+<div class="row k-code" id="b3"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">HIRE-ASSISTANT(<em>n</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><em>best</em> = 0   <span class="comment"><strong>//</strong> 候选人 0 是资历最差的虚拟候选人</span></span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">2</span><span>  </span></span><span class="statement"><strong>for</strong> <em>i</em> = 1 <strong>to</strong> <em>n</em></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">3</span><span>      </span></span><span class="statement">interview candidate <em>i</em></span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">4</span><span>      </span></span><span class="statement"><strong>if</strong> candidate <em>i</em> is better than candidate <em>best</em></span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">5</span><span>          </span></span><span class="statement"><em>best</em> = <em>i</em></span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">6</span><span>          </span></span><span class="statement">hire candidate <em>i</em></span></span></code></pre><a class="pair" href="../en/clrs-5-1.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">面试的代价较低，设为 <span class="math"><em>c</em><sub><em>i</em></sub></span>，而雇用的代价较高，设为 <span class="math"><em>c</em><sub><em>h</em></sub></span>。令 <span class="math"><em>m</em></span> 表示雇用的人数，则这个算法的总代价为 <span class="math"><em>O</em>(<em>c</em><sub><em>i</em></sub><em>n</em> + <em>c</em><sub><em>h</em></sub><em>m</em>)</span>。无论你雇用多少人，总要面试 <span class="math"><em>n</em></span> 名候选人，因此总要付出 <span class="math"><em>c</em><sub><em>i</em></sub><em>n</em></span> 的面试代价。于是，我们把注意力集中在分析雇用代价 <span class="math"><em>c</em><sub><em>h</em></sub><em>m</em></span> 上。这个量取决于你面试候选人的顺序。</p><a class="pair" href="../en/clrs-5-1.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">这一情景可以作为一种常见计算模式的模型。算法常常需要逐个检查序列中的元素，始终记住当前的“优胜者”，以找出序列中的最大值或最小值。雇用问题模拟的就是这样一个过程更新当前优胜元素的频率。</p><a class="pair" href="../en/clrs-5-1.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6"><h3 class="cell">最坏情况分析</h3><a class="pair" href="../en/clrs-5-1.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">在最坏情况下，你面试的每一名候选人都被你雇用了。如果候选人恰好按能力严格递增的顺序到来，就会出现这种情况。此时需要雇用 <span class="math"><em>n</em></span> 次，雇用总代价为 <span class="math"><em>O</em>(<em>c</em><sub><em>h</em></sub><em>n</em>)</span>。</p><a class="pair" href="../en/clrs-5-1.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">当然，候选人并不总会按能力递增的顺序到来。事实上，你既不知道他们到来的顺序，也无法控制这个顺序。因此，很自然地就会问，在典型情况或平均情况下，我们预期会发生什么？</p><a class="pair" href="../en/clrs-5-1.html#b8" lang="en">English</a></div>
+<div class="row k-h3" id="b9"><h3 class="cell">概率分析</h3><a class="pair" href="../en/clrs-5-1.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">概率分析就是运用概率来分析问题。我们最常用概率分析来分析算法的运行时间，有时也用它分析其他量，例如 HIRE-ASSISTANT 过程中的雇用代价。要进行概率分析，就必须了解输入的分布，或者对这种分布作出假设。接着分析算法，计算其平均情况运行时间，也就是按各种可能输入的概率分布求运行时间的平均值或期望值。在报告这样的运行时间时，我们称之为平均情况运行时间。</p><a class="pair" href="../en/clrs-5-1.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">确定输入的分布时必须谨慎。对于某些问题，你可以对所有可能输入构成的集合做出一些合理的假设，进而利用概率分析来设计高效算法，并加深对问题的理解。对于另一些问题，你无法刻画出合理的输入分布，这时就无法使用概率分析。</p><a class="pair" href="../en/clrs-5-1.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">对于雇用问题，我们可以假设应聘者按随机顺序到来。就这个问题而言，这是什么意思呢？我们假设你能比较任意两名候选人，并判断哪一位更胜任这份工作。换句话说，候选人之间存在一个全序关系。（全序的定义见<a href="clrs-b-2.html">第 B.2 节</a>。）因此，你可以为每名候选人指定一个从 1 到 <span class="math"><em>n</em></span> 的互不相同的数字作为其名次，用 <span class="math"><em>rank</em>(<em>i</em>)</span> 表示应聘者 <span class="math"><em>i</em></span> 的名次，并约定数字越大，应聘者越胜任这份工作。有序表 <span class="math">〈<em>rank</em>(1), <em>rank</em>(2), … , <em>rank</em>(<em>n</em>)〉</span> 是表 <span class="math">〈1, 2, … , <em>n</em>〉</span> 的一个排列。说应聘者按随机顺序到来，等价于说这个名次表以同样的可能性取从 1 到 <span class="math"><em>n</em></span> 的数的 <span class="math"><em>n</em>!</span> 个排列中的任意一个。换句话说，这些名次构成一个均匀随机排列，即 <span class="math"><em>n</em>!</span> 个可能的排列中，每一个出现的概率都相等。</p><a class="pair" href="../en/clrs-5-1.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell"><a href="clrs-5-2.html">第 5.2 节</a>将对雇用问题进行概率分析。</p><a class="pair" href="../en/clrs-5-1.html#b13" lang="en">English</a></div>
+<div class="row k-h3" id="b14"><h3 class="cell">随机化算法</h3><a class="pair" href="../en/clrs-5-1.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">要使用概率分析，你需要对输入的分布有所了解。许多时候，你对输入分布知之甚少。即使确实了解一些分布信息，也未必能用计算模型来描述这些信息。不过，只要让算法的某一部分具有随机行为，概率和随机性仍常常能成为设计算法和分析算法的工具。</p><a class="pair" href="../en/clrs-5-1.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">在雇用问题中，职业介绍所似乎在按随机顺序向你推荐候选人，但你无从知道事实是否如此。因此，为了给雇用问题设计一个随机化算法，你需要对面试候选人的顺序有更大的控制权。为此，我们稍微修改一下模型。职业介绍所预先把 <span class="math"><em>n</em></span> 名候选人的名单发给你。每天由你随机选择一名候选人进行面试。尽管除了姓名外，你仍然对候选人一无所知，我们却已作出一项重要改变。原先你只能接受职业介绍所给出的顺序，盼着它恰好是随机的。现在你掌握了这个过程的主动权，能确保面试按随机顺序进行。</p><a class="pair" href="../en/clrs-5-1.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">更一般地说，如果一个算法的行为不仅取决于输入，还取决于随机数生成器产生的值，就称它为随机化算法。假设我们有一个可供使用的随机数生成器 RANDOM。调用 RANDOM<span class="math">(<em>a</em>, <em>b</em>)</span> 会返回一个介于 <span class="math"><em>a</em></span> 和 <span class="math"><em>b</em></span> 之间（含两端）的整数，其中每个整数被返回的概率都相等。例如，RANDOM<span class="math">(0, 1)</span> 以 1/2 的概率产生 0，以 1/2 的概率产生 1。调用 RANDOM<span class="math">(3, 7)</span> 会返回 3、4、5、6、7 中的某一个数，每个数的返回概率都是 1/5。RANDOM 每次返回的整数都独立于此前各次调用返回的整数。你可以把 RANDOM 想象成通过掷一枚 <span class="math">(<em>b</em> – <em>a</em> + 1)</span> 面的骰子来产生输出。（实际中，大多数编程环境提供的是伪随机数生成器，即一种确定性算法，返回的数从统计上“看起来”是随机的。）</p><a class="pair" href="../en/clrs-5-1.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">分析随机化算法的运行时间时，我们根据随机数生成器所返回的值的分布来求运行时间的期望。为了把这类算法与输入具有随机性的算法区分开来，我们把随机化算法的这种运行时间称为期望运行时间。一般来说，当概率分布针对算法的输入时，我们讨论平均情况运行时间。当算法本身作出随机选择时，我们讨论期望运行时间。</p><a class="pair" href="../en/clrs-5-1.html#b18" lang="en">English</a></div>
+<div class="row k-h3" id="b19"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-5-1.html#b19" lang="en">English</a></div>
+<div class="row k-exercise" id="b20" data-a="ex-5-1-1"><div class="cell"><strong>5.1-1</strong> 证明：在 HIRE-ASSISTANT 过程的第 4 行中，假设你总能判断哪位候选人最优秀，就意味着你知道候选人名次之间的全序关系。</div><a class="pair" href="../en/clrs-5-1.html#b20" lang="en">English</a></div>
+<div class="row k-exercise" id="b21" data-a="ex-5-1-2"><div class="cell">★ 5.1-2 描述如何只调用 RANDOM<span class="math">(0, 1)</span> 来实现过程 RANDOM<span class="math">(<em>a</em>, <em>b</em>)</span>。把你所设计过程的期望运行时间表示为 <span class="math"><em>a</em></span> 和 <span class="math"><em>b</em></span> 的函数。</div><a class="pair" href="../en/clrs-5-1.html#b21" lang="en">English</a></div>
+<div class="row k-exercise" id="b22" data-a="ex-5-1-3"><div class="cell">★ 5.1-3 你希望编写一个程序，以 1/2 的概率输出 0，以 1/2 的概率输出 1。你可以使用过程 BIASED-RANDOM，它输出 0 或 1，但输出 1 的概率为 <span class="math"><em>p</em></span>，输出 0 的概率为 <span class="math">1 – <em>p</em></span>，其中 <span class="math">0 &lt; <em>p</em> &lt; 1</span>。你不知道 <span class="math"><em>p</em></span> 的值。给出一个以 BIASED-RANDOM 为子程序的算法，使其返回无偏的结果，即以 1/2 的概率返回 0，以 1/2 的概率返回 1。将算法的期望运行时间表示为 <span class="math"><em>p</em></span> 的函数。</div><a class="pair" href="../en/clrs-5-1.html#b22" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-5-1-3.html#b0" title="练习 5.1-3 解答">答案</a><a href="clrs-sup-2-s-5-1-3.html#b0" title="练习 5.1-3 解答">手册</a></nav></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 5.1 雇用问题 · 第 79 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-5.html" rel="prev"><small>← 上一节</small>5 概率分析与随机化算法</a><a href="clrs-5-2.html" rel="next"><small>下一节 →</small>5.2 指示随机变量</a></nav>
+<footer><a href="../index.html#clrs-5-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

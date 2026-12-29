@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="570" viewBox="0 0 890 570" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">动态表中的插入和删除</title>
+<desc id="desc">52 次操作后的表项数、槽数和势能分别用棕、蓝、红三色表示。第 52 次操作后表变空。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>svg{--brown:#97571e;--red:#cc1835;--sky:#1571bc}@media(prefers-color-scheme:dark){svg{--brown:#e5b370;--red:#ff6574;--sky:#65cafa}}</style>
+<path d="M58 34L58 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">0</text>
+<path d="M118 34L118 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 34L178 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">8</text>
+<path d="M238 34L238 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M298 34L298 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">16</text>
+<path d="M358 34L358 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M418 34L418 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">24</text>
+<path d="M478 34L478 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538 34L538 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="538" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">32</text>
+<path d="M598 34L598 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M658 34L658 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="658" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">40</text>
+<path d="M718 34L718 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M778 34L778 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="778" y="546.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--sub)">48</text>
+<path d="M838 34L838 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 514L838 514" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="520.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">0</text>
+<path d="M58 454L838 454" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 394L838 394" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="400.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">8</text>
+<path d="M58 334L838 334" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 274L838 274" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="280.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">16</text>
+<path d="M58 214L838 214" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 154L838 154" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="160.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">24</text>
+<path d="M58 94L838 94" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 34L838 34" fill="none" stroke="var(--shade)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="40.12" text-anchor="end" font-size="18" font-weight="500" fill="var(--sub)">32</text>
+<path d="M58 514L73 499L88 484L103 454L118 454L133 394L148 394L163 394L178 394L193 274L208 274L223 274L238 274L253 274L268 274L283 274L298 274L313 34L328 34L343 34L358 34L373 34L388 34L403 34L418 34L433 34L448 34L463 274L478 274L493 274L508 274L523 274L538 274L553 274L568 274L583 274L598 274L613 274L628 274L643 394L658 394L673 394L688 394L703 394L718 394L733 394L748 394L763 394L778 394L793 394L808 394L823 454L838 514" fill="none" stroke="var(--sky)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 514L73 499L88 484L103 469L118 454L133 439L148 424L163 409L178 394L193 379L208 364L223 349L238 334L253 319L268 304L283 289L298 274L313 259L328 274L343 289L358 304L373 319L388 334L403 349L418 364L433 379L448 394L463 409L478 424L493 409L508 394L523 379L538 364L553 379L568 394L583 409L598 424L613 439L628 454L643 469L658 454L673 469L688 454L703 439L718 424L733 409L748 424L763 439L778 454L793 469L808 484L823 499L838 514" fill="none" stroke="var(--brown)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 514L73 499L88 484L103 484L118 454L133 484L148 454L163 424L178 394L193 484L208 454L223 424L238 394L253 364L268 334L283 304L298 274L313 484L328 514L343 499L358 484L373 469L388 454L403 439L418 424L433 409L448 394L463 499L478 484L493 499L508 514L523 484L538 454L553 484L568 514L583 499L598 484L613 469L628 454L643 499L658 514L673 499L688 514L703 484L718 454L733 424L748 454L763 484L778 514L793 499L808 484L823 499L838 514" fill="none" stroke="var(--red)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="268" y="130.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sky)" class="math">sizeᵢ</text>
+<text x="388" y="298.05" text-anchor="middle" font-size="20" font-weight="500" fill="var(--brown)" class="math">numᵢ</text>
+<text x="328" y="430.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--red)" class="math">Φᵢ</text>
+<text x="863" y="520.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">i</text>
+</svg>

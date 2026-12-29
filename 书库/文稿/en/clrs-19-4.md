@@ -234,7 +234,17 @@ which we see as follows. We have
 
 <a id="b52"></a>
 
-<em>x</em>.<em>p</em>.<em>rank</em> ≥ <em>x</em>.<em>rank</em> + 1 (by [Lemma 19.4](clrs-19-4.md#b28) because <em>x</em> is not a root)<br>= <em>A</em><sub>0</sub>(<em>x</em>.<em>rank</em>) (by the definition (19.1) of <em>A</em><sub>0</sub>(<em>j</em>)),
+$$
+x.p.\mathit{rank}\ge x.\mathit{rank}+1
+$$
+
+(by [Lemma 19.4](clrs-19-4.md#b28) because <em>x</em> is not a root)
+
+$$
+=A_0(x.\mathit{rank})
+$$
+
+(by the definition (19.1) of <em>A</em><sub>0</sub>(<em>j</em>)),
 
 <a id="b53"></a>
 
@@ -242,7 +252,23 @@ which implies that level(<em>x</em>) ≥ 0, and
 
 <a id="b54"></a>
 
-<em>A</em><sub><em>α</em>(<em>n</em>)</sub>(<em>x</em>.<em>rank</em>) ≥ <em>A</em><sub><em>α</em>(<em>n</em>)</sub>(1) (because <em>A</em><sub><em>k</em></sub>(<em>j</em>) is strictly increasing)<br>≥ <em>n</em> (by the definition (19.2) of <em>α</em>(<em>n</em>))<br>&gt; <em>x</em>.<em>p</em>.<em>rank</em> (by [Lemma 19.6](clrs-19-4.md#b33)),
+$$
+A_{\alpha(n)}(x.\mathit{rank})\ge A_{\alpha(n)}(1)
+$$
+
+(because <em>A</em><sub><em>k</em></sub>(<em>j</em>) is strictly increasing)
+
+$$
+\ge n
+$$
+
+(by the definition (19.2) of <em>α</em>(<em>n</em>))
+
+$$
+>x.p.\mathit{rank}
+$$
+
+(by [Lemma 19.6](clrs-19-4.md#b33)),
 
 <a id="b55"></a>
 
@@ -430,7 +456,15 @@ To determine the change in potential due to the LINK, note that the only nodes w
 
 <a id="b97"></a>
 
-<em>ϕ</em><sub><em>q</em></sub>(<em>x</em>) &lt; <em>α</em>(<em>n</em>) · <em>x</em>.<em>rank</em> (by [Corollary 19.9](clrs-19-4.md#b78))<br>= <em>ϕ</em><sub><em>q</em>−1</sub>(<em>x</em>),
+$$
+\phi_q(x)<\alpha(n)\cdot x.\mathit{rank}
+$$
+
+(by [Corollary 19.9](clrs-19-4.md#b78))
+
+$$
+=\phi_{q-1}(x),
+$$
 
 <a id="b98"></a>
 
@@ -544,40 +578,40 @@ A sequence of <em>m</em> MAKE-SET, UNION, and FIND-SET operations, <em>n</em> of
 
 <strong>19.4-1</strong> Prove [Lemma 19.4](clrs-19-4.md#b28).
 
-[答案](clrs-sup-3-s-19-4-1.md#b0) · [手册](clrs-sup-2-s-19-4-1.md#b0)
+[Solution](clrs-sup-3-s-19-4-1.md#b0) · [Manual](clrs-sup-2-s-19-4-1.md#b0)
 
 <a id="b120"></a>
 
 <strong>19.4-2</strong> Prove that every node has rank at most ⌊lg <em>n</em>⌋.
 
-[答案](clrs-sup-3-s-19-4-2.md#b0) · [手册](clrs-sup-2-s-19-4-2.md#b0)
+[Solution](clrs-sup-3-s-19-4-2.md#b0) · [Manual](clrs-sup-2-s-19-4-2.md#b0)
 
 <a id="b121"></a>
 
 <strong>19.4-3</strong> In light of [Exercise 19.4-2](clrs-19-4.md#b120), how many bits are necessary to store <em>x</em>.<em>rank</em> for each node <em>x</em>?
 
-[答案](clrs-sup-3-s-19-4-3.md#b0) · [手册](clrs-sup-2-s-19-4-3.md#b0)
+[Solution](clrs-sup-3-s-19-4-3.md#b0) · [Manual](clrs-sup-2-s-19-4-3.md#b0)
 
 <a id="b122"></a>
 
 <strong>19.4-4</strong> Using [Exercise 19.4-2](clrs-19-4.md#b120), give a simple proof that operations on a disjoint-set forest with union by rank but without path compression run in <em>O</em>(<em>m</em> lg <em>n</em>) time.
 
-[答案](clrs-sup-3-s-19-4-4.md#b0) · [手册](clrs-sup-2-s-19-4-4.md#b0)
+[Solution](clrs-sup-3-s-19-4-4.md#b0) · [Manual](clrs-sup-2-s-19-4-4.md#b0)
 
 <a id="b123"></a>
 
 <strong>19.4-5</strong> Professor Dante reasons that because node ranks increase strictly along a simple path to the root, node levels must monotonically increase along the path. In other words, if <em>x</em>.<em>rank &gt;</em> 0 and <em>x</em>.<em>p</em> is not a root, then level(<em>x</em>) ≤ level(<em>x</em>.<em>p</em>). Is the professor correct?
 
-[答案](clrs-sup-3-s-19-4-5.md#b0) · [手册](clrs-sup-2-s-19-4-5.md#b0)
+[Solution](clrs-sup-3-s-19-4-5.md#b0) · [Manual](clrs-sup-2-s-19-4-5.md#b0)
 
 <a id="b124"></a>
 
 <strong>19.4-6</strong> The proof of [Lemma 19.13](clrs-19-4.md#b101) ends with scaling the units of potential to dominate the constant hidden in the <em>O</em>(<em>s</em>) term. To be more precise in the proof, you need to change the definition (19.7) of the potential function to multiply each of the two cases by a constant, say <em>c</em>, that dominates the constant in the <em>O</em>(<em>s</em>) term. How must the rest of the analysis change to accommodate this updated potential function?
 
-[答案](clrs-sup-3-s-19-4-6.md#b0) · [手册](clrs-sup-2-s-19-4-6.md#b0)
+[Solution](clrs-sup-3-s-19-4-6.md#b0) · [Manual](clrs-sup-2-s-19-4-6.md#b0)
 
 <a id="b125"></a>
 
 <strong>★ 19.4-7</strong> Consider the function <em>α</em>′(<em>n</em>) = min {<em>k</em> : <em>A</em><sub><em>k</em></sub>(1) ≥ lg(<em>n</em> + 1)}. Show that <em>α</em>′(<em>n</em>) ≤ 3 for all practical values of <em>n</em> and, using [Exercise 19.4-2](clrs-19-4.md#b120), show how to modify the potential-function argument to prove that performing a sequence of <em>m</em> MAKE-SET, UNION, and FIND-SET operations, <em>n</em> of which are MAKE-SET operations, on a disjoint-set forest with union by rank and path compression takes <em>O</em>(<em>mα</em>′(<em>n</em>)) time.
 
-[答案](clrs-sup-3-s-19-4-7.md#b0) · [手册](clrs-sup-2-s-19-4-7.md#b0)
+[Solution](clrs-sup-3-s-19-4-7.md#b0) · [Manual](clrs-sup-2-s-19-4-7.md#b0)

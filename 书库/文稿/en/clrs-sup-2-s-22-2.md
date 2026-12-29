@@ -2,6 +2,8 @@
 
 Source pages 573–574 · [中文](../zh/clrs-sup-2-s-22-2.md) · [目录](../目录.md)
 
+[Question](clrs-22-problems.md#b6)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Consider boxes with dimensions x = (x<sub>1</sub>, …, x<sub>d</sub>), y = (y<sub>1</sub>, …, y<sub>d</sub>), and z = (z<sub>1</sub>, …, z<sub>d</sub>). Suppose there exists a permutation π such that x<sub>π(i)</sub> &lt; y<sub>i</sub> for i = 1, …, d and there exists a permutation π′ such that y<sub>π</sub>′<sub>(i)</sub> &lt; z<sub>i</sub> for i = 1, …, d, so that x nests inside y and y nests inside z. Construct a permutation π′′, where π′′(i) = π(π′(i)). Then for i = 1, …, d, we have x<sub>π</sub>′′<sub>(i)</sub> = x<sub>π(π</sub>′<sub>(i))</sub> &lt; y<sub>π</sub>′<sub>(i)</sub> &lt; z<sub>i</sub>, and so x nests inside z.

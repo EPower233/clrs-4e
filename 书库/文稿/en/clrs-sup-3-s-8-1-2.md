@@ -2,6 +2,8 @@
 
 Source page 98 · [中文](../zh/clrs-sup-3-s-8-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-8-1.md#b20)
+
 <a id="b0"></a>
 
 For either the upper bound or lower bound, start by observing that

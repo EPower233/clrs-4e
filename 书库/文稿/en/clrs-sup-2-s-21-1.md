@@ -2,6 +2,8 @@
 
 Source pages 542–544 · [中文](../zh/clrs-sup-2-s-21-1.md) · [目录](../目录.md)
 
+[Question](clrs-21-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> To see that the minimum spanning tree is unique, observe that since the graph is connected and all edge weights are distinct, then there is a unique light edge crossing every cut. By [Exercise 21.1-6](clrs-21-1.md#b37), the minimum spanning tree is unique.

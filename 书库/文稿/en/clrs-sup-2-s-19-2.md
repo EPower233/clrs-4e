@@ -2,18 +2,20 @@
 
 Source pages 481–483 · [中文](../zh/clrs-sup-2-s-19-2.md) · [目录](../目录.md)
 
+[Question](clrs-19-problems.md#b11)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Denote the number of nodes by n, and let n = (m + 1)/3, so that m = 3n − 1. First, perform the n operations `MAKE-TREE`(v<sub>1</sub>), `MAKE-TREE`(v<sub>2</sub>),..., `MAKE-TREE`(v<sub>n</sub>). Then perform the sequence of n − 1 `GRAFT` operations `GRAFT`(v<sub>1</sub>, v<sub>2</sub>), `GRAFT`(v<sub>2</sub>, v<sub>3</sub>), ..., `GRAFT`(v<sub>n−1</sub>, v<sub>n</sub>); this sequence produces a single disjoint-set tree that is a linear chain of n nodes with v<sub>n</sub> at the root and v<sub>1</sub> as the only leaf. Then perform `FIND-DEPTH`(v<sub>1</sub>) repeatedly, n times. The total number of operations is n + (n − 1) + n = 3n − 1 = m.
 
 <a id="b1"></a>
 
-Each `MAKE-TREE` and `GRAFT` operation takes O(1) time. Each `FIND-DEPTH` operation has to follow an n-node find path, and so each of the n `FIND-DEPTH` operations takes Θ(n) time. The total time is n ⋅ Θ(n) + (2n − 1) ⋅ O(1) =
+Each `MAKE-TREE` and `GRAFT` operation takes O(1) time. Each `FIND-DEPTH` operation has to follow an n-node find path, and so each of the n `FIND-DEPTH` operations takes Θ(n) time. The total time is
 
 <a id="b2"></a>
 
 $$
-\Theta (n^{2}) = \Theta (m^{2}) .
+\begin{aligned}n\cdot\Theta(n)+(2n-1)\cdot O(1)&=\Theta(n^2)\\&=\Theta(m^2).\end{aligned}
 $$
 
 <a id="b3"></a>

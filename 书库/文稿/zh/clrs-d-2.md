@@ -178,7 +178,15 @@ $$
 
 <a id="b40"></a>
 
-<em>x</em><sup>T</sup>(<em>A</em><sup>T</sup><em>A</em>)<em>x</em> = (<em>Ax</em>)<sup>T</sup>(<em>Ax</em>)（由[练习 D.1-2](clrs-d-1.md#b65)）<br> = ∥<em>Ax</em>∥<sup>2</sup>。
+$$
+x^{\mathrm T}(A^{\mathrm T}A)x=(Ax)^{\mathrm T}(Ax)
+$$
+
+（由[练习 D.1-2](clrs-d-1.md#b65)）
+
+$$
+=\lVert Ax\rVert^2.
+$$
 
 <a id="b41"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 15–19 · [中文](../zh/clrs-sup-1-l-2-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-2-2.md#b0)
+
 <a id="b0"></a>
 
 We want to predict the resources that the algorithm requires. Usually, running time.
@@ -230,13 +232,9 @@ The running time depends on the values of t<sub>i</sub>. These vary according to
 
 The array is already sorted.
 
-<a id="b56"></a>
+<a id="b56"></a><a id="b57"></a>
 
-- Always find that A\[i\] ≤ key upon the first time the <strong>while</strong> loop test is run (when
-
-<a id="b57"></a>
-
-i = i − 1).
+- Always find that A\[i\] ≤ key upon the first time the <strong>while</strong> loop test is run (when i = i − 1).
 
 <a id="b58"></a>
 

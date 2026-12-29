@@ -2,6 +2,8 @@
 
 Source pages 153–160 · [中文](../zh/clrs-4-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-4-5.md#b0) · [Manual](clrs-sup-2-l-4-5.md#b0)
+
 参校 · 中文第 3 版 · 4.5 用主方法求解递归式 · 第 67 页
 
 <a id="b0"></a>
@@ -160,7 +162,7 @@ To solve this kind of recurrence, you must use another method, such as the subst
 
 <strong>4.5-1</strong> Use the master method to give tight asymptotic bounds for the following recurrences.
 
-[答案](clrs-sup-3-s-4-5-1.md#b0) · [手册](clrs-sup-2-s-4-5-1.md#b0)
+[Solution](clrs-sup-3-s-4-5-1.md#b0) · [Manual](clrs-sup-2-s-4-5-1.md#b0)
 
 <a id="b38"></a>
 
@@ -206,22 +208,22 @@ $$
 
 <strong>4.5-2</strong> Professor Caesar wants to develop a matrix-multiplication algorithm that is asymptotically faster than Strassen’s algorithm. His algorithm will use the divide-and-conquer method, dividing each matrix into <em>n</em>/4 × <em>n</em>/4 submatrices, and the divide and combine steps together will take Θ(<em>n</em><sup>2</sup>) time. Suppose that the professor’s algorithm creates <em>a</em> recursive subproblems of size <em>n</em>/4. What is the largest integer value of <em>a</em> for which his algorithm could possibly run asymptotically faster than Strassen’s?
 
-[答案](clrs-sup-3-s-4-5-2.md#b0) · [手册](clrs-sup-2-s-4-5-2.md#b0)
+[Solution](clrs-sup-3-s-4-5-2.md#b0) · [Manual](clrs-sup-2-s-4-5-2.md#b0)
 
 <a id="b44"></a>
 
 <strong>4.5-3</strong> Use the master method to show that the solution to the binary-search recurrence <em>T</em> (<em>n</em>) = <em>T</em> (<em>n</em>/2) + Θ(1) is <em>T</em> (<em>n</em>) = Θ(lg <em>n</em>). (See [Exercise 2.3-6](clrs-2-3.md#b60) for a description of binary search.)
 
-[答案](clrs-sup-3-s-4-5-3.md#b0) · [手册](clrs-sup-2-s-4-5-3.md#b0)
+[Solution](clrs-sup-3-s-4-5-3.md#b0) · [Manual](clrs-sup-2-s-4-5-3.md#b0)
 
 <a id="b45"></a>
 
 <strong>4.5-4</strong> Consider the function <em>f</em> (<em>n</em>) = lg <em>n</em>. Argue that although <em>f</em> (<em>n</em>/2) &lt; <em>f</em> (<em>n</em>), the regularity condition <em>af</em> (<em>n</em>/<em>b</em>) ≤ <em>cf</em> (<em>n</em>) with <em>a</em> = 1 and <em>b</em> = 2 does not hold for any constant <em>c</em> &lt; 1. Argue further that for any <em>ϵ</em> &gt; 0, the condition in case 3 that f(n) = Ω(n<sup>log<sub>b</sub> a+ϵ</sup>) does not hold.
 
-[答案](clrs-sup-3-s-4-5-4.md#b0) · [手册](clrs-sup-2-s-4-5-4.md#b0)
+[Solution](clrs-sup-3-s-4-5-4.md#b0) · [Manual](clrs-sup-2-s-4-5-4.md#b0)
 
 <a id="b46"></a>
 
 <strong>4.5-5</strong> Show that for suitable constants <em>a</em>, <em>b</em>, and <em>ϵ</em>, the function <em>f</em> (<em>n</em>) = 2<sup>⌈lg <em>n</em>⌉</sup> satisfies all the conditions in case 3 of the master theorem except the regularity condition.
 
-[答案](clrs-sup-3-s-4-5-5.md#b0) · [手册](clrs-sup-2-s-4-5-5.md#b0)
+[Solution](clrs-sup-3-s-4-5-5.md#b0) · [Manual](clrs-sup-2-s-4-5-5.md#b0)

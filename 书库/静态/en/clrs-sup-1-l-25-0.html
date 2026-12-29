@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter 25 introduction · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-1-l-25-0.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-25-0"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-1-l-25-0">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-1-l-25-0.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Lecture Notes · Chapter 25 · Matchings in Bipartite Graphs</h2><a href="clrs-sup-1-l-25-0.html" aria-current="page">Chapter 25 introduction</a>
+<a href="clrs-sup-1-l-25-1.html">Maximum matching in bipartite graphs</a>
+<a href="clrs-sup-1-l-25-2.html">Stable-marriage problem</a>
+<a href="clrs-sup-1-l-25-3.html">Assignment problem</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h3" href="#b3">Example applications of matching</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-25-0">← Interactive reader</a>
+<div class="meta">Lecture Notes · Chapter 25 · Matchings in Bipartite Graphs · Original page 269</div>
+<h1>Chapter 25 introduction</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-25.html#b0" title="25 Matchings in Bipartite Graphs">Textbook</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">In an undirected graph <span class="math">G = (V, E)</span>, a <strong><em>matching</em></strong> is a subset of edges <span class="math">M ⊆ E</span> such that every vertex in <span class="math">V</span> has at most one incident edge in <span class="math">M</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">This chapter considers matchings in bipartite graphs: <span class="math">V = L ∪ R</span>, and every edge is incident on one vertex in <span class="math">L</span> and one vertex in <span class="math">R</span>. A matching matches vertices in <span class="math">L</span> with vertices in <span class="math">R</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">In some applications, <span class="math">|L| = |R|</span>. In other applications, <span class="math">L</span> and <span class="math">R</span> need not be the same size.</p><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b3"><h3 class="cell">Example applications of matching</h3><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell">• Assigning job candidates to interview slots.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell">• One vertex in <span class="math">L</span> for each candidate.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell">• One vertex in <span class="math">R</span> for each interview slot.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b7"><div class="cell">• Edge <span class="math">(l, r)</span>, where <span class="math">l ∈ L</span> and <span class="math">r ∈ R</span>, if candidate <span class="math">l</span> is available for an interview in slot <span class="math">r</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b8"><div class="cell">• A matching assigns candidates to interview slots.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b9"><div class="cell">• Want a <strong><em>maximum matching</em></strong>: a matching of maximum size. That maximizes the number of candidates interviewed.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b10"><div class="cell">• U.S. National Resident Matching Program.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b11"><div class="cell">• Assigns medical students to residencies in hospitals.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell">• Each student ranks hospitals by preference.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b13"><div class="cell">• Each hospital ranks students.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b14"><div class="cell">• Goal is to assign students to hospitals so that never have a student and hospital that are not matched, yet each ranked the other higher than their match.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b15"><div class="cell">• Example of the “stable-marriage problem.”</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b16"><div class="cell">• Assigning workers to tasks.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b17"><div class="cell">• For each worker, have scores for how good the worker is at each task.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b18"><div class="cell">• Assume equal numbers of workers and tasks.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b19"><div class="cell">• Want to assign workers to tasks to maximize the overall score.</div><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell">Matchings in non-bipartite graphs are also important, but not dealt with in this chapter. <strong><em>Example:</em></strong> Matching roommates.</p><a class="pair" href="../zh/clrs-sup-1-l-25-0.html#b20" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-1-l-24-4.html" rel="prev"><small>← Previous</small>Maximum bipartite matching</a><a href="clrs-sup-1-l-25-1.html" rel="next"><small>Next →</small>Maximum matching in bipartite graphs</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-25-0">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

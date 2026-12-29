@@ -2,6 +2,8 @@
 
 Source page 667 · [中文](../zh/clrs-sup-2-s-26-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-26-2.md#b27)
+
 <a id="b0"></a>
 
 ```

@@ -2,24 +2,26 @@
 
 Source pages 266–267 · [中文](../zh/clrs-sup-2-s-11-1.md) · [目录](../目录.md)
 
+[Question](clrs-11-problems.md#b0)
+
 <a id="b0"></a>
 
-<strong><em>a.</em></strong> Since we assume independent uniform permutation hashing, we can use the same observation as is used in [Corollary 11.7](clrs-11-4.md#b46): that inserting a key entails an unsuccessful search followed by placing the key into the first empty slot found. As in the proof of [Theorem 11.6](clrs-11-4.md#b35), if we let X be the random variable denoting the number of probes in an unsuccessful search, then Pr {X ≥ i} ≤ α<sup>i −1</sup>. Since n ≤ m/2, we have α ≤ 1/2. Letting i = p + 1, we have Pr {X &gt; p} =
+<strong><em>a.</em></strong> Since we assume independent uniform permutation hashing, we can use the same observation as is used in [Corollary 11.7](clrs-11-4.md#b46): that inserting a key entails an unsuccessful search followed by placing the key into the first empty slot found. As in the proof of [Theorem 11.6](clrs-11-4.md#b35), if we let X be the random variable denoting the number of probes in an unsuccessful search, then Pr {X ≥ i} ≤ α<sup>i −1</sup>. Since n ≤ m/2, we have α ≤ 1/2. Letting i = p + 1, we have
 
 <a id="b1"></a>
 
 $$
-\Pr \{ X \ge p + 1\} \le \left(\frac{1}{2}\right)^{(p+1)-1} = 2^{-p} .
+\begin{aligned}\Pr\{X>p\}&=\Pr\{X\ge p+1\}\\&\le\left(\frac12\right)^{(p+1)-1}\\&=2^{-p}.\end{aligned}
 $$
 
 <a id="b2"></a>
 
-<strong><em>b.</em></strong> Substituting p = 2 lg n into the statement of part (a) yields that the probability that the ith insertion requires more than p = 2 lg n probes is at most 2<sup>−2lg n</sup> =
+<strong><em>b.</em></strong> Substituting p = 2 lg n into the statement of part (a) yields that the probability that the ith insertion requires more than p = 2 lg n probes is at most
 
 <a id="b3"></a>
 
 $$
-(2^{\lg n})^{-2} = n^{-2} = \frac{1}{n^{2}} .
+2^{-2\lg n}=(2^{\lg n})^{-2}=n^{-2}=\frac{1}{n^2}.
 $$
 
 <a id="b4"></a>

@@ -2,6 +2,8 @@
 
 原版第 459 页 · [English](../en/clrs-sup-2-s-17-3-1.md) · [目录](../目录.md)
 
+[原题](clrs-17-3.md#b49)
+
 <a id="b0"></a>
 
 在 `LEFT-ROTATE` 末尾增加以下两行。

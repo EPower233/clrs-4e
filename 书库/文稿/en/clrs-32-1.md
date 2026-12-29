@@ -2,6 +2,8 @@
 
 Source pages 1237–1240 · [中文](../zh/clrs-32-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-32-2.md#b0) · [Manual](clrs-sup-2-l-32-2.md#b0)
+
 参校 · 中文第 3 版 · 32.1 朴素字符串匹配算法 · 第 592 页
 
 <a id="b0"></a>
@@ -63,13 +65,13 @@ NAIVE-STRING-MATCHER is far from an optimal procedure for this problem. Indeed, 
 
 <strong>32.1-2</strong> Suppose that all characters in the pattern <em>P</em> are different. Show how to accelerate NAIVE-STRING-MATCHER to run in <em>O</em>(<em>n</em>) time on an <em>n</em>-character text <em>T</em>.
 
-[答案](clrs-sup-3-s-32-1-2.md#b0) · [手册](clrs-sup-2-s-32-1-2.md#b0)
+[Solution](clrs-sup-3-s-32-1-2.md#b0) · [Manual](clrs-sup-2-s-32-1-2.md#b0)
 
 <a id="b10"></a>
 
 <strong>32.1-3</strong> Suppose that pattern <em>P</em> and text <em>T</em> are <em>randomly</em> chosen strings of length <em>m</em> and <em>n</em>, respectively, from the <em>d</em>-ary alphabet Σ<sub><em>d</em></sub> = {0, 1, …, <em>d</em> – 1}, where <em>d</em> ≥ 2. Show that the <em>expected</em> number of character-to-character comparisons made by the implicit loop in line 2 of the naive algorithm is
 
-[答案](clrs-sup-3-s-32-1-3.md#b0) · [手册](clrs-sup-2-s-32-1-3.md#b0)
+[Solution](clrs-sup-3-s-32-1-3.md#b0) · [Manual](clrs-sup-2-s-32-1-3.md#b0)
 
 <a id="b11"></a>
 
@@ -85,7 +87,7 @@ over all executions of this loop. (Assume that the naive algorithm stops compari
 
 <strong>32.1-4</strong> Suppose that the pattern <em>P</em> may contain occurrences of a <strong><em>gap character</em></strong> ♢ that can match an <em>arbitrary</em> string of characters (even one of 0 length). For example, the pattern `ab`♢`ba` ♢ `c` occurs in the text `cabccbacbacab` as
 
-[答案](clrs-sup-3-s-32-1-4.md#b0) · [手册](clrs-sup-2-s-32-1-4.md#b0)
+[Solution](clrs-sup-3-s-32-1-4.md#b0) · [Manual](clrs-sup-2-s-32-1-4.md#b0)
 
 <a id="b14"></a>
 

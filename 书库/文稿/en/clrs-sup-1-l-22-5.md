@@ -2,6 +2,8 @@
 
 Source pages 246–249 · [中文](../zh/clrs-sup-1-l-22-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-22-4.md#b0)
+
 <a id="b0"></a>
 
 Special case of linear programming.
@@ -60,13 +62,9 @@ If x is a feasible solution, then so is x + d for any constant d.
 
 x<sub>i</sub> are times when events are to occur.
 
-<a id="b14"></a>
+<a id="b14"></a><a id="b15"></a>
 
-- Suppose that event x<sub>j</sub> must occur after event x<sub>i</sub> occurs but no more than b<sub>k</sub> time units after event x<sub>i</sub> occurs. Get constraints x<sub>j</sub> − x<sub>i</sub> ≥ 0, which is equivalent to
-
-<a id="b15"></a>
-
-x<sub>i</sub> − x<sub>j</sub> ≤ 0, and x<sub>j</sub> − x<sub>i</sub> ≤ b<sub>k</sub>.
+- Suppose that event x<sub>j</sub> must occur after event x<sub>i</sub> occurs but no more than b<sub>k</sub> time units after event x<sub>i</sub> occurs. Get constraints x<sub>j</sub> − x<sub>i</sub> ≥ 0, which is equivalent to x<sub>i</sub> − x<sub>j</sub> ≤ 0, and x<sub>j</sub> − x<sub>i</sub> ≤ b<sub>k</sub>.
 
 <a id="b16"></a>
 

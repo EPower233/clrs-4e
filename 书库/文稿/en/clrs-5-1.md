@@ -2,6 +2,8 @@
 
 Source pages 184–189 · [中文](../zh/clrs-5-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-5-1.md#b0) · [Manual](clrs-sup-2-l-5-1.md#b0)
+
 参校 · 中文第 3 版 · 5.1 雇用问题 · 第 79 页
 
 <a id="b0"></a>
@@ -104,4 +106,4 @@ When analyzing the running time of a randomized algorithm, we take the expectati
 
 <strong>★ 5.1-3</strong> You wish to implement a program that outputs 0 with probability 1/2 and 1 with probability 1/2. At your disposal is a procedure BIASED-RANDOM that outputs either 0 or 1, but it outputs 1 with some probability <em>p</em> and 0 with probability 1 – <em>p</em>, where 0 &lt; <em>p</em> &lt; 1. You do not know what <em>p</em> is. Give an algorithm that uses BIASED-RANDOM as a subroutine, and returns an unbiased answer, returning 0 with probability 1/2 and 1 with probability 1/2. What is the expected running time of your algorithm as a function of <em>p</em>?
 
-[答案](clrs-sup-3-s-5-1-3.md#b0) · [手册](clrs-sup-2-s-5-1-3.md#b0)
+[Solution](clrs-sup-3-s-5-1-3.md#b0) · [Manual](clrs-sup-2-s-5-1-3.md#b0)

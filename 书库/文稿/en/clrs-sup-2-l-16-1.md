@@ -2,6 +2,8 @@
 
 Source page 416 · [中文](../zh/clrs-sup-2-l-16-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-16.md#b0)
+
 <a id="b0"></a>
 
 ### Amortized analysis

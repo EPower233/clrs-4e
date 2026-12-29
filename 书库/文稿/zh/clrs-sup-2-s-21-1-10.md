@@ -2,6 +2,8 @@
 
 原版第 537 页 · [English](../en/clrs-sup-2-s-21-1-10.md) · [目录](../目录.md)
 
+[原题](clrs-21-1.md#b41)
+
 <a id="b0"></a>
 
 令 $w(T)=\sum_{(x,y)\in T}w(x,y)$。于是有 w′(T) = w(T) − k。考虑任意另一棵生成树 T′，则 w(T) ≤ w(T′)。

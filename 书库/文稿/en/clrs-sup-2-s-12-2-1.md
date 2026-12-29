@@ -2,6 +2,8 @@
 
 Source page 282 · [中文](../zh/clrs-sup-2-s-12-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-12-2.md#b25)
+
 <a id="b0"></a>
 
 As search for key k goes down a binary search tree, keys less than k must monotonically increase and keys greater than k must monotonically decrease. Sequences (c) and (e) do not have this property. In sequence (c), the keys greater than 363 go from 911 to 912. In sequence (e) the keys less than 363 go from 347 to 299.

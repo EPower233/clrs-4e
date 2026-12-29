@@ -2,6 +2,8 @@
 
 Source pages 429–436 · [中文](../zh/clrs-12-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-12-4.md#b0) · [Manual](clrs-sup-2-l-12-4.md#b0)
+
 参校 · 中文第 3 版 · 12.3 插入和删除 · 第 179 页
 
 <a id="b0"></a>
@@ -77,7 +79,7 @@ The procedure for deleting a given node <em>z</em> from a binary search tree <em
 
 <a id="b14"></a>
 
-![Figure 12.4 Deleting a node z, in blue, from a binary search tree. Node z may be the ro…](../../assets/clrs/i7041.jpg)
+![Figure 12.4 · Deleting a node in a binary search tree](../../assets/art4/i7041-en.svg)
 
 <a id="b15"></a>
 
@@ -170,19 +172,19 @@ The dynamic-set operations INSERT and DELETE can be implemented so that each one
 
 <strong>12.3-1</strong> Give a recursive version of the TREE-INSERT procedure.
 
-[答案](clrs-sup-3-s-12-3-1.md#b0) · [手册](clrs-sup-2-s-12-3-1.md#b0)
+[Solution](clrs-sup-3-s-12-3-1.md#b0) · [Manual](clrs-sup-2-s-12-3-1.md#b0)
 
 <a id="b32"></a>
 
 <strong>12.3-2</strong> Suppose that you construct a binary search tree by repeatedly inserting distinct values into the tree. Argue that the number of nodes examined in searching for a value in the tree is 1 plus the number of nodes examined when the value was first inserted into the tree.
 
-[答案](clrs-sup-3-s-12-3-2.md#b0) · [手册](clrs-sup-2-s-12-3-2.md#b0)
+[Solution](clrs-sup-3-s-12-3-2.md#b0) · [Manual](clrs-sup-2-s-12-3-2.md#b0)
 
 <a id="b33"></a>
 
 <strong>12.3-3</strong> You can sort a given set of <em>n</em> numbers by first building a binary search tree containing these numbers (using TREE-INSERT repeatedly to insert the numbers one by one) and then printing the numbers by an inorder tree walk. What are the worst-case and best-case running times for this sorting algorithm?
 
-[答案](clrs-sup-3-s-12-3-3.md#b0) · [手册](clrs-sup-2-s-12-3-3.md#b0)
+[Solution](clrs-sup-3-s-12-3-3.md#b0) · [Manual](clrs-sup-2-s-12-3-3.md#b0)
 
 <a id="b34"></a>
 
@@ -192,13 +194,13 @@ The dynamic-set operations INSERT and DELETE can be implemented so that each one
 
 <strong>12.3-5</strong> Is the operation of deletion “commutative” in the sense that deleting <em>x</em> and then <em>y</em> from a binary search tree leaves the same tree as deleting <em>y</em> and then <em>x</em>? Argue why it is or give a counterexample.
 
-[答案](clrs-sup-3-s-12-3-5.md#b0) · [手册](clrs-sup-2-s-12-3-5.md#b0)
+[Solution](clrs-sup-3-s-12-3-5.md#b0) · [Manual](clrs-sup-2-s-12-3-5.md#b0)
 
 <a id="b36"></a>
 
 <strong>12.3-6</strong> Suppose that instead of each node <em>x</em> keeping the attribute <em>x</em><em>.</em><em>p</em>, pointing to <em>x</em>’s parent, it keeps <em>x</em><em>.</em><em>succ</em>, pointing to <em>x</em>’s successor. Give pseudocode for TREE-SEARCH, TREE-INSERT, and TREE-DELETE on a binary search tree <em>T</em> using this representation. These procedures should operate in <em>O</em>(<em>h</em>) time, where <em>h</em> is the height of the tree <em>T</em>. You may assume that all keys in the binary search tree are distinct. (<em>Hint:</em> You might wish to implement a subroutine that returns the parent of a node.)
 
-[答案](clrs-sup-3-s-12-3-6.md#b0) · [手册](clrs-sup-2-s-12-3-6.md#b0)
+[Solution](clrs-sup-3-s-12-3-6.md#b0) · [Manual](clrs-sup-2-s-12-3-6.md#b0)
 
 <a id="b37"></a>
 

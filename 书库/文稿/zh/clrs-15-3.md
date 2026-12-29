@@ -2,6 +2,8 @@
 
 原版第 570–581 页 · [English](../en/clrs-15-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-15-4.md#b0) · [手册](clrs-sup-2-l-15-4.md#b0)
+
 参校 · 中文第 3 版 · 16.3 赫夫曼编码 · 第 259 页
 
 <a id="b0"></a>
@@ -62,7 +64,7 @@
 
 <a id="b13"></a>
 
-![Figure 15.5 Trees corresponding to the coding schemes in Figure 15.4. Each leaf is labe…](../../assets/clrs/i8807.jpg)
+![图 15.5 · 定长编码树与最优无前缀码树](../../assets/art4/i8807-zh.svg)
 
 <a id="b14"></a>
 
@@ -123,7 +125,7 @@ HUFFMAN(C)
 
 <a id="b25"></a>
 
-![Figure 15.6 The steps of Huffman’s algorithm for the frequencies given in Figure 15.4. …](../../assets/clrs/i8821.jpg)
+![图 15.6 · 哈夫曼算法的六个阶段](../../assets/art4/i8821-zh.svg)
 
 <a id="b26"></a>
 
@@ -171,7 +173,7 @@ HUFFMAN 过程的工作原理如下。第 2 行用 <em>C</em> 中的字符初始
 
 <a id="b37"></a>
 
-![Figure 15.7 An illustration of the key step in the proof of Lemma 15.2. In the optimal …](../../assets/clrs/i8829.jpg)
+![图 15.7 · 交换最优树中的叶结点](../../assets/art4/i8829-zh.svg)
 
 <a id="b38"></a>
 

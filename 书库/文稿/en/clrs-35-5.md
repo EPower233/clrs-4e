@@ -2,6 +2,8 @@
 
 Source pages 1449–1457 · [中文](../zh/clrs-35-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-35-6.md#b0) · [Manual](clrs-sup-2-l-35-6.md#b0)
+
 参校 · 中文第 3 版 · 35.5 子集和问题 · 第 677 页
 
 <a id="b0"></a>
@@ -182,19 +184,27 @@ line 1: <em>L</em><sub>0</sub> = 〈0〉,
 
 <a id="b34"></a>
 
-line 3: <em>L</em><sub>1</sub> = 〈0, 104〉,<br>line 4: <em>L</em><sub>1</sub> = 〈0, 104〉,<br>line 5: <em>L</em><sub>1</sub> = 〈0, 104〉,
+$$
+\begin{aligned}\text{line 3:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\\\text{line 4:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\\\text{line 5:}\quad L_{1}&=\langle 0,\allowbreak 104\rangle,\end{aligned}
+$$
 
 <a id="b35"></a>
 
-line 3: <em>L</em><sub>2</sub> = 〈0, 102, 104, 206〉,<br>line 4: <em>L</em><sub>2</sub> = 〈0, 102, 206〉,<br>line 5: <em>L</em><sub>2</sub> = 〈0, 102, 206〉,
+$$
+\begin{aligned}\text{line 3:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 104,\allowbreak 206\rangle,\\\text{line 4:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 206\rangle,\\\text{line 5:}\quad L_{2}&=\langle 0,\allowbreak 102,\allowbreak 206\rangle,\end{aligned}
+$$
 
 <a id="b36"></a>
 
-line 3: <em>L</em><sub>3</sub> = 〈0, 102, 201, 206, 303, 407〉,<br>line 4: <em>L</em><sub>3</sub> = 〈0, 102, 201, 303, 407〉,<br>line 5: <em>L</em><sub>3</sub> = 〈0, 102, 201, 303〉,
+$$
+\begin{aligned}\text{line 3:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 206,\allowbreak 303,\allowbreak 407\rangle,\\\text{line 4:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 303,\allowbreak 407\rangle,\\\text{line 5:}\quad L_{3}&=\langle 0,\allowbreak 102,\allowbreak 201,\allowbreak 303\rangle,\end{aligned}
+$$
 
 <a id="b37"></a>
 
-line 3: <em>L</em><sub>4</sub> = 〈0, 101, 102, 201, 203, 302, 303, 404〉,<br>line 4: <em>L</em><sub>4</sub> = 〈0, 101, 201, 302, 404〉,<br>line 5: <em>L</em><sub>4</sub> = 〈0, 101, 201, 302〉.
+$$
+\begin{aligned}\text{line 3:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 102,\allowbreak 201,\allowbreak 203,\allowbreak 302,\allowbreak 303,\allowbreak 404\rangle,\\\text{line 4:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 201,\allowbreak 302,\allowbreak 404\rangle,\\\text{line 5:}\quad L_{4}&=\langle 0,\allowbreak 101,\allowbreak 201,\allowbreak 302\rangle.\end{aligned}
+$$
 
 <a id="b38"></a>
 

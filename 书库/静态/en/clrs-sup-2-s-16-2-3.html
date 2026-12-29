@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Exercise 16.2-3 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-16-2-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-16-2-3"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-16-2-3">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-16-2-3.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 16 · Amortized Analysis</h2><a href="clrs-sup-2-l-16-1.html">Chapter 16 overview</a>
+<a href="clrs-sup-2-l-16-2.html">Aggregate analysis</a>
+<a href="clrs-sup-2-l-16-3.html">Accounting method</a>
+<a href="clrs-sup-2-l-16-4.html">Potential method</a>
+<a href="clrs-sup-2-l-16-5.html">Dynamic tables</a>
+<a href="clrs-sup-2-s-16-1-1.html">Solution to Exercise 16.1-1</a>
+<a href="clrs-sup-2-s-16-1-2.html">Solution to Exercise 16.1-2</a>
+<a href="clrs-sup-2-s-16-1-3.html">Solution to Exercise 16.1-3</a>
+<a href="clrs-sup-2-s-16-2-1.html">Solution to Exercise 16.2-1</a>
+<a href="clrs-sup-2-s-16-2-2.html">Solution to Exercise 16.2-2</a>
+<a href="clrs-sup-2-s-16-2-3.html" aria-current="page">Solution to Exercise 16.2-3</a>
+<a href="clrs-sup-2-s-16-3-1.html">Solution to Exercise 16.3-1</a>
+<a href="clrs-sup-2-s-16-3-2.html">Solution to Exercise 16.3-2</a>
+<a href="clrs-sup-2-s-16-3-3.html">Solution to Exercise 16.3-3</a>
+<a href="clrs-sup-2-s-16-3-4.html">Solution to Exercise 16.3-4</a>
+<a href="clrs-sup-2-s-16-3-5.html">Solution to Exercise 16.3-5</a>
+<a href="clrs-sup-2-s-16-3-6.html">Solution to Exercise 16.3-6</a>
+<a href="clrs-sup-2-s-16-4-1.html">Solution to Exercise 16.4-1</a>
+<a href="clrs-sup-2-s-16-4-2.html">Solution to Exercise 16.4-2</a>
+<a href="clrs-sup-2-s-16-4-3.html">Solution to Exercise 16.4-3</a>
+<a href="clrs-sup-2-s-16-4-4.html">Solution to Exercise 16.4-4</a>
+<a href="clrs-sup-2-s-16-1.html">Solution to Problem 16-1</a>
+<a href="clrs-sup-2-s-16-2.html">Solution to Problem 16-2</a>
+<a href="clrs-sup-2-s-16-4.html">Solution to Problem 16-4</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-16-2-3">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 16 · Amortized Analysis · Original pages 431–432</div>
+<h1>Solution to Exercise 16.2-3</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-16-2.html#b19" title="16.2 The accounting method">Question</a></nav>
+<div id="flow"><div class="row k-note" id="b0"><aside class="cell"><strong><em>This solution is also posted publicly</em></strong></aside><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">We introduce a new field <span class="math">A.max</span> to hold the index of the high-order <span class="math">1</span> in <span class="math">A</span>. Initially, <span class="math">A.max</span> is set to <span class="math">−1</span>, since the low-order bit of <span class="math">A</span> is at index <span class="math">0</span> and there are initially no <span class="math">1</span>s in <span class="math">A</span>. The value of <span class="math">A.max</span> is updated as appropriate when the counter is incremented or reset, and this value limits how much of <span class="math">A</span> must be looked at to reset it. By controlling the cost of <code>RESET</code> in this way, we can limit it to an amount that can be covered by credit from earlier <code>INCREMENT</code> operations.</p><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b2"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">INCREMENT(A, k)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">i = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i &lt; k and A[i] == 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[i] = 0</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">i = i + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if i &lt; k</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[i] = 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">// Additions to book’s INCREMENT start here.</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A.max = max {A.max, i}</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else A.max = −1</span></span></code></pre><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b3"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">RESET(A)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 0 to A.max</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[i] = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">A.max = −1</span></span></code></pre><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">As for the counter in the book, we assume that it costs $1 to flip a bit. In addition, we assume it costs $1 to update <span class="math">A.max</span>.</p><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">Setting and resetting of bits by <code>INCREMENT</code> will work exactly as for the original counter in the book: $1 pays to set one bit to <span class="math">1</span>, $1 is placed on the bit that is set to <span class="math">1</span> as credit, and the credit on each <span class="math">1</span> bit pays to reset the bit during incrementing.</p><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">In addition, $1 pays for updating <em>max</em>, and if <em>max</em> increases, place an additional $1 of credit on the new high-order <span class="math">1</span>. (If <em>max</em> doesn’t increase, we can just waste that $1—it won’t be needed.) Since <code>RESET</code> manipulates bits at positions only up to <span class="math">A.max</span>, and since each bit up to there must have become the high-order <span class="math">1</span> at some time before the high-order <span class="math">1</span> got up to <span class="math">A.max</span>, every bit seen by <code>RESET</code> has $1 of credit on it. So the zeroing of bits of <span class="math">A</span> by <code>RESET</code> can be completely paid for by the credit stored on the bits. We just need $1 to pay for resetting <em>max</em>.</p><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Thus charging $4 for each <code>INCREMENT</code> and $1 for each <code>RESET</code> is sufficient, so that the sequence of <span class="math">n</span> <code>INCREMENT</code> and <code>RESET</code> operations takes <span class="math">O(n)</span> time.</p><a class="pair" href="../zh/clrs-sup-2-s-16-2-3.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-16-2-2.html" rel="prev"><small>← Previous</small>Solution to Exercise 16.2-2</a><a href="clrs-sup-2-s-16-3-1.html" rel="next"><small>Next →</small>Solution to Exercise 16.3-1</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-16-2-3">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

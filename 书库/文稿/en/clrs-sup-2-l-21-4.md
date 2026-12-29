@@ -2,6 +2,8 @@
 
 Source pages 532–533 · [中文](../zh/clrs-sup-2-l-21-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-21-2.md#b0)
+
 <a id="b0"></a>
 
 - Builds one tree, so A is always a tree.

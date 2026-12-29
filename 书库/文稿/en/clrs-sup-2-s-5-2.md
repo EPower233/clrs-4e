@@ -2,6 +2,8 @@
 
 Source pages 124–126 · [中文](../zh/clrs-sup-2-s-5-2.md) · [目录](../目录.md)
 
+[Question](clrs-5-problems.md#b7)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Here is pseudocode for `RANDOM-SEARCH`:

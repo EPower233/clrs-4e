@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>思考题 2-4 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-2-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-2-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-2-4">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-2-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 2 章 · 入门</h2><a href="clrs-sup-3-s-2-1-2.html">练习 2.1-2 解答</a>
+<a href="clrs-sup-3-s-2-1-3.html">练习 2.1-3 解答</a>
+<a href="clrs-sup-3-s-2-1-4.html">练习 2.1-4 解答</a>
+<a href="clrs-sup-3-s-2-1-5.html">练习 2.1-5 解答</a>
+<a href="clrs-sup-3-s-2-2-1.html">练习 2.2-1 解答</a>
+<a href="clrs-sup-3-s-2-2-2.html">练习 2.2-2 解答</a>
+<a href="clrs-sup-3-s-2-2-3.html">练习 2.2-3 解答</a>
+<a href="clrs-sup-3-s-2-2-4.html">练习 2.2-4 解答</a>
+<a href="clrs-sup-3-s-2-3-2.html">练习 2.3-2 解答</a>
+<a href="clrs-sup-3-s-2-3-3.html">练习 2.3-3 解答</a>
+<a href="clrs-sup-3-s-2-3-4.html">练习 2.3-4 解答</a>
+<a href="clrs-sup-3-s-2-3-5.html">练习 2.3-5 解答</a>
+<a href="clrs-sup-3-s-2-3-6.html">练习 2.3-6 解答</a>
+<a href="clrs-sup-3-s-2-3-7.html">练习 2.3-7 解答</a>
+<a href="clrs-sup-3-s-2-3-8.html">练习 2.3-8 解答</a>
+<a href="clrs-sup-3-s-2-1.html">思考题 2-1 解答</a>
+<a href="clrs-sup-3-s-2-2.html">思考题 2-2 解答</a>
+<a href="clrs-sup-3-s-2-3.html">思考题 2-3 解答</a>
+<a href="clrs-sup-3-s-2-4.html" aria-current="page">思考题 2-4 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-2-4">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 2 章 · 入门 · 原版第 21–23 页</div>
+<h1>思考题 2-4 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-2-problems.html#b28" title="思考题">原题</a></nav>
+<div id="flow"><div class="row k-note" id="b0"><aside class="cell">本解答也已公开发布</aside><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b0" lang="en">English</a></div>
+<div class="row k-li" id="b1"><div class="cell">a. 逆序对为 <span class="math">(1, 5), (2, 5), (3, 4), (3, 5), (4, 5)</span>。（请记住，逆序对用下标表示，而非用数组中的值表示。）</div><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">b. 在元素取自 <span class="math">{1, 2, …, n}</span> 的数组中，逆序对最多的是 <span class="math">⟨n, n − 1, n − 2, …, 2, 1⟩</span>。对所有满足 <span class="math">1 ≤ i &lt; j ≤ n</span> 的下标，都有一个逆序对 <span class="math">(i, j)</span>。这样的逆序对共有 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mi>n</mi><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\binom{n}{2}=n(n-1)/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7454em;"><span style="top:-2.355em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.144em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">n</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mord">/2</span></span></span></span></span> 个。</div><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">c. 假设数组 <span class="math">A</span> 最初有一个逆序对 <span class="math">(k, i)</span>。那么 <span class="math">k &lt; i</span> 且 <span class="math">A[k] &gt; A[i]</span>。当第 1–8 行的外层 <strong>for</strong> 循环执行赋值 <span class="math">key = A[i]</span> 时，原先在 <span class="math">A[k]</span> 中的值仍在 <span class="math">A[i]</span> 左侧的某个位置。也就是说，它位于 <span class="math">A[j]</span> 中，其中 <span class="math">1 ≤ j &lt; i</span>，因此这个逆序对现在变成了 <span class="math">(j, i)</span>。第 5–7 行的 <strong>while</strong> 循环会在某次迭代中将 <span class="math">A[j]</span> 向右移一位。第 8 行最终会将 key 放在这个元素的左边，从而消除这个逆序对。由于第 5 行只移动大于 key 的元素，因此它只移动对应于逆序对的元素。换句话说，第 5–7 行的 <strong>while</strong> 循环的每次迭代都对应着一个逆序对的消除。</div><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">d. 按照提示，修改归并排序，使其在 <span class="math">Θ(n lg n)</span> 时间内统计逆序对的个数。</div><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">首先，定义合并逆序对为归并排序执行过程中出现的如下情形。<code>MERGE</code> 过程将 <span class="math">A[p: q]</span> 复制到 <span class="math">L</span>、将 <span class="math">A[q + 1: r]</span> 复制到 <span class="math">R</span> 之后，<span class="math">L</span> 中有值 <span class="math">x</span>，<span class="math">R</span> 中有值 <span class="math">y</span>，且 <span class="math">x &gt; y</span>。考虑逆序对 <span class="math">(i, j)</span>，令 <span class="math">x = A[i]</span> 且 <span class="math">y = A[j]</span>，于是 <span class="math">i &lt; j</span> 且 <span class="math">x &gt; y</span>。我们断言，如果运行归并排序，恰好会有一个合并逆序对涉及 <span class="math">x</span> 和 <span class="math">y</span>。要理解其中的原因，注意数组元素只会在 <code>MERGE</code> 过程中改变位置。此外，由于 <code>MERGE</code> 保持 <span class="math">L</span> 中各元素的相对顺序，对 <span class="math">R</span> 也一样，因此两个元素要改变彼此的相对顺序，唯一的可能是较大的元素出现在 <span class="math">L</span> 中，较小的元素出现在 <span class="math">R</span> 中。所以至少有一个合并逆序对涉及 <span class="math">x</span> 和 <span class="math">y</span>。要说明这样的合并逆序对恰好有一个，只需注意，在任何一次同时涉及 <span class="math">x</span> 和 <span class="math">y</span> 的 <code>MERGE</code> 调用之后，二者就处于同一个已排序的子数组中。因此在以后的任意一次相关调用中，二者要么都出现在 <span class="math">L</span> 中，要么都出现在 <span class="math">R</span> 中。断言得证。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">我们已经证明，每个逆序对都对应一个合并逆序对。实际上，逆序对与合并逆序对之间存在一一对应关系。假设有一个合并逆序对涉及值 <span class="math">x</span> 和 <span class="math">y</span>，其中 <span class="math">x</span> 原为 <span class="math">A[i]</span>，<span class="math">y</span> 原为 <span class="math">A[j]</span>。因为这是一个合并逆序对，所以 <span class="math">x &gt; y</span>。又因为 <span class="math">x</span> 在 <span class="math">L</span> 中，<span class="math">y</span> 在 <span class="math">R</span> 中，所以 <span class="math">x</span> 所在的子数组一定排在包含 <span class="math">y</span> 的子数组之前。因此，<span class="math">x</span> 的原始位置 <span class="math">i</span> 在 <span class="math">y</span> 的原始位置 <span class="math">j</span> 之前，从而 <span class="math">(i, j)</span> 是一个逆序对。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">既然已经证明了逆序对与合并逆序对之间存在一一对应关系，就只需统计合并逆序对的个数。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">考察一个涉及 <span class="math">R</span> 中的 <span class="math">y</span> 的合并逆序对。设 <span class="math">z</span> 是 <span class="math">L</span> 中大于 <span class="math">y</span> 的最小值。在合并过程中的某一时刻，<span class="math">z</span> 和 <span class="math">y</span> 会分别成为 <span class="math">L</span> 和 <span class="math">R</span> 中「露出」的值，即在 <code>MERGE</code> 的第 13 行中有 <span class="math">z = L[i]</span> 且 <span class="math">y = R[j]</span>。此时，<span class="math">y</span> 与 <span class="math">L[i], L[i + 1], L[i + 2], …, L[n<sub>L</sub> − 1]</span> 分别构成合并逆序对，并且涉及 <span class="math">y</span> 的合并逆序对只有这 <span class="math">n<sub>L</sub> − i</span> 个。因此，需要在 <code>MERGE</code> 过程中检测 <span class="math">z</span> 和 <span class="math">y</span> 首次同时露出的时刻，并将当时 <span class="math">n<sub>L</sub> − i</span> 的值加到合并逆序对总数中。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">下面的伪代码仿照归并排序，按刚才介绍的方法工作。它还会对数组 <span class="math">A</span> 排序。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b9" lang="en">English</a></div>
+<div class="row k-code" id="b10"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MERGE-INVERSIONS(A, p, q, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">n<sub>L</sub> = q − p + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">n<sub>R</sub> = r − q</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">let L[0 : n<sub>L</sub> − 1] and R[0 : n<sub>R</sub> − 1] be new arrays</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 0 to n<sub>L</sub> − 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">L[i] = A[p + i − 1]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = 0 to n<sub>R</sub> − 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">R[j] = A[q + j]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">i = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">j = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">k = p</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">inversions = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i &lt; n<sub>L</sub> and j &lt; n<sub>R</sub></span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if L[i] ≤ R[j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">inversions = inversions + n<sub>L</sub> − i</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">A[k] = L[i]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">i = i + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else A[k] = R[j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">j = j + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">k = k + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i &lt; n<sub>L</sub></span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[k] = L[i]</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">i = i + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">k = k + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while j &lt; n<sub>R</sub></span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[k] = R[j]</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">j = j + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">k = k + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return inversions</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b10" lang="en">English</a></div>
+<div class="row k-code" id="b11"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">COUNT-INVERSIONS(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">inversions = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if p &lt; r</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">q = ⌊(p + r)/2⌋</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">inversions = inversions + COUNT-INVERSIONS(A, p, q)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">inversions = inversions + COUNT-INVERSIONS(A, q + 1, r)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">inversions = inversions + MERGE-INVERSIONS(A, p, q, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return inversions</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">初始调用为 <code>COUNT-INVERSIONS</code><span class="math">(A, 1, n)</span>。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">在 <code>MERGE-INVERSIONS</code> 中，每当 <span class="math">R[j]</span> 已经露出，且数组 <span class="math">L</span> 中有一个大于 <span class="math">R[j]</span> 的值露出时，就把 <span class="math">L</span> 中剩余的元素个数加到 inversions 上。随后，由于 <span class="math">R[j + 1]</span> 露出，<span class="math">R[j]</span> 就再也不会露出了。</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">每次过程调用和合并过程最后一个 <strong>for</strong> 循环的每次迭代都只增加了常数的工作量，所以上述伪代码的总运行时间与归并排序相同，均为</p><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b14" lang="en">English</a></div>
+<div class="row k-math" id="b15"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo stretchy="false">(</mo><mi>n</mi><mi>lg</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\Theta (n \lg  n) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Θ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-3-s-2-4.html#b15" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-2-3.html" rel="prev"><small>← 上一节</small>思考题 2-3 解答</a><a href="clrs-sup-3-s-3-1-1.html" rel="next"><small>下一节 →</small>练习 3.1-1 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-2-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 Source page 307 · [中文](../zh/clrs-sup-2-s-13-1-7.md) · [目录](../目录.md)
 
+[Question](clrs-13-1.md#b30)
+
 <a id="b0"></a>
 
 Since a red-black tree can have no red nodes, the smallest possible ratio of red internal nodes to black internal nodes is 0.

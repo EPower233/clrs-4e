@@ -2,6 +2,8 @@
 
 原版第 367–369 页 · [English](../en/clrs-sup-3-s-24-3.md) · [目录](../目录.md)
 
+[原题](clrs-24-problems.md#b13)
+
 <a id="b0"></a>
 
 a. 用反证法。假设存在某个 C<sub>k</sub> ∈ R<sub>i</sub> 使得 C<sub>k</sub> ∉ T。由于 C<sub>k</sub> ∉ T，必有 C<sub>k</sub> ∈ S。另一方面，J<sub>i</sub> ∈ T。因此，边 (C<sub>k</sub>, J<sub>i</sub>) 穿过割 (S, T)。但由构造可知 c(C<sub>k</sub>, J<sub>i</sub>) = ∞，这与 (S, T) 是容量有限的割这一假设矛盾。

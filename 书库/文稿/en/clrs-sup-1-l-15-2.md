@@ -2,6 +2,8 @@
 
 Source pages 175–179 · [中文](../zh/clrs-sup-1-l-15-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-15-1.md#b0)
+
 <a id="b0"></a>
 
 n <strong><em>activities</em></strong> require <em>exclusive</em> use of a common resource. For example, scheduling the use of a classroom.
@@ -141,13 +143,9 @@ $$
 
 #### Claim
 
-<a id="b33"></a>
+<a id="b33"></a><a id="b34"></a>
 
-Optimal solution A<sub>ij</sub> must include optimal solutions for the two subproblems for
-
-<a id="b34"></a>
-
-S<sub>ik</sub> and S<sub>kj</sub>.
+Optimal solution A<sub>ij</sub> must include optimal solutions for the two subproblems for S<sub>ik</sub> and S<sub>kj</sub>.
 
 <a id="b35"></a>
 

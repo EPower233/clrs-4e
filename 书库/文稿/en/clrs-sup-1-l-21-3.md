@@ -2,6 +2,8 @@
 
 Source pages 234–236 · [中文](../zh/clrs-sup-1-l-21-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-21-2.md#b0)
+
 <a id="b0"></a>
 
 G = (V, E) is a connected, undirected, weighted graph. w: E → ℝ.

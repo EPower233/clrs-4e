@@ -2,6 +2,8 @@
 
 Source pages 37–39 · [中文](../zh/clrs-sup-1-l-3-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-3-3.md#b0)
+
 <a id="b0"></a>
 
 > \[You probably do not want to use lecture time going over all the definitions and properties given in [Section 3.3](clrs-3-3.md), but it might be worth spending a few minutes of lecture time on some of the following.\]

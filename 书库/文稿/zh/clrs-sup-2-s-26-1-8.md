@@ -2,6 +2,8 @@
 
 原版第 665–666 页 · [English](../en/clrs-sup-2-s-26-1-8.md) · [目录](../目录.md)
 
+[原题](clrs-26-1.md#b134)
+
 <a id="b0"></a>
 
 照例通过计算 `P-TRANSPOSE` 的串行化版本的运行时间来分析其工作量，即把两个并行 for 循环都替换为普通的 <strong>for</strong> 循环。可以用以下和式计算 `P-TRANSPOSE` 的工作量：

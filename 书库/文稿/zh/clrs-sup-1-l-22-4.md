@@ -2,6 +2,8 @@
 
 原版第 244–246 页 · [English](../en/clrs-sup-1-l-22-4.md) · [目录](../目录.md)
 
+[教材](clrs-22-3.md#b0)
+
 <a id="b0"></a>
 
 不允许有负权边。
@@ -74,7 +76,7 @@ DIJKSTRA(G, w, s)
 
 <a id="b14"></a>
 
-![Diagram from Dijkstra’s algorithm](../../assets/supfig/c106.svg)
+![单源最短路径示例](../../assets/supfig/c106-zh.svg)
 
 <a id="b15"></a>
 
@@ -136,15 +138,9 @@ DIJKSTRA(G, w, s)
 
 - x ∈ S ⇒ x.d = δ(s, x)。将 x 加入 S 时，已对边 (x, y) 进行松弛。由收敛性质 ⇒ 当时就已令 y.d = δ(s, y)。
 
-<a id="b30"></a>
+<a id="b30"></a><a id="b31"></a>
 
-- 因此，有 δ(s, y) ≤ δ(s, u) ≤ u.d ≤ y.d 且 y.d = δ(s, y) ⇒ δ(s, y) =
-
-<a id="b31"></a>
-
-$$
-δ(s,\allowbreak  u) = u.d = y.d .
-$$
+- 因此，有 δ(s, y) ≤ δ(s, u) ≤ u.d ≤ y.d 且 $y.d=\delta(s,y)\Rightarrow\delta(s,y)=\delta(s,u)=u.d=y.d$。
 
 <a id="b32"></a>
 

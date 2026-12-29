@@ -2,6 +2,8 @@
 
 Source page 130 · [中文](../zh/clrs-sup-3-s-10-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-10-1.md#b37)
+
 <a id="b0"></a>
 
 We can construct the binary representation of the (lg m + lg n)-bit index as

@@ -2,6 +2,8 @@
 
 Source pages 217–218 · [中文](../zh/clrs-sup-3-s-15-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-15-1.md#b41)
+
 <a id="b0"></a>
 
 The tricky part is determining which activities are in the set S<sub>ij</sub>. If activity k is in S<sub>ij</sub>, then we must have i &lt; k &lt; j, which means that j − i ≥ 2, but we must also have that f<sub>i</sub> ≤ s<sub>k</sub> and f<sub>k</sub> ≤ s<sub>j</sub>. If we start k at j − 1 and decrement k, we can stop once k reaches i, but we can also stop once we find that f<sub>k</sub> ≤ f<sub>i</sub>, since then activities i + 1 through k cannot be compatible with activity i.

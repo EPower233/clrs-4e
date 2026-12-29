@@ -2,6 +2,8 @@
 
 Source page 276 · [中文](../zh/clrs-sup-3-s-20-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-20-1.md#b19)
+
 <a id="b0"></a>
 
 It takes Θ(V + E) time to compute either the in-degree of every vertex or the out-degree of every vertex. For the out-degrees, just count the length of each adjacency list. For the in-degrees, do the following:

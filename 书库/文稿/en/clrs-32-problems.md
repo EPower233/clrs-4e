@@ -43,7 +43,7 @@ REPETITION-MATCHER(T, P, n, m)
 
 <strong><em>32-2 A linear-time suffix-array algorithm</em></strong>
 
-[答案](clrs-sup-3-s-32-2.md#b0) · [手册](clrs-sup-2-s-32-2.md#b0)
+[Solution](clrs-sup-3-s-32-2.md#b0) · [Manual](clrs-sup-2-s-32-2.md#b0)
 
 <a id="b7"></a>
 
@@ -194,7 +194,7 @@ This completes the description of a linear-time algorithm for computing suffix a
 
 <strong><em>32-3 Burrows-Wheeler transform</em></strong>
 
-[答案](clrs-sup-3-s-32-3.md#b0) · [手册](clrs-sup-2-s-32-3.md#b0)
+[Solution](clrs-sup-3-s-32-3.md#b0) · [Manual](clrs-sup-2-s-32-3.md#b0)
 
 <a id="b41"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 677–678 · [中文](../zh/clrs-sup-2-l-30-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-30.md#b0)
+
 <a id="b0"></a>
 
 ### Chapter outline
@@ -70,13 +72,9 @@ A variety of operations extend to polynomials.
 
 <strong><em>Polynomial addition</em></strong>: If A(x) and B(x) are polynomials of degree-bound n, their <strong><em>sum</em></strong> is a polynomial C(x) also of degree-bound n, such that C(x) = A(x) + B(x) for all x in the underlying field.
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a>
 
-If $A(x)=\sum^{n-1}_{j=0}a_{j}x^{j}$ and $B(x)=\sum^{n-1}_{j=0}b_{j}x^{j}$, then $C(x)=\sum^{n-1}_{j=0}c_{j}x^{j}$, where
-
-<a id="b18"></a>
-
-c<sub>j</sub> = a<sub>j</sub> + b<sub>j</sub> for j = 0, 1, …, n − 1.
+If $A(x)=\sum^{n-1}_{j=0}a_{j}x^{j}$ and $B(x)=\sum^{n-1}_{j=0}b_{j}x^{j}$, then $C(x)=\sum^{n-1}_{j=0}c_{j}x^{j}$, where c<sub>j</sub> = a<sub>j</sub> + b<sub>j</sub> for j = 0, 1, …, n − 1.
 
 <a id="b19"></a>
 

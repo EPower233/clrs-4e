@@ -2,6 +2,8 @@
 
 Source pages 927–936 · [中文](../zh/clrs-25-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-25-2.md#b0) · [Manual](clrs-sup-2-l-25-2.md#b0)
+
 <a id="b0"></a>
 
 In [Section 25.1](clrs-25-1.md), the goal was to find a maximum matching in an undirected bipartite graph. If you know that the graph <em>G</em> = (<em>V</em>, <em>E</em>) with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em> is a <strong><em>complete bipartite graph</em></strong>[<sup>1</sup>](clrs-25-notes.md#b5)—containing an edge from every vertex in <em>L</em> to every vertex in <em>R</em>—then you can find a maximum matching by a simple greedy algorithm.
@@ -266,19 +268,19 @@ In the stable matching returned by the procedure GALE-SHAPLEY, each man has the 
 
 <strong>25.2-2</strong> Is it possible to have an unstable matching with just two women and two men? If so, provide and justify an example. If not, argue why not.
 
-[答案](clrs-sup-3-s-25-2-2.md#b0) · [手册](clrs-sup-2-s-25-2-2.md#b0)
+[Solution](clrs-sup-3-s-25-2-2.md#b0) · [Manual](clrs-sup-2-s-25-2-2.md#b0)
 
 <a id="b58"></a>
 
 <strong>25.2-3</strong> The National Resident Matching Program differs from the scenario for the stable-marriage problem set out in this section in two ways. First, a hospital may be matched with more than one student, so that hospital <em>h</em> takes <em>r</em><sub><em>h</em></sub> ≥ 1 students. Second, the number of students might not equal the number of hospitals. Describe how to modify the Gale-Shapley algorithm to fit the requirements of the National Resident Matching Program.
 
-[答案](clrs-sup-3-s-25-2-3.md#b0) · [手册](clrs-sup-2-s-25-2-3.md#b0)
+[Solution](clrs-sup-3-s-25-2-3.md#b0) · [Manual](clrs-sup-2-s-25-2-3.md#b0)
 
 <a id="b59"></a>
 
 <strong>25.2-4</strong> Prove the following property, which is known as <strong><em>weak Pareto optimality</em></strong>:
 
-[答案](clrs-sup-3-s-25-2-4.md#b0) · [手册](clrs-sup-2-s-25-2-4.md#b0)
+[Solution](clrs-sup-3-s-25-2-4.md#b0) · [Manual](clrs-sup-2-s-25-2-4.md#b0)
 
 <a id="b60"></a>
 
@@ -288,7 +290,7 @@ In the stable matching returned by the procedure GALE-SHAPLEY, each man has the 
 
 <strong>25.2-5</strong> The <strong><em>stable-roommates problem</em></strong> is similar to the stable-marriage problem, except that the graph is a complete graph, not bipartite, with an even number of vertices. Each vertex represents a person, and each person ranks all the other people. The definitions of blocking pairs and stable matching extend in the natural way: a blocking pair comprises two people who both prefer each other to their current partner, and a matching is stable if there are no blocking pairs. For example, consider four people—Wendy, Xenia, Yolanda, and Zelda—with the following preference lists:
 
-[答案](clrs-sup-3-s-25-2-5.md#b0) · [手册](clrs-sup-2-s-25-2-5.md#b0)
+[Solution](clrs-sup-3-s-25-2-5.md#b0) · [Manual](clrs-sup-2-s-25-2-5.md#b0)
 
 <a id="b62"></a>
 

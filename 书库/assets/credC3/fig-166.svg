@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="388" height="283" viewBox="0 0 388 283" role="img" aria-label="32.5 (b)">
 <title>32.5 (b)</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c293548:#e4edf6;--cb0e3fb:#203f58;--c008bbe:#6dc2ed;--cf57f17:#fba150;--cda630e:#fba150;--c1e293b:#e4edf6;--cffffff:#202329;}}</style>
 <style>text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
 text:not(.ui) { font-family:'Times New Roman', 'Liberation Serif', 'Noto Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', serif; }</style>
-<defs><marker id="cr166m0" markerWidth="8" markerHeight="8" refX="2" refY="4" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#293548"/></marker></defs>
-<rect width="388" height="283" fill="#ffffff"/>
-<path d="M89 98 C1 71 1 149 83 122" fill="none" stroke="#293548" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="0b0"/>
-<path d="M128 89 C183 44 275 44 324 88" fill="none" stroke="#293548" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="0a1"/>
-<path d="M325 126 C277 169 184 169 137 128" fill="none" stroke="#293548" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="1a0"/>
-<path d="M335 134 C298 226 162 226 125 139" fill="none" stroke="#293548" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="1b0"/>
-<circle cx="112" cy="110" r="21" fill="#b0e3fb" stroke="#008bbe" stroke-width="1.5" data-state="0" data-accepting="0"/>
-<circle cx="346" cy="110" r="21" fill="#f57f17" stroke="#da630e" stroke-width="1.5" data-state="1" data-accepting="1"/>
-<text x="49" y="77.26" fill="#1e293b" text-anchor="middle" font-size="22">b</text>
-<text x="226" y="40.26" fill="#1e293b" text-anchor="middle" font-size="22">a</text>
-<text x="229" y="145.26" fill="#1e293b" text-anchor="middle" font-size="22">a</text>
-<text x="229" y="235.26" fill="#1e293b" text-anchor="middle" font-size="22">b</text>
-<text x="112" y="117.09" fill="#1e293b" text-anchor="middle" font-size="21.5" font-weight="600">0</text>
+<defs><marker id="cr166m0" markerWidth="8" markerHeight="8" refX="2" refY="4" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="var(--c293548,#293548)"/></marker></defs>
+
+<path d="M89 98 C1 71 1 149 83 122" fill="none" stroke="var(--c293548,#293548)" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="0b0"/>
+<path d="M128 89 C183 44 275 44 324 88" fill="none" stroke="var(--c293548,#293548)" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="0a1"/>
+<path d="M325 126 C277 169 184 169 137 128" fill="none" stroke="var(--c293548,#293548)" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="1a0"/>
+<path d="M335 134 C298 226 162 226 125 139" fill="none" stroke="var(--c293548,#293548)" stroke-width="1.5" marker-end="url(#cr166m0)" data-transition="1b0"/>
+<circle cx="112" cy="110" r="21" fill="var(--cb0e3fb,#b0e3fb)" stroke="var(--c008bbe,#008bbe)" stroke-width="1.5" data-state="0" data-accepting="0"/>
+<circle cx="346" cy="110" r="21" fill="var(--cf57f17,#f57f17)" stroke="var(--cda630e,#da630e)" stroke-width="1.5" data-state="1" data-accepting="1"/>
+<text x="49" y="77.26" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="22">b</text>
+<text x="226" y="40.26" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="22">a</text>
+<text x="229" y="145.26" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="22">a</text>
+<text x="229" y="235.26" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="22">b</text>
+<text x="112" y="117.09" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="21.5" font-weight="600">0</text>
 <text x="346" y="117.09" fill="white" text-anchor="middle" font-size="21.5" font-weight="600">1</text>
-<text x="194" y="258.94" fill="#1e293b" text-anchor="middle" font-size="18" font-weight="700">(b)</text>
+<text x="194" y="258.94" fill="var(--c1e293b,#1e293b)" text-anchor="middle" font-size="18" font-weight="700">(b)</text>
 </svg>

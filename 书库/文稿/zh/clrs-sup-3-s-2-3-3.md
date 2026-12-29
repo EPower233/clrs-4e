@@ -2,6 +2,8 @@
 
 原版第 14–15 页 · [English](../en/clrs-sup-3-s-2-3-3.md) · [目录](../目录.md)
 
+[原题](clrs-2-3.md#b55)
+
 <a id="b0"></a>
 
 > <strong>循环不变式：</strong> 在第 12–18 行的 <strong>while</strong> 循环每次迭代开始时，子数组 A\[p: k − 1\] 按排好的顺序存放着 L\[0: n<sub>L</sub> − 1\] 和 R\[0: n<sub>R</sub> − 1\] 中最小的 i + j 个元素。此外，L\[i\] 和 R\[j\] 分别是各自数组中尚未复制回 A 的最小元素。

@@ -2,6 +2,8 @@
 
 Source pages 581–590 · [中文](../zh/clrs-15-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-15-5.md#b0) · [Manual](clrs-sup-2-l-15-5.md#b0)
+
 <a id="b0"></a>
 
 Computer systems can decrease the time to access data by storing a subset of the main memory in the <strong><em>cache</em></strong>: a small but faster memory. A cache organizes data into <strong><em>cache blocks</em></strong> typically comprising 32, 64, or 128 bytes. You can also think of main memory as a cache for disk-resident data in a virtual-memory system. Here, the blocks are called <strong><em>pages</em></strong>, and 4096 bytes is a typical size.
@@ -192,16 +194,16 @@ Along with the optimal-substructure property, [Theorem 15.5](clrs-15-4.md#b18) t
 
 <strong>15.4-2</strong> Real cache managers do not know the future requests, and so they often use the past to decide which block to evict. The <strong><em>least-recently-used</em></strong>, or <strong><em>LRU</em></strong>, strategy evicts the block that, of all blocks currently in the cache, was the least recently requested. (You can think of LRU as “furthest-in-past.”) Give an example of a request sequence in which the LRU strategy is not optimal, by showing that it induces more cache misses than the furthest-in-future strategy does on the same request sequence.
 
-[答案](clrs-sup-3-s-15-4-2.md#b0) · [手册](clrs-sup-2-s-15-4-2.md#b0)
+[Solution](clrs-sup-3-s-15-4-2.md#b0) · [Manual](clrs-sup-2-s-15-4-2.md#b0)
 
 <a id="b47"></a>
 
 <strong>15.4-3</strong> Professor Croesus suggests that in the proof of [Theorem 15.5](clrs-15-4.md#b18), the last clause in property 1 can change to <em>C</em><sub><em>S</em>′,<em>j</em></sub> = <em>D</em><sub><em>j</em></sub> ∪ {<em>x</em>} or, equivalently, require the block <em>y</em> given in property 1 to always be the block <em>x</em> evicted by solution <em>S</em> upon the request for block <em>b</em><sub><em>i</em></sub>. Show where the proof breaks down with this requirement.
 
-[答案](clrs-sup-3-s-15-4-3.md#b0) · [手册](clrs-sup-2-s-15-4-3.md#b0)
+[Solution](clrs-sup-3-s-15-4-3.md#b0) · [Manual](clrs-sup-2-s-15-4-3.md#b0)
 
 <a id="b48"></a>
 
 <strong>15.4-4</strong> This section has assumed that at most one block is placed into the cache whenever a block is requested. You can imagine, however, a strategy in which multiple blocks may enter the cache upon a single request. Show that for every solution that allows multiple blocks to enter the cache upon each request, there is another solution that brings in only one block upon each request and is at least as good.
 
-[答案](clrs-sup-3-s-15-4-4.md#b0) · [手册](clrs-sup-2-s-15-4-4.md#b0)
+[Solution](clrs-sup-3-s-15-4-4.md#b0) · [Manual](clrs-sup-2-s-15-4-4.md#b0)

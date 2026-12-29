@@ -2,6 +2,8 @@
 
 Source pages 547–551 · [中文](../zh/clrs-sup-2-l-22-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-22.md#b0)
+
 <a id="b0"></a>
 
 How to find the shortest route between two points on a map.
@@ -270,13 +272,9 @@ INITIALIZE-SINGLE-SOURCE(G, s)
 
 ### Relaxing an edge (u, v)
 
-<a id="b64"></a>
+<a id="b64"></a><a id="b65"></a>
 
-Can the shortest-path estimate for v be improved by going through u and taking
-
-<a id="b65"></a>
-
-(u, v)?
+Can the shortest-path estimate for v be improved by going through u and taking (u, v)?
 
 <a id="b66"></a>
 
@@ -311,7 +309,7 @@ The algorithms differ in the order and how many times they relax each edge.
 
 ### Shortest-paths properties
 
-[教材](clrs-22-5.md#b0)
+[Textbook](clrs-22-5.md#b0)
 
 <a id="b73"></a>
 

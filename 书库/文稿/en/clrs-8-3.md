@@ -2,6 +2,8 @@
 
 Source pages 292–297 · [中文](../zh/clrs-8-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-8-3.md#b22) · [Manual](clrs-sup-2-l-8-3.md#b22)
+
 参校 · 中文第 3 版 · 8.3 基数排序 · 第 124 页
 
 <a id="b0"></a>
@@ -108,25 +110,25 @@ Is radix sort preferable to a comparison-based sorting algorithm, such as quicks
 
 <strong>8.3-2</strong> Which of the following sorting algorithms are stable: insertion sort, merge sort, heapsort, and quicksort? Give a simple scheme that makes any comparison sort stable. How much additional time and space does your scheme entail?
 
-[答案](clrs-sup-3-s-8-3-2.md#b0) · [手册](clrs-sup-2-s-8-3-2.md#b0)
+[Solution](clrs-sup-3-s-8-3-2.md#b0) · [Manual](clrs-sup-2-s-8-3-2.md#b0)
 
 <a id="b23"></a>
 
 <strong>8.3-3</strong> Use induction to prove that radix sort works. Where does your proof need the assumption that the intermediate sort is stable?
 
-[答案](clrs-sup-3-s-8-3-3.md#b0) · [手册](clrs-sup-2-s-8-3-3.md#b0)
+[Solution](clrs-sup-3-s-8-3-3.md#b0) · [Manual](clrs-sup-2-s-8-3-3.md#b0)
 
 <a id="b24"></a>
 
 <strong>8.3-4</strong> Suppose that COUNTING-SORT is used as the stable sort within RADIX-SORT. If RADIX-SORT calls COUNTING-SORT <em>d</em> times, then since each call of COUNTING-SORT makes two passes over the data (lines 4–5 and 11–13), altogether 2<em>d</em> passes over the data occur. Describe how to reduce the total number of passes to <em>d</em> + 1.
 
-[答案](clrs-sup-3-s-8-3-4.md#b0) · [手册](clrs-sup-2-s-8-3-4.md#b0)
+[Solution](clrs-sup-3-s-8-3-4.md#b0) · [Manual](clrs-sup-2-s-8-3-4.md#b0)
 
 <a id="b25"></a>
 
 <strong>8.3-5</strong> Show how to sort <em>n</em> integers in the range 0 to <em>n</em><sup>3</sup> – 1 in <em>O</em>(<em>n</em>) time.
 
-[答案](clrs-sup-3-s-8-3-5.md#b0) · [手册](clrs-sup-2-s-8-3-5.md#b0)
+[Solution](clrs-sup-3-s-8-3-5.md#b0) · [Manual](clrs-sup-2-s-8-3-5.md#b0)
 
 <a id="b26"></a>
 

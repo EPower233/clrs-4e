@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>6.1 堆 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-6-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-6-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-6-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-6-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 6 章 · 堆排序</h2><a href="clrs-6.html">6 堆排序</a>
+<a href="clrs-6-1.html" aria-current="page">6.1 堆</a>
+<a href="clrs-6-2.html">6.2 维护堆性质</a>
+<a href="clrs-6-3.html">6.3 建堆</a>
+<a href="clrs-6-4.html">6.4 堆排序算法</a>
+<a href="clrs-6-5.html">6.5 优先队列</a>
+<a href="clrs-6-problems.html">思考题</a>
+<a href="clrs-6-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b18">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-6-1">← 返回交互阅读版</a>
+<div class="meta">第 6 章 · 堆排序 · 原版第 229–233 页</div>
+<h1>6.1 堆</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-6-2.html#b0" title="堆">讲义</a><a href="clrs-sup-2-l-6-2.html#b0" title="堆">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">（二叉）堆这种数据结构是一个数组对象，可以把它看成一棵近乎完全的二叉树（见第 B.5.3 节），如<a href="#b1">图 6.1</a> 所示。树中的每个结点对应数组中的一个元素。除最底层可能未填满外，树的其余各层都已填满，最底层则从左至右连续填到某个位置。表示堆的数组 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 是一个对象，它有一个属性 <span class="math"><em>A</em></span>.heap-<span class="math"><em>size</em></span>，表示数组 <span class="math"><em>A</em></span> 中存放着堆的多少个元素。也就是说，虽然 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 中可能存有数，但只有 <span class="math"><em>A</em></span> [<span class="math">1 : <em>A</em></span>.heap-<span class="math"><em>size</em></span>] 中的元素才是堆的有效元素，其中 <span class="math">0 ≤ <em>A</em></span>.heap-<span class="math"><em>size</em> ≤ <em>n</em></span>。如果 <span class="math"><em>A</em></span>.heap-<span class="math"><em>size</em> = 0</span>，则堆为空。树根是 <span class="math"><em>A</em>[1]</span>。给定一个结点的下标 <span class="math"><em>i</em></span>，就可以用一种简单的方法算出其父结点、左孩子和右孩子的下标，分别由仅含一行代码的过程 PARENT、LEFT 和 RIGHT 完成。</p><a class="pair" href="../en/clrs-6-1.html#b0" lang="en">English</a></div>
+<div class="row k-figure" id="b1" data-a="fig-6-1"><figure class="cell"><a class="plate" href="../../assets/art4/i4088-zh.svg"><img src="../../assets/art4/i4088-zh.svg" class="natural diagram vector-art" alt="图 6.1 · 最大堆的两种表示" width="851" height="368" style="width:49.000em;max-width:100%;height:auto;aspect-ratio:851 / 368" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-6-1.html#b1" lang="en">English</a></div>
+<div class="row k-caption" id="b2"><div class="cell"><strong><a href="#b1">图 6.1</a></strong> 同一个最大堆的两种表示形式，(a) 二叉树，(b) 数组。树中每个结点的圆圈内的数是该结点存储的值。结点上方的数是它在数组中对应的下标。数组上下两侧的连线表示父子关系，父结点总在孩子结点的左边。这棵树的高度为 3，下标为 4 的结点（值为 8）的高度为 1。</div><a class="pair" href="../en/clrs-6-1.html#b2" lang="en">English</a></div>
+<div class="row k-code" id="b3"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">PARENT(<em>i</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><strong>return</strong> ⌊<em>i</em>/2⌋</span></span></code></pre><a class="pair" href="../en/clrs-6-1.html#b3" lang="en">English</a></div>
+<div class="row k-code" id="b4"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">LEFT(<em>i</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><strong>return</strong> 2<em>i</em></span></span></code></pre><a class="pair" href="../en/clrs-6-1.html#b4" lang="en">English</a></div>
+<div class="row k-code" id="b5"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">RIGHT(<em>i</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><strong>return</strong> 2<em>i</em> + 1</span></span></code></pre><a class="pair" href="../en/clrs-6-1.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">在大多数计算机上，LEFT 过程只需将 <span class="math"><em>i</em></span> 的二进制表示左移一位，就能用一条指令算出 <span class="math">2<em>i</em></span>。同样，RIGHT 过程可将 <span class="math"><em>i</em></span> 的二进制表示左移一位再加 1，从而迅速算出 <span class="math">2<em>i</em> + 1</span>。PARENT 过程可将 <span class="math"><em>i</em></span> 右移一位来算出 <span class="math">⌊<em>i</em>/2⌋</span>。高效的堆排序实现通常将这些过程实现为宏或内联过程。</p><a class="pair" href="../en/clrs-6-1.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">二叉堆分为最大堆和最小堆两种。两种堆中各结点的值都满足某种堆性质，具体性质取决于堆的种类。最大堆满足的最大堆性质是，对除根以外的每个结点 <span class="math"><em>i</em></span>，都有</p><a class="pair" href="../en/clrs-6-1.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell"><span class="math"><em>A</em></span>[PARENT<span class="math">(<em>i</em>)</span>] <span class="math">≥ <em>A</em>[<em>i</em>]</span>，</p><a class="pair" href="../en/clrs-6-1.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">也就是说，任一结点的值都不超过其父结点的值。因此，最大堆把最大的元素存放在根结点中，而以任一结点为根的子树中，所有的值都不超过该结点自身的值。最小堆的组织方式恰好相反。最小堆性质是指，除根结点外，每个结点 <span class="math"><em>i</em></span> 都满足</p><a class="pair" href="../en/clrs-6-1.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell"><span class="math"><em>A</em></span>[PARENT<span class="math">(<em>i</em>)</span>] <span class="math">≤ <em>A</em>[<em>i</em>]</span>。</p><a class="pair" href="../en/clrs-6-1.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">最小堆中最小的元素位于根结点。</p><a class="pair" href="../en/clrs-6-1.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">堆排序算法使用最大堆。最小堆常用来实现优先队列，我们将在<a href="clrs-6-5.html">第 6.5 节</a>讨论优先队列。对于每种具体应用，我们都会明确指出需要用最大堆还是最小堆。若某个性质对最大堆和最小堆都适用，我们就简称为“堆”。</p><a class="pair" href="../en/clrs-6-1.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">将堆看作一棵树时，我们把堆中一个结点的高度定义为从该结点向下到叶结点的最长简单路径上的边数，把堆的高度定义为其根结点的高度。由于含 <span class="math"><em>n</em></span> 个元素的堆以完全二叉树为基础，所以其高度为 <span class="math">Θ(lg <em>n</em>)</span>（见<a href="#b20">练习 6.1-2</a>）。我们将看到，堆上基本操作的运行时间至多与树的高度成正比，因此所需时间为 <span class="math"><em>O</em>(lg <em>n</em>)</span>。本章余下部分将介绍一些基本过程，并说明如何将它们用于一种排序算法和一种优先队列数据结构。</p><a class="pair" href="../en/clrs-6-1.html#b13" lang="en">English</a></div>
+<div class="row k-li" id="b14"><div class="cell">• 过程 MAX-HEAPIFY 的运行时间为 <span class="math"><em>O</em>(lg <em>n</em>)</span>，是维护最大堆性质的关键。</div><a class="pair" href="../en/clrs-6-1.html#b14" lang="en">English</a></div>
+<div class="row k-li" id="b15"><div class="cell">• 过程 BUILD-MAX-HEAP 在线性时间内将无序输入数组建成最大堆。</div><a class="pair" href="../en/clrs-6-1.html#b15" lang="en">English</a></div>
+<div class="row k-li" id="b16"><div class="cell">• 过程 HEAPSORT 在 <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span> 时间内对数组进行原地排序。</div><a class="pair" href="../en/clrs-6-1.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">• 借助过程 MAX-HEAP-INSERT、MAX-HEAP-EXTRACT-MAX、MAX-HEAP-INCREASE-KEY 和 MAX-HEAP-MAXIMUM，可以用堆这种数据结构实现优先队列。这些过程的运行时间为 <span class="math"><em>O</em>(lg <em>n</em>)</span> 再加上在插入优先队列的对象与堆中的下标之间进行映射所需的时间。</div><a class="pair" href="../en/clrs-6-1.html#b17" lang="en">English</a></div>
+<div class="row k-h3" id="b18"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-6-1.html#b18" lang="en">English</a></div>
+<div class="row k-exercise" id="b19" data-a="ex-6-1-1"><div class="cell"><strong>6.1-1</strong> 高度为 <span class="math"><em>h</em></span> 的堆最少和最多各有多少个元素？</div><a class="pair" href="../en/clrs-6-1.html#b19" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-1.html#b0" title="练习 6.1-1 解答">答案</a><a href="clrs-sup-2-s-6-1-1.html#b0" title="练习 6.1-1 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b20" data-a="ex-6-1-2"><div class="cell"><strong>6.1-2</strong> 证明含 <span class="math"><em>n</em></span> 个元素的堆的高度为 <span class="math">⌊lg <em>n</em>⌋</span>。</div><a class="pair" href="../en/clrs-6-1.html#b20" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-2.html#b0" title="练习 6.1-2 解答">答案</a><a href="clrs-sup-2-s-6-1-2.html#b0" title="练习 6.1-2 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b21" data-a="ex-6-1-3"><div class="cell"><strong>6.1-3</strong> 证明最大堆的任一子树的根结点都存放着该子树中的最大值。</div><a class="pair" href="../en/clrs-6-1.html#b21" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-3.html#b0" title="练习 6.1-3 解答">答案</a><a href="clrs-sup-2-s-6-1-3.html#b0" title="练习 6.1-3 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b22" data-a="ex-6-1-4"><div class="cell"><strong>6.1-4</strong> 假设所有元素互不相同，最大堆中最小的元素可能位于何处？</div><a class="pair" href="../en/clrs-6-1.html#b22" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-4.html#b0" title="练习 6.1-4 解答">答案</a><a href="clrs-sup-2-s-6-1-4.html#b0" title="练习 6.1-4 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b23" data-a="ex-6-1-5"><div class="cell"><strong>6.1-5</strong> 假设所有元素互不相同，当 <span class="math">2 ≤ <em>k</em> ≤ ⌊<em>n</em>/2⌋</span> 时，最大堆中第 <span class="math"><em>k</em></span> 大的元素可能位于哪些层？</div><a class="pair" href="../en/clrs-6-1.html#b23" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-5.html#b0" title="练习 6.1-5 解答">答案</a><a href="clrs-sup-2-s-6-1-5.html#b0" title="练习 6.1-5 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b24" data-a="ex-6-1-6"><div class="cell"><strong>6.1-6</strong> 一个已排好序的数组是最小堆吗？</div><a class="pair" href="../en/clrs-6-1.html#b24" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-6.html#b0" title="练习 6.1-6 解答">答案</a><a href="clrs-sup-2-s-6-1-6.html#b0" title="练习 6.1-6 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b25" data-a="ex-6-1-7"><div class="cell"><strong>6.1-7</strong> 元素值为 <span class="math">〈33, 19, 20, 15, 13, 10, 2, 13, 16, 12〉</span> 的数组是最大堆吗？</div><a class="pair" href="../en/clrs-6-1.html#b25" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-7.html#b0" title="练习 6.1-7 解答">答案</a><a href="clrs-sup-2-s-6-1-7.html#b0" title="练习 6.1-7 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b26" data-a="ex-6-1-8"><div class="cell"><strong>6.1-8</strong> 证明用数组存储含 <span class="math"><em>n</em></span> 个元素的堆时，叶结点就是下标为 <span class="math">⌊<em>n</em>/2⌋ + 1, ⌊<em>n</em>/2⌋ + 2</span>，…，<span class="math"><em>n</em></span> 的结点。</div><a class="pair" href="../en/clrs-6-1.html#b26" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-1-8.html#b0" title="练习 6.1-8 解答">答案</a><a href="clrs-sup-2-s-6-1-8.html#b0" title="练习 6.1-8 解答">手册</a></nav></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 6.1 堆 · 第 98 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-6.html" rel="prev"><small>← 上一节</small>6 堆排序</a><a href="clrs-6-2.html" rel="next"><small>下一节 →</small>6.2 维护堆性质</a></nav>
+<footer><a href="../index.html#clrs-6-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

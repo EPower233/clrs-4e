@@ -1,43 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="975" height="296" viewBox="0 0 975 296" role="img" aria-labelledby="head detail">
-<title id="head">Figure 13.2 · Tree rotations</title><desc id="detail">LEFT-ROTATE(T, x) points left. RIGHT-ROTATE(T, y) points right. The in-order subtree sequence is α, β, γ.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 13.2 · Tree rotations</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c118dc4:#6dc2ed;--c171a20:#e4edf6;--cfce3b3:#543c24;--ccf7d39:#edaf6a;}}</style><desc id="detail">LEFT-ROTATE(T, x) points left. RIGHT-ROTATE(T, y) points right. The in-order subtree sequence is α, β, γ.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
-<defs><marker id="arrow118dc416" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="#118dc4"/></marker></defs>
-<rect width="975" height="296" fill="#fff"/>
+<defs><marker id="arrow118dc416" markerUnits="userSpaceOnUse" orient="auto" markerWidth="16" markerHeight="16" refX="4" refY="8"><path d="M0 0 L16 8 L0 16 L4 8 Z" fill="var(--c118dc4,#118dc4)"/></marker></defs>
+
 <g transform="translate(0 0)" data-panel="left">
-<path d="M178 22 L178 56" fill="none" stroke="#171a20" stroke-width="2.3"/>
-<path d="M152.58 122.25 L131.42 145.75" fill="none" stroke="#171a20" stroke-width="2.3" data-link="yx"/>
-<path d="M203.61 122.07 L228.08 148.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="yγ"/>
-<path d="M80.39 202.07 L55.92 228.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="xα"/>
-<path d="M131.61 202.07 L156.08 228.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="xβ"/>
-<circle cx="178" cy="94" r="38" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="y"/>
+<path d="M178 22 L178 56" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3"/>
+<path d="M152.58 122.25 L131.42 145.75" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="yx"/>
+<path d="M203.61 122.07 L228.08 148.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="yγ"/>
+<path d="M80.39 202.07 L55.92 228.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="xα"/>
+<path d="M131.61 202.07 L156.08 228.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="xβ"/>
+<circle cx="178" cy="94" r="38" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="y"/>
 <text x="178" y="105.02" class="roman var" font-size="38" data-value="y">y</text>
-<circle cx="106" cy="174" r="38" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="x"/>
+<circle cx="106" cy="174" r="38" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="x"/>
 <text x="106" y="185.02" class="roman var" font-size="38" data-value="x">x</text>
 <text x="33" y="265.02" class="roman var" font-size="38" data-value="α">α</text>
 <text x="179" y="265.02" class="roman var" font-size="38" data-value="β">β</text>
 <text x="251" y="185.02" class="roman var" font-size="38" data-value="γ">γ</text>
 </g>
 <g transform="translate(0 0)" data-panel="right">
-<path d="M800 22 L800 56" fill="none" stroke="#171a20" stroke-width="2.3"/>
-<path d="M774.39 122.07 L749.92 148.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="xα"/>
-<path d="M825.42 122.25 L846.58 145.75" fill="none" stroke="#171a20" stroke-width="2.3" data-link="xy"/>
-<path d="M846.39 202.07 L821.92 228.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="yβ"/>
-<path d="M897.61 202.07 L922.08 228.88" fill="none" stroke="#171a20" stroke-width="2.3" data-link="yγ"/>
-<circle cx="800" cy="94" r="38" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="x"/>
+<path d="M800 22 L800 56" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3"/>
+<path d="M774.39 122.07 L749.92 148.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="xα"/>
+<path d="M825.42 122.25 L846.58 145.75" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="xy"/>
+<path d="M846.39 202.07 L821.92 228.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="yβ"/>
+<path d="M897.61 202.07 L922.08 228.88" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.3" data-link="yγ"/>
+<circle cx="800" cy="94" r="38" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="x"/>
 <text x="800" y="105.02" class="roman var" font-size="38" data-value="x">x</text>
-<circle cx="872" cy="174" r="38" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="y"/>
+<circle cx="872" cy="174" r="38" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="y"/>
 <text x="872" y="185.02" class="roman var" font-size="38" data-value="y">y</text>
 <text x="727" y="185.02" class="roman var" font-size="38" data-value="α">α</text>
 <text x="799" y="265.02" class="roman var" font-size="38" data-value="β">β</text>
 <text x="945" y="265.02" class="roman var" font-size="38" data-value="γ">γ</text>
 </g>
-<path d="M669 95 L309 95" fill="none" stroke="#118dc4" stroke-width="3" marker-end="url(#arrow118dc416)" data-action="Left"/>
+<path d="M669 95 L309 95" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3" marker-end="url(#arrow118dc416)" data-action="Left"/>
 <text x="489" y="63.88" class="roman" font-size="36"><tspan style="font-variant:small-caps">Left-Rotate</tspan>(<tspan font-style="italic">T, x</tspan>)</text>
-<path d="M309 174 L669 174" fill="none" stroke="#118dc4" stroke-width="3" marker-end="url(#arrow118dc416)" data-action="Right"/>
+<path d="M309 174 L669 174" fill="none" stroke="var(--c118dc4,#118dc4)" stroke-width="3" marker-end="url(#arrow118dc416)" data-action="Right"/>
 <text x="489" y="228.88" class="roman" font-size="36"><tspan style="font-variant:small-caps">Right-Rotate</tspan>(<tspan font-style="italic">T, y</tspan>)</text>
 </svg>

@@ -2,6 +2,8 @@
 
 Source pages 769–778 · [中文](../zh/clrs-21-2.md) · [目录](../目录.md)
 
+[Lecture notes · Kruskal](clrs-sup-1-l-21-3.md#b0) · [Manual · Kruskal](clrs-sup-2-l-21-3.md#b0) · [Lecture notes · Prim](clrs-sup-1-l-21-4.md#b0) · [Manual · Prim](clrs-sup-2-l-21-4.md#b0)
+
 参校 · 中文第 3 版 · 23.2 Kruskal算法和Prim算法 · 第 380 页
 
 <a id="b0"></a>
@@ -158,37 +160,37 @@ You can further improve the asymptotic running time of Prim’s algorithm by imp
 
 <strong>21.2-1</strong> Kruskal’s algorithm can return different spanning trees for the same input graph <em>G</em>, depending on how it breaks ties when the edges are sorted. Show that for each minimum spanning tree <em>T</em> of <em>G</em>, there is a way to sort the edges of <em>G</em> in Kruskal’s algorithm so that the algorithm returns <em>T</em>.
 
-[答案](clrs-sup-3-s-21-2-1.md#b0) · [手册](clrs-sup-2-s-21-2-1.md#b0)
+[Solution](clrs-sup-3-s-21-2-1.md#b0) · [Manual](clrs-sup-2-s-21-2-1.md#b0)
 
 <a id="b30"></a>
 
 <strong>21.2-2</strong> Give a simple implementation of Prim’s algorithm that runs in <em>O</em>(<em>V</em><sup>2</sup>) time when the graph <em>G</em> = (<em>V</em>, <em>E</em>) is represented as an adjacency matrix.
 
-[答案](clrs-sup-3-s-21-2-2.md#b0) · [手册](clrs-sup-2-s-21-2-2.md#b0)
+[Solution](clrs-sup-3-s-21-2-2.md#b0) · [Manual](clrs-sup-2-s-21-2-2.md#b0)
 
 <a id="b31"></a>
 
 <strong>21.2-3</strong> For a sparse graph <em>G</em> = (<em>V</em>, <em>E</em>), where |<em>E</em>| = Θ(<em>V</em>), is the implementation of Prim’s algorithm with a Fibonacci heap asymptotically faster than the binary-heap implementation? What about for a dense graph, where |<em>E</em>| = Θ(<em>V</em><sup>2</sup>)? How must the sizes |<em>E</em>| and |<em>V</em>| be related for the Fibonacci-heap implementation to be asymptotically faster than the binary-heap implementation?
 
-[答案](clrs-sup-3-s-21-2-3.md#b0) · [手册](clrs-sup-2-s-21-2-3.md#b0)
+[Solution](clrs-sup-3-s-21-2-3.md#b0) · [Manual](clrs-sup-2-s-21-2-3.md#b0)
 
 <a id="b32"></a>
 
 <strong>21.2-4</strong> Suppose that all edge weights in a graph are integers in the range from 1 to |<em>V</em>|. How fast can you make Kruskal’s algorithm run? What if the edge weights are integers in the range from 1 to <em>W</em> for some constant <em>W</em>?
 
-[答案](clrs-sup-3-s-21-2-4.md#b0) · [手册](clrs-sup-2-s-21-2-4.md#b0)
+[Solution](clrs-sup-3-s-21-2-4.md#b0) · [Manual](clrs-sup-2-s-21-2-4.md#b0)
 
 <a id="b33"></a>
 
 <strong>21.2-5</strong> Suppose that all edge weights in a graph are integers in the range from 1 to |<em>V</em>|. How fast can you make Prim’s algorithm run? What if the edge weights are integers in the range from 1 to <em>W</em> for some constant <em>W</em>?
 
-[答案](clrs-sup-3-s-21-2-5.md#b0) · [手册](clrs-sup-2-s-21-2-5.md#b0)
+[Solution](clrs-sup-3-s-21-2-5.md#b0) · [Manual](clrs-sup-2-s-21-2-5.md#b0)
 
 <a id="b34"></a>
 
 <strong>21.2-6</strong> Professor Borden proposes a new divide-and-conquer algorithm for computing minimum spanning trees, which goes as follows. Given a graph <em>G</em> = (<em>V</em>, <em>E</em>), partition the set <em>V</em> of vertices into two sets <em>V</em><sub>1</sub> and <em>V</em><sub>2</sub> such that |<em>V</em><sub>1</sub>| and |<em>V</em><sub>2</sub>| differ by at most 1. Let <em>E</em><sub>1</sub> be the set of edges that are incident only on vertices in <em>V</em><sub>1</sub>, and let <em>E</em><sub>2</sub> be the set of edges that are incident only on vertices in <em>V</em><sub>2</sub>. Recursively solve a minimum-spanning-tree problem on each of the two subgraphs <em>G</em><sub>1</sub> = (<em>V</em><sub>1</sub>, <em>E</em><sub>1</sub>) and <em>G</em><sub>2</sub> = (<em>V</em><sub>2</sub>, <em>E</em><sub>2</sub>). Finally, select the minimum-weight edge in <em>E</em> that crosses the cut <em>V</em><sub>1</sub>, <em>V</em><sub>2</sub>), and use this edge to unite the resulting two minimum spanning trees into a single spanning tree.
 
-[答案](clrs-sup-3-s-21-2-6.md#b0) · [手册](clrs-sup-2-s-21-2-6.md#b0)
+[Solution](clrs-sup-3-s-21-2-6.md#b0) · [Manual](clrs-sup-2-s-21-2-6.md#b0)
 
 <a id="b35"></a>
 
@@ -198,10 +200,10 @@ Either argue that the algorithm correctly computes a minimum spanning tree of <e
 
 <strong>★ 21.2-7</strong> Suppose that the edge weights in a graph are uniformly distributed over the half-open interval \[0, 1). Which algorithm, Kruskal’s or Prim’s, can you make run faster?
 
-[答案](clrs-sup-3-s-21-2-7.md#b0) · [手册](clrs-sup-2-s-21-2-7.md#b0)
+[Solution](clrs-sup-3-s-21-2-7.md#b0) · [Manual](clrs-sup-2-s-21-2-7.md#b0)
 
 <a id="b37"></a>
 
 <strong>★ 21.2-8</strong> Suppose that a graph <em>G</em> has a minimum spanning tree already computed. How quickly can you update the minimum spanning tree upon adding a new vertex and incident edges to <em>G</em>?
 
-[答案](clrs-sup-3-s-21-2-8.md#b0) · [手册](clrs-sup-2-s-21-2-8.md#b0)
+[Solution](clrs-sup-3-s-21-2-8.md#b0) · [Manual](clrs-sup-2-s-21-2-8.md#b0)

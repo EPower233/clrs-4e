@@ -57,6 +57,13 @@
 @media print {
   .figure-language { display: none !important }
 }
+
+#media .math-source{border-top:1px solid var(--line);padding:12px 18px;font:14px/1.6 var(--sans);white-space:normal;max-height:20vh;overflow:auto;flex:none;color:var(--dim)}
+#flow .restored[data-empty]{display:block;min-height:1.2em;border:none}
+#flow .restored[data-tex]{border-bottom:1px dotted var(--dim)}
+#flow .restored.tex-display{display:block;text-decoration:none;max-width:100%;overflow:visible;position:relative;border:none}
+#flow .restored.tex-display::after{display:block;content:'';width:1.6em;margin:0 auto .3em;border-bottom:1px dotted var(--dim)}
+
 /* On very narrow phones give a preview at least the text measure of the
    page behind it. Preserve the reader's chosen font and all table cells. */
 @media (max-width: 460px) {

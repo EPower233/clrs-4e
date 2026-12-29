@@ -2,6 +2,8 @@
 
 Source pages 99–101 · [中文](../zh/clrs-sup-2-s-4-5.md) · [目录](../目录.md)
 
+[Question](clrs-4-problems.md#b43)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The identity can be shown by expanding 𝓕(z) and using the definition of the Fibonacci series.
@@ -148,16 +150,10 @@ $$
 
 as desired. Noting that $\varphi^3=2+\sqrt{5}$, we have
 
-<a id="b29"></a>
+<a id="b29"></a><a id="b30"></a>
 
 $$
-\begin{aligned}\frac{\phi^2}{\sqrt5}-\frac1{2\phi^3}&=\frac{3+\sqrt5}{2\sqrt5}-\frac1{2(2+\sqrt5)}\\&=\frac12\left(\frac{3+\sqrt5}{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac3{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac{6+3\sqrt5}{5+2\sqrt5}-\frac{\sqrt5}{5+2\sqrt5}\right)\\&=\frac12\left(1+\frac{6+2\sqrt5}{5+2\sqrt5}\right)\\&>\frac12(1+1)\end{aligned}
-$$
-
-<a id="b30"></a>
-
-$$
-= 1,\allowbreak
+\begin{aligned}\frac{\phi^2}{\sqrt5}-\frac1{2\phi^3}&=\frac{3+\sqrt5}{2\sqrt5}-\frac1{2(2+\sqrt5)}\\&=\frac12\left(\frac{3+\sqrt5}{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac3{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac{6+3\sqrt5}{5+2\sqrt5}-\frac{\sqrt5}{5+2\sqrt5}\right)\\&=\frac12\left(1+\frac{6+2\sqrt5}{5+2\sqrt5}\right)\\&>\frac12(1+1)\\&= 1,\allowbreak\end{aligned}
 $$
 
 <a id="b31"></a>

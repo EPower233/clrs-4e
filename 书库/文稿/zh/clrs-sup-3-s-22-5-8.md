@@ -2,6 +2,8 @@
 
 原版第 331 页 · [English](../en/clrs-sup-3-s-22-5-8.md) · [目录](../目录.md)
 
+[原题](clrs-22-5.md#b71)
+
 <a id="b0"></a>
 
 假设存在从源点 s 可达的负权环 c = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩，其中 v<sub>0</sub> = v<sub>k</sub>，因此 w(c) &lt; 0。不失一般性，假设 c 是简单环。必定存在一条从 s 到 c 上某个顶点的无环路径，且该路径不经过 c 中的其他顶点。不失一般性，设 c 上的这个顶点为 v<sub>0</sub>，从 s 到 v<sub>0</sub> 的这条路径为 p = ⟨u<sub>0</sub>, u<sub>1</sub>, …, u<sub>l</sub>⟩，其中 u<sub>0</sub> = s 且 u<sub>l</sub> = v<sub>0</sub> = v<sub>k</sub>。（可能有 u<sub>l</sub> = s，此时路径 p 不含任何边。）调用 `INITIALIZE-SINGLE-SOURCE` 将所有 v ∈ V − {s} 的 v.d = ∞ 设置好之后，执行以下松弛序列。首先，按次序松弛路径 p 上的每条边。然后按次序松弛环 c 上的每条边，并反复沿环做松弛。也就是说，依次松弛边 (u<sub>0</sub>, u<sub>1</sub>)、(u<sub>1</sub>, u<sub>2</sub>)、…、(u<sub>l −1</sub>, v<sub>0</sub>)、(v<sub>0</sub>, v<sub>1</sub>)、(v<sub>1</sub>, v<sub>2</sub>)、…、(v<sub>k −1</sub>, v<sub>0</sub>)，

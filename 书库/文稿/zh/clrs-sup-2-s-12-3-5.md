@@ -2,13 +2,15 @@
 
 原版第 286–287 页 · [English](../en/clrs-sup-2-s-12-3-5.md) · [目录](../目录.md)
 
+[原题](clrs-12-3.md#b35)
+
 <a id="b0"></a>
 
 删除操作不满足交换律。在下面的二叉搜索树中，先删除 1，再删除 2。
 
 <a id="b1"></a>
 
-![Diagram from Solution to Exercise 12.3-5](../../assets/supfig/c155.svg)
+![删除次序对二叉搜索树的影响](../../assets/supfig/c155-zh.svg)
 
 <a id="b2"></a>
 
@@ -16,7 +18,7 @@
 
 <a id="b3"></a>
 
-![Diagram from Solution to Exercise 12.3-5](../../assets/supfig/c156.svg)
+![删除次序对二叉搜索树的影响](../../assets/supfig/c156-zh.svg)
 
 <a id="b4"></a>
 

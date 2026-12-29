@@ -2,6 +2,8 @@
 
 Source pages 292–293 · [中文](../zh/clrs-sup-3-s-20-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-20-4.md#b19)
+
 <a id="b0"></a>
 
 To count the number of simple paths from s to t in dag G, add an attribute <em>count</em> to each vertex and then execute the following procedure.

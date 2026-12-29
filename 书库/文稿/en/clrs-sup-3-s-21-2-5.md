@@ -2,6 +2,8 @@
 
 Source pages 309–310 · [中文](../zh/clrs-sup-3-s-21-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-21-2.md#b33)
+
 <a id="b0"></a>
 
 The time taken by Prim’s algorithm is determined by the speed of the queue operations. With the queue implemented as a Fibonacci heap, it takes O(E + V lg V) time.

@@ -2,6 +2,8 @@
 
 Source page 55 · [中文](../zh/clrs-sup-1-l-5-0.md) · [目录](../目录.md)
 
+[Textbook](clrs-5.md#b0)
+
 <a id="b0"></a>
 
 > \[This chapter introduces probabilistic analysis and randomized algorithms. It assumes that the student is familiar with the basic probability material in [Appendix C](clrs-c.md).

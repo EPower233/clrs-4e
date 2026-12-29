@@ -2,6 +2,8 @@
 
 Source pages 248–249 · [中文](../zh/clrs-sup-3-s-16-4.md) · [目录](../目录.md)
 
+[Question](clrs-16-problems.md#b26)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> For `RB-INSERT`, consider a complete red-black tree in which the colors alternate between levels. That is, the root is black, the children of the root are red, the grandchildren of the root are black, the great-grandchildren of the root are red, and so on, with the leaves (nodes whose children are `NIL`) being red. When a node is inserted as a red child of one of the red leaves, then case 1 of `RB-INSERT-FIXUP` occurs (lg(n + 1))/2 times, so that there are Ω(lg n) color changes to fix the colors of nodes on the path from the inserted node to the root.

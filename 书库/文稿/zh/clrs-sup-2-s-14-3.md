@@ -2,6 +2,8 @@
 
 原版第 363–365 页 · [English](../en/clrs-sup-2-s-14-3.md) · [目录](../目录.md)
 
+[原题](clrs-14-problems.md#b5)
+
 <a id="b0"></a>
 
 按照教材的提示，我们用 O(n lg n) 时间将各点按 x 坐标从左到右排序。设排好序的各点从左到右依次为 ⟨p<sub>1</sub>, p<sub>2</sub>, p<sub>3</sub>, …, p<sub>n</sub>⟩。因此，p<sub>1</sub> 是最左边的点，p<sub>n</sub> 是最右边的点。

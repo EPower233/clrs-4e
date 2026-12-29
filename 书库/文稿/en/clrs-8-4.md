@@ -2,6 +2,8 @@
 
 Source pages 297–301 · [中文](../zh/clrs-8-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-8-3.md#b65) · [Manual](clrs-sup-2-l-8-3.md#b65)
+
 参校 · 中文第 3 版 · 8.4 桶排序 · 第 126 页
 
 <a id="b0"></a>
@@ -107,19 +109,19 @@ Even if the input is not drawn from a uniform distribution, bucket sort may stil
 
 <strong>8.4-1</strong> Using [Figure 8.4](clrs-8-4.md#b3) as a model, illustrate the operation of BUCKET-SORT on the array <em>A</em> = 〈.79, .13, .16, .64, .39, .20, .89, .53, .71, .42〉.
 
-[答案](clrs-sup-3-s-8-4-1.md#b0) · [手册](clrs-sup-2-s-8-4-1.md#b0)
+[Solution](clrs-sup-3-s-8-4-1.md#b0) · [Manual](clrs-sup-2-s-8-4-1.md#b0)
 
 <a id="b21"></a>
 
 <strong>8.4-2</strong> Explain why the worst-case running time for bucket sort is Θ(<em>n</em><sup>2</sup>). What simple change to the algorithm preserves its linear average-case running time and makes its worst-case running time <em>O</em>(<em>n</em> lg <em>n</em>)?
 
-[答案](clrs-sup-3-s-8-4-2.md#b0) · [手册](clrs-sup-2-s-8-4-2.md#b0)
+[Solution](clrs-sup-3-s-8-4-2.md#b0) · [Manual](clrs-sup-2-s-8-4-2.md#b0)
 
 <a id="b22"></a>
 
 <strong>8.4-3</strong> Let <em>X</em> be a random variable that is equal to the number of heads in two flips of a fair coin. What is E \[<em>X</em><sup>2</sup>\]? What is E<sup>2</sup> \[<em>X</em>\]?
 
-[答案](clrs-sup-3-s-8-4-3.md#b0) · [手册](clrs-sup-2-s-8-4-3.md#b0)
+[Solution](clrs-sup-3-s-8-4-3.md#b0) · [Manual](clrs-sup-2-s-8-4-3.md#b0)
 
 <a id="b23"></a>
 
@@ -139,7 +141,7 @@ Modify bucket sort so that it sorts the array <em>A</em> in <em>O</em>(<em>n</em
 
 <strong>★ 8.4-5</strong> You are given <em>n</em> points in the unit disk, <em>p</em><sub><em>i</em></sub> = (<em>x</em><sub><em>i</em></sub>, <em>y</em><sub><em>i</em></sub>), such that 0 &lt; x<sub>i</sub><sup>2</sup> + y<sub>i</sub><sup>2</sup> ≤ 1 for <em>i</em> = 1, 2, … , <em>n</em>. Suppose that the points are uniformly distributed, that is, the probability of finding a point in any region of the disk is proportional to the area of that region. Design an algorithm with an average-case running time of Θ(<em>n</em>) to sort the <em>n</em> points by their distances d<sub>i</sub> = √(x<sub>i</sub><sup>2</sup> + y<sub>i</sub><sup>2</sup>) from the origin. (<em>Hint:</em> Design the bucket sizes in BUCKET-SORT to reflect the uniform distribution of the points in the unit disk.)
 
-[答案](clrs-sup-3-s-8-4-5.md#b0) · [手册](clrs-sup-2-s-8-4-5.md#b0)
+[Solution](clrs-sup-3-s-8-4-5.md#b0) · [Manual](clrs-sup-2-s-8-4-5.md#b0)
 
 <a id="b27"></a>
 

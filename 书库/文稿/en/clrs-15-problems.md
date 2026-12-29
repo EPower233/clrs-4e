@@ -6,7 +6,7 @@ Source pages 590–591 · [中文](../zh/clrs-15-problems.md) · [目录](../目
 
 <strong><em>15-1 Coin changing</em></strong>
 
-[答案](clrs-sup-3-s-15-1.md#b0) · [手册](clrs-sup-2-s-15-1.md#b0)
+[Solution](clrs-sup-3-s-15-1.md#b0) · [Manual](clrs-sup-2-s-15-1.md#b0)
 
 <a id="b1"></a>
 
@@ -32,7 +32,7 @@ Consider the problem of making change for <em>n</em> cents using the smallest nu
 
 <strong><em>15-2 Scheduling to minimize average completion time</em></strong>
 
-[答案](clrs-sup-3-s-15-2.md#b0) · [手册](clrs-sup-2-s-15-2.md#b0)
+[Solution](clrs-sup-3-s-15-2.md#b0) · [Manual](clrs-sup-2-s-15-2.md#b0)
 
 <a id="b7"></a>
 

@@ -2,6 +2,8 @@
 
 Source page 395 · [中文](../zh/clrs-sup-3-s-30-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-30-2.md#b92)
+
 <a id="b0"></a>
 
 Computing each term y<sub>k</sub>, we have

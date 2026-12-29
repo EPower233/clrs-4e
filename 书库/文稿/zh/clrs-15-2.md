@@ -2,6 +2,8 @@
 
 原版第 563–570 页 · [English](../en/clrs-15-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-15-3.md#b0) · [手册](clrs-sup-2-l-15-3.md#b0)
+
 参校 · 中文第 3 版 · 16.2 贪心算法原理 · 第 256 页
 
 <a id="b0"></a>
@@ -126,7 +128,7 @@
 
 <a id="b30"></a>
 
-![Figure 15.3 An example showing that the greedy strategy does not work for the 0-1 knaps…](../../assets/clrs/i8794.jpg)
+![图 15.3 · 0-1 背包与分数背包](../../assets/art4/i8794-zh.svg)
 
 <a id="b31"></a>
 

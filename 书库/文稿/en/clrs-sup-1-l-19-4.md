@@ -2,6 +2,8 @@
 
 Source pages 214–216 · [中文](../zh/clrs-sup-1-l-19-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-19-3.md#b0)
+
 <a id="b0"></a>
 
 Forest of trees.

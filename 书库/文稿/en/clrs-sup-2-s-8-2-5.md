@@ -2,6 +2,8 @@
 
 Source pages 180–181 · [中文](../zh/clrs-sup-2-s-8-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-8-2.md#b19)
+
 <a id="b0"></a>
 
 Count how many of each key there are and then just refill A with the correct number of each key.

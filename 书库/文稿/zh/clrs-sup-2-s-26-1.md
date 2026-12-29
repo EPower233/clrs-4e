@@ -2,6 +2,8 @@
 
 原版第 669–670 页 · [English](../en/clrs-sup-2-s-26-1.md) · [目录](../目录.md)
 
+[原题](clrs-26-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 与 `MAT-VEC-MAIN-LOOP` 类似，所需的过程（我们称之为 `NESTED-SUM-ARRAYS`）以 i 和 j 为参数，指定要并行计算的数组区间。要将两个各含 n 个元素的数组 A 和 B 的对应元素相加，并把结果存入数组 C，可调用 `NESTED-SUM-ARRAYS`(A, B, C, 1, n)。

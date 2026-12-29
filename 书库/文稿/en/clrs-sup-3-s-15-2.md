@@ -2,6 +2,8 @@
 
 Source pages 234–235 · [中文](../zh/clrs-sup-3-s-15-2.md) · [目录](../目录.md)
 
+[Question](clrs-15-problems.md#b6)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> To minimize the average completion time, run the tasks in monotonically increasing order of their processing times.

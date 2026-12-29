@@ -2,6 +2,8 @@
 
 Source pages 49–52 · [中文](../zh/clrs-sup-1-l-4-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-4-4.md#b0)
+
 <a id="b0"></a>
 
 Use to generate a guess. Then verify by substitution method.

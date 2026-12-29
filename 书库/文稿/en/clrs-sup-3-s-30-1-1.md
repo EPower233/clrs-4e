@@ -2,6 +2,8 @@
 
 Source page 394 · [中文](../zh/clrs-sup-3-s-30-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-30-1.md#b56)
+
 <a id="b0"></a>
 
 We are given that A(x) = 7x<sup>3</sup> − x<sup>2</sup> + x − 10 and B(x) = 8x<sup>3</sup> − 6x + 3. Using the equations (30.1) and (30.2), calculate the coefficients as follows:
@@ -18,14 +20,12 @@ We are given that A(x) = 7x<sup>3</sup> − x<sup>2</sup> + x − 10 and B(x) = 
 
 - c<sub>2</sub> = a<sub>0</sub>b<sub>2</sub> + a<sub>1</sub>b<sub>1</sub> + a<sub>2</sub>b<sub>0</sub> = −10 ⋅ 0 + 1 ⋅ −6 + −1 ⋅ 3 = −9.
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
-- c<sub>3</sub> = a<sub>0</sub>b<sub>3</sub> + a<sub>1</sub>b<sub>2</sub> + a<sub>2</sub>b<sub>1</sub> + a<sub>3</sub>b<sub>0</sub> = −10 ⋅ 8 + 1 ⋅ 0 + −1 ⋅ −6 + 7 ⋅ 3 =
-
-<a id="b5"></a>
+•
 
 $$
--80 + 6 + 21 = -53 .
+\begin{aligned}c_3&=a_0b_3+a_1b_2+a_2b_1+a_3b_0\\&=-10\cdot 8+1\cdot 0+(-1)\cdot(-6)+7\cdot3\\&=-80+6+21=-53.\end{aligned}
 $$
 
 <a id="b6"></a>

@@ -234,7 +234,17 @@ $$
 
 <a id="b52"></a>
 
-<em>x</em>.<em>p</em>.<em>rank</em> ≥ <em>x</em>.<em>rank</em> + 1（根据[引理 19.4](clrs-19-4.md#b28)，因为 <em>x</em> 不是根）<br> = <em>A</em><sub>0</sub>(<em>x</em>.<em>rank</em>)（根据 <em>A</em><sub>0</sub>(<em>j</em>) 的定义 (19.1)），
+$$
+x.p.\mathit{rank}\ge x.\mathit{rank}+1
+$$
+
+（根据[引理 19.4](clrs-19-4.md#b28)，因为 <em>x</em> 不是根）
+
+$$
+=A_0(x.\mathit{rank})
+$$
+
+（根据 <em>A</em><sub>0</sub>(<em>j</em>) 的定义 (19.1)），
 
 <a id="b53"></a>
 
@@ -242,7 +252,23 @@ $$
 
 <a id="b54"></a>
 
-<em>A</em><sub><em>α</em>(<em>n</em>)</sub>(<em>x</em>.<em>rank</em>) ≥ <em>A</em><sub><em>α</em>(<em>n</em>)</sub>(1)（因为 <em>A</em><sub><em>k</em></sub>(<em>j</em>) 严格递增）<br> ≥ <em>n</em>（根据 <em>α</em>(<em>n</em>) 的定义 (19.2)）<br> &gt; <em>x</em>.<em>p</em>.<em>rank</em>（根据[引理 19.6](clrs-19-4.md#b33)），
+$$
+A_{\alpha(n)}(x.\mathit{rank})\ge A_{\alpha(n)}(1)
+$$
+
+（因为 <em>A</em><sub><em>k</em></sub>(<em>j</em>) 严格递增）
+
+$$
+\ge n
+$$
+
+（根据 <em>α</em>(<em>n</em>) 的定义 (19.2)）
+
+$$
+>x.p.\mathit{rank}
+$$
+
+（根据[引理 19.6](clrs-19-4.md#b33)），
 
 <a id="b55"></a>
 
@@ -430,7 +456,15 @@ $$
 
 <a id="b97"></a>
 
-<em>ϕ</em><sub><em>q</em></sub>(<em>x</em>) &lt; <em>α</em>(<em>n</em>) · <em>x</em>.<em>rank</em>（根据[推论 19.9](clrs-19-4.md#b78)）<br> = <em>ϕ</em><sub><em>q</em>−1</sub>(<em>x</em>)，
+$$
+\phi_q(x)<\alpha(n)\cdot x.\mathit{rank}
+$$
+
+（根据[推论 19.9](clrs-19-4.md#b78)）
+
+$$
+=\phi_{q-1}(x),
+$$
 
 <a id="b98"></a>
 

@@ -6,7 +6,7 @@ Source pages 473–476 · [中文](../zh/clrs-13-problems.md) · [目录](../目
 
 <strong><em>13-1 Persistent dynamic sets</em></strong>
 
-[答案](clrs-sup-3-s-13-1.md#b0) · [手册](clrs-sup-2-s-13-1.md#b0)
+[Solution](clrs-sup-3-s-13-1.md#b0) · [Manual](clrs-sup-2-s-13-1.md#b0)
 
 <a id="b1"></a>
 
@@ -26,7 +26,7 @@ Assume that each tree node has the attributes <em>key</em>, <em>left</em>, and <
 
 <a id="b5"></a>
 
-![Figure 13.8 (a) A binary search tree with keys 2, 3, 4, 7, 8, 10. (b) The persistent bi…](../../assets/clrs/i7494.jpg)
+![Figure 13.8 · Sharing subtrees when inserting 5](../../assets/art4/i7494-en.svg)
 
 <a id="b6"></a>
 
@@ -52,7 +52,7 @@ Assume that each tree node has the attributes <em>key</em>, <em>left</em>, and <
 
 <strong><em>13-2 Join operation on red-black trees</em></strong>
 
-[答案](clrs-sup-3-s-13-2.md#b0) · [手册](clrs-sup-2-s-13-2.md#b0)
+[Solution](clrs-sup-3-s-13-2.md#b0) · [Manual](clrs-sup-2-s-13-2.md#b0)
 
 <a id="b12"></a>
 
@@ -90,7 +90,7 @@ Let <em>T</em><sub>1</sub> and <em>T</em><sub>2</sub> be red-black trees and <em
 
 <strong><em>13-3 AVL trees</em></strong>
 
-[答案](clrs-sup-3-s-13-3.md#b0) · [手册](clrs-sup-2-s-13-3.md#b0)
+[Solution](clrs-sup-3-s-13-3.md#b0) · [Manual](clrs-sup-2-s-13-3.md#b0)
 
 <a id="b21"></a>
 

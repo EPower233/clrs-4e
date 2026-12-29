@@ -2,6 +2,8 @@
 
 Source page 276 · [中文](../zh/clrs-sup-3-s-20-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-20-1.md#b20)
+
 <a id="b0"></a>
 
 Adjacency list contents:

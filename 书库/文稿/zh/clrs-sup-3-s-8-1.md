@@ -2,6 +2,8 @@
 
 原版第 104–106 页 · [English](../en/clrs-sup-3-s-8-1.md) · [目录](../目录.md)
 
+[原题](clrs-8-problems.md#b0)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布

@@ -2,6 +2,8 @@
 
 Source pages 221–222 · [中文](../zh/clrs-sup-3-s-15-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-15-1.md#b46)
+
 <a id="b0"></a>
 
 We can no longer use the greedy algorithm to solve this problem. However, as we show, the problem still has an optimal substructure which allows us to formulate a dynamic programming solution. The analysis here follows closely the analysis of [Section 15.1](clrs-15-1.md) in the book. We define the value of a set of compatible events as the sum of values of events in that set. Let S<sub>ij</sub> be defined as in [Section 15.1](clrs-15-1.md). An <em>optimal solution</em> to S<sub>ij</sub> is a subset of mutually compatible events of S<sub>ij</sub> that has maximum value. Let A<sub>ij</sub> be an optimal solution to S<sub>ij</sub>. Suppose A<sub>ij</sub> includes an event a<sub>k</sub>. Let A<sub>ik</sub> and A<sub>kj</sub> be defined as in [Section 15.1](clrs-15-1.md). Thus, we have A<sub>ij</sub> = A<sub>ik</sub> ∪ {a<sub>k</sub>} ∪ A<sub>kj</sub>, and so the value of maximum-value set A<sub>ij</sub> is equal to the value of A<sub>ik</sub> plus the value of A<sub>kj</sub> plus v<sub>k</sub>.

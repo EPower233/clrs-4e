@@ -2,6 +2,8 @@
 
 Source pages 712–713 · [中文](../zh/clrs-sup-2-s-32-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-32-3.md#b63)
+
 <a id="b0"></a>
 
 > \[This solution refers more deeply to automata theory than the textbook does.\]

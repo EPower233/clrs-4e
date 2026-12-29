@@ -2,6 +2,8 @@
 
 Source pages 599–603 · [中文](../zh/clrs-16-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-16-3.md#b0) · [Manual](clrs-sup-2-l-16-3.md#b0)
+
 参校 · 中文第 3 版 · 17.2 核算法 · 第 275 页
 
 <a id="b0"></a>
@@ -78,16 +80,16 @@ Here is how to determine the amortized cost of INCREMENT. The cost of resetting 
 
 <strong>16.2-1</strong> You perform a sequence of PUSH and POP operations on a stack whose size never exceeds <em>k</em>. After every <em>k</em> operations, a copy of the entire stack is made automatically, for backup purposes. Show that the cost of <em>n</em> stack operations, including copying the stack, is <em>O</em>(<em>n</em>) by assigning suitable amortized costs to the various stack operations.
 
-[答案](clrs-sup-3-s-16-2-1.md#b0) · [手册](clrs-sup-2-s-16-2-1.md#b0)
+[Solution](clrs-sup-3-s-16-2-1.md#b0) · [Manual](clrs-sup-2-s-16-2-1.md#b0)
 
 <a id="b18"></a>
 
 <strong>16.2-2</strong> Redo [Exercise 16.1-3](clrs-16-1.md#b27) using an accounting method of analysis.
 
-[答案](clrs-sup-3-s-16-2-2.md#b0) · [手册](clrs-sup-2-s-16-2-2.md#b0)
+[Solution](clrs-sup-3-s-16-2-2.md#b0) · [Manual](clrs-sup-2-s-16-2-2.md#b0)
 
 <a id="b19"></a>
 
 <strong>16.2-3</strong> You wish not only to increment a counter but also to reset it to 0 (i.e., make all bits in it 0). Counting the time to examine or modify a bit as Θ(1), show how to implement a counter as an array of bits so that any sequence of <em>n</em> INCREMENT and RESET operations takes <em>O</em>(<em>n</em>) time on an initially zero counter. (<em>Hint</em>: Keep a pointer to the high-order 1.)
 
-[答案](clrs-sup-3-s-16-2-3.md#b0) · [手册](clrs-sup-2-s-16-2-3.md#b0)
+[Solution](clrs-sup-3-s-16-2-3.md#b0) · [Manual](clrs-sup-2-s-16-2-3.md#b0)

@@ -2,6 +2,8 @@
 
 原版第 186–188 页 · [English](../en/clrs-sup-2-s-8-2.md) · [目录](../目录.md)
 
+[原题](clrs-8-problems.md#b9)
+
 <a id="b0"></a>
 
 a. `COUNTING-SORT` 能在 O(n) 时间内对键为 0 和 1 的记录排序，且是稳定的。

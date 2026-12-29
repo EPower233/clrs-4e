@@ -2,6 +2,8 @@
 
 Source page 77 · [中文](../zh/clrs-sup-3-s-6-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-6-3.md#b20)
+
 <a id="b0"></a>
 
 This solution relies on five facts:

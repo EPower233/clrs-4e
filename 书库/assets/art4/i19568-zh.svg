@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="316" viewBox="0 0 914 316" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 34.8  两个电路可满足性实例</title>
+<desc id="desc">左侧输入为 1、1、0，输出为 1。右侧把第二级上方的或门改成与门后，输出恒为 0。实心点表示分支。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<g transform="translate(7 7)">
+<path d="M35 36 H168 M35 68 H168 M35 224 H60 M104 224 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 36 V197 Q110 202 115 202 H161 M125 68 V241 Q125 246 130 246 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 224 V133 Q140 128 145 128 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 52 H229 Q233 52 233 56 V76 Q233 80 237 80 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 128 H233 M233 128 V116 Q233 112 237 112 H270 M233 128 V151 Q233 155 237 155 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223 224 H318 Q322 224 322 220 V197 Q322 193 326 193 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233 224 V191 Q233 187 237 187 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 96 H335 Q339 96 339 100 V145 Q339 149 343 149 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 171 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M419 171 H438" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="36" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="125" cy="68" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="140" cy="224" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="233" cy="128" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="233" cy="224" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<path d="M158 29 Q197.9 29 215 52 Q197.9 75 158 75 Q171.68 52 158 29Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 205L92.6 224L60 243Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="98.3" cy="224" r="5.7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<path d="M161 108L198 128L161 148Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="204" cy="128" r="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<path d="M161 193H192a31 31 0 0 1 0 62H161Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 73 Q301.2 73 318 96 Q301.2 119 262 119 Q275.44 96 262 73Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 148 Q301.2 148 318 171 Q301.2 194 262 194 Q275.44 171 262 148Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357 140H388a31 31 0 0 1 0 62H357Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="42.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₁</text>
+<text x="18" y="74.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₂</text>
+<text x="18" y="230.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₃</text>
+<text x="46" y="30.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="46" y="62.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="46" y="218.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">0</text>
+<text x="147" y="30.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="147" y="62.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="151" y="122.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="151" y="196.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="151" y="218.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="151" y="240.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="248" y="74.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="248" y="106.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">0</text>
+<text x="248" y="149.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">0</text>
+<text x="248" y="181.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="348" y="143.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="348" y="165.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="348" y="187.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="430" y="165.44" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">1</text>
+<text x="226" y="286.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+</g>
+<g transform="translate(461 7)">
+<path d="M35 36 H168 M35 68 H168 M35 224 H60 M104 224 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 36 V197 Q110 202 115 202 H161 M125 68 V241 Q125 246 130 246 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 224 V133 Q140 128 145 128 H161" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 52 H229 Q233 52 233 56 V76 Q233 80 237 80 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 128 H233 M233 128 V116 Q233 112 237 112 H270 M233 128 V151 Q233 155 237 155 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223 224 H318 Q322 224 322 220 V197 Q322 193 326 193 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233 224 V191 Q233 187 237 187 H270" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 96 H335 Q339 96 339 100 V145 Q339 149 343 149 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 171 H357" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M419 171 H438" fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="36" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="125" cy="68" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="140" cy="224" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="233" cy="128" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<circle cx="233" cy="224" r="3" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<path d="M158 29 Q197.9 29 215 52 Q197.9 75 158 75 Q171.68 52 158 29Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 205L92.6 224L60 243Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="98.3" cy="224" r="5.7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<path d="M161 108L198 128L161 148Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="204" cy="128" r="6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<path d="M161 193H192a31 31 0 0 1 0 62H161Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 73H295a23 23 0 0 1 0 46H262Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 148 Q301.2 148 318 171 Q301.2 194 262 194 Q275.44 171 262 148Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357 140H388a31 31 0 0 1 0 62H357Z" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="42.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₁</text>
+<text x="18" y="74.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₂</text>
+<text x="18" y="230.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x₃</text>
+<text x="226" y="286.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+</g>
+</svg>

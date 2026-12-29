@@ -2,6 +2,8 @@
 
 原版第 180 页 · [English](../en/clrs-sup-2-s-8-2-4.md) · [目录](../目录.md)
 
+[原题](clrs-8-2.md#b17)
+
 <a id="b0"></a>
 
 > <strong>循环不变式：</strong> 在第 11–13 行的 <strong>for</strong> 循环每次迭代开始时，A 中值为 i 且尚未复制到 B 中的最后一个元素应放在 B\[C\[i\]\] 中。

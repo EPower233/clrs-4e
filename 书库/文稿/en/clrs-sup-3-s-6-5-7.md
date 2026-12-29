@@ -2,6 +2,8 @@
 
 Source page 80 · [中文](../zh/clrs-sup-3-s-6-5-7.md) · [目录](../目录.md)
 
+[Question](clrs-6-5.md#b29)
+
 <a id="b0"></a>
 
 <strong>Initialization:</strong> The subarray A\[1: A.heap-size\] satisfies the max-heap property at the time `MAX-HEAP-INCREASE-KEY` is called, so at that moment all three parts of the loop invariant hold. When A\[i\].key increases, that does not change the relationship between A\[`PARENT`(i)\].key and A\[`LEFT`(i)\].key or between A\[`PARENT`(i)\].key and A\[`RIGHT`(i)\].key, assuming that these nodes exist. Increasing A\[i\].key could cause A\[i\].key to become greater than A\[`PARENT`(i)\].key entering the first iteration of the loop.

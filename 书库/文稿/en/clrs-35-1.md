@@ -2,6 +2,8 @@
 
 Source pages 1426–1430 · [中文](../zh/clrs-35-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-35-2.md#b0) · [Manual](clrs-sup-2-l-35-2.md#b0)
+
 参校 · 中文第 3 版 · 35.1 顶点覆盖问题 · 第 666 页
 
 <a id="b0"></a>
@@ -85,7 +87,7 @@ thereby proving the theorem. ▪
 
 <a id="b16"></a>
 
-![Figure 35.1 The operation of APPROX-VERTEX-COVER. (a) The input graph G, which has 7](../../assets/clrs/i20317.jpg)
+![Figure 35.1  Approximate vertex cover](../../assets/art4/i20317-en.svg)
 
 <a id="b17"></a>
 
@@ -103,13 +105,13 @@ Let us reflect on this proof. At first, you might wonder how you can possibly pr
 
 <strong>35.1-1</strong> Give an example of a graph for which APPROX-VERTEX-COVER always yields a suboptimal solution.
 
-[答案](clrs-sup-3-s-35-1-1.md#b0) · [手册](clrs-sup-2-s-35-1-1.md#b0)
+[Solution](clrs-sup-3-s-35-1-1.md#b0) · [Manual](clrs-sup-2-s-35-1-1.md#b0)
 
 <a id="b21"></a>
 
 <strong>35.1-2</strong> Prove that the set of edges picked in line 4 of APPROX-VERTEX-COVER forms a maximal matching in the graph <em>G</em>.
 
-[答案](clrs-sup-3-s-35-1-2.md#b0) · [手册](clrs-sup-2-s-35-1-2.md#b0)
+[Solution](clrs-sup-3-s-35-1-2.md#b0) · [Manual](clrs-sup-2-s-35-1-2.md#b0)
 
 <a id="b22"></a>
 

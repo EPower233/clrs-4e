@@ -2,6 +2,8 @@
 
 原版第 388–391 页 · [English](../en/clrs-sup-3-s-26-4.md) · [目录](../目录.md)
 
+[原题](clrs-26-problems.md#b20)
+
 <a id="b0"></a>
 
 a. 下面给出一个多线程 ⊗-归约算法。
@@ -31,17 +33,13 @@ b. `P-SCAN-1-AUX` 的工作量和跨度决定了 `P-SCAN-1` 的工作量和跨�
 
 如前所述，`P-SCAN-1-AUX` 中的 parallel for 循环迭代 n 次。因此，`P-SCAN-1-AUX` 的跨度等于递归划分各次循环迭代所需的 Θ(lg n) 加上跨度最大的那次迭代的跨度。在所有迭代中，最后一次迭代（即 l = n 时）对 `P-REDUCE` 的调用跨度最大，等于 Θ(lg n)。于是，`P-SCAN-1` 的跨度为 Θ(lg n)，并行度为 Θ(n<sup>2</sup>/ lg n)。
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-c. 在 `P-SCAN-2-AUX` 中，第 7～8 行的 parallel for 循环执行之前，以下不变式成立。y\[l\] = x\[i\] ⊗ x\[i + 1\] ⊗ ⋯ ⊗ x\[l\] 适用于
-
-<a id="b6"></a>
-
-l = i, i + 1, …, k，而 y\[l\] = x\[k + 1\] ⊗ x\[k + 2\] ⊗ ⋯ ⊗ x\[l\] 适用于
+c. 在 `P-SCAN-2-AUX` 中，第 7～8 行的 parallel for 循环执行之前，以下不变式成立。y\[l\] = x\[i\] ⊗ x\[i + 1\] ⊗ ⋯ ⊗ x\[l\] 适用于 l = i, i + 1, …, k，而 y\[l\] = x\[k + 1\] ⊗ x\[k + 2\] ⊗ ⋯ ⊗ x\[l\] 适用于 l = k + 1, k + 2, …, j。
 
 <a id="b7"></a>
 
-l = k + 1, k + 2, …, j。parallel for 循环无须更新 y\[i\], …, y\[k\]，因为在调用 `P-SCAN-2-AUX`(x, y, i, k) 后，它们的值已经正确。对于 l = k + 1, k + 2, …, j，parallel for 循环作如下赋值
+parallel for 循环无须更新 y\[i\], …, y\[k\]，因为在调用 `P-SCAN-2-AUX`(x, y, i, k) 后，它们的值已经正确。对于 l = k + 1, k + 2, …, j，parallel for 循环作如下赋值
 
 <a id="b8"></a>
 
@@ -113,13 +111,9 @@ $$
 \mathrm{PSU}_{\infty }(n) = \mathrm{PSU}_{\infty }\left(\frac{n}{2}\right) + \Theta (1).
 $$
 
-<a id="b23"></a>
+<a id="b23"></a><a id="b24"></a>
 
-用主定理求解这些递归式，得到 PSU<sub>1</sub>(n) = Θ(n)
-
-<a id="b24"></a>
-
-和 PSU<sub>∞</sub>(n) = Θ(lg n)。
+用主定理求解这些递归式，得到 PSU<sub>1</sub>(n) = Θ(n) 和 PSU<sub>∞</sub>(n) = Θ(lg n)。
 
 <a id="b25"></a>
 
@@ -131,13 +125,9 @@ $$
 \begin{aligned}PSD_{1}(n)&=2PSD_{1}\left(\frac{n}{2}\right)+\Theta(1),\\PSD_{\infty}(n)&=PSD_{\infty}\left(\frac{n}{2}\right)+\Theta(1)\end{aligned}
 $$
 
-<a id="b27"></a>
+<a id="b27"></a><a id="b28"></a>
 
-分别定义了 `P-SCAN-DOWN` 的工作量和跨度，解得 PSD<sub>1</sub>(n) =
-
-<a id="b28"></a>
-
-Θ(n) 和 PSD<sub>∞</sub>(n) = Θ(lg n)。
+分别定义了 `P-SCAN-DOWN` 的工作量和跨度，解得 PSD<sub>1</sub>(n) = Θ(n) 和 PSD<sub>∞</sub>(n) = Θ(lg n)。
 
 <a id="b29"></a>
 

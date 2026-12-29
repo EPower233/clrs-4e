@@ -6,7 +6,7 @@ Source page 653 · [中文](../zh/clrs-17-problems.md) · [目录](../目录.md)
 
 <strong><em>17-1 Point of maximum overlap</em></strong>
 
-[答案](clrs-sup-3-s-17-1.md#b0) · [手册](clrs-sup-2-s-17-1.md#b0)
+[Solution](clrs-sup-3-s-17-1.md#b0) · [Manual](clrs-sup-2-s-17-1.md#b0)
 
 <a id="b1"></a>
 
@@ -24,7 +24,7 @@ You wish to keep track of a <strong><em>point of maximum overlap</em></strong> i
 
 <strong><em>17-2 Josephus permutation</em></strong>
 
-[答案](clrs-sup-3-s-17-2.md#b0) · [手册](clrs-sup-2-s-17-2.md#b0)
+[Solution](clrs-sup-3-s-17-2.md#b0) · [Manual](clrs-sup-2-s-17-2.md#b0)
 
 <a id="b5"></a>
 

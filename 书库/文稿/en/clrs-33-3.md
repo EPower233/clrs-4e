@@ -28,7 +28,7 @@ In order to gain intuition, let’s consider unconstrained gradient descent in j
 
 <a id="b6"></a>
 
-![Figure 33.3 A function f : ℝ → ℝ, shown in blue. Its gradient at point x(0), in orange,…](../../assets/clrs/i18934.jpg)
+![Figure 33.3 · Gradient and local minimum](../../assets/art4/i18934-en.svg)
 
 <a id="b7"></a>
 
@@ -102,7 +102,9 @@ A convex function has the property that any local minimum is also a global minim
 
 <a id="b22"></a>
 
-<em>f</em>(<em>λ</em><strong>x</strong> + (1 – <em>λ</em>)<strong>y</strong>) ≤ <em>λf</em>(<strong>x</strong>) + (1 – <em>λ</em>)<em>f</em>(<strong>y</strong>) (by inequality (33.18))<br>&lt; <em>λf</em>(<strong>x</strong>) + (1 – <em>λ</em>)<em>f</em>(<strong>x</strong>)<br>= <em>f</em>(<strong>x</strong>).
+$$
+\begin{aligned}f(\lambda x+(1-\lambda)y)&\le\lambda f(x)+(1-\lambda)f(y)&&\text{(by inequality (33.18))}\\&<\lambda f(x)+(1-\lambda)f(x)\\&=f(x).\end{aligned}
+$$
 
 <a id="b23"></a>
 

@@ -2,6 +2,8 @@
 
 Source page 135 · [中文](../zh/clrs-sup-3-s-10-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-10-3.md#b20)
+
 <a id="b0"></a>
 
 The following nonrecursive traversal is inorder. It uses a stack that can hold as many nodes as necessary, so that the parameter for the stack size is omitted from calls to `PUSH`.

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="316" viewBox="0 0 758 316" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Sharing subtrees when inserting 5</title>
+<desc id="desc">Roots r and r′ share 3, 2 and 10. Copy 4, 8 and 7, then attach the new 5 to the copied 7.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<text x="139" y="48.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">r</text>
+<path d="M158.86 56.14L121.14 93.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187.14 56.14L224.86 93.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.86 122.14L55.14 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224.86 122.14L187.14 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253.14 122.14L290.86 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="173" cy="42" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="173" y="48.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">4</text>
+<circle cx="107" cy="108" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="107" y="114.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">3</text>
+<circle cx="41" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="41" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">2</text>
+<circle cx="239" cy="108" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="239" y="114.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">8</text>
+<circle cx="173" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="173" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">7</text>
+<circle cx="305" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="305" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">10</text>
+<text x="173" y="291.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(a)</text>
+<text x="661" y="48.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">r′</text>
+<text x="527" y="48.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--sub)" class="math">r</text>
+<path d="M546.86 56.14L509.14 93.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M575.14 56.14L612.86 93.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480.86 122.14L443.14 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.86 122.14L575.14 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.14 122.14L678.86 159.86" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M608.14 51L512.86 99" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.1 55.11L686.9 94.89" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M686.9 121.11L641.1 160.89" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M699.3 127.82L695.7 154.18" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615.63 191.1L596.37 222.9" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="561" cy="42" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="561" y="48.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">4</text>
+<circle cx="495" cy="108" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="495" y="114.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">3</text>
+<circle cx="429" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="429" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">2</text>
+<circle cx="627" cy="108" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="627" y="114.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">8</text>
+<circle cx="561" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="561" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">7</text>
+<circle cx="693" cy="174" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="693" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">10</text>
+<circle cx="626" cy="42" r="20" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.7"/>
+<text x="626" y="48.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">4</text>
+<circle cx="702" cy="108" r="20" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.7"/>
+<text x="702" y="114.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">8</text>
+<circle cx="626" cy="174" r="20" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.7"/>
+<text x="626" y="180.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">7</text>
+<circle cx="586" cy="240" r="20" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.7"/>
+<text x="586" y="246.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<text x="561" y="291.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

@@ -2,6 +2,8 @@
 
 Source pages 268–270 · [中文](../zh/clrs-sup-2-s-11-3.md) · [目录](../目录.md)
 
+[Question](clrs-11-problems.md#b11)
+
 <a id="b0"></a>
 
 > <strong><em>This solution is also posted publicly</em></strong>
@@ -196,14 +198,8 @@ $$
 
 We conclude that
 
-<a id="b39"></a>
+<a id="b39"></a><a id="b40"></a>
 
 $$
-\begin{aligned}\mathrm{E}[M]&\le k_{0}\cdot1+n\cdot\left(\frac{1}{n}\right)\\&=k_{0}+1\end{aligned}
-$$
-
-<a id="b40"></a>
-
-$$
-= O\left(\frac{\lg n}{\lg \lg n}\right).
+\begin{aligned}\mathrm{E}[M]&\le k_{0}\cdot1+n\cdot\left(\frac{1}{n}\right)\\&=k_{0}+1\\&= O\left(\frac{\lg n}{\lg \lg n}\right).\end{aligned}
 $$

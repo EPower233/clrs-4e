@@ -2,6 +2,8 @@
 
 Source pages 435–436 · [中文](../zh/clrs-sup-2-s-16-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-16-3.md#b40)
+
 <a id="b0"></a>
 
 The implementation is the same as in the answer given for [Exercise 10.1-7](clrs-10-1.md#b43):
@@ -30,44 +32,20 @@ Let the constant k the denote the maximum of the actual costs of pushing onto or
 
 - `ENQUEUE`: c<sub>i</sub> ≤ k, p<sub>i</sub> = p<sub>i −1</sub> + 1, and q<sub>i</sub> = q<sub>i −1</sub>. Then, Φ(D<sub>i</sub>) − Φ(D<sub>i −1</sub>) = 4k, so that
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a><a id="b9"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})
-$$
-
-<a id="b8"></a>
-
-$$
-\le  5k
-$$
-
-<a id="b9"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le  5k\\&= O(1).\end{aligned}
 $$
 
 <a id="b10"></a>
 
 - `DEQUEUE` when stack S<sub>2</sub> is not empty: c<sub>i</sub> ≤ k, p<sub>i</sub> = p<sub>i −1</sub>, and q<sub>i</sub> = q<sub>i −1</sub> + 1. Then, Φ(D<sub>i</sub>) − Φ(D<sub>i −1</sub>) = −2k, so that
 
-<a id="b11"></a>
+<a id="b11"></a><a id="b12"></a><a id="b13"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k-2k\end{aligned}
-$$
-
-<a id="b12"></a>
-
-$$
-= -k
-$$
-
-<a id="b13"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le k-2k\\&= -k\\&= O(1).\end{aligned}
 $$
 
 <a id="b14"></a>
@@ -84,20 +62,8 @@ $$
 
 so that
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a><a id="b19"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le(2kp_{i-1}+1)-2kp_{i-1}\end{aligned}
-$$
-
-<a id="b18"></a>
-
-$$
-= 1
-$$
-
-<a id="b19"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(D_{i})-\Phi(D_{i-1})\\&\le(2kp_{i-1}+1)-2kp_{i-1}\\&= 1\\&= O(1).\end{aligned}
 $$

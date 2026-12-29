@@ -2,6 +2,8 @@
 
 Source pages 191–194 · [中文](../zh/clrs-sup-3-s-14-1.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b0)
+
 <a id="b0"></a>
 
 We will make use of the optimal substructure property of longest paths in <em>acyclic</em> graphs. Let u be some vertex of the graph. If u = t, then the longest path from u to t has zero weight. If u ≠ t, let p be a longest path from u to t. Path p has at least two vertices. Let v be the second vertex on the path. Let p′ be the subpath of p from v to t (p′ might be a zero-length path). That is, the path p looks like
@@ -16,13 +18,9 @@ $$
 
 We claim that p′ is a longest path from v to t.
 
-<a id="b3"></a>
+<a id="b3"></a><a id="b4"></a>
 
-To prove the claim, we use a cut-and-paste argument. If p′ were not a longest path, then there exists a longer path p′′ from v to t. We could cut out p′ and paste
-
-<a id="b4"></a>
-
-in p′′ to produce a path u → v<sup>p</sup>′′⇝ t which is longer than p, thus contradicting the assumption that p is a longest path from u to t.
+To prove the claim, we use a cut-and-paste argument. If p′ were not a longest path, then there exists a longer path p′′ from v to t. We could cut out p′ and paste in p′′ to produce a path u → v<sup>p</sup>′′⇝ t which is longer than p, thus contradicting the assumption that p is a longest path from u to t.
 
 <a id="b5"></a>
 

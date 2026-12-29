@@ -2,6 +2,8 @@
 
 原版第 144–145 页 · [English](../en/clrs-sup-3-s-11-3-3.md) · [目录](../目录.md)
 
+[原题](clrs-11-3.md#b106)
+
 <a id="b0"></a>
 
 首先注意到，通过一系列两两交换字符的操作，可以生成任意排列。这一性质可以严格证明。直观地看，堆排序和快速排序都通过两两交换元素来工作，而且都必须能生成输入数组的任意排列。因此，只需证明，若字符串 x 可以由字符串 y 交换一对字符得到，则 x 和 y 散列到同一个值。
@@ -58,16 +60,10 @@ $$
 
 两边同乘 2<sup>p</sup> − 1，得到 $2^{(a-b)p}-1=\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)$。因此，
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a>
 
 $$
-\begin{aligned}&(h(x)-h(y))\bmod(2^p-1)\\&\;=\left((x_a-x_b)2^{bp}\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)\right)\bmod(2^p-1)\end{aligned}
-$$
-
-<a id="b13"></a>
-
-$$
-= 0,\allowbreak
+\begin{aligned}&(h(x)-h(y))\bmod(2^p-1)\\&\;=\left((x_a-x_b)2^{bp}\left(\sum_{i=0}^{a-b-1}2^{pi}\right)(2^p-1)\right)\bmod(2^p-1)\\&= 0,\allowbreak\end{aligned}
 $$
 
 <a id="b14"></a>

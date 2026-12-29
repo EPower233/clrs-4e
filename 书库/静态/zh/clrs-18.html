@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>18 B 树 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-18.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-18"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-18">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-18.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 18 章 · B 树</h2><a href="clrs-18.html" aria-current="page">18 B 树</a>
+<a href="clrs-18-1.html">18.1 B 树的定义</a>
+<a href="clrs-18-2.html">18.2 B 树的基本操作</a>
+<a href="clrs-18-3.html">18.3 从 B 树中删除键</a>
+<a href="clrs-18-problems.html">思考题</a>
+<a href="clrs-18-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b6">外存上的数据结构</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-18">← 返回交互阅读版</a>
+<div class="meta">第 18 章 · B 树 · 原版第 655–660 页</div>
+<h1>18 B 树</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">B 树是专为磁盘驱动器或其他可直接访问的辅助存储设备设计的平衡搜索树。B 树与红黑树（<a href="clrs-13.html">第 13 章</a>）相似，但在尽量减少访问磁盘的操作次数方面更有优势。（我们常把“磁盘驱动器”简称为“磁盘”。）许多数据库系统都使用 B 树或其变体来存储信息。</p><a class="pair" href="../en/clrs-18.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">B 树与红黑树的不同之处在于，B 树的结点可以有许多孩子，少则几个，多则数千个。也就是说，B 树的“分支因子”可以很大，不过它通常取决于所用磁盘驱动器的特性。B 树与红黑树的相似之处在于，任何含 <span class="math"><em>n</em></span> 个结点的 B 树的高度都为 <span class="math"><em>O</em>(lg <em>n</em>)</span>，因此 B 树能在 <span class="math"><em>O</em>(lg <em>n</em>)</span> 时间内实现许多动态集合操作。不过，B 树的分支因子比红黑树大，故表示其高度的对数的底也更大，因而树的高度可以低得多。</p><a class="pair" href="../en/clrs-18.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">B 树是二叉搜索树的一种自然推广。<a href="#b4">图 18.1</a> 给出了一棵简单的 B 树。如果 B 树的内部结点 <span class="math"><em>x</em></span> 含有 <span class="math"><em>x</em></span>.<span class="math"><em>n</em></span> 个键，则 <span class="math"><em>x</em></span> 有 <span class="math"><em>x</em></span>.<span class="math"><em>n</em> + 1</span> 个孩子。结点 <span class="math"><em>x</em></span> 中的键充当分界点，把 <span class="math"><em>x</em></span> 处理的键值范围分成 <span class="math"><em>x</em></span>.<span class="math"><em>n</em> + 1</span> 个子范围，每个子范围由 <span class="math"><em>x</em></span> 的一个孩子处理。在 B 树中查找一个键时，将它与结点 <span class="math"><em>x</em></span> 中存储的 <span class="math"><em>x</em></span>.<span class="math"><em>n</em></span> 个键比较，据此从 <span class="math">(<em>x</em>.<em>n</em> + 1)</span> 个分支中做出选择。内部结点含有指向其孩子的指针，叶结点则没有。</p><a class="pair" href="../en/clrs-18.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell"><a href="clrs-18-1.html">第 18.1 节</a>给出 B 树的精确定义，并证明 B 树的高度仅随其结点数呈对数增长。<a href="clrs-18-2.html">第 18.2 节</a>介绍如何在 B 树中查找和插入键，<a href="clrs-18-3.html">第 18.3 节</a>讨论删除。不过，在继续之前，我们需要先弄清楚，为什么对为磁盘驱动器设计的数据结构和为随机存取主存设计的数据结构要采用不同的评价方法。</p><a class="pair" href="../en/clrs-18.html#b3" lang="en">English</a></div>
+<div class="row k-figure" id="b4" data-a="fig-18-1"><figure class="cell"><a class="plate" href="../../assets/art4/i10253-zh.svg"><img src="../../assets/art4/i10253-zh.svg" class="natural diagram vector-art" alt="18.1 · 在 B 树中查找" width="716" height="304" style="width:42.118em;max-width:100%;height:auto;aspect-ratio:716 / 304" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-18.html#b4" lang="en">English</a></div>
+<div class="row k-caption" id="b5"><div class="cell"><strong><a href="#b4">图 18.1</a></strong> 一棵以英语辅音字母为键的 B 树。含有 <span class="math"><em>x</em></span>.<span class="math"><em>n</em></span> 个键的内部结点 <span class="math"><em>x</em></span> 有 <span class="math"><em>x</em></span>.<span class="math"><em>n</em> + 1</span> 个孩子。树中所有叶结点的深度都相同。蓝色结点是查找字母 <span class="math"><em>R</em></span> 时检查的结点。</div><a class="pair" href="../en/clrs-18.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6"><h3 class="cell">外存上的数据结构</h3><a class="pair" href="../en/clrs-18.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">计算机系统利用多种技术提供存储容量。计算机系统的主存通常由硅存储芯片构成。按每存储一位的成本计算，这种技术通常比磁带、磁盘驱动器等磁存储技术贵一个数量级以上。大多数计算机系统还配有基于固态硬盘（SSD）或磁盘驱动器的辅助存储器。这类辅助存储器的容量常比主存大一到两个数量级。磁盘驱动器是机械设备，SSD 的访问时间比它短。近年来，SSD 的容量不断增大，价格不断下降。磁盘驱动器的容量通常远大于 SSD，在存储海量信息方面仍然更具成本优势。花不到 100 美元就能买到可存储数太字节<a href="clrs-18-notes.html#b3"><sup>1</sup></a> 数据的磁盘驱动器。</p><a class="pair" href="../en/clrs-18.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell"><a href="#b10">图 18.2</a> 展示了一个典型的磁盘驱动器。它由一个或多个盘片组成，这些盘片绕着同一根主轴匀速旋转。每个盘片表面都覆盖着一层可磁化材料。驱动器通过磁臂末端的磁头读写各个盘片。磁臂可带动磁头向主轴靠近或远离主轴。当某个磁头静止不动时，从它下方经过的那一圈盘面称为磁道。</p><a class="pair" href="../en/clrs-18.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">虽然磁盘驱动器比主存便宜，容量也更大，但由于含有运动的机械部件，其速度要慢得多。机械运动包括盘片的旋转和磁臂的移动两部分。在撰写本书时，市售普通磁盘驱动器的转速为每分钟 5400～15,000 转（RPM）。服务器级驱动器的典型转速为 15,000 RPM，台式机驱动器为 7200 RPM，笔记本电脑驱动器为 5400 RPM。7200 RPM 听起来可能很快，但旋转一周需要 8.33 毫秒，比主存通常约为 50 纳秒的访问时间长 5 个数量级以上。换言之，如果计算机要等待盘片旋转一整圈，某项数据才能到达读写磁头下方，那么这段时间足够它访问主存 100,000 次以上。虽然平均只需等待半圈，主存和磁盘驱动器的访问时间仍相差极大。移动磁臂也需要一定的时间。在撰写本书时，市售普通磁盘驱动器的平均访问时间约为 4 毫秒。</p><a class="pair" href="../en/clrs-18.html#b9" lang="en">English</a></div>
+<div class="row k-figure" id="b10" data-a="fig-18-2"><figure class="cell"><a class="plate" href="../../assets/art4/i10263-zh.svg"><img src="../../assets/art4/i10263-zh.svg" class="natural diagram vector-art" alt="18.2 · 磁盘驱动器" width="694" height="466" style="width:40.824em;max-width:100%;height:auto;aspect-ratio:694 / 466" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-18.html#b10" lang="en">English</a></div>
+<div class="row k-caption" id="b11"><div class="cell"><strong><a href="#b10">图 18.2</a></strong> 典型的磁盘驱动器。它由一个或多个覆盖着可磁化材料的盘片组成（图中画了两个盘片），盘片绕主轴旋转。每个盘片都由磁臂末端的磁头（红色）读写。各磁臂绕同一根枢轴转动。磁道（蓝色）是读写磁头静止时从其下方经过的那一圈盘面。</div><a class="pair" href="../en/clrs-18.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">为了摊还等待机械运动所耗费的时间（也称为时延），磁盘驱动器一次会访问多项数据。信息被划分成许多大小相等的位块，块内各位在磁道上连续排列，每次磁盘读写都以一个或多个完整的块为单位。<a href="clrs-18-notes.html#b4"><sup>2</sup></a> 典型磁盘驱动器的块大小为 512 至 4096 字节。一旦读写磁头定位准确且盘片已转到目标块的起始位置，磁盘驱动器的读写就完全是电子操作（盘片的旋转除外），因而能迅速读写大量数据。</p><a class="pair" href="../en/clrs-18.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">从磁盘驱动器中访问并读出一个信息块所需的时间，往往比处理所读出的全部信息所需的时间还要长。因此，本章将分别考察运行时间的两个主要组成部分：</p><a class="pair" href="../en/clrs-18.html#b13" lang="en">English</a></div>
+<div class="row k-li" id="b14"><div class="cell">• 磁盘访问次数，以及</div><a class="pair" href="../en/clrs-18.html#b14" lang="en">English</a></div>
+<div class="row k-li" id="b15"><div class="cell">• CPU（计算）时间。</div><a class="pair" href="../en/clrs-18.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">我们用需要从磁盘驱动器读出或写入磁盘驱动器的信息块数来衡量磁盘访问次数。磁盘访问时间并非常数，它取决于当前磁道与目标磁道的距离以及盘片旋转的初始位置。尽管如此，读写的块数仍能很好地近似反映访问磁盘驱动器所耗费的总时间，作为一阶近似。</p><a class="pair" href="../en/clrs-18.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">在典型的 B 树应用中，需要处理的数据量非常大，主存无法同时容纳全部数据。B 树算法按需将选定的块从磁盘复制到主存中，并将发生变化的块写回磁盘。B 树算法在任何时刻都只在主存中保留常数个块，因此主存的大小不会限制所能处理的 B 树的大小。</p><a class="pair" href="../en/clrs-18.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">B 树的各个过程需要能够将信息从磁盘读入主存，并将信息从主存写入磁盘。考虑某个对象 <span class="math"><em>x</em></span>。如果 <span class="math"><em>x</em></span> 当前位于计算机的主存中，代码就可以像往常一样引用 <span class="math"><em>x</em></span> 的属性，例如 <span class="math"><em>x</em></span>.<span class="math"><em>key</em></span>。然而，如果 <span class="math"><em>x</em></span> 存放在磁盘上，那么在引用 <span class="math"><em>x</em></span> 的属性之前，过程必须先执行操作 DISK-READ<span class="math">(<em>x</em>)</span>，将包含对象 <span class="math"><em>x</em></span> 的块读入主存。（假设当 <span class="math"><em>x</em></span> 已在主存中时，DISK-READ<span class="math">(<em>x</em>)</span> 无须访问磁盘，是一个“空操作”。）类似地，为了保存对对象 <span class="math"><em>x</em></span> 的属性所做的任何修改，过程调用 DISK-WRITE<span class="math">(<em>x</em>)</span> 将包含 <span class="math"><em>x</em></span> 的块写入磁盘。因此，处理一个对象的典型模式如下</p><a class="pair" href="../en/clrs-18.html#b18" lang="en">English</a></div>
+<div class="row k-code" id="b19"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement"><em>x</em> = a pointer to some object</span></span>
+<span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DISK-READ(<em>x</em>)</span></span>
+<span class="code-line"><span class="code-indent"><span></span></span><span class="statement">operations that access and/or modify the attributes of <em>x</em></span></span>
+<span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DISK-WRITE(<em>x</em>)  <strong>//</strong> omitted if no attributes of <em>x</em> were changed</span></span>
+<span class="code-line"><span class="code-indent"><span></span></span><span class="statement">other operations that access but do not modify attributes of <em>x</em></span></span></code></pre><a class="pair" href="../en/clrs-18.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">系统在任何时刻能保留在主存中的块数都有限。我们的 B 树算法假设系统会自动从主存中清除不再使用的块。</p><a class="pair" href="../en/clrs-18.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">在大多数系统中，B 树算法的运行时间主要取决于它执行 DISK-READ 和 DISK-WRITE 操作的次数，因此我们通常希望每次操作读写的信息尽可能多。为此，B 树的一个结点通常与整个磁盘块一样大，这个大小限制了 B 树结点所能拥有的子结点数。</p><a class="pair" href="../en/clrs-18.html#b21" lang="en">English</a></div>
+<div class="row k-figure" id="b22" data-a="fig-18-3"><figure class="cell"><a class="plate" href="../../assets/art4/i10269-zh.svg"><img src="../../assets/art4/i10269-zh.svg" class="natural diagram vector-art" alt="18.3 · 含十亿多个键的 B 树" width="868" height="348" style="width:49.000em;max-width:100%;height:auto;aspect-ratio:868 / 348" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-18.html#b22" lang="en">English</a></div>
+<div class="row k-caption" id="b23"><div class="cell"><strong><a href="#b22">图 18.3</a></strong> 一棵高度为 2、含有超过 10 亿个键的 B 树。每个结点 <span class="math"><em>x</em></span> 内标出的数是 <span class="math"><em>x</em></span>.<span class="math"><em>n</em></span>，即 <span class="math"><em>x</em></span> 中的键数。每个内部结点和叶结点都含 1000 个键。这棵 B 树在深度 1 处有 1001 个结点，在深度 2 处有超过 100 万个叶结点。</div><a class="pair" href="../en/clrs-18.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">存储在磁盘上的大型 B 树的分支因子通常介于 50 和 2000 之间，具体取决于一个键相对于一个块的大小。较大的分支因子既能大幅降低树的高度，也能大幅减少查找任意键所需的磁盘访问次数。<a href="#b22">图 18.3</a> 展示了一棵分支因子为 1001、高度为 2 的 B 树，它可以存储超过 10 亿个键。即便如此，只要让根结点常驻主存，至多访问两次磁盘就足以找到这棵树中的任意键。</p><a class="pair" href="../en/clrs-18.html#b24" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第18章 B树 · 第 291 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-17-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-18-1.html" rel="next"><small>下一节 →</small>18.1 B 树的定义</a></nav>
+<footer><a href="../index.html#clrs-18">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

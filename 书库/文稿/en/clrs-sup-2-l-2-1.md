@@ -2,6 +2,8 @@
 
 Source page 13 · [中文](../zh/clrs-sup-2-l-2-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-2.md#b0)
+
 <a id="b0"></a>
 
 #### Goals

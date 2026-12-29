@@ -2,6 +2,8 @@
 
 原版第 21–31 页 · [English](../en/clrs-sup-2-l-2-4.md) · [目录](../目录.md)
 
+[教材](clrs-2-3.md#b0)
+
 <a id="b0"></a>
 
 设计算法有许多方法。
@@ -97,7 +99,7 @@ MERGE-SORT(A, p, r)
 
 <a id="b21"></a>
 
-![Diagram from Designing algorithms](../../assets/supfig/c001.svg)
+![归并排序的分解与归并](../../assets/supfig/c001-zh.svg)
 
 <a id="b22"></a>
 
@@ -109,7 +111,7 @@ n = 8 时的自底向上视图：\[粗线划分出各个子问题所用的子数
 
 <a id="b24"></a>
 
-![Diagram from Designing algorithms](../../assets/supfig/c002.svg)
+![子数组的逐层归并](../../assets/supfig/c002-zh.svg)
 
 <a id="b25"></a>
 
@@ -121,7 +123,7 @@ n = 11 时的自底向上视图：
 
 <a id="b27"></a>
 
-![Diagram from Designing algorithms](../../assets/supfig/c003.svg)
+![子数组的逐层归并](../../assets/supfig/c003-zh.svg)
 
 <a id="b28"></a>
 
@@ -474,7 +476,7 @@ $$
 
 <a id="b106"></a>
 
-![Diagram from Designing algorithms](../../assets/supfig/c007.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c007-zh.svg)
 
 <a id="b107"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 312–313 · [中文](../zh/clrs-sup-2-s-13-4-8.md) · [目录](../目录.md)
 
+[Question](clrs-13-4.md#b48)
+
 <a id="b0"></a>
 
 Note: In the figures below, nodes with a heavy outline are black, and nodes with a regular outline are red.

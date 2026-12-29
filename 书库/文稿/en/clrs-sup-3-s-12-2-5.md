@@ -2,6 +2,8 @@
 
 Source page 154 · [中文](../zh/clrs-sup-3-s-12-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-12-2.md#b34)
+
 <a id="b0"></a>
 
 Let x be a node with two children. In an inorder tree walk, the nodes in x’s left subtree immediately precede x and the nodes in x’s right subtree immediately follow x. Thus, x’s predecessor is in its left subtree, and its successor is in its right subtree.

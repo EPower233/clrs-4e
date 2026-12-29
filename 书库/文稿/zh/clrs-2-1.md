@@ -2,6 +2,8 @@
 
 原版第 44–53 页 · [English](../en/clrs-2-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-2-2.md#b0) · [手册](clrs-sup-2-l-2-2.md#b0)
+
 参校 · 中文第 3 版 · 2.1 插入排序 · 第 23 页
 
 <a id="b0"></a>
@@ -65,6 +67,8 @@ INSERTION-SORT(A, n)
 <a id="b12"></a>
 
 ![Figure 2.2 The operation of INSERTION-SORT(A, n), where A initially contains the sequen…](../../assets/merge-redraw/i1622.svg)
+
+分步图　[(a)](../../assets/merge-redraw/i1622-a.svg) · [(b)](../../assets/merge-redraw/i1622-b.svg) · [(c)](../../assets/merge-redraw/i1622-c.svg) · [(d)](../../assets/merge-redraw/i1622-d.svg) · [(e)](../../assets/merge-redraw/i1622-e.svg) · [(f)](../../assets/merge-redraw/i1622-f.svg)
 
 <a id="b13"></a>
 

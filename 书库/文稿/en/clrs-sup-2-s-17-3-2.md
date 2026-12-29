@@ -2,6 +2,8 @@
 
 Source pages 459–460 · [中文](../zh/clrs-sup-2-s-17-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-17-3.md#b50)
+
 <a id="b0"></a>
 
 As it travels down the tree, `INTERVAL-SEARCH` first checks whether current node x overlaps the query interval i and, if it does not, goes down to either the left or right child. If node x overlaps i, and some node in the right subtree overlaps i, but no node in the left subtree overlaps i, then because the keys are low endpoints, this order of checking (first x, then one child) will return the overlapping interval with the minimum low endpoint. On the other hand, if there is an interval that overlaps i in the left subtree of x, then checking x before the left subtree might cause the procedure to return an interval whose low endpoint is not the minimum of those that overlap i. Therefore, if there is a possibility that the left subtree might contain an interval that overlaps i, the left subtree needs to be checked as well. If there is no overlap in the left subtree but node x overlaps i, then return x. Check the right subtree under the same conditions as in `INTERVAL-SEARCH`: the left subtree cannot contain an interval that overlaps i, and node x does not overlap i, either.

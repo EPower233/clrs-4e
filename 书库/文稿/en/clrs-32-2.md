@@ -2,6 +2,8 @@
 
 Source pages 1240–1247 · [中文](../zh/clrs-32-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-32-3.md#b0) · [Manual](clrs-sup-2-l-32-3.md#b0)
+
 参校 · 中文第 3 版 · 32.2 Rabin-Karp算法 · 第 594 页
 
 <a id="b0"></a>
@@ -154,19 +156,19 @@ where <em>v</em> is the number of valid shifts. This running time is <em>O</em>(
 
 <strong>32.2-2</strong> Describe how to extend the Rabin-Karp method to the problem of searching a text string for an occurrence of any one of a given set of <em>k</em> patterns. Start by assuming that all <em>k</em> patterns have the same length. Then generalize your solution to allow the patterns to have different lengths.
 
-[答案](clrs-sup-3-s-32-2-2.md#b0) · [手册](clrs-sup-2-s-32-2-2.md#b0)
+[Solution](clrs-sup-3-s-32-2-2.md#b0) · [Manual](clrs-sup-2-s-32-2-2.md#b0)
 
 <a id="b29"></a>
 
 <strong>32.2-3</strong> Show how to extend the Rabin-Karp method to handle the problem of looking for a given <em>m</em> × <em>m</em> pattern in an <em>n</em> × <em>n</em> array of characters. (The pattern may be shifted vertically and horizontally, but it may not be rotated.)
 
-[答案](clrs-sup-3-s-32-2-3.md#b0) · [手册](clrs-sup-2-s-32-2-3.md#b0)
+[Solution](clrs-sup-3-s-32-2-3.md#b0) · [Manual](clrs-sup-2-s-32-2-3.md#b0)
 
 <a id="b30"></a>
 
 <strong>32.2-4</strong> Alice has a copy of a long <em>n</em>-bit file <em>A</em> = 〈<em>a</em><sub><em>n</em>–1</sub>, <em>a</em><sub><em>n</em>–2</sub>, …, <em>a</em><sub>0</sub>〉, and Bob similarly has an <em>n</em>-bit file <em>B</em> = 〈<em>b</em><sub><em>n</em>–1</sub>, <em>b</em><sub><em>n</em>–2</sub>, …, <em>b</em><sub>0</sub>〉. Alice and Bob wish to know if their files are identical. To avoid transmitting all of <em>A</em> or <em>B</em>, they use the following fast probabilistic check. Together, they select a prime <em>q</em> &gt; 1000<em>n</em> and randomly select an integer <em>x</em> from {0, 1, …, <em>q</em> – 1}. Letting
 
-[答案](clrs-sup-3-s-32-2-4.md#b0) · [手册](clrs-sup-2-s-32-2-4.md#b0)
+[Solution](clrs-sup-3-s-32-2-4.md#b0) · [Manual](clrs-sup-2-s-32-2-4.md#b0)
 
 <a id="b31"></a>
 

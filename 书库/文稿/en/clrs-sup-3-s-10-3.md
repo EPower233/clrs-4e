@@ -2,6 +2,8 @@
 
 Source pages 137–139 · [中文](../zh/clrs-sup-3-s-10-3.md) · [目录](../目录.md)
 
+[Question](clrs-10-problems.md#b8)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> From the problem description, it is clear that `COMPACT-LIST-SEARCH` is correct. In order to show that both algorithms return the same result, we will show that `COMPACT-LIST-SEARCH`′ is correct.
@@ -42,15 +44,9 @@ If `COMPACT-LIST-SEARCH` chooses a j such that key\[j\] = k in the rth iteration
 
 In this case, `COMPACT-LIST-SEARCH`′ proceeds to line 8 and performs a linear search on the list until it finds an i such that key\[i\] ≥ k. Line 8 of the <strong>while</strong> loop in `COMPACT-LIST-SEARCH` advances through the list in a linear fashion. After the tth iteration, `COMPACT-LIST-SEARCH` has r − t iterations remaining. Therefore, by the rth iteration of its <strong>while</strong> loop, `COMPACT-LIST-SEARCH` advances to a position of at least î + r − t in the list.
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-Therefore, `COMPACT-LIST-SEARCH`′ needs to check at least the next r − t positions of the list, and so the <strong>while</strong> loop of lines 8–9 iterates at least r − t times. Thus, the total number of iterations of the <strong>for</strong> and <strong>while</strong> loops is at least
-
-<a id="b11"></a>
-
-$$
-t + (r - t) = r .
-$$
+Therefore, `COMPACT-LIST-SEARCH`′ needs to check at least the next r − t positions of the list, and so the <strong>while</strong> loop of lines 8–9 iterates at least r − t times. Thus, the total number of iterations of the <strong>for</strong> and <strong>while</strong> loops is at least $t + (r - t) = r$.
 
 <a id="b12"></a>
 
@@ -134,12 +130,12 @@ $$
 
 <a id="b29"></a>
 
-<strong><em>f.</em></strong> From part (b), we know that the expected running time of `COMPACT-LIST-SEARCH`′ is O(t + E \[X<sub>t</sub>\]). Therefore, we have t + E \[X<sub>t</sub>\] ≤ t + n/(t + 1) =
+<strong><em>f.</em></strong> From part (b), we know that the expected running time of `COMPACT-LIST-SEARCH`′ is O(t + E \[X<sub>t</sub>\]). Therefore, we have
 
 <a id="b30"></a>
 
 $$
-O\left(t + \frac{n}{t}\right) .
+t+\mathrm E[X_t]\le t+\frac{n}{t+1}=O\left(t+\frac{n}{t}\right).
 $$
 
 <a id="b31"></a>

@@ -2,6 +2,8 @@
 
 原版第 219–222 页 · [English](../en/clrs-sup-1-l-20-2.md) · [目录](../目录.md)
 
+[教材](clrs-20-2.md#b0)
+
 <a id="b0"></a>
 
 <strong>输入：</strong> 图 G = (V, E)（有向或无向）及源顶点 s ∈ V。

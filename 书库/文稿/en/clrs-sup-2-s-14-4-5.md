@@ -2,6 +2,8 @@
 
 Source page 356 · [中文](../zh/clrs-sup-2-s-14-4-5.md) · [目录](../目录.md)
 
+[Question](clrs-14-4.md#b41)
+
 <a id="b0"></a>
 
 The longest monotonically increasing subsequence of X is the longest common subsequence of X and a sorted version of X. Therefore, to find the longest monotonically increasing subsequence of X, do the following: sort X, producing a sequence X′, and find the longest common subsequence of X and X′.

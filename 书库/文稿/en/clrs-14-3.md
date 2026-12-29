@@ -2,6 +2,8 @@
 
 Source pages 506–521 · [中文](../zh/clrs-14-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-14-6.md#b0) · [Manual](clrs-sup-2-l-14-6.md#b0)
+
 参校 · 中文第 3 版 · 15.3 动态规划原理 · 第 229 页
 
 <a id="b0"></a>
@@ -106,7 +108,7 @@ You might be tempted to assume that the problem of finding an unweighted longest
 
 <a id="b25"></a>
 
-![Figure 14.6 A directed graph showing that the problem of finding a longest simple path …](../../assets/clrs/i8099.jpg)
+![Figure 14.6 · Counterexample for longest simple paths](../../assets/art4/i8099-en.svg)
 
 <a id="b26"></a>
 
@@ -294,28 +296,28 @@ In general practice, if all subproblems must be solved at least once, a bottom-u
 
 <strong>14.3-1</strong> Which is a more efficient way to determine the optimal number of multiplications in a matrix-chain multiplication problem: enumerating all the ways of parenthesizing the product and computing the number of multiplications for each, or running RECURSIVE-MATRIX-CHAIN? Justify your answer.
 
-[答案](clrs-sup-3-s-14-3-1.md#b0) · [手册](clrs-sup-2-s-14-3-1.md#b0)
+[Solution](clrs-sup-3-s-14-3-1.md#b0) · [Manual](clrs-sup-2-s-14-3-1.md#b0)
 
 <a id="b64"></a>
 
 <strong>14.3-2</strong> Draw the recursion tree for the MERGE-SORT procedure from [Section 2.3.1](clrs-2-3.md#b2) on an array of 16 elements. Explain why memoization fails to speed up a good divide-and-conquer algorithm such as MERGE-SORT.
 
-[答案](clrs-sup-3-s-14-3-2.md#b0) · [手册](clrs-sup-2-s-14-3-2.md#b0)
+[Solution](clrs-sup-3-s-14-3-2.md#b0) · [Manual](clrs-sup-2-s-14-3-2.md#b0)
 
 <a id="b65"></a>
 
 <strong>14.3-3</strong> Consider the antithetical variant of the matrix-chain multiplication problem where the goal is to parenthesize the sequence of matrices so as to maximize, rather than minimize, the number of scalar multiplications. Does this problem exhibit optimal substructure?
 
-[答案](clrs-sup-3-s-14-3-3.md#b0) · [手册](clrs-sup-2-s-14-3-3.md#b0)
+[Solution](clrs-sup-3-s-14-3-3.md#b0) · [Manual](clrs-sup-2-s-14-3-3.md#b0)
 
 <a id="b66"></a>
 
 <strong>14.3-4</strong> As stated, in dynamic programming, you first solve the subproblems and then choose which of them to use in an optimal solution to the problem. Professor Capulet claims that she does not always need to solve all the subproblems in order to find an optimal solution. She suggests that she can find an optimal solution to the matrix-chain multiplication problem by always choosing the matrix <em>A</em><sub><em>k</em></sub> at which to split the subproduct <em>A</em><sub><em>i</em></sub><em>A</em><sub><em>i</em>+1</sub> ⋯ <em>A</em><sub><em>j</em></sub> (by selecting <em>k</em> to minimize the quantity <em>p</em><sub><em>i</em>−1</sub> <em>p</em><sub><em>k</em></sub> <em>p</em><sub><em>j</em></sub>) before solving the subproblems. Find an instance of the matrix-chain multiplication problem for which this greedy approach yields a suboptimal solution.
 
-[答案](clrs-sup-3-s-14-3-4.md#b0) · [手册](clrs-sup-2-s-14-3-4.md#b0)
+[Solution](clrs-sup-3-s-14-3-4.md#b0) · [Manual](clrs-sup-2-s-14-3-4.md#b0)
 
 <a id="b67"></a>
 
 <strong>14.3-5</strong> Suppose that the rod-cutting problem of [Section 14.1](clrs-14-1.md) also had a limit <em>l</em><sub><em>i</em></sub> on the number of pieces of length <em>i</em> allowed to be produced, for <em>i</em> = 1, 2, …, <em>n</em>. Show that the optimal-substructure property described in [Section 14.1](clrs-14-1.md) no longer holds.
 
-[答案](clrs-sup-3-s-14-3-5.md#b0) · [手册](clrs-sup-2-s-14-3-5.md#b0)
+[Solution](clrs-sup-3-s-14-3-5.md#b0) · [Manual](clrs-sup-2-s-14-3-5.md#b0)

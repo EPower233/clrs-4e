@@ -2,6 +2,8 @@
 
 Source pages 148–151 · [中文](../zh/clrs-sup-2-s-6-3.md) · [目录](../目录.md)
 
+[Question](clrs-6-problems.md#b12)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> There are many ways to arrange these elements in a Young tableau. Here are three of them:

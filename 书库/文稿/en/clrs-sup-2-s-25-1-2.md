@@ -2,6 +2,8 @@
 
 Source page 657 · [中文](../zh/clrs-sup-2-s-25-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-25-1.md#b77)
+
 <a id="b0"></a>
 
 M -augmenting paths and augmenting paths in flow networks are similar in that both have specific criteria for their first and last vertices (for an M -augmenting path, the first vertex is in L and the last vertex is in R; for a flow network, the first vertex is the source and the last vertex is the sink) and both provide a means to increase the value of the solution (increasing the number of edges in the matching by 1; increasing the flow value by the residual capacity of the augmenting path).

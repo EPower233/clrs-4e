@@ -2,6 +2,8 @@
 
 Source page 232 · [中文](../zh/clrs-sup-2-s-10-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-10-2.md#b34)
+
 <a id="b0"></a>
 
 Represent each set by a circular, doubly linked list with a sentinel. The `UNION` operation just appends S<sub>2</sub> to S<sub>1</sub> and declares the result to be S<sub>1</sub>:

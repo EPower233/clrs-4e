@@ -2,6 +2,8 @@
 
 Source pages 32–37 · [中文](../zh/clrs-sup-1-l-3-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-3-2.md#b0)
+
 <a id="b0"></a>
 
 ### O-notation

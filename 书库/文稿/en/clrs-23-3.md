@@ -2,6 +2,8 @@
 
 Source pages 858–864 · [中文](../zh/clrs-23-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-23-4.md#b0) · [Manual](clrs-sup-2-l-23-4.md#b0)
+
 参校 · 中文第 3 版 · 25.3 用于稀疏图的Johnson算法 · 第 423 页
 
 <a id="b0"></a>
@@ -157,28 +159,28 @@ If the min-priority queue in Dijkstra’s algorithm is implemented by a Fibonacc
 
 <strong>23.3-2</strong> What is the purpose of adding the new vertex <em>s</em> to <em>V</em>, yielding <em>V</em>′?
 
-[答案](clrs-sup-3-s-23-3-2.md#b0) · [手册](clrs-sup-2-s-23-3-2.md#b0)
+[Solution](clrs-sup-3-s-23-3-2.md#b0) · [Manual](clrs-sup-2-s-23-3-2.md#b0)
 
 <a id="b32"></a>
 
 <strong>23.3-3</strong> Suppose that <em>w</em>(<em>u</em>, <em>v</em>) ≥ 0 for all edges (<em>u</em>, <em>v</em>) ∈ <em>E</em>. What is the relationship between the weight functions <em>w</em> and <em>ŵ</em>?
 
-[答案](clrs-sup-3-s-23-3-3.md#b0) · [手册](clrs-sup-2-s-23-3-3.md#b0)
+[Solution](clrs-sup-3-s-23-3-3.md#b0) · [Manual](clrs-sup-2-s-23-3-3.md#b0)
 
 <a id="b33"></a>
 
 <strong>23.3-4</strong> Professor Greenstreet claims that there is a simpler way to reweight edges than the method used in Johnson’s algorithm. Letting <em>w</em><sup>\*</sup> = min {<em>w</em>(<em>u</em>, <em>v</em>) : (<em>u</em>, <em>v</em>) ∈ <em>E</em>}, just define <em>ŵ</em>(<em>u</em>, <em>v</em>) = <em>w</em>(<em>u</em>, <em>v</em>) − <em>w</em><sup>\*</sup> for all edges (<em>u</em>, <em>v</em>) ∈ <em>E</em>. What is wrong with the professor’s method of reweighting?
 
-[答案](clrs-sup-3-s-23-3-4.md#b0) · [手册](clrs-sup-2-s-23-3-4.md#b0)
+[Solution](clrs-sup-3-s-23-3-4.md#b0) · [Manual](clrs-sup-2-s-23-3-4.md#b0)
 
 <a id="b34"></a>
 
 <strong>23.3-5</strong> Show that if <em>G</em> contains a 0-weight cycle <em>c</em>, then <em>ŵ</em>(<em>u</em>, <em>v</em>) = 0 for every edge (<em>u</em>, <em>v</em>) in <em>c</em>.
 
-[答案](clrs-sup-3-s-23-3-5.md#b0) · [手册](clrs-sup-2-s-23-3-5.md#b0)
+[Solution](clrs-sup-3-s-23-3-5.md#b0) · [Manual](clrs-sup-2-s-23-3-5.md#b0)
 
 <a id="b35"></a>
 
 <strong>23.3-6</strong> Professor Michener claims that there is no need to create a new source vertex in line 1 of JOHNSON. He suggests using <em>G</em>′ = <em>G</em> instead and letting <em>s</em> be any vertex. Give an example of a weighted, directed graph <em>G</em> for which incorporating the professor’s idea into JOHNSON causes incorrect answers. Assume that ∞ − ∞ is undefined, and in particular, it is not 0. Then show that if <em>G</em> is strongly connected (every vertex is reachable from every other vertex), the results returned by JOHNSON with the professor’s modification are correct.
 
-[答案](clrs-sup-3-s-23-3-6.md#b0) · [手册](clrs-sup-2-s-23-3-6.md#b0)
+[Solution](clrs-sup-3-s-23-3-6.md#b0) · [Manual](clrs-sup-2-s-23-3-6.md#b0)

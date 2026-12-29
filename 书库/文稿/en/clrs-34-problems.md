@@ -76,7 +76,7 @@ Mapmakers try to use as few colors as possible when coloring countries on a map,
 
 <a id="b18"></a>
 
-![Figure 34.20 The subgraph of G in Problem 34-3 formed by the literal edges. The special…](../../assets/clrs/i19753.jpg)
+![Figure 34.20  Literal edges and special vertices](../../assets/art4/i19753-en.svg)
 
 <a id="b19"></a>
 
@@ -84,7 +84,7 @@ Mapmakers try to use as few colors as possible when coloring countries on a map,
 
 <a id="b20"></a>
 
-![Figure 34.21 The gadget corresponding to a clause (x ∨ y ∨ z), used in Problem 34-3.](../../assets/clrs/i19754.jpg)
+![Figure 34.21  Clause gadget](../../assets/art4/i19754-en.svg)
 
 <a id="b21"></a>
 

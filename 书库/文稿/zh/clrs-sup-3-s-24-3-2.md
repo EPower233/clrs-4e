@@ -2,6 +2,8 @@
 
 原版第 362 页 · [English](../en/clrs-sup-3-s-24-3-2.md) · [目录](../目录.md)
 
+[原题](clrs-24-3.md#b32)
+
 <a id="b0"></a>
 
 对 Ford-Fulkerson 方法的迭代次数使用归纳法来证明。

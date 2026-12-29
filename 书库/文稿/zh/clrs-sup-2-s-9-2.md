@@ -2,6 +2,8 @@
 
 原版第 211 页 · [English](../en/clrs-sup-2-s-9-2.md) · [目录](../目录.md)
 
+[原题](clrs-9-problems.md#b5)
+
 <a id="b0"></a>
 
 a. 若 `RANDOMIZED-PARTITION` 选择最大的元素作为主元，就会返回 q = r，此时第 6 行递归调用的参数为 A, p, r, i，与原始调用的参数完全相同。因此在最坏情况下，`RANDOMIZED-PARTITION` 总是选择最大的元素作为主元，过程就会无限递归下去。

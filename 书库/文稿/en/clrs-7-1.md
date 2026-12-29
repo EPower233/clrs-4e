@@ -2,6 +2,8 @@
 
 Source pages 256–261 · [中文](../zh/clrs-7-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-7-2.md#b0) · [Manual](clrs-sup-2-l-7-2.md#b0)
+
 参校 · 中文第 3 版 · 7.1 快速排序的描述 · 第 109 页
 
 <a id="b0"></a>
@@ -137,16 +139,16 @@ The final two lines of PARTITION finish up by swapping the pivot with the leftmo
 
 <strong>7.1-2</strong> What value of <em>q</em> does PARTITION return when all elements in the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] have the same value? Modify PARTITION so that <em>q</em> = ⌊(<em>p</em> + <em>r</em>)/2⌋ when all elements in the subarray <em>A</em>\[<em>p</em> : <em>r</em>\] have the same value.
 
-[答案](clrs-sup-3-s-7-1-2.md#b0) · [手册](clrs-sup-2-s-7-1-2.md#b0)
+[Solution](clrs-sup-3-s-7-1-2.md#b0) · [Manual](clrs-sup-2-s-7-1-2.md#b0)
 
 <a id="b29"></a>
 
 <strong>7.1-3</strong> Give a brief argument that the running time of PARTITION on a subarray of size <em>n</em> is Θ(<em>n</em>).
 
-[答案](clrs-sup-3-s-7-1-3.md#b0) · [手册](clrs-sup-2-s-7-1-3.md#b0)
+[Solution](clrs-sup-3-s-7-1-3.md#b0) · [Manual](clrs-sup-2-s-7-1-3.md#b0)
 
 <a id="b30"></a>
 
 <strong>7.1-4</strong> Modify QUICKSORT to sort into monotonically decreasing order.
 
-[答案](clrs-sup-3-s-7-1-4.md#b0) · [手册](clrs-sup-2-s-7-1-4.md#b0)
+[Solution](clrs-sup-3-s-7-1-4.md#b0) · [Manual](clrs-sup-2-s-7-1-4.md#b0)

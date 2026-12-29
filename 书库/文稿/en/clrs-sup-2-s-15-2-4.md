@@ -2,6 +2,8 @@
 
 Source page 404 · [中文](../zh/clrs-sup-2-s-15-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-15-2.md#b36)
+
 <a id="b0"></a>
 
 The optimal strategy is the obvious greedy one. Starting with both bottles full, Professor Gekko should go to the westernmost place that he can refill his bottles within m miles of Grand Forks. Fill up there. Then go to the westernmost refilling location he can get to within m miles of where he filled up, fill up there, and so on.

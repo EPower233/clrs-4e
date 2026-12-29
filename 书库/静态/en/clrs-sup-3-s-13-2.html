@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 13-2 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-3-s-13-2.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-13-2"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-3-s-13-2">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-3-s-13-2.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Solutions · Chapter 13 · Red-Black Trees</h2><a href="clrs-sup-3-s-13-1-3.html">Solution to Exercise 13.1-3</a>
+<a href="clrs-sup-3-s-13-1-4.html">Solution to Exercise 13.1-4</a>
+<a href="clrs-sup-3-s-13-1-5.html">Solution to Exercise 13.1-5</a>
+<a href="clrs-sup-3-s-13-1-6.html">Solution to Exercise 13.1-6</a>
+<a href="clrs-sup-3-s-13-1-7.html">Solution to Exercise 13.1-7</a>
+<a href="clrs-sup-3-s-13-1-8.html">Solution to Exercise 13.1-8</a>
+<a href="clrs-sup-3-s-13-2-1.html">Solution to Exercise 13.2-1</a>
+<a href="clrs-sup-3-s-13-2-2.html">Solution to Exercise 13.2-2</a>
+<a href="clrs-sup-3-s-13-2-3.html">Solution to Exercise 13.2-3</a>
+<a href="clrs-sup-3-s-13-2-4.html">Solution to Exercise 13.2-4</a>
+<a href="clrs-sup-3-s-13-2-5.html">Solution to Exercise 13.2-5</a>
+<a href="clrs-sup-3-s-13-3-1.html">Solution to Exercise 13.3-1</a>
+<a href="clrs-sup-3-s-13-3-3.html">Solution to Exercise 13.3-3</a>
+<a href="clrs-sup-3-s-13-3-4.html">Solution to Exercise 13.3-4</a>
+<a href="clrs-sup-3-s-13-3-5.html">Solution to Exercise 13.3-5</a>
+<a href="clrs-sup-3-s-13-4-1.html">Solution to Exercise 13.4-1</a>
+<a href="clrs-sup-3-s-13-4-2.html">Solution to Exercise 13.4-2</a>
+<a href="clrs-sup-3-s-13-4-3.html">Solution to Exercise 13.4-3</a>
+<a href="clrs-sup-3-s-13-4-5.html">Solution to Exercise 13.4-5</a>
+<a href="clrs-sup-3-s-13-4-7.html">Solution to Exercise 13.4-7</a>
+<a href="clrs-sup-3-s-13-4-8.html">Solution to Exercise 13.4-8</a>
+<a href="clrs-sup-3-s-13-4-9.html">Solution to Exercise 13.4-9</a>
+<a href="clrs-sup-3-s-13-1.html">Solution to Problem 13-1</a>
+<a href="clrs-sup-3-s-13-2.html" aria-current="page">Solution to Problem 13-2</a>
+<a href="clrs-sup-3-s-13-3.html">Solution to Problem 13-3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-13-2">← Interactive reader</a>
+<div class="meta">Solutions · Chapter 13 · Red-Black Trees · Original pages 175–176</div>
+<h1>Solution to Problem 13-2</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-13-problems.html#b11" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell"><strong><em>a.</em></strong> An empty red-black tree has <span class="math">T.bh = 0</span>. A red-black tree’s black-height increases only upon an <code>RB-INSERT</code> operation that has to recolor a red root to black, in which case <span class="math">T.bh</span> increases by <span class="math">1</span>. A red-black tree’s black-height decreases only upon an <code>RB-DELETE</code> operation in which the node <span class="math">x</span> with the extra black goes all the way up to the root, when <span class="math">T.bh</span> decreases by <span class="math">1</span>. In these cases, the additional running time is just a constant.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">In order to determine the black-height of each node visited while descending through a red-black tree, maintain a running black-height, say <span class="math">b</span>, initialized to <span class="math">T.bh + 1</span> before visiting the root. Upon visiting a black node, immediately decrement <span class="math">b</span>; the black-height of the black node is then <span class="math">b</span>. Upon visiting a red node, leave <span class="math">b</span> alone, and the black-height of the red node is <span class="math">b</span>. We have to initialize <span class="math">b</span> to <span class="math">T.bh + 1</span> instead of <span class="math">T.bh</span> so that the root has the correct black-height. The additional time required is just a constant per node.</p><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell"><strong><em>b.</em></strong> Starting at <span class="math">T<sub>1</sub>.root</span>, descend through <span class="math">T<sub>1</sub></span>, going right at each node that has a right child, and otherwise going left. Use the method from the solution to part (a) to determine the black-height of each node. Upon encountering a black node in <span class="math">T<sub>1</sub></span> whose black-height is <span class="math">T<sub>2</sub>.bh</span>, stop: that is the node <span class="math">y</span> being searched for. Because the search starts at <span class="math">T<sub>1</sub>.root</span> and descends down, it takes <span class="math">O(lg n)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell"><strong><em>c.</em></strong> Start by creating a new tree <span class="math">T′</span> with root <span class="math">x</span>, <span class="math">x.left = y</span>, and <span class="math">x.right = T<sub>2</sub>.root</span>. Since <span class="math">x<sub>1</sub>.key ≤ x.key ≤ x<sub>2</sub>.key</span> for all nodes <span class="math">x<sub>1</sub></span> in <span class="math">T<sub>1</sub></span> and <span class="math">x<sub>2</sub></span> in <span class="math">T<sub>2</sub></span>, tree <span class="math">T′</span> is a binary search tree. Replace node <span class="math">y</span> within <span class="math">T<sub>1</sub></span> by node <span class="math">x</span>. This operation just changes pointers in <span class="math">x</span>, <span class="math">y</span>, <span class="math">y.left</span>, <span class="math">y.right</span>, and <span class="math">T<sub>2</sub>.root</span>, taking <span class="math">O(1)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong><em>d.</em></strong> To ensure that properties 1, 3, and 5 hold, color <span class="math">x</span> red. Since <span class="math">T<sub>2</sub>.root</span> has the same black-height as <span class="math">y</span>, and they are both children of <span class="math">x</span>, coloring <span class="math">x</span> red keeps every node as either red or black (property 1) and it keeps the black-heights consistent throughout the tree (property 5). No leaves change, so that property 3 is maintained as well.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">If <span class="math">x</span> happens to be the root of the new tree, recoloring it as black restores property 2. If <span class="math">x.p</span> happens to be red, then calling <code>RB-INSERT-FIXUP</code><span class="math">(T<sub>1</sub>, x)</span> restores all the red-black properties in <span class="math">O(lg n)</span> time.</p><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell"><strong><em>e.</em></strong> If <span class="math">T<sub>1</sub>.bh ≤ T<sub>2</sub>.bh</span>, then find a black node in <span class="math">T<sub>2</sub></span> with the largest key from among those nodes in <span class="math">T<sub>2</sub></span> whose black-height is <span class="math">T<sub>1</sub>.bh</span>. Do so by descending from <span class="math">T<sub>2</sub>.root</span>, going left at each node that has a left child, and otherwise going right, until finding a black node whose black-height is <span class="math">T<sub>1</sub>.bh</span>. Call that node <span class="math">y</span>. Then create a new tree <span class="math">T′</span> with root <span class="math">x</span>, <span class="math">x.left = T<sub>1</sub>.root</span>, and <span class="math">x.right = y</span>. Replace node <span class="math">y</span> within <span class="math">T<sub>2</sub></span> by node <span class="math">x</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b6" lang="zh-Hans">中文</a><aside class="note" lang="zh-Hans"><strong>校注</strong>　本问与 (b) 问左右对称，须在 T₂ 中黑高符合要求的黑结点中选键最小的一个。原页把“最小”印成了“最大”，后文沿左侧下降的描述与选最小键一致。</aside></div>
+<div class="row k-li" id="b7"><div class="cell"><strong><em>f.</em></strong> There is no additional asymptotic cost to maintaining the <span class="math">bh</span> attribute for a red-black tree. Finding the node <span class="math">y</span> takes <span class="math">O(lg n)</span> time, replacing node <span class="math">y</span> takes <span class="math">O(1)</span> time, and restoring the red-black properties takes <span class="math">O(lg n)</span> time. Thus, <code>RB-JOIN</code> takes <span class="math">O(lg n)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-13-2.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-3-s-13-1.html" rel="prev"><small>← Previous</small>Solution to Problem 13-1</a><a href="clrs-sup-3-s-13-3.html" rel="next"><small>Next →</small>Solution to Problem 13-3</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-13-2">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

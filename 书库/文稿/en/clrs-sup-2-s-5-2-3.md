@@ -2,18 +2,16 @@
 
 Source page 115 · [中文](../zh/clrs-sup-2-s-5-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-5-2.md#b42)
+
 <a id="b0"></a>
 
 For i = 1, 2, …, 6, define the indicator random variable
 
-<a id="b1"></a>
-
-X<sub>i</sub> = I {i is rolled}
-
-<a id="b2"></a>
+<a id="b1"></a><a id="b2"></a>
 
 $$
-=\begin{cases}1&\text{if }i\text{ is rolled},\\0&\text{if }i\text{ is not rolled}.\end{cases}
+\begin{aligned}X_i&=\mathrm I\{i\text{ is rolled}\}\\&=\begin{cases}1&\text{if }i\text{ is rolled},\\0&\text{if }i\text{ is not rolled}.\end{cases}\end{aligned}
 $$
 
 <a id="b3"></a>

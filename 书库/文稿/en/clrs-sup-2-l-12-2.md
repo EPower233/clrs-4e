@@ -2,6 +2,8 @@
 
 Source pages 271–272 · [中文](../zh/clrs-sup-2-l-12-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-12-1.md#b0)
+
 <a id="b0"></a>
 
 Binary search trees are an important data structure for dynamic sets.

@@ -2,6 +2,8 @@
 
 原版第 1234–1237 页 · [English](../en/clrs-32.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-32-1.md#b0) · [手册](clrs-sup-2-l-32-1.md#b0)
+
 参校 · 中文第 3 版 · 第32章 字符串匹配 · 第 591 页
 
 <a id="b0"></a>
@@ -56,7 +58,7 @@
 
 <a id="b11"></a>
 
-![Figure 32.2 A graphical proof of Lemma 32.1. Suppose that x ⊐ z and y ⊐ z. The three pa…](../../assets/clrs/i18174.jpg)
+![图 32.2　后缀关系的三种情况](../../assets/art4/i18174-zh.svg)
 
 <a id="b12"></a>
 

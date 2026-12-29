@@ -2,6 +2,8 @@
 
 Source page 80 · [中文](../zh/clrs-sup-2-s-4-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-4-1.md#b33)
+
 <a id="b0"></a>
 
 For both parts of the question, divide the matrices into k submatrices, each n × n. A kn × n matrix consists of a column of k submatrices, and an n × kn matrix consists of a row of k submatrices.

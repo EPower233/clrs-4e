@@ -2,6 +2,8 @@
 
 原版第 229–233 页 · [English](../en/clrs-6-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-6-2.md#b0) · [手册](clrs-sup-2-l-6-2.md#b0)
+
 参校 · 中文第 3 版 · 6.1 堆 · 第 98 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@
 
 <a id="b1"></a>
 
-![Figure 6.1 A max-heap viewed as (a) a binary tree and (b) an array. The number within t…](../../assets/clrs/i4088.jpg)
+![图 6.1 · 最大堆的两种表示](../../assets/art4/i4088-zh.svg)
 
 <a id="b2"></a>
 

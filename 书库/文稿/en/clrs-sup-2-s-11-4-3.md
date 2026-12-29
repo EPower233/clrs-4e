@@ -2,6 +2,8 @@
 
 Source page 266 · [中文](../zh/clrs-sup-2-s-11-4-3.md) · [目录](../目录.md)
 
+[Question](clrs-11-4.md#b60)
+
 <a id="b0"></a>
 
 By [Theorem 11.6](clrs-11-4.md#b35), the expected number of probes in an unsuccessful search is at most 1/(1 − α). This quantity equals 4 when α = 3/4, and it equals 8 when

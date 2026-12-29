@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 8-7 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-8-7.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-8-7"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-8-7">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-8-7.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 8 · Sorting in Linear Time</h2><a href="clrs-sup-2-l-8-1.html">Chapter 8 overview</a>
+<a href="clrs-sup-2-l-8-2.html">Lower bounds for sorting</a>
+<a href="clrs-sup-2-l-8-3.html">Sorting in linear time</a>
+<a href="clrs-sup-2-s-8-1-2.html">Solution to Exercise 8.1-2</a>
+<a href="clrs-sup-2-s-8-1-3.html">Solution to Exercise 8.1-3</a>
+<a href="clrs-sup-2-s-8-1-4.html">Solution to Exercise 8.1-4</a>
+<a href="clrs-sup-2-s-8-2-3.html">Solution to Exercise 8.2-3</a>
+<a href="clrs-sup-2-s-8-2-4.html">Solution to Exercise 8.2-4</a>
+<a href="clrs-sup-2-s-8-2-5.html">Solution to Exercise 8.2-5</a>
+<a href="clrs-sup-2-s-8-2-6.html">Solution to Exercise 8.2-6</a>
+<a href="clrs-sup-2-s-8-2-7.html">Solution to Exercise 8.2-7</a>
+<a href="clrs-sup-2-s-8-3-2.html">Solution to Exercise 8.3-2</a>
+<a href="clrs-sup-2-s-8-3-3.html">Solution to Exercise 8.3-3</a>
+<a href="clrs-sup-2-s-8-3-4.html">Solution to Exercise 8.3-4</a>
+<a href="clrs-sup-2-s-8-3-5.html">Solution to Exercise 8.3-5</a>
+<a href="clrs-sup-2-s-8-4-1.html">Solution to Exercise 8.4-1</a>
+<a href="clrs-sup-2-s-8-4-2.html">Solution to Exercise 8.4-2</a>
+<a href="clrs-sup-2-s-8-4-3.html">Solution to Exercise 8.4-3</a>
+<a href="clrs-sup-2-s-8-4-5.html">Solution to Exercise 8.4-5</a>
+<a href="clrs-sup-2-s-8-1.html">Solution to Problem 8-1</a>
+<a href="clrs-sup-2-s-8-2.html">Solution to Problem 8-2</a>
+<a href="clrs-sup-2-s-8-3.html">Solution to Problem 8-3</a>
+<a href="clrs-sup-2-s-8-4.html">Solution to Problem 8-4</a>
+<a href="clrs-sup-2-s-8-7.html" aria-current="page">Solution to Problem 8-7</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-8-7">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 8 · Sorting in Linear Time · Original pages 192–193</div>
+<h1>Solution to Problem 8-7</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-8-problems.html#b45" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell"><strong><em>a.</em></strong> <span class="math">A[q]</span> must go the wrong place, because it goes where <span class="math">A[p]</span> should go. Since <span class="math">A[p]</span> is the smallest value in array <span class="math">A</span> that goes to the wrong array location, <span class="math">A[p]</span> must be smaller than <span class="math">A[q]</span>.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b1"><div class="cell"><strong><em>b.</em></strong> From how we have defined the array <span class="math">B</span>, we have that if <span class="math">A[i] ≤ A[j]</span> then <span class="math">B[i] ≤ B[j]</span>. Therefore, algorithm X performs the same sequence of exchanges on array <span class="math">B</span> as it does on array <span class="math">A</span>. The output produced on array <span class="math">A</span> is of the form <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>…</mo><mi>A</mi><mo stretchy="false">[</mo><mi>q</mi><mo stretchy="false">]</mo><mspace></mspace><mo>…</mo><mi>A</mi><mo stretchy="false">[</mo><mi>p</mi><mo stretchy="false">]</mo><mo>…</mo></mrow><annotation encoding="application/x-tex">\ldots A[q]\allowbreak\ldots A[p]\ldots</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mclose">]</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span><span class="mopen">[</span><span class="mord mathnormal">p</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span></span></span></span></span>, and so the output produced on array <span class="math">B</span> is of the form <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>…</mo><mi>B</mi><mo stretchy="false">[</mo><mi>q</mi><mo stretchy="false">]</mo><mspace></mspace><mo>…</mo><mi>B</mi><mo stretchy="false">[</mo><mi>p</mi><mo stretchy="false">]</mo><mo>…</mo></mrow><annotation encoding="application/x-tex">\ldots B[q]\allowbreak\ldots B[p]\ldots</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mclose">]</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mopen">[</span><span class="mord mathnormal">p</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span></span></span></span></span>, or <span class="math">…1…0…</span>. Hence algorithm X fails to sort array <span class="math">B</span> correctly.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell"><strong><em>c.</em></strong> The even steps perform fixed permutations. The odd steps sort each column by some sorting algorithm, which might not be an oblivious compare-exchange algorithm. But the result of sorting each column would be the same as if we did use an oblivious compare-exchange algorithm.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell"><strong><em>d.</em></strong> After step 1, each column has 0s on top and 1s on the bottom, with at most one transition between 0s and 1s, and it is a <span class="math">0 → 1</span> transition. (As we read the array in column-major order, all <span class="math">1 → 0</span> transitions occur between adjacent columns.) After step 2, therefore, each consecutive group of <span class="math">r/s</span> rows, read in row-major order, has at most one transition, and again it is a <span class="math">0 → 1</span> transition. All <span class="math">1 → 0</span> transitions occur at the end of a group of <span class="math">r/s</span> rows. Since there are <span class="math">s</span> groups of <span class="math">r/s</span> rows, there are at most <span class="math">s</span> dirty rows, and the rest of the rows are clean. Step 3 moves the 0s to the top rows and the 1s to the bottom rows. The <span class="math">s</span> dirty rows are somewhere in the middle.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong><em>e.</em></strong> The dirty area after step 3 is at most <span class="math">s</span> rows high and <span class="math">s</span> columns wide, and so its area is at most <span class="math">s<sup>2</sup></span>. Step 4 turns the clean 0s in the top rows into a clean area on the left, the clean 1s in the bottom rows into a clean area on the right, and the dirty area of size <span class="math">s<sup>2</sup></span> is between the two clean areas.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell"><strong><em>f.</em></strong> First, we argue that if the dirty area after step 4 has size at most <span class="math">r/2</span>, then steps 5–8 complete the sorting. If the dirty area has size at most <span class="math">r/2</span> (half a column), then it either resides entirely in one column or it resides in the bottom half of one column and the top half of the next column. In the former case, step 5 sorts the column containing the dirty area, and steps 6–8 maintain that the array is sorted. In the latter case, step 5 cannot increase the size of the dirty area, step 6 moves the entire dirty area into the same column, step 7 sorts it, and step 8 moves it back.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">Second, we argue that the dirty area after step 4 has size at most <span class="math">r/2</span>. But that follows immediately from the requirement that <span class="math">r ≥ 2s<sup>2</sup></span> and the property that after step 4, the dirty area has size at most <span class="math">s<sup>2</sup></span>.</p><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b7"><div class="cell"><strong><em>g.</em></strong> If <span class="math">s</span> does not divide <span class="math">r</span>, then after step 2, we can see up to <span class="math">s 0 → 1</span> transitions and <span class="math">s − 1 1 → 0</span> transitions in the rows. After step 3, we would have up to <span class="math">2s − 1</span> dirty rows, for a dirty area size of at most <span class="math">2s<sup>2</sup> − s</span>. To push the correctness proof through, we need <span class="math">2s<sup>2</sup> − s ≤ r/2</span>, or <span class="math">r ≥ 4s<sup>2</sup> − 2s</span>.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b8"><div class="cell"><strong><em>h.</em></strong> We can reduce the number of transitions in the rows after step 2 back down to at most <span class="math">s</span> by sorting every other column in reverse order in step 1. Now if we have a transition (either <span class="math">1 → 0</span> or <span class="math">0 → 1</span>) between columns after step 1, then either one of the columns had all 1s or the other had all 0s, in which case we would not have a transition within one of the columns.</div><a class="pair" href="../zh/clrs-sup-2-s-8-7.html#b8" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-8-4.html" rel="prev"><small>← Previous</small>Solution to Problem 8-4</a><a href="clrs-sup-2-l-9-1.html" rel="next"><small>Next →</small>Chapter 9 overview</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-8-7">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

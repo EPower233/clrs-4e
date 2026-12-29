@@ -2,6 +2,8 @@
 
 Source pages 359–360 · [中文](../zh/clrs-sup-3-s-24-2-11.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b146)
+
 <a id="b0"></a>
 
 > <strong><em>This solution is also posted publicly</em></strong>
@@ -35,13 +37,9 @@ The claim follows from the max-flow min-cut theorem and how we chose capacities 
 
 - Proof that k ≥ min {|f<sub>uv</sub>|: v ∈ V − {u}}:
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-Let m = min {|f<sub>uv</sub>|: v ∈ V − {u}}. Suppose we remove only m − 1 edges from G. For any vertex v, by the max-flow min-cut theorem, u and v are still connected. (The max flow from u to v is at least m, hence any cut separating u from v has capacity at least m, which means at least m edges cross any such cut. Thus at least one edge is left crossing the cut when we remove m − 1 edges.) Thus every vertex is connected to u, which implies that the graph is still connected. So at least m edges must be removed to disconnect the graph—
-
-<a id="b7"></a>
-
-i.e., k ≥ min {|f<sub>uv</sub>|: v ∈ V − {u}}.
+Let m = min {|f<sub>uv</sub>|: v ∈ V − {u}}. Suppose we remove only m − 1 edges from G. For any vertex v, by the max-flow min-cut theorem, u and v are still connected. (The max flow from u to v is at least m, hence any cut separating u from v has capacity at least m, which means at least m edges cross any such cut. Thus at least one edge is left crossing the cut when we remove m − 1 edges.) Thus every vertex is connected to u, which implies that the graph is still connected. So at least m edges must be removed to disconnect the graph—i.e., k ≥ min {|f<sub>uv</sub>|: v ∈ V − {u}}.
 
 <a id="b8"></a>
 

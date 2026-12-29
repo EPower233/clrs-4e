@@ -2,6 +2,8 @@
 
 Source page 227 · [中文](../zh/clrs-sup-3-s-15-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-15-3.md#b62)
+
 <a id="b0"></a>
 
 An optimal Huffman code for the first 8 Fibonacci numbers:

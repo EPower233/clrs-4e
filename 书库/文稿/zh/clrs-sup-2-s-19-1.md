@@ -2,6 +2,8 @@
 
 原版第 480–481 页 · [English](../en/clrs-sup-2-s-19-1.md) · [目录](../目录.md)
 
+[原题](clrs-19-problems.md#b0)
+
 <a id="b0"></a>
 
 a. 对于输入序列

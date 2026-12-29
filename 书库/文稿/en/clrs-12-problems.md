@@ -34,7 +34,7 @@ Consider changing TREE-INSERT to test whether <em>z</em><em>.</em><em>key</em> =
 
 <strong><em>12-2 Radix trees</em></strong>
 
-[答案](clrs-sup-3-s-12-2.md#b0) · [手册](clrs-sup-2-s-12-2.md#b0)
+[Solution](clrs-sup-3-s-12-2.md#b0) · [Manual](clrs-sup-2-s-12-2.md#b0)
 
 <a id="b8"></a>
 
@@ -58,7 +58,7 @@ The <strong><em>radix tree</em></strong> data structure shown in [Figure 12.5](c
 
 <a id="b13"></a>
 
-![Figure 12.5 A radix tree storing the bit strings 1011, 10, 011, 100, and 0. To determin…](../../assets/clrs/i7062.jpg)
+![Figure 12.5 · A radix tree for bit strings](../../assets/art4/i7062-en.svg)
 
 <a id="b14"></a>
 
@@ -68,7 +68,7 @@ The <strong><em>radix tree</em></strong> data structure shown in [Figure 12.5](c
 
 <strong><em>12-3 Average node depth in a randomly built binary search tree</em></strong>
 
-[答案](clrs-sup-3-s-12-3.md#b0) · [手册](clrs-sup-2-s-12-3.md#b0)
+[Solution](clrs-sup-3-s-12-3.md#b0) · [Manual](clrs-sup-2-s-12-3.md#b0)
 
 <a id="b16"></a>
 

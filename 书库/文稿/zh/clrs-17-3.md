@@ -2,6 +2,8 @@
 
 原版第 645–652 页 · [English](../en/clrs-17-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-17-4.md#b0) · [手册](clrs-sup-2-l-17-4.md#b0)
+
 参校 · 中文第 3 版 · 14.3 区间树 · 第 212 页
 
 <a id="b0"></a>
@@ -18,7 +20,7 @@
 
 <a id="b3"></a>
 
-![Figure 17.3 The interval trichotomy for two closed intervals i and i′. (a) If i and i′ …](../../assets/clrs/i9932.jpg)
+![图 17.3 · 闭区间三分律](../../assets/art4/i9932-zh.svg)
 
 <a id="b4"></a>
 
@@ -70,7 +72,7 @@ INTERVAL-SEARCH(<em>T</em>, <em>i</em>) 返回指向区间树 <em>T</em> 中某�
 
 <a id="b16"></a>
 
-![Figure 17.4 An interval tree. (a) A set of 10 intervals, shown sorted bottom to top by …](../../assets/clrs/i9940.jpg)
+![图 17.4 · 十个闭区间及其区间树](../../assets/art4/i9940-zh.svg)
 
 <a id="b17"></a>
 
@@ -176,7 +178,7 @@ $$
 
 <a id="b40"></a>
 
-![Figure 17.5 Intervals in the proof of Theorem 17.2. The value of x.left.max is shown in…](../../assets/clrs/i9949.jpg)
+![图 17.5 · 区间查找的两个分支](../../assets/art4/i9949-zh.svg)
 
 <a id="b41"></a>
 

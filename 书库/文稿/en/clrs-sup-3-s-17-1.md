@@ -2,6 +2,8 @@
 
 Source pages 260–261 · [中文](../zh/clrs-sup-3-s-17-1.md) · [目录](../目录.md)
 
+[Question](clrs-17-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Assume for the purpose of contradiction that there is no point of maximum overlap in an endpoint of a segment. The maximum overlap point p is in the interior of m segments. Actually, p is in the interior of the intersection of those m segments. Now look at one of the endpoints p′ of the intersection of the m segments. Point p′ has the same overlap as p because it is in the same intersection of m segments, and so p′ is also a point of maximum overlap. Moreover, p′ is in the endpoint of a segment (otherwise the intersection would not end there), which contradicts our assumption that there is no point of maximum overlap in an endpoint of a segment. Thus, there is always a point of maximum overlap which is an endpoint of one of the segments.

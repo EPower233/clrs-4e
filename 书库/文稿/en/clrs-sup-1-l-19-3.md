@@ -2,6 +2,8 @@
 
 Source pages 212–214 · [中文](../zh/clrs-sup-1-l-19-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-19-2.md#b0)
+
 <a id="b0"></a>
 
 - Each set is a singly linked list, represented by an object with attributes

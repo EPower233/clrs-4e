@@ -2,6 +2,8 @@
 
 Source page 357 · [中文](../zh/clrs-sup-2-s-14-5-2.md) · [目录](../目录.md)
 
+[Question](clrs-14-5.md#b46)
+
 <a id="b0"></a>
 
 The optimal binary search tree has cost 3.12 and this structure:

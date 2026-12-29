@@ -2,6 +2,8 @@
 
 Source pages 563–570 · [中文](../zh/clrs-15-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-15-3.md#b0) · [Manual](clrs-sup-2-l-15-3.md#b0)
+
 参校 · 中文第 3 版 · 16.2 贪心算法原理 · 第 256 页
 
 <a id="b0"></a>
@@ -126,7 +128,7 @@ For the comparable fractional problem, however, the greedy strategy, which takes
 
 <a id="b30"></a>
 
-![Figure 15.3 An example showing that the greedy strategy does not work for the 0-1 knaps…](../../assets/clrs/i8794.jpg)
+![Figure 15.3 · 0-1 and fractional knapsacks](../../assets/art4/i8794-en.svg)
 
 <a id="b31"></a>
 
@@ -140,13 +142,13 @@ For the comparable fractional problem, however, the greedy strategy, which takes
 
 <strong>15.2-1</strong> Prove that the fractional knapsack problem has the greedy-choice property.
 
-[答案](clrs-sup-3-s-15-2-1.md#b0) · [手册](clrs-sup-2-s-15-2-1.md#b0)
+[Solution](clrs-sup-3-s-15-2-1.md#b0) · [Manual](clrs-sup-2-s-15-2-1.md#b0)
 
 <a id="b34"></a>
 
 <strong>15.2-2</strong> Give a dynamic-programming solution to the 0-1 knapsack problem that runs in <em>O</em>(<em>n W</em>) time, where <em>n</em> is the number of items and <em>W</em> is the maximum weight of items that the thief can put in the knapsack.
 
-[答案](clrs-sup-3-s-15-2-2.md#b0) · [手册](clrs-sup-2-s-15-2-2.md#b0)
+[Solution](clrs-sup-3-s-15-2-2.md#b0) · [Manual](clrs-sup-2-s-15-2-2.md#b0)
 
 <a id="b35"></a>
 
@@ -156,7 +158,7 @@ For the comparable fractional problem, however, the greedy strategy, which takes
 
 <strong>15.2-4</strong> Professor Gekko has always dreamed of inline skating across North Dakota. The professor plans to cross the state on highway U.S. 2, which runs from Grand Forks, on the eastern border with Minnesota, to Williston, near the western border with Montana. The professor can carry two liters of water and can skate <em>m</em> miles before running out of water. (Because North Dakota is relatively flat, the professor does not have to worry about drinking water at a greater rate on uphill sections than on flat or downhill sections.) The professor will start in Grand Forks with two full liters of water. The professor has an official North Dakota state map, which shows all the places along U.S. 2 to refill water and the distances between these locations.
 
-[答案](clrs-sup-3-s-15-2-4.md#b0) · [手册](clrs-sup-2-s-15-2-4.md#b0)
+[Solution](clrs-sup-3-s-15-2-4.md#b0) · [Manual](clrs-sup-2-s-15-2-4.md#b0)
 
 <a id="b37"></a>
 
@@ -166,16 +168,16 @@ The professor’s goal is to minimize the number of water stops along the route 
 
 <strong>15.2-5</strong> Describe an efficient algorithm that, given a set {<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>n</em></sub>} of points on the real line, determines the smallest set of unit-length closed intervals that contains all of the given points. Argue that your algorithm is correct.
 
-[答案](clrs-sup-3-s-15-2-5.md#b0) · [手册](clrs-sup-2-s-15-2-5.md#b0)
+[Solution](clrs-sup-3-s-15-2-5.md#b0) · [Manual](clrs-sup-2-s-15-2-5.md#b0)
 
 <a id="b39"></a>
 
 <strong>★ 15.2-6</strong> Show how to solve the fractional knapsack problem in <em>O</em>(<em>n</em>) time.
 
-[答案](clrs-sup-3-s-15-2-6.md#b0) · [手册](clrs-sup-2-s-15-2-6.md#b0)
+[Solution](clrs-sup-3-s-15-2-6.md#b0) · [Manual](clrs-sup-2-s-15-2-6.md#b0)
 
 <a id="b40"></a>
 
 <strong>15.2-7</strong> You are given two sets <em>A</em> and <em>B</em>, each containing <em>n</em> positive integers. You can choose to reorder each set however you like. After reordering, let <em>a</em><sub><em>i</em></sub> be the <em>i</em>th element of set <em>A</em>, and let <em>b</em><sub><em>i</em></sub> be the <em>i</em>th element of set <em>B</em>. You then receive a payoff of ∏<sub>i=1</sub><sup>n</sup> a<sub>i</sub><sup>b<sub>i</sub></sup>. Give an algorithm that maximizes your payoff. Prove that your algorithm maximizes the payoff, and state its running time, omitting the time for reordering the sets.
 
-[答案](clrs-sup-3-s-15-2-7.md#b0) · [手册](clrs-sup-2-s-15-2-7.md#b0)
+[Solution](clrs-sup-3-s-15-2-7.md#b0) · [Manual](clrs-sup-2-s-15-2-7.md#b0)

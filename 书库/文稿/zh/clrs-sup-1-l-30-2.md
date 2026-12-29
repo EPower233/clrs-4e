@@ -2,6 +2,8 @@
 
 原版第 293–296 页 · [English](../en/clrs-sup-1-l-30-2.md) · [目录](../目录.md)
 
+[教材](clrs-30-1.md#b0)
+
 <a id="b0"></a>
 
 每个用点值形式表示的多项式都有唯一对应的系数形式。我们将介绍这两种多项式表示法，以及如何将它们结合起来，在 Θ(n lg n) 时间内将两个次数界为 n 的多项式相乘。
@@ -104,15 +106,9 @@ $$
 
 ### 点值表示上的运算
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a>
 
-加法：若 C(x) = A(x) + B(x)，则对任意点 x<sub>k</sub> 都有 C(x<sub>k</sub>) = A(x<sub>k</sub>) + B(x<sub>k</sub>)。给定 A 的点值表示 {(x<sub>0</sub>, y<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub>)} 和 B 的点值表示 {(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>n−1</sub>, y′<sub>n−1</sub>)}，其中 A 和 B 在相同的 n 个点处求值，则 C 的一种点值表示为 {(x<sub>0</sub>, y<sub>0</sub> + y′<sub>0</sub>),
-
-<a id="b25"></a>
-
-$$
-(x_{1},\allowbreak  y_{1} + y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{n-1},\allowbreak  y_{n-1} + y'_{n-1})\} .
-$$
+加法：若 C(x) = A(x) + B(x)，则对任意点 x<sub>k</sub> 都有 C(x<sub>k</sub>) = A(x<sub>k</sub>) + B(x<sub>k</sub>)。给定 A 的点值表示 {(x<sub>0</sub>, y<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub>)} 和 B 的点值表示 {(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>n−1</sub>, y′<sub>n−1</sub>)}，其中 A 和 B 在相同的 n 个点处求值，则 C 的一种点值表示为 $\{(x_0,y_0+y'_0),\allowbreak (x_1,y_1+y'_1),\allowbreak\ldots,\allowbreak (x_{n-1},y_{n-1}+y'_{n-1})\}$。
 
 <a id="b26"></a>
 

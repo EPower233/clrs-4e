@@ -22,7 +22,7 @@ B-trees generalize binary search trees in a natural manner. [Figure 18.1](clrs-1
 
 <a id="b4"></a>
 
-![Figure 18.1 A B-tree whose keys are the consonants of English. An internal node x conta…](../../assets/clrs/i10253.jpg)
+![18.1 · Searching a B-tree](../../assets/art4/i10253-en.svg)
 
 <a id="b5"></a>
 
@@ -46,7 +46,7 @@ Although disk drives are cheaper and have higher capacity than main memory, they
 
 <a id="b10"></a>
 
-![Figure 18.2 A typical magnetic disk drive. It consists of one or more platters covered …](../../assets/clrs/i10263.jpg)
+![18.2 · Magnetic disk drive](../../assets/art4/i10263-en.svg)
 
 <a id="b11"></a>
 
@@ -100,7 +100,7 @@ Since in most systems the running time of a B-tree algorithm depends primarily o
 
 <a id="b22"></a>
 
-![Figure 18.3 A B-tree of height 2 containing over one billion keys. Shown inside each no…](../../assets/clrs/i10269.jpg)
+![18.3 · A B-tree with over a billion keys](../../assets/art4/i10269-en.svg)
 
 <a id="b23"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 99–101 页 · [English](../en/clrs-sup-2-s-4-5.md) · [目录](../目录.md)
 
+[原题](clrs-4-problems.md#b43)
+
 <a id="b0"></a>
 
 a. 展开 𝓕(z) 并利用斐波那契数列的定义，就能证明该恒等式。
@@ -148,16 +150,10 @@ $$
 
 这正是所要的结果。注意到 $\varphi^3=2+\sqrt{5}$，有
 
-<a id="b29"></a>
+<a id="b29"></a><a id="b30"></a>
 
 $$
-\begin{aligned}\frac{\phi^2}{\sqrt5}-\frac1{2\phi^3}&=\frac{3+\sqrt5}{2\sqrt5}-\frac1{2(2+\sqrt5)}\\&=\frac12\left(\frac{3+\sqrt5}{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac3{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac{6+3\sqrt5}{5+2\sqrt5}-\frac{\sqrt5}{5+2\sqrt5}\right)\\&=\frac12\left(1+\frac{6+2\sqrt5}{5+2\sqrt5}\right)\\&>\frac12(1+1)\end{aligned}
-$$
-
-<a id="b30"></a>
-
-$$
-= 1,\allowbreak
+\begin{aligned}\frac{\phi^2}{\sqrt5}-\frac1{2\phi^3}&=\frac{3+\sqrt5}{2\sqrt5}-\frac1{2(2+\sqrt5)}\\&=\frac12\left(\frac{3+\sqrt5}{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac3{\sqrt5}-\frac1{2+\sqrt5}\right)\\&=\frac12\left(1+\frac{6+3\sqrt5}{5+2\sqrt5}-\frac{\sqrt5}{5+2\sqrt5}\right)\\&=\frac12\left(1+\frac{6+2\sqrt5}{5+2\sqrt5}\right)\\&>\frac12(1+1)\\&= 1,\allowbreak\end{aligned}
 $$
 
 <a id="b31"></a>

@@ -2,6 +2,8 @@
 
 Source pages 1443–1449 · [中文](../zh/clrs-35-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-35-5.md#b0) · [Manual](clrs-sup-2-l-35-5.md#b0)
+
 参校 · 中文第 3 版 · 35.4 随机化和线性规划 · 第 675 页
 
 <a id="b0"></a>
@@ -200,4 +202,4 @@ and hence APPROX-MIN-WEIGHT-VC is a 2-approximation algorithm. ▪
 
 <strong>35.4-4</strong> Show that the constraints in line (35.17) are redundant in the sense that removing them from the linear-programming relaxation in lines (35.15)– (35.18) yields a linear program for which any optimal solution <em>x</em> must satisfy <em>x</em>(<em>v</em>) ≤ 1 for each <em>v</em> ∈ <em>V</em>.
 
-[答案](clrs-sup-3-s-35-4-4.md#b0) · [手册](clrs-sup-2-s-35-4-4.md#b0)
+[Solution](clrs-sup-3-s-35-4-4.md#b0) · [Manual](clrs-sup-2-s-35-4-4.md#b0)

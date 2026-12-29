@@ -2,6 +2,8 @@
 
 Source pages 39–40 · [中文](../zh/clrs-sup-2-s-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-2-problems.md#b0)
+
 <a id="b0"></a>
 
 > \[It may be better to assign this problem after covering asymptotic notation in [Section 3.2](clrs-3-2.md); otherwise part (c) may be too difficult.\]

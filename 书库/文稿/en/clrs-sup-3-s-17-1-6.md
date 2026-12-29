@@ -2,6 +2,8 @@
 
 Source page 251 · [中文](../zh/clrs-sup-3-s-17-1-6.md) · [目录](../目录.md)
 
+[Question](clrs-17-1.md#b43)
+
 <a id="b0"></a>
 
 Inserting node z entails a search down the tree for the proper place for z. For each node x on this path, add 1 to x.rank if z is inserted within x’s left subtree, and leave x.rank unchanged if z is inserted within x’s right subtree.

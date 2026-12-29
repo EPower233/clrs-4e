@@ -2,6 +2,8 @@
 
 Source pages 280–281 · [中文](../zh/clrs-sup-2-s-12-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-12-1.md#b20)
+
 <a id="b0"></a>
 
 > \[Except for the procedure name, the stack-based solution is the same as the solution to [Exercise 10.3-3](clrs-10-3.md#b20).\]

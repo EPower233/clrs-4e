@@ -2,17 +2,15 @@
 
 原版第 334–335 页 · [English](../en/clrs-sup-3-s-22-4.md) · [目录](../目录.md)
 
+[原题](clrs-22-problems.md#b18)
+
 <a id="b0"></a>
 
 a. 由于所有权重均非负，可以使用 Dijkstra 算法。用数组 Q\[0: |E| + 1\] 实现优先队列，其中 Q\[i\] 是由满足 v.d = i 的顶点 v 组成的链表。对于 v ≠ s，将 v.d 的初值从 ∞ 改为 |E| + 1，使所有顶点在 Q 中都有存放的位置。（任何满足 v.d &gt; δ(s, v) 的初值都可以，因为 v.d 会不断减小，直至达到 δ(s, v)。）
 
-<a id="b1"></a>
+<a id="b1"></a><a id="b2"></a>
 
-|V | 次 `EXTRACT-MINs` 总共可在 O(E) 时间内完成，在松弛过程中减小一个 d 值只需 O(1) 时间，因此总运行时间
-
-<a id="b2"></a>
-
-为 O(E)。
+|V | 次 `EXTRACT-MINs` 总共可在 O(E) 时间内完成，在松弛过程中减小一个 d 值只需 O(1) 时间，因此总运行时间为 O(E)。
 
 <a id="b3"></a>
 
@@ -66,16 +64,10 @@ $$
 
 d. 我们有
 
-<a id="b15"></a>
+<a id="b15"></a><a id="b16"></a>
 
 $$
-\begin{aligned}\widehat w_i(u,v)&=w_i(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\ &\ge2w_{i-1}(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\end{aligned}
-$$
-
-<a id="b16"></a>
-
-$$
-\ge  0.
+\begin{aligned}\widehat w_i(u,v)&=w_i(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\ &\ge2w_{i-1}(u,v)+2\delta_{i-1}(s,u)-2\delta_{i-1}(s,v)\\&\ge  0.\end{aligned}
 $$
 
 <a id="b17"></a>
@@ -130,12 +122,6 @@ f. 要在 O(E) 时间内对所有 v ∈ V 由 δ<sub>i −1</sub>(s, v) 计算 �
 
 1\. 对所有 v ∈ V 计算 δ<sub>1</sub>(s, v)。如 (b) 问所示，这需要 O(E) 时间。
 
-<a id="b29"></a>
+<a id="b29"></a><a id="b30"></a>
 
-2\. 对每个 i = 2, 3, …, k，按上述方法在 O(E) 时间内由 δ<sub>i −1</sub>(s, v) 算出所有 δ<sub>i</sub>(s, v)。该过程算出 δ(s, v) = δ<sub>k</sub>(s, v) 所需的时间为
-
-<a id="b30"></a>
-
-$$
-O(Ek) = O(E \lg  W) .
-$$
+2\. 对每个 i = 2, 3, …, k，按上述方法在 O(E) 时间内由 δ<sub>i −1</sub>(s, v) 算出所有 δ<sub>i</sub>(s, v)。该过程算出 δ(s, v) = δ<sub>k</sub>(s, v) 所需的时间为 $O(Ek) = O(E \lg  W)$。

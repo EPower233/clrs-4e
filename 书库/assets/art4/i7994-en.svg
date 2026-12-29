@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="998" height="286" viewBox="0 0 998 286" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Eight ways to cut a rod of length 4</title>
+<desc id="desc">Numbers above the pieces are selling prices. In (c), the two pieces each sell for 5, giving the maximum revenue of 10.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M72.0 46h128a7 16 0 0 1 0 32h-128Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="72.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="136" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">9</text>
+<text x="136" y="115.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M301.0 46h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="301.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="317" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M359.0 46h96a7 16 0 0 1 0 32h-96Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M391.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M423.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="359.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="407" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">8</text>
+<text x="378" y="115.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M543.0 46h64a7 16 0 0 1 0 32h-64Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M575.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="543.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="575" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<path d="M633.0 46h64a7 16 0 0 1 0 32h-64Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M665.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="633.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="665" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<text x="620" y="115.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(c)</text>
+<path d="M785.0 46h96a7 16 0 0 1 0 32h-96Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M817.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M849.0 46a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="785.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="833" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">8</text>
+<path d="M907.0 46h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="907.0" cy="62" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="923" y="35.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<text x="862" y="115.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(d)</text>
+<path d="M46.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="46.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="62" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M104.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="104.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="120" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M162.0 181h64a7 16 0 0 1 0 32h-64Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194.0 181a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="162.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="194" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<text x="136" y="250.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(e)</text>
+<path d="M288.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="288.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="304" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M346.0 181h64a7 16 0 0 1 0 32h-64Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378.0 181a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="346.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="378" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<path d="M436.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="436.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="452" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<text x="378" y="250.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(f)</text>
+<path d="M530.0 181h64a7 16 0 0 1 0 32h-64Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M562.0 181a7 16 0 0 1 0 32" fill="none" stroke="var(--rust)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="530.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="562" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">5</text>
+<path d="M620.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="620.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="636" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M678.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="678.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="694" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<text x="620" y="250.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(g)</text>
+<path d="M759.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="759.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="775" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M817.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="817.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="833" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M875.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="875.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="891" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<path d="M933.0 181h32a7 16 0 0 1 0 32h-32Z" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="933.0" cy="197" rx="7" ry="16" fill="var(--panel)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="949" y="170.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<text x="862" y="250.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(h)</text>
+</svg>

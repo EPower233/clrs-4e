@@ -2,6 +2,8 @@
 
 Source page 476 · [中文](../zh/clrs-sup-2-s-19-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-19-3.md#b26)
+
 <a id="b0"></a>
 
 With the path-compression heuristic, the sequence of m `MAKE-SET`, `FIND-SET`, and `LINK` operations, where all the `LINK` operations take place before any of the `FIND-SET` operations, runs in O(m) time. The key observation is that once a node x appears on a find path, x will be either a root or a child of a root at all times thereafter.

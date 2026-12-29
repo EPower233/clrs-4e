@@ -2,6 +2,8 @@
 
 Source pages 131–132 · [中文](../zh/clrs-sup-3-s-10-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-10-2.md#b31)
+
 <a id="b0"></a>
 
 `LIST-PREPEND` and `LIST-INSERT` for a singly linked list are easily done in O(1) time:

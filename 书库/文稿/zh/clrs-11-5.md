@@ -2,6 +2,8 @@
 
 原版第 404–413 页 · [English](../en/clrs-11-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-11-6.md#b0) · [手册](clrs-sup-2-l-11-6.md#b0)
+
 <a id="b0"></a>
 
 高效的散列表算法既有理论价值，也有极其重要的实际意义。常数因子可能举足轻重。因此，本节讨论现代 CPU 的两个方面，它们都未纳入[第 2.2 节](clrs-2-2.md)介绍的标准 RAM 模型
@@ -139,7 +141,9 @@ LINEAR-PROBING-HASH-DELETE(T, q)
 
 <a id="b30"></a>
 
-swap(<em>x</em>) = (<em>x</em> ⋙ (<em>w</em>/2)) + (<em>x</em> ⋘ (<em>w</em>/2))
+$$
+\operatorname{swap}(x)=\left(x\ggg\frac w2\right)+\left(x\lll\frac w2\right)
+$$
 
 <a id="b31"></a>
 

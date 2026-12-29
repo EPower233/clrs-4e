@@ -2,6 +2,8 @@
 
 Source pages 394–404 · [中文](../zh/clrs-11-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-5.md#b0) · [Manual](clrs-sup-2-l-11-5.md#b0)
+
 参校 · 中文第 3 版 · 11.4 开放寻址法 · 第 165 页
 
 <a id="b0"></a>
@@ -187,15 +189,11 @@ Given an open-address hash table with load factor <em>α</em> = <em>n</em>/<em>m
 
 <strong><em>Proof</em></strong> In an unsuccessful search, every probe but the last accesses an occupied slot that does not contain the desired key, and the last slot probed is empty. Let the random variable <em>X</em> denote the number of probes made in an unsuccessful search, and define the event <em>A</em><sub><em>i</em></sub>, for <em>i</em> = 1, 2, …, as the event that an <em>i</em>th probe occurs and it is to an occupied slot. Then the event {<em>X</em> ≥ <em>i</em>} is the intersection of events $A_1\cap A_2\cap\cdots\cap A_{i-1}$. We bound $\Pr\{X\ge i\}$ by bounding $\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}$. By [Exercise C.2-5](clrs-c-2.md#b62) on page 1190,
 
-<a id="b38"></a>
+<a id="b38"></a><a id="b39"></a>
 
 $$
 \begin{aligned}\Pr\{A_1\cap A_2\cap\cdots\cap A_{i-1}\}&=\Pr\{A_1\}\cdot\Pr\{A_2\mid A_1\}\\&\quad{}\cdot\Pr\{A_3\mid A_1\cap A_2\}\cdots\\&\quad\Pr\{A_{i-1}\mid A_1\cap A_2\cap\cdots\cap A_{i-2}\}\,.\end{aligned}
 $$
-
-<a id="b39"></a>
-
-
 
 <a id="b40"></a>
 
@@ -293,7 +291,7 @@ If the hash table is half full, the expected number of probes in a successful se
 
 <strong>11.4-3</strong> Consider an open-address hash table with independent uniform permutation hashing and no deletions. Give upper bounds on the expected number of probes in an unsuccessful search and on the expected number of probes in a successful search when the load factor is 3/4 and when it is 7/8.
 
-[答案](clrs-sup-3-s-11-4-3.md#b0) · [手册](clrs-sup-2-s-11-4-3.md#b0)
+[Solution](clrs-sup-3-s-11-4-3.md#b0) · [Manual](clrs-sup-2-s-11-4-3.md#b0)
 
 <a id="b61"></a>
 

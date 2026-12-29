@@ -10,7 +10,7 @@ Non-comparison sorts.
 
 ### Counting sort
 
-[教材](clrs-8-2.md#b0)
+[Textbook](clrs-8-2.md#b0)
 
 <a id="b2"></a>
 
@@ -117,7 +117,7 @@ Counting sort will be used in radix sort.
 
 ### Radix sort
 
-[教材](clrs-8-3.md#b0)
+[Textbook](clrs-8-3.md#b0)
 
 <a id="b23"></a>
 
@@ -228,19 +228,17 @@ How to break each key into digits?
 
 - Use counting sort, k = 2<sup>r</sup> − 1.
 
-<a id="b47"></a>
+<a id="b47"></a><a id="b48"></a>
 
-Example: 32-bit words, 8-bit digits. b = 32, r = 8, d = ⌈32/8⌉ = 4,
-
-<a id="b48"></a>
-
-$$
-k = 2^{8} - 1 = 255 .
-$$
+Example: 32-bit words, 8-bit digits. b = 32, r = 8, d = ⌈32/8⌉ = 4, $k = 2^{8} - 1 = 255$.
 
 <a id="b49"></a>
 
-- Time = Θ((b/r)(n + 2<sup>r</sup>)).
+•
+
+$$
+\text{Time}=\Theta\left(\frac br(n+2^r)\right).
+$$
 
 <a id="b50"></a>
 
@@ -260,12 +258,12 @@ If b ≥ ⌊lg n⌋, then choosing r ≈ lg n gives Θ((b/ lg n)(n + n)) = Θ(bn
 
 <a id="b54"></a>
 
-- Choosing r &gt; lg n ⇒ n + 2<sup>r</sup> term gets big. Example: r = 2 lg n ⇒ 2<sup>r</sup> =
+- Choosing r &gt; lg n ⇒ n + 2<sup>r</sup> term gets big. Example:
 
 <a id="b55"></a>
 
 $$
-2^{2\lg  n} = (2^{\lg  n})^{2} = n^{2} .
+\begin{aligned}r=2\lg n\quad\Rightarrow\quad 2^r&=2^{2\lg n}\\&=(2^{\lg n})^2\\&=n^2.\end{aligned}
 $$
 
 <a id="b56"></a>
@@ -308,7 +306,7 @@ How does radix sort violate the ground rules for a comparison sort?
 
 ### Bucket sort
 
-[教材](clrs-8-4.md#b0)
+[Textbook](clrs-8-4.md#b0)
 
 <a id="b66"></a>
 
@@ -478,16 +476,10 @@ View each n<sub>i</sub> as number of successes in n Bernoulli trials (see [Secti
 
 Binomial distribution counts number of successes in n trials: E \[n<sub>i</sub>\] = np = n(1/n) = 1 and Var \[n<sub>i</sub>\] = npq = 1 − 1/n (see equations (C.41) and (C.44)). By equation (C.31):
 
-<a id="b101"></a>
+<a id="b101"></a><a id="b102"></a>
 
 $$
-\mathrm{E}[n_i^2]=\operatorname{Var}[n_i]+\mathrm{E}^2[n_i]
-$$
-
-<a id="b102"></a>
-
-$$
-= \left(1 - \frac{1}{n}\right) + 1^{2}
+\begin{aligned}\mathrm{E}[n_i^2]&=\operatorname{Var}[n_i]+\mathrm{E}^2[n_i]\\&= \left(1 - \frac{1}{n}\right) + 1^{2}\end{aligned}
 $$
 
 <a id="b103"></a>

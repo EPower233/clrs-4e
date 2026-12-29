@@ -6,7 +6,7 @@ Source pages 539–549 · [中文](../zh/clrs-14-problems.md) · [目录](../目
 
 <strong><em>14-1 Longest simple path in a directed acyclic graph</em></strong>
 
-[答案](clrs-sup-3-s-14-1.md#b0) · [手册](clrs-sup-2-s-14-1.md#b0)
+[Solution](clrs-sup-3-s-14-1.md#b0) · [Manual](clrs-sup-2-s-14-1.md#b0)
 
 <a id="b1"></a>
 
@@ -16,7 +16,7 @@ You are given a directed acyclic graph <em>G</em> = (<em>V</em>, <em>E</em>) wit
 
 <strong><em>14-2 Longest palindrome subsequence</em></strong>
 
-[答案](clrs-sup-3-s-14-2.md#b0) · [手册](clrs-sup-2-s-14-2.md#b0)
+[Solution](clrs-sup-3-s-14-2.md#b0) · [Manual](clrs-sup-2-s-14-2.md#b0)
 
 <a id="b3"></a>
 
@@ -30,7 +30,7 @@ Give an efficient algorithm to find the longest palindrome that is a subsequence
 
 <strong><em>14-3 Bitonic euclidean traveling-salesperson problem</em></strong>
 
-[答案](clrs-sup-3-s-14-3.md#b0) · [手册](clrs-sup-2-s-14-3.md#b0)
+[Solution](clrs-sup-3-s-14-3.md#b0) · [Manual](clrs-sup-2-s-14-3.md#b0)
 
 <a id="b6"></a>
 
@@ -38,7 +38,7 @@ In the <strong><em>euclidean traveling-salesperson problem</em></strong>, you ar
 
 <a id="b7"></a>
 
-![Figure 14.11 Seven points in the plane, shown on a unit grid. (a) The shortest closed t…](../../assets/clrs/i8215.jpg)
+![Figure 14.11 · Shortest tour and shortest bitonic tour](../../assets/art4/i8215-en.svg)
 
 <a id="b8"></a>
 
@@ -60,7 +60,7 @@ Describe an <em>O</em>(<em>n</em><sup>2</sup>)-time algorithm for determining an
 
 <strong><em>14-4 Printing neatly</em></strong>
 
-[答案](clrs-sup-3-s-14-4.md#b0) · [手册](clrs-sup-2-s-14-4.md#b0)
+[Solution](clrs-sup-3-s-14-4.md#b0) · [Manual](clrs-sup-2-s-14-4.md#b0)
 
 <a id="b13"></a>
 
@@ -70,7 +70,7 @@ Consider the problem of neatly printing a paragraph with a monospaced font (all 
 
 <strong><em>14-5 Edit distance</em></strong>
 
-[答案](clrs-sup-3-s-14-5.md#b0) · [手册](clrs-sup-2-s-14-5.md#b0)
+[Solution](clrs-sup-3-s-14-5.md#b0) · [Manual](clrs-sup-2-s-14-5.md#b0)
 
 <a id="b15"></a>
 
@@ -165,7 +165,7 @@ The score for the alignment is the sum of the scores of the individual positions
 
 <strong><em>14-6 Planning a company party</em></strong>
 
-[答案](clrs-sup-3-s-14-6.md#b0) · [手册](clrs-sup-2-s-14-6.md#b0)
+[Solution](clrs-sup-3-s-14-6.md#b0) · [Manual](clrs-sup-2-s-14-6.md#b0)
 
 <a id="b35"></a>
 
@@ -199,7 +199,7 @@ Now suppose that every edge (<em>u</em>, <em>v</em>) ∈ <em>E</em> has an assoc
 
 <strong><em>14-8 Image compression by seam carving</em></strong>
 
-[答案](clrs-sup-3-s-14-8.md#b0) · [手册](clrs-sup-2-s-14-8.md#b0)
+[Solution](clrs-sup-3-s-14-8.md#b0) · [Manual](clrs-sup-2-s-14-8.md#b0)
 
 <a id="b43"></a>
 
@@ -221,7 +221,7 @@ Give an algorithm to find a seam with the lowest disruption measure. How efficie
 
 <strong><em>14-9 Breaking a string</em></strong>
 
-[答案](clrs-sup-3-s-14-9.md#b0) · [手册](clrs-sup-2-s-14-9.md#b0)
+[Solution](clrs-sup-3-s-14-9.md#b0) · [Manual](clrs-sup-2-s-14-9.md#b0)
 
 <a id="b48"></a>
 
@@ -259,7 +259,7 @@ Your knowledge of algorithms helps you obtain an exciting job with a hot startup
 
 <strong><em>14-11 Inventory planning</em></strong>
 
-[答案](clrs-sup-3-s-14-11.md#b0) · [手册](clrs-sup-2-s-14-11.md#b0)
+[Solution](clrs-sup-3-s-14-11.md#b0) · [Manual](clrs-sup-2-s-14-11.md#b0)
 
 <a id="b57"></a>
 
@@ -275,7 +275,7 @@ Give an algorithm that calculates a plan for the company that minimizes its cost
 
 <strong><em>14-12 Signing free-agent baseball players</em></strong>
 
-[答案](clrs-sup-3-s-14-12.md#b0) · [手册](clrs-sup-2-s-14-12.md#b0)
+[Solution](clrs-sup-3-s-14-12.md#b0) · [Manual](clrs-sup-2-s-14-12.md#b0)
 
 <a id="b60"></a>
 

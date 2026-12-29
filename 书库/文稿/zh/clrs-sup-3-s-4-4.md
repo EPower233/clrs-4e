@@ -2,6 +2,8 @@
 
 原版第 49–53 页 · [English](../en/clrs-sup-3-s-4-4.md) · [目录](../目录.md)
 
+[原题](clrs-4-problems.md#b31)
+
 <a id="b0"></a>
 
 a. T(n) = 5T(n/3) + n lg n。有 f(n) = n lg n 且 $n^{\log_{b}a}=n^{\log_{3}5}\approx$ n<sup>1.465</sup>。由于对任意 0 &lt; ϵ ≤ 0.46 都有 $n\lg n=O(n^{\log_{3}4-\epsilon})$，根据主定理的情况 1，得到 $T(n)=\Theta(n^{\log_{3}5})$。
@@ -40,15 +42,9 @@ $$
 = \Theta (n \lg  \lg  n).
 $$
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a>
 
-c. $T(n)=8T(n/2)+n^3\sqrt{n}$。有 $f(n)=n^3\sqrt{n}=n^{7/2}$ 且 $n^{\log_{b}a}=$ $n^{\log_{2}8}=n^{3}$。由于取 ϵ = 1/2 时有 n<sup>7/2</sup> = Ω(n<sup>3+ϵ</sup>)，我们考察主定理情况 3 中的正则条件。取 $1/\sqrt{2}\le c<1$ 时有 $af(n/b)=8(n/2)^3\sqrt{n/2}=$ $n^{7/2}/\sqrt{2}\le cn^{7/2}$。因此情况 3 适用，得到 T(n) =
-
-<a id="b8"></a>
-
-$$
-\Theta(n^3\sqrt{n}).
-$$
+c. $T(n)=8T(n/2)+n^3\sqrt{n}$。有 $f(n)=n^3\sqrt{n}=n^{7/2}$ 且 $n^{\log_{b}a}=$ $n^{\log_{2}8}=n^{3}$。由于取 ϵ = 1/2 时有 n<sup>7/2</sup> = Ω(n<sup>3+ϵ</sup>)，我们考察主定理情况 3 中的正则条件。取 $1/\sqrt{2}\le c<1$ 时有 $af(n/b)=8(n/2)^3\sqrt{n/2}=$ $n^{7/2}/\sqrt{2}\le cn^{7/2}$。因此情况 3 适用，得到 $T(n)=\Theta(n^3\sqrt n)$。
 
 <a id="b9"></a>
 
@@ -100,13 +96,9 @@ $$
 
 我们已经仔细计算了递归树中的代价，可以根据这一分析猜测 T(n) = Θ(n lg lg n)。直接用代入法证明会相当复杂。这里我们改用代入法证明 T(n) ≤ n(1 + H<sub>⌊lg n⌋</sub>) 和 T(n) ≥ n ⋅ H<sub>⌈lg n⌉</sub>，其中 H<sub>k</sub> 是第 k 个调和数，即 H<sub>k</sub> = 1/1 + 1/2 + 1/3 + ⋯ + 1/k。另定义 H<sub>0</sub> = 0。由于 H<sub>k</sub> = Θ(lg k)，有 H<sub>⌊lg n⌋</sub> = Θ(lg ⌊lg n⌋) = Θ(lg lg n) 且 H<sub>⌈lg n⌉</sub> = Θ(lg ⌈lg n⌉) = Θ(lg lg n)。这样就能得到 T(n) = Θ(n lg lg n)。
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
-证明的基本情形为 n = 1，并取 T(1) = 1。此时 lg n = 0，因此 lg n = ⌊lg n⌋ = ⌈lg n⌉。由于 H<sub>0</sub> = 0，有 T(1) = 1 ≤ 1(1 + H<sub>0</sub>)
-
-<a id="b20"></a>
-
-并且 T(1) = 1 ≥ 0 = 1 ⋅ H<sub>0</sub>。
+证明的基本情形为 n = 1，并取 T(1) = 1。此时 lg n = 0，因此 lg n = ⌊lg n⌋ = ⌈lg n⌉。由于 H<sub>0</sub> = 0，有 T(1) = 1 ≤ 1(1 + H<sub>0</sub>) 并且 T(1) = 1 ≥ 0 = 1 ⋅ H<sub>0</sub>。
 
 <a id="b21"></a>
 
@@ -220,15 +212,9 @@ $$
 \begin{aligned}T(n)&=\sum_{i=1}^n\lg i\\&\ge\sum_{i=\left\lceil \frac{n}{2}\right\rceil}^n\lg i\\&\ge\left\lfloor \frac{n}{2}\right\rfloor\lg\left\lceil \frac{n}{2}\right\rceil\\&\ge\left(\frac{n}{2}-1\right)\lg\left(\frac{n}{2}\right)\\&=\left(\frac{n}{2}-1\right)\lg n-\left(\frac{n}{2}-1\right)\\&=\Omega(n\lg n).\end{aligned}
 $$
 
-<a id="b45"></a>
+<a id="b45"></a><a id="b46"></a>
 
-由于 T(n) = O(n lg n) 且 T(n) = Ω(n lg n)，可以断定 T(n) =
-
-<a id="b46"></a>
-
-$$
-\Theta (n \lg  n) .
-$$
+由于 T(n) = O(n lg n) 且 T(n) = Ω(n lg n)，可以断定 $T(n)=\Theta(n\lg n)$。
 
 <a id="b47"></a>
 
@@ -294,52 +280,12 @@ $$
 
 j. $T(n)=\sqrt{n}T(\sqrt{n})+n$。画出递归树可以看到，深度为 0 处有一个结点，代价为 n。深度为 1 处有 n<sup>1/2</sup> 个结点，每个结点的代价为 n<sup>1/2</sup>，因此深度为 1 处的总代价为 n。深度为 2 处有 n<sup>1/2</sup> ⋅ n<sup>1/4</sup> = n<sup>3/4</sup> 个结点，每个结点的代价为 n<sup>1/4</sup>，因此深度为 2 处的总代价为 n。深度为 3 处有 n<sup>3/4</sup> ⋅ n<sup>1/8</sup> = n<sup>7/8</sup> 个结点，每个结点的代价为 n<sup>1/8</sup>，因此深度为 3 处的总代价为 n。
 
-<a id="b60"></a>
+<a id="b60"></a><a id="b61"></a>
 
-以此类推。一般地，深度为 i 处有 $n^{1-1/2^{i}}$ 个结点，每个结点的代价为
+以此类推。一般地，深度为 i 处有 $n^{1-1/2^{i}}$ 个结点，每个结点的代价为 $n^{1/2^{i}}$，所以每层的总代价为 n。由于深度每增加一层，子问题规模就缩小为原来的平方根，因此递归树有 lg lg n 层。于是我们猜测 T(n) = Θ(n lg lg n)。事实上，这个递归式有精确解 T(n) = n lg lg n，下面用代入法证明。
 
-<a id="b61"></a>
-
-$n^{1/2^{i}}$，所以每层的总代价为 n。由于深度每增加一层，子问题规模就缩小为原来的平方根，因此递归树有 lg lg n 层。于是我们猜测 T(n) = Θ(n lg lg n)。事实上，这个递归式有精确解 T(n) = n lg lg n，下面用代入法证明。
-
-<a id="b62"></a>
+<a id="b62"></a><a id="b63"></a><a id="b64"></a><a id="b65"></a><a id="b66"></a><a id="b67"></a><a id="b68"></a>
 
 $$
-T(n)=\sqrt{n}T(\sqrt{n})+n
-$$
-
-<a id="b63"></a>
-
-$$
-=\sqrt{n}(\sqrt{n}\lg\lg\sqrt{n})+n
-$$
-
-<a id="b64"></a>
-
-$$
-= n \lg \lg n^{\frac{1}{2}} + n
-$$
-
-<a id="b65"></a>
-
-$$
-= n \lg \left(\left(\frac{1}{2}\right) \lg n\right) + n
-$$
-
-<a id="b66"></a>
-
-$$
-= n\left(\lg \left(\frac{1}{2}\right) + \lg \lg n\right) + n
-$$
-
-<a id="b67"></a>
-
-$$
-= -n + n \lg  \lg  n + n
-$$
-
-<a id="b68"></a>
-
-$$
-= n \lg  \lg  n.
+\begin{aligned}T(n)&=\sqrt{n}T(\sqrt{n})+n\\&=\sqrt{n}(\sqrt{n}\lg\lg\sqrt{n})+n\\&= n \lg \lg n^{\frac{1}{2}} + n\\&= n \lg \left(\left(\frac{1}{2}\right) \lg n\right) + n\\&= n\left(\lg \left(\frac{1}{2}\right) + \lg \lg n\right) + n\\&= -n + n \lg  \lg  n + n\\&= n \lg  \lg  n.\end{aligned}
 $$

@@ -2,6 +2,8 @@
 
 原版第 1426–1430 页 · [English](../en/clrs-35-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-35-2.md#b0) · [手册](clrs-sup-2-l-35-2.md#b0)
+
 参校 · 中文第 3 版 · 35.1 顶点覆盖问题 · 第 666 页
 
 <a id="b0"></a>
@@ -85,7 +87,7 @@ $$
 
 <a id="b16"></a>
 
-![Figure 35.1 The operation of APPROX-VERTEX-COVER. (a) The input graph G, which has 7](../../assets/clrs/i20317.jpg)
+![图 35.1  近似顶点覆盖](../../assets/art4/i20317-zh.svg)
 
 <a id="b17"></a>
 

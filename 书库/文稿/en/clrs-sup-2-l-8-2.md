@@ -2,6 +2,8 @@
 
 Source pages 170–171 · [中文](../zh/clrs-sup-2-l-8-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-8-1.md#b0)
+
 <a id="b0"></a>
 
 ### Lower bounds

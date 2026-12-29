@@ -2,6 +2,8 @@
 
 Source page 362 · [中文](../zh/clrs-sup-3-s-24-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-24-3.md#b32)
+
 <a id="b0"></a>
 
 The proof is by inducation on the number of iterations of the Ford-Fulkerson method.

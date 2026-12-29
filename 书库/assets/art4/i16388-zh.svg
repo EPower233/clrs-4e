@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="829" height="583" viewBox="0 0 829 583" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 29.2　线性规划的可行域与目标值</title>
+<desc id="desc">图 29.2　(a) 式 (29.18)–(29.21) 给出的线性规划。每个约束都用一条直线和一个方向表示。各约束的交集即可行域，用蓝色突出显示。(b) 红色直线分别表示目标值为 0、4 和 8 的点。该线性规划的最优解为 x₁ = 2、x₂ = 6，目标值为 8。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><mask id="grid0" maskUnits="userSpaceOnUse" x="0" y="0" width="829" height="583"><rect width="829" height="583" fill="white"/><rect x="115.94" y="128.77" width="132" height="24" transform="rotate(-68.2 181.94 140.77)" fill="black"/><rect x="197.31" y="182.98" width="112" height="24" transform="rotate(-75.96 253.31 194.98)" fill="black"/><rect x="203.45" y="379.93" width="120" height="24" transform="rotate(63.43 263.45 391.93)" fill="black"/></mask><marker id="m12ink" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--ink)"/></marker><mask id="grid1" maskUnits="userSpaceOnUse" x="0" y="0" width="829" height="583"><rect width="829" height="583" fill="white"/><rect x="589.08" y="417.76" width="102" height="24" transform="rotate(45 640.08 429.76)" fill="black"/><rect x="583.62" y="259.03" width="102" height="24" transform="rotate(45 634.62 271.03)" fill="black"/></mask></defs>
+<path d="M86 475L164 475L203 319L164 241L86 436Z" fill="var(--azure)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<g opacity="0.53" mask="url(#grid0)">
+<path d="M86 436L343.4 436" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 475L125 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 397L343.4 397" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 475L164 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 358L343.4 358" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M203 475L203 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 319L343.4 319" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 475L242 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 280L343.4 280" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M281 475L281 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 241L343.4 241" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 475L320 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 202L343.4 202" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 163L343.4 163" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 124L343.4 124" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 85L343.4 85" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M86 475L343.4 475" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 475L86 61.6" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="math" x="359" y="481.3" text-anchor="middle" font-size="21" fill="var(--ink)">x<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="86" y="52.3" text-anchor="middle" font-size="21" fill="var(--ink)">x<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<path d="M86 436L235.76 61.6" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 85L281 475" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 475L267.35 61.6" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M89 299.5L109.1 299.5" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<path d="M228.35 472L228.35 451.12" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<path d="M235.42 390.54L216.85 399.82" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<path d="M233.24 185.66L215.41 181.15" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<path d="M213.59 125.1L231.23 132.07" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="181.94" y="146.89" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-68.2 181.94 140.77)">5x₁ − 2x₂ ≥ −2</text>
+<text x="253.31" y="201.1" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-75.96 253.31 194.98)">4x₁ − x₂ ≤ 8</text>
+<text x="263.45" y="398.05" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(63.43 263.45 391.93)">2x₁ + x₂ ≤ 10</text>
+<text x="65.72" y="305.62" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-90 65.72 299.5)">x₁ ≥ 0</text>
+<text x="228.35" y="500.23" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">x₂ ≥ 0</text>
+<text x="211" y="559.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M495 475L573 475L612 319L573 241L495 436Z" fill="var(--azure)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<g opacity="0.53" mask="url(#grid1)">
+<path d="M495 436L752.4 436" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M534 475L534 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 397L752.4 397" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M573 475L573 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 358L752.4 358" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 475L612 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 319L752.4 319" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651 475L651 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 280L752.4 280" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 475L690 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 241L752.4 241" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M729 475L729 61.6" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 202L752.4 202" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 163L752.4 163" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 124L752.4 124" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 85L752.4 85" fill="none" stroke="#cf9958" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M495 475L752.4 475" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 475L495 61.6" fill="none" stroke="var(--ink)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="math" x="768" y="481.3" text-anchor="middle" font-size="21" fill="var(--ink)">x<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="495" y="52.3" text-anchor="middle" font-size="21" fill="var(--ink)">x<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<path d="M495 475L573 475L612 319L573 241L495 436Z" fill="none" stroke="var(--ink)" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456 436L534 514" fill="none" stroke="var(--rust)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456 280L690 514" fill="none" stroke="var(--rust)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456 124L748.5 416.5" fill="none" stroke="var(--rust)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="479.4" y="496.38" text-anchor="middle" font-size="17" font-weight="600" fill="var(--rust)" transform="rotate(45 479.4 490.6)">x₁ + x₂ = 0</text>
+<text x="640.08" y="435.54" text-anchor="middle" font-size="17" font-weight="600" fill="var(--rust)" transform="rotate(45 640.08 429.76)">x₁ + x₂ = 4</text>
+<text x="634.62" y="276.81" text-anchor="middle" font-size="17" font-weight="600" fill="var(--rust)" transform="rotate(45 634.62 271.03)">x₁ + x₂ = 8</text>
+<text x="620" y="559.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

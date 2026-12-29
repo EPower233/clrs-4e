@@ -2,6 +2,8 @@
 
 Source page 534 · [中文](../zh/clrs-sup-2-s-21-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-21-1.md#b34)
+
 <a id="b0"></a>
 
 Let T be a minimum spanning tree containing edge (u, v). Let T′ = T − {(u, v)} be T with edge (u, v) removed, and define the cut (S, V − S) such that

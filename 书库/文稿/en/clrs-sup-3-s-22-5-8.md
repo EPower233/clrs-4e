@@ -2,6 +2,8 @@
 
 Source page 331 · [中文](../zh/clrs-sup-3-s-22-5-8.md) · [目录](../目录.md)
 
+[Question](clrs-22-5.md#b71)
+
 <a id="b0"></a>
 
 Suppose that there is a negative-weight cycle c = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩, where v<sub>0</sub> = v<sub>k</sub>, that is reachable from the source vertex s; thus, w(c) &lt; 0. Without loss of generality, c is simple. There must be an acyclic path from s to some vertex of c that uses no other vertices in c. Without loss of generality let this vertex of c be v<sub>0</sub>, and let this path from s to v<sub>0</sub> be p = ⟨u<sub>0</sub>, u<sub>1</sub>, …, u<sub>l</sub>⟩, where u<sub>0</sub> = s and u<sub>l</sub> = v<sub>0</sub> = v<sub>k</sub>. (It may be the case that u<sub>l</sub> = s, in which case path p has no edges.) After the call to `INITIALIZE-SINGLE-SOURCE` sets v.d = ∞ for all v ∈ V − {s}, perform the following sequence of relaxations. First, relax every edge in path p, in order. Then relax every edge in cycle c, in order, and repeatedly relax the cycle. That is, relax the edges (u<sub>0</sub>, u<sub>1</sub>), (u<sub>1</sub>, u<sub>2</sub>), ..., (u<sub>l −1</sub>, v<sub>0</sub>), (v<sub>0</sub>, v<sub>1</sub>), (v<sub>1</sub>, v<sub>2</sub>), ..., (v<sub>k −1</sub>, v<sub>0</sub>),

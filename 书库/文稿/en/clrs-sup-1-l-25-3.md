@@ -2,6 +2,8 @@
 
 Source pages 282–291 · [中文](../zh/clrs-sup-1-l-25-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-25-3.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>Input:</em></strong> A weighted, complete bipartite graph G = (V, E), with V = L ∪ R and |L| = |R| = n. For l ∈ L, r ∈ R, weight of edge (l, r) is w(l, r).

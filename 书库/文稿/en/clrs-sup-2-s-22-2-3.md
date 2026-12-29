@@ -2,6 +2,8 @@
 
 Source pages 561–562 · [中文](../zh/clrs-sup-2-s-22-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-22-2.md#b18)
+
 <a id="b0"></a>
 
 Instead of modifying the `DAG-SHORTEST-PATHS` procedure, we’ll modify the structure of the graph so that we can run `DAG-SHORTEST-PATHS` on it. In fact, we’ll give two ways to transform a PERT chart G = (V, E) with weights on vertices to a PERT chart G′ = (V′, E′) with weights on edges. In each way, we’ll have that |V′| ≤ 2 |V | and |E′| ≤ |V | + |E|. We can then run on G′ the same algorithm to find a longest path through a dag as is given in [Section 22.2](clrs-22-2.md) of the text.

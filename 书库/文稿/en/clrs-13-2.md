@@ -2,6 +2,8 @@
 
 Source pages 447–451 · [中文](../zh/clrs-13-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-13-3.md#b0) · [Manual](clrs-sup-2-l-13-3.md#b0)
+
 参校 · 中文第 3 版 · 13.2 旋转 · 第 190 页
 
 <a id="b0"></a>
@@ -50,11 +52,11 @@ LEFT-ROTATE(T, x)
 
 <strong>13.2-1</strong> Write pseudocode for RIGHT-ROTATE.
 
-[答案](clrs-sup-3-s-13-2-1.md#b0) · [手册](clrs-sup-2-s-13-2-1.md#b0)
+[Solution](clrs-sup-3-s-13-2-1.md#b0) · [Manual](clrs-sup-2-s-13-2-1.md#b0)
 
 <a id="b8"></a>
 
-![Figure 13.3 An example of how the procedure LEFT-ROTATE(T, x) modifies a binary search](../../assets/clrs/i7415.jpg)
+![Figure 13.3 · A left rotation at node 11](../../assets/art4/i7415-en.svg)
 
 <a id="b9"></a>
 
@@ -64,22 +66,22 @@ LEFT-ROTATE(T, x)
 
 <strong>13.2-2</strong> Argue that in every <em>n</em>-node binary search tree, there are exactly <em>n</em> − 1 possible rotations.
 
-[答案](clrs-sup-3-s-13-2-2.md#b0) · [手册](clrs-sup-2-s-13-2-2.md#b0)
+[Solution](clrs-sup-3-s-13-2-2.md#b0) · [Manual](clrs-sup-2-s-13-2-2.md#b0)
 
 <a id="b11"></a>
 
 <strong>13.2-3</strong> Let <em>a</em>, <em>b</em>, and <em>c</em> be arbitrary nodes in subtrees <em>α</em>, <em>β</em>, and <em>γ</em>, respectively, in the right tree of [Figure 13.2](clrs-13-2.md#b3). How do the depths of <em>a</em>, <em>b</em>, and <em>c</em> change when a left rotation is performed on node <em>x</em> in the figure?
 
-[答案](clrs-sup-3-s-13-2-3.md#b0) · [手册](clrs-sup-2-s-13-2-3.md#b0)
+[Solution](clrs-sup-3-s-13-2-3.md#b0) · [Manual](clrs-sup-2-s-13-2-3.md#b0)
 
 <a id="b12"></a>
 
 <strong>13.2-4</strong> Show that any arbitrary <em>n</em>-node binary search tree can be transformed into any other arbitrary <em>n</em>-node binary search tree using <em>O</em>(<em>n</em>) rotations. (<em>Hint:</em> First show that at most <em>n</em> − 1 right rotations suffice to transform the tree into a right-going chain.)
 
-[答案](clrs-sup-3-s-13-2-4.md#b0) · [手册](clrs-sup-2-s-13-2-4.md#b0)
+[Solution](clrs-sup-3-s-13-2-4.md#b0) · [Manual](clrs-sup-2-s-13-2-4.md#b0)
 
 <a id="b13"></a>
 
 <strong>★ 13.2-5</strong> We say that a binary search tree <em>T</em><sub>1</sub> can be <strong><em>right-converted</em></strong> to binary search tree <em>T</em><sub>2</sub> if it is possible to obtain <em>T</em><sub>2</sub> from <em>T</em><sub>1</sub> via a series of calls to RIGHT-ROTATE. Give an example of two trees <em>T</em><sub>1</sub> and <em>T</em><sub>2</sub> such that <em>T</em><sub>1</sub> cannot be right-converted to <em>T</em><sub>2</sub>. Then, show that if a tree <em>T</em><sub>1</sub> can be right-converted to <em>T</em><sub>2</sub>, it can be right-converted using <em>O</em>(<em>n</em><sup>2</sup>) calls to RIGHT-ROTATE.
 
-[答案](clrs-sup-3-s-13-2-5.md#b0) · [手册](clrs-sup-2-s-13-2-5.md#b0)
+[Solution](clrs-sup-3-s-13-2-5.md#b0) · [Manual](clrs-sup-2-s-13-2-5.md#b0)

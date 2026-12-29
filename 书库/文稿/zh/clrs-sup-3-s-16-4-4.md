@@ -2,6 +2,8 @@
 
 原版第 245–246 页 · [English](../en/clrs-sup-3-s-16-4-4.md) · [目录](../目录.md)
 
+[原题](clrs-16-4.md#b81)
+
 <a id="b0"></a>
 
 将势函数改写为
@@ -20,32 +22,10 @@ $$
 
 现在假设 α<sub>i −1</sub> = 1/3，因而 `TABLE-DELETE` 使表收缩。则有 num<sub>i −1</sub> = size<sub>i −1</sub>/3、size<sub>i</sub> = (2/3)size<sub>i −1</sub> 且 num<sub>i</sub> = num<sub>i −1</sub> − 1。实际代价为 num<sub>i −1</sub>，因为删除了一个元素，收缩时要把余下的 num<sub>i −1</sub> − 1 个元素复制到新表中。就在调用 `TABLE-DELETE` 之前，势能为
 
-<a id="b4"></a>
-
-Φ<sub>i −1</sub> = 2(size<sub>i −1</sub>/2 − num<sub>i −1</sub>)
-
-<a id="b5"></a>
+<a id="b4"></a><a id="b5"></a><a id="b6"></a><a id="b7"></a><a id="b8"></a>
 
 $$
-= 2\left(\frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{3}\right)
-$$
-
-<a id="b6"></a>
-
-$$
-= 2\left(\frac{\mathrm{size}_{i -1}}{6}\right)
-$$
-
-<a id="b7"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{3}
-$$
-
-<a id="b8"></a>
-
-$$
-=\mathit{num}_{i-1}.
+\begin{aligned}\Phi_{i-1}&=2\left(\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\right)\\&=2\left(\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}3\right)\\&=2\left(\frac{\mathit{size}_{i-1}}6\right)\\&=\frac{\mathit{size}_{i-1}}3\\&=\mathit{num}_{i-1}.\end{aligned}
 $$
 
 <a id="b9"></a>

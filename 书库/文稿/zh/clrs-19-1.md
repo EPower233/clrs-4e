@@ -2,6 +2,8 @@
 
 原版第 683–687 页 · [English](../en/clrs-19-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-19-2.md#b0) · [手册](clrs-sup-2-l-19-2.md#b0)
+
 参校 · 中文第 3 版 · 21.1 不相交集合的操作 · 第 338 页
 
 <a id="b0"></a>
@@ -46,7 +48,7 @@ FIND-SET(<em>x</em>) 返回一个指针，指向包含 <em>x</em> 的唯一集�
 
 <a id="b10"></a>
 
-![Graph (a)](../../assets/audit-clrs-native/components.png)
+![19.1 (a) · 四个连通分量](../../assets/art4/components-zh.svg)
 
 (b)
 

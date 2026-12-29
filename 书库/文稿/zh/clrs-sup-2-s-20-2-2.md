@@ -2,6 +2,8 @@
 
 原版第 503 页 · [English](../en/clrs-sup-2-s-20-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-20-2.md#b67)
+
 <a id="b0"></a>
 
 |   | r | s | t | u | v | w | x | y | z |

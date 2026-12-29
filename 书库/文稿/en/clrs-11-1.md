@@ -2,6 +2,8 @@
 
 Source pages 369–371 · [中文](../zh/clrs-11-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-2.md#b0) · [Manual](clrs-sup-2-l-11-2.md#b0)
+
 参校 · 中文第 3 版 · 11.1 直接寻址表 · 第 156 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@ For some applications, the direct-address table itself can hold the elements in 
 
 <a id="b4"></a>
 
-![Figure 11.1 How to implement a dynamic set by a direct-address table T. Each key in the](../../assets/clrs/i6413.jpg)
+![Figure 11.1 · Direct-address table](../../assets/art4/i6413-en.svg)
 
 <a id="b5"></a>
 
@@ -57,22 +59,22 @@ DIRECT-ADDRESS-DELETE(T, x)
 
 <strong>11.1-1</strong> A dynamic set <em>S</em> is represented by a direct-address table <em>T</em> of length <em>m</em>. Describe a procedure that finds the maximum element of <em>S</em>. What is the worst-case performance of your procedure?
 
-[答案](clrs-sup-3-s-11-1-1.md#b0) · [手册](clrs-sup-2-s-11-1-1.md#b0)
+[Solution](clrs-sup-3-s-11-1-1.md#b0) · [Manual](clrs-sup-2-s-11-1-1.md#b0)
 
 <a id="b11"></a>
 
 <strong>11.1-2</strong> A <strong><em>bit vector</em></strong> is simply an array of bits (each either 0 or 1). A bit vector of length <em>m</em> takes much less space than an array of <em>m</em> pointers. Describe how to use a bit vector to represent a dynamic set of distinct elements drawn from the set {0, 1, …, <em>m</em> − 1} and with no satellite data. Dictionary operations should run in <em>O</em>(1) time.
 
-[答案](clrs-sup-3-s-11-1-2.md#b0) · [手册](clrs-sup-2-s-11-1-2.md#b0)
+[Solution](clrs-sup-3-s-11-1-2.md#b0) · [Manual](clrs-sup-2-s-11-1-2.md#b0)
 
 <a id="b12"></a>
 
 <strong>11.1-3</strong> Suggest how to implement a direct-address table in which the keys of stored elements do not need to be distinct and the elements can have satellite data. All three dictionary operations (INSERT, DELETE, and SEARCH) should run in <em>O</em>(1) time. (Don’t forget that DELETE takes as an argument a pointer to an object to be deleted, not a key.)
 
-[答案](clrs-sup-3-s-11-1-3.md#b0) · [手册](clrs-sup-2-s-11-1-3.md#b0)
+[Solution](clrs-sup-3-s-11-1-3.md#b0) · [Manual](clrs-sup-2-s-11-1-3.md#b0)
 
 <a id="b13"></a>
 
 <strong>★ 11.1-4</strong> Suppose that you want to implement a dictionary by using direct addressing on a <em>huge</em> array. That is, if the array size is <em>m</em> and the dictionary contains at most <em>n</em> elements at any one time, then <em>m</em> ≫ <em>n</em>. At the start, the array entries may contain garbage, and initializing the entire array is impractical because of its size. Describe a scheme for implementing a direct-address dictionary on a huge array. Each stored object should use <em>O</em>(1) space; the operations SEARCH, INSERT, and DELETE should take <em>O</em>(1) time each; and initializing the data structure should take <em>O</em>(1) time. (<em>Hint:</em> Use an additional array, treated somewhat like a stack whose size is the number of keys actually stored in the dictionary, to help determine whether a given entry in the huge array is valid or not.)
 
-[答案](clrs-sup-3-s-11-1-4.md#b0) · [手册](clrs-sup-2-s-11-1-4.md#b0)
+[Solution](clrs-sup-3-s-11-1-4.md#b0) · [Manual](clrs-sup-2-s-11-1-4.md#b0)

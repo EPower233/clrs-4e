@@ -22,7 +22,7 @@
 
 <a id="b4"></a>
 
-![Figure 18.8 Deleting keys from a B-tree. The minimum degree for this B-tree is t = 3, s…](../../assets/clrs/i10321.jpg)
+![18.8 (a)–(c) · 从 B 树中删除键](../../assets/art4/i10321-zh.svg)
 
 <a id="b5"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 49–53 · [中文](../zh/clrs-sup-3-s-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-4-problems.md#b31)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> T(n) = 5T(n/3) + n lg n. We have f(n) = n lg n and $n^{\log_{b}a}=n^{\log_{3}5}\approx$ n<sup>1.465</sup>. Since $n\lg n=O(n^{\log_{3}4-\epsilon})$ for any 0 &lt; ϵ ≤ 0.46, by case 1 of the master theorem, we have $T(n)=\Theta(n^{\log_{3}5})$.
@@ -40,15 +42,9 @@ $$
 = \Theta (n \lg  \lg  n).
 $$
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a>
 
-<strong><em>c.</em></strong> $T(n)=8T(n/2)+n^3\sqrt{n}$. We have $f(n)=n^3\sqrt{n}=n^{7/2}$ and $n^{\log_{b}a}=$ $n^{\log_{2}8}=n^{3}$. Since n<sup>7/2</sup> = Ω(n<sup>3+ϵ</sup>) for ϵ = 1/2, we look at the regularity condition in case 3 of the master theorem. We have $af(n/b)=8(n/2)^3\sqrt{n/2}=$ $n^{7/2}/\sqrt{2}\le cn^{7/2}$ for $1/\sqrt{2}\le c<1$. Case 3 applies, and we have T(n) =
-
-<a id="b8"></a>
-
-$$
-\Theta(n^3\sqrt{n}).
-$$
+<strong><em>c.</em></strong> $T(n)=8T(n/2)+n^3\sqrt{n}$. We have $f(n)=n^3\sqrt{n}=n^{7/2}$ and $n^{\log_{b}a}=$ $n^{\log_{2}8}=n^{3}$. Since n<sup>7/2</sup> = Ω(n<sup>3+ϵ</sup>) for ϵ = 1/2, we look at the regularity condition in case 3 of the master theorem. We have $af(n/b)=8(n/2)^3\sqrt{n/2}=$ $n^{7/2}/\sqrt{2}\le cn^{7/2}$ for $1/\sqrt{2}\le c<1$. Case 3 applies, and we have $T(n)=\Theta(n^3\sqrt n)$.
 
 <a id="b9"></a>
 
@@ -100,13 +96,9 @@ $$
 
 We did a careful accounting in our recursion tree, but we can use this analysis as a guess that T(n) = Θ(n lg lg n). If we were to do a straight substitution proof, it would be rather involved. Instead, we will show by substitution that T(n) ≤ n(1 + H<sub>⌊lg n⌋</sub>) and T(n) ≥ n ⋅ H<sub>⌈lg n⌉</sub>, where H<sub>k</sub> is the kth harmonic number: H<sub>k</sub> = 1/1 + 1/2 + 1/3 + ⋯ + 1/k. We also define H<sub>0</sub> = 0. Since H<sub>k</sub> = Θ(lg k), we have that H<sub>⌊lg n⌋</sub> = Θ(lg ⌊lg n⌋) = Θ(lg lg n) and H<sub>⌈lg n⌉</sub> = Θ(lg ⌈lg n⌉) = Θ(lg lg n). Thus, we will have that T(n) = Θ(n lg lg n).
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
-The base case for the proof is for n = 1, and we use T(1) = 1. Here, lg n = 0, so that lg n = ⌊lg n⌋ = ⌈lg n⌉. Since H<sub>0</sub> = 0, we have T(1) = 1 ≤ 1(1 + H<sub>0</sub>)
-
-<a id="b20"></a>
-
-and T(1) = 1 ≥ 0 = 1 ⋅ H<sub>0</sub>.
+The base case for the proof is for n = 1, and we use T(1) = 1. Here, lg n = 0, so that lg n = ⌊lg n⌋ = ⌈lg n⌉. Since H<sub>0</sub> = 0, we have T(1) = 1 ≤ 1(1 + H<sub>0</sub>) and T(1) = 1 ≥ 0 = 1 ⋅ H<sub>0</sub>.
 
 <a id="b21"></a>
 
@@ -220,15 +212,9 @@ $$
 \begin{aligned}T(n)&=\sum_{i=1}^n\lg i\\&\ge\sum_{i=\left\lceil \frac{n}{2}\right\rceil}^n\lg i\\&\ge\left\lfloor \frac{n}{2}\right\rfloor\lg\left\lceil \frac{n}{2}\right\rceil\\&\ge\left(\frac{n}{2}-1\right)\lg\left(\frac{n}{2}\right)\\&=\left(\frac{n}{2}-1\right)\lg n-\left(\frac{n}{2}-1\right)\\&=\Omega(n\lg n).\end{aligned}
 $$
 
-<a id="b45"></a>
+<a id="b45"></a><a id="b46"></a>
 
-Since T(n) = O(n lg n) and T(n) = Ω(n lg n), we conclude that T(n) =
-
-<a id="b46"></a>
-
-$$
-\Theta (n \lg  n) .
-$$
+Since T(n) = O(n lg n) and T(n) = Ω(n lg n), we conclude that $T(n)=\Theta(n\lg n)$.
 
 <a id="b47"></a>
 
@@ -294,52 +280,12 @@ The $(n-\sqrt{n})/\lg n$ term dominates for n ≥ 4, and the sum is O(n/ lg n).
 
 <strong><em>j.</em></strong> $T(n)=\sqrt{n}T(\sqrt{n})+n$. If we draw the recursion tree, we see that at depth 0, there is one node with a cost of n; at depth 1, there are n<sup>1/2</sup> nodes, each with a cost of n<sup>1/2</sup>, for total cost of n at depth 1; at depth 2, there are n<sup>1/2</sup> ⋅ n<sup>1/4</sup> = n<sup>3/4</sup> nodes, each with a cost of n<sup>1/4</sup>, for total cost of n at depth 2; at depth 3, there are n<sup>3/4</sup> ⋅ n<sup>1/8</sup> = n<sup>7/8</sup> nodes, each with a cost of n<sup>1/8</sup>, for total cost of n at depth 3;
 
-<a id="b60"></a>
+<a id="b60"></a><a id="b61"></a>
 
-and so on. In general, at depth i, there are $n^{1-1/2^{i}}$ nodes, each with a cost of
+and so on. In general, at depth i, there are $n^{1-1/2^{i}}$ nodes, each with a cost of $n^{1/2^{i}}$, for a total cost of n at each level. Because the subproblem sizes decrease by a square root for each increase in the depth, the recursion tree has lg lg n levels. Therefore, we guess that T(n) = Θ(n lg lg n). In fact, this recurrence has the exact solution T(n) = n lg lg n, which we show by substitution:
 
-<a id="b61"></a>
-
-$n^{1/2^{i}}$, for a total cost of n at each level. Because the subproblem sizes decrease by a square root for each increase in the depth, the recursion tree has lg lg n levels. Therefore, we guess that T(n) = Θ(n lg lg n). In fact, this recurrence has the exact solution T(n) = n lg lg n, which we show by substitution:
-
-<a id="b62"></a>
+<a id="b62"></a><a id="b63"></a><a id="b64"></a><a id="b65"></a><a id="b66"></a><a id="b67"></a><a id="b68"></a>
 
 $$
-T(n)=\sqrt{n}T(\sqrt{n})+n
-$$
-
-<a id="b63"></a>
-
-$$
-=\sqrt{n}(\sqrt{n}\lg\lg\sqrt{n})+n
-$$
-
-<a id="b64"></a>
-
-$$
-= n \lg \lg n^{\frac{1}{2}} + n
-$$
-
-<a id="b65"></a>
-
-$$
-= n \lg \left(\left(\frac{1}{2}\right) \lg n\right) + n
-$$
-
-<a id="b66"></a>
-
-$$
-= n\left(\lg \left(\frac{1}{2}\right) + \lg \lg n\right) + n
-$$
-
-<a id="b67"></a>
-
-$$
-= -n + n \lg  \lg  n + n
-$$
-
-<a id="b68"></a>
-
-$$
-= n \lg  \lg  n.
+\begin{aligned}T(n)&=\sqrt{n}T(\sqrt{n})+n\\&=\sqrt{n}(\sqrt{n}\lg\lg\sqrt{n})+n\\&= n \lg \lg n^{\frac{1}{2}} + n\\&= n \lg \left(\left(\frac{1}{2}\right) \lg n\right) + n\\&= n\left(\lg \left(\frac{1}{2}\right) + \lg \lg n\right) + n\\&= -n + n \lg  \lg  n + n\\&= n \lg  \lg  n.\end{aligned}
 $$

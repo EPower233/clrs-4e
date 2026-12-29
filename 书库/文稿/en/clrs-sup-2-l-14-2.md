@@ -2,6 +2,8 @@
 
 Source pages 322–327 · [中文](../zh/clrs-sup-2-l-14-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-14-1.md#b0)
+
 <a id="b0"></a>
 
 How to cut steel rods into pieces in order to maximize the revenue you can get? Each cut is free. Rod lengths are always an integer number of inches.
@@ -40,15 +42,9 @@ Here are all 8 ways to cut a rod of length 4, with the costs from the example:
 
 ![Diagram from Rod cutting](../../assets/supfig/c054.svg)
 
-<a id="b9"></a>
+<a id="b9"></a><a id="b10"></a>
 
-The best way is to cut it into two 2-inch pieces, getting a revenue of p<sub>2</sub> + p<sub>2</sub> =
-
-<a id="b10"></a>
-
-$$
-5 + 5 = 10 .
-$$
+The best way is to cut it into two 2-inch pieces, getting a revenue of $p_2+p_2=5+5=10$.
 
 <a id="b11"></a>
 

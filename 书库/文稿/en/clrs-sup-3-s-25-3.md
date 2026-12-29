@@ -2,6 +2,8 @@
 
 Source pages 379–380 · [中文](../zh/clrs-sup-3-s-25-3.md) · [目录](../目录.md)
 
+[Question](clrs-25-problems.md#b13)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Just add 0-weight edges where there is no edge.

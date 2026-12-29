@@ -2,6 +2,8 @@
 
 原版第 44–45 页 · [English](../en/clrs-sup-3-s-4-4-4.md) · [目录](../目录.md)
 
+[原题](clrs-4-4.md#b48)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布
@@ -22,7 +24,7 @@ $$
 
 <a id="b4"></a>
 
-![Diagram from Solution to Exercise 4.4-4](../../assets/supfig/c142.svg)
+![递归树的逐层代价及总和](../../assets/supfig/c142-zh.svg)
 
 <a id="b5"></a>
 

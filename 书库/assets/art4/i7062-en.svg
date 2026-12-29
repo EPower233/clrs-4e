@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="388" viewBox="0 0 569 388" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">A radix tree for bit strings</title>
+<desc id="desc">Left and right edges represent 0 and 1. The stored keys are 0, 011, 10, 100 and 1011. Blue nodes are only prefixes.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+    text.formula{font-family:"Cambria Math","Times New Roman","Noto Sans CJK SC",serif}
+    svg{--tan:#f6dfbf;--orange:#ed8d32;--red:#b92536;--ivory:#fff}
+    @media(prefers-color-scheme:dark){svg{--tan:#533e29;--orange:#ffa245;--red:#d03848}}
+    </style>
+<path d="M253.13 52.47L90.87 107.53" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166.54" y="70.02" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">0</text>
+<path d="M314.91 52.44L478.09 107.56" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="401.94" y="70.01" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<path d="M82.33 133.15L149.67 178.85" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.55" y="148.05" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<path d="M486.55 133.1L418.45 178.9" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="443.01" y="148.01" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">0</text>
+<path d="M184.89 211.81L214.11 252.19" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="213.27" y="228.15" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<path d="M383.11 211.81L353.89 252.19" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="354.73" y="228.15" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">0</text>
+<path d="M408.89 211.81L438.11 252.19" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="437.27" y="228.15" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<path d="M461.32 288.25L483.68 327.75" fill="none" stroke="var(--sub)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="487.3" y="305.75" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<ellipse cx="284" cy="42" rx="37" ry="19" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<ellipse cx="60" cy="118" rx="37" ry="19" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="60" y="123.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">0</text>
+<ellipse cx="509" cy="118" rx="37" ry="19" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<ellipse cx="172" cy="194" rx="37" ry="19" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<ellipse cx="396" cy="194" rx="37" ry="19" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="396" y="199.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">10</text>
+<ellipse cx="227" cy="270" rx="37" ry="19" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="227" y="275.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">011</text>
+<ellipse cx="341" cy="270" rx="37" ry="19" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="341" y="275.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">100</text>
+<ellipse cx="451" cy="270" rx="37" ry="19" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<ellipse cx="494" cy="346" rx="37" ry="19" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="494" y="351.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--ink)">1011</text>
+</svg>

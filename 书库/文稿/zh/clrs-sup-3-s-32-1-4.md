@@ -2,6 +2,8 @@
 
 原版第 398 页 · [English](../en/clrs-sup-3-s-32-1-4.md) · [目录](../目录.md)
 
+[原题](clrs-32-1.md#b13)
+
 <a id="b0"></a>
 
 将模式 P 分解为 $P_1\diamond P_2\allowbreak\diamond P_3\diamond\ldots\diamond P_k$。在文本中寻找 P<sub>1</sub> 的首次出现。如果找到，就从 P<sub>1</sub> 首次出现的结束位置之后开始寻找 P<sub>2</sub> 的首次出现。如果找到 P<sub>2</sub>，就从 P<sub>2</sub> 首次出现的结束位置之后开始寻找 P<sub>3</sub> 的首次出现，依此类推。

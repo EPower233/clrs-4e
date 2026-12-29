@@ -2,6 +2,8 @@
 
 Source pages 192–193 · [中文](../zh/clrs-sup-1-l-16-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-16-2.md#b0)
+
 <a id="b0"></a>
 
 Assign different charges to different operations.

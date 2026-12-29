@@ -2,6 +2,8 @@
 
 Source page 503 · [中文](../zh/clrs-sup-2-s-20-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-20-2.md#b66)
+
 <a id="b0"></a>
 
 |   | 1 | 2 | 3 | 4 | 5 | 6 |

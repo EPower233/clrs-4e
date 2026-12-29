@@ -6,7 +6,7 @@ Source pages 709–713 · [中文](../zh/clrs-19-problems.md) · [目录](../目
 
 <strong><em>19-1 Offline minimum</em></strong>
 
-[答案](clrs-sup-3-s-19-1.md#b0) · [手册](clrs-sup-2-s-19-1.md#b0)
+[Solution](clrs-sup-3-s-19-1.md#b0) · [Manual](clrs-sup-2-s-19-1.md#b0)
 
 <a id="b1"></a>
 
@@ -61,7 +61,7 @@ OFFLINE-MINIMUM(m, n)
 
 <strong><em>19-2 Depth determination</em></strong>
 
-[答案](clrs-sup-3-s-19-2.md#b0) · [手册](clrs-sup-2-s-19-2.md#b0)
+[Solution](clrs-sup-3-s-19-2.md#b0) · [Manual](clrs-sup-2-s-19-2.md#b0)
 
 <a id="b12"></a>
 

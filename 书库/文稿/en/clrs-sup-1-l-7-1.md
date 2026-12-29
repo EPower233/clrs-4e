@@ -2,6 +2,8 @@
 
 Source page 73 · [中文](../zh/clrs-sup-1-l-7-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-7.md#b0)
+
 <a id="b0"></a>
 
 > \[The treatment in the second and later editions differs from that of the first edition. We use a different partitioning method—known as “Lomuto partitioning”—in the second and third editions, rather than the “Hoare partitioning” used in the first edition. Using Lomuto partitioning helps simplify the analysis, which uses indicator random variables in the second edition.\]

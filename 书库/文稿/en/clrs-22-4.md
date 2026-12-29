@@ -2,6 +2,8 @@
 
 Source pages 812–820 · [中文](../zh/clrs-22-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-5.md#b0) · [Manual](clrs-sup-2-l-22-5.md#b0)
+
 参校 · 中文第 3 版 · 24.4 差分约束和最短路径 · 第 401 页
 
 <a id="b0"></a>
@@ -266,31 +268,31 @@ $$
 
 <strong>22.4-3</strong> Can any shortest-path weight from the new vertex <em>v</em><sub>0</sub> in a constraint graph be positive? Explain.
 
-[答案](clrs-sup-3-s-22-4-3.md#b0) · [手册](clrs-sup-2-s-22-4-3.md#b0)
+[Solution](clrs-sup-3-s-22-4-3.md#b0) · [Manual](clrs-sup-2-s-22-4-3.md#b0)
 
 <a id="b49"></a>
 
 <strong>22.4-4</strong> Express the single-pair shortest-path problem as a linear program.
 
-[答案](clrs-sup-3-s-22-4-4.md#b0) · [手册](clrs-sup-2-s-22-4-4.md#b0)
+[Solution](clrs-sup-3-s-22-4-4.md#b0) · [Manual](clrs-sup-2-s-22-4-4.md#b0)
 
 <a id="b50"></a>
 
 <strong>22.4-5</strong> Show how to modify the Bellman-Ford algorithm slightly so that when using it to solve a system of difference constraints with <em>m</em> inequalities on <em>n</em> unknowns, the running time is <em>O</em>(<em>nm</em>).
 
-[答案](clrs-sup-3-s-22-4-5.md#b0) · [手册](clrs-sup-2-s-22-4-5.md#b0)
+[Solution](clrs-sup-3-s-22-4-5.md#b0) · [Manual](clrs-sup-2-s-22-4-5.md#b0)
 
 <a id="b51"></a>
 
 <strong>22.4-6</strong> Consider adding <strong><em>equality constraints</em></strong> of the form <em>x</em><sub><em>i</em></sub> = <em>x</em><sub><em>j</em></sub> + <em>b</em><sub><em>k</em></sub> to a system of difference constraints. Show how to solve this variety of constraint system.
 
-[答案](clrs-sup-3-s-22-4-6.md#b0) · [手册](clrs-sup-2-s-22-4-6.md#b0)
+[Solution](clrs-sup-3-s-22-4-6.md#b0) · [Manual](clrs-sup-2-s-22-4-6.md#b0)
 
 <a id="b52"></a>
 
 <strong>22.4-7</strong> Show how to solve a system of difference constraints by a Bellman-Ford-like algorithm that runs on a constraint graph without the extra vertex <em>v</em><sub>0</sub>.
 
-[答案](clrs-sup-3-s-22-4-7.md#b0) · [手册](clrs-sup-2-s-22-4-7.md#b0)
+[Solution](clrs-sup-3-s-22-4-7.md#b0) · [Manual](clrs-sup-2-s-22-4-7.md#b0)
 
 <a id="b53"></a>
 
@@ -304,13 +306,13 @@ $$
 
 <strong>22.4-10</strong> Suppose that every row in the matrix <em>A</em> of a linear program <em>Ax</em> ≤ <em>b</em> corresponds to a difference constraint, a single-variable constraint of the form <em>x</em><sub><em>i</em></sub> ≤ <em>b</em><sub><em>k</em></sub>, or a single-variable constraint of the form −<em>x</em><sub><em>i</em></sub> ≤ <em>b</em><sub><em>k</em></sub>. Show how to adapt the Bellman-Ford algorithm to solve this variety of constraint system.
 
-[答案](clrs-sup-3-s-22-4-10.md#b0) · [手册](clrs-sup-2-s-22-4-10.md#b0)
+[Solution](clrs-sup-3-s-22-4-10.md#b0) · [Manual](clrs-sup-2-s-22-4-10.md#b0)
 
 <a id="b56"></a>
 
 <strong>22.4-11</strong> Give an efficient algorithm to solve a system <em>Ax</em> ≤ <em>b</em> of difference constraints when all of the elements of <em>b</em> are real-valued and all of the unknowns <em>x</em><sub><em>i</em></sub> must be integers.
 
-[答案](clrs-sup-3-s-22-4-11.md#b0) · [手册](clrs-sup-2-s-22-4-11.md#b0)
+[Solution](clrs-sup-3-s-22-4-11.md#b0) · [Manual](clrs-sup-2-s-22-4-11.md#b0)
 
 <a id="b57"></a>
 

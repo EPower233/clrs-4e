@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="356" viewBox="0 0 234 356" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">19.1 (a) · 四个连通分量</title>
+<desc id="desc">7 条无向边分别连接 a b c d、e f g 和 h i。顶点 j 是孤立点。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<path d="M117 62L117 90" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M192 62L192 90" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 62L42 90" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 178L97 178" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 42L97 42" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M192 130L192 158" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102.18 55.43L56.82 96.57" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="42" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="42" y="48.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="117" cy="42" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="117" y="48.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="42" cy="110" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="42" y="116.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="117" cy="110" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="117" y="116.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="192" cy="42" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="192" y="48.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="192" cy="110" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="192" y="116.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="192" cy="178" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="192" y="184.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">g</text>
+<circle cx="42" cy="178" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="42" y="184.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">h</text>
+<circle cx="117" cy="178" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="117" y="184.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">i</text>
+<circle cx="117" cy="246" r="20" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="117" y="252.82" text-anchor="middle" font-size="23" font-weight="500" fill="var(--ink)" class="math">j</text>
+<text x="117" y="329.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--sub)">(a)</text>
+</svg>

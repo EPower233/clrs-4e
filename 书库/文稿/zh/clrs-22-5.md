@@ -2,6 +2,8 @@
 
 原版第 820–829 页 · [English](../en/clrs-22-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-22-1.md#b72) · [手册](clrs-sup-2-l-22-1.md#b72)
+
 参校 · 中文第 3 版 · 24.5 最短路径性质的证明 · 第 405 页
 
 <a id="b0"></a>
@@ -68,7 +70,9 @@ $$
 
 <a id="b15"></a>
 
-<em>v</em>.<em>d</em> = <em>u</em>.<em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>) <br> ≥ δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>)（根据归纳假设）<br> ≥ δ(<em>s</em>, <em>v</em>)（根据三角不等式），
+$$
+\begin{aligned}v.d&=u.d+w(u,v)\\&\ge\delta(s,u)+w(u,v)&&\text{(根据归纳假设)}\\&\ge\delta(s,v)&&\text{(由三角不等式)},\end{aligned}
+$$
 
 <a id="b16"></a>
 
@@ -216,7 +220,7 @@ $$
 
 <a id="b47"></a>
 
-![Figure 22.9 Showing that a simple path in Gπ from source vertex s to vertex v is unique…](../../assets/clrs/i12415.jpg)
+![22.9 · 前驱子图中的两条候选路径](../../assets/art4/i12415-zh.svg)
 
 <a id="b48"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 465–466 · [中文](../zh/clrs-sup-2-l-19-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-19-1.md#b0)
+
 <a id="b0"></a>
 
 - `MAKE-SET`(x): make a new set S<sub>i</sub> = {x}, and add S<sub>i</sub> to 𝓢.

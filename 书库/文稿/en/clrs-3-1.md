@@ -2,6 +2,8 @@
 
 Source pages 86–91 · [中文](../zh/clrs-3-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-3-2.md#b0) · [Manual](clrs-sup-2-l-3-2.md#b0)
+
 参校 · 中文第 3 版 · 3.1 渐近记号 · 第 39 页
 
 <a id="b0"></a>
@@ -112,16 +114,16 @@ Because we have shown that INSERTION-SORT runs in <em>O</em>(<em>n</em><sup>2</s
 
 <strong>3.1-1</strong> Modify the lower-bound argument for insertion sort to handle input sizes that are not necessarily a multiple of 3.
 
-[答案](clrs-sup-3-s-3-1-1.md#b0) · [手册](clrs-sup-2-s-3-1-1.md#b0)
+[Solution](clrs-sup-3-s-3-1-1.md#b0) · [Manual](clrs-sup-2-s-3-1-1.md#b0)
 
 <a id="b24"></a>
 
 <strong>3.1-2</strong> Using reasoning similar to what we used for insertion sort, analyze the running time of the selection sort algorithm from [Exercise 2.2-2](clrs-2-2.md#b42).
 
-[答案](clrs-sup-3-s-3-1-2.md#b0) · [手册](clrs-sup-2-s-3-1-2.md#b0)
+[Solution](clrs-sup-3-s-3-1-2.md#b0) · [Manual](clrs-sup-2-s-3-1-2.md#b0)
 
 <a id="b25"></a>
 
 <strong>3.1-3</strong> Suppose that <em>α</em> is a fraction in the range 0 &lt; <em>α</em> &lt; 1. Show how to generalize the lower-bound argument for insertion sort to consider an input in which the <em>αn</em> largest values start in the first <em>αn</em> positions. What additional restriction do you need to put on <em>α</em>? What value of <em>α</em> maximizes the number of times that the <em>αn</em> largest values must pass through each of the middle (1 – 2<em>α</em>)<em>n</em> array positions?
 
-[答案](clrs-sup-3-s-3-1-3.md#b0) · [手册](clrs-sup-2-s-3-1-3.md#b0)
+[Solution](clrs-sup-3-s-3-1-3.md#b0) · [Manual](clrs-sup-2-s-3-1-3.md#b0)

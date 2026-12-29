@@ -2,6 +2,8 @@
 
 原版第 429–436 页 · [English](../en/clrs-12-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-12-4.md#b0) · [手册](clrs-sup-2-l-12-4.md#b0)
+
 参校 · 中文第 3 版 · 12.3 插入和删除 · 第 179 页
 
 <a id="b0"></a>
@@ -77,7 +79,7 @@ TREE-INSERT(T, z)
 
 <a id="b14"></a>
 
-![Figure 12.4 Deleting a node z, in blue, from a binary search tree. Node z may be the ro…](../../assets/clrs/i7041.jpg)
+![图 12.4 · 从二叉搜索树中删除结点](../../assets/art4/i7041-zh.svg)
 
 <a id="b15"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 870–876 · [中文](../zh/clrs-24-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-24-2.md#b0) · [Manual](clrs-sup-2-l-24-2.md#b0)
+
 参校 · 中文第 3 版 · 26.1 流网络 · 第 428 页
 
 <a id="b0"></a>
@@ -18,7 +20,7 @@ A <strong><em>flow network</em></strong> <em>G</em> = (<em>V</em>, <em>E</em>) i
 
 <a id="b3"></a>
 
-![Figure 24.1 (a) A flow network G = (V, E) for the Lucky Puck Company’s trucking problem…](../../assets/clrs/i13441.jpg)
+![Figure 24.1 · Shipping network and flow](../../assets/art4/i13441-en.svg)
 
 <a id="b4"></a>
 
@@ -82,7 +84,7 @@ A flow network can model the trucking problem shown in [Figure 24.1](clrs-24-1.m
 
 <a id="b18"></a>
 
-![Figure 24.2 Converting a network with antiparallel edges to an equivalent one with no](../../assets/clrs/i13452.jpg)
+![Figure 24.2 · Replacing antiparallel edges](../../assets/art4/i13452-en.svg)
 
 <a id="b19"></a>
 
@@ -128,25 +130,25 @@ The problem of determining a maximum flow in a network with multiple sources and
 
 <strong>24.1-1</strong> Show that splitting an edge in a flow network yields an equivalent network. More formally, suppose that flow network <em>G</em> contains edge (<em>u</em>, <em>v</em>), and define a new flow network <em>G</em>′ by creating a new vertex <em>x</em> and replacing (<em>u</em>, <em>v</em>) by new edges (<em>u</em>, <em>x</em>) and (<em>x</em>, <em>v</em>) with <em>c</em>(<em>u</em>, <em>x</em>) = <em>c</em>(<em>x</em>, <em>v</em>) = <em>c</em>(<em>u</em>, <em>v</em>). Show that a maximum flow in <em>G</em>′ has the same value as a maximum flow in <em>G</em>.
 
-[答案](clrs-sup-3-s-24-1-1.md#b0) · [手册](clrs-sup-2-s-24-1-1.md#b0)
+[Solution](clrs-sup-3-s-24-1-1.md#b0) · [Manual](clrs-sup-2-s-24-1-1.md#b0)
 
 <a id="b30"></a>
 
 <strong>24.1-2</strong> Extend the flow properties and definitions to the multiple-source, multiple-sink problem. Show that any flow in a multiple-source, multiple-sink flow network corresponds to a flow of identical value in the single-source, single-sink network obtained by adding a supersource and a supersink, and vice versa.
 
-[答案](clrs-sup-3-s-24-1-2.md#b0) · [手册](clrs-sup-2-s-24-1-2.md#b0)
+[Solution](clrs-sup-3-s-24-1-2.md#b0) · [Manual](clrs-sup-2-s-24-1-2.md#b0)
 
 <a id="b31"></a>
 
 <strong>24.1-3</strong> Suppose that a flow network <em>G</em> = (<em>V</em>, <em>E</em>) violates the assumption that the network contains a path <em>s</em> ⇝ <em>v</em> ⇝ <em>t</em> for all vertices <em>v</em> ∈ <em>V</em>. Let <em>u</em> be a vertex for which there is no path <em>s</em> ⇝ <em>u</em> ⇝ <em>t</em>. Show that there must exist a maximum flow <em>f</em> in <em>G</em> such that <em>f</em> (<em>u</em>, <em>v</em>) = <em>f</em> (<em>v</em>, <em>u</em>) = 0 for all vertices <em>v</em> ∈ <em>V</em>.
 
-[答案](clrs-sup-3-s-24-1-3.md#b0) · [手册](clrs-sup-2-s-24-1-3.md#b0)
+[Solution](clrs-sup-3-s-24-1-3.md#b0) · [Manual](clrs-sup-2-s-24-1-3.md#b0)
 
 <a id="b32"></a>
 
 <strong>24.1-4</strong> Let <em>f</em> be a flow in a network, and let <em>α</em> be a real number. The <strong><em>scalar flow product</em></strong>, denoted <em>αf</em>, is a function from <em>V</em> × <em>V</em> to ℝ defined by
 
-[答案](clrs-sup-3-s-24-1-4.md#b0) · [手册](clrs-sup-2-s-24-1-4.md#b0)
+[Solution](clrs-sup-3-s-24-1-4.md#b0) · [Manual](clrs-sup-2-s-24-1-4.md#b0)
 
 <a id="b33"></a>
 
@@ -162,16 +164,16 @@ Prove that the flows in a network form a <strong><em>convex set</em></strong>. T
 
 <strong>24.1-5</strong> State the maximum-flow problem as a linear-programming problem.
 
-[答案](clrs-sup-3-s-24-1-5.md#b0) · [手册](clrs-sup-2-s-24-1-5.md#b0)
+[Solution](clrs-sup-3-s-24-1-5.md#b0) · [Manual](clrs-sup-2-s-24-1-5.md#b0)
 
 <a id="b36"></a>
 
 <strong>24.1-6</strong> Professor Adam has two children who, unfortunately, dislike each other. The problem is so severe that not only do they refuse to walk to school together, but in fact each one refuses to walk on any block that the other child has stepped on that day. The children have no problem with their paths crossing at a corner. Fortunately both the professor’s house and the school are on corners, but beyond that he is not sure if it is going to be possible to send both of his children to the same school. The professor has a map of his town. Show how to formulate the problem of determining whether both his children can go to the same school as a maximum-flow problem.
 
-[答案](clrs-sup-3-s-24-1-6.md#b0) · [手册](clrs-sup-2-s-24-1-6.md#b0)
+[Solution](clrs-sup-3-s-24-1-6.md#b0) · [Manual](clrs-sup-2-s-24-1-6.md#b0)
 
 <a id="b37"></a>
 
 <strong>24.1-7</strong> Suppose that, in addition to edge capacities, a flow network has <strong><em>vertex capacities</em></strong>. That is each vertex <em>v</em> has a limit <em>l</em>(<em>v</em>) on how much flow can pass through <em>v</em>. Show how to transform a flow network <em>G</em> = (<em>V</em>, <em>E</em>) with vertex capacities into an equivalent flow network <em>G</em>′ = (<em>V</em>′, <em>E</em>′) without vertex capacities, such that a maximum flow in <em>G</em>′ has the same value as a maximum flow in <em>G</em>. How many vertices and edges does <em>G</em>′ have?
 
-[答案](clrs-sup-3-s-24-1-7.md#b0) · [手册](clrs-sup-2-s-24-1-7.md#b0)
+[Solution](clrs-sup-3-s-24-1-7.md#b0) · [Manual](clrs-sup-2-s-24-1-7.md#b0)

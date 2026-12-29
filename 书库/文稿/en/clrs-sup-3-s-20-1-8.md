@@ -2,6 +2,8 @@
 
 Source page 281 · [中文](../zh/clrs-sup-3-s-20-1-8.md) · [目录](../目录.md)
 
+[Question](clrs-20-1.md#b28)
+
 <a id="b0"></a>
 
 By [Theorems 11.1](clrs-11-2.md#b33) and [11.2](clrs-11-2.md#b37), the expected search time is Θ(1 + α), where α is the load factor of the hash table. If α is a constant, then so is the expected search time.

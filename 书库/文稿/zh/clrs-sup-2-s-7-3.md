@@ -2,6 +2,8 @@
 
 原版第 166–167 页 · [English](../en/clrs-sup-2-s-7-3.md) · [目录](../目录.md)
 
+[原题](clrs-7-problems.md#b21)
+
 <a id="b0"></a>
 
 a. 对任意给定的元素，`RANDOMIZED-PARTITION` 将它放到主元位置 A\[r\] 的概率为 1/n。由于假设各元素互不相同，第 i 小的元素被选为主元的概率为 1/n。因此，Pr {X<sub>i</sub>} = E \[X<sub>i</sub>\] = 1/n。

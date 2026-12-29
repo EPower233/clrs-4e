@@ -2,15 +2,11 @@
 
 原版第 11 页 · [English](../en/clrs-sup-3-s-2-1-2.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[原题](clrs-2-1.md#b46)
 
-> <strong>循环不变式：</strong> 在 <strong>for</strong> 循环的每次迭代 i 开始时，sum =
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-$$
-A[1] + A[2] + \cdots  + A[i - 1] .
-$$
+> <strong>循环不变式：</strong> 在 <strong>for</strong> 循环的每次迭代 i 开始时，$\mathit{sum}=A[1]+A[2]+\cdots+A[i-1]$。
 
 <a id="b2"></a>
 

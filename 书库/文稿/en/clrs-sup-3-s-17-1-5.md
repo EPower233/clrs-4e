@@ -2,6 +2,8 @@
 
 Source page 251 · [中文](../zh/clrs-sup-3-s-17-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-17-1.md#b42)
+
 <a id="b0"></a>
 
 Given an element x in an n-node order-statistic tree T and a natural number i, the following procedure retrieves the ith successor of x in the linear order of T:

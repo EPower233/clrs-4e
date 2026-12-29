@@ -2,6 +2,8 @@
 
 Source pages 603–608 · [中文](../zh/clrs-sup-2-l-24-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-24-2.md#b0)
+
 <a id="b0"></a>
 
 ### Residual network
@@ -194,15 +196,9 @@ The following are equivalent:
 
 (2) ⇒ (3): Suppose G<sub>f</sub> has no augmenting path. Define
 
-<a id="b46"></a>
+<a id="b46"></a><a id="b47"></a>
 
-S = {v ∈ V: there exists a path s ⇝ v in G<sub>f</sub>},
-
-<a id="b47"></a>
-
-$$
-T = V - S.
-$$
+S = {v ∈ V: there exists a path s ⇝ v in G<sub>f</sub>}, $T = V - S$.
 
 <a id="b48"></a>
 
@@ -425,15 +421,9 @@ Edmonds-Karp performs O(VE) augmentations.
 
 Will show that each of the |E| edges can become critical ≤ |V | /2 times.
 
-<a id="b97"></a>
+<a id="b97"></a><a id="b98"></a>
 
-Consider u, v ∈ V such that either (u, v) ∈ E or (v, u) ∈ E. Since augmenting paths are shortest paths, when (u, v) becomes critical the first time, δ<sub>f</sub>(s, v) =
-
-<a id="b98"></a>
-
-$$
-δ_{f}(s,\allowbreak  u) + 1 .
-$$
+Consider u, v ∈ V such that either (u, v) ∈ E or (v, u) ∈ E. Since augmenting paths are shortest paths, when (u, v) becomes critical the first time, $\delta_f(s,v)=\delta_f(s,u)+1$.
 
 <a id="b99"></a>
 

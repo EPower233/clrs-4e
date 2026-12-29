@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="778" height="434" viewBox="0 0 778 434" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">直接寻址表</title>
+<desc id="desc">键 2、3、5、8 所在的槽分别指向含键及卫星数据的记录，其余六个槽为 NIL。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m8sub" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="var(--sub)"/></marker><marker id="m8ink" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="var(--ink)"/></marker></defs>
+<style>
+    text.formula{font-family:"Cambria Math","Times New Roman","Noto Sans CJK SC",serif}
+    svg{--tan:#f6dfbf;--orange:#ed8d32;--red:#b92536;--ivory:#fff}
+    @media(prefers-color-scheme:dark){svg{--tan:#533e29;--orange:#ffa245;--red:#d03848}}
+    </style>
+<ellipse cx="196" cy="220" rx="172" ry="170" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="196" y="86.82" text-anchor="middle" font-size="23" font-weight="400" fill="var(--ink)" class="formula">𝑈</text>
+<text x="196" y="110.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">（键的全域）</text>
+<ellipse cx="196" cy="277" rx="140" ry="85" fill="var(--tan)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="109" y="252.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="formula">𝐾</text>
+<text x="109" y="290.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">（实际键）</text>
+<circle cx="176" cy="141" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="162" y="148.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">0</text>
+<circle cx="310" cy="147" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="296" y="154.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">6</text>
+<circle cx="263" cy="172" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="249" y="179.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">7</text>
+<circle cx="104" cy="157" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="90" y="164.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">9</text>
+<circle cx="143" cy="188" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="129" y="195.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">4</text>
+<circle cx="64" cy="199" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="50" y="206.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">1</text>
+<text x="490" y="38.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="formula">𝑇</text>
+<rect x="455" y="51" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 79L499 59" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="87" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 115L499 95" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="123" width="70" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.6"/>
+<rect x="455" y="159" width="70" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.6"/>
+<rect x="455" y="195" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 223L499 203" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="231" width="70" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.6"/>
+<rect x="455" y="267" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 295L499 275" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="303" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 331L499 311" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="339" width="70" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.6"/>
+<rect x="455" y="375" width="70" height="36" rx="0" fill="var(--azure)" stroke="var(--sub)" stroke-width="1.6"/>
+<path d="M481 403L499 383" fill="none" stroke="var(--sub)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="538" y="64.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">0</text>
+<text x="538" y="100.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">1</text>
+<text x="538" y="136.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">2</text>
+<text x="538" y="172.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">3</text>
+<text x="538" y="208.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">4</text>
+<text x="538" y="244.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">5</text>
+<text x="538" y="280.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">6</text>
+<text x="538" y="316.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">7</text>
+<text x="538" y="352.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">8</text>
+<text x="538" y="388.76" text-anchor="start" font-size="14" font-weight="400" fill="var(--sub)">9</text>
+<path d="M193.63 247.12L444.81 145.14" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<circle cx="189" cy="249" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="175" y="256.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">2</text>
+<path d="M490 141L615 141" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8ink)"/>
+<g data-label="1">
+<rect x="626" y="123" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<text x="644.5" y="147.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">2</text>
+</g>
+<rect x="663" y="123" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<path d="M229.58 275.99L444.93 181.42" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<circle cx="225" cy="278" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="211" y="285.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">3</text>
+<path d="M490 177L615 177" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8ink)"/>
+<g data-label="1">
+<rect x="626" y="159" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<text x="644.5" y="183.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">3</text>
+</g>
+<rect x="663" y="159" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<path d="M181.9 304.01L444.22 251.17" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<circle cx="177" cy="305" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="163" y="312.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">5</text>
+<path d="M490 249L615 249" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8ink)"/>
+<g data-label="1">
+<rect x="626" y="231" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<text x="644.5" y="255.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">5</text>
+</g>
+<rect x="663" y="231" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<path d="M251.97 334.55L444.07 355.79" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<circle cx="247" cy="334" r="4" fill="var(--ink)" stroke="none" stroke-width="1.45"/>
+<text x="233" y="341.12" text-anchor="end" font-size="18" font-weight="400" fill="var(--ink)" class="formula">8</text>
+<path d="M490 357L615 357" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8ink)"/>
+<g data-label="1">
+<rect x="626" y="339" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<text x="644.5" y="363.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">8</text>
+</g>
+<rect x="663" y="339" width="37" height="36" rx="0" fill="var(--tan)" stroke="var(--sub)" stroke-width="1.45"/>
+<text x="616" y="85.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">键</text>
+<path d="M616 98L644 118" fill="none" stroke="var(--sub)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="712" y="85.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)">卫星数据</text>
+<path d="M712 98L681 118" fill="none" stroke="var(--sub)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

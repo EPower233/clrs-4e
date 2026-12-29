@@ -2,6 +2,8 @@
 
 Source page 378 · [中文](../zh/clrs-sup-3-s-25-1.md) · [目录](../目录.md)
 
+[Question](clrs-25-problems.md#b0)
+
 <a id="b0"></a>
 
 Solution to part (c).

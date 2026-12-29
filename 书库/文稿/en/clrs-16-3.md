@@ -2,6 +2,8 @@
 
 Source pages 603–608 · [中文](../zh/clrs-16-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-16-4.md#b0) · [Manual](clrs-sup-2-l-16-4.md#b0)
+
 参校 · 中文第 3 版 · 17.3 势能法 · 第 276 页
 
 <a id="b0"></a>
@@ -174,37 +176,37 @@ In particular, <em>b</em><sub>0</sub> ≤ <em>k</em> means that as long as <em>k
 
 <strong>16.3-1</strong> Suppose you have a potential function Φ such that Φ(<em>D</em><sub><em>i</em></sub>) ≥ Φ(<em>D</em><sub>0</sub>) for all <em>i</em>, but Φ(<em>D</em><sub>0</sub>) ≠ 0. Show that there exists a potential function Φ′ such that Φ′(<em>D</em><sub>0</sub>) = 0, Φ′(<em>D</em><sub><em>i</em></sub>) ≥ 0 for all <em>i</em> ≥ 1, and the amortized costs using Φ′ are the same as the amortized costs using Φ.
 
-[答案](clrs-sup-3-s-16-3-1.md#b0) · [手册](clrs-sup-2-s-16-3-1.md#b0)
+[Solution](clrs-sup-3-s-16-3-1.md#b0) · [Manual](clrs-sup-2-s-16-3-1.md#b0)
 
 <a id="b37"></a>
 
 <strong>16.3-2</strong> Redo [Exercise 16.1-3](clrs-16-1.md#b27) using a potential method of analysis.
 
-[答案](clrs-sup-3-s-16-3-2.md#b0) · [手册](clrs-sup-2-s-16-3-2.md#b0)
+[Solution](clrs-sup-3-s-16-3-2.md#b0) · [Manual](clrs-sup-2-s-16-3-2.md#b0)
 
 <a id="b38"></a>
 
 <strong>16.3-3</strong> Consider an ordinary binary min-heap data structure supporting the instructions INSERT and EXTRACT-MIN that, when there are <em>n</em> items in the heap, implements each operation in <em>O</em>(lg <em>n</em>) worst-case time. Give a potential function Φ such that the amortized cost of INSERT is <em>O</em>(lg <em>n</em>) and the amortized cost of EXTRACT-MIN is <em>O</em>(1), and show that your potential function yields these amortized time bounds. Note that in the analysis, <em>n</em> is the number of items currently in the heap, and you do not know a bound on the maximum number of items that can ever be stored in the heap.
 
-[答案](clrs-sup-3-s-16-3-3.md#b0) · [手册](clrs-sup-2-s-16-3-3.md#b0)
+[Solution](clrs-sup-3-s-16-3-3.md#b0) · [Manual](clrs-sup-2-s-16-3-3.md#b0)
 
 <a id="b39"></a>
 
 <strong>16.3-4</strong> What is the total cost of executing <em>n</em> of the stack operations PUSH, POP, and MULTIPOP, assuming that the stack begins with <em>s</em><sub>0</sub> objects and finishes with <em>s</em><sub><em>n</em></sub> objects?
 
-[答案](clrs-sup-3-s-16-3-4.md#b0) · [手册](clrs-sup-2-s-16-3-4.md#b0)
+[Solution](clrs-sup-3-s-16-3-4.md#b0) · [Manual](clrs-sup-2-s-16-3-4.md#b0)
 
 <a id="b40"></a>
 
 <strong>16.3-5</strong> Show how to implement a queue with two ordinary stacks ([Exercise 10.1-7](clrs-10-1.md#b43)) so that the amortized cost of each ENQUEUE and each DEQUEUE operation is <em>O</em>(1).
 
-[答案](clrs-sup-3-s-16-3-5.md#b0) · [手册](clrs-sup-2-s-16-3-5.md#b0)
+[Solution](clrs-sup-3-s-16-3-5.md#b0) · [Manual](clrs-sup-2-s-16-3-5.md#b0)
 
 <a id="b41"></a>
 
 <strong>16.3-6</strong> Design a data structure to support the following two operations for a dynamic multiset <em>S</em> of integers, which allows duplicate values:
 
-[答案](clrs-sup-3-s-16-3-6.md#b0) · [手册](clrs-sup-2-s-16-3-6.md#b0)
+[Solution](clrs-sup-3-s-16-3-6.md#b0) · [Manual](clrs-sup-2-s-16-3-6.md#b0)
 
 <a id="b42"></a>
 

@@ -1,14 +1,22 @@
 
 'use strict'
 const by=id=>document.getElementById(id), $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s))
-const shelf=window.SHELF, routes=shelf.routes, doc=shelf.docs, table=new Map(routes.map((s,i)=>[s.id,Object.assign(s,{i})]))
+const shelf=window.SHELF||{routes:[],docs:{}}, routes=shelf.routes, doc=shelf.docs, table=new Map(routes.map((s,i)=>[s.id,Object.assign(s,{i})]))
 let menu,contents,toc,outline,modal,media,outlineHome
 // Separate project sites share their GitHub Pages origin. Keep both HTML
 // entry points in the same directory on one key and preserve offline data.
 const settingsName='epower:cs-library:1'+(location.protocol==='file:'?'':':'+new URL('.',location.href).pathname)
-const defaults={mode:'zh',size:17,leading:1.86,face:'sans',width:'standard',tone:'day',nav:true,margin:true,spots:{},recent:{},marks:{},last:null,zoom:1}
+const defaults={mode:'zh',size:17,leading:1.86,face:'sans',width:'standard',tone:'day',lightTone:'day',nav:true,margin:true,spots:{},recent:{},marks:{},last:null,zoom:1}
 let opts={...defaults}
-try {Object.assign(opts,JSON.parse(localStorage.getItem(settingsName)||'{}'))}catch(e){}
+try {
+ const saved=JSON.parse(localStorage.getItem(settingsName)||'{}')
+ if(!saved.tone&&matchMedia('(prefers-color-scheme: dark)').matches)opts.tone='dark'
+ Object.assign(opts,saved)
+}catch(e){}
+// A light sheet and the header's day/night switch are independent.
+if(opts.tone==='cream')opts.lightTone='cream'
+if(opts.lightTone!=='cream')opts.lightTone='day'
+if(document.documentElement.dataset.tone)opts.tone=document.documentElement.dataset.tone
 if(!opts.pressVersion){
  if(opts.size===18&&opts.leading===1.85&&opts.face==='serif'){
   opts.size=defaults.size;opts.leading=defaults.leading;opts.face='sans'
@@ -24,20 +32,28 @@ if(opts.pressVersion===2){
  if(opts.leading===1.85)opts.leading=1.86
  opts.pressVersion=3
 }
+if(opts.pressVersion===3){
+ if(opts.leading===2.08)opts.leading=2.12
+ opts.pressVersion=4
+}
+for(const field of ['spots','marks','recent'])if(!opts[field]||typeof opts[field]!=='object'||Array.isArray(opts[field]))opts[field]={}
+const notes=routes.length&&typeof readingState==='function'&&readingState(settingsName,'clrs',table,opts,externalChange)
 let memoryWarning=false
-function save(){try{localStorage.setItem(settingsName,JSON.stringify(opts))}catch(e){if(!memoryWarning){memoryWarning=true;toast('此浏览器暂不允许保存本地阅读记录')}}}
+function save(position=false){
+ const ok=notes.persist(opts,position)
+ if(!ok&&!memoryWarning){memoryWarning=true;toast('浏览器无法保存，当前设置和进度只在本页有效')}
+ return ok
+}
 const safe=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const text=x=>{let t=document.createElement('template');t.innerHTML=x;return t.content.textContent.trim()}
 const plain=x=>(x||'').replace(/<[^>]*>/g,'').replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&nbsp;',' ').trim()
 const books={
-clrs:{d:0,name:'算法导论',title:'Introduction to Algorithms',edition:'第 4 版',author:'Cormen · Leiserson · Rivest · Stein',code:'CLRS',first:'clrs-1',chapters:35,extras:'讲义、教师手册与习题解答',sample:'clrs-2-1',topic:'插入排序'},
-dm:{d:25,name:'离散数学及其应用',title:'Discrete Mathematics and Its Applications',edition:'第 8 版',author:'Kenneth H. Rosen',code:'ROSEN',first:'dm-1-intro',chapters:13,extras:'教师指南、样卷与题库',sample:'dm-1-1',topic:'命题逻辑'},
-net:{d:26,name:'计算机网络',title:'Computer Networking: A Top-Down Approach',edition:'第 9 版',author:'James F. Kurose · Keith W. Ross',code:'K & R',first:'net-1',chapters:8,extras:'自顶向下方法',sample:'net-1-1',topic:'什么是因特网？'}}
+clrs:{d:0,name:'算法导论',title:'Introduction to Algorithms',edition:'第 4 版',author:'Cormen · Leiserson · Rivest · Stein',code:'CLRS',first:'clrs-1',chapters:35,extras:'讲义、教师手册与习题解答',sample:'clrs-2-1',topic:'插入排序'},}
 for(const [k,b] of Object.entries(books))if(!doc[b.d])delete books[k]
 const family=k=>k.split('-')[0]
-const bucket=d=>({0:'clrs',1:'lecture',2:'manual',3:'solution',25:'dm',26:'net'}[d]||'guide')
-const parts={clrs:['教材','Textbook'],lecture:['讲义','Lecture Notes'],manual:['教师手册','Instructor’s Manual'],solution:['习题解答','Solutions'],dm:['教材','Textbook'],guide:['教师资源','Instructor’s Guide'],net:['教材','Textbook']}
-const sub={clrs:['clrs','lecture','manual','solution'],dm:['dm','guide'],net:['net']}
+const bucket=d=>({0:'clrs',1:'lecture',2:'manual',3:'solution'}[d])
+const parts={clrs:['教材','Textbook'],lecture:['讲义','Lecture Notes'],manual:['教师手册','Instructor’s Manual'],solution:['习题解答','Solutions']}
+const sub={clrs:['clrs','lecture','manual','solution']}
 const sections={},order={}
 for(let s of routes){
  const key=bucket(s.d);(sections[key]??=[]).push(s);order[s.id]=sections[key].length-1
@@ -92,31 +108,49 @@ async function fetchSection(sid){
 function toast(s){clearTimeout(toastTime);by('hint').textContent=s;by('hint').classList.add('show');toastTime=setTimeout(()=>by('hint').classList.remove('show'),2400)}
 window.addEventListener('vp-appearance',({detail})=>{
  if((opts.tone==='dark')===detail)return
- opts.tone=detail?'dark':'day'
+ opts.tone=detail?'dark':opts.lightTone
  document.documentElement.dataset.tone=opts.tone
  save()
+ if(booted&&modal.open&&modal.classList.contains('book-type'))showPrefs()
 })
 function apply(){
  if(window.bookAppearance)window.bookAppearance(opts.tone==='dark')
  const r=document.documentElement;r.dataset.tone=opts.tone;r.dataset.face=opts.face;r.dataset.width=opts.width;r.dataset.mode=opts.mode
- r.style.setProperty('--size',opts.size+'px');r.style.setProperty('--lh',opts.leading)
+ r.style.setProperty('--adjust',(opts.size-17)+'px')
+ r.style.setProperty('--leading',opts.leading)
+ r.dataset.spacing=opts.leading===1.86?'standard':'custom'
  document.body.classList.toggle('folded',!opts.nav)
  document.body.classList.toggle('notes',opts.margin)
+}
+function readingButtons(local=false){
+ const cls=local?'local-aa':'open-settings'
+ return `<button type="button" class="all-marks book-mark-toggle ${cls}" data-act="marks" aria-label="书签与笔记" title="书签与笔记" aria-haspopup="dialog">${ic('mark',18)}</button>
+ <button type="button" class="reading-aa book-type-toggle ${cls}" data-act="prefs" title="阅读设置" aria-label="阅读设置" aria-haspopup="dialog">Aa</button>`
 }
 function head(s){
  const key=s?family(s.k):activeShelf
  const b=books[key]
  const t=by('vp-book-title')
- t.textContent=s?b.name+'（'+b.edition+'）':solo?books[solo].name:'双语书架'
+ t.textContent=s?b.name:solo?books[solo].name:'双语书架'
+ if(s){
+  const small=document.createElement('span')
+  small.className='edition'
+  small.textContent='（'+b.edition+'）'
+  t.append(small)
+ }
  t.parentElement.setAttribute('title','回到书架')
- t.parentElement.setAttribute('aria-label',s?b.name+' · 回到书架':'双语书架')
- by('vp-find').innerHTML=`<button class="find" data-act="search" title="搜索书架  Ctrl K" aria-label="搜索">${ic('search',16)}<span>搜索</span><kbd>Ctrl K</kbd></button>`
- menu.innerHTML=`<div class="bar-in">
- ${s?`<div class="bilingual-switcher mode">${['zh','en','bi'].map((x,i)=>`<button type="button" data-act="mode:${x}" class="bilingual-btn ${opts.mode===x?'active chosen':''}" aria-pressed="${opts.mode===x}">${['中文','English','中英对照'][i]}</button>`).join('')}</div>
- ${shelf.noRaw?'':`<button class="original" title="打开当前原书页" data-act="source">${ic('file',16)}<span id="current-page">${s.p}</span></button>`}`:''}
- ${btn('marks','mark','书签与笔记','all-marks')}
- ${s?'<button type="button" class="ic open-settings reading-aa" data-act="prefs" title="阅读设置" aria-label="阅读设置">Aa</button>':btn('about','info','版本说明','open-settings')}
- </div>`
+ t.parentElement.setAttribute('aria-label',s?b.name+' · 回到首页':solo?books[solo].name+' · 首页':'双语书架')
+ const languages=['中文','English','中英对照'],modes=['zh','en','bi']
+ const shortcut=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ K':'Ctrl K'
+ by('vp-find').innerHTML=`${s?btn('nav','menu','展开目录','reopen-toc','aria-controls="toc"'):''}<button class="find book-search-trigger" data-act="search" title="搜索全书  ${shortcut}" aria-haspopup="dialog" aria-label="搜索全书">${ic('search',16)}<span>搜索全书</span><kbd>${shortcut}</kbd></button>
+ ${!s?'':`<div role="group" aria-label="正文语言" class="bilingual-switcher mode">${modes.map((x,i)=>`<button type="button" data-act="mode:${x}" class="bilingual-btn ${opts.mode===x?'active chosen':''}" aria-pressed="${opts.mode===x}">${languages[i]}</button>`).join('')}</div>
+ <label class="language-menu"><span>${['中文','EN','对照'][modes.indexOf(opts.mode)]}</span>${ic('down',13)}
+ <select aria-label="正文语言">${modes.map((x,i)=>`<option value="${x}" ${opts.mode===x?'selected':''}>${languages[i]}</option>`).join('')}</select></label>`}`
+ const selector=$('.language-menu select')
+ if(selector)selector.onchange=()=>{act('mode:'+selector.value,selector);$('.language-menu select')?.focus({preventScroll:true})}
+ // Keep the opener mounted while the reader changes language or paper.
+ // A native dialog returns focus to this exact element on Escape.
+ if(!s||!shelf.noRaw||!menu.firstElementChild)menu.innerHTML=s?`<div class="bar-in">${shelf.noRaw?'':`<button class="original" title="打开当前原书页" data-act="source">${ic('file',16)}<span id="current-page">${s.p}</span></button>`}${readingButtons()}</div>`:''
  const vp=$('.vp-doc,.shelf-doc')
  if(vp){vp.classList.toggle('vp-doc',!!s);vp.classList.toggle('shelf-doc',!s)}
  if(window.bookRoute)window.bookRoute(s?s.id:'home')
@@ -132,12 +166,12 @@ function bookHome(k){
   if(!s||!vols.includes(bucket(s.d))||(vol&&bucket(s.d)!==vol))return null
   return {s,vol:bucket(s.d),href:jump(s.id,Number.isSafeInteger(spot.i)&&spot.i>=0?spot.i:null)}
  }
- const last=saved(opts.recent[k])||saved(opts.spots[k],k)
+ const last=saved(opts.recent[k])||saved(opts.last)||saved(opts.spots[k],k)
  const primary=last?.href||jump(b.first)
  document.title=b.name+' · '+b.edition+' · 中英双语'
  head(null)
 
- // The textbook's first level is parts in CLRS and chapters in Networking.
+ // Parts contain the chapter links. The original part introductions remain readable.
  const byPart=main.some(s=>s.id.startsWith(k+'-part-'))
  const outline=[]
  for(const s of main){
@@ -162,7 +196,7 @@ function bookHome(k){
  const refs=['preface','acknowledgments','contents','bibliography','index'].map(id=>table.get(k+'-'+id)).filter(Boolean)
  function volume(v){
   const prev=saved(opts.spots[v],v)
-  return `<div>
+  return `<div data-volume="${v}">
    <a href="#book/${k}/${v}" aria-label="${parts[v][0]}目录">${parts[v][0]}${ic('right',14)}</a>
    ${prev?`<a data-resume href="${prev.href}" title="${safe(prev.s.t)}" aria-label="续读${parts[v][0]}，${safe(prev.s.t)}">续读 · ${safe(prev.s.t)}</a>`:`<span>${sections[v].length} 项</span>`}
   </div>`
@@ -173,7 +207,7 @@ function bookHome(k){
    <a class="edition-cover" href="#book/${k}" aria-label="打开目录">${markLogo(k)}</a>
    <div class="folio-byline">
     <div>${b.edition} · 中英双语</div>
-    <h1>${b.name}${k==='net'?'<small>自顶向下方法</small>':''}</h1>
+    <h1>${b.name}</h1>
     <p lang="en">${b.title}</p>
     <span lang="en">${b.author.split(' · ').map(safe).join(' ·&nbsp;')}</span>
    </div>
@@ -181,7 +215,7 @@ function bookHome(k){
     <a class="start" ${last?'data-resume':''} href="${primary}">${last?'继续阅读':'开始阅读'} ${ic('go',16)}</a>
     <a class="tocbtn" href="#book/${k}">${ic('list',16)} 全书目录</a>
    </div>
-   ${last?`<a class="last-read" data-resume href="${primary}">上次读到 · ${parts[last.vol][0]} · ${safe(last.s.t)}</a>`:''}
+   <div class="home-progress">${homeProgress()}</div>
   </header>
   <div class="folio-index">
    <nav aria-label="教材导览">
@@ -197,7 +231,7 @@ function bookHome(k){
    </nav>
    ${vols.length>1?`<nav class="folio-extras" aria-label="分册目录"><h2>配套资料</h2>${vols.filter(v=>v!==k).map(volume).join('')}</nav>`:''}
   </div>
-  <footer class="shelf-foot"><button data-act="marks">${ic('mark',16)} 书签与笔记</button><div class="record-nav"><button data-act="about">版本说明</button><a href="校对记录.html">校对记录 ${ic('right',14)}</a></div></footer>
+  <footer class="shelf-foot"><button data-act="marks">${ic('mark',16)} 书签与笔记</button><div class="record-nav"><a href="书库/静态/index.html">无脚本版</a><button data-act="about">版本说明</button><a href="校对记录.html">校对记录 ${ic('right',14)}</a></div></footer>
  </main>`
  for(const button of $$('.guide-entry button',contents)){
   button.onclick=()=>{
@@ -225,7 +259,7 @@ function shelfView(){
     ${prev?`<a class="last-read" href="${jump(prev.id,spot.i)}">${safe(prev.t)}</a>`:''}
   </article>`
  }).join('')}</div>
- <footer class="shelf-foot"><span>${ic('book',17)} 英文原版与中文新译</span><div class="record-nav"><button data-act="about">版本说明</button><a href="校对记录.html">校对记录 ${ic('right',14)}</a></div></footer></div>`
+ <footer class="shelf-foot"><span>${ic('book',17)} 英文原版与中文新译</span><div class="record-nav"><a href="书库/静态/index.html">无脚本版</a><button data-act="about">版本说明</button><a href="校对记录.html">校对记录 ${ic('right',14)}</a></div></footer></div>`
 }
 
 
@@ -247,12 +281,11 @@ function bookView(key,vol){
  <a href="#home" class="back">${ic('back',16)} ${solo?'返回首页':'全部书籍'}</a>
  <div class="book-intro">${markLogo(key)}
  <div class="intro-copy"><div class="kicker">${b.edition} &nbsp; / &nbsp; ${b.chapters} 章</div>
- <h1>${b.name}${key==='net'?'<small>自顶向下方法</small>':''}</h1><p>${b.title}</p>
+ <h1>${b.name}</h1><p>${b.title}</p>
  <div class="author">${b.author}</div>
  <div class="intro-actions"><a href="${prev?jump(prev.id,spot.i):jump(vol===key?b.first:sections[vol][0].id)}" class="start">${prev?'继续阅读':'开始阅读'} ${ic('go',16)}</a>
  ${shelf.noRaw?'':`<button data-act="page:${sections[vol][0].d}:1">${ic('file',17)} 原书逐页浏览</button>`}</div>
  </div></div>
- ${key==='net'?`<div class="edition-note">${ic('info',17)}<span>${shelf.noRaw?'这份第 9 版底本有局部数字、公式及部分配套材料缺失。正文已校补 ${Object.keys(shelf.gaps||{}).length.toLocaleString("en-US")} 处，无法确证处以 <b>〔…〕</b> 保留原貌。':'这份第 9 版原件有数字、公式及部分章节缺失。点正文中的 <b>〔…〕</b> 可核对原页，有下划线的校补内容可查看出处。'}<button data-act="about">查看说明</button></span></div>`:''}
  <div class="volume-tabs">${sub[key].map(k=>`<a href="#book/${key}/${k}" class="${vol===k?'on':''}">${parts[k][0]}</a>`).join('')}<div class="push"></div><button data-act="expandGroups">展开全部</button></div>
  <div class="directory">${groups.map((g,i)=>`<details class="ch" ${!i||g.ss.some(s=>s.id===prev?.id)?'open':''}>
  <summary>${ic('right',16)}<span>${safe(g.name)}</span><em>${g.ss.length}</em></summary>
@@ -268,7 +301,10 @@ function navPanel(s){
  const here=$('[aria-current]',toc),sc=$('.tree',toc)
  if(here){
    const outer=toc.closest('.VPSidebar')||sc
-   outer.scrollTop=Math.max(0,outer.scrollTop+here.getBoundingClientRect().top-outer.getBoundingClientRect().top-outer.clientHeight*.34)
+   const place=here.getBoundingClientRect(),rail=outer.getBoundingClientRect()
+   const fromTop=outer.scrollTop+place.top-rail.top
+   if(fromTop+place.height<outer.clientHeight-44)outer.scrollTop=0
+   else if(place.top<rail.top+76||place.bottom>rail.bottom-38)outer.scrollTop=Math.max(0,fromTop-outer.clientHeight*.38)
  }
 }
 // CLRS uses separate identifiers for section exercises and end-of-chapter problems.
@@ -335,27 +371,122 @@ function taskName(b,i){
  if(b.k==='figure')return b.e.match(/alt="([^"]+)"/)?.[1]||'图'
  return (b.titleMath||plain((opts.mode==='en'?b.e:b.z)||b.e)).slice(0,78)
 }
+// The quick guide follows numbered content, including figures expressed as
+// editable code, equations or tables. Hash targets remain the published IDs.
+const destinations=window.BOOK_GUIDE||{}
+const questionIndex=window.BOOK_QUESTIONS||{}
+function lookupNumber(value,preferred='s'){
+ const q=value.normalize('NFKC').trim().replace(/\s+/g,'').toLowerCase()
+ const m=q.match(/^(fig(?:ure)?\.?|图|§|第|附录|sec(?:tion)?\.?|chapter)?((?:\d+|[a-d])(?:\.\d+)*)(?:[章节])?$/)
+ if(!m)return
+ const kind=!m[1]?preferred:/^(?:f|图)/.test(m[1])?'fig':'s'
+ const num=m[2].replaceAll('.','-')
+ return destinations[kind+'-'+num]||(!m[1]?destinations['fig-'+num]:null)
+}
+function numberedGuide(s,items){
+ const host=$('.plate-guide',outline),en=opts.mode==='en'
+ const per=15
+ const t=(zh,english)=>en?english:zh
+ const prompt=t('输入图号','Figure number')
+ const example=items[0].n
+ host.innerHTML=`<div class="guide-title">${t('插图速查','Figures')}<small>${items.length}${t(' 项','')}</small></div>
+ <form><input aria-label="${prompt}" placeholder="${t('例','e.g.')} ${example}" maxlength="48" autocomplete="off"><button type="submit">${t('跳转','Go')}</button></form>
+ <div class="guide-msg" role="status"></div><div class="guide-grid"></div>
+ <div class="guide-pages" ${items.length<=per?'hidden':''}>${btn('earlier','left',t('上一组','Previous group'))}<span aria-live="polite"></span>${btn('later','right',t('下一组','Next group'))}</div>`
+ const grid=$('.guide-grid',host),input=$('input',host),note=$('.guide-msg',host)
+ const prev=$('[data-act=earlier]',host),next=$('[data-act=later]',host)
+ let page=0,active=-1,last=-1
+ function mark(){
+  for(const a of grid.children){
+   if(+a.dataset.anchor===active)a.setAttribute('aria-current','location')
+   else a.removeAttribute('aria-current')
+  }
+ }
+ function draw(){
+  const from=page*per,part=items.slice(from,from+per)
+  grid.innerHTML=part.map(({i,n,desc})=>`<a data-anchor="${i}" title="${safe(desc)}" aria-label="${safe(desc)}" href="${jump(s.id,i)}">${safe(n)}</a>`).join('')
+  $('.guide-pages span',host).textContent=(from+1)+' – '+(from+part.length)
+  prev.disabled=page===0;next.disabled=from+part.length>=items.length
+  mark()
+ }
+ prev.onclick=()=>{if(page>0){page--;draw()}}
+ next.onclick=()=>{if((page+1)*per<items.length){page++;draw()}}
+ $('form',host).onsubmit=e=>{
+  e.preventDefault()
+  const key=input.value.normalize('NFKC').trim()
+  let hit=items.find(v=>v.n.replace(/\s+/g,'')===key.replace(/\s+/g,''))
+  if(!hit&&/^\d+$/.test(key)){
+   const list=items.filter(v=>v.n.endsWith('.'+key))
+   if(list.length===1)hit=list[0]
+  }
+  const found=hit?[s.id,hit.i]:lookupNumber(key,'fig')
+  if(!found){
+   note.textContent=t('没有找到这个编号。','No matching number.')
+   input.select()
+   return
+  }
+  note.textContent=''
+  const hash=jump(found[0],found[1])
+  hidePanel()
+  if(hash===location.hash)route()
+  else {savePosition();location.hash=hash}
+ }
+ input.oninput=()=>{note.textContent=''}
+ host.highlight=i=>{
+  if(last===i)return
+  last=i
+  const idx=items.findIndex(v=>v.i===i||v.caption===i)
+  active=items[idx]?.i??-1
+  if(idx>=0&&Math.floor(idx/per)!==page){page=Math.floor(idx/per);draw()}
+  else mark()
+ }
+ draw()
+}
 function outlinePanel(s){
- const headings=[],ex=[],en=opts.mode==='en'
+ const headings=[],ex=[],plates=[],en=opts.mode==='en'
+ lastHead=null
+ for(const [key,[sid,i,zh,english,caption]] of Object.entries(destinations)){
+  if(sid!==s.id||key.startsWith('s-'))continue
+  const n=key.slice(4).replaceAll('-','.').toUpperCase()
+  plates.push({i,n,caption,desc:(en?english:zh)||english})
+ }
  readingOrder(s,blocks).forEach(i=>{
   const b=blocks[i]
   if(['h2','h3','h4'].includes(b.k))headings.push([i,taskName(b,i),b.k])
   if(b.k==='exercise'||b.exercise)ex.push([i,taskName(b,i)])
  })
  if(!headings.length)blocks.forEach((b,i)=>{if(['example','theorem','definition'].includes(b.k))headings.push([i,taskName(b,i),'h3'])})
- const pages=[...new Set(blocks.flatMap(b=>Array.from({length:1+(b.last||b.p)-b.p},(_,ix)=>b.p+ix)))].sort((a,b)=>a-b)
- outline.innerHTML=`<div class="ol-wrap"><div class="ol-caption">${opts.mode==='en'?'On this page':'本节目录'}${btn('outline','cross','关闭本节目录','guide-close')}</div>
- ${ex.length&&headings.length>3?`<div role="group" class="guide-choice" aria-label="${en?'Navigation':'导航内容'}"><button type="button">${en?'Headings':'小节标题'}</button><button type="button">${en?'Exercises':'习题速查'}</button></div>`:''}
- <div class="guide-list${ex.length?' has-ex':''}">
+ const tabs=[]
+ if(headings.length)tabs.push(['headings',en?'Headings':'小节标题'])
+ if(ex.length)tabs.push(['tasks',s.id.endsWith('-problems')?(en?'Problems':'思考题速查'):(en?'Exercises':'习题速查')])
+ if(plates.length)tabs.push(['plates',en?'Figures':'插图速查'])
+ outline.innerHTML=`<div class="ol-wrap"><div class="ol-caption">${en?'On this page':'本节目录'}${btn('outline','cross','关闭本节目录','guide-close')}</div>
+ ${tabs.length>1?`<div role="group" class="guide-choice" aria-label="${en?'Navigation':'导航内容'}">${tabs.map(([id,title])=>`<button type="button" data-list="${id}"${ex.length&&plates.length?' data-combined':''}>${title}</button>`).join('')}</div>`:''}
+ <div class="guide-list${ex.length||plates.length?' has-ex':''}">
  ${headings.length?'':`<a class="jump" href="${jump(s.id)}">${safe(label(s))}</a>`}
  ${headings.map(([i,t,k])=>`<a data-heading="${i}" class="jump ${k}" href="${jump(s.id,i)}">${safe(t)}</a>`).join('')}
  </div>
- ${ex.length?'<div class="exercise-guide"></div>':''}
- ${shelf.noRaw?'':`<div class="paper-jump"><strong>${opts.mode==='en'?'Source pages':'核对原页'}</strong><div>${pages.slice(0,50).map(p=>`<button data-act="page:${s.d}:${p}">${p}</button>`).join('')}</div></div>`}</div>`
+ ${ex.length?'<div class="exercise-guide task-guide"></div>':''}
+ ${plates.length?'<div class="exercise-guide plate-guide"></div>':''}</div>`
  if(ex.length)exerciseGuide(s,ex)
+ if(plates.length)numberedGuide(s,plates)
+ const wrap=$('.ol-wrap',outline),choices=$$('.guide-choice button',outline)
+ function choose(id){
+  wrap.dataset.list=id
+  for(const button of choices)button.setAttribute('aria-pressed',String(button.dataset.list===id))
+  if(id==='headings')followHeading(lastHead)
+ }
+ for(const button of choices)button.onclick=()=>choose(button.dataset.list)
+ const primary=ex.length?'tasks':plates.length?'plates':'headings'
+ outline.selectPage=()=>{
+  const which=$('.exercise-guide [aria-current]',outline)?.closest('.exercise-guide')
+  choose(which?.matches('.task-guide')?'tasks':which?'plates':headings.length?'headings':primary)
+ }
+ outline.restorePage=()=>{if(wrap.dataset.list==='headings')choose(primary)}
+ choose(primary)
 }
 function exerciseGuide(s,items){
- const host=$('.exercise-guide',outline),en=opts.mode==='en',clrs=s.d===0
+ const host=$('.task-guide',outline),en=opts.mode==='en',clrs=s.d===0
  const exercises=items.map(([i,t])=>{
   const n=taskNumber(blocks[i])||t.replace(/^(习题 |Ex\. )/,'').trim()
   return {i,n,short:clrs?n.split('-').at(-1):n,answer:blocks[i].l?.some(([,id])=>table.get(id)?.d===3)}
@@ -370,13 +501,6 @@ function exerciseGuide(s,items){
  <div class="guide-pages" ${items.length<=pageSize?'hidden':''}>${btn('earlier','left','上一组')}<span aria-live="polite"></span>${btn('later','right','下一组')}</div>`
  const grid=$('.guide-grid',host),input=$('input',host),message=$('.guide-msg',host)
  const prev=$('[data-act=earlier]',host),next=$('[data-act=later]',host)
- const choices=$$('.guide-choice button',outline)
- function choose(show){
-  host.parentElement.classList.toggle('show-numbers',show)
-  choices.forEach((button,i)=>button.setAttribute('aria-pressed',String(!!i===show)))
- }
- choices.forEach((button,i)=>button.onclick=()=>choose(!!i))
- choose(false)
  function draw(){
   const from=group*pageSize,part=exercises.slice(from,from+pageSize)
   grid.innerHTML=part.map(({i,n,answer},idx)=>{
@@ -425,7 +549,6 @@ function exerciseGuide(s,items){
   if(selected===i)return
   selected=i
   const hit=exercises.findIndex(x=>x.i===i)
-  choose(hit>=0)
   if(hit>=0&&Math.floor(hit/pageSize)!==group){group=Math.floor(hit/pageSize);draw()}
   else mark()
  }
@@ -438,11 +561,12 @@ function followHeading(link){
  const top=link.getBoundingClientRect().top-list.getBoundingClientRect().top
  if(top<0||top+link.offsetHeight>list.clientHeight)list.scrollTop+=top-list.clientHeight*.42
 }
-const related=links=>links?.length?`<div class="related">${links.map(([name,id,i])=>`<a href="${jump(id,i)}" title="${safe(table.get(id)?.t)}">${safe(name)} ${ic('go',13)}</a>`).join('')}</div>`:''
+const resourceName=name=>materialName(name,opts.mode)
+const related=links=>links?.length?`<div class="related">${links.map(([name,id,i])=>`<a href="${jump(id,i)}" title="${safe(table.get(id)?.t)}">${safe(resourceName(name))} ${ic('go',13)}</a>`).join('')}</div>`:''
 const renderKinds={h2:'h2',h3:'h3',h4:'h4',li:'div',code:'pre',caption:'div',math:'div',figure:'figure',table:'div',aside:'aside',footnote:'div',biblio:'div',exercise:'div',quote:'blockquote',proof:'div',example:'div',definition:'div',theorem:'div',note:'div',p:'p'}
 function cell(value,kind,language){
  const tag=renderKinds[kind]||'div'
-  let body=kind==='code'?'<code>'+value+'</code>':value
+  let body=kind==='code'?'<code>'+codeLines(value)+'</code>':value
  if(kind==='inference'){
   const lines=value.split('<br>'),end=lines.pop()
   body=`<div class="inference-block">${lines.map(line=>`<div>${line}</div>`).join('')}<div class="conclusion">${end}</div></div>`
@@ -467,8 +591,16 @@ function pairedTable(zh,en){
  return cell(left.innerHTML,'table','zh-Hans')
 }
 
+function seeAlso(b){
+ if(!b.further?.length)return ''
+ const en=opts.mode==='en'
+ return `<aside class="see-also" lang="${en?'en':'zh-Hans'}"><span>${en?'See also':'另见'}</span><div>${b.further.map(a=>
+  `<a href="${safe(a.href)}"><b>${safe(en?a.en:a.zh)}</b> ${safe(en?a.whyEn:a.why)}</a>`
+ ).join('')}</div></aside>`
+}
 function rowAdvice(b,s,i){
- const note=b.note?`<aside class="advice"><b>校注</b><span>${safe(b.note)}</span>${shelf.noRaw?'':`<button data-act="page:${s.d}:${b.notePage||b.p}">${ic('file',14)} 原页 ${b.notePage||b.p}</button>`}</aside>`:''
+ let note=b.note?`<aside class="advice"><b>校注</b><span>${safe(b.note)}</span>${shelf.noRaw?'':`<button data-act="page:${s.d}:${b.notePage||b.p}">${ic('file',14)} 原页 ${b.notePage||b.p}</button>`}</aside>`:''
+ if(note&&!opts.margin)note=`<details class="aside-drop advice-fold"><summary>${ic('right',14)}<b>校注</b><span>${safe(b.note.slice(0,76))}</span></summary>${note}</details>`
  if(!b.comparison)return note
  const p=b.comparison[0][0]
  return note+`<button data-act="variant:${i}" class="witness">${ic('book',15)} 参校 · 中文第 ${shelf.versions[family(s.k)].edition} 版 · 第 ${p} 页${ic('right',13)}</button>`
@@ -485,9 +617,9 @@ function variant(i){
 function diagramTable(b,i){
  if(!b.tab)return ''
  const cn=opts.mode!=='en',bi=opts.mode==='bi',t=b.tab
- const body=bi?pairedTable(t.z,t.e):cell(cn?t.z:t.e,'table',cn?'zh-Hans':'en')
+ const body=bi&&t.z&&t.z!==t.e?(pairedTable(t.z,t.e)||cell(t.z,'table','zh-Hans')+cell(t.e,'table','en')):cell(cn&&t.z?t.z:t.e,'table',cn&&t.z?'zh-Hans':'en')
  const btns=bi?`<button data-act="copy-tab:${i}:zh">${ic('copy',14)} 中文</button><button data-act="copy-tab:${i}:en">${ic('copy',14)} EN</button>`:`<button data-act="copy-tab:${i}:${cn?'zh':'en'}">${ic('copy',14)} 复制 Markdown</button>`
- return `<details class="diagram-tables"><summary>${ic('right',15)}${cn?'图中表格':'Data from the figure'} · ${t.n}</summary><div class="block-tools">${bi?'<span>复制 Markdown</span>':''}<div class="push"></div>${btns}</div><div class="data-cells">${body}</div></details>`
+ return `<details class="diagram-tables"><summary>${ic('right',15)}${cn?'图中表格':'Data from the figure'}${t.n?' · '+safe(t.n):''}</summary><div class="block-tools">${bi?'<span>复制 Markdown</span>':''}<div class="push"></div>${btns}</div><div class="data-cells">${body}</div></details>`
 }
 // Each translated drawing follows its own choice while its section is cached.
 const figureLanguages=new WeakMap()
@@ -499,6 +631,8 @@ function figureSwitch(i,lang){
  return `<div class="figure-language" role="group" aria-label="图中文字"><span>图中文字</span><span class="seg">${pick(act+'zh','中文',lang==='zh')}${pick(act+'en','English',lang==='en')}</span></div>`
 }
 function enableImage(img){
+ // There must be only one modal, including for a keyboard-generated click.
+ img.classList.add('no-preview')
  img.tabIndex=0;img.role='button'
  img.setAttribute('aria-label','放大 '+(img.alt||'插图'))
 }
@@ -522,18 +656,7 @@ function switchFigure(i,lang,trigger){
   }
  }
  if(!viewer)return
- const large=by('viewer-img'),pane=large.parentElement,alt=img.alt||'插图'
- viewer.setAttribute('aria-label',alt)
- $('.headline',viewer).textContent=$('.plate-caption',viewer).textContent=large.alt=alt
- // Refit for changed proportions, retaining manual zoom and pan when comparing.
- const width=large.style.width,x=pane.scrollLeft,y=pane.scrollTop
- const zoomed=width&&Math.abs(large.width-zoomFit)>2
- large.onload=()=>{
-  if(!large.isConnected)return
-  media.refit()
-  if(zoomed){large.style.width=width;pane.scrollTo(x,y)}
- }
- large.src=img.currentSrc||img.src
+ viewer.zoom?.swap(img)
 }
 function renderPageCells(b,i){
  const k=b.k,z=b.z&&b.z!==b.e
@@ -541,7 +664,7 @@ function renderPageCells(b,i){
   const combined=pairedTable(b.z,b.e)
   if(combined)return combined
  }
- if(k==='figure'&&z&&opts.mode==='bi'&&b===blocks[i]){
+ if(k==='figure'&&z&&!b.sharedDrawing&&opts.mode==='bi'&&b===blocks[i]){
   const src=figureSources(b.z),other=figureSources(b.e)
   if(src&&other&&src!==other){
    const lang=figureLanguages.get(b)||'zh'
@@ -574,6 +697,15 @@ function overflowHints(){
  })
 }
 function prepFlow(){
+ for(const h of $$('.titleblock h1, #flow :is(h2,h3,h4).cell',contents)){
+  if($('.part-link',h))continue
+  const link=document.createElement('a')
+  link.className='part-link'
+  link.href=jump(current.id,h.closest('.row')?.dataset.i)
+  link.title=h.lang==='en'?'Link to this heading':'本段链接'
+  link.setAttribute('aria-label',link.title+' · '+h.textContent.trim().slice(0,80))
+  h.append(link)
+ }
  window.enrichBook?.()
  renderTypography(contents)
  for(const el of $$('#flow .tex-display[data-tex],#flow .k-math [data-tex]')){
@@ -594,7 +726,7 @@ function prepFlow(){
   else{
    x.tabIndex=0;x.role='button'
    const reason=x.classList.contains('gap')?(shelf.noRaw?'查看原件缺字说明':'原件缺字，查看 PDF 第 '+parseInt(x.dataset.gap)+' 页'):'查看校补依据'
-   x.setAttribute('aria-label',(x.classList.contains('gap')?'':x.textContent+'，')+reason);x.title=reason
+   x.setAttribute('aria-label',(x.dataset.empty?'原表留空，':x.classList.contains('gap')?'':(x.dataset.tex||x.textContent)+'，')+reason);x.title=reason
   }
  }
  overflowHints()
@@ -617,7 +749,7 @@ function compareVersion(){
  if(!s.ref||!v)return
  const [p,title,level]=s.ref
  const label=`${b.name} · 中文第 ${v.edition} 版`
- const context=k==='dm'?'英文本与参校本的版次相同，页码和版面各自独立。':'参校本的版次较早，章节顺序、例题、公式与习题编号可能不同。'
+ const context='参校本的版次较早，章节顺序、例题、公式与习题编号可能不同。'
  popup('核对中译本',`<div class="about compare">
  <div class="edition-block"><span>阅读版 · 英文底本 ${safe(b.edition)}</span><h3>${safe(s.t)}</h3><p lang="en">${safe(s.e)}</p><button data-act="page:${s.d}:${s.p}">${ic('file',15)} 查看英文原页 ${s.p}</button></div>
  <div class="edition-block"><span>${safe(label)} · ${safe(level)}</span><h3>${safe(title)}</h3><a class="start" target="_blank" rel="noopener" href="${referencePath(k,p)}">${ic('file',16)} 打开中文扫描本第 ${p} 页 ${ic('go',16)}</a></div>
@@ -626,6 +758,7 @@ function compareVersion(){
  </div>`,'info-box')
 }
 function sectionHTML(s,rows){
+ const slots=mergedSlots(rows)
  const key=family(s.k),vol=bucket(s.d),ch=sections[vol],prev=ch[order[s.id]-1],next=ch[order[s.id]+1]
  const gap=rows.some(b=>b.e.includes('class="gap"')),links=sectionLinks(s,rows)
  const title=s.t===s.e?`<h1>${safe(s.t)}</h1>`:`<h1 class="cn">${safe(s.t)}</h1><h1 class="en" lang="en">${safe(s.e)}</h1>`
@@ -637,41 +770,42 @@ function sectionHTML(s,rows){
   const shared=!trans||k==='code'||k==='figure'
   const lead=i===0||rows[i-1].p!==pg
   const saved=!!opts.marks[s.id+':'+i]
-  const inside=renderPageCells(b,i)
+  // The files include width, height and aspect ratio. Reserve each slot
+  // without putting distant illustrations ahead of the search index.
+  // Let <source> and <img> width/height reserve the correct aspect ratio
+  // before a distant, lazily loaded panel comes into view.
+  const rendered=renderPageCells(b,i).replace(/;aspect-ratio:auto(?=")/g,'')
+  const inside=location.protocol==='file:'?rendered:rendered.replace(/<img src=/g,'<img loading="lazy" src=')
   const mark=btn('mark:'+i,'mark',saved?'查看书签或笔记':'添加书签或笔记','pin'+(saved?' saved':''),'tabindex="-1"')
   const page=shelf.noRaw?'':`<button class="pg${lead?' visible':''}" data-act="page:${s.d}:${pg}" ${lead?'':'tabindex="-1"'} aria-label="核对 PDF 第 ${pg} 页" title="核对 PDF 第 ${pg} 页">${pg}</button>`
   const tableTools=k==='table'?(opts.mode==='bi'&&trans?`<span>复制 Markdown</span><button data-act="copy:${i}:zh">${ic('copy',14)} 中文</button><button data-act="copy:${i}:en">${ic('copy',14)} EN</button>`:`<button data-act="copy:${i}">${ic('copy',14)} 复制 Markdown</button>`):''
-  const codeTools=k==='code'?`${trans?`<button class="code-switch" data-act="comment:${i}">${opts.mode==='en'?'看中文注释':'看英文注释'}</button>`:''}<button data-act="copy:${i}">${ic('copy',14)} 复制</button>`:''
-  const toolbar=k==='code'||k==='table'?`<div class="block-tools"><span>${k==='code'?(key==='net'?'代码与输出':'伪代码与程序'):'表格'}</span><div class="push"></div>${tableTools}${codeTools}</div>`:''
-  const aside=k==='aside'&&!opts.margin
+  const codeTools=k==='code'?`<button data-act="wrap:${i}" title="保留源代码的原始行宽">不换行</button>${trans?`<button class="code-switch" data-act="comment:${i}">${opts.mode==='en'?'看中文注释':'看英文注释'}</button>`:''}<button data-act="copy:${i}">${ic('copy',14)} 复制</button>`:''
+  const toolbar=k==='code'||k==='table'?`<div class="block-tools"><span>${k==='code'?'伪代码与程序':'表格'}</span><div class="push"></div>${tableTools}${codeTools}</div>`:''
+  const aside=['aside','note','footnote'].includes(k)&&!opts.margin
   const title=aside?text(opts.mode==='en'?b.e:b.z||b.e):''
   const cells=`<div class="cells">${inside}</div>`
   const body=aside?`<details class="aside-drop"><summary>${ic('right',14)}<b>${opts.mode==='en'?'Note':'边注'}</b><span>${safe(title.slice(0,80))}</span></summary>${cells}</details>`:cells
   return `<section id="b${i}" data-i="${i}" data-p="${pg}" data-a="${safe(tag)}" class="row k-${k} ${shared?'single':'paired'}${full?' wide':''}${saved?' marked':''}">
-  <div class="marginal">${page}${mark}</div>${toolbar}${b.verbatim?'<div class="verbatim">此段保留英文原文</div>':''}${body}${diagramTable(b,i)}${rowAdvice(b,s,i)}${related(b.l)}${saved&&opts.marks[s.id+':'+i].note?`<button class="note-line" data-act="mark:${i}">${ic('mark',13)}${safe(opts.marks[s.id+':'+i].note)}</button>`:''}</section>`
+  <div class="marginal">${page}${mark}</div>${toolbar}${b.verbatim?'<div class="verbatim">此段保留英文原文</div>':''}${body}${diagramTable(b,i)}${rowAdvice(b,s,i)}${seeAlso(b)}${related(b.l)}${inlineNotes(s,slots[i])}</section>`
  })
  const aliases=rows.map(()=>[])
  rows.forEach((b,i)=>{if(b.merged!=null)aliases[b.merged].push(parts[i])})
  const view=readingOrder(s,rows).map(idx=>rows[idx].merged!=null?'':parts[idx].replace(/^(<section[^>]*>)/,'$1'+aliases[idx].join(''))).join('')
  const nextCard=(r,back)=>r?`<a href="${jump(r.id)}" class="${back?'older':'newer'}"><small>${back?'上一节':'下一节'}</small><b>${back?ic('left',16):''}${safe(label(r))}${back?'':ic('right',16)}</b></a>`:'<span></span>'
  return `<article id="article">
- <div class="chapter-top"><a href="#book/${key}/${vol}">${safe(docName(s))}</a>${ic('right',14)}<span>${safe(group(s))}</span></div>
  <div class="titleblock">${title}</div>
- <div class="topline">${shelf.noRaw?'':`<button data-act="page:${s.d}:${s.p}">${ic('file',15)} PDF ${s.p===s.z?s.p:s.p+'–'+s.z}</button>`}
- ${referenceButton(s)}${related(links)}<div class="push"></div><button class="ol-open" data-act="outline">${ic('list',17)} 本节导航</button>
- ${btn('mark:0','mark','为本节做书签','chapter-pin'+(opts.marks[s.id+':0']?' saved':''))}</div>
- ${gap?`<div class="micro-warning">${ic('info',15)}<button data-act="about">${shelf.noRaw?'原版第 9 版底本存在局部缺字或缺式，无法确证处以 〔…〕 标注。':'原件有缺字或缺式。点 〔…〕 查看相应原页。'}</button></div>`:''}
- <div class="lang-head"><span>中文新译</span><span>English</span></div>
+ ${referenceButton(s)}${related(links)}
  <div id="flow" data-section="${safe(s.id)}">${view}</div>
  <nav class="pager">${nextCard(prev,true)}${nextCard(next,false)}</nav>
- <div class="end"><a href="#book/${key}/${vol}">${ic('list',16)} 返回目录</a><button data-act="top">回到页首 ↑</button></div>
+ <div class="end"><a href="#book/${key}/${vol}">${ic('list',16)} 返回目录</a>${gap?'<button data-act="about">〔…〕缺文与校补说明</button>':''}<button data-act="top">回到页首 ↑</button></div>
  </article>`
 }
 // Hash navigation switches history.state BEFORE hashchange. Keep the outgoing
 // visit separately so even a Back press during the scroll debounce is exact.
 const visitSpots=new Map()
+let positionDirty=false,progressPaused=false,previousY=scrollY
 let visit=null,resumeLink=''
-function savePosition(){
+function savePosition(writeHistory=true){
  if(!current||!ready||!blocks.length)return
  sync(false)
  const node=by('b'+lastBlock)
@@ -683,46 +817,58 @@ function savePosition(){
   visitSpots.set(visit.key,spot)
   if(visitSpots.size>128)visitSpots.delete(visitSpots.keys().next().value)
   const previous=history.state?.readerVisit
-  if(visit.hash===location.hash&&(previous?.key!==visit.key||previous.spot?.i!==spot.i||
+  if(writeHistory&&visit.hash===location.hash&&(previous?.key!==visit.key||previous.spot?.i!==spot.i||
      previous.spot.offset!==spot.offset||previous.spot.atTop!==spot.atTop)){
    try{history.replaceState({...history.state,readerVisit:{...visit,spot}},'')}catch{}
   }
  }
+ if(!positionDirty||progressPaused)return
+ positionDirty=false
+ // The top is also where readers go to open the navigation on small screens.
+ // History keeps that visit, while Continue still leads to the paragraph.
+ if(spot.atTop&&opts.last?.sid===spot.sid&&opts.last.i>0)return
  opts.recent[family(current.k)]=spot
- opts.spots[bucket(current.d)]=spot;opts.last=spot;save()
+ opts.spots[bucket(current.d)]=spot;opts.last=spot;save(true)
 }
 function toBlock(i,flash=false,trace=''){
  const target=by('b'+(blocks[i]?.merged??i))
  if(!target){window.scrollTo(0,0);return}
- const detail=$('.aside-drop',target);if(detail)detail.open=true
+ for(const detail of $$('.aside-drop',target))detail.open=true
  const spot=/^\d+-\d+$/.test(trace)&&$$('[data-gap]',target).find(t=>t.dataset.gap===trace&&t.getClientRects().length)
  if(spot){
   spot.scrollIntoView({block:'center'})
   spot.focus({preventScroll:true})
   spot.classList.add('found-word')
   setTimeout(()=>spot.classList.remove('found-word'),3500)
- }else target.scrollIntoView({block:'start'})
+ }else target.scrollIntoView({block:'start',behavior:'instant'})
  if(flash){
   target.classList.add('focus-row')
   setTimeout(()=>target.classList.remove('focus-row'),1800)
  }
 }
-function hidePanel(){
+function restoreOutline(){
+ outline.restorePage?.()
  if(outline&&outlineHome&&outline.parentElement!==outlineHome)outlineHome.prepend(outline)
  for(const el of $$('[data-act=outline][aria-controls]'))el.setAttribute('aria-expanded','false')
- document.body.classList.remove('show-nav','show-ol');if(by('veil'))by('veil').hidden=true
+ document.body.classList.remove('show-nav','show-ol')
 }
-function togglePanel(which){
- const cls='show-'+which,open=document.body.classList.contains(cls)
- hidePanel()
- if(!open){
-  if(which==='ol'){
-   document.body.append(outline)
-   for(const el of $$('[data-act=outline][aria-controls]'))el.setAttribute('aria-expanded','true')
-   $('.guide-close',outline)?.focus({preventScroll:true})
-  }
-  document.body.classList.add(cls);by('veil').hidden=false
- }
+function hidePanel(){
+ const panel=by('section-panel')
+ if(panel.open)panel.close()
+ restoreOutline()
+}
+function togglePanel(){
+ const panel=by('section-panel')
+ if(panel.open){hidePanel();return}
+ panel.append(outline)
+ for(const el of $$('[data-act=outline][aria-controls]'))el.setAttribute('aria-expanded','true')
+ document.body.classList.add('show-ol')
+ outline.selectPage?.()
+ panel.showModal()
+ panel.scrollTop=0
+ $('.guide-close',outline)?.focus({preventScroll:true})
+ const active=$('[aria-current=location]',outline)
+ if(active&&active.offsetTop>panel.clientHeight-50)panel.scrollTop=Math.max(0,active.offsetTop-panel.clientHeight*.4)
 }
 function positionReader(spot,n,trace){
  if(spot?.sid===current.id&&blocks[spot.i]&&Number.isFinite(spot.offset)){
@@ -730,21 +876,35 @@ function positionReader(spot,n,trace){
   if(spot.atTop)window.scrollTo(0,0)
   else window.scrollBy(0,row.getBoundingClientRect().top-spot.offset)
  }else toBlock(n==null?null:Number(n),n!=null,trace)
- ready=true;savePosition()
+ ready=true;previousY=scrollY;progressPaused=false;positionDirty=true;savePosition()
+}
+function staticURL(s,i,lang=opts.mode==='en'?'en':'zh'){
+ return '书库/静态/'+lang+'/'+s.id+'.html'+(i==null?'':'#b'+i)
+}
+function unavailable(s,retry=false){
+ const title=retry?'未能打开这节内容':s?'没有找到这个段落':'没有找到这个章节'
+ const message=retry?(location.protocol==='file:'?'请检查本地书库文件是否完整，或打开无脚本版。':'可以重试，或先用无脚本版阅读本节。'):s?'段落编号不在本节范围内。可以从本节开头继续。':'这个地址没有对应的章节，可以从全书目录或搜索重新定位。'
+ const primary=retry?'<button data-act="retry">重新加载本节</button>':s?`<a href="${jump(s.id)}">打开本节开头</a>`:'<button data-act="search">搜索全书</button>'
+ const heading=s?`<p>${safe(label(s))}</p>`:''
+ document.title=title+' · 算法导论'
+ contents.innerHTML=`<div class="error read-error" role="alert" tabindex="-1"><h2>${title}</h2>${heading}<p>${message}</p><nav>${primary}
+ <a href="#book/clrs">全书目录</a><a href="${s?staticURL(s):'书库/静态/index.html'}">${s?'本节无脚本版':'无脚本版目录'}</a></nav></div>`
+ $('.read-error',contents).focus({preventScroll:true})
 }
 async function route(event){
+ if(!booted)return
  const hash=location.hash.slice(1)
- if(hash==='content'||hash==='VPContent'){contents.focus();return}
+ if(ready&&(hash==='content'||hash==='VPContent')){contents.focus();return}
  const task=++epoch
  if(media.open)media.close()
  if(modal.open)modal.close()
  hidePanel();clearTimeout(clock)
  const [kind,id,n,trace]=hash.split('/')
- savePosition()
+ savePosition(false)
  const entry=history.state?.readerVisit
  const navigation=task===1&&performance.getEntriesByType('navigation')[0]?.type
  let restore
- if(entry?.hash===location.hash&&(event?.type==='hashchange'||navigation==='back_forward')){
+ if(entry?.hash===location.hash&&(event?.type==='hashchange'||event?.type==='popstate'||navigation==='back_forward'||navigation==='reload')){
   restore=visitSpots.get(entry.key)||entry.spot
  }else if(navigation==='reload'&&n==null){
   restore=opts.last?.sid===id?opts.last:entry?.spot
@@ -754,30 +914,39 @@ async function route(event){
  }
  resumeLink=''
  visit=kind==='read'?{hash:location.hash,key:entry?.hash===location.hash?entry.key:Date.now()+':'+task}:null
- if(kind==='read'&&current?.id===id&&blocks.length&&ready){
+ const s=kind==='read'&&table.get(id)
+ const wrong=kind==='read'&&(!s||(n!=null&&(!/^\d+$/.test(n)||Number(n)>=s.n)))
+ if(!wrong&&kind==='read'&&current?.id===id&&blocks.length&&ready){
   positionReader(restore,n,trace);return
  }
  ready=false;current=null;lastHead=null;lastBlock=0;blocks=[]
- const s=kind==='read'&&table.get(id)
- document.body.classList.toggle('reading',!!s);toc.hidden=outline.hidden=!s
+ document.body.classList.toggle('reading',!!s&&!wrong)
+ toc.hidden=outline.hidden=!s||wrong
  by('progress').style.transform='scaleX(0)';apply();window.scrollTo(0,0)
+ if(wrong){
+  activeShelf='';head(null);unavailable(s);return
+ }
  if(s){
   current=s;activeShelf=family(s.k)
   document.title=label(s)+' · '+books[activeShelf].name
-  head(s);navPanel(s);contents.innerHTML='<p class="loading">正在打开章节…</p>'
+  head(s);navPanel(s);outline.replaceChildren()
+  contents.innerHTML=`<p class="loading">正在打开章节…<br><a href="${staticURL(s,n)}">打开本节无脚本版</a></p>`
   try{
    const data=await fetchSection(s.id)
    if(task!==epoch)return
+   if(!Array.isArray(data)||data.length!==s.n)throw Error('章节内容不完整')
    blocks=data;contents.innerHTML=sectionHTML(s,blocks);outlinePanel(s)
    prepFlow()
-   await document.fonts.ready
-   if(task!==epoch)return
-   overflowHints()
+   // The section is interactive once its rows exist. A web font can take
+   // seconds to arrive. Don't drop language changes or replay a deep link
+   // over a scroll or a second navigation during that interval.
    positionReader(restore,n,trace)
   }catch(e){
    if(task!==epoch)return
-   contents.innerHTML=`<div class="error"><h2>未能打开这节内容</h2><p>${safe(e.message)}</p><p>请把入口文件和“书库”文件夹放在一起。</p><a href="#home">回到书架</a></div>`
-   console.error(e)
+   pageCache.delete(s.id)
+   ready=false;blocks=[];outline.replaceChildren()
+   unavailable(s,true)
+   console.warn('阅读版的章节载入失败',e)
   }
  } else{
   activeShelf=''
@@ -787,14 +956,26 @@ async function route(event){
   ready=true
  }
 }
+function readingEdge(){
+ const local=$('.VPLocalNav')
+ return Math.max(0,$('.VPNav')?.getBoundingClientRect().bottom||0,local?.getBoundingClientRect().bottom||0)+16
+}
+let readingLine=null
 function sync(deferSave=true){
  if(!ready||!current)return
  const top=window.scrollY,full=document.documentElement.scrollHeight-innerHeight
  by('progress').style.transform='scaleX('+(full>0?Math.min(1,Math.max(0,top/full)):1)+')'
  const list=by('flow').children
  let lo=0,hi=list.length-1
- const edge=innerWidth<960?75:100
- while(lo<hi){let mid=(lo+hi+1)>>1;if(list[mid].getBoundingClientRect().top<=edge)lo=mid;else hi=mid-1}
+ const edge=readingEdge()+10
+ let line
+ while(lo<hi){
+  const mid=(lo+hi+1)>>1,rect=list[mid].getBoundingClientRect()
+  if(rect.top<=edge){lo=mid;line=rect}else hi=mid-1
+ }
+ // Keep the actual line of text in view on a width change. Reuse the
+ // binary search measurement, before any end-of-page link override.
+ readingLine={width:innerWidth,row:list[lo],rect:line,edge:edge-10,top,end:top>=full-2}
  // The last few exercises may be too close to the end to align at the top.
  if(top>=full-2){
   const anchor=(visit?.hash||location.hash).split('/')[2]
@@ -810,7 +991,8 @@ function sync(deferSave=true){
  if(cp&&cp.textContent!==String(b.p))cp.textContent=b.p
  let hl=null
  for(const a of $$('[data-heading]',outline)){if(by('b'+a.dataset.heading)?.getBoundingClientRect().top>edge)break;hl=a}
- const guide=$('.exercise-guide',outline)
+ $('.plate-guide',outline)?.highlight(lastBlock)
+ const guide=$('.task-guide',outline)
  if(guide){
   let i=lo
   while(i>=0){
@@ -821,56 +1003,97 @@ function sync(deferSave=true){
   }
   guide.highlight(i<0?-1:+list[i].dataset.i)
  }
- if(hl!==lastHead){followHeading(hl,lastHead);lastHead?.classList.remove('now');hl?.classList.add('now');lastHead=hl}
+ hl||=$('[data-heading]',outline)
+ if(hl!==lastHead){
+  lastHead?.classList.remove('now');lastHead?.removeAttribute('aria-current')
+  hl?.classList.add('now');hl?.setAttribute('aria-current','location')
+  lastHead=hl;followHeading(hl)
+ }
  clearTimeout(clock);if(deferSave)clock=setTimeout(savePosition,400)
 }
 let frame=false
-window.addEventListener('scroll',()=>{if(frame)return;frame=true;requestAnimationFrame(()=>{frame=false;sync()})},{passive:true})
+window.addEventListener('scroll',()=>{
+ if(current&&ready&&previousY!==scrollY){
+  previousY=scrollY
+  if(!modal.open){progressPaused=false;positionDirty=true}
+ }
+ if(frame)return
+ frame=true
+ requestAnimationFrame(()=>{frame=false;sync()})
+},{passive:true})
 window.addEventListener('pagehide',savePosition)
 document.addEventListener('visibilitychange',()=>{if(document.hidden)savePosition()})
 window.addEventListener('hashchange',route)
+// A link to the already-open URL can still take us many screens away.
+// Traversing two entries with the same hash emits popstate alone.
+window.addEventListener('popstate',event=>{
+ const next=event.state?.readerVisit
+ if(next&&next.hash===location.hash&&next.hash===visit?.hash&&next.key!==visit.key)route(event)
+})
 
 
 function popup(title,body,style=''){
  modal.className=style
+ modal.setAttribute('aria-label',title)
  modal.innerHTML=`<div class="dialog-h"><h2>${safe(title)}</h2>${btn('close','cross','关闭')}</div><div class="dialog-b">${body}</div>`
  if(!modal.open)modal.showModal()
+ else $('button[data-act=close]',modal)?.focus({preventScroll:true})
  $('.dialog-b',modal).scrollTop=0
 }
+// The bookmark list and the settings panel have independent toolbar triggers.
+function readerPanel(tab,html){
+ const settings=tab==='prefs',name=settings?'阅读设置':'书签与笔记'
+ const updating=modal.open&&modal.classList.contains(settings?'settings':'bookmarks')
+ const focus=updating?document.activeElement?.dataset.act:null
+ const oldScroll=updating?$('.dialog-b',modal).scrollTop:0
+ modal.className='reading-panel '+(settings?'settings book-type':'bookmarks')
+ modal.setAttribute('aria-label',name)
+ modal.innerHTML=`<div class="dialog-h"><h2>${name}</h2>
+ ${btn('close','cross','关闭','','autofocus')}</div><div class="dialog-b" role="region" aria-label="${name}">${html}</div>`
+ if(!modal.open)modal.showModal()
+ if(updating||!modal.contains(document.activeElement)){
+  const active=$$('button',modal).find(v=>v.dataset.act===focus&&!v.disabled)
+  ;(active||$('.dialog-h button',modal)).focus({preventScroll:true})
+ }
+ $('.dialog-b',modal).scrollTop=oldScroll
+}
+function currentTextSize(){
+ const flow=by('flow')
+ return flow?Math.round(parseFloat(getComputedStyle(flow).fontSize)):opts.size-(innerWidth<768?1:0)
+}
 function showPrefs(){
- const scroll=modal.open&&modal.matches('.settings')?$('.dialog-b',modal).scrollTop:0
- const row=(title,field,labels,values)=>`<div class="pref"><span>${title}</span><div class="seg">${labels.map((v,i)=>pick('set:'+field+':'+values[i],v,opts[field]===values[i])).join('')}</div></div>`
- popup('阅读设置',`<div class="pref"><span>正文字号</span><div class="size-step">${btn('size:-1','minus','缩小字号')}<b>${opts.size}</b>${btn('size:1','plus','增大字号')}</div></div>
+ if(!current)return showMarks()
+ if(!modal.open&&selectedBlock()!=null)captureSelection()
+ const theme=window.readerTheme
+ const row=(title,field,labels,values,value=opts[field])=>`<div class="pref book-row option-${field}"><span>${title}</span><div class="seg" role="group" aria-label="${title}">${labels.map((v,i)=>pick('set:'+field+':'+values[i],v,value===values[i])).join('')}</div></div>`
+ const target=markTarget()
+ const displaySize=currentTextSize()
+ readerPanel('prefs',`<div class="pref book-row"><span>正文字号</span><div role="group" class="size-step" aria-label="正文字号">
+ ${btn('size:-1','minus','减小字号','',opts.size<=14?'disabled':'')}<button class="size-value" data-act="size:default" aria-label="默认字号" title="恢复默认字号">${displaySize}</button>${btn('size:1','plus','增大字号','',opts.size>=27?'disabled':'')}</div></div>
  ${row('正文语言','mode',['中文','English','对照'],['zh','en','bi'])}
  ${row('字体','face',['衬线','无衬线'],['serif','sans'])}
- ${row('行距','leading',['紧凑','适中','标准','宽松'],[1.58,1.75,1.86,2.08])}
- ${row('栏宽','width',['窄','标准','宽'],['narrow','standard','broad'])}
+ ${row('行距','leading',['紧凑','适中','标准','宽松'],[1.58,1.75,1.86,2.12])}
+ ${row('栏宽','width',['窄','标准','宽'],['narrow','standard','broad'],theme?.custom?null:opts.width)}
+ ${theme?.custom?'<p class="width-hint">正在使用自定布局，选择栏宽可切回正文布局。</p>':''}
  ${row('纸色','tone',['白昼','暖纸','深色'],['day','cream','dark'])}
  ${row('边注','margin',['展开','折叠'],[true,false])}
- <div class="tools-row"><button data-act="marks">${ic('mark',15)} 书签与笔记</button><button data-act="mark:${lastBlock}">标记当前段落</button></div>
+ ${theme?row('聚光灯','spotlight',['关闭','侧边','底色'],['off','aside','under'],theme.spotlight):''}
+ <div class="tools-row"><button data-act="marks">${ic('mark',15)} 书签与笔记</button>
+ ${target?`<button data-act="mark:${target.i}">${opts.marks[current.id+':'+target.i]?'编辑段落笔记':target.selected?'标记选中段落':'标记当前段落'}</button>`:''}</div>
  <div class="tools-row"><button data-act="reset">恢复默认</button><button data-act="about">版本与校对说明</button></div>
- <div class="tools-row"><button data-act="md">${ic('download',15)} 导出本节 Markdown</button><button data-act="print">打印本节</button></div>`,'settings')
- if(scroll)queueMicrotask(()=>{if(modal.matches('.settings[open]'))$('.dialog-b',modal).scrollTop=scroll})
+ <div class="tools-row book-actions">
+ ${ready?`<button data-act="md">${ic('download',15)} 导出本节 Markdown</button><button data-act="print">打印本节</button>`:''}
+ <a href="${staticURL(current,scrollY?lastBlock:null)}" title="无需脚本，打开含完整小节和图表的 HTML 单页">无脚本版</a></div>`)
 }
+window.addEventListener('reader:theme',()=>{
+ if(booted&&modal.open&&modal.classList.contains('settings'))showPrefs()
+})
 function about(){
- const missing=(shelf.gapCount||0)-Object.keys(shelf.gaps||{}).length
- const bookCount=Object.keys(books).length
- const hasSup=Object.keys(doc).length>bookCount
- const leadScope=bookCount===1?(Object.values(books)[0].name+(hasSup?'及配套资料':'正文')):'三本教材及配套资料'
- const netBlock=books.net&&shelf.netSource?`<h3>《计算机网络》原件缺项</h3>
- <p>第 9 版底本共 911 页，止于 IPsec 实验。目录中的部分访谈、章末作业和参考文献在原件中没有相应正文。正文中也有空白、截字和残式。</p>
- <p><span class="restored">带点线的内容</span>为依据同册图表、文字或程序校补的 ${Object.keys(shelf.gaps||{}).length.toLocaleString('en-US')} 处${shelf.noRaw?'':'，点击可以查看依据'}。还有 ${missing.toLocaleString('en-US')} 处疑似缺口保留 <span class="gap">[…]</span>${shelf.noRaw?'':'，可点开原页'}。无法确认的内容未作猜补。</p>
- <details><summary>查看目录与正文的差异</summary><ul>${shelf.netSource.listedButNoSeparateText.map(v=>`<li>${safe(v.title)} ${shelf.noRaw?`<span>（原目录第 ${v.pages[0]} 页）</span>`:`<button data-act="page:26:${v.pages[0]}">目录第 ${v.pages[0]} 页</button>`}</li>`).join('')}</ul></details>`:''
- const netCompare=books.net?`<p>《计算机网络》另有 ${shelf.editionNotes||0} 条逐段参校记录。点段落末的“参校”可查看两版在术语、例题条件和数字上的差异。</p>`:''
- const verLinks=shelf.noRaw?'':Object.entries(shelf.versions||{}).filter(([k])=>books[k]).map(([k,v])=>`<a target="_blank" rel="noopener" href="${referencePath(k,1)}">${ic('book',15)} ${books[k].name} · 中文第 ${v.edition} 版 ${ic('go',13)}</a>`).join('')
  popup('版本与校对说明',`<div class="about">
- <div class="tools-row"><a class="start" href="校对记录.html" target="_blank" rel="noopener">按章节或页码查校对记录 ${ic('go',15)}</a></div>
- <h3>中英对读</h3><p>${safe(leadScope)}均取自英文原版底本。中文为本次新译，未经出版社审定。选择“中英对照”可逐段阅读，图形和纯公式共用一份。部分程序支持切换注释语言。图内文字、书目条目与部分程序保留原貌。${shelf.originalPassages?`另有 ${shelf.originalPassages} 段涉及密码破译等内容，仅呈现底本原文。`:''}</p>
+ <div class="tools-row"><a class="start" href="校对记录.html" target="_blank" rel="noopener">查看校对记录 ${ic('go',15)}</a></div>
+ <h3>中英对读</h3><p>《算法导论》第 4 版及配套资料均取自英文原版底本。中文为本次新译，未经出版社审定。选择“中英对照”可逐段阅读，图形和纯公式共用一份。部分程序支持切换注释语言。图内文字、书目条目与部分程序保留原貌。${shelf.originalPassages?`另有 ${shelf.originalPassages} 段涉及密码破译等内容，仅呈现底本原文。`:''}</p>
  <p>${shelf.noRaw?'带源码的行内公式可点按复制 LaTeX。点按独立公式或插图可放大查看，表格上方也有放大入口。章末习题的答案链接只指向实际收录的解答。':'页码按 PDF 文件顺序计数。点击段落旁的数字可核对原页，点击图片可放大。章末习题的答案链接只指向实际收录的解答。'}</p>
- ${netBlock}
- ${verLinks||netCompare?`<h3>中文参校说明</h3>
- <p>中文译本仅用于比较术语、章节和排印差异。章节编号和习题随版本变化，阅读版始终依据英文原件。</p>${netCompare}
- ${verLinks?`<div class="version-list">${verLinks}</div>`:''}`:''}
+ <h3>版本与编号</h3><p>本书依照英文第 4 版的习题编号和段落顺序。中文第 3 版仅供核对主题，旧版页码和题号与本书可能不同。输入“2.1-2”可以找到原题，输入“答案 2.1-2”或“手册 2.1-2”可直接查阅相应材料。</p>
  <h3>原页校注</h3><p>底本里的疑似误植保留原貌，正文旁给出校注，便于查对。发现并核对的问题可从这里定位。</p>
  <details><summary>查看 ${shelf.annotations?.length||0} 条校注</summary><ol class="advice-list">${(shelf.annotations||[]).filter(([id])=>table.has(id)).map(([id,i,p,body])=>`<li><a href="${jump(id,i)}">${safe(books[family(table.get(id).k)].name)} · ${safe(table.get(id).t)} · PDF ${p}</a><div>${safe(body)}</div></li>`).join('')}</ol></details>
  <h3>Markdown 文稿</h3><p>两种语言的分节文件位于“书库 / 文稿”，可从“目录.md”进入。普通表格可以复制为 Markdown，含跨行、跨列或颜色标记的表格保留 HTML。设置面板还可以导出当前阅读模式的整节内容。</p>
@@ -880,137 +1103,573 @@ function about(){
 }
 const marked=(t,q)=>{if(!q)return safe(t);const i=t.toLocaleLowerCase().indexOf(q.toLocaleLowerCase());return i<0?safe(t):safe(t.slice(0,i))+'<mark>'+safe(t.slice(i,i+q.length))+'</mark>'+safe(t.slice(i+q.length))}
 function search(){
- const book=activeShelf||'*'
- popup('搜索',`<div class="querybox">${ic('search')}<input type="search" id="query" spellcheck="false" autocomplete="off" placeholder="搜索中文、英文、题号或小节"><kbd>Esc</kbd></div>
- <div class="search-tabs"><button data-act="scope:*" class="${book==='*'?'chosen':''}">全部</button>${Object.keys(books).map(k=>`<button data-act="scope:${k}" class="${book===k?'chosen':''}">${books[k].name}</button>`).join('')}</div>
- <div id="search-status" role="status"></div><div class="results"></div>`,'search-dlg')
- const q=by('query');q.dataset.scope=book;q.focus();q.oninput=()=>{
-  searchTask++;clearTimeout(q.timer)
-  q.timer=setTimeout(()=>{if(q.isConnected&&modal.open)runSearch()},145)
+ if(modal.open&&modal.matches('.search-dlg')){by('query').select();return}
+ const en=opts.mode==='en',t=(zh,english)=>en?english:zh
+ const groups=current?[['all',t('全书','Book')],['chapter',t('本章','Chapter')],['section',t('本节','Section')]]:[]
+ const name=t('搜索全书','Search this book')
+ modal.className='search-dlg'
+ modal.setAttribute('aria-label',name)
+ modal.innerHTML=`<div class="dialog-b">
+ <div class="querybox">${ic('search')}<input type="search" id="query" aria-label="${name}" aria-controls="search-results" spellcheck="false" autocomplete="off" placeholder="${t('搜索关键词、小节、图号或题号','Search terms, sections, figures or exercises')}" autofocus>
+ <button type="button" data-act="close">${t('关闭','Close')}</button></div>
+ ${groups.length?`<div class="search-tabs" role="group" aria-label="${t('搜索范围','Scope')}">${groups.map(([id,title])=>`<button data-act="scope:${id}" aria-pressed="${id==='all'}" class="${id==='all'?'chosen':''}">${title}</button>`).join('')}</div>`:''}
+ <div id="search-status" role="status"></div><div id="search-results" class="results" role="region" aria-label="${t('搜索结果','Search results')}"></div>
+ <div class="search-hint">${t('↑ ↓ 切换　Enter 打开　Esc 关闭','↑ ↓ Navigate　Enter Open　Esc Close')}</div></div>`
+ if(!modal.open)modal.showModal()
+ const q=by('query'),area=by('search-results')
+ q.dataset.scope='all';q.focus()
+ q.oninput=q.oncompositionend=e=>{
+  searchTask++;clearTimeout(q.timer);q.timer=null
+  searchState(area,'loading')
+  area.replaceChildren();by('search-status').textContent=''
+  if(!e.isComposing)q.timer=setTimeout(()=>{if(q.isConnected&&modal.open)runSearch()},120)
  }
- q.onkeydown=async e=>{
-  if(e.isComposing||!['Enter','ArrowDown'].includes(e.key))return
+ q.onkeydown=e=>{
+  if(e.isComposing||e.keyCode===229)return
+  if(e.key==='Escape'){e.preventDefault();modal.close();return}
+  if(!['Enter','ArrowDown'].includes(e.key))return
   e.preventDefault()
-  clearTimeout(q.timer)
-  const wait=runSearch(true),seq=searchTask
-  await wait
-  if(seq!==searchTask||!modal.open||!q.isConnected)return
-  const link=$('.results a',modal)
+  // Flush the debounce, but never defer a keystroke until a download completes.
+  if(q.timer)runSearch(e.key==='Enter')
+  const link=$('a',area)
   if(e.key==='Enter')link?.click();else link?.focus()
+ }
+ area.onkeydown=e=>{
+  if(e.key!=='ArrowDown'||e.isComposing)return
+  const next=e.target.closest('.search-more')||e.target.closest('a')?.nextElementSibling
+  if(next?.matches('.search-more')){
+   e.preventDefault();e.stopPropagation();next.click()
+  }
+ }
+ area.onclick=e=>{
+  const link=e.target.closest('a.hit')
+  if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.defaultPrevented)return
+  searchFlash(link.hash,link.dataset.number||searchFold(q.value.trim()).replace(/\s+/g,' '))
+  if(!link.hasAttribute('data-alternate'))return
+  const mobile=innerWidth<960
+  toast(en?(mobile?'Chinese match. Open Aa to compare both languages.':'Chinese match. Choose 中英对照 to compare both languages.'):
+   (mobile?'匹配在英文原文中。点 Aa，选择「对照」查看。':'匹配在英文原文中。选择「中英对照」查看。'))
  }
  runSearch()
 }
+function searchFold(value){
+ return value.replace(/[！-～]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xfee0)).toLowerCase()
+}
+function searchFlash(hash,phrase){
+ const registry=window.CSS?.highlights
+ if(!registry||!window.Highlight||!phrase)return
+ const key='book-search-match',seq=searchTask
+ const [,sid,row]=hash.split('/'),words=[...new Set(phrase.split(' '))]
+ registry.delete(key)
+ // The row receives .focus-row inside toBlock(). Its mutation runs before paint,
+ // so long paragraphs never flash the top of the block before the matched line.
+ const pending=new MutationObserver(check)
+ const expiry=setTimeout(stop,5000)
+ let frame=0
+ function stop(){
+  pending.disconnect();clearTimeout(expiry);cancelAnimationFrame(frame)
+ }
+ function check(){
+  if(seq!==searchTask||location.hash!==hash||modal.open){stop();return}
+  if(!ready||current?.id!==sid||visit?.hash!==hash){
+   if(row==null){cancelAnimationFrame(frame);frame=requestAnimationFrame(check)}
+   return
+  }
+  stop()
+  const root=row==null?$('.titleblock',contents):by('b'+(blocks[row]?.merged??row))
+  if(!root)return
+  const nodes=document.createTreeWalker(root,NodeFilter.SHOW_TEXT)
+  const highlight=new Highlight(),edge=readingEdge()
+  let first,visible=false
+  for(let node;node=nodes.nextNode();){
+   const el=node.parentElement
+   if(!el.closest('.cells,h1')||el.closest('button,svg,math,.katex,[aria-hidden=true]'))continue
+   const value=searchFold(node.data)
+   if(!el.getClientRects().length)continue
+   for(const word of words){
+    for(let at=value.indexOf(word);at>=0;at=value.indexOf(word,at+word.length)){
+     if(at+word.length>node.length)continue
+     const range=new Range()
+     range.setStart(node,at);range.setEnd(node,at+word.length)
+     const rect=range.getClientRects()[0]
+     if(!rect?.width)continue
+     highlight.add(range)
+     if(!first||rect.top<first.top)first=rect
+     if(rect.top>=edge-8&&rect.bottom<=innerHeight-8)visible=true
+    }
+   }
+  }
+  if(!highlight.size)return
+  registry.set(key,highlight)
+  if(!visible&&row!=null&&first.top>=innerHeight-48){
+   window.scrollBy({top:first.top-edge-(innerHeight-edge)*.28,behavior:'instant'})
+  }
+  setTimeout(()=>{if(registry.get(key)===highlight)registry.delete(key)},5000)
+ }
+ pending.observe(contents,{subtree:true,attributes:true,attributeFilter:['class'],childList:true})
+ // A section title (or a repeated visit) can have no row class change.
+ frame=requestAnimationFrame(check)
+}
+function searchExcerpt(text,words,phrase,clip=true){
+ const lower=searchFold(text),spans=[],windows=[]
+ const exact=lower.indexOf(phrase)
+ function add(lo,hi){
+  windows.push([Math.max(0,lo-38),Math.min(text.length,hi+68)])
+ }
+ if(!clip)windows.push([0,text.length])
+ else if(exact>=0)add(exact,exact+phrase.length)
+ for(const word of words){
+  let at=lower.indexOf(word)
+  if(at<0)continue
+  if(clip&&exact<0)add(at,at+word.length)
+  while(at>=0){
+   spans.push([at,at+word.length])
+   at=lower.indexOf(word,at+word.length)
+  }
+ }
+ if(!windows.length)return safe(text)
+ const merge=list=>{
+  const out=[]
+  for(const range of list.sort((a,b)=>a[0]-b[0])){
+   const prev=out.at(-1)
+   if(prev&&prev[1]>=range[0])prev[1]=Math.max(prev[1],range[1])
+   else out.push(range)
+  }
+  return out
+ }
+ const marks=merge(spans)
+ // Never truncate a second occurrence halfway through its highlight.
+ for(const window of windows)for(const [a,b] of marks){
+  if(a<window[0]&&b>window[0])window[0]=a
+  if(a<window[1]&&b>window[1])window[1]=b
+ }
+ let html='',end=0
+ for(let [lo,hi] of merge(windows)){
+  if(/[\uDC00-\uDFFF]/.test(text[lo]))lo--
+  if(/[\uDC00-\uDFFF]/.test(text[hi]))hi++
+  if(lo>end)html+='…'
+  let pos=lo
+  for(const [a,b] of marks){
+   if(a>=hi)break
+   if(b<=lo)continue
+   const start=Math.max(a,lo),finish=Math.min(b,hi)
+   html+=safe(text.slice(pos,start))+'<mark>'+safe(text.slice(start,finish))+'</mark>'
+   pos=finish
+  }
+  html+=safe(text.slice(pos,hi));end=hi
+ }
+ return html+(end<text.length?'…':'')
+}
+function searchLink(hit,words,phrase){
+ const {s,i,text,direct}=hit,en=opts.mode==='en'
+ const render=(value,clip=false)=>searchExcerpt(value,words,phrase,clip)
+ let body='',hint=false,tag=''
+ if(direct){
+  tag=en?'Direct match':'精确定位'
+  if(text)body='<p>'+render(text)+'</p>'
+ }else{
+  const lines=text==null?[s.t,s.e]:text.split('\n')
+  const preferred=en&&lines.length===2?1:0,other=1-preferred
+  const matches=lines.map(line=>{const value=searchFold(line);return words.every(w=>value.includes(w))})
+  hint=opts.mode!=='bi'&&!matches[preferred]
+  const indices=matches[preferred]?[preferred]:matches[other]?[other]:[preferred,other]
+  if(hint)tag=en?'Chinese match':'英文命中'
+  for(const index of indices){
+   if(text==null&&index===preferred)continue
+   const attr=lines.length===2?' lang="'+(index?'en':'zh-Hans')+'"':''
+   body+='<p'+attr+'>'+render(lines[index],text!=null)+'</p>'
+  }
+ }
+ return `<a class="hit ${family(s.k)}" href="${jump(s.id,i)}"${hint?' data-alternate':''}${direct?' data-number="'+safe(direct[0])+'"':''}><span class="hit-origin">${safe(group(s))}${tag?' · '+tag:''}</span><strong>${render(label(s))}</strong>${body}</a>`
+}
+function searchState(area,state){
+ area.dataset.searchState=state
+ area.setAttribute('aria-busy',String(state==='loading'))
+}
+// Also used by documents.cjs so the local section matches the published index.
+function searchRows(rows){
+ const decoder=document.createElement('textarea')
+ function rich(value=''){
+  decoder.innerHTML=value
+   .replace(/<span\b[^>]*data-tex="([^"]+)"[^>]*><\/span>/g,' $1 ')
+   .replace(/<\/?(?:sup|sub|em|b|strong)>/g,'').replace(/<[^>]*>/g,' ')
+  return decoder.value.trim().replace(/\s+/g,' ')
+ }
+ return rows.map(row=>[rich(row.z),rich(row.e),
+  ...(row.tab?[rich(row.tab.z),rich(row.tab.e)]:[])].join('\n').trim())
+}
+const sectionSearchCache=new WeakMap()
+function searchPage(area,status,items,words,phrase){
+ const en=opts.mode==='en',step=36
+ const more=document.createElement('button')
+ more.type='button';more.className='search-more'
+ let shown=0,summary='',retryButton
+ function append(focus){
+  const start=shown,total=items.length
+  // Growing the result set must not displace an active link or a later page.
+  if(shown<total){
+   if(!more.isConnected)area.append(more)
+   const batch=items.slice(start,focus?start+step:Math.max(step,shown))
+   more.insertAdjacentHTML('beforebegin',batch.map(hit=>searchLink(hit,hit.direct||words,hit.direct?.[0]||phrase)).join(''))
+   shown+=batch.length
+  }
+  status.textContent=summary+(total>step?' · '+(en?'Showing ':'已显示 ')+shown+' / '+total:'')
+  if(retryButton)status.append(retryButton)
+  if(shown===total)more.remove()
+  else more.textContent=en?'Show more ('+(total-shown)+' remaining)':'加载更多（剩余 '+(total-shown)+' 条）'
+  if(focus){
+   const next=area.children[start]
+   next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'})
+  }
+ }
+ more.onclick=()=>append(true)
+ return (state,message,retry)=>{
+  summary=message
+  retryButton=null
+  if(retry){
+   retryButton=document.createElement('button')
+   retryButton.type='button';retryButton.className='pick'
+   retryButton.textContent=en?'Retry':'重试'
+   retryButton.onclick=retry
+  }
+  append(false)
+  if(!items.length&&state==='ready')area.innerHTML='<p class="empty">'+(en?'No matches found.':'没有找到匹配内容。')+'</p>'
+  searchState(area,state)
+ }
+}
 function result(sid,q='',row=null,desc=''){
  const s=table.get(sid),k=family(s.k)
- return `<a class="hit ${k}" href="${jump(sid,row)}"><span class="hit-origin">${books[k].name} · ${parts[bucket(s.d)][0]}</span><strong>${marked(s.t,q)}</strong>
- ${desc?`<p>${marked(desc,q)}</p>`:s.e!==s.t?`<p lang="en">${marked(s.e,q)}</p>`:''}</a>`
+ return `<a class="hit ${k}" href="${jump(sid,row)}"><span class="hit-origin">${safe(group(s))}</span><strong>${marked(label(s),q)}</strong>
+ ${desc?`<p>${marked(desc,q)}</p>`:s.e!==s.t?`<p lang="${opts.mode==='en'?'zh':'en'}">${marked(opts.mode==='en'?s.t:s.e,q)}</p>`:''}</a>`
 }
-function questionHits(task,key,pinned){
- const {s,b}=task,n=taskNumber(b),en=opts.mode==='en'
- const list=taskLinks(task).filter(([,id])=>table.has(id))
- const first=list.findIndex(([,id])=>table.get(id).d===key.want)
- if(first>0)list.unshift(...list.splice(first,1))
- return list.map(([name,id,i])=>{
-  const link=table.get(id)
-  const shared=link.l?.filter(([tag])=>tag.startsWith('原题 ')).map(([tag])=>tag.slice(3))
-  const note=shared?.length>1?(en?'Shared solution for ':'合并解答 ')+shared.join(' / '):''
-  let desc
-  if(link===s)desc=plain((en?b.e:b.z)||b.e).slice(0,112)
-  else if(link.d===1)desc=n+' · '+label(s)+(name.includes(' · ')?' · '+name.split(' · ')[1]:'')
-  else desc=note||label(s)
-  pinned.add(jump(id,i))
-  return result(id,n,i,desc)
+// The number index contains only validated links from the manuscript.
+// For a shared solution keep both numbers and retain the source question.
+function questionHits(raw,inside){
+ const key=numberQuery(raw)
+ let number=key.id
+ if(!key.sid){
+  if(!current||!/^\d+$/.test(number))return []
+  const source=current.d===0?current.id:current.l?.find(([name])=>name.startsWith('原题'))?.[1]
+  const candidates=Object.keys(questionIndex).filter(n=>questionIndex[n][0]===source&&n.endsWith('-'+number))
+  if(candidates.length!==1)return []
+  number=candidates[0]
+ }
+ const target=questionIndex[number]
+ if(!target)return []
+ const [sid,i,links]=target,source=table.get(sid),en=opts.mode==='en'
+ const names=['原题','讲义','手册','答案']
+ const list=taskLinks({s:source,i,b:{l:links}}).filter(([,id])=>inside(table.get(id)))
+ const desired=list.findIndex(([,id])=>table.get(id).d===key.want)
+ if(desired>0)list.unshift(...list.splice(desired,1))
+ return list.map(([,id,i],idx)=>{
+  const s=table.get(id)
+  const shared=s.l?.filter(([name])=>name.startsWith('原题 ')).map(([name])=>name.slice(3))
+  const title=resourceName(names[s.d])+' '+(shared?.length>1?shared.join(' / '):number)
+  const missing=idx===0&&desired<0&&key.want?(en?' · Not included: ':' · 未收录')+resourceName(names[key.want]):''
+  return {s,i,text:title+missing,direct:[number.toLowerCase()]}
  })
 }
 async function runSearch(activate=false){
  const seq=++searchTask,q=by('query')
- if(!q)return
- const scope=q.dataset.scope,raw=q.value.trim(),term=raw.replace(/[！-～]/g,ch=>ch.normalize('NFKC'))
- const area=$('.results',modal),status=by('search-status')
- const keys=scope==='*'?Object.keys(books):[scope]
+ if(!q||!modal.open)return
+ clearTimeout(q.timer);q.timer=null
+ const scope=q.dataset.scope,raw=q.value.trim(),phrase=searchFold(raw).replace(/\s+/g,' ')
+ const area=by('search-results'),status=by('search-status'),en=opts.mode==='en'
+ const keys=Object.keys(books)
+ const inside=s=>!!s&&(scope==='all'||!current||(scope==='chapter'?s.g===current.g:s.id===current.id))
  const stale=()=>seq!==searchTask||!modal.open||!q.isConnected
- area.scrollTop=0
- if(!term){
-  status.textContent=keys.includes('clrs')?'章节入口 · 输入 2.1-2 查原题，输入「答案 2.1-2」查解答':'章节入口'
-  area.innerHTML=keys.map(k=>result(books[k].sample)).join('')
+ area.replaceChildren();area.scrollTop=0
+ if(!phrase){
+  searchState(area,'idle')
+  const examples=en?['insertion sort','§2.3','Figure 2.2','2.1-2','Answer 2.1-2']:['插入排序','§2.3','图 2.2','2.1-2','答案 2.1-2']
+  status.innerHTML=scope==='all'?`<div class="suggest">${en?'Try':'试试'}${examples.map(v=>`<button type="button" data-act="example:${safe(v)}">${safe(v)}</button>`).join('')}</div>`:safe(scope==='chapter'?group(current):label(current))
   return
  }
- const key=numberQuery(term),direct=keys.includes('clrs')&&(key.sid||(/^\d+$/.test(key.id)&&current&&family(current.k)==='clrs'))
- const pinned=new Set()
- let caption='',query=term
- area.innerHTML='';status.textContent='正在检索…'
- if(direct){
-  let task
-  try{task=await findQuestion(key,current)}catch{/* Full-text search can still locate references. */}
-  if(stale())return
-  if(task){
-   const quick=questionHits(task,key,pinned)
-   const number=taskNumber(task.b)
-   if(key.sid)query=number
-   caption=number+' · '+(task.b.l?.length?'原题与配套资料':'未收录解答')+' · '
-   area.innerHTML=quick.join('')
-   if(activate)return
-  }else if(key.sid)query=key.id
+ const words=[...new Set(phrase.split(' '))]
+ const items=questionHits(raw,inside),titles=[],local=[],target=lookupNumber(raw)
+ const render=searchPage(area,status,items,words,phrase)
+ if(!items.length&&target&&inside(table.get(target[0]))){
+  const [id,i,zh,english]=target
+  const number=phrase.match(/(?:\d+|[a-d])(?:\.\d+)*$/)?.[0]
+  items.push({s:table.get(id),i,text:i==null?'':(en?english:zh)||english,direct:[number||phrase]})
  }
- const find=query.toLocaleLowerCase()
- const titleRows=routes.filter(s=>keys.includes(family(s.k))&&(s.e+' '+s.t).toLocaleLowerCase().includes(find)&&!pinned.has(jump(s.id,0)))
- titleRows.sort((a,b)=>Number(!(a.t+' '+a.e).toLowerCase().startsWith(find))-Number(!(b.t+' '+b.e).toLowerCase().startsWith(find)))
- const titles=titleRows.slice(0,9).map(s=>result(s.id,query)).join('')
- area.insertAdjacentHTML('beforeend',titles);status.textContent=caption+'正在检索正文…'
- try{
-  await Promise.all(keys.map(k=>indexCache[k]?null:loadFile('search/'+k)))
-  if(stale())return
-  let hits=0,body=[],seen=new Set()
-  for(const k of keys){
-   const data=indexCache[k]
-   for(const [id,texts] of data){
-    let count=0
-    for(let i=0;i<texts.length;i++){
-     const s=texts[i],at=s.toLowerCase().indexOf(find)
-     if(at<0)continue
-     hits++
-     if(body.length>=85||count>6||pinned.has(jump(id,i)))continue
-     const start=Math.max(s.lastIndexOf('\n',at)+1,at-45),right=s.indexOf('\n',at),end=Math.min(right===-1?s.length:right,at+query.length+80)
-     const desc=s.slice(start,end)
-     const key=id+':'+desc
-     if(seen.has(key))continue
-     seen.add(key);count++
-     body.push(result(id,query,i,(start>0&&s[start-1]!=='\n'?'…':'')+desc+(end<s.length&&s[end]!=='\n'?'…':'')))
+ const pinned=new Set(items.map(({s,i})=>jump(s.id,i)))
+ const directCount=en?pinned.size+' direct '+(pinned.size===1?'match':'matches'):'精确定位 '+pinned.size+' 条'
+ if(activate&&pinned.size){render('ready',directCount);return}
+ function collect(list,s,i,text){
+  const lower=searchFold(text??(s.t+'\n'+s.e)),exact=lower.includes(phrase)
+  if(!exact&&!words.every(w=>lower.includes(w)))return
+  if(pinned.has(jump(s.id,i)))return
+  list.push({s,i,text,exact})
+ }
+ for(const s of routes)if(inside(s)&&keys.includes(family(s.k)))collect(titles,s,null,null)
+ const section=current&&blocks.length===current.n?current:null
+ if(section){
+  if(!sectionSearchCache.has(blocks))sectionSearchCache.set(blocks,searchRows(blocks))
+  sectionSearchCache.get(blocks).forEach((text,i)=>collect(local,section,i,text))
+ }
+ // Apply the same ranking with a warm or cold cache. Never reorder visible hits.
+ function add(hits){
+  items.push(...hits.filter(h=>h.exact),...hits.filter(h=>!h.exact))
+ }
+ add([...titles,...local])
+ function show(state){
+  const parts=[],body=items.length-titles.length-pinned.size
+  if(pinned.size)parts.push(directCount)
+  if(titles.length)parts.push(en?titles.length+(titles.length===1?' title':' titles'):titles.length+' 个标题')
+  if(body)parts.push(en?body+(body===1?' paragraph':' paragraphs'):body+' 段正文')
+  if(words.length>1){
+   const exact=items.filter(h=>h.exact).length
+   if(exact&&exact<titles.length+body)parts.push(en?exact+' with exact phrase':exact+' 条连续匹配')
+  }
+  if(state==='loading')parts.push(en?'Loading full text…':'正在加载全文索引…')
+  if(state==='error')parts.push(en?'Could not load the text index.':'全文索引加载失败。')
+  render(state,parts.join(' · '),state==='error'?()=>{q.focus();complete()}:null)
+ }
+ if(scope==='section'&&section){show('ready');return}
+ async function complete(){
+  const body=[]
+  try{
+   const missing=keys.filter(k=>!Array.isArray(indexCache[k]))
+   if(missing.length){
+    show('loading')
+    await Promise.all(missing.map(k=>loadFile('search/'+k)))
+    if(stale())return
+   }
+   for(const k of keys){
+    for(const [id,texts] of indexCache[k]){
+     const s=table.get(id)
+     if(s!==section&&inside(s))texts.forEach((text,i)=>collect(body,s,i,text))
     }
    }
+  }catch(e){
+   if(!stale())show('error')
+   return
   }
-  status.textContent=caption+`${titleRows.length} 个标题 · ${hits.toLocaleString('en-US')} 段正文`+((body.length<hits||titleRows.length>9)?' · 显示部分结果，可输入更多关键词':'')
-  area.insertAdjacentHTML('beforeend',body.join(''))
-  if(!area.children.length)area.innerHTML='<p class="empty">没有找到匹配内容。</p>'
- }catch(e){if(!stale())status.textContent=caption+'未能载入搜索索引，请确认书库文件夹完整。'}
+  add(body)
+  show('ready')
+ }
+ return complete()
 }
 function showMarks(){
- const marks=Object.values(opts.marks).filter(m=>table.has(m.sid)).sort((a,b)=>b.updated-a.updated)
- popup('书签与笔记',`<div class="mark-list">${marks.map(m=>`<div>${result(m.sid,'',m.i,m.note||m.label)}${btn('delete:'+m.sid+':'+m.i,'cross','移除书签')}</div>`).join('')||'<p class="empty">将指针移到段落旁，点书签图标即可标记这一段，或写下笔记。</p>'}</div><div class="tools-row"><button data-act="backup">${ic('download',15)} 导出书签</button><button data-act="import">导入书签</button><input id="marksfile" type="file" accept=".json" hidden></div>`,'bookmarks')
+ const marks=Object.values(opts.marks).sort((a,b)=>b.updated-a.updated)
+ const active=markTarget()
+ const choices=active?`<div class="mark-choices"><p>${safe(active.heading)}</p>
+ <button data-act="mark:${active.h}">${opts.marks[current.id+':'+active.h]?'编辑小节书签':'标记本节'}</button>
+ <button data-act="mark:${active.i}">${opts.marks[current.id+':'+active.i]?'编辑段落笔记':active.selected?'标记选中段落':'标记当前段落'}</button>
+ </div>`:''
+ const last=opts.last&&table.get(opts.last.sid)
+ const progress=last?`<div class="reading-progress"><a data-resume href="${jump(last.id,opts.last.i)}" title="继续阅读">上次读到 · ${safe(label(last))}</a>${clearButton()}</div>`:''
+ const caution=notes.temporary?'部分更改只在本页有效。请在关闭前导出书签。':notes.unreadable?'无法读取部分本地记录。请检查浏览器存储权限。':''
+ const notice=caution?`<p class="record-warning" role="status">${caution}</p>`:''
+ const html=`${choices}${notice}${progress}<div class="mark-list">${marks.map(m=>{
+  const slot=(m.section?'s':'')+m.i
+  const desc=[m.section?'小节':'段落',m.label].filter(Boolean).join(' · ')
+  const url=jump(m.sid,m.i)
+  return `<div><a class="hit" href="${url}"><span class="hit-origin">${safe(label(table.get(m.sid)))}</span><strong>${safe(desc)}</strong>${m.note?`<p>${safe(m.note)}</p>`:''}</a>
+  ${btn('delete:'+m.sid+':'+slot,'cross','移除书签')}</div>`
+ }).join('')||'<p class="empty">在正文按 M 标记当前段落，也可以先选中文字。</p>'}</div>
+ <div class="tools-row"><button data-act="backup">${ic('download',15)} 导出书签</button><button data-act="import">导入书签</button><input id="marksfile" type="file" accept=".json" hidden></div>`
+ if(current&&ready)readerPanel('marks',html)
+ else popup('书签与笔记',html,'bookmarks')
  by('marksfile').onchange=async e=>{
-  const f=e.target.files[0];if(!f||f.size>8e6)return toast('文件过大')
+  const file=e.target.files[0]
+  if(!file)return
+  if(file.size>8e6)return toast('文件过大')
   try{
-   const list=JSON.parse(await f.text());if(!Array.isArray(list))throw Error()
-   let count=0
-   for(const a of list){
-    const s=table.get(a.sid);if(!s||!Number.isInteger(a.i)||a.i<0||a.i>=s.n)continue
-    const key=s.id+':'+a.i
-    if(opts.marks[key]&&opts.marks[key].updated>a.updated)continue
-    opts.marks[key]={sid:s.id,i:a.i,label:String(a.label||'').slice(0,120),note:String(a.note||'').slice(0,4000),updated:Number(a.updated)||Date.now()};count++
-   }
-   save();showMarks();toast('已导入 '+count+' 条书签');refreshRows()
+   const list=JSON.parse(await file.text())
+   if(!Array.isArray(list))throw Error()
+   const {count,skipped}=notes.merge(list)
+   updatePins()
+   showMarks()
+   toast('已导入 '+count+' 条书签'+(skipped?'，跳过 '+skipped+' 条':'')+(notes.temporary?'。仅本页有效，请导出备份':''))
   }catch{toast('无法读取书签备份')}
  }
 }
-function showMark(i){
- if(!current||!blocks[i])return
- const key=current.id+':'+i,old=opts.marks[key],b=blocks[i]
- const label=(text(b.z||b.e)||b.a||'原书插图').slice(0,99)
- popup(old?'编辑笔记':'添加书签',`<div class="clip">${safe(current.t)} · PDF ${b.p}</div><p class="quote-note">${safe(label)}</p>
- <textarea maxlength="4000" id="memo" placeholder="写下笔记（可选）">${safe(old?.note||'')}</textarea>
- <div class="tools-row"><button data-act="${old?'remove:'+i:'close'}">${old?'移除书签':'取消'}</button><button class="primary" data-act="store:${i}">保存书签</button></div>`,'note-box')
+let selectedMemo=null,draft=null
+function selectedBlock(){
+ const selection=window.getSelection()
+ if(!selection||selection.isCollapsed)return
+ const node=selection.anchorNode
+ const el=(node instanceof Element?node:node?.parentElement)?.closest('#flow .row')
+ if(el&&el.isConnected)return Number(el.dataset.i)
+}
+function captureSelection(){
+ const i=selectedBlock()
+ selectedMemo=current&&i!=null?{sid:current.id,i}:null
+}
+document.addEventListener('pointerdown',e=>{
+ if(!booted)return
+ if(e.target.closest('[data-act="prefs"],[data-act="marks"]')&&!modal.open)captureSelection()
+ else if(!modal.open)selectedMemo=null
+},true)
+function markTarget(){
+ if(!current||!ready||!blocks.length)return
+ const pick=selectedMemo?.sid===current.id?selectedMemo.i:selectedBlock()
+ const i=blocks[pick]?pick:lastBlock
+ let node=by('b'+i)
+ while(node&&!node.matches('.k-h2,.k-h3,.k-h4'))node=node.previousElementSibling
+ const h=node?Number(node.dataset.i):0
+ return {i,h:'s'+h,selected:i===pick,heading:node?taskName(blocks[h],h):label(current)}
+}
+function slotInfo(slot){
+ const section=String(slot).startsWith('s')
+ const i=Number(section?slot.slice(1):slot),b=blocks[blocks[i]?.merged??i]
+ if(!current||!b||!ready)return
+ const excerpt=section?(/^h[234]$/.test(b.k)?taskName(b,i):label(current)):
+  (text((opts.mode==='en'&&b.e)||b.z||b.e)||b.a||'原书插图').slice(0,99)
+ return {sid:current.id,i,...(section?{section:true}:{}),label:excerpt}
+}
+function showMark(slot){
+ const info=slotInfo(slot)
+ if(!info)return
+ const key=notes.locate(info),old=opts.marks[key]
+ draft={key,info,old}
+ popup(old?'编辑笔记':'添加书签',`<div class="clip">${info.section?'小节':'段落'} · ${safe(label(current))} · PDF ${blocks[info.i].p}</div><p class="quote-note">${safe(info.label)}</p>
+ <textarea maxlength="4000" id="memo" aria-label="笔记" placeholder="写下笔记（可选）">${safe(old?.note||'')}</textarea>
+ <p id="draft-warning" class="record-warning" role="status" hidden></p>
+ <div class="tools-row"><button data-act="${old?'remove:'+slot:'close'}">${old?'移除书签':'取消'}</button><button class="primary" data-act="store:${slot}">保存书签</button></div>`,'note-box')
  by('memo').focus()
 }
+function changedDraft(){
+ const warning=by('draft-warning')
+ if(!warning||!draft)return
+ const live=opts.marks[draft.key]
+ warning.textContent=live?'另一页已更改这条书签。最新笔记为「'+(live.note||'无笔记')+'」。请合并后再保存。':'另一页已移除这条书签。保存可重新添加。'
+ warning.hidden=false
+}
+function saveMark(slot){
+ if(!draft||draft.key!==current.id+':'+slot||!by('memo'))return
+ const note=by('memo').value.trim()
+ const mark={...draft.info,updated:Date.now(),note}
+ let status=notes.edit(draft.key,mark,draft.old)
+ if(status==='conflict'){
+  changedDraft()
+  if(!confirm('其他页面已更改这条书签。要用当前笔记覆盖最新记录吗？取消可保留草稿并查看最新内容。'))return
+  status=notes.edit(draft.key,mark,draft.old,true)
+ }
+ modal.close()
+ updatePins()
+ toast(status==='ok'?'书签已保存':'浏览器无法保存，书签仅本页有效。请在关闭前导出')
+}
+function deleteMark(op,x,y){
+ const key=op==='delete'?x+':'+y:current.id+':'+x
+ const old=op==='delete'?opts.marks[key]:draft?.old
+ if(old?.note&&!confirm('移除此书签和笔记？'))return
+ const status=notes.edit(key,null,old)
+ if(status==='conflict'){
+  if(op==='delete')showMarks()
+  else changedDraft()
+  toast('其他页面刚修改了这条书签，未移除')
+  return
+ }
+ updatePins()
+ if(op==='delete')showMarks()
+ else modal.close()
+ if(status==='temporary')toast('浏览器无法保存，移除仅在本页有效')
+}
+function inlineNotes(s,slots){
+ return slots.flatMap(i=>['', 's'].map(prefix=>{
+  const slot=prefix+i,mark=opts.marks[s.id+':'+slot]
+  if(!mark||(!mark.note&&!mark.section&&i===slots[0]))return ''
+  return `<button class="note-line" data-act="mark:${slot}">${ic('mark',13)}${prefix?'小节书签'+(mark.note?' · ':''):''}${safe(mark.note||(!prefix?'原段书签':''))}</button>`
+ })).join('')
+}
+function updatePins(){
+ if(!current||!ready||!by('flow'))return
+ const slots=mergedSlots(blocks)
+ const anchor=by('b'+lastBlock),before=anchor?.getBoundingClientRect().top
+ for(const row of by('flow').children){
+  const i=+row.dataset.i
+  const saved=!!opts.marks[current.id+':'+i]
+  const pin=$('.pin',row)
+  if(!pin)continue
+  pin.classList.toggle('saved',saved)
+  row.classList.toggle('marked',saved)
+  pin.title=saved?'查看书签或笔记':'添加书签或笔记'
+  pin.setAttribute('aria-label',pin.title)
+  for(const prev of $$(':scope > .note-line',row))prev.remove()
+  const html=inlineNotes(current,slots[i])
+  if(html)row.insertAdjacentHTML('beforeend',html)
+ }
+ if(before!==undefined&&scrollY>0)window.scrollBy({top:anchor.getBoundingClientRect().top-before,behavior:'instant'})
+}
+
+function clearButton(){
+ return '<button data-act="clear-progress" class="clear-progress" title="清除上次阅读进度，保留书签与笔记">清除进度</button>'
+}
+function homeProgress(){
+ const spot=opts.recent.clrs||opts.last||opts.spots.clrs
+ const section=spot&&table.get(spot.sid)
+ return section?`<a class="last-read" data-resume href="${jump(section.id,spot.i)}">上次读到 · ${parts[bucket(section.d)][0]} · ${safe(section.t)}</a>${clearButton()}`:''
+}
+function refreshProgress(){
+ if(current||!ready)return
+ // A previous tab can update or clear any volume independently. Refresh
+ // the links in place to preserve expanded parts and keyboard focus.
+ const slot=$('.home-progress',contents)
+ if(slot)slot.innerHTML=homeProgress()
+ for(const node of $$('[data-volume]',contents)){
+  const vol=node.dataset.volume,spot=opts.spots[vol],s=spot&&table.get(spot.sid)
+  const a=node.lastElementChild,tag=s?'a':'span'
+  const item=document.createElement(tag)
+  if(s){
+   item.textContent='续读 · '+s.t;item.href=jump(s.id,spot.i)
+   item.title=s.t;item.dataset.resume='';item.setAttribute('aria-label','续读'+parts[vol][0]+'，'+s.t)
+  }else item.textContent=sections[vol].length+' 项'
+  a.replaceWith(item)
+ }
+ const resume=$('.guide-refs [data-resume]',contents)
+ resume?.remove()
+ const textbook=opts.spots.clrs
+ if(textbook&&table.has(textbook.sid)&&opts.recent.clrs?.sid!==textbook.sid){
+  $('.guide-refs',contents)?.insertAdjacentHTML('beforeend',`<a data-resume href="${jump(textbook.sid,textbook.i)}">续读教材 ${ic('go',14)}</a>`)
+ }
+ const target=$('.folio-actions .start, .intro-actions .start',contents)
+ if(target){
+  const vol=$('.volume-tabs .on',contents)?.hash.split('/')[2]
+  const spot=vol?opts.spots[vol]:opts.recent.clrs||opts.last||opts.spots.clrs
+  const has=!!(spot&&table.has(spot.sid))
+  target.href=has?jump(spot.sid,spot.i):jump(!vol||vol==='clrs'?books.clrs.first:sections[vol][0].id)
+  target.toggleAttribute('data-resume',has)
+  target.innerHTML=(has?'继续阅读':'开始阅读')+' '+ic('go',16)
+ }
+}
+function clearProgress(){
+ if(!confirm('清除这本书的续读位置？书签和笔记将保留。'))return
+ clearTimeout(clock)
+ progressPaused=true;positionDirty=false
+ for(const volume of sub.clrs)delete opts.spots[volume]
+ delete opts.recent.clrs
+ opts.last=null
+ const ok=save(true)
+ refreshProgress()
+ if(modal.open&&modal.classList.contains('bookmarks'))showMarks()
+ toast(ok?'阅读进度已清除，书签和笔记已保留':'浏览器无法保存，仅在本页清除')
+}
+function externalChange(kind,detail){
+ if(kind==='paper'){
+  opts.lightTone=detail
+  if(opts.tone!=='dark')opts.tone=detail
+  document.documentElement.dataset.tone=opts.tone
+  if(booted&&modal.open&&modal.classList.contains('book-type'))showPrefs()
+  return
+ }
+ if(!booted)return
+ if(kind==='progress'){
+  if(!detail.last&&opts.last){progressPaused=true;positionDirty=false}
+  const same=detail.last?.sid===opts.last?.sid&&detail.last?.i===opts.last?.i
+  Object.assign(opts,detail)
+  if(same)return
+  refreshProgress()
+ }else{
+  updatePins()
+  if(modal?.open&&by('memo')&&draft&&!notes.same(opts.marks[draft.key],draft.old))changedDraft()
+  if(modal?.open&&modal.classList.contains('book-type'))showPrefs()
+ }
+ if(modal?.open&&modal.classList.contains('bookmarks'))showMarks()
+}
+
 function refreshRows(){
  if(!current||!ready)return
  const pos=lastBlock,el=by('b'+pos),before=el?.getBoundingClientRect().top
@@ -1059,14 +1718,14 @@ function openDetail(source){
  const math=source.hasAttribute('data-tex')
  media.className='reader-detail'
  media.dataset.trace=''
+ media.move=null
+ media.setAttribute('aria-description','加减键缩放，方向键移动，0 或 W 适宽，D 查看细节，Esc 关闭')
  media.setAttribute('aria-label',math?'公式查看器':'表格查看器')
  media.innerHTML=`<div class="media-head">
   <strong>${math?'公式':'表格'}</strong><div class="push"></div>
-  ${math?'<button class="detail-copy">复制 LaTeX</button>':''}
-  ${btn('zoom:-1','minus','缩小')}<output></output>${btn('zoom:1','plus','放大')}
-  <button data-act="fit" class="detail-fit">适宽</button>
-  ${btn('hide-media','cross','关闭')}</div>
-  <div class="detail-viewport" tabindex="0"><div class="detail-paper"></div></div>`
+  ${math?'<button type="button" class="detail-copy" aria-live="polite">复制 LaTeX</button>':''}
+  ${mediaControls(false)}</div>
+  <div class="detail-viewport" tabindex="0" aria-label="${math?'公式':'表格'}阅读区"><div class="detail-paper"></div></div>`
  const pane=$('.detail-viewport',media),paper=$('.detail-paper',pane)
  const baseSize=Math.max(16,opts.size)
  if(math){
@@ -1075,9 +1734,22 @@ function openDetail(source){
   wrapper.dataset.tex=source.dataset.tex
   wrapper.dataset.display='1'
   paper.append(wrapper);renderTypography(paper)
+  const evidence=shelf.gaps?.[source.dataset.gap]
+  if(evidence){
+   const box=document.createElement('div')
+   box.className='math-source'
+   box.textContent='校补依据 · '+evidence[1]
+   media.append(box)
+  }
   const button=$('.detail-copy',media)
-  button.onclick=async()=>{if(await copyText(source.dataset.tex))button.textContent='已复制'}
-  wrapper.onclick=()=>button.click()
+  let notice
+  button.onclick=async()=>{
+   if(!await copyText(source.dataset.tex)||!button.isConnected)return
+   clearTimeout(notice)
+   button.textContent='已复制'
+   notice=setTimeout(()=>{button.textContent='复制 LaTeX'},1800)
+  }
+  wrapper.onclick=()=>{if(window.getSelection()?.isCollapsed)button.click()}
   wrapper.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();button.click()}}
  }else{
   const cells=$$('.table-view',source).filter(el=>el.clientWidth)
@@ -1110,13 +1782,13 @@ function openDetail(source){
     if(on){
      const stack=document.createElement('div')
      stack.className='table-records'
-     stack.style.width=Math.max(190,Math.min(740,pane.clientWidth-80))+'px'
      if(grid.caption)stack.append(grid.caption.cloneNode(true))
      for(const row of grid.tBodies[0].rows){
       const record=document.createElement('dl')
       for(const cell of row.cells){
        const term=document.createElement('dt'),value=document.createElement('dd')
-       term.innerHTML=grid.rows[0].cells[cell.cellIndex].innerHTML;value.innerHTML=cell.innerHTML
+       for(const child of grid.rows[0].cells[cell.cellIndex].childNodes)term.append(child.cloneNode(true))
+       for(const child of cell.childNodes)value.append(child.cloneNode(true))
        record.append(term,value)
       }
       stack.append(record)
@@ -1126,53 +1798,149 @@ function openDetail(source){
     grid.hidden=on
     switcher.textContent=on?'原表':'逐行'
     switcher.setAttribute('aria-pressed',String(on))
-    scale=1;paper.style.zoom=1;$('output',media).value='100%'
-    pane.scrollTo(0,0)
+    fit(true)
    }
   }
  }
- media.showModal()
- let scale=1
- function change(dir){
-  const x=(pane.scrollLeft+pane.clientWidth/2)/pane.scrollWidth
-  const y=(pane.scrollTop+pane.clientHeight/2)/pane.scrollHeight
-  if(dir===0){
-   paper.style.zoom=1
-   scale=Math.min(1.6,Math.max(.35,(pane.clientWidth-34)/paper.offsetWidth))
-  }else scale=Math.min(4,Math.max(.35,scale*(dir>0?1.25:.8)))
-  paper.style.zoom=scale
-  $('output',media).value=Math.round(scale*100)+'%'
-  pane.scrollTo(pane.scrollWidth*x-pane.clientWidth/2,pane.scrollHeight*y-pane.clientHeight/2)
- }
  paper.style.fontSize=baseSize+'px'
- media.changeScale=change
- media.refit=()=>change(0)
- $('output',media).value='100%'
- if(math&&paper.offsetWidth<pane.clientWidth-34)change(0)
- pane.scrollTo(0,0);pane.focus({preventScroll:true})
+ media.showModal()
+ let scale=1,fitted=true
+ const controls=scaleControls(.2,5)
+ function size(value){
+  scale=value
+  paper.style.zoom=value
+  controls(value)
+ }
+ function fit(initial=false){
+  if(!media.open||!paper.isConnected)return
+  const stack=$('.table-records',paper)
+  if(stack)stack.style.width=Math.max(160,Math.min(740,pane.clientWidth-2*baseSize-36))+'px'
+  fitted=true
+  paper.style.zoom=1
+  const width=Math.max(1,paper.getBoundingClientRect().width)
+  const target=Math.min(math?1.75:1,Math.max(1,pane.clientWidth-34)/width)
+  // A restored multi-panel table can be several screens wide. Keep it
+  // legible on entry. The explicit width command still fits every column.
+  if(initial&&!math&&target<.72){
+   fitted=false;size(1);pane.scrollTo(0,0);return
+  }
+  size(target)
+  // A vertical scrollbar can appear after the final round of font layout.
+  if(pane.scrollWidth>pane.clientWidth+1)size(scale*Math.max(1,pane.clientWidth-36)/paper.getBoundingClientRect().width)
+  pane.scrollTo(0,0)
+ }
+ function zoom(factor,point){
+  const value=Math.min(5,Math.max(Math.min(.2,scale),scale*factor))
+  if(value===scale)return
+  fitted=false
+  followPoint(pane,paper,()=>size(value),point)
+ }
+ media.zoom={change:dir=>dir?zoom(dir>0?1.25:.8):fit(),wide:fit,detail:()=>zoom(Math.max(1.5,1.75/scale))}
+ media.refit=()=>{if(fitted)fit()}
+ pane.onwheel=e=>{if(e.ctrlKey){e.preventDefault();zoom(wheelScale(e),e)}}
+ fit(true)
+ document.fonts.ready.then(()=>{if(fitted)fit()})
+ pane.focus({preventScroll:true})
+}
+function mediaControls(plate){
+ return `<div class="media-zoom">
+ ${btn('zoom:-1','minus','缩小','','aria-keyshortcuts="-"')}<output aria-label="缩放比例"></output>${btn('zoom:1','plus','放大','','aria-keyshortcuts="+"')}
+ <button type="button" data-act="fit" class="detail-fit" title="${plate?'查看全图 (0)':'适合宽度 (0 / W)'}">${plate?'全图':'适宽'}</button>
+ ${plate?'<button type="button" class="detail-fit media-width" title="适合宽度 (W)">适宽</button><button type="button" class="detail-fit media-detail" title="查看细节 (D)，也可在图中双击">细节</button>':''}
+ ${btn('hide-media','cross','关闭','','aria-keyshortcuts="Escape"')}</div>`
+}
+function scaleControls(min,max){
+ const out=$('output',media),minus=$('[data-act="zoom:-1"]',media),plus=$('[data-act="zoom:1"]',media)
+ return value=>{
+  if(out)out.value=Math.round(value*100)+'%'
+  minus.disabled=value<=min+.0001
+  plus.disabled=value>=max-.0001
+ }
+}
+// Anchor to the rendered content, including its auto margins when it is smaller
+// than the pane. A double click moves the chosen point to the centre.
+function followPoint(pane,item,resize,from,to=from){
+ const box=pane.getBoundingClientRect()
+ const centre={clientX:box.left+pane.clientWidth/2,clientY:box.top+pane.clientHeight/2}
+ from=from||centre;to=to||centre
+ const before=item.getBoundingClientRect()
+ const x=(from.clientX-before.left)/Math.max(before.width,1),y=(from.clientY-before.top)/Math.max(before.height,1)
+ resize()
+ const after=item.getBoundingClientRect()
+ pane.scrollBy(after.left+after.width*x-to.clientX,after.top+after.height*y-to.clientY)
+}
+function wheelScale(e){
+ const delta=e.deltaY*(e.deltaMode?16:1)
+ return Math.exp(-Math.max(-250,Math.min(250,delta))/500)
+}
+function stepButtons(t){
+ const steps=diagramSteps(t.outerHTML)
+ if(!steps.length)return
+ const english=opts.mode==='en',set=document.createElement('div')
+ set.className='plate-steps'
+ set.setAttribute('role','group')
+ set.setAttribute('aria-label',english?'Individual panels':'分步图')
+ const options=[['',t.currentSrc||t.src],...steps]
+ for(const [i,[letter,src]] of options.entries()){
+  const label=letter?'('+letter+')':english?'All':'总览'
+  const button=document.createElement('button')
+  button.type='button'
+  button.setAttribute('aria-pressed',String(!i))
+  button.setAttribute('aria-controls','viewer-img')
+  button.textContent=label
+  button.title=letter?(english?'Show panel ':'查看分图 ')+label:english?'Show all panels':'查看全部分图'
+  button.onclick=()=>{
+   if(button.getAttribute('aria-pressed')==='true')return
+   for(const item of set.children)item.setAttribute('aria-pressed',String(item===button))
+   const alt=letter?label+' · '+t.alt:t.alt
+   media.zoom.swap({src,alt},true)
+  }
+  button.onkeydown=e=>{
+   if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return
+   e.preventDefault();e.stopPropagation()
+   const idx=e.key==='Home'?0:e.key==='End'?options.length-1:i+(e.key==='ArrowLeft'?-1:1)
+   const next=set.children[idx]
+   if(next){next.focus();next.click()}
+  }
+  set.append(button)
+ }
+ $('.media-head',media).append(set)
 }
 function largeImage(t){
  media.dataset.trace=''
  media.className='lightbox';media.dataset.doc='';media.dataset.page=t.closest('.row')?.dataset.p||''
- const src=t.currentSrc||t.getAttribute('src')
+ const src=t.currentSrc||t.src
  const controls=t.closest('figure.cell')?.previousElementSibling
- const language=controls?.matches('.figure-language')?controls.outerHTML:''
+ const language=controls?.matches('.figure-language')?controls.cloneNode(true):null
  const alt=t.getAttribute('alt')||'插图'
  const figures=$$('#flow .k-figure img').filter(el=>el.getClientRects().length)
  const pos=figures.indexOf(t)
  const gallery=pos>=0&&figures.length>1
  media.move=gallery?step=>{if(figures[pos+step])largeImage(figures[pos+step])}:null
  media.setAttribute('aria-label',alt)
- media.innerHTML=`<div class="media-head"><span class="headline">${safe(alt)}</span>${language}<div class="push"></div>
+ media.setAttribute('aria-description','加减键缩放，0 查看全图，W 适宽，D 或双击查看细节。全图时左右键切图，放大后方向键移动，Esc 关闭。')
+ media.innerHTML=`<div class="media-head"><div class="plate-tools">
  ${gallery?`${btn('image:-1','left','上一幅','',pos?'':'disabled')}<small aria-live="polite">${pos+1} / ${figures.length}</small>${btn('image:1','right','下一幅','',pos===figures.length-1?'disabled':'')}`:''}
- ${shelf.noRaw?'':btn('source-img','file','核对原页')}${btn('zoom:-1','minus','缩小')}${btn('fit','expand','适应窗口或实际尺寸')}${btn('zoom:1','plus','放大')}${btn('hide-media','cross','关闭')}</div>
- <div class="media-body"><img id="viewer-img" draggable="false" src="${safe(src)}" alt="${safe(alt)}"></div>
- <p class="plate-caption">${safe(alt)}</p>`
- if(!media.open)media.showModal()
+ ${shelf.noRaw?'':btn('source-img','file','核对原页')}</div>${mediaControls(true)}</div>
+ <div class="media-body"><img id="viewer-img" draggable="false" alt="${safe(alt)}"><span role="alert" hidden>插图加载失败</span></div>
+ <p class="plate-caption" aria-live="polite">${safe(alt)}</p>`
+ if(language)$('.plate-tools',media).prepend(language)
+ if(t.dataset.steps)stepButtons(t)
+ if(!media.open){
+  // A language switch replaces the original img. Keep the figure as a
+  // stable fallback when the browser can no longer restore focus itself.
+  const origin=t.closest('figure.cell')
+  media.addEventListener('close',()=>{
+   if(!media.open&&document.activeElement===document.body&&origin?.isConnected)
+    $('img',origin)?.focus({preventScroll:true})
+  },{once:true})
+  media.showModal()
+ }
  installZoom(false)
+ by('viewer-img').classList.toggle('paper',t.classList.contains('paper'))
+ by('viewer-img').src=src
  $('[data-act="hide-media"]',media).focus({preventScroll:true})
 }
-let zoomFit=0,panning=false
 function locateGap(focus=false){
  const trace=media.dataset.trace,point=trace&&shelf.regions?.[trace],img=by('viewer-img')
  if(!point||!img||!img.naturalWidth||!media.open)return
@@ -1191,36 +1959,149 @@ function locateGap(focus=false){
  if(focus)wrap.scrollTo(left+width/2-wrap.clientWidth/2,top+height/2-wrap.clientHeight/2)
 }
 function installZoom(isPage){
- const img=by('viewer-img'),wrap=img.parentElement
- function fit(){
-  if(!img.isConnected||!img.naturalWidth)return
-  const w=wrap.clientWidth-32,h=wrap.clientHeight-26
-  zoomFit=Math.min(w,h*img.naturalWidth/img.naturalHeight)
-  if(!isPage)zoomFit=Math.min(zoomFit,Math.max(img.naturalWidth*1.2,Math.min(560,w)))
-  const width=isPage?Math.min(w,Math.max(zoomFit,Math.min(870,w))):zoomFit
-  img.style.width=Math.round(width)+'px';wrap.scrollTop=wrap.scrollLeft=0
-  locateGap(true)
+ const img=by('viewer-img'),pane=img.parentElement
+ const widthButton=$('.media-width',media),detailButton=$('.media-detail',media),error=$('[role="alert"]',pane)
+ const controls=scaleControls(.5,16)
+ let full=0,wide=1,scale=1,mode=isPage?'page':'full',saved
+ if(isPage){
+  media.move=null
+  media.setAttribute('aria-label','原书页')
+  media.removeAttribute('aria-description')
  }
- media.refit=fit
- img.onload=fit;if(img.complete)fit()
- wrap.onwheel=e=>{if(e.ctrlKey){e.preventDefault();zoomBy(e.deltaY>0?-1:1)}}
- let down
- wrap.onpointerdown=e=>{if(e.pointerType==='touch')return;panning=false;down=[e.clientX,e.clientY,wrap.scrollLeft,wrap.scrollTop];wrap.setPointerCapture(e.pointerId)}
- wrap.onpointermove=e=>{if(!down)return;const dx=e.clientX-down[0],dy=e.clientY-down[1];if(Math.abs(dx)+Math.abs(dy)>3)panning=true;wrap.scrollTo(down[2]-dx,down[3]-dy)}
- wrap.onpointerup=e=>{if(down&&!panning&&e.button===0)zoomBy(img.width>zoomFit*1.8?0:1);down=null}
- wrap.onpointercancel=()=>{down=null}
+ function place(value){
+  scale=Math.max(.5,Math.min(Math.max(16,wide),value))
+  img.style.width=full*scale+'px'
+  pane.classList.toggle('movable',scale>1.001)
+  controls(scale)
+  if(isPage)locateGap()
+ }
+ function fit(kind='full'){
+  if(!full)return
+  mode=kind
+  place(kind==='wide'?wide:kind==='page'?Math.min(wide,Math.max(1,870/full)):1)
+  pane.scrollTo(0,0)
+  if(isPage)locateGap(true)
+ }
+ function measure(){
+  if(!media.open||!img.isConnected||!img.naturalWidth||!img.complete)return
+  const w=Math.max(1,pane.clientWidth-32),h=Math.max(1,pane.clientHeight-26)
+  full=Math.min(w,h*img.naturalWidth/img.naturalHeight)
+  if(!isPage&&!/\.svg(?:[?#]|$)/i.test(img.src))full=Math.min(full,Math.max(img.naturalWidth*1.2,560))
+  wide=w/full
+  if(widthButton)widthButton.hidden=wide<=1.005
+  if(mode==='manual'||saved){
+   if(saved){
+    place(mode==='wide'?wide:scale)
+    pane.scrollTo(img.offsetLeft+saved.x*img.width-pane.clientWidth/2,img.offsetTop+saved.y*img.height-pane.clientHeight/2)
+   }else followPoint(pane,img,()=>place(scale))
+  }else fit(mode)
+  saved=null
+  img.style.visibility=''
+ }
+ function zoom(factor,from,to=from){
+  if(!full)return
+  mode='manual'
+  followPoint(pane,img,()=>place(scale*factor),from,to)
+ }
+ function detail(point){
+  if(!full)return
+  if(point&&scale>1.001)return fit()
+  zoom(Math.max(2,Math.min(4,img.naturalWidth/full))/scale,point,null)
+ }
+ function swap(next,reset=false){
+  if(reset){saved=null;mode='full'}
+  else if((mode==='manual'||mode==='wide')&&full){
+   saved={x:(pane.scrollLeft+pane.clientWidth/2-img.offsetLeft)/img.width,
+     y:(pane.scrollTop+pane.clientHeight/2-img.offsetTop)/img.height}
+  }
+  const alt=next.alt||'插图'
+  media.setAttribute('aria-label',alt)
+  $('.plate-caption',media).textContent=img.alt=alt
+  if(error)error.hidden=true
+  img.hidden=false
+  img.style.visibility='hidden'
+  full=0
+  img.src=next.currentSrc||next.src
+ }
+ media.zoom={change:dir=>dir?zoom(dir>0?1.25:.8):fit(),wide:()=>fit('wide'),detail,swap}
+ media.refit=measure
+ if(widthButton)widthButton.onclick=media.zoom.wide
+ if(detailButton)detailButton.onclick=()=>detail()
+ img.style.visibility='hidden'
+ img.onload=measure
+ img.onerror=()=>{
+  if(!error)return
+  full=0;img.hidden=true;error.hidden=false
+  $('output',media).value='—'
+ }
+ if(img.complete&&img.naturalWidth)measure()
+ pane.onwheel=e=>{
+  if(!e.deltaY||isPage&&!e.ctrlKey)return
+  e.preventDefault()
+  zoom(wheelScale(e),e)
+ }
+ // Track at most two pointers. The midpoint may move as the fingers spread.
+ const points=new Map()
+ let tap,lastTap,lastTouch=-Infinity
+ pane.onpointerdown=e=>{
+  if(e.button!==0||points.size>=2||!full)return
+  pane.setPointerCapture(e.pointerId)
+  points.set(e.pointerId,e)
+  tap=e.pointerType==='touch'&&points.size===1?e:null
+  if(points.size>1)lastTap=null
+ }
+ pane.onpointermove=e=>{
+  const prev=points.get(e.pointerId)
+  if(!prev)return
+  points.set(e.pointerId,e)
+  if(tap&&Math.hypot(e.clientX-tap.clientX,e.clientY-tap.clientY)>8)tap=null
+  if(points.size===1){
+   pane.scrollBy(prev.clientX-e.clientX,prev.clientY-e.clientY)
+   return
+  }
+  const other=[...points.values()].find(p=>p!==e)
+  const gap=p=>Math.max(1,Math.hypot(other.clientX-p.clientX,other.clientY-p.clientY))
+  const mid=p=>({clientX:(p.clientX+other.clientX)/2,clientY:(p.clientY+other.clientY)/2})
+  zoom(gap(e)/gap(prev),mid(prev),mid(e))
+ }
+ pane.onpointerup=pane.onlostpointercapture=pane.onpointercancel=e=>{
+  if(!points.delete(e.pointerId))return
+  if(e.pointerType==='touch')lastTouch=e.timeStamp
+  if(e.type==='pointerup'&&tap&&e.timeStamp-tap.timeStamp<350){
+   if(lastTap&&e.timeStamp-lastTap.timeStamp<350&&Math.hypot(lastTap.clientX-e.clientX,lastTap.clientY-e.clientY)<32){
+    detail(e);lastTap=null
+   }else lastTap=e
+  }else lastTap=null
+  tap=null
+ }
+ pane.ondblclick=e=>{if(e.button===0&&e.timeStamp-lastTouch>500)detail(e)}
 }
 function zoomBy(dir){
- if(media.classList.contains('reader-detail')){media.changeScale?.(dir);return}
- const img=by('viewer-img');if(!img)return
- const w=img.parentElement,was=img.width
- const width=dir===0?(Math.abs(was-zoomFit)<3?Math.max(was*1.3,img.naturalWidth):zoomFit):Math.min(6200,Math.max(70,was*(dir<0?.79:1.27)))
- const x=(w.scrollLeft+w.clientWidth/2)/Math.max(w.clientWidth,w.scrollWidth),y=(w.scrollTop+w.clientHeight/2)/Math.max(w.clientHeight,w.scrollHeight)
- img.style.width=Math.round(width)+'px'
- locateGap()
- w.scrollTo(w.scrollWidth*x-w.clientWidth/2,w.scrollHeight*y-w.clientHeight/2)
+ media.zoom?.change(dir)
 }
-
+function mediaKeys(e){
+ if(e.defaultPrevented||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||
+   e.target.closest?.('input,textarea,select,[contenteditable="true"]'))return
+ const pane=$('.media-body,.detail-viewport',media)
+ if(!pane||!media.zoom)return
+ switch(e.key.toLowerCase()){
+  case '+':case '=':zoomBy(1);break
+  case '-':zoomBy(-1);break
+  case '0':zoomBy(0);break
+  case 'w':media.zoom.wide();break
+  case 'd':media.zoom.detail();break
+  case 'arrowleft':case 'arrowright':{
+   const dir=e.key==='ArrowLeft'?-1:1
+   if(!pane.classList.contains('movable')&&media.move)media.move(dir)
+   else if(!pane.classList.contains('movable')&&media.classList.contains('source'))act(dir<0?'prev-page':'next-page')
+   else pane.scrollBy(dir*80,0)
+   break
+  }
+  case 'arrowup':case 'arrowdown':pane.scrollBy(0,e.key==='ArrowUp'?-80:80);break
+  default:return
+ }
+ e.preventDefault()
+}
 
 async function copyText(s){
  try{await navigator.clipboard.writeText(s);toast('已复制');return true}
@@ -1232,6 +2113,37 @@ async function copyText(s){
   popup('复制内容','<textarea id="copy-val"></textarea>');by('copy-val').value=s;by('copy-val').select()
  }
 }
+async function printSection(){
+ const flow=by('flow')
+ if(!flow||!ready)return
+ const images=$$('img',flow)
+ const pending=images.filter(img=>!img.complete)
+ if(pending.length){
+  popup('打印本节','<p id="print-wait" role="status">正在载入插图…</p><div class="tools-row"><button data-act="close">取消打印</button></div>','info-box')
+  const status=by('print-wait')
+  let count=0
+  await Promise.all(pending.map(img=>new Promise(resolve=>{
+   function done(){
+    img.removeEventListener('load',done)
+    img.removeEventListener('error',done)
+    status.textContent=`正在载入插图（${++count} / ${pending.length}）`
+    resolve()
+   }
+   if(img.complete){done();return}
+   img.addEventListener('load',done)
+   img.addEventListener('error',done)
+   img.loading='eager'
+  })))
+  if(!flow.isConnected||!modal.open||status!==by('print-wait'))return
+ }
+ const broken=images.filter(img=>!img.naturalWidth)
+ if(broken.length){
+  popup('插图未载入',`<p>有 ${broken.length} 张插图暂时无法显示。可以重试，或打印当前可见内容。</p><div class="tools-row"><button data-act="retry-print">重试</button><button data-act="print-visible">仍然打印</button></div>`,'info-box')
+  return
+ }
+ modal.close()
+ window.print()
+}
 function goSection(step){
  if(!current)return
  const target=sections[bucket(current.d)][order[current.id]+step]
@@ -1241,24 +2153,33 @@ function goSection(step){
 function redraw(action){
  sync(false)
  const atTop=window.scrollY===0
- const i=lastBlock,top=current?by('b'+i)?.getBoundingClientRect().top:null
+ const edge=readingEdge(),i=lastBlock,top=current?by('b'+i)?.getBoundingClientRect().top:null
  apply();save()
  if(action==='mode'&&current){
-  head(current);navPanel(current);outlinePanel(current);refreshRows();document.title=label(current)+' · '+books[family(current.k)].name
- }else if(action==='tone')head(current)
+  head(current);navPanel(current)
+  if(ready){outlinePanel(current);refreshRows()}
+  document.title=label(current)+' · '+books[family(current.k)].name
+ }else if(action==='tone'||action==='mode')head(current)
  else if(action==='margin'&&current)refreshRows()
  if(current&&top!=null){
   overflowHints()
   if(atTop)window.scrollTo(0,0)
-  else window.scrollBy(0,by('b'+i).getBoundingClientRect().top-top)
+  else if(action==='nav'&&readingLine?.rect&&readingLine.row.isConnected)holdReadingLine(readingLine)
+  else window.scrollBy({top:by('b'+i).getBoundingClientRect().top-top-(readingEdge()-edge),behavior:'instant'})
   sync()
  }
 }
 function act(s,trigger){
  const [op,x,y]=s.split(':')
  switch(op){
-  case 'nav':if(innerWidth<960){$('.VPSidebar.open')?$('.VPBackdrop')?.click():$('.VPLocalNav .menu')?.click()}else{opts.nav=!opts.nav;redraw('nav')}break
-  case 'outline':togglePanel('ol');break
+  case 'nav':
+   if(innerWidth<960){$('.VPSidebar.open')?$('.VPBackdrop')?.click():$('.VPLocalNav .menu')?.click()}
+   else {
+    opts.nav=!opts.nav;redraw('nav')
+    $(opts.nav?'#toc a[aria-current]':'.reopen-toc')?.focus({preventScroll:true})
+   }
+   break
+  case 'outline':togglePanel();break
   case 'close':modal.close();break
   case 'hide-media':media.close();break
   case 'top':window.scrollTo(0,0);break
@@ -1279,36 +2200,52 @@ function act(s,trigger){
   case 'about':about();break
   case 'compare':compareVersion();break
   case 'variant':variant(+x);break
-  case 'mode':opts.mode=x;redraw('mode');break
-  case 'tone':opts.tone=opts.tone==='dark'?'day':'dark';redraw('tone');break
+  case 'mode':{
+   const focused=trigger?.matches(':focus-visible')
+   opts.mode=x;redraw('mode')
+   if(focused)$('header button[data-act="mode:'+x+'"]')?.focus({preventScroll:true})
+   break
+  }
+  case 'tone':opts.tone=opts.tone==='dark'?opts.lightTone:'dark';redraw('tone');break
   case 'set':
+   if(x==='spotlight'&&window.readerTheme){window.readerTheme.spotlight=y;showPrefs();break}
+   if(x==='width')window.readerTheme?.useTextWidth()
+   if(x==='tone'&&y!=='dark')opts.lightTone=y
    opts[x]=x==='leading'?Number(y):x==='margin'?y==='true':y
    redraw(x);showPrefs();break
-  case 'size':opts.size=Math.max(14,Math.min(27,opts.size+Number(x)));redraw('size');showPrefs();break
-  case 'reset':opts={...defaults,marks:opts.marks,last:opts.last,spots:opts.spots,recent:opts.recent};redraw('mode');showPrefs();break
+  case 'size':opts.size=x==='default'?17:Math.max(14,Math.min(27,opts.size+Number(x)));redraw('size');showPrefs();break
+  case 'reset':
+   if(window.readerTheme){window.readerTheme.useTextWidth();window.readerTheme.spotlight='aside'}
+   opts={...defaults,pressVersion:4,mode:opts.mode,marks:opts.marks,last:opts.last,spots:opts.spots,recent:opts.recent};redraw('mode');showPrefs();break
   case 'search':search();break
+  case 'retry':route();break
   case 'scope':
-   $$('.search-tabs button',modal).forEach(b=>b.classList.toggle('chosen',b===trigger))
+   $$('.search-tabs button',modal).forEach(b=>{
+    b.classList.toggle('chosen',b===trigger);b.setAttribute('aria-pressed',String(b===trigger))
+   })
    by('query').dataset.scope=x;by('query').focus();runSearch();break
+  case 'example':
+   by('query').value=x;by('query').focus();runSearch();break
   case 'marks':showMarks();break
-  case 'mark':showMark(+x);break
-  case 'store':{
-   const b=blocks[+x]
-   opts.marks[current.id+':'+x]={sid:current.id,i:+x,label:(text(b.z||b.e)||b.a||'插图').slice(0,96),updated:Date.now(),note:by('memo').value.trim()}
-   save();modal.close();refreshRows();toast('书签已保存');break
-  }
-  case 'delete':case 'remove':{
-   const key=op==='delete'?x+':'+y:current.id+':'+x
-   if(opts.marks[key]?.note&&!confirm('移除此书签和笔记？'))return
-   delete opts.marks[key];save();refreshRows();if(op==='delete')showMarks();else modal.close();break
-  }
+  case 'mark':showMark(x);break
+  case 'store':saveMark(x);break
+  case 'delete':case 'remove':deleteMark(op,x,y);break
+  case 'clear-progress':clearProgress();break
   case 'import':by('marksfile')?.click();break
   case 'backup':download((books[solo]?.name||'双语')+'书签.json',JSON.stringify(Object.values(opts.marks).filter(m=>table.has(m.sid)),null,2),'application/json');break
-    case 'comment':{
+  case 'wrap':{
+   const row=by('b'+x),raw=row.classList.toggle('original-lines')
+   trigger.textContent=raw?'自动换行':'不换行'
+   trigger.title=raw?'根据阅读区宽度折行':'保留源代码的原始行宽'
+   $('pre',row).scrollLeft=0
+   overflowHints()
+   break
+  }
+  case 'comment':{
    const row=by('b'+x),node=$('pre',row),cn=node.classList.contains('cn'),b=blocks[+x]
    node.className='cell '+(cn?'en':'cn');node.lang=cn?'en':'zh-Hans'
    const left=node.scrollLeft
-   node.firstElementChild.innerHTML=cn?b.e:b.z
+   node.firstElementChild.innerHTML=codeLines(cn?b.e:b.z)
    node.scrollLeft=left;trigger.textContent=cn?'看中文注释':'看英文注释';prepFlow()
    break
   }
@@ -1322,10 +2259,15 @@ function act(s,trigger){
    break
   }
   case 'md':exportMD();modal.close();break
-  case 'print':modal.close();window.print();break
+  case 'print':printSection();break
+  case 'retry-print':
+   for(const img of $$('#flow img'))if(!img.naturalWidth){img.loading='eager';img.src=img.src}
+   printSection();break
+  case 'print-visible':modal.close();window.print();break
  }
 }
 document.addEventListener('click',e=>{
+ if(!booted)return
  const t=e.target
  if(t.closest('a[href="#VPContent"]')){e.preventDefault();contents.focus();return}
  if(t===by('veil')){hidePanel();return}
@@ -1341,13 +2283,27 @@ document.addEventListener('click',e=>{
   if(anchor.hash==='#content'){e.preventDefault();contents.focus();return}
   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.defaultPrevented)return
   resumeLink=anchor.matches('.start,.last-read,.resume,[data-resume]')?anchor.hash:''
-  if(anchor.hash===location.hash&&anchor.pathname===location.pathname){e.preventDefault();route()}
+  if(anchor.hash===location.hash&&anchor.pathname===location.pathname){
+   e.preventDefault()
+   if(current&&ready&&anchor.closest('#flow')&&!anchor.matches('.part-link')){
+    const i=anchor.hash.split('/')[2]
+    const distance=i==null?scrollY:Math.abs((by('b'+i)?.getBoundingClientRect().top??0)-readingEdge())
+    if(distance>16){
+     savePosition()
+     try{
+      history.pushState({...history.state,readerVisit:null},'',location.href)
+      visit=null
+     }catch{}
+    }
+   }
+   route()
+  }
   else savePosition()
   if(modal.open)modal.close();hidePanel();return
  }
  const qt=t.closest('#flow [data-tex]')
  if(qt&&!window.getSelection()?.toString()){
-  if(qt.matches('.tex-display')||qt.closest('.k-math'))openDetail(qt)
+  if(qt.dataset.gap||qt.matches('.tex-display')||qt.closest('.k-math'))openDetail(qt)
   else copyText(qt.dataset.tex)
   return
  }
@@ -1356,7 +2312,7 @@ document.addEventListener('click',e=>{
  if(gap){
   const id=gap.dataset.gap,v=shelf.gaps?.[id],p=parseInt(id)
   if(shelf.noRaw){
-   const note=v?`<div class="restored-sample">${safe(gap.textContent)}</div><p>${safe(v[1])}</p>`:
+   const note=v?`<div class="restored-sample">${gap.dataset.empty?'原表此格留空':safe(gap.textContent)}</div><p>${safe(v[1])}</p>`:
     '<p>底本此处留白或截断，暂未找到足够依据。阅读版保留缺口标记。</p>'
    popup(v?'校补依据':'原件缺字说明',`<div class="evidence-box"><p>英文原版第 ${p} 页</p>${note}</div>`)
    return
@@ -1366,14 +2322,14 @@ document.addEventListener('click',e=>{
  }
 })
 document.addEventListener('keydown',e=>{
- if(e.isComposing)return
+ if(!booted||e.isComposing)return
  const tgt=e.target instanceof Element?e.target:null
- if(media.open){
-  if(tgt?.tagName==='INPUT')return
-  if(media.move&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();media.move(e.key==='ArrowLeft'?-1:1)}
-  if(['ArrowLeft','ArrowRight'].includes(e.key)&&media.classList.contains('source')){e.preventDefault();act(e.key==='ArrowLeft'?'prev-page':'next-page')}
-  if(['+','=','-','0'].includes(e.key)&&!e.ctrlKey)zoomBy(e.key==='-'?-1:e.key==='0'?0:1)
-  return
+ if(media.open)return mediaKeys(e)
+ if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&e.key.toLowerCase()==='p'&&ready&&current){
+  if(modal.open&&(by('print-wait')||$('[data-act="retry-print"]',modal))){e.preventDefault();return}
+  if((!modal.open||modal.classList.contains('settings'))&&$$('#flow img').some(img=>!img.complete||!img.naturalWidth)){
+   e.preventDefault();printSection();return
+  }
  }
  const mathPan=tgt?.closest('.tex-display.tex-pan')?.querySelector('.katex-display')
  if(mathPan&&!e.altKey&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&['ArrowLeft','ArrowRight'].includes(e.key)){
@@ -1381,7 +2337,11 @@ document.addEventListener('keydown',e=>{
   mathPan.scrollLeft+=(e.key==='ArrowLeft'?-1:1)*Math.max(60,mathPan.clientWidth*.72)
   return
  }
- if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search();return}
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+  e.preventDefault()
+  if(modal.open&&by('memo'))return
+  hidePanel();search();return
+ }
  if(modal.open){
   if(tgt?.closest('.results')&&['ArrowDown','ArrowUp'].includes(e.key)){
    e.preventDefault()
@@ -1390,53 +2350,203 @@ document.addEventListener('keydown',e=>{
   }
   return
  }
+ if(by('section-panel').open||tgt?.closest('.VPNav,.VPSidebar,.tk-theme-enhance,.tk-popover,.VPLocalNav,[role=slider]')){
+  if(e.key==='Escape')hidePanel()
+  if(!by('section-panel').open&&e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!tgt?.closest('input,textarea')){e.preventDefault();search()}
+  return
+ }
  if(e.key==='Escape')hidePanel()
  if(e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||tgt?.closest('input,select,textarea'))return
  if(current&&e.key.toLowerCase()==='m'){
   e.preventDefault()
-  showMark(Number(tgt?.closest('.row')?.dataset.i??lastBlock))
+  showMark(selectedBlock()??tgt?.closest('.row')?.dataset.i??lastBlock)
   return
  }
  if(e.key==='/'&&document.activeElement?.tagName!=='BUTTON'){e.preventDefault();search();return}
  if((e.key==='Enter'||e.key===' ')&&tgt?.closest('#flow img,#flow [data-gap],#flow [data-tex]')){e.preventDefault();tgt.click();return}
  if(current&&!tgt?.closest('.k-table,.k-code,.k-math,.exercise-guide,.eq-pan,.production')){
-  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();goSection(e.key==='ArrowLeft'?-1:1)}
+  if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&window.getSelection()?.isCollapsed!==false){e.preventDefault();goSection(e.key==='ArrowLeft'?-1:1)}
  }
 })
-window.addEventListener('resize',()=>{if(innerWidth>=1280&&opts.mode!=='bi')hidePanel();overflowHints();sync();locateGap();if(media?.open)media.refit?.()})
+function bindReaderSidebar(){
+ const rail=toc.closest('.VPSidebar'),menu=$('.VPLocalNav .menu')
+ if(!rail||!menu)return
+ rail.tabIndex=-1
+ const desktop=matchMedia('(min-width:960px)')
+ function update(){
+  const open=rail.classList.contains('open')
+  // Close via VitePress so it also releases its body scroll lock.
+  if(open&&desktop.matches){
+   $('.VPBackdrop')?.click()
+   if(!opts.nav)$('.reopen-toc')?.focus({preventScroll:true})
+   else if(document.activeElement===rail)$('[aria-current]',toc)?.focus({preventScroll:true})
+  }
+  const hidden=!desktop.matches&&!open
+  if(hidden&&rail.contains(document.activeElement))menu.focus({preventScroll:true})
+  toc.inert=hidden
+ }
+ new MutationObserver(update).observe(rail,{attributes:true,attributeFilter:['class']})
+ desktop.addEventListener('change',update)
+ update()
+ rail.addEventListener('keydown',e=>{
+  if(e.key!=='Tab'||desktop.matches||!rail.classList.contains('open'))return
+  const items=$$('a[href],summary,button:not(:disabled)',toc).filter(el=>!el.closest('details:not([open]) a')&&el.getClientRects().length)
+  const first=items[0],last=items.at(-1)
+  if(!first)return
+  if(e.shiftKey?(e.target===rail||e.target===first):e.target===last){
+   e.preventDefault();(e.shiftKey?last:first).focus()
+  }
+ })
+}
+function holdReadingLine(before){
+ if(!before.top||before.end)window.scrollTo({top:before.top?document.documentElement.scrollHeight:0,behavior:'instant'})
+ else{
+  const now=before.row.getBoundingClientRect()
+  let offset=before.rect?before.rect.top-before.edge:0
+  if(offset<0&&before.rect.height)offset*=now.height/before.rect.height
+  window.scrollBy({top:now.top-readingEdge()-offset,behavior:'instant'})
+ }
+}
+window.addEventListener('resize',()=>{
+ if(!booted)return
+ const size=modal.open&&$('.size-value',modal)
+ if(size)size.textContent=currentTextSize()
+ const before=readingLine
+ const changed=ready&&current&&before&&before.width!==innerWidth&&before.row?.isConnected
+ if(changed){
+  // Teek may animate the content padding for 500 ms at a breakpoint.
+  // Finish only layout transitions on the text column before measuring it.
+  for(let el=contents;el;el=el.parentElement){
+   for(const a of el.getAnimations?.()||[]){
+    if(['padding-left','padding-right','width','max-width'].includes(a.transitionProperty))a.finish()
+   }
+   if(el.id==='VPContent')break
+  }
+ }
+ if(innerWidth>=1280&&opts.mode!=='bi'){
+  const open=by('section-panel').open
+  hidePanel()
+  if(open)(lastHead||$('.jump',outline))?.focus({preventScroll:true})
+  followHeading(lastHead)
+ }else if(!by('section-panel').open&&outline.contains(document.activeElement)){
+  $('.mobile-guide')?.focus({preventScroll:true})
+ }
+ overflowHints()
+ if(changed)holdReadingLine(before)
+ sync();locateGap();if(media?.open)media.refit?.()
+})
 document.addEventListener('toggle',e=>{
  if(e.target instanceof Element&&e.target.matches('details')&&e.target.open&&e.target.closest('#flow'))overflowHints()
 },true)
 let lastMeasure=0,booted=false
+function bindReaderNavMenus(){
+ const nav=document.querySelector('.VPNav')
+ const fly=nav?.querySelector('.VPNavBarExtra')
+ const extra=fly?.querySelector('button.button')
+ const mobile=nav?.querySelector('.VPNavBarHamburger')
+ if(!extra||!mobile)return
+ const open=b=>b.getAttribute('aria-expanded')==='true'
+ const close=b=>{if(open(b))b.click()}
+ // VitePress opens the flyout on mouseenter, including the synthetic mouseenter
+ // before a first touch click. Keep that first click open, then allow toggling.
+ let pinned=false
+ extra.addEventListener('click',e=>{
+  if(e.detail>0&&open(extra)&&!pinned){
+   pinned=true
+   e.stopImmediatePropagation()
+  }else pinned=!open(extra)
+ },true)
+ fly.addEventListener('mouseleave',e=>{
+  if(e.target===fly&&pinned&&open(extra))e.stopImmediatePropagation()
+ },true)
+ function outside(e){
+  if(!fly.contains(e.target)){pinned=false;close(extra)}
+  if(!mobile.contains(e.target)&&!nav.querySelector('.VPNavScreen')?.contains(e.target))close(mobile)
+ }
+ document.addEventListener('pointerdown',outside,true)
+ document.addEventListener('focusin',outside,true)
+ document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape'||e.defaultPrevented||e.isComposing||document.querySelector('dialog[open]')||
+    e.target.closest?.('input,select,textarea,[contenteditable="true"],.tk-theme-enhance,.tk-popover,[role=slider]'))return
+  const button=open(mobile)?mobile:open(extra)?extra:null
+  if(!button)return
+  e.preventDefault()
+  close(button)
+  button.focus({preventScroll:true})
+ })
+ // Let Vue release its own scroll lock. Compare the actual CSS viewport,
+ // including split-screen windows where outerWidth can differ from innerWidth.
+ function reset(){close(mobile);close(extra);pinned=false}
+ for(const px of [768,960,1280])matchMedia('(min-width:'+px+'px)').addEventListener('change',reset)
+ window.addEventListener('hashchange',reset)
+}
+
 function boot(){
- if(booted)return
+ if(booted||!notes||!window.katex||!window.renderTypography||typeof readingOrder!=='function')return
  menu=by('bar');contents=by('content');toc=by('toc');outline=by('outline');modal=by('modal');media=by('media')
  if(!menu||!contents||!toc||!outline)return
  booted=true
+ bindReaderNavMenus()
  const mobile=$('.VPLocalNav .container')
  if(mobile)mobile.querySelector('.menu')?.insertAdjacentHTML('afterend',`
-   <button class="mobile-guide" data-act="outline" aria-controls="outline" aria-expanded="false">本节目录 ${ic('down',13)}</button>
-   <button class="reading-aa" data-act="prefs" aria-label="阅读设置">Aa</button>
-   <button class="mobile-marks" data-act="marks" aria-label="书签与笔记">${ic('mark',17)}</button>`)
+   <button class="mobile-guide local-guide-toggle" data-act="outline" aria-controls="outline" aria-expanded="false" aria-haspopup="dialog">本节目录 ${ic('down',13)}</button>
+   ${readingButtons(true)}`)
  outlineHome=outline.parentElement
+ bindReaderSidebar()
+ const panel=by('section-panel')
+ panel.addEventListener('close',()=>{if(!panel.open)restoreOutline()})
+ panel.addEventListener('click',e=>{
+  if(e.target!==panel)return
+  const r=panel.getBoundingClientRect()
+  if(e.clientX<r.left||e.clientY<r.top||e.clientY>r.bottom||e.clientX>r.right)hidePanel()
+ })
  toc.addEventListener('click',ev=>{
   const t=ev.target instanceof Element?ev.target:null
   const el=t?.closest('[data-act]')
   if(el){ev.preventDefault();ev.stopPropagation();act(el.dataset.act,el)}
   if(innerWidth<960&&t?.closest('a')&&$('.VPSidebar.open'))$('.VPBackdrop')?.click()
  })
+ let columnLine=null,layoutFrame=0
+ function queueLayout(){
+  if(layoutFrame)return
+  // Fitting a formula can change this same element's height. Keep writes
+  // out of the observer delivery cycle, including when a dialog hides the
+  // scrollbar. Use the most recent reading line and actual rendered width.
+  layoutFrame=requestAnimationFrame(()=>{
+   layoutFrame=0
+   overflowHints()
+   // Teek also changes column width without a viewport resize. The latest
+   // scroll takes priority. Never restore an earlier line after user input.
+   const line=columnLine
+   const carry=line&&line.y===scrollY&&line.epoch===epoch&&line.anchor.width===innerWidth&&line.anchor.row.isConnected
+   const before=carry?line.anchor:readingLine
+   columnLine=null
+   if(ready&&current&&before?.top&&before.width===innerWidth&&before.row?.isConnected&&before.rect){
+    if(carry||scrollY===before.top){
+     holdReadingLine(before)
+     columnLine={anchor:before,y:scrollY,epoch}
+    }
+    sync()
+   }
+  })
+ }
  const observer=new ResizeObserver(entries=>{
   const width=Math.round(entries[0].contentRect.width)
-  if(width!==lastMeasure&&width>0){lastMeasure=width;overflowHints()}
+  if(!width||width===lastMeasure)return
+  lastMeasure=width
+  queueLayout()
  })
  observer.observe(contents)
- document.fonts.addEventListener('loadingdone',()=>{if(ready)overflowHints()})
+ modal.addEventListener('close',()=>{if(!modal.open){selectedMemo=null;draft=null}})
+ // Formula metrics may change height without a column resize.
+ document.fonts.addEventListener('loadingdone',()=>{if(ready)queueLayout()})
  media.addEventListener('close',()=>{
   if(media.open)return
-  media.refit=null;media.move=null;media.changeScale=null;media.replaceChildren()
+  media.refit=null;media.move=null;media.zoom=null;media.replaceChildren()
   if(location.hash.startsWith('#source/'))history.replaceState(null,'','#home')
  })
  if('scrollRestoration' in history)history.scrollRestoration='manual'
+ by('reader-help')?.remove()
  route()
 }
 if(window.vpMounted&&by('content'))boot()

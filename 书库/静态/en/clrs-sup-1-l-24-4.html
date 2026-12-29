@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Maximum bipartite matching · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-1-l-24-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-24-4"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-1-l-24-4">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-1-l-24-4.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Lecture Notes · Chapter 24 · Maximum Flow</h2><a href="clrs-sup-1-l-24-1.html">Chapter 24 overview</a>
+<a href="clrs-sup-1-l-24-2.html">Flow networks</a>
+<a href="clrs-sup-1-l-24-3.html">The Ford-Fulkerson method</a>
+<a href="clrs-sup-1-l-24-4.html" aria-current="page">Maximum bipartite matching</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h4" href="#b6">Problem</a>
+<a class="depth-h4" href="#b8">Application</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-24-4">← Interactive reader</a>
+<div class="meta">Lecture Notes · Chapter 24 · Maximum Flow · Original pages 267–268</div>
+<h1>Maximum bipartite matching</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-24-3.html#b0" title="24.3 Maximum bipartite matching">Textbook</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Example of a problem that can be solved by turning it into a flow problem.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell"><span class="math">G = (V, E)</span> (undirected) is <strong><em>bipartite</em></strong> if there is a partition of the vertices <span class="math">V = L∪R</span> such that all edges in <span class="math">E</span> go between <span class="math">L</span> and <span class="math">R</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">A <strong><em>matching</em></strong> is a subset of edges <span class="math">M ⊆ E</span> such that for all <span class="math">v ∈ V</span>, <span class="math">≤ 1</span> edge of <span class="math">M</span> is incident on <span class="math">v</span>. (Vertex <span class="math">v</span> is <strong><em>matched</em></strong> if an edge of <span class="math">M</span> is incident on it; otherwise <strong><em>unmatched</em></strong>).</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell"><strong><em>Maximum matching</em></strong>: a matching of maximum cardinality. (<span class="math">M</span> is a maximum matching if <span class="math">|M | ≥ |M′|</span> for all matchings <span class="math">M′</span>.)</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b4"><figure class="cell"><a class="plate" href="../../assets/supfig/c114.svg"><img src="../../assets/supfig/c114.svg" class="paper diagram vector-art" alt="Diagram from Maximum bipartite matching" width="839" height="659" style="width:23.306em;max-width:100%;height:auto;aspect-ratio:839.0 / 659.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-aside" id="b5"><div class="cell">[Edges in matchings are drawn with heavy lines.]</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b6"><h4 class="cell">Problem</h4><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Given a bipartite graph (with the partition), find a maximum matching.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b8"><h4 class="cell">Application</h4><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b9"><p class="cell">Matching planes to routes.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b10"><div class="cell">• <span class="math">L =</span> set of planes.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b11"><div class="cell">• <span class="math">R =</span> set of routes.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell">• <span class="math">(u, v) ∈ E</span> if plane <span class="math">u</span> can fly route <span class="math">v</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b13"><div class="cell">• Want maximum # of routes to be served by planes.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b14"><p class="cell">Given <span class="math">G</span>, define flow network <span class="math">G′ = (V′, E′)</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b15"><div class="cell">• <span class="math">V′ = V ∪ {s, t}</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b16"><div class="cell">• <span class="math">E′ = {(s, u): u ∈ L} ∪ {(u, v): (u, v) ∈ E} ∪ {(v, t): v ∈ R}</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b17"><div class="cell">• <span class="math">c(u, v) = 1</span> for all <span class="math">(u, v) ∈ E′</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b18"><figure class="cell"><a class="plate" href="../../assets/supfig/c115.svg"><img src="../../assets/supfig/c115.svg" class="paper diagram vector-art" alt="Diagram from Maximum bipartite matching" width="724" height="508" style="width:15.083em;max-width:100%;height:auto;aspect-ratio:724.0 / 508.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b19"><p class="cell">Each vertex in <span class="math">V</span> has <span class="math">≥ 1</span> incident edge <span class="math">⇒ |E| ≥ |V | /2</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell">Therefore, <span class="math">|E| ≤ |E′| = |E| + |V | ≤ 3 |E|</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b21"><p class="cell">Therefore, <span class="math">|E′| = Θ(E)</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b22"><p class="cell">Find a max flow in <span class="math">G′</span>. Textbook shows that it will have integer values for all <span class="math">(u, v)</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b23"><p class="cell">Use edges <span class="math">(u, v)</span> such that <span class="math">u ∈ L</span> and <span class="math">v ∈ R</span> that carry flow of <span class="math">1</span> in matching.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b23" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b24"><p class="cell">Textbook proves that this method produces a maximum matching.</p><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-aside" id="b25"><div class="cell">[The next chapter, <a href="clrs-25.html">Chapter 25</a>, has a better algorithm (Hopcroft-Karp) to find a maximum matching, as well as other algorithms based on bipartite matchings.]</div><a class="pair" href="../zh/clrs-sup-1-l-24-4.html#b25" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-1-l-24-3.html" rel="prev"><small>← Previous</small>The Ford-Fulkerson method</a><a href="clrs-sup-1-l-25-0.html" rel="next"><small>Next →</small>Chapter 25 introduction</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-24-4">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 原版第 897–902 页 · [English](../en/clrs-24-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-24-4.md#b0) · [手册](clrs-sup-2-l-24-4.md#b0)
+
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@
 
 <a id="b4"></a>
 
-![Figure 24.8 A bipartite graph G = (V, E) with vertex partition V = L ∪ R. (a) A matchin…](../../assets/clrs/i13561.jpg)
+![图 24.8　二分图匹配与最大流](../../assets/art4/i13561-zh.svg)
 
 <a id="b5"></a>
 

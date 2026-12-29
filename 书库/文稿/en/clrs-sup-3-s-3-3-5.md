@@ -2,6 +2,8 @@
 
 Source pages 27–28 · [中文](../zh/clrs-sup-3-s-3-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-3-3.md#b112)
+
 <a id="b0"></a>
 
 > <strong><em>This solution is also posted publicly</em></strong>
@@ -66,22 +68,10 @@ In the following proofs, we will make use of the following two facts:
 
 We have
 
-<a id="b15"></a>
+<a id="b15"></a><a id="b16"></a><a id="b17"></a>
 
 $$
-\lg (\lceil \lg  n\rceil !) = \Theta (\lceil \lg  n\rceil  \lg  \lceil \lg  n\rceil )
-$$
-
-<a id="b16"></a>
-
-$$
-= \Theta ((\lg  n)(\lg  \lg  n))
-$$
-
-<a id="b17"></a>
-
-$$
-= \omega (\lg  n).
+\begin{aligned}\lg (\lceil \lg  n\rceil !) &= \Theta (\lceil \lg  n\rceil  \lg  \lceil \lg  n\rceil )\\&= \Theta ((\lg  n)(\lg  \lg  n))\\&= \omega (\lg  n).\end{aligned}
 $$
 
 <a id="b18"></a>
@@ -92,22 +82,10 @@ Therefore, lg(⌈lg n⌉!) is not O(lg n), and so ⌈lg n⌉! is not polynomiall
 
 We also have
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a><a id="b22"></a>
 
 $$
-\lg (\lceil \lg  \lg  n\rceil !) = \Theta (\lceil \lg  \lg  n\rceil  \lg  \lceil \lg  \lg  n\rceil )
-$$
-
-<a id="b21"></a>
-
-$$
-= \Theta ((\lg  \lg  n)(\lg  \lg  \lg  n))
-$$
-
-<a id="b22"></a>
-
-$$
-= o((\lg  \lg  n)^{2})
+\begin{aligned}\lg (\lceil \lg  \lg  n\rceil !) &= \Theta (\lceil \lg  \lg  n\rceil  \lg  \lceil \lg  \lg  n\rceil )\\&= \Theta ((\lg  \lg  n)(\lg  \lg  \lg  n))\\&= o((\lg  \lg  n)^{2})\end{aligned}
 $$
 
 <a id="b23"></a>

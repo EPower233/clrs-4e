@@ -50,6 +50,25 @@ The attribute values are often “messy” in other ways, so that some “data c
 
 ![Figure 33.1 The iterations of Lloyd’s procedure when clustering the capitals of the low…](../../assets/clrs/i18828.jpg)
 
+**Data from the figure**
+
+Sum of squared distances for capital clusters
+
+| Panel | Iteration | <em>f</em> |
+| --- | --- | --- |
+| (a) | Initial | 3659.13 |
+| (b) | 1 | 2129.76 |
+| (c) | 2 | 1788.67 |
+| (d) | 3 | 1694.64 |
+| (e) | 4 | 1661.55 |
+| (f) | 5 | 1644.05 |
+| (g) | 6 | 1625.42 |
+| (h) | 7 | 1565.79 |
+| (i) | 8 | 1494.49 |
+| (j) | 9 | 1406.74 |
+| (k) | 10 | 1395.73 |
+| (l) | 11 | 1395.73 |
+
 <a id="b11"></a>
 
 <strong>[Figure 33.1](clrs-33-1.md#b10)</strong> The iterations of Lloyd’s procedure when clustering the capitals of the lower 48 states and the District of Columbia into <em>k</em> = 4 clusters. Each capital has two attributes: latitude and longitude. Each iteration reduces the value <em>f</em>, measuring the sum of squares of distances of all capitals to their cluster centers, until the value of <em>f</em> does not change. <strong>(a)</strong> The initial four clusters, with the capitals of Arkansas, Kansas, Louisiana, and Tennessee chosen as centers. <strong>(b)– (k)</strong> Iterations of Lloyd’s procedure. <strong>(l)</strong> The 11th iteration results in the same value of <em>f</em> as the 10th iteration in part (k), and so the procedure terminates.
@@ -343,6 +362,17 @@ $$
 <a id="b78"></a>
 
 ![Figure 33.2 Using Lloyd’s procedure for vector quantization to compress a photo by usin…](../../assets/clrs/i18864.jpg)
+
+**Data from the figure**
+
+Color quantization results
+
+| Panel | <em>k</em> | <em>f</em> | Iterations |
+| --- | --- | --- | --- |
+| (b) | 4 | 1.29 × 10<sup>9</sup> | 31 |
+| (c) | 16 | 3.31 × 10<sup>8</sup> | 36 |
+| (d) | 64 | 5.50 × 10<sup>7</sup> | 59 |
+| (e) | 256 | 1.52 × 10<sup>7</sup> | 104 |
 
 <a id="b79"></a>
 

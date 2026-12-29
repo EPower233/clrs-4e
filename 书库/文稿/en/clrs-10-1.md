@@ -2,6 +2,8 @@
 
 Source pages 344–352 · [中文](../zh/clrs-10-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-10-2.md#b0) · [Manual](clrs-sup-2-l-10-2.md#b0)
+
 参校 · 中文第 3 版 · 10.1 栈和队列 · 第 143 页
 
 <a id="b0"></a>
@@ -65,7 +67,7 @@ Occasionally, other schemes are used to store matrices. In the <strong><em>block
 <a id="b14"></a>
 
 $$
-\left(\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline9&10&11&12\\13&14&15&16\end{array}\right)
+\left[\begin{array}{cc|cc}1&2&3&4\\5&6&7&8\\\hline9&10&11&12\\13&14&15&16\end{array}\right]
 $$
 
 <a id="b15"></a>
@@ -228,7 +230,7 @@ DEQUEUE(Q)
 
 <strong>10.1-1</strong> Consider an <em>m</em> × <em>n</em> matrix in row-major order, where both <em>m</em> and <em>n</em> are powers of 2 and rows and columns are indexed from 0. We can represent a row index <em>i</em> in binary by the lg <em>m</em> bits 〈<em>i</em><sub>lg <em>m</em> – 1</sub>, <em>i</em><sub>lg <em>m</em> – 2</sub>, … , <em>i</em><sub>0</sub>〉 and a column index <em>j</em> in binary by the lg <em>n</em> bits 〈<em>j</em><sub>lg <em>n</em> – 1</sub>, <em>j</em><sub>lg <em>n</em> – 2</sub>, … , <em>j</em><sub>0</sub>〉. Suppose that this matrix is a 2 × 2 block matrix, where each block has <em>m</em>/2 rows and <em>n</em>/2 columns, and it is to be represented by a single array with 0-origin indexing. Show how to construct the binary representation of the (lg <em>m</em> + lg <em>n</em>)-bit index into the single array from the binary representations of <em>i</em> and <em>j</em>.
 
-[答案](clrs-sup-3-s-10-1-1.md#b0) · [手册](clrs-sup-2-s-10-1-1.md#b0)
+[Solution](clrs-sup-3-s-10-1-1.md#b0) · [Manual](clrs-sup-2-s-10-1-1.md#b0)
 
 <a id="b38"></a>
 
@@ -238,7 +240,7 @@ DEQUEUE(Q)
 
 <strong>10.1-3</strong> Explain how to implement two stacks in one array <em>A</em>\[1 : <em>n</em>\] in such a way that neither stack overflows unless the total number of elements in both stacks together is <em>n</em>. The PUSH and POP operations should run in <em>O</em>(1) time.
 
-[答案](clrs-sup-3-s-10-1-3.md#b0) · [手册](clrs-sup-2-s-10-1-3.md#b0)
+[Solution](clrs-sup-3-s-10-1-3.md#b0) · [Manual](clrs-sup-2-s-10-1-3.md#b0)
 
 <a id="b40"></a>
 
@@ -248,7 +250,7 @@ DEQUEUE(Q)
 
 <strong>10.1-5</strong> Rewrite ENQUEUE and DEQUEUE to detect underflow and overflow of a queue.
 
-[答案](clrs-sup-3-s-10-1-5.md#b0) · [手册](clrs-sup-2-s-10-1-5.md#b0)
+[Solution](clrs-sup-3-s-10-1-5.md#b0) · [Manual](clrs-sup-2-s-10-1-5.md#b0)
 
 <a id="b42"></a>
 
@@ -258,10 +260,10 @@ DEQUEUE(Q)
 
 <strong>10.1-7</strong> Show how to implement a queue using two stacks. Analyze the running time of the queue operations.
 
-[答案](clrs-sup-3-s-10-1-7.md#b0) · [手册](clrs-sup-2-s-10-1-7.md#b0)
+[Solution](clrs-sup-3-s-10-1-7.md#b0) · [Manual](clrs-sup-2-s-10-1-7.md#b0)
 
 <a id="b44"></a>
 
 <strong>10.1-8</strong> Show how to implement a stack using two queues. Analyze the running time of the stack operations.
 
-[答案](clrs-sup-3-s-10-1-8.md#b0) · [手册](clrs-sup-2-s-10-1-8.md#b0)
+[Solution](clrs-sup-3-s-10-1-8.md#b0) · [Manual](clrs-sup-2-s-10-1-8.md#b0)

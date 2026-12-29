@@ -2,6 +2,8 @@
 
 原版第 405–406 页 · [English](../en/clrs-sup-2-s-15-2-6.md) · [目录](../目录.md)
 
+[原题](clrs-15-2.md#b39)
+
 <a id="b0"></a>
 
 使用线性时间中位数算法算出各个比值 v<sub>i</sub>/w<sub>i</sub> 的中位数 m。接着，将物品划分为三个集合 G = {i: v<sub>i</sub>/w<sub>i</sub> &gt; m}、E = {i: v<sub>i</sub>/w<sub>i</sub> = m} 和 L = {i: v<sub>i</sub>/w<sub>i</sub> &lt; m}，这一步需要线性时间。计算 $W_{G}=\sum_{i\in G}w_{i}$ 和 $W_{E}=\sum_{i\in E}w_{i}$，它们分别是集合 G 和 E 中物品的总重量。

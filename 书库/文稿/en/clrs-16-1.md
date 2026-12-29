@@ -2,6 +2,8 @@
 
 Source pages 594–599 · [中文](../zh/clrs-16-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-16-2.md#b0) · [Manual](clrs-sup-2-l-16-2.md#b0)
+
 参校 · 中文第 3 版 · 17.1 聚合分析 · 第 272 页
 
 <a id="b0"></a>
@@ -123,16 +125,16 @@ by equation (A.7) on page 1142. Thus, a sequence of <em>n</em> INCREMENT operati
 
 <strong>16.1-1</strong> If the set of stack operations includes a MULTIPUSH operation, which pushes <em>k</em> items onto the stack, does the <em>O</em>(1) bound on the amortized cost of stack operations continue to hold?
 
-[答案](clrs-sup-3-s-16-1-1.md#b0) · [手册](clrs-sup-2-s-16-1-1.md#b0)
+[Solution](clrs-sup-3-s-16-1-1.md#b0) · [Manual](clrs-sup-2-s-16-1-1.md#b0)
 
 <a id="b26"></a>
 
 <strong>16.1-2</strong> Show that if a DECREMENT operation is included in the <em>k</em>-bit counter example, <em>n</em> operations can cost as much as Θ(<em>nk</em>) time.
 
-[答案](clrs-sup-3-s-16-1-2.md#b0) · [手册](clrs-sup-2-s-16-1-2.md#b0)
+[Solution](clrs-sup-3-s-16-1-2.md#b0) · [Manual](clrs-sup-2-s-16-1-2.md#b0)
 
 <a id="b27"></a>
 
 <strong>16.1-3</strong> Use aggregate analysis to determine the amortized cost per operation for a sequence of <em>n</em> operations on a data structure in which the <em>i</em>th operation costs <em>i</em> if <em>i</em> is an exact power of 2, and 1 otherwise.
 
-[答案](clrs-sup-3-s-16-1-3.md#b0) · [手册](clrs-sup-2-s-16-1-3.md#b0)
+[Solution](clrs-sup-3-s-16-1-3.md#b0) · [Manual](clrs-sup-2-s-16-1-3.md#b0)

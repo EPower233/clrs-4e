@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="498" viewBox="0 0 445 498" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 26.5 · Instruction dependencies in a determinacy race</title>
+<desc id="desc">Figure 26.5 Illustration of the determinacy race in RACE-EXAMPLE. (a) A trace showing the dependencies among individual instructions. The processor registers are r₁ and r₂. Instructions unrelated to the race, such as the implementation of loop control, are omitted. (b) An execution sequence that elicits the bug, showing the values of x in memory and registers r₁ and r₂ for each step in the execution sequence.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12sub" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--sub)"/></marker></defs>
+<path d="M196.27 77.07L154.82 109.39" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M265.73 77.07L307.18 109.39" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M113 171L113 196" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M349 171L349 196" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M113 263L113 288" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M349 263L349 288" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M147.73 353.07L189.18 385.39" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<path d="M314.27 353.07L272.82 385.39" fill="none" stroke="var(--sub)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="156" y="56.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">1</text>
+<rect x="175" y="26" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="231" y="57.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">x = 0</text>
+<text x="38" y="148.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">2</text>
+<rect x="57" y="118" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="113" y="149.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">r₁ = x</text>
+<text x="38" y="240.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">3</text>
+<rect x="57" y="210" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="113" y="241.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">incr r₁</text>
+<text x="38" y="332.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">7</text>
+<rect x="57" y="302" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="113" y="333.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">x = r₁</text>
+<text x="274" y="148.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">4</text>
+<rect x="293" y="118" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="349" y="149.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">r₂ = x</text>
+<text x="274" y="240.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">5</text>
+<rect x="293" y="210" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="349" y="241.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">incr r₂</text>
+<text x="274" y="332.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">6</text>
+<rect x="293" y="302" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="349" y="333.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">x = r₂</text>
+<text x="156" y="424.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">8</text>
+<rect x="175" y="394" width="112" height="48" rx="7" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="231" y="425.14" text-anchor="middle" font-size="21" font-weight="500" fill="var(--ink)">print x</text>
+<text x="231" y="476.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(a)</text>
+</svg>

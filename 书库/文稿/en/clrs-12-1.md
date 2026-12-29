@@ -2,6 +2,8 @@
 
 Source pages 418–423 · [中文](../zh/clrs-12-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-12-2.md#b0) · [Manual](clrs-sup-2-l-12-2.md#b0)
+
 参校 · 中文第 3 版 · 12.1 什么是二叉搜索树 · 第 175 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@ A binary search tree is organized, as the name suggests, in a binary tree, as sh
 
 <a id="b1"></a>
 
-![Figure 12.1 Binary search trees. For any node x, the keys in the left subtree of x are …](../../assets/clrs/i7000.jpg)
+![Figure 12.1 · Two search trees for the same keys](../../assets/art4/i7000-en.svg)
 
 <a id="b2"></a>
 
@@ -92,22 +94,22 @@ which completes the proof. ▪
 
 <strong>12.1-2</strong> What is the difference between the binary-search-tree property and the min-heap property on page 163? Can the min-heap property be used to print out the keys of an <em>n</em>-node tree in sorted order in <em>O</em>(<em>n</em>) time? Show how, or explain why not.
 
-[答案](clrs-sup-3-s-12-1-2.md#b0) · [手册](clrs-sup-2-s-12-1-2.md#b0)
+[Solution](clrs-sup-3-s-12-1-2.md#b0) · [Manual](clrs-sup-2-s-12-1-2.md#b0)
 
 <a id="b20"></a>
 
 <strong>12.1-3</strong> Give a nonrecursive algorithm that performs an inorder tree walk. (<em>Hint:</em> An easy solution uses a stack as an auxiliary data structure. A more complicated, but elegant, solution uses no stack but assumes that you can test two pointers for equality.)
 
-[答案](clrs-sup-3-s-12-1-3.md#b0) · [手册](clrs-sup-2-s-12-1-3.md#b0)
+[Solution](clrs-sup-3-s-12-1-3.md#b0) · [Manual](clrs-sup-2-s-12-1-3.md#b0)
 
 <a id="b21"></a>
 
 <strong>12.1-4</strong> Give recursive algorithms that perform preorder and postorder tree walks in Θ(<em>n</em>) time on a tree of <em>n</em> nodes.
 
-[答案](clrs-sup-3-s-12-1-4.md#b0) · [手册](clrs-sup-2-s-12-1-4.md#b0)
+[Solution](clrs-sup-3-s-12-1-4.md#b0) · [Manual](clrs-sup-2-s-12-1-4.md#b0)
 
 <a id="b22"></a>
 
 <strong>12.1-5</strong> Argue that since sorting <em>n</em> elements takes Ω(<em>n</em> lg <em>n</em>) time in the worst case in the comparison model, any comparison-based algorithm for constructing a binary search tree from an arbitrary list of <em>n</em> elements takes Ω(<em>n</em> lg <em>n</em>) time in the worst case.
 
-[答案](clrs-sup-3-s-12-1-5.md#b0) · [手册](clrs-sup-2-s-12-1-5.md#b0)
+[Solution](clrs-sup-3-s-12-1-5.md#b0) · [Manual](clrs-sup-2-s-12-1-5.md#b0)

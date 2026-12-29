@@ -2,6 +2,8 @@
 
 Source pages 194–202 · [中文](../zh/clrs-5-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-5-3.md#b0) · [Manual](clrs-sup-2-l-5-3.md#b0)
+
 参校 · 中文第 3 版 · 5.3 随机算法 · 第 83 页
 
 <a id="b0"></a>
@@ -144,13 +146,13 @@ A randomized algorithm is often the simplest and most efficient way to solve a p
 
 <strong>5.3-1</strong> Professor Marceau objects to the loop invariant used in the proof of [Lemma 5.4](clrs-5-3.md#b16). He questions whether it holds prior to the first iteration. He reasons that we could just as easily declare that an empty subarray contains no 0-permutations. Therefore, the probability that an empty subarray contains a 0-permutation should be 0, thus invalidating the loop invariant prior to the first iteration. Rewrite the procedure RANDOMLY-PERMUTE so that its associated loop invariant applies to a nonempty subarray prior to the first iteration, and modify the proof of [Lemma 5.4](clrs-5-3.md#b16) for your procedure.
 
-[答案](clrs-sup-3-s-5-3-1.md#b0) · [手册](clrs-sup-2-s-5-3-1.md#b0)
+[Solution](clrs-sup-3-s-5-3-1.md#b0) · [Manual](clrs-sup-2-s-5-3-1.md#b0)
 
 <a id="b32"></a>
 
 <strong>5.3-2</strong> Professor Kelp decides to write a procedure that produces at random any permutation except the <strong><em>identity permutation</em></strong>, in which every element ends up where it started. He proposes the procedure PERMUTE-WITHOUT-IDENTITY. Does this procedure do what Professor Kelp intends?
 
-[答案](clrs-sup-3-s-5-3-2.md#b0) · [手册](clrs-sup-2-s-5-3-2.md#b0)
+[Solution](clrs-sup-3-s-5-3-2.md#b0) · [Manual](clrs-sup-2-s-5-3-2.md#b0)
 
 <a id="b33"></a>
 
@@ -164,7 +166,7 @@ PERMUTE-WITHOUT-IDENTITY(A, n)
 
 <strong>5.3-3</strong> Consider the [PERMUTE-WITH-ALL](clrs-5-3.md#b35) procedure, which instead of swapping element <em>A</em>\[<em>i</em>\] with a random element from the subarray <em>A</em>\[<em>i</em> : <em>n</em>\], swaps it with a random element from anywhere in the array. Does PERMUTE-WITH-ALL produce a uniform random permutation? Why or why not?
 
-[答案](clrs-sup-3-s-5-3-3.md#b0) · [手册](clrs-sup-2-s-5-3-3.md#b0)
+[Solution](clrs-sup-3-s-5-3-3.md#b0) · [Manual](clrs-sup-2-s-5-3-3.md#b0)
 
 <a id="b35"></a>
 
@@ -178,7 +180,7 @@ PERMUTE-WITH-ALL(A, n)
 
 <strong>5.3-4</strong> Professor Knievel suggests the procedure PERMUTE-BY-CYCLE to generate a uniform random permutation. Show that each element <em>A</em>\[<em>i</em>\] has a 1/<em>n</em> probability of winding up in any particular position in <em>B</em>. Then show that Professor Knievel is mistaken by showing that the resulting permutation is not uniformly random.
 
-[答案](clrs-sup-3-s-5-3-4.md#b0) · [手册](clrs-sup-2-s-5-3-4.md#b0)
+[Solution](clrs-sup-3-s-5-3-4.md#b0) · [Manual](clrs-sup-2-s-5-3-4.md#b0)
 
 <a id="b37"></a>
 
@@ -198,7 +200,7 @@ PERMUTE-BY-CYCLE(A, n)
 
 <strong>5.3-5</strong> Professor Gallup wants to create a <strong><em>random sample</em></strong> of the set {1, 2, 3, … , <em>n</em>}, that is, an <em>m</em>-element subset <em>S</em>, where 0 ≤ <em>m</em> ≤ <em>n</em>, such that each <em>m</em>-subset is equally likely to be created. One way is to set <em>A</em>\[<em>i</em>\] = <em>i</em>, for <em>i</em> = 1, 2, 3, … , <em>n</em>, call RANDOMLY-PERMUTE(<em>A</em>), and then take just the first <em>m</em> array elements. This method makes <em>n</em> calls to the RANDOM procedure. In Professor Gallup’s application, <em>n</em> is much larger than <em>m</em>, and so the professor wants to create a random sample with fewer calls to RANDOM.
 
-[答案](clrs-sup-3-s-5-3-5.md#b0) · [手册](clrs-sup-2-s-5-3-5.md#b0)
+[Solution](clrs-sup-3-s-5-3-5.md#b0) · [Manual](clrs-sup-2-s-5-3-5.md#b0)
 
 <a id="b39"></a>
 

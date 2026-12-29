@@ -2,6 +2,8 @@
 
 Source page 81 · [中文](../zh/clrs-sup-2-s-4-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-4-2.md#b37)
+
 <a id="b0"></a>
 
 Assume that C is initialized to all zeros.

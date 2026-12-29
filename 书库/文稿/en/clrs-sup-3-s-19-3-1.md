@@ -2,6 +2,8 @@
 
 Source page 266 · [中文](../zh/clrs-sup-3-s-19-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-19-3.md#b22)
+
 <a id="b0"></a>
 
 Each node shows the name of the set element and its rank.

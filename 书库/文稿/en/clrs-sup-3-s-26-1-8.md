@@ -2,6 +2,8 @@
 
 Source pages 382–383 · [中文](../zh/clrs-sup-3-s-26-1-8.md) · [目录](../目录.md)
 
+[Question](clrs-26-1.md#b134)
+
 <a id="b0"></a>
 
 We analyze the work of `P-TRANSPOSE`, as usual, by computing the running time of its serialization, where we replace both the <strong>parallel for</strong> loops with simple <strong>for</strong> loops. We can compute the work of `P-TRANSPOSE` using the summation

@@ -2,6 +2,8 @@
 
 原版第 211–215 页 · [English](../en/clrs-sup-2-s-9-3.md) · [目录](../目录.md)
 
+[原题](clrs-9-problems.md#b10)
+
 <a id="b0"></a>
 
 a. 元素 x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub> 的中位数 x 是满足 |{x<sub>i</sub>: 1 ≤ i ≤ n 且 x<sub>i</sub> &lt; x}| ≤ n/2 以及 |{x<sub>i</sub>: 1 ≤ i ≤ n 且 x<sub>i</sub> &gt; x}| ≤ n/2 的元素 x = x<sub>k</sub>。若赋予每个元素 x<sub>i</sub> 权重 w<sub>i</sub> = 1/n，则有
@@ -66,7 +68,7 @@ WEIGHTED-MEDIAN(X)
     else return x₂
   else find the median x_{k} of X = {x₁, x₂, …, x_{n}}
     partition the set X around x_{k}
-    compute  and 
+    compute W_{L}=\sum_{x_{i}<x_{k}}w_{i} and W_{G}=\sum_{x_{i}>x_{k}}w_{i}
     if W_{L} < 1/2 and W_{G} < 1/2
       return x_{k}
     elseif W_{L} > 1/2
@@ -128,16 +130,10 @@ $$
 
 由性质 $\sum_{x_{i}<x}w_{i}<1/2$ 可推出 $\sum_{x\ge x_{i}}w_{i}\ge1/2$。结合 y − x &gt; 0，得到 f(y) − f(x) ≥ 0。在第三种情况下，x ≥ x<sub>i</sub> 且 |y − x<sub>i</sub>| − |x − x<sub>i</sub>| = |y − x| = y − x &gt; 0，得到
 
-<a id="b23"></a>
+<a id="b23"></a><a id="b24"></a>
 
 $$
-\begin{aligned}f(y)-f(x)&=\sum_{i=1}^n w_i(\lvert y-x_i\rvert-\lvert x-x_i\rvert)\\&=\sum_{i=1}^n w_i(y-x)\end{aligned}
-$$
-
-<a id="b24"></a>
-
-$$
-\ge  0.
+\begin{aligned}f(y)-f(x)&=\sum_{i=1}^n w_i(\lvert y-x_i\rvert-\lvert x-x_i\rvert)\\&=\sum_{i=1}^n w_i(y-x)\\&\ge  0.\end{aligned}
 $$
 
 <a id="b25"></a>
@@ -176,16 +172,10 @@ $$
 
 由性质 $\sum_{x_{i}>x}w_{i}\le1/2$ 可推出 $\sum_{x\le x_{i}}w_{i}\ge1/2$。结合 x − y &gt; 0，得到 f(y) − f(x) &gt; 0。在第三种情况下，x ≤ x<sub>i</sub> 且 |y − x<sub>i</sub>| − |x − x<sub>i</sub>| = |x − y| = x − y &gt; 0，得到
 
-<a id="b33"></a>
+<a id="b33"></a><a id="b34"></a>
 
 $$
-\begin{aligned}f(y)-f(x)&=\sum_{i=1}^n w_i(\lvert y-x_i\rvert-\lvert x-x_i\rvert)\\&=\sum_{i=1}^n w_i(x-y)\end{aligned}
-$$
-
-<a id="b34"></a>
-
-$$
-\ge  0.
+\begin{aligned}f(y)-f(x)&=\sum_{i=1}^n w_i(\lvert y-x_i\rvert-\lvert x-x_i\rvert)\\&=\sum_{i=1}^n w_i(x-y)\\&\ge  0.\end{aligned}
 $$
 
 <a id="b35"></a>

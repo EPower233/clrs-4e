@@ -38,7 +38,7 @@
 
 <a id="b7"></a>
 
-![Figure 14.11 Seven points in the plane, shown on a unit grid. (a) The shortest closed t…](../../assets/clrs/i8215.jpg)
+![图 14.11 · 最短巡回路线与最短双调巡回路线](../../assets/art4/i8215-zh.svg)
 
 <a id="b8"></a>
 

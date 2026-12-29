@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>本章注记 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-21-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-21-notes"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-21-notes">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-21-notes.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 21 章 · 最小生成树</h2><a href="clrs-21.html">21 最小生成树</a>
+<a href="clrs-21-1.html">21.1 逐步构造最小生成树</a>
+<a href="clrs-21-2.html">21.2 Kruskal 算法和 Prim 算法</a>
+<a href="clrs-21-problems.html">思考题</a>
+<a href="clrs-21-notes.html" aria-current="page">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-21-notes">← 返回交互阅读版</a>
+<div class="meta">第 21 章 · 最小生成树 · 原版第 783–784 页</div>
+<h1>本章注记</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Tarjan <a href="clrs-bibliography-401.html#b28">[429]</a> 综述了最小生成树问题，并提供了出色的进阶材料。Graham 和 Hell <a href="clrs-bibliography-151.html#b47">[198]</a> 编写了最小生成树问题的发展史。</p><a class="pair" href="../en/clrs-21-notes.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">据 Tarjan 考证，第一个最小生成树算法出自 O. Borůvka 于 1926 年发表的一篇论文。Borůvka 算法由<a href="clrs-21-problems.html#b7">思考题 21-2</a> 中描述的 MST-REDUCE 过程迭代 <span class="math"><em>O</em>(lg <em>V</em>)</span> 次构成。Kruskal 于 1956 年发表了 Kruskal 算法 <a href="clrs-bibliography-251.html#b21">[272]</a>。通常所称的 Prim 算法确实由 Prim <a href="clrs-bibliography-351.html#b16">[367]</a> 发明，不过 V. Jarník 早在 1930 年就已发明了这一算法。</p><a class="pair" href="../en/clrs-21-notes.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">当 |<span class="math"><em>E</em>| = Ω(<em>V</em> lg <em>V</em>)</span> 时，用斐波那契堆实现的 Prim 算法的运行时间为 <span class="math"><em>O</em>(<em>E</em>)</span>。对于更稀疏的图，Fredman 和 Tarjan <a href="clrs-bibliography-151.html#b5">[156]</a> 融合 Prim 算法、Kruskal 算法与 Borůvka 算法的思想，结合高级数据结构，给出了一个运行时间为 <span class="math"><em>O</em>(<em>E</em> lg* <em>V</em>)</span> 的算法。Gabow、Galil、Spencer 和 Tarjan <a href="clrs-bibliography-151.html#b14">[165]</a> 改进了这个算法，使运行时间降至 <span class="math"><em>O</em>(<em>E</em> lg lg* <em>V</em>)</span>。Chazelle <a href="clrs-bibliography-51.html#b32">[83]</a> 给出了一个运行时间为 <span class="math"><em>O</em>(<em>E</em> <span class="math">α̂</span>(<em>E</em>, <em>V</em>))</span> 的算法，其中 <span class="math"><span class="math">α̂</span>(<em>E</em>, <em>V</em>)</span> 是 Ackermann 函数的反函数。（关于 Ackermann 函数及其反函数的简要讨论，见<a href="clrs-19.html">第 19 章</a>的本章注记。）与以往的最小生成树算法不同，Chazelle 的算法没有采用贪心方法。Pettie 和 Ramachandran <a href="clrs-bibliography-351.html#b5">[356]</a> 给出了一个基于预先计算的“最小生成树决策树”的算法，其运行时间也是 <span class="math"><em>O</em>(<em>E</em> <span class="math">α̂</span>(<em>E</em>, <em>V</em>))</span>。</p><a class="pair" href="../en/clrs-21-notes.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">一个相关的问题是生成树验证，即给定图 <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span> 和树 <span class="math"><em>T</em> ⊆ <em>E</em></span>，判定 <span class="math"><em>T</em></span> 是否为 <span class="math"><em>G</em></span> 的一棵最小生成树。King <a href="clrs-bibliography-251.html#b3">[254]</a> 在 Komlós <a href="clrs-bibliography-251.html#b18">[269]</a> 以及 Dixon、Rauch 和 Tarjan <a href="clrs-bibliography-101.html#b19">[120]</a> 的早期工作基础上，给出了一个验证生成树的线性时间算法。</p><a class="pair" href="../en/clrs-21-notes.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">上述算法都是确定性算法，均属于<a href="clrs-8.html">第 8 章</a>介绍的基于比较的模型。Karger、Klein 和 Tarjan <a href="clrs-bibliography-201.html#b42">[243]</a> 给出了一种期望运行时间为 <span class="math"><em>O</em>(<em>V</em> + <em>E</em>)</span> 的随机化最小生成树算法。它使用递归的方式类似于<a href="clrs-9-3.html">第 9.3 节</a>中线性时间选择算法的做法。先递归求解一个辅助问题，找出不可能属于任何最小生成树的一个边子集 <span class="math"><em>E</em>′</span>，再对 <span class="math"><em>E</em> – <em>E</em>′</span> 做一次递归调用，找出最小生成树。该算法还采用了 Borůvka 算法和 King 的生成树验证算法中的思想。</p><a class="pair" href="../en/clrs-21-notes.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">Fredman 和 Willard <a href="clrs-bibliography-151.html#b7">[158]</a> 说明了如何用不基于比较的确定性算法在 <span class="math"><em>O</em>(<em>V</em> + <em>E</em>)</span> 时间内找出一棵最小生成树。其算法假设数据是 <span class="math"><em>b</em></span> 位整数，计算机内存由可寻址的 <span class="math"><em>b</em></span> 位字组成。</p><a class="pair" href="../en/clrs-21-notes.html#b5" lang="en">English</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-1"><aside class="cell"><a href="clrs-21.html#b3" title="原版第 762 页"><sup>1</sup></a> “最小生成树”是“权重最小的生成树”的简称。将 <span class="math"><em>T</em></span> 中的边数最小化没有意义，因为根据第 1169 页的<a href="clrs-b-5.html#b4">定理 B.2</a>，所有生成树都恰有 |<span class="math"><em>V</em>| − 1</span> 条边。</aside><a class="pair" href="../en/clrs-21-notes.html#b6" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-21-problems.html" rel="prev"><small>← 上一节</small>思考题</a><a href="clrs-22.html" rel="next"><small>下一节 →</small>22 单源最短路径</a></nav>
+<footer><a href="../index.html#clrs-21-notes">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

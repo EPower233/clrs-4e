@@ -2,6 +2,8 @@
 
 Source pages 261–262 · [中文](../zh/clrs-sup-3-s-17-2.md) · [目录](../目录.md)
 
+[Question](clrs-17-problems.md#b4)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Use a circular linked list in which each element has two attributes, <em>key</em> and <em>next</em>. At the beginning, initialize the list to contain the keys 1, 2, …, n in that order. This initialization takes O(n) time, since there is only a constant amount of work per element (i.e., setting its <em>key</em> and its <em>next</em> attributes). Make the list circular by letting the <em>next</em> attribute of the last element point to the first element.

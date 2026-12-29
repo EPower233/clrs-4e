@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>17 数据结构的扩充 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-17.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-17"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-17">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-17.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 17 章 · 数据结构的扩充</h2><a href="clrs-17.html" aria-current="page">17 数据结构的扩充</a>
+<a href="clrs-17-1.html">17.1 动态顺序统计量</a>
+<a href="clrs-17-2.html">17.2 如何扩充数据结构</a>
+<a href="clrs-17-3.html">17.3 区间树</a>
+<a href="clrs-17-problems.html">思考题</a>
+<a href="clrs-17-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-17">← 返回交互阅读版</a>
+<div class="meta">第 17 章 · 数据结构的扩充 · 原版第 633 页</div>
+<h1>17 数据结构的扩充</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-17-1.html#b0" title="第 17 章 · 概述">讲义</a><a href="clrs-sup-2-l-17-1.html#b0" title="第 17 章 · 概述">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">有些问题只需使用双向链表、散列表或二叉搜索树之类的“教科书式”数据结构就能解决，但还有很多问题需要一点创造力。不过，很少需要创造一种全新的数据结构。更常见的做法是给教科书中的数据结构增添一些信息，对它进行扩充。然后，就可以为这种数据结构编写新的操作，以满足应用需求。然而，扩充数据结构并非总是那么简单，因为对数据结构执行常规操作时，必须更新和维护新增的信息。</p><a class="pair" href="../en/clrs-17.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">本章讨论两种以红黑树为基础、通过增添信息扩充而成的数据结构。<a href="clrs-17-1.html">第 17.1 节</a>描述一种能在动态集合上支持一般顺序统计量操作的数据结构，可以快速找出第 <span class="math"><em>i</em></span> 小的数或给定元素的秩。<a href="clrs-17-2.html">第 17.2 节</a>将扩充数据结构的过程抽象出来，并给出一个扩充红黑树时可用的定理。<a href="clrs-17-3.html">第 17.3 节</a>借助这个定理设计一种数据结构，用来维护由时间区间等区间组成的动态集合。使用这种数据结构，可以快速找到一个与给定查询区间重叠的区间。</p><a class="pair" href="../en/clrs-17.html#b1" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第14章 数据结构的扩张 · 第 207 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-part-v.html" rel="prev"><small>← 上一节</small>引言</a><a href="clrs-17-1.html" rel="next"><small>下一节 →</small>17.1 动态顺序统计量</a></nav>
+<footer><a href="../index.html#clrs-17">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

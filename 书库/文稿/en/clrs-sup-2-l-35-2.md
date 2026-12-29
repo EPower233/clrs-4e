@@ -2,6 +2,8 @@
 
 Source pages 719–720 · [中文](../zh/clrs-sup-2-l-35-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-35-1.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> Undirected graph G = (V, E).

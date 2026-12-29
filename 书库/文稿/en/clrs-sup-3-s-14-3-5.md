@@ -2,6 +2,8 @@
 
 Source page 188 · [中文](../zh/clrs-sup-3-s-14-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-14-3.md#b67)
+
 <a id="b0"></a>
 
 A problem exhibits the optimal substructure property when optimal solutions to a problem incorporate optimal solutions to related subproblems, <em>which may be solved independently</em> (i.e., they do not share resources). When the number of pieces of size i that may be produced is limited, the subproblems can no longer be solved <em>independently</em>. For example, consider a rod of length 4 with the following prices and limits:

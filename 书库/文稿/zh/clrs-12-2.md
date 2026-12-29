@@ -2,6 +2,8 @@
 
 原版第 423–429 页 · [English](../en/clrs-12-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-12-3.md#b0) · [手册](clrs-sup-2-l-12-3.md#b0)
+
 参校 · 中文第 3 版 · 12.2 查询二叉搜索树 · 第 177 页
 
 <a id="b0"></a>
@@ -44,7 +46,7 @@ ITERATIVE-TREE-SEARCH(x, k)
 
 <a id="b6"></a>
 
-![Figure 12.2 Queries on a binary search tree. Nodes and paths followed in each query are…](../../assets/clrs/i7018.jpg)
+![图 12.2 · 二叉搜索树上的查询](../../assets/art4/i7018-zh.svg)
 
 <a id="b7"></a>
 

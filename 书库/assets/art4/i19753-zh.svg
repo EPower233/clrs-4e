@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="226" viewBox="0 0 600 226" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 34.20  文字边与特殊顶点</title>
+<desc id="desc">每个互补文字对与 RED 构成三角形，TRUE、FALSE 和 RED 也构成三角形。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M48 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M131 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M301 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M468 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 42L300 132" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 42L131 42" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 42L301 42" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M468 42L551 42" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 132L222 185" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 132L378 185" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 185L378 185" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="48" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="48" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₁</text>
+<ellipse cx="131" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="131" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">¬x₁</text>
+<ellipse cx="220" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="220" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">x₂</text>
+<ellipse cx="301" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="301" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">¬x₂</text>
+<ellipse cx="468" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="468" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">xₙ</text>
+<ellipse cx="551" cy="42" rx="27" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="551" y="48.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">¬xₙ</text>
+<ellipse cx="300" cy="132" rx="41" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="300" y="137.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">RED</text>
+<ellipse cx="222" cy="185" rx="41" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="222" y="190.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">TRUE</text>
+<ellipse cx="378" cy="185" rx="41" ry="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="378" y="190.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">FALSE</text>
+<text x="382" y="50.16" text-anchor="middle" font-size="24" font-weight="400" fill="var(--ink)">⋯</text>
+</svg>

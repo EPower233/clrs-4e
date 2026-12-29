@@ -2,6 +2,8 @@
 
 原版第 913–927 页 · [English](../en/clrs-25-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-25-1.md#b0) · [手册](clrs-sup-2-l-25-1.md#b0)
+
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@
 
 <a id="b2"></a>
 
-![Figure 25.1 A bipartite graph, where V = L ∪ R, L = {l1, l2, … , l7}, and R = {r1, r2, …](../../assets/clrs/i13993.jpg)
+![图 25.1　匹配与增广路径](../../assets/art4/i13993-zh.svg)
 
 <a id="b3"></a>
 
@@ -84,16 +86,10 @@ Hopcroft-Karp 算法从一个匹配逐步得到另一个匹配，在这一过程
 
 证明　<em>G</em>′ 中的每个顶点的度只能是 0、1 或 2，因为一个顶点至多与 <em>E</em>′ 中的两条边关联，其中至多一条来自 <em>M</em>，至多一条来自 <em>M</em><sup>\*</sup>。因此，<em>G</em>′ 的每个连通分量要么是一个孤立顶点，要么是一个边交替属于 <em>M</em> 和 <em>M</em><sup>\*</sup> 的偶长度简单环，要么是一条边交替属于 <em>M</em> 和 <em>M</em><sup>\*</sup> 的简单路径。由于
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
 $$
-E' = M ⊕ M^{*}
-$$
-
-<a id="b20"></a>
-
-$$
-= (M ∪ M^{*}) - (M ∩ M^{*})
+\begin{aligned}E' &= M ⊕ M^{*}\\&= (M ∪ M^{*}) - (M ∩ M^{*})\end{aligned}
 $$
 
 <a id="b21"></a>

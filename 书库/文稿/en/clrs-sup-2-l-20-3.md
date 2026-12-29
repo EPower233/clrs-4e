@@ -2,6 +2,8 @@
 
 Source pages 489–491 · [中文](../zh/clrs-sup-2-l-20-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-20-3.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> G = (V, E), directed or undirected. No source vertex given.

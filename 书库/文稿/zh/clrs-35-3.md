@@ -2,6 +2,8 @@
 
 原版第 1438–1442 页 · [English](../en/clrs-35-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-35-4.md#b0) · [手册](clrs-sup-2-l-35-4.md#b0)
+
 参校 · 中文第 3 版 · 35.3 集合覆盖问题 · 第 672 页
 
 <a id="b0"></a>
@@ -56,11 +58,13 @@ $$
 
 <a id="b11"></a>
 
-![Figure 35.3 An instance (X, ℱ) of the set-covering problem, where X consists of the 12 …](../../assets/clrs/i20361.jpg)
+![图 35.3  集合覆盖](../../assets/art4/i20361-zh.svg)
 
 <a id="b12"></a>
 
-<strong>[图 35.3](clrs-35-3.md#b11)</strong> 集合覆盖问题的一个实例 (<em>X</em>, <em>ℱ</em>)，其中 <em>X</em> 由 12 个浅棕色的点组成，<em>ℱ</em> = {<em>S</em><sub>1</sub>, <em>S</em><sub>2</sub>, <em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, <em>S</em><sub>6</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}。每个集合 <em>S</em><sub><em>i</em></sub> ∈ <em>ℱ</em> 都用蓝色线条勾出轮廓。一个规模最小的集合覆盖为 𝒞 = {<em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}，规模为 3。贪心算法依次选择集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub> 和 <em>S</em><sub>3</sub>，或者依次选择集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub> 和 <em>S</em><sub>6</sub>，产生一个规模为 4 的覆盖。
+<strong>[图 35.3](clrs-35-3.md#b11)</strong> 集合覆盖问题的一个实例 (<em>X</em>, <em>ℱ</em>)，其中 <em>X</em> 由 12 个浅棕色的点组成，<em>ℱ</em> = {<em>S</em><sub>1</sub>, <em>S</em><sub>2</sub>, <em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, <em>S</em><sub>6</sub>}。每个集合 <em>S</em><sub><em>i</em></sub> ∈ <em>ℱ</em> 都用蓝色线条勾出轮廓。一个规模最小的集合覆盖为 𝒞 = {<em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}，规模为 3。贪心算法依次选择集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub> 和 <em>S</em><sub>3</sub>，或者依次选择集合 <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub> 和 <em>S</em><sub>6</sub>，产生一个规模为 4 的覆盖。
+
+> 校注　图 35.3 的原图注在 S₆ 之后又列了一遍 S₄ 和 S₅。图中共有六个集合，这里按图只列 S₁ 至 S₆ 各一次。
 
 <a id="b13"></a>
 

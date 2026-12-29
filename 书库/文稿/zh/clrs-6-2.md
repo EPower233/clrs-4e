@@ -2,6 +2,8 @@
 
 原版第 233–236 页 · [English](../en/clrs-6-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-6-3.md#b0) · [手册](clrs-sup-2-l-6-3.md#b0)
+
 参校 · 中文第 3 版 · 6.2 维护堆的性质 · 第 99 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@
 
 <a id="b2"></a>
 
-![Figure 6.2 The action of MAX-HEAPIFY(A, 2), where A.heap-size = 10. The node that](../../assets/clrs/i4103.jpg)
+![图 6.2 · MAX-HEAPIFY(A, 2) 的调整过程](../../assets/art4/i4103-zh.svg)
 
 <a id="b3"></a>
 

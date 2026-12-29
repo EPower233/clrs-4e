@@ -2,6 +2,8 @@
 
 Source pages 674–676 · [中文](../zh/clrs-sup-2-s-26-5.md) · [目录](../目录.md)
 
+[Question](clrs-26-problems.md#b46)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> In this part of the problem, we will assume that n is an exact power of 2, so that in a recursive step, when we divide the n × n matrix A into four n/2 × n/2 matrices, we will be guaranteed that n/2 is an integer, for all n ≥ 2. We make this assumption simply to avoid introducing ⌊n/2⌋ and ⌈n/2⌉ terms in the pseudocode and the analysis that follow. In the pseudocode below, we assume that we have a procedure `BASE-CASE` available to us, which calculates the base case of the stencil.

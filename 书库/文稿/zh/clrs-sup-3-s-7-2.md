@@ -2,6 +2,8 @@
 
 原版第 93 页 · [English](../en/clrs-sup-3-s-7-2.md) · [目录](../目录.md)
 
+[原题](clrs-7-problems.md#b11)
+
 <a id="b0"></a>
 
 a. 若所有元素都相等，则 `PARTITION` 返回时，q = r，且 A\[p: q − 1\] 中的所有元素都相等。于是得到运行时间的递归式 T(n) = T(n − 1) + Θ(n)，从而 T(n) = Θ(n<sup>2</sup>)。

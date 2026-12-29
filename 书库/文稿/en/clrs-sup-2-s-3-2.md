@@ -2,6 +2,8 @@
 
 Source page 61 · [中文](../zh/clrs-sup-2-s-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-3-problems.md#b9)
+
 <a id="b0"></a>
 
 |   | A | B | O | o | Ω | ω | Θ |
@@ -27,15 +29,9 @@ Reasons:
 
 > 校注　问题 3-2 的题干规定 c &gt; 1。第 (b) 项的理由中，“底数为正”应为“底数大于 1”。例如 c = 1/2 时，cⁿ 趋于 0，常数函数 1 并非它的小 o。表中按题设给出的判断正确。
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
-<strong><em>c.</em></strong> The function sin n oscillates between −1 and 1. There is no value n<sub>0</sub> such that sin n is less than, greater than, or equal to 1/2 for all n ≥ n<sub>0</sub>, and so there is no value n<sub>0</sub> such that n<sup>sin n</sup> is less than, greater than, or equal to cn<sup>1/2</sup> for all
-
-<a id="b5"></a>
-
-$$
-n \ge  n_{0} .
-$$
+<strong><em>c.</em></strong> The function sin n oscillates between −1 and 1. There is no value n<sub>0</sub> such that sin n is less than, greater than, or equal to 1/2 for all n ≥ n<sub>0</sub>, and so there is no value n<sub>0</sub> such that n<sup>sin n</sup> is less than, greater than, or equal to cn<sup>1/2</sup> for all $n \ge  n_{0}$.
 
 <a id="b6"></a>
 

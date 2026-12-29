@@ -2,6 +2,8 @@
 
 Source pages 313–315 · [中文](../zh/clrs-9-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-9-2.md#b0) · [Manual](clrs-sup-2-l-9-2.md#b0)
+
 参校 · 中文第 3 版 · 9.1 最小值和最大值 · 第 133 页
 
 <a id="b0"></a>
@@ -59,13 +61,13 @@ Let’s count the total number of comparisons. If <em>n</em> is odd, then 3 ⌊<
 
 <strong>9.1-1</strong> Show that the second smallest of <em>n</em> elements can be found with <em>n</em> + ⌈lg <em>n</em>⌉ – 2 comparisons in the worst case. (<em>Hint:</em> Also find the smallest element.)
 
-[答案](clrs-sup-3-s-9-1-1.md#b0) · [手册](clrs-sup-2-s-9-1-1.md#b0)
+[Solution](clrs-sup-3-s-9-1-1.md#b0) · [Manual](clrs-sup-2-s-9-1-1.md#b0)
 
 <a id="b12"></a>
 
 <strong>9.1-2</strong> Given <em>n</em> &gt; 2 distinct numbers, you want to find a number that is neither the minimum nor the maximum. What is the smallest number of comparisons that you need to perform?
 
-[答案](clrs-sup-3-s-9-1-2.md#b0) · [手册](clrs-sup-2-s-9-1-2.md#b0)
+[Solution](clrs-sup-3-s-9-1-2.md#b0) · [Manual](clrs-sup-2-s-9-1-2.md#b0)
 
 <a id="b13"></a>
 

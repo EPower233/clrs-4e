@@ -2,6 +2,8 @@
 
 Source page 129 · [中文](../zh/clrs-sup-1-l-12-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-12.md#b0)
+
 <a id="b0"></a>
 
 ### Search trees

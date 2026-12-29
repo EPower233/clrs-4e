@@ -6,7 +6,7 @@ Source pages 958–961 · [中文](../zh/clrs-25-problems.md) · [目录](../目
 
 <strong><em>25-1 Perfect matchings in a regular bipartite graph</em></strong>
 
-[答案](clrs-sup-3-s-25-1.md#b0) · [手册](clrs-sup-2-s-25-1.md#b0)
+[Solution](clrs-sup-3-s-25-1.md#b0) · [Manual](clrs-sup-2-s-25-1.md#b0)
 
 <a id="b1"></a>
 
@@ -24,7 +24,7 @@ Source pages 958–961 · [中文](../zh/clrs-25-problems.md) · [目录](../目
 
 <strong><em>25-2 Reducing the running time of the Hungarian algorithm to O</em>(<em>n</em></strong><sup><strong>3</strong></sup><strong>)</strong>
 
-[答案](clrs-sup-3-s-25-2.md#b0) · [手册](clrs-sup-2-s-25-2.md#b0)
+[Solution](clrs-sup-3-s-25-2.md#b0) · [Manual](clrs-sup-2-s-25-2.md#b0)
 
 <a id="b5"></a>
 
@@ -64,7 +64,7 @@ That is, <em>r</em><em>.</em><em>σ</em> indicates how close <em>r</em> is to be
 
 <strong><em>25-3 Other matching problems</em></strong>
 
-[答案](clrs-sup-3-s-25-3.md#b0) · [手册](clrs-sup-2-s-25-3.md#b0)
+[Solution](clrs-sup-3-s-25-3.md#b0) · [Manual](clrs-sup-2-s-25-3.md#b0)
 
 <a id="b14"></a>
 

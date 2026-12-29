@@ -2,6 +2,8 @@
 
 Source pages 519–520 · [中文](../zh/clrs-sup-2-s-20-5-7.md) · [目录](../目录.md)
 
+[Question](clrs-20-5.md#b36)
+
 <a id="b0"></a>
 
 To determine whether G = (V, E) is semiconnected, do the following:

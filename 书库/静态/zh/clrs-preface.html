@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>前言 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-preface.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-preface"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-preface">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-preface.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>前置材料</h2><a href="clrs-title.html">算法导论 · 第 4 版</a>
+<a href="clrs-copyright.html">版权与出版信息</a>
+<a href="clrs-preface.html" aria-current="page">前言</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b6">致教师</a>
+<a class="depth-h3" href="#b12">致读者</a>
+<a class="depth-h3" href="#b19">致专业人士</a>
+<a class="depth-h3" href="#b24">致同行</a>
+<a class="depth-h3" href="#b27">第 4 版的修订内容</a>
+<a class="depth-h3" href="#b55">配套网站</a>
+<a class="depth-h3" href="#b57">本书的制作过程</a>
+<a class="depth-h3" href="#b60">第 4 版致谢</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-preface">← 返回交互阅读版</a>
+<div class="meta">前置材料 · 原版第 13–23 页</div>
+<h1>前言</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">就在不久前，听说过“算法”这个词的人几乎肯定是计算机科学家或数学家。如今，随着计算机在生活中日益普及，这个词已不再深奥难懂。环顾家中，你会发现算法就在最平常不过的地方运行着，比如微波炉、洗衣机，当然还有计算机。你会请算法给你出主意，推荐你可能喜欢的音乐，或是开车时该走的路线。不论这样做是好是坏，我们的社会还让算法为已定罪的罪犯提出量刑建议。你甚至还要靠算法来保命，或者至少指望它别要了你的命。汽车或医疗设备里的控制系统就是例子。<a href="#b70"><sup>1</sup></a> 似乎每天都能在某条新闻里看到“算法”这个词。</p><a class="pair" href="../en/clrs-preface.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">因此，无论是作为计算机科学的学生、从业者，还是作为世界公民，你都应当了解算法。自己弄懂算法之后，你就能向别人解释什么是算法、算法怎样运作，又有哪些局限。</p><a class="pair" href="../en/clrs-preface.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">本书全面介绍了现代计算机算法研究。书中深入讲解了许多算法，力求让各个层次的读者都能理解这些算法的设计思路。所有分析都给出了详细过程，有些简单，有些则较为复杂。我们力求讲解清晰，同时兼顾内容的深度和数学的严谨性。</p><a class="pair" href="../en/clrs-preface.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">每章介绍一种算法、一种设计技术、一个应用领域或一个相关主题。我们用英语和伪代码描述算法，伪代码的写法力求让稍有编程经验的人都能读懂。全书有 231 幅图，许多图还由多个部分组成，用来说明算法如何运行。由于我们强调把效率作为一项设计准则，因此对算法的运行时间都做了细致分析。</p><a class="pair" href="../en/clrs-preface.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">本书主要用作本科生和研究生算法或数据结构课程的教材。书中既讨论算法设计中的工程问题，也探讨其数学原理，因此同样适合专业技术人员自学。</p><a class="pair" href="../en/clrs-preface.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">在这一版，也就是第四版中，我们再次更新了全书。改动涉及许多方面，包括新增的章和节、彩色插图，以及我们希望你会觉得更引人入胜的行文风格。</p><a class="pair" href="../en/clrs-preface.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6"><h3 class="cell">致教师</h3><a class="pair" href="../en/clrs-preface.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">我们在编写本书时，力求兼顾适用面和完整性。从本科生的数据结构课程到研究生的算法课程，本书都能派上用场。书中内容远多于一般一学期课程所能讲授的内容，你可以从中选取最适合自己所授课程的材料。</p><a class="pair" href="../en/clrs-preface.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">只选用你所需的章节来组织课程，应该也很容易。我们让各章内容相对独立，使你无须担心章节之间会出现意料之外且不必要的依赖关系。讲授本科生课程时，你或许只会选讲一章中的几节，而讲授研究生课程时，你或许会讲完整章。</p><a class="pair" href="../en/clrs-preface.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">本书共有 931 道练习题和 162 道思考题。每节末尾有练习题，每章末尾有思考题。练习题通常较短，用来检验学生对基本内容的掌握程度。有些是供学生自测的简单思考练习，但也有许多内容充实，适合作为课后作业。思考题包含更为详尽的案例研究，往往还会引入新内容。这类题通常分成几个小题，引导学生逐步求得解答。</p><a class="pair" href="../en/clrs-preface.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">与第三版一样，我们公开了部分思考题和练习题的解答，但远非全部。这些解答可在我们的网站 http://mitpress.mit.edu/algorithms/ 上找到。布置练习题或思考题之前，最好先看看网站上是否已有该题的解答。由于我们公布的解答可能会陆续增加，建议你每次开课时都查看一下网站。</p><a class="pair" href="../en/clrs-preface.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">相比本科生更适合研究生研习的节和练习题，我们都用星号（★）做了标记。带星号的节未必比不带星号的节更难，但可能需要读者掌握更高深的数学知识。同样，带星号的练习题可能需要更深厚的知识基础或超出一般水平的创造力。</p><a class="pair" href="../en/clrs-preface.html#b11" lang="en">English</a></div>
+<div class="row k-h3" id="b12"><h3 class="cell">致读者</h3><a class="pair" href="../en/clrs-preface.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">希望这本教材能让你愉快地步入算法领域。我们力求把每一种算法都讲得通俗有趣。为了在你遇到陌生或难懂的算法时助你一臂之力，我们对每种算法都逐步加以说明。我们还仔细讲解了理解算法分析所需的数学知识，并配有插图，帮助你直观地把握算法的运行过程。</p><a class="pair" href="../en/clrs-preface.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">本书篇幅很大，你的课程很可能只涉及其中一部分。我们希望本书现在能作为课程教材助你学习，也力求让它足够全面，值得在你将来的专业书架上占有一席之地。</p><a class="pair" href="../en/clrs-preface.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">阅读本书需要哪些预备知识？</p><a class="pair" href="../en/clrs-preface.html#b15" lang="en">English</a></div>
+<div class="row k-li" id="b16"><div class="cell">• 你需要有一些编程经验，尤其要理解递归过程以及数组和链表等简单的数据结构（不过，<a href="clrs-10-2.html">第 10.2 节</a>仍会介绍链表以及一种你或许不熟悉的链表变体）。</div><a class="pair" href="../en/clrs-preface.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">• 你应该具备一定的数学证明能力，尤其要会用数学归纳法进行证明。书中有少数地方需要用到一些初等微积分知识。虽然数学贯穿全书，但你所需要的数学技巧都会在第 I 部分和<a href="clrs-a.html">附录 A</a>–D 中讲到。</div><a class="pair" href="../en/clrs-preface.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">我们的网站 http://mitpress.mit.edu/algorithms/ 提供了部分思考题和练习的解答链接。欢迎用我们的解答来核对你的答案。不过，请不要把你的解答寄给我们。</p><a class="pair" href="../en/clrs-preface.html#b18" lang="en">English</a></div>
+<div class="row k-h3" id="b19"><h3 class="cell">致专业人士</h3><a class="pair" href="../en/clrs-preface.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">本书涉及的主题十分广泛，很适合作为算法手册。由于各章相对独立，你可以集中阅读与自己关系最密切的主题。</p><a class="pair" href="../en/clrs-preface.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">我们讨论的大多数算法都很实用，因此书中也会谈及实现方面的考虑和其他工程问题。对于少数主要具有理论研究价值的算法，我们往往也会给出实用的替代方案。</p><a class="pair" href="../en/clrs-preface.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">如果你想实现书中的某个算法，会发现把我们的伪代码转换成你喜欢的编程语言相当简单。我们设计伪代码的目的是清晰、简洁地展现每个算法。因此，对于错误处理以及其他需要对编程环境作出具体假设的软件工程问题，我们不作讨论。我们力求简明直接地介绍每个算法，以免某种编程语言的特有细节掩盖算法的本质。如果你习惯了下标从 0 开始的数组，我们经常让数组下标从 1 开始的做法或许会给你带来一点不便。你总可以把我们的下标都减去 1，或者干脆给数组多分配一个位置，让位置 0 空着不用。</p><a class="pair" href="../en/clrs-preface.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">我们知道，如果你在课外使用本书，可能无法对照教师提供的解答来核对自己所做的思考题和练习。为方便你核对答案，我们的网站 http://mitpress.mit.edu/algorithms/ 提供了部分思考题和练习的解答链接。请不要把你的解答寄给我们。</p><a class="pair" href="../en/clrs-preface.html#b23" lang="en">English</a></div>
+<div class="row k-h3" id="b24"><h3 class="cell">致同行</h3><a class="pair" href="../en/clrs-preface.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">我们列出了大量参考文献，并提供了查阅近期文献的线索。每章末尾的章末注记都介绍了相关的历史背景，并列出参考文献。不过，这些注记无法囊括算法领域的全部参考文献。对于这样一本大部头著作，下面这句话也许令人难以置信，但受篇幅所限，我们确实没能收入许多有趣的算法。</p><a class="pair" href="../en/clrs-preface.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">尽管无数学生向我们索要思考题和练习的解答，我们始终坚持不给这些题目列出参考文献，免得学生忍不住去查现成的解答，放弃自己探索的机会。</p><a class="pair" href="../en/clrs-preface.html#b26" lang="en">English</a></div>
+<div class="row k-h3" id="b27"><h3 class="cell">第 4 版的修订内容</h3><a class="pair" href="../en/clrs-preface.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">正如我们在谈到第 2 版和第 3 版的改动时所说的，视你怎么看，本书的改动既可以说不大，也可以说相当大。浏览一下目录就会发现，第 3 版的大多数章和节在第 4 版中都还在。我们删去了 3 章和若干节，同时新增了 3 章，并在这些新章之外又增添了若干节。</p><a class="pair" href="../en/clrs-preface.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">我们沿用了前 3 版的混合编排方式，在安排各章时兼顾问题领域和所用技术。书中有按技术划分的章节，分别介绍分治法、动态规划、贪心算法、摊还分析、数据结构的扩充、NP 完全性和近似算法。我们也分别用一整部分来介绍排序、动态集合的数据结构以及求解图问题的算法。我们发现，虽然你需要掌握如何运用各种技术来设计算法和分析算法，但问题本身很少会告诉你哪些技术最适合解决它。</p><a class="pair" href="../en/clrs-preface.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">第 4 版的部分改动涉及全书，另一些则只涉及个别章或节。下面概述全书最重要的几项改动。</p><a class="pair" href="../en/clrs-preface.html#b30" lang="en">English</a></div>
+<div class="row k-li" id="b31"><div class="cell">• 我们新增了 140 道练习和 22 道思考题，还改进了许多原有的练习和思考题，其中很多改进源于读者的反馈。（感谢所有提出建议的读者。）</div><a class="pair" href="../en/clrs-preface.html#b31" lang="en">English</a></div>
+<div class="row k-li" id="b32"><div class="cell">• 我们用上彩色了！我们与麻省理工学院出版社的设计师一起，精心挑选了几种颜色，力求既能传达信息，又能赏心悦目。（我们很高兴终于可以用——你猜对了——红色和黑色来画红黑树了！）为了方便阅读，书中给出定义的术语、伪代码中的注释以及索引中的页码也都采用了彩色。</div><a class="pair" href="../en/clrs-preface.html#b32" lang="en">English</a></div>
+<div class="row k-li" id="b33"><div class="cell">• 为了便于查找，伪代码过程都印在浅棕色底色上。它们未必与首次提及它们的文字在同一页，遇到这种情况，正文会指明相应的页码。同样，跨页引用带编号的公式、定理、引理和推论时也会标出页码。</div><a class="pair" href="../en/clrs-preface.html#b33" lang="en">English</a></div>
+<div class="row k-li" id="b34"><div class="cell">• 我们删去了课堂上很少讲授的主题。斐波那契堆、van Emde Boas 树和计算几何这几章整章删去。此外，还删去了以下内容：最大子数组问题、指针和对象的实现、完全散列、随机构建的二叉搜索树、拟阵、求最大流的推送重贴标签算法、快速傅里叶变换的迭代方法、求解线性规划的单纯形算法的细节以及整数因子分解。所有删去的内容都可以在我们的网站 http://mitpress.mit.edu/algorithms/ 上找到。</div><a class="pair" href="../en/clrs-preface.html#b34" lang="en">English</a></div>
+<div class="row k-li" id="b35"><div class="cell">• 我们通读全书，重写了一些句子、段落和小节，使行文更清晰、更亲切，并采用了性别中立的措辞。例如，前几版的“旅行商问题”原称“traveling-salesman problem”，现在改称“traveling-salesperson problem”。我们认为，工程和科学的各个领域，包括我们从事的计算机科学，都应该欢迎每一个人，这一点至关重要。（只有<a href="clrs-13.html">第 13 章</a>的一处难住了我们，那里需要用一个词来称呼父母的兄弟姐妹。由于英语里没有这样一个性别中立的词，我们只好遗憾地沿用“uncle”。）</div><a class="pair" href="../en/clrs-preface.html#b35" lang="en">English</a></div>
+<div class="row k-li" id="b36"><div class="cell">• 我们更新了章末注记、参考文献和索引，以反映自第 3 版以来算法领域的飞速发展。</div><a class="pair" href="../en/clrs-preface.html#b36" lang="en">English</a></div>
+<div class="row k-li" id="b37"><div class="cell">• 我们纠正了书中的错误，并将大部分更正内容公布在网站上的第 3 版勘误表中。在我们紧锣密鼓地筹备本版期间收到的错误报告，虽未在网站上公布，但也已在本版中改正。（再次感谢所有帮助我们发现问题的读者。）</div><a class="pair" href="../en/clrs-preface.html#b37" lang="en">English</a></div>
+<div class="row k-p" id="b38"><p class="cell">第 4 版对各章的具体改动包括以下几点。</p><a class="pair" href="../en/clrs-preface.html#b38" lang="en">English</a></div>
+<div class="row k-li" id="b39"><div class="cell">• 我们修改了<a href="clrs-3.html">第 3 章</a>的章名，并在深入讨论形式化定义之前新增一节，概述渐近记号。</div><a class="pair" href="../en/clrs-preface.html#b39" lang="en">English</a></div>
+<div class="row k-li" id="b40"><div class="cell">• <a href="clrs-4.html">第 4 章</a>作了大幅修改，以完善数学基础，使论述更加严密、直观。我们引入了算法递归式的概念，并更严格地讨论了递归式中忽略向下取整和向上取整的问题。主定理的第 2 种情况现在涵盖了多对数因子，书中还给出了主定理“连续”版本的严格证明。此外，我们还介绍了强大而通用的 Akra-Bazzi 方法（未给出证明）。</div><a class="pair" href="../en/clrs-preface.html#b40" lang="en">English</a></div>
+<div class="row k-li" id="b41"><div class="cell">• <a href="clrs-9.html">第 9 章</a>中求顺序统计量的确定性算法略有改动，求顺序统计量的随机化算法和确定性算法的分析都经过了重新编写。</div><a class="pair" href="../en/clrs-preface.html#b41" lang="en">English</a></div>
+<div class="row k-li" id="b42"><div class="cell">• <a href="clrs-10-1.html">第 10.1 节</a>除了介绍栈和队列，还讨论了存储数组和矩阵的方法。</div><a class="pair" href="../en/clrs-preface.html#b42" lang="en">English</a></div>
+<div class="row k-li" id="b43"><div class="cell">• 介绍散列表的<a href="clrs-11.html">第 11 章</a>采用了现代观点来讲解散列函数。该章还着重指出，当底层硬件采用缓存来加快局部查找时，线性探查是解决冲突的一种高效方法。</div><a class="pair" href="../en/clrs-preface.html#b43" lang="en">English</a></div>
+<div class="row k-li" id="b44"><div class="cell">• 我们把第 3 版中有关离线缓存的一道思考题扩充为完整的一节，替换了<a href="clrs-15.html">第 15 章</a>中介绍拟阵的几节。</div><a class="pair" href="../en/clrs-preface.html#b44" lang="en">English</a></div>
+<div class="row k-li" id="b45"><div class="cell">• <a href="clrs-16-4.html">第 16.4 节</a>更直观地解释了用于分析表容量加倍和减半的势函数。</div><a class="pair" href="../en/clrs-preface.html#b45" lang="en">English</a></div>
+<div class="row k-li" id="b46"><div class="cell">• 我们把介绍数据结构扩充的<a href="clrs-17.html">第 17 章</a>从第 III 部分移到第 V 部分，因为我们认为这项技术超出了基础内容的范围。</div><a class="pair" href="../en/clrs-preface.html#b46" lang="en">English</a></div>
+<div class="row k-li" id="b47"><div class="cell">• <a href="clrs-25.html">第 25 章</a>是新增的一章，讨论二分图中的匹配。本章介绍了求最大基数匹配、求解稳定婚姻问题以及求最大权匹配（即“指派问题”）的算法。</div><a class="pair" href="../en/clrs-preface.html#b47" lang="en">English</a></div>
+<div class="row k-li" id="b48"><div class="cell">• <a href="clrs-26.html">第 26 章</a>讨论任务并行计算。我们更新了这一章所用的术语，包括章名，使其符合当今的用法。</div><a class="pair" href="../en/clrs-preface.html#b48" lang="en">English</a></div>
+<div class="row k-li" id="b49"><div class="cell">• 另一个新增的章节是<a href="clrs-27.html">第 27 章</a>，讨论在线算法。在线算法的输入随时间陆续到达，在算法开始时还无法获得全部输入。本章介绍了几个在线算法的例子，包括决定等电梯等多久就改走楼梯、采用移至表头启发式策略来维护链表，以及评估缓存的替换策略。</div><a class="pair" href="../en/clrs-preface.html#b49" lang="en">English</a></div>
+<div class="row k-li" id="b50"><div class="cell">• <a href="clrs-29.html">第 29 章</a>删去了对单纯形算法的详细介绍，因为这部分内容涉及大量数学推导，传达的算法思想却不多。本章现在着重讨论如何将问题建模为线性规划这一关键环节，以及线性规划的重要性质——对偶性。</div><a class="pair" href="../en/clrs-preface.html#b50" lang="en">English</a></div>
+<div class="row k-li" id="b51"><div class="cell">• <a href="clrs-32-5.html">第 32.5 节</a>为字符串匹配这一章增添了一种简单却功能强大的数据结构——后缀数组。</div><a class="pair" href="../en/clrs-preface.html#b51" lang="en">English</a></div>
+<div class="row k-li" id="b52"><div class="cell">• <a href="clrs-33.html">第 33 章</a>讨论机器学习，是本版新增的第三个章节。它介绍了机器学习中的几种基本方法，包括把相似项归为一组的聚类方法、加权多数算法，以及寻找函数最小值点的梯度下降法。</div><a class="pair" href="../en/clrs-preface.html#b52" lang="en">English</a></div>
+<div class="row k-li" id="b53"><div class="cell">• <a href="clrs-34-5.html#b115">第 34.5.6 节</a>概述了通过多项式时间归约证明问题为 NP 难问题的策略。</div><a class="pair" href="../en/clrs-preface.html#b53" lang="en">English</a></div>
+<div class="row k-li" id="b54"><div class="cell">• <a href="clrs-35-3.html">第 35.3 节</a>中关于集合覆盖问题近似算法的证明经过了修订。</div><a class="pair" href="../en/clrs-preface.html#b54" lang="en">English</a></div>
+<div class="row k-h3" id="b55"><h3 class="cell">配套网站</h3><a class="pair" href="../en/clrs-preface.html#b55" lang="en">English</a></div>
+<div class="row k-p" id="b56"><p class="cell">你可以通过我们的网站 http://mitpress.mit.edu/algorithms/ 获取补充资料并与我们联系。网站上提供的链接包括已知错误列表、第 3 版中未收入第 4 版的内容、部分练习和思考题的解答、书中许多算法的 Python 实现、对教授们那些老掉牙的笑话逐一给出的解释（当然少不了这个），以及其他一些内容。今后我们还可能增添新的内容。网站上也说明了如何报告错误或提出建议。</p><a class="pair" href="../en/clrs-preface.html#b56" lang="en">English</a></div>
+<div class="row k-h3" id="b57"><h3 class="cell">本书的制作过程</h3><a class="pair" href="../en/clrs-preface.html#b57" lang="en">English</a></div>
+<div class="row k-p" id="b58"><p class="cell">和前 3 版一样，第 4 版也是用 L<span class="math"><sup>A</sup></span> T<span class="math"><sub>E</sub></span> X <span class="math">2<sub><em>ε</em></sub></span> 制作的。正文使用 Times 字体，数学内容使用 MathTime Professional II 字体排版。与以往各版一样，我们用自己编写的 C 程序 Windex 编制索引，用 BIBT<span class="math"><sub>E</sub></span> X 生成参考文献表。本书的 PDF 文件是在一台运行 macOS 10.14 的 MacBook Pro 上生成的。</p><a class="pair" href="../en/clrs-preface.html#b58" lang="en">English</a></div>
+<div class="row k-p" id="b59"><p class="cell">我们在第 3 版前言中恳请苹果公司更新 MacDraw Pro，使之适用于 macOS 10，可惜未能如愿。于是，我们只好继续使用尚未采用英特尔处理器的老式 Mac，在早期版本 macOS 10 的 Classic 环境下运行 MacDraw Pro 绘制插图。插图中的许多数学表达式都是用 L<span class="math"><sup>A</sup></span> T<span class="math"><sub>E</sub></span> X <span class="math">2<sub><em>ε</em></sub></span> 的 psfrag 宏包嵌入的。</p><a class="pair" href="../en/clrs-preface.html#b59" lang="en">English</a></div>
+<div class="row k-h3" id="b60"><h3 class="cell">第 4 版致谢</h3><a class="pair" href="../en/clrs-preface.html#b60" lang="en">English</a></div>
+<div class="row k-p" id="b61"><p class="cell">自 1987 年动笔撰写第 1 版以来，我们就一直与麻省理工学院出版社合作，先后与几任社长、多位编辑和制作人员共事。在多年的合作中，出版社始终给予我们极大的支持。尤其要感谢我们的两位编辑，Marie Lee 容忍了我们太久太久，Elizabeth Swayze 则推着我们冲过了终点线。我们还要感谢社长 Amy Brand 和 Alex Hoopes。</p><a class="pair" href="../en/clrs-preface.html#b61" lang="en">English</a></div>
+<div class="row k-p" id="b62"><p class="cell">和编写第 3 版时一样，编写第 4 版时我们也分散在各地，分别在达特茅斯学院计算机科学系，麻省理工学院计算机科学与人工智能实验室、电气工程与计算机科学系，以及哥伦比亚大学工业工程与运筹学系、计算机科学系和数据科学研究所工作。新冠疫情期间，我们大多居家办公。感谢各自所在的大学和同事为我们创造了如此有利于工作、又能激发灵感的环境。本书即将完稿之际，疫情似乎正在缓解，我们当中尚未退休的人都迫不及待地想回到各自的学校。</p><a class="pair" href="../en/clrs-preface.html#b62" lang="en">English</a></div>
+<div class="row k-p" id="b63"><p class="cell">Julie Sussman，P.P.A.，再一次救了我们的急，在时间极为紧迫的情况下完成了技术审校工作。要是少了 Julie，这本书就会错误百出（或者说，错误会比现在多得多），读起来也会费劲得多。Julie，我们将永远感激你。书中尚存的错误由作者负责（而且很可能是 Julie 审阅之后才加进去的）。</p><a class="pair" href="../en/clrs-preface.html#b63" lang="en">English</a></div>
+<div class="row k-p" id="b64"><p class="cell">在编写这一版的过程中，我们改正了前几版中的数十处错误。多年来，许多读者向我们指出错误、提出改进建议，在此一并致谢。人数众多，恕不一一列名。</p><a class="pair" href="../en/clrs-preface.html#b64" lang="en">English</a></div>
+<div class="row k-p" id="b65"><p class="cell">在编写本版的部分新增内容时，我们得到了许多帮助。独立学者 Neville Campbell、麻省理工学院的 Bill Kuszmaul 和纽约大学的 Chee Yap 就<a href="clrs-4.html">第 4 章</a>如何讲述递归式提出了宝贵建议。加州大学河滨分校的 Yan Gu 对<a href="clrs-26.html">第 26 章</a>的并行算法给出了反馈。微软研究院的 Rob Shapire 对<a href="clrs-33.html">第 33 章</a>提出了详尽的意见，促使我们改变了讲述机器学习的方式。麻省理工学院的 Qi Qi 帮助我们分析了蒙提霍尔问题（<a href="clrs-c-problems.html#b0">思考题 C-1</a>）。</p><a class="pair" href="../en/clrs-preface.html#b65" lang="en">English</a></div>
+<div class="row k-p" id="b66"><p class="cell">麻省理工学院出版社的 Molly Seaman 和 Mary Reilly 帮我们选定了插图的配色方案，达特茅斯学院的 Wojciech Jarosz 则为新着色的插图提出了改进设计的建议。现已从达特茅斯学院毕业的 Yichen (Annie) Ke 和 Linda Xiao 帮忙为插图着色，本书网站上提供的许多 Python 实现也出自 Linda 之手。</p><a class="pair" href="../en/clrs-preface.html#b66" lang="en">English</a></div>
+<div class="row k-p" id="b67"><p class="cell">最后，我们要感谢妻子们 Wendy Leiserson、Gail Rivest、Rebecca Ivry 和已故的 Nicole Cormen，以及我们的家人。正是爱我们的人给予的耐心和鼓励，才使我们得以完成这项工作。我们满怀深情地将本书献给他们。</p><a class="pair" href="../en/clrs-preface.html#b67" lang="en">English</a></div>
+<div class="row k-table" id="b68" data-a="table-23-12"><div class="cell" tabindex="0" role="region" aria-label="表格"><table><tbody><tr><td>THOMAS H. CORMEN</td><td>新罕布什尔州莱巴嫩</td></tr><tr><td>CHARLES E. LEISERSON</td><td>马萨诸塞州剑桥</td></tr><tr><td>RONALD L. RIVEST</td><td>马萨诸塞州剑桥</td></tr><tr><td>CLIFFORD STEIN</td><td>纽约州纽约市</td></tr></tbody></table></div><a class="pair" href="../en/clrs-preface.html#b68" lang="en">English</a></div>
+<div class="row k-p" id="b69"><p class="cell">2021 年 6 月</p><a class="pair" href="../en/clrs-preface.html#b69" lang="en">English</a></div>
+<div class="row k-footnote" id="b70" data-a="fn-1"><aside class="cell"><a href="#b0" title="原版第 13 页"><sup>1</sup></a> 若想了解算法如何在诸多方面影响我们的日常生活，请参阅 Fry 的著作 [<a href="clrs-bibliography-151.html#b11" title="原版第 1582 页">162</a>]。</aside><a class="pair" href="../en/clrs-preface.html#b70" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-copyright.html" rel="prev"><small>← 上一节</small>版权与出版信息</a><a href="clrs-part-i.html" rel="next"><small>下一节 →</small>引言</a></nav>
+<footer><a href="../index.html#clrs-preface">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

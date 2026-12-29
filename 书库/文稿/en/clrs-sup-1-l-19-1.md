@@ -2,6 +2,8 @@
 
 Source page 211 · [中文](../zh/clrs-sup-1-l-19-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-19.md#b0)
+
 <a id="b0"></a>
 
 ### Disjoint-set data structures

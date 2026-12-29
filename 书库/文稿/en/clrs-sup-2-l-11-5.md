@@ -2,6 +2,8 @@
 
 Source pages 251–257 · [中文](../zh/clrs-sup-2-l-11-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-11-4.md#b0)
+
 <a id="b0"></a>
 
 An alternative to chaining for handling collisions.

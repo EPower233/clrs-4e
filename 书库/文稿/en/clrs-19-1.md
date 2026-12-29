@@ -2,6 +2,8 @@
 
 Source pages 683–687 · [中文](../zh/clrs-19-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-19-2.md#b0) · [Manual](clrs-sup-2-l-19-2.md#b0)
+
 参校 · 中文第 3 版 · 21.1 不相交集合的操作 · 第 338 页
 
 <a id="b0"></a>
@@ -46,7 +48,7 @@ The procedure CONNECTED-COMPONENTS initially places each vertex <em>v</em> in it
 
 <a id="b10"></a>
 
-![Graph (a)](../../assets/audit-clrs-native/components.png)
+![19.1 (a) · Four connected components](../../assets/art4/components-en.svg)
 
 (b)
 
@@ -105,10 +107,10 @@ When the edges of the graph are static—not changing over time—depth-first se
 
 <strong>19.1-2</strong> Show that after all edges are processed by CONNECTED-COMPONENTS, two vertices belong to the same connected component if and only if they belong to the same set.
 
-[答案](clrs-sup-3-s-19-1-2.md#b0) · [手册](clrs-sup-2-s-19-1-2.md#b0)
+[Solution](clrs-sup-3-s-19-1-2.md#b0) · [Manual](clrs-sup-2-s-19-1-2.md#b0)
 
 <a id="b19"></a>
 
 <strong>19.1-3</strong> During the execution of CONNECTED-COMPONENTS on an undirected graph <em>G</em> = (<em>V</em>, <em>E</em>) with <em>k</em> connected components, how many times is FIND-SET called? How many times is UNION called? Express your answers in terms of |<em>V</em> |, |<em>E</em>|, and <em>k</em>.
 
-[答案](clrs-sup-3-s-19-1-3.md#b0) · [手册](clrs-sup-2-s-19-1-3.md#b0)
+[Solution](clrs-sup-3-s-19-1-3.md#b0) · [Manual](clrs-sup-2-s-19-1-3.md#b0)

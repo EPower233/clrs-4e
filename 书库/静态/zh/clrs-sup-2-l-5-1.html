@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>雇用问题 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-l-5-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-l-5-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-l-5-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-sup-2-l-5-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 5 章 · 概率分析与随机化算法</h2><a href="clrs-sup-2-l-5-0.html">第 5 章 · 引言</a>
+<a href="clrs-sup-2-l-5-1.html" aria-current="page">雇用问题</a>
+<a href="clrs-sup-2-l-5-2.html">指示随机变量</a>
+<a href="clrs-sup-2-l-5-3.html">随机化算法</a>
+<a href="clrs-sup-2-s-5-1-3.html">练习 5.1-3 解答</a>
+<a href="clrs-sup-2-s-5-2-1.html">练习 5.2-1 解答</a>
+<a href="clrs-sup-2-s-5-2-2.html">练习 5.2-2 解答</a>
+<a href="clrs-sup-2-s-5-2-3.html">练习 5.2-3 解答</a>
+<a href="clrs-sup-2-s-5-2-4.html">练习 5.2-4 解答</a>
+<a href="clrs-sup-2-s-5-2-5.html">练习 5.2-5 解答</a>
+<a href="clrs-sup-2-s-5-2-6.html">练习 5.2-6 解答</a>
+<a href="clrs-sup-2-s-5-3-1.html">练习 5.3-1 解答</a>
+<a href="clrs-sup-2-s-5-3-2.html">练习 5.3-2 解答</a>
+<a href="clrs-sup-2-s-5-3-3.html">练习 5.3-3 解答</a>
+<a href="clrs-sup-2-s-5-3-4.html">练习 5.3-4 解答</a>
+<a href="clrs-sup-2-s-5-3-5.html">练习 5.3-5 解答</a>
+<a href="clrs-sup-2-s-5-4-7.html">练习 5.4-7 解答</a>
+<a href="clrs-sup-2-s-5-1.html">思考题 5-1 解答</a>
+<a href="clrs-sup-2-s-5-2.html">思考题 5-2 解答</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h4" href="#b0">情景</a>
+<a class="depth-h4" href="#b8">目标</a>
+<a class="depth-h4" href="#b10">模拟这一情景的伪代码</a>
+<a class="depth-h4" href="#b13">成本</a>
+<a class="depth-h3" href="#b19">最坏情况分析</a>
+<a class="depth-h3" href="#b23">概率分析</a>
+<a class="depth-h4" href="#b30">概率分析的基本思想</a>
+<a class="depth-h3" href="#b34">随机化算法</a>
+<a class="depth-h4" href="#b37">对于雇用问题</a>
+<a class="depth-h4" href="#b42">什么样的算法是随机化算法</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-l-5-1">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 5 章 · 概率分析与随机化算法 · 原版第 105–107 页</div>
+<h1>雇用问题</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-5-1.html#b0" title="5.1 雇用问题">教材</a></nav>
+<div id="flow"><div class="row k-h4" id="b0"><h4 class="cell">情景</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b0" lang="en">English</a></div>
+<div class="row k-li" id="b1"><div class="cell">• 你正通过一家职业介绍所雇用一名新的办公室助理。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">• 介绍所每天给你推荐一名应聘者。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• 你面试这名应聘者后，必须立即决定是否雇用此人。不过，一旦决定雇用，就必须解雇现任办公室助理，哪怕这位助理刚上任不久。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">• 面试每名应聘者的费用为 <span class="math">c<sub>i</sub></span>（支付给介绍所的面试费）。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">• 雇用每名应聘者的费用为 <span class="math">c<sub>h</sub></span>（包括解雇现任办公室助理的费用和支付给介绍所的雇用费）。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b5" lang="en">English</a></div>
+<div class="row k-li" id="b6"><div class="cell">• 假设 <span class="math">c<sub>h</sub> &gt; c<sub>i</sub></span>。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b6" lang="en">English</a></div>
+<div class="row k-li" id="b7"><div class="cell">• 你坚持在任何时候都要雇用迄今为止见过的最佳应聘者。这意味着，只要面试的应聘者比现任办公室助理更优秀，就必须解雇现任助理并雇用这名应聘者。由于这个职位一刻也不能空缺，你总会雇用第一位参加面试的应聘者。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b7" lang="en">English</a></div>
+<div class="row k-h4" id="b8"><h4 class="cell">目标</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">确定采用这一策略要付出多大的代价。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b9" lang="en">English</a></div>
+<div class="row k-h4" id="b10"><h4 class="cell">模拟这一情景的伪代码</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">假定应聘者的编号从 <span class="math">1</span> 到 <span class="math">n</span>，每次面试之后，你都能判断这名应聘者是否比现任办公室助理更优秀。引入一名比所有其他人都差的虚拟应聘者 <span class="math">0</span>，以保证总会雇用第一名应聘者。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b11" lang="en">English</a></div>
+<div class="row k-code" id="b12"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">HIRE-ASSISTANT(n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">best = 0  // 候选人 0 是资历最差的虚拟候选人</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 1 to n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">interview candidate i</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if candidate i is better than candidate best</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">best = i</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">hire candidate i</span></span></code></pre><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b12" lang="en">English</a></div>
+<div class="row k-h4" id="b13"><h4 class="cell">成本</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">若共有 <span class="math">n</span> 名应聘者，你雇用了其中的 <span class="math">m</span> 人，则代价为 <span class="math">O(nc<sub>i</sub> + mc<sub>h</sub>)</span>。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b14" lang="en">English</a></div>
+<div class="row k-li" id="b15"><div class="cell">• 无论雇用多少人，面试费用 <span class="math">nc<sub>i</sub></span> 都是必须支付的。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b15" lang="en">English</a></div>
+<div class="row k-li" id="b16"><div class="cell">• 因此，我们着重分析雇用费用 <span class="math">mc<sub>h</sub></span>。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">• 每次运行时，<span class="math">mc<sub>h</sub></span> 可能不同，它取决于你面试应聘者的顺序。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b17" lang="en">English</a></div>
+<div class="row k-li" id="b18"><div class="cell">• 这是一个常见问题的模型：要找出序列中的最大值或最小值，需要逐一考察各个元素，并维护当前的“优胜者”。变量 <span class="math">m</span> 表示我们更新当前优胜元素的次数。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b18" lang="en">English</a></div>
+<div class="row k-h3" id="b19"><h3 class="cell">最坏情况分析</h3><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">在最坏情况下，你会雇用全部 <span class="math">n</span> 名应聘者。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">当每名应聘者都比之前的所有应聘者更优秀时，就会出现这种情况。换句话说，应聘者按能力递增的顺序出现。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">若雇用了全部 <span class="math">n</span> 人，则代价为 <span class="math">O(c<sub>i</sub>n + c<sub>h</sub>n) = O(c<sub>h</sub>n)</span>（因为 <span class="math">c<sub>h</sub> &gt; c<sub>i</sub></span>）。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b22" lang="en">English</a></div>
+<div class="row k-h3" id="b23"><h3 class="cell">概率分析</h3><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">一般而言，你无法控制应聘者出现的顺序。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">可以假定他们按随机顺序出现：</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b25" lang="en">English</a></div>
+<div class="row k-li" id="b26"><div class="cell">• 给每名应聘者指定一个排名：<span class="math">rank(i)</span> 是从 <span class="math">1</span> 到 <span class="math">n</span> 之间的一个整数，各人的排名互不相同。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b26" lang="en">English</a></div>
+<div class="row k-li" id="b27"><div class="cell">• 有序表 <span class="math">⟨rank(1), rank(2), …, rank(n)⟩</span> 是应聘者编号 <span class="math">⟨1, 2, …, n⟩</span> 的一个排列。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b27" lang="en">English</a></div>
+<div class="row k-li" id="b28"><div class="cell">• 排名表取 <span class="math">n!</span> 种排列中任意一种的可能性都相同。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b28" lang="en">English</a></div>
+<div class="row k-li" id="b29"><div class="cell">• 等价地说，这些排名构成一个均匀随机排列：<span class="math">n!</span> 种可能的排列出现的概率都相同。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b29" lang="en">English</a></div>
+<div class="row k-h4" id="b30"><h4 class="cell">概率分析的基本思想</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">利用有关输入分布的已知信息，或对输入分布做出假设。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b31" lang="en">English</a></div>
+<div class="row k-li" id="b32"><div class="cell">• 期望是对这个分布求的。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b32" lang="en">English</a></div>
+<div class="row k-li" id="b33"><div class="cell">• 这种方法要求我们能够合理地刻画输入分布。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b33" lang="en">English</a></div>
+<div class="row k-h3" id="b34"><h3 class="cell">随机化算法</h3><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">我们可能不知道输入的分布，或者无法为其建立可供计算的模型。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b35" lang="en">English</a></div>
+<div class="row k-p" id="b36"><p class="cell">这时可以在算法内部使用随机化手段，使输入服从某种分布。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b36" lang="en">English</a></div>
+<div class="row k-h4" id="b37"><h4 class="cell">对于雇用问题</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b37" lang="en">English</a></div>
+<div class="row k-p" id="b38"><p class="cell">换一种情境：</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b38" lang="en">English</a></div>
+<div class="row k-li" id="b39"><div class="cell">• 职业介绍所预先把全部 <span class="math">n</span> 名应聘者的名单发给你。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b39" lang="en">English</a></div>
+<div class="row k-li" id="b40"><div class="cell">• 每天，你都从名单上随机选出一名应聘者来面试（只考虑尚未面试的人）。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b40" lang="en">English</a></div>
+<div class="row k-li" id="b41"><div class="cell">• 你可以主动控制这一过程，确保面试顺序随机，无须依赖介绍所按随机顺序推荐应聘者。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b41" lang="en">English</a></div>
+<div class="row k-h4" id="b42"><h4 class="cell">什么样的算法是随机化算法</h4><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b42" lang="en">English</a></div>
+<div class="row k-p" id="b43"><p class="cell">如果算法的行为部分取决于随机数生成器产生的值，就称该算法为随机化算法。</p><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b43" lang="en">English</a></div>
+<div class="row k-li" id="b44"><div class="cell">• <code>RANDOM</code> <span class="math">(a, b)</span> 返回整数 <span class="math">r</span>，其中 <span class="math">a ≤ r ≤ b</span>，且 <span class="math">r</span> 的 <span class="math">b − a + 1</span> 种可能取值等概率出现。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b44" lang="en">English</a></div>
+<div class="row k-li" id="b45"><div class="cell">• 在实践中，<code>RANDOM</code> 由伪随机数生成器实现。伪随机数生成器采用确定性方法，返回的数“看起来”是随机的，而且能通过统计检验。</div><a class="pair" href="../en/clrs-sup-2-l-5-1.html#b45" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-l-5-0.html" rel="prev"><small>← 上一节</small>第 5 章 · 引言</a><a href="clrs-sup-2-l-5-2.html" rel="next"><small>下一节 →</small>指示随机变量</a></nav>
+<footer><a href="../index.html#clrs-sup-2-l-5-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

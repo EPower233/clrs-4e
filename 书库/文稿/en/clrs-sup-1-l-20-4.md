@@ -2,6 +2,8 @@
 
 Source pages 224–226 · [中文](../zh/clrs-sup-1-l-20-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-20-4.md#b0)
+
 <a id="b0"></a>
 
 ### Directed acyclic graph (dag)

@@ -2,6 +2,8 @@
 
 原版第 406 页 · [English](../en/clrs-sup-2-s-15-3-1.md) · [目录](../目录.md)
 
+[原题](clrs-15-3.md#b60)
+
 <a id="b0"></a>
 
 已知按从小到大排列的两个最低频率满足 x.freq ≤ y.freq，且 a.freq ≤ b.freq。现在，

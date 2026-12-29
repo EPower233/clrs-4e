@@ -2,6 +2,8 @@
 
 原版第 359–363 页 · [English](../en/clrs-10-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-10-4.md#b0) · [手册](clrs-sup-2-l-10-4.md#b0)
+
 参校 · 中文第 3 版 · 10.4 有根树的表示 · 第 151 页
 
 <a id="b0"></a>
@@ -46,7 +48,7 @@
 
 <a id="b10"></a>
 
-![Figure 10.6 The representation of a binary tree T. Each node x has the attributes x.p (…](../../assets/clrs/i6052.jpg)
+![图 10.6 · 带父指针的二叉树](../../assets/art4/i6052-zh.svg)
 
 <a id="b11"></a>
 
@@ -54,7 +56,7 @@
 
 <a id="b12"></a>
 
-![Figure 10.7 The left-child, right-sibling representation of a tree T. Each node x has a…](../../assets/clrs/i6053.jpg)
+![图 10.7 · 左孩子右兄弟表示法](../../assets/art4/i6053-zh.svg)
 
 <a id="b13"></a>
 

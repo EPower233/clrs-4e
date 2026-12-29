@@ -2,6 +2,8 @@
 
 Source pages 913–927 · [中文](../zh/clrs-25-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-25-1.md#b0) · [Manual](clrs-sup-2-l-25-1.md#b0)
+
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@ Many algorithms to find maximum matchings, the Hopcroft-Karp algorithm included,
 
 <a id="b2"></a>
 
-![Figure 25.1 A bipartite graph, where V = L ∪ R, L = {l1, l2, … , l7}, and R = {r1, r2, …](../../assets/clrs/i13993.jpg)
+![Figure 25.1 · A matching and an augmenting path](../../assets/art4/i13993-en.svg)
 
 <a id="b3"></a>
 
@@ -84,16 +86,10 @@ Let <em>M</em> and <em>M</em><sup>\*</sup> be matchings in graph <em>G</em> = (<
 
 <strong><em>Proof</em></strong> Each vertex in <em>G</em>′ has degree 0, 1, or 2, since at most two edges of <em>E</em>′ can be incident on a vertex: at most one edge from <em>M</em> and at most one edge from <em>M</em><sup>\*</sup>. Therefore, each connected component of <em>G</em>′ is either a singleton vertex, an even-length simple cycle with edges alternately in <em>M</em> and <em>M</em><sup>\*</sup>, or a simple path with edges alternately in <em>M</em> and <em>M</em><sup>\*</sup>. Since
 
-<a id="b19"></a>
+<a id="b19"></a><a id="b20"></a>
 
 $$
-E' = M ⊕ M^{*}
-$$
-
-<a id="b20"></a>
-
-$$
-= (M ∪ M^{*}) - (M ∩ M^{*})
+\begin{aligned}E' &= M ⊕ M^{*}\\&= (M ∪ M^{*}) - (M ∩ M^{*})\end{aligned}
 $$
 
 <a id="b21"></a>
@@ -340,25 +336,25 @@ The procedure HOPCROFT-KARP runs in O(√V E) time on an undirected bipartite gr
 
 <strong>25.1-2</strong> How are <em>M</em>-augmenting paths and augmenting paths in flow networks similar? How do they differ?
 
-[答案](clrs-sup-3-s-25-1-2.md#b0) · [手册](clrs-sup-2-s-25-1-2.md#b0)
+[Solution](clrs-sup-3-s-25-1-2.md#b0) · [Manual](clrs-sup-2-s-25-1-2.md#b0)
 
 <a id="b78"></a>
 
 <strong>25.1-3</strong> What is the advantage of searching in the transpose <em>H</em><sup>T</sup> from unmatched vertices in layer <em>q</em> (the first layer that contains an unmatched vertex in <em>R</em>) to layer 0 versus searching in the dag <em>H</em> from layer 0 to layer <em>q</em>?
 
-[答案](clrs-sup-3-s-25-1-3.md#b0) · [手册](clrs-sup-2-s-25-1-3.md#b0)
+[Solution](clrs-sup-3-s-25-1-3.md#b0) · [Manual](clrs-sup-2-s-25-1-3.md#b0)
 
 <a id="b79"></a>
 
 <strong>25.1-4</strong> Show how to bound the number of iterations of the the <strong>repeat</strong> loop of lines 2–5 of HOPCROFT-KARP by ⌈3√|V|/2⌉.
 
-[答案](clrs-sup-3-s-25-1-4.md#b0) · [手册](clrs-sup-2-s-25-1-4.md#b0)
+[Solution](clrs-sup-3-s-25-1-4.md#b0) · [Manual](clrs-sup-2-s-25-1-4.md#b0)
 
 <a id="b80"></a>
 
 <strong>★ 25.1-5</strong> A <strong><em>perfect matching</em></strong> is a matching under which every vertex is matched. Let <em>G</em> = (<em>V</em>, <em>E</em>) be an undirected bipartite graph with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em>, where |<em>L</em>| = |<em>R</em>|. For any <em>X</em> ⊆ <em>V</em>, define the <strong><em>neighborhood</em></strong> of <em>X</em> as <em>N</em>(<em>X</em>) = {<em>y</em> ∈ <em>V</em> : (<em>x</em>, <em>y</em>) ∈ <em>E</em> for some <em>x</em> ∈ <em>X</em>},
 
-[答案](clrs-sup-3-s-25-1-5.md#b0) · [手册](clrs-sup-2-s-25-1-5.md#b0)
+[Solution](clrs-sup-3-s-25-1-5.md#b0) · [Manual](clrs-sup-2-s-25-1-5.md#b0)
 
 <a id="b81"></a>
 
@@ -368,4 +364,4 @@ that is, the set of vertices adjacent to some member of <em>X</em>. Prove <stron
 
 <strong>25.1-6</strong> In a <strong><em>d-regular</em></strong> graph, every vertex has degree <em>d</em>. If <em>G</em> = (<em>V</em>, <em>E</em>) is bipartite with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em> and also <em>d</em>-regular, then |<em>L</em>| = |<em>R</em>|. Use Hall’s theorem (see [Exercise 25.1-5](clrs-25-1.md#b80)) to prove that every <em>d</em>-regular bipartite graph contains a perfect matching. Then use that result to prove that every <em>d</em>-regular bipartite graph contains <em>d</em> disjoint perfect matchings.
 
-[答案](clrs-sup-3-s-25-1-6.md#b0) · [手册](clrs-sup-2-s-25-1-6.md#b0)
+[Solution](clrs-sup-3-s-25-1-6.md#b0) · [Manual](clrs-sup-2-s-25-1-6.md#b0)

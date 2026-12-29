@@ -2,6 +2,8 @@
 
 原版第 764–769 页 · [English](../en/clrs-21-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-21-2.md#b0) · [手册](clrs-sup-2-l-21-2.md#b0)
+
 参校 · 中文第 3 版 · 23.1 最小生成树的形成 · 第 376 页
 
 <a id="b0"></a>
@@ -111,7 +113,7 @@ $$
 
 <a id="b24"></a>
 
-![Figure 21.3 The proof of Theorem 21.1. Orange vertices belong to S, and tan vertices be…](../../assets/clrs/i11878.jpg)
+![21.3 · 交换横跨割的边](../../assets/art4/i11878-zh.svg)
 
 <a id="b25"></a>
 

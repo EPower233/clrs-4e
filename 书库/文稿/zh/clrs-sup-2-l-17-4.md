@@ -2,6 +2,8 @@
 
 原版第 448–451 页 · [English](../en/clrs-sup-2-l-17-4.md) · [目录](../目录.md)
 
+[教材](clrs-17-3.md#b0)
+
 <a id="b0"></a>
 
 维护一个由区间组成的集合。例如，时间区间的集合。
@@ -252,7 +254,7 @@ $$
 
 <a id="b59"></a>
 
-![Diagram from Interval trees](../../assets/supfig/c083.svg)
+![区间树向右查找的条件](../../assets/supfig/c083-zh.svg)
 
 <a id="b60"></a>
 

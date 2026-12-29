@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 20.1-6 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-20-1-6.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-20-1-6"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-20-1-6">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-20-1-6.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 20 章 · 基本图算法</h2><a href="clrs-sup-2-l-20-1.html">图的表示</a>
+<a href="clrs-sup-2-l-20-2.html">广度优先搜索</a>
+<a href="clrs-sup-2-l-20-3.html">深度优先搜索</a>
+<a href="clrs-sup-2-l-20-4.html">拓扑排序</a>
+<a href="clrs-sup-2-l-20-5.html">强连通分量</a>
+<a href="clrs-sup-2-s-20-1-1.html">练习 20.1-1 解答</a>
+<a href="clrs-sup-2-s-20-1-2.html">练习 20.1-2 解答</a>
+<a href="clrs-sup-2-s-20-1-3.html">练习 20.1-3 解答</a>
+<a href="clrs-sup-2-s-20-1-4.html">练习 20.1-4 解答</a>
+<a href="clrs-sup-2-s-20-1-5.html">练习 20.1-5 解答</a>
+<a href="clrs-sup-2-s-20-1-6.html" aria-current="page">练习 20.1-6 解答</a>
+<a href="clrs-sup-2-s-20-1-7.html">练习 20.1-7 解答</a>
+<a href="clrs-sup-2-s-20-1-8.html">练习 20.1-8 解答</a>
+<a href="clrs-sup-2-s-20-2-1.html">练习 20.2-1 解答</a>
+<a href="clrs-sup-2-s-20-2-2.html">练习 20.2-2 解答</a>
+<a href="clrs-sup-2-s-20-2-3.html">练习 20.2-3 解答</a>
+<a href="clrs-sup-2-s-20-2-4.html">练习 20.2-4 解答</a>
+<a href="clrs-sup-2-s-20-2-5.html">练习 20.2-5 解答</a>
+<a href="clrs-sup-2-s-20-2-6.html">练习 20.2-6 解答</a>
+<a href="clrs-sup-2-s-20-2-7.html">练习 20.2-7 解答</a>
+<a href="clrs-sup-2-s-20-2-8.html">练习 20.2-8 解答</a>
+<a href="clrs-sup-2-s-20-3-1.html">练习 20.3-1 解答</a>
+<a href="clrs-sup-2-s-20-3-2.html">练习 20.3-2 解答</a>
+<a href="clrs-sup-2-s-20-3-3.html">练习 20.3-3 解答</a>
+<a href="clrs-sup-2-s-20-3-4.html">练习 20.3-4 解答</a>
+<a href="clrs-sup-2-s-20-3-5.html">练习 20.3-5 解答</a>
+<a href="clrs-sup-2-s-20-3-6.html">练习 20.3-6 解答</a>
+<a href="clrs-sup-2-s-20-3-7.html">练习 20.3-7 解答</a>
+<a href="clrs-sup-2-s-20-3-8.html">练习 20.3-8 解答</a>
+<a href="clrs-sup-2-s-20-3-9.html">练习 20.3-9 解答</a>
+<a href="clrs-sup-2-s-20-3-10.html">练习 20.3-10 解答</a>
+<a href="clrs-sup-2-s-20-3-11.html">练习 20.3-11 解答</a>
+<a href="clrs-sup-2-s-20-3-12.html">练习 20.3-12 解答</a>
+<a href="clrs-sup-2-s-20-3-13.html">练习 20.3-13 解答</a>
+<a href="clrs-sup-2-s-20-4-1.html">练习 20.4-1 解答</a>
+<a href="clrs-sup-2-s-20-4-2.html">练习 20.4-2 解答</a>
+<a href="clrs-sup-2-s-20-4-3.html">练习 20.4-3 解答</a>
+<a href="clrs-sup-2-s-20-4-4.html">练习 20.4-4 解答</a>
+<a href="clrs-sup-2-s-20-4-5.html">练习 20.4-5 解答</a>
+<a href="clrs-sup-2-s-20-5-1.html">练习 20.5-1 解答</a>
+<a href="clrs-sup-2-s-20-5-2.html">练习 20.5-2 解答</a>
+<a href="clrs-sup-2-s-20-5-3.html">练习 20.5-3 解答</a>
+<a href="clrs-sup-2-s-20-5-4.html">练习 20.5-4 解答</a>
+<a href="clrs-sup-2-s-20-5-5.html">练习 20.5-5 解答</a>
+<a href="clrs-sup-2-s-20-5-6.html">练习 20.5-6 解答</a>
+<a href="clrs-sup-2-s-20-5-7.html">练习 20.5-7 解答</a>
+<a href="clrs-sup-2-s-20-5-8.html">练习 20.5-8 解答</a>
+<a href="clrs-sup-2-s-20-1.html">思考题 20-1 解答</a>
+<a href="clrs-sup-2-s-20-3.html">思考题 20-3 解答</a>
+<a href="clrs-sup-2-s-20-4.html">思考题 20-4 解答</a>
+<a href="clrs-sup-2-s-20-5.html">思考题 20-5 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-20-1-6">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 20 章 · 基本图算法 · 原版第 501–502 页</div>
+<h1>练习 20.1-6 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-20-1.html#b24" title="20.1 图的表示">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">首先注意，若 <span class="math">a<sub>ij</sub> = 1</span>，即 <span class="math">(i, j) ∈ E</span>，则顶点 <span class="math">i</span> 不可能是通用汇点，因为它有一条出边。因此，若第 <span class="math">i</span> 行含有 <span class="math">1</span>，顶点 <span class="math">i</span> 就不可能是通用汇点。这也意味着，若存在自环 <span class="math">(i, i)</span>，则顶点 <span class="math">i</span> 不是通用汇点。现在假设 <span class="math">a<sub>ij</sub> = 0</span>，即 <span class="math">(i, j) ∉ E</span>，且 <span class="math">i ≠ j</span>。则顶点 <span class="math">j</span> 不可能是通用汇点，因为它要么入度严格小于 <span class="math">|V | − 1</span>，要么有自环。因此，若第 <span class="math">j</span> 列中除对角线表项 <span class="math">(j, j)</span> 以外的任何位置含有 <span class="math">0</span>，顶点 <span class="math">j</span> 就不可能是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">根据上述观察，下面的过程在顶点 <span class="math">k</span> 是通用汇点时返回 <code>TRUE</code>，否则返回 <code>FALSE</code>。它以 <span class="math">|V | × |V |</span> 的邻接矩阵 <span class="math">A = (a<sub>ij</sub>)</span> 为输入。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b1" lang="en">English</a></div>
+<div class="row k-code" id="b2"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">IS-SINK(A, k)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">let A be |V | × |V |</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = 1 to |V |  // 检查第 k 行是否有 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if a<sub>kj</sub> == 1</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">return FALSE</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 1 to |V |  // 检查第 k 列中对角线以外的位置是否有 0</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if a<sub>ik</sub> == 0 and i ≠ k</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">return FALSE</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return TRUE</span></span></code></pre><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">由于该过程的运行时间为 <span class="math">O(V)</span>，为了在 <span class="math">O(V)</span> 时间内判断有向图 <span class="math">G</span> 是否含有通用汇点，只能调用它 <span class="math">O(1)</span> 次。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">还要注意，一个有向图至多有一个通用汇点。这是因为若顶点 <span class="math">j</span> 是通用汇点，对所有 <span class="math">i ≠ j</span> 都有 <span class="math">(i, j) ∈ E</span>，从而其他任何顶点 <span class="math">i</span> 都不可能是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">下面的过程以 <span class="math">|V | × |V |</span> 的邻接矩阵 <span class="math">A</span> 为输入，返回一条消息，说明不存在通用汇点，或给出通用汇点的标识。它先逐一排除不可能是通用汇点的顶点，直到只剩一个候选顶点，再调用一次 <code>IS-SINK</code> 检查这个候选顶点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b5" lang="en">English</a></div>
+<div class="row k-code" id="b6"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">UNIVERSAL-SINK(A)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">let A be |V | × |V |</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">i = 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">j = 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i ≤ |V | and j ≤ |V |</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if a<sub>ij</sub> == 1</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">i = i + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else j = j + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if i ≤ |V | and IS-SINK(A, i) == TRUE</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">return i “is a universal sink”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else return “there is no universal sink”</span></span></code></pre><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell"><code>UNIVERSAL-SINK</code> 从邻接矩阵的左上角开始移动，每次根据当前检查的表项 <span class="math">a<sub>ij</sub></span> 的值是 <span class="math">0</span> 还是 <span class="math">1</span>，向右或向下移动一个位置。一旦 <span class="math">i</span> 或 <span class="math">j</span> 超过 <span class="math">|V |</span>，就停止移动。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">为说明 <code>UNIVERSAL-SINK</code> 为什么正确，需要证明 <strong>while</strong> 循环终止后，唯一可能成为通用汇点的是顶点 <span class="math">i</span>。接着调用 <code>IS-SINK</code> 就能确定顶点 <span class="math">i</span> 是否确实是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">将 <span class="math">i</span> 和 <span class="math">j</span> 固定为 <strong>while</strong> 循环终止时这两个变量的值。我们断言，每个满足 <span class="math">1 ≤ k &lt; i</span> 的顶点 <span class="math">k</span> 都不可能是通用汇点。这是因为，<span class="math">i</span> 之所以能在循环终止时达到其最终值，是由于过程在每个满足 <span class="math">1 ≤ k &lt; i</span> 的第 <span class="math">k</span> 行中都找到了一个 <span class="math">1</span>。如前所述，任何所在行包含 <span class="math">1</span> 的顶点 <span class="math">k</span> 都不可能是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">若循环终止时 <span class="math">i &gt; |V |</span>，则所有顶点都已被排除，因此不存在通用汇点。另一方面，若循环终止时 <span class="math">i ≤ |V |</span>，就需要证明每个满足 <span class="math">i &lt; k ≤ |V |</span> 的顶点 <span class="math">k</span> 都不可能是通用汇点。如果循环终止时 <span class="math">i ≤ |V |</span>，说明 <strong>while</strong> 循环因 <span class="math">j &gt; |V |</span> 而终止。这意味着该过程在每一列中都找到了一个 <span class="math">0</span>。回想之前的观察，若第 <span class="math">k</span> 列在非对角线位置上有一个 <span class="math">0</span>，则顶点 <span class="math">k</span> 不可能是通用汇点。由于该过程在每一列中都找到了一个 <span class="math">0</span>，它也就对每个满足 <span class="math">i &lt; k ≤ |V |</span> 的 <span class="math">k</span>，都在相应列中找到了一个 <span class="math">0</span>。再者，它从未检查过行号大于 <span class="math">i</span> 的任何矩阵项，因此对任何满足 <span class="math">i &lt; k ≤ |V |</span> 的 <span class="math">k</span>，它都没有检查过相应列的对角线项。故对满足 <span class="math">i &lt; k ≤ |V |</span> 的各个列号 <span class="math">k</span>，在相应列中找到的 <span class="math">0</span> 都位于非对角线位置。由此可知，每个满足 <span class="math">i &lt; k ≤ |V |</span> 的顶点 <span class="math">k</span> 都不可能是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">至此，我们已证明编号小于 <span class="math">i</span> 或大于 <span class="math">i</span> 的顶点都不可能是通用汇点。只剩下顶点 <span class="math">i</span> 还有可能是通用汇点，调用 <code>IS-SINK</code> 即可检查它是否确实是通用汇点。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">要看出 <code>UNIVERSAL-SINK</code> 的运行时间为 <span class="math">O(V)</span>，只需注意，<strong>while</strong> 循环每次迭代都会将 <span class="math">i</span> 或 <span class="math">j</span> 加 1。因此，<strong>while</strong> 循环至多迭代 <span class="math">2 |V | − 1</span> 次。每次迭代需要 <span class="math">O(1)</span> 时间，所以 <strong>while</strong> 循环总共耗时 <span class="math">O(V)</span>。再加上调用 <code>IS-SINK</code> 所需的 <span class="math">O(V)</span> 时间，总运行时间为 <span class="math">O(V)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-20-1-6.html#b12" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-20-1-5.html" rel="prev"><small>← 上一节</small>练习 20.1-5 解答</a><a href="clrs-sup-2-s-20-1-7.html" rel="next"><small>下一节 →</small>练习 20.1-7 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-20-1-6">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

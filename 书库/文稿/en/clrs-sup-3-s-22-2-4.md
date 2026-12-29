@@ -2,6 +2,8 @@
 
 Source page 321 · [中文](../zh/clrs-sup-3-s-22-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-22-2.md#b19)
+
 <a id="b0"></a>
 
 To count all the paths in a dag, first topologically sort the dag. Let’s add a vertex attribute u.paths to count the paths that start at vertex u. If we have the values of v.paths for all vertices v that are adjacent to vertex u, then we can compute

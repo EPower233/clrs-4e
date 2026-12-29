@@ -2,6 +2,8 @@
 
 Source page 383 · [中文](../zh/clrs-sup-2-l-15-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-15.md#b0)
+
 <a id="b0"></a>
 
 Similar to dynamic programming.

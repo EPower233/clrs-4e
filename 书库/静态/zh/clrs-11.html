@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>11 散列表 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-11.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-11"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-11">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-11.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 11 章 · 散列表</h2><a href="clrs-11.html" aria-current="page">11 散列表</a>
+<a href="clrs-11-1.html">11.1 直接寻址表</a>
+<a href="clrs-11-2.html">11.2 散列表</a>
+<a href="clrs-11-3.html">11.3 散列函数</a>
+<a href="clrs-11-4.html">11.4 开放寻址法</a>
+<a href="clrs-11-5.html">11.5 实践中的注意事项</a>
+<a href="clrs-11-problems.html">思考题</a>
+<a href="clrs-11-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-11">← 返回交互阅读版</a>
+<div class="meta">第 11 章 · 散列表 · 原版第 368–369 页</div>
+<h1>11 散列表</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-11-1.html#b0" title="第 11 章 · 概述">讲义</a><a href="clrs-sup-2-l-11-1.html#b0" title="第 11 章 · 概述">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">许多应用所需的动态集合只要支持字典操作 INSERT、SEARCH 和 DELETE 即可。例如，翻译某种程序设计语言的编译器要维护一个符号表，表中元素的键是与该语言中的标识符相对应的任意字符串。散列表是实现字典的一种有效数据结构。尽管在散列表中查找一个元素可能与在链表中查找一样费时，最坏情况下都需要 <span class="math">Θ(<em>n</em>)</span> 时间，但在实践中，散列的性能极好。在合理的假设下，在散列表中查找一个元素的平均时间为 <span class="math"><em>O</em>(1)</span>。事实上，Python 的内置字典就是用散列表实现的。</p><a class="pair" href="../en/clrs-11.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">散列表是对普通数组这一较简单概念的推广。对普通数组直接寻址利用了这样一个特点，即访问任意数组元素都只需 <span class="math"><em>O</em>(1)</span> 时间。<a href="clrs-11-1.html">第 11.1 节</a>将更详细地讨论直接寻址。要使用直接寻址，就必须能分配一个数组，为每个可能的键都留出一个位置。</p><a class="pair" href="../en/clrs-11.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">当实际存储的键数远小于所有可能的键的总数时，散列表就能有效地替代数组的直接寻址，因为散列表所用数组的大小通常与实际存储的键数成正比。我们通过键计算出数组下标，不再直接把键用作数组下标。<a href="clrs-11-2.html">第 11.2 节</a>介绍基本思想，重点讨论如何用“链接法”处理“冲突”，即多个键映射到同一数组下标的情形。<a href="clrs-11-3.html">第 11.3 节</a>介绍如何用散列函数从键计算数组下标。我们将介绍并分析这一基本方法的几种变体。<a href="clrs-11-4.html">第 11.4 节</a>考察另一种处理冲突的方法，即“开放寻址法”。总之，散列是一种极为高效而实用的技术，基本字典操作平均只需 <span class="math"><em>O</em>(1)</span> 时间。<a href="clrs-11-5.html">第 11.5 节</a>讨论现代计算机的分层存储系统，并举例说明如何设计能在这类系统中良好运行的散列表。</p><a class="pair" href="../en/clrs-11.html#b2" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第11章 散列表 · 第 156 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-10-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-11-1.html" rel="next"><small>下一节 →</small>11.1 直接寻址表</a></nav>
+<footer><a href="../index.html#clrs-11">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

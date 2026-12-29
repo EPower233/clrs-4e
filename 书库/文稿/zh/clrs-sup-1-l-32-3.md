@@ -2,6 +2,8 @@
 
 原版第 307–309 页 · [English](../en/clrs-sup-1-l-32-3.md) · [目录](../目录.md)
 
+[教材](clrs-32-2.md#b0)
+
 <a id="b0"></a>
 
 这一算法基于两个想法。
@@ -132,7 +134,7 @@ RABIN-KARP(T, P, n, m, d, q)
       if P[1 : m] == T[s + 1 : s + m] // 偏移量是否有效？
         print “Pattern occurs with shift” s
     if s < n − m
-      
+      t_{s+1}=\left(d(t_s-T[s+1]h)+T[s+m+1]\right)\bmod q
 ```
 
 <a id="b25"></a>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="507" viewBox="0 0 712 507" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 35.1  Approximate vertex cover</title>
+<desc id="desc">Select (b, c), (e, f), and (d, g) successively. The approximate cover is {b, c, d, e, f, g}, and an optimal cover is {b, d, e}.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<g transform="translate(37 37)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+</g>
+<g transform="translate(413 37)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+</g>
+<g transform="translate(37 205)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(c)</text>
+</g>
+<g transform="translate(413 205)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--azure)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--blue)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(d)</text>
+</g>
+<g transform="translate(37 373)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(e)</text>
+</g>
+<g transform="translate(413 373)">
+<path d="M0 88L0 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L87 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L174 0" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L87 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 0L261 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 88L174 88" fill="none" stroke="var(--edge)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="0" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">a</text>
+<circle cx="0" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="0" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">b</text>
+<circle cx="87" cy="0" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="87" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">c</text>
+<circle cx="174" cy="0" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="174" y="6.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">d</text>
+<circle cx="87" cy="88" r="15" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="87" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">e</text>
+<circle cx="174" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="174" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">f</text>
+<circle cx="261" cy="88" r="15" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="261" y="94.8" text-anchor="middle" font-size="20" font-weight="500" fill="var(--ink)" class="math">g</text>
+<text x="130.5" y="116.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(f)</text>
+</g>
+</svg>

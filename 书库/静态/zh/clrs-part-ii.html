@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>引言 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-part-ii.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-part-ii"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-part-ii">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-part-ii.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 II 部分 · 排序与顺序统计量</h2><a href="clrs-part-ii.html" aria-current="page">引言</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b4">数据的结构</a>
+<a class="depth-h3" href="#b7">为什么要排序？</a>
+<a class="depth-h3" href="#b14">排序算法</a>
+<a class="depth-h3" href="#b22">顺序统计量</a>
+<a class="depth-h3" href="#b25">背景知识</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-part-ii">← 返回交互阅读版</a>
+<div class="meta">第 II 部分 · 排序与顺序统计量 · 原版第 224–228 页</div>
+<h1>引言</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">本部分介绍几种求解下述排序问题的算法。</p><a class="pair" href="../en/clrs-part-ii.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell"><strong>输入：</strong> 由 <span class="math"><em>n</em></span> 个数组成的序列 <span class="math">〈<em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub>〉</span>。</p><a class="pair" href="../en/clrs-part-ii.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell"><strong>输出：</strong> 输入序列的一个排列（重新排序）<span class="math"><span class="math">〈a′<sub>1</sub>, a′<sub>2</sub>, …, a′<sub>n</sub>〉</span></span>，满足 <span class="math"><span class="math">a′<sub>1</sub> ≤ a′<sub>2</sub> ≤ ⋯ ≤ a′<sub>n</sub></span></span>。</p><a class="pair" href="../en/clrs-part-ii.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">输入序列通常是一个含 <span class="math"><em>n</em></span> 个元素的数组，也可以用其他方式表示，例如用链表表示。</p><a class="pair" href="../en/clrs-part-ii.html#b3" lang="en">English</a></div>
+<div class="row k-h3" id="b4"><h3 class="cell">数据的结构</h3><a class="pair" href="../en/clrs-part-ii.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">在实际应用中，待排序的数很少是孤立的值。每个数通常都属于一组数据，我们称这样一组数据为一条记录。每条记录都含有一个键，也就是待排序的值。记录的其余部分称为卫星数据，通常随键一起移动。因此，在实际应用中，排序算法对键进行重排时，也必须对卫星数据做相应的重排。如果每条记录都含有大量卫星数据，为了尽量减少数据移动，往往值得把指向各条记录的指针存入一个数组，只重排这些指针，记录本身则留在原处。</p><a class="pair" href="../en/clrs-part-ii.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">从某种意义上说，算法与完整程序的区别就在于这些实现细节。无论排序对象是单个数，还是含有许多字节卫星数据的大记录，排序算法描述的都是如何确定排好序后的次序。因此，在专门研究排序问题时，我们通常假定输入只包含数。把对数进行排序的算法转化为对记录进行排序的程序，思路很简单，不过在具体的工程环境中，其他一些微妙之处可能使实际编程颇具挑战性。</p><a class="pair" href="../en/clrs-part-ii.html#b6" lang="en">English</a></div>
+<div class="row k-h3" id="b7"><h3 class="cell">为什么要排序？</h3><a class="pair" href="../en/clrs-part-ii.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">许多计算机科学家认为，排序是算法研究中最基本的问题。理由有以下几点。</p><a class="pair" href="../en/clrs-part-ii.html#b8" lang="en">English</a></div>
+<div class="row k-li" id="b9"><div class="cell">• 有些应用本身就需要对信息进行排序。例如，银行在编制客户对账单时，需要按支票号码对支票进行排序。</div><a class="pair" href="../en/clrs-part-ii.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell">• 算法经常把排序用作关键子程序。例如，绘制层层叠放的图形对象时，程序可能需要根据“在……上方”这一关系对对象进行排序，以便从下到上依次绘制。本书将介绍许多把排序用作子程序的算法。</div><a class="pair" href="../en/clrs-part-ii.html#b10" lang="en">English</a></div>
+<div class="row k-li" id="b11"><div class="cell">• 我们有多种多样的排序算法可供选择，这些算法运用了丰富的技术。事实上，算法设计中广泛使用的许多重要技术，都能在历年来开发的排序算法中见到。因此，从历史的角度来看，排序问题也值得研究。</div><a class="pair" href="../en/clrs-part-ii.html#b11" lang="en">English</a></div>
+<div class="row k-li" id="b12"><div class="cell">• 我们可以证明排序有一个非平凡的下界（<a href="clrs-8.html">第 8 章</a>将给出证明）。由于已知的最佳上界与这个下界渐近相同，我们可以断定，本书中的某些排序算法是渐近最优的。此外，我们还可以利用排序的下界来证明其他多种问题的下界。</div><a class="pair" href="../en/clrs-part-ii.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell">• 在实现排序算法时，许多工程问题会凸显出来。在特定情况下，哪种排序程序最快可能取决于许多因素，例如有关键和卫星数据的先验知识、运行程序的计算机的存储层次结构（高速缓存和虚拟内存）以及软件环境。对于其中许多问题，在算法层面处理比对代码进行“微调”更为有效。</div><a class="pair" href="../en/clrs-part-ii.html#b13" lang="en">English</a></div>
+<div class="row k-h3" id="b14"><h3 class="cell">排序算法</h3><a class="pair" href="../en/clrs-part-ii.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell"><a href="clrs-2.html">第 2 章</a>介绍了两种对 <span class="math"><em>n</em></span> 个实数进行排序的算法。插入排序在最坏情况下需要 <span class="math">Θ(<em>n</em><sup>2</sup>)</span> 时间。不过，由于其内层循环十分精简，当输入规模较小时，插入排序速度很快。此外，插入排序与归并排序不同，它是原址排序，也就是说，在任一时刻，存放在输入数组之外的输入数组元素至多只有常数个，这有助于节省空间。归并排序的渐近运行时间更好，为 <span class="math">Θ(<em>n</em> lg <em>n</em>)</span>，但它使用的 MERGE 过程并非原址操作。（<a href="clrs-26-3.html">第 26.3 节</a>将介绍归并排序的一个并行版本。）</p><a class="pair" href="../en/clrs-part-ii.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">本部分再介绍两种对任意实数进行排序的算法。<a href="clrs-6.html">第 6 章</a>介绍的堆排序能够在 <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span> 时间内对 <span class="math"><em>n</em></span> 个数进行原址排序。它使用一种称为堆的重要数据结构，堆还可以用来实现优先队列。</p><a class="pair" href="../en/clrs-part-ii.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell"><a href="clrs-7.html">第 7 章</a>介绍的快速排序也能对 <span class="math"><em>n</em></span> 个数进行原址排序，但其最坏情况运行时间为 <span class="math">Θ(<em>n</em><sup>2</sup>)</span>。不过，快速排序的期望运行时间为 <span class="math">Θ(<em>n</em> lg <em>n</em>)</span>，实际性能通常优于堆排序。与插入排序一样，快速排序的代码十分精简，因此运行时间中隐含的常数因子很小。对大型数组排序时，快速排序是一种很受欢迎的算法。</p><a class="pair" href="../en/clrs-part-ii.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">插入排序、归并排序、堆排序和快速排序都是比较排序，即通过比较元素来确定输入数组排好序后的次序。为了研究比较排序的性能极限，<a href="clrs-8.html">第 8 章</a>首先介绍决策树模型。借助这一模型，我们证明，对 <span class="math"><em>n</em></span> 个输入元素进行排序时，任何比较排序算法的最坏情况运行时间都有一个 <span class="math">Ω(<em>n</em> lg <em>n</em>)</span> 的下界，从而表明堆排序和归并排序都是渐近最优的比较排序算法。</p><a class="pair" href="../en/clrs-part-ii.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell"><a href="clrs-8.html">第 8 章</a>接着说明，如果算法能通过比较元素以外的手段获得有关输入排序后次序的信息，就有可能突破 <span class="math">Ω(<em>n</em> lg <em>n</em>)</span> 这一下界。例如，计数排序算法假设输入的数属于集合 <span class="math">{0, 1, … , <em>k</em>}</span>。计数排序利用数组下标来确定相对次序，可以在 <span class="math">Θ(<em>k</em> + <em>n</em>)</span> 时间内对 <span class="math"><em>n</em></span> 个数进行排序。因此，当 <span class="math"><em>k</em> = <em>O</em>(<em>n</em>)</span> 时，计数排序的运行时间与输入数组的规模成线性关系。另一种与之相关的算法叫作基数排序，可以用来扩大计数排序的适用范围。假设有 <span class="math"><em>n</em></span> 个整数待排序，每个整数都有 <span class="math"><em>d</em></span> 位，每一位至多有 <span class="math"><em>k</em></span> 种可能的取值，那么基数排序可以在 <span class="math">Θ(<em>d</em>(<em>n</em> + <em>k</em>))</span> 时间内对这些数进行排序。当 <span class="math"><em>d</em></span> 为常数且 <span class="math"><em>k</em></span> 为 <span class="math"><em>O</em>(<em>n</em>)</span> 时，基数排序的运行时间为线性。第三种算法是桶排序，它要求已知输入数组中各数的概率分布。对于均匀分布在半开区间 [0, 1) 上的 <span class="math"><em>n</em></span> 个实数，桶排序平均可在 <span class="math"><em>O</em>(<em>n</em>)</span> 时间内完成排序。</p><a class="pair" href="../en/clrs-part-ii.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell"><a href="#b21">下表</a>汇总了<a href="clrs-2.html">第 2 章</a>和第 6～8 章中各排序算法的运行时间。与往常一样，<span class="math"><em>n</em></span> 表示待排序项的数目。对于计数排序，待排序项是集合 <span class="math">{0, 1, … , <em>k</em>}</span> 中的整数。对于基数排序，每一项都是一个 <span class="math"><em>d</em></span> 位数，每一位有 <span class="math"><em>k</em></span> 种可能的取值。对于桶排序，我们假设各个键都是均匀分布在半开区间 [0, 1) 上的实数。最右一列给出平均情况运行时间或期望运行时间，当它与最坏情况运行时间不同时，表中注明了给出的是哪一种。由于本书不分析堆排序的平均情况运行时间，表中略去了这一项。</p><a class="pair" href="../en/clrs-part-ii.html#b20" lang="en">English</a></div>
+<div class="row k-table" id="b21" data-a="table-227-88"><div class="cell" tabindex="0" role="region" aria-label="表格"><table><thead><tr><th>算法</th><th>最坏情况运行时间</th><th>平均情况运行时间或期望运行时间</th></tr></thead><tbody><tr><td>插入排序</td><td><span class="math">Θ(<em>n</em><sup>2</sup>)</span></td><td><span class="math">Θ(<em>n</em><sup>2</sup>)</span></td></tr><tr><td>归并排序</td><td><span class="math">Θ(<em>n</em> lg <em>n</em>)</span></td><td><span class="math">Θ(<em>n</em> lg <em>n</em>)</span></td></tr><tr><td>堆排序</td><td><span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span></td><td>—</td></tr><tr><td>快速排序</td><td><span class="math">Θ(<em>n</em><sup>2</sup>)</span></td><td><span class="math">Θ(<em>n</em> lg <em>n</em>)</span>（期望）</td></tr><tr><td>计数排序</td><td><span class="math">Θ(<em>k</em> + <em>n</em>)</span></td><td><span class="math">Θ(<em>k</em> + <em>n</em>)</span></td></tr><tr><td>基数排序</td><td><span class="math">Θ(<em>d</em>(<em>n</em> + <em>k</em>))</span></td><td><span class="math">Θ(<em>d</em>(<em>n</em> + <em>k</em>))</span></td></tr><tr><td>桶排序</td><td><span class="math">Θ(<em>n</em><sup>2</sup>)</span></td><td><span class="math">Θ(<em>n</em>)</span>（平均情况）</td></tr></tbody></table></div><a class="pair" href="../en/clrs-part-ii.html#b21" lang="en">English</a></div>
+<div class="row k-h3" id="b22"><h3 class="cell">顺序统计量</h3><a class="pair" href="../en/clrs-part-ii.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">对于含有 <span class="math"><em>n</em></span> 个数的集合，第 <span class="math"><em>i</em></span> 个顺序统计量就是集合中第 <span class="math"><em>i</em></span> 小的数。当然，要选出第 <span class="math"><em>i</em></span> 个顺序统计量，可以先对输入排序，再按下标取出输出中的第 <span class="math"><em>i</em></span> 个元素。由<a href="clrs-8.html">第 8 章</a>证明的下界可知，在不对输入分布作任何假设的情况下，这种方法的运行时间为 <span class="math">Ω(<em>n</em> lg <em>n</em>)</span>。</p><a class="pair" href="../en/clrs-part-ii.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell"><a href="clrs-9.html">第 9 章</a>将说明，即使元素是任意实数，也能在 <span class="math"><em>O</em>(<em>n</em>)</span> 时间内找出第 <span class="math"><em>i</em></span> 小的元素。我们将介绍一种伪代码很精简的随机算法，其最坏情况运行时间为 <span class="math">Θ(<em>n</em><sup>2</sup>)</span>，但期望运行时间为 <span class="math"><em>O</em>(<em>n</em>)</span>。我们还将给出一种较为复杂的算法，其最坏情况运行时间为 <span class="math"><em>O</em>(<em>n</em>)</span>。</p><a class="pair" href="../en/clrs-part-ii.html#b24" lang="en">English</a></div>
+<div class="row k-h3" id="b25"><h3 class="cell">背景知识</h3><a class="pair" href="../en/clrs-part-ii.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">虽然本部分的大多数内容都不涉及艰深的数学知识，但有些小节确实需要较好的数学基础。特别是，对快速排序、桶排序和顺序统计量算法的分析要用到<a href="clrs-c.html">附录 C</a> 回顾的概率知识，以及<a href="clrs-5.html">第 5 章</a>有关概率分析和随机算法的内容。</p><a class="pair" href="../en/clrs-part-ii.html#b26" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-5-notes.html" rel="prev"><small>← 上一节</small>本章注记</a><a href="clrs-6.html" rel="next"><small>下一节 →</small>6 堆排序</a></nav>
+<footer><a href="../index.html#clrs-part-ii">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 原版第 315–324 页 · [English](../en/clrs-9-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-9-3.md#b0) · [手册](clrs-sup-2-l-9-3.md#b0)
+
 参校 · 中文第 3 版 · 9.2 期望为线性时间的选择算法 · 第 134 页
 
 <a id="b0"></a>
@@ -120,13 +122,13 @@ $$
 
 <a id="b22"></a>
 
-![Figure 9.2 The sets within each generation in the proof of Theorem 9.2. Vertical lines …](../../assets/clrs/i5407.jpg)
+![图 9.2 · RANDOMIZED-SELECT 中各代的集合](../../assets/art4/i5407-zh.svg)
 
 <a id="b23"></a>
 
-<strong>[图 9.2](clrs-9-2.md#b22)</strong> [定理 9.2](clrs-9-2.md#b19) 证明中各代所含的集合。竖线表示集合，线的高度表示集合的大小，也就是仍在考察范围内的元素数。每一代都以一次有效划分所得的集合 A<sup>(h<sub>k</sub>)</sup> 开始。这些集合用黑色绘出，大小至多是紧邻其左侧的集合的 3/4。橙色表示的集合都不是一代中的第一个集合。一代可以只含一个集合。第 <em>k</em> 代中的集合为 A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k+1</sub>−1)</sup>。各集合 A<sup>(h<sub>k</sub>)</sup> 的定义使得 |A<sup>(h<sub>k</sub>)</sup>| ≤ (3/4)|A<sup>(h<sub>k−1</sub>)</sup>| 成立。如果划分一直进行到第 <em>h</em><sub><em>m</em></sub> 代，那么集合 A<sup>(h<sub>m</sub>)</sup> 中至多还有一个元素在考察范围内。
+<strong>[图 9.2](clrs-9-2.md#b22)</strong> [定理 9.2](clrs-9-2.md#b19) 证明中各代所含的集合。竖线表示集合，线的高度表示集合的大小，也就是仍在考察范围内的元素数。每一代都以一次有效划分所得的集合 A<sup>(h<sub>k</sub>)</sup> 开始。这些集合用黑色绘出，大小至多是紧邻其左侧的集合的 3/4。橙色表示的集合都不是一代中的第一个集合。一代可以只含一个集合。第 <em>k</em> 代中的集合为 A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k+1</sub>−1)</sup>。各集合 A<sup>(h<sub>k</sub>)</sup> 的定义使得 |A<sup>(h<sub>k</sub>)</sup>| ≤ (3/4)|A<sup>(h<sub>k−1</sub>)</sup>| 成立。如果划分一直进行到第 <em>h</em><sub><em>m</em></sub> 代，那么集合 A<sup>(h<sub>m</sub>)</sup> 中至多还有一个元素在考察范围内。
 
-> 校注　图 9.2 的图注在列举第 k 代的集合时，把首项 A^(hₖ) 连印了两次。按图下第一段的定义，首项只列一次，下一项是 A^(hₖ + 1)。
+> 校注　图 9.2 的原图注在列举第 k 代的集合时，把首项 A^(hₖ) 连印了两次。这里按图下第一段的定义只列一次，下一项是 A^(hₖ + 1)。
 
 <a id="b24"></a>
 
@@ -144,9 +146,9 @@ $$
 
 <a id="b27"></a>
 
-其中 <em>k</em> = 0, 1, 2，…，<em>m</em> – 1。也就是说，<em>X</em><sub><em>k</em></sub> 是第 <em>k</em> 代中的集合数，因此第 <em>k</em> 代中的集合为 A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k</sub>+X<sub>k</sub>−1)</sup>。
+其中 <em>k</em> = 0, 1, 2，…，<em>m</em> – 1。也就是说，<em>X</em><sub><em>k</em></sub> 是第 <em>k</em> 代中的集合数，因此第 <em>k</em> 代中的集合为 A<sup>(h<sub>k</sub>)</sup>, A<sup>(h<sub>k</sub>+1)</sup>, …, A<sup>(h<sub>k</sub>+X<sub>k</sub>−1)</sup>。
 
-> 校注　本段列举第 k 代的集合时也重印了首项 A^(hₖ)。由上式可知，这一代共有 Xₖ 个集合，编号从 hₖ 到 hₖ + Xₖ − 1，首项只计一次。
+> 校注　原文列举第 k 代的集合时也重印了首项 A^(hₖ)。由上式可知，这一代共有 Xₖ 个集合，编号从 hₖ 到 hₖ + Xₖ − 1。这里将首项只列一次。
 
 <a id="b28"></a>
 

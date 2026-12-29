@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Priority queues · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-1-l-6-6.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-6-6"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-1-l-6-6">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-1-l-6-6.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Lecture Notes · Chapter 6 · Heapsort</h2><a href="clrs-sup-1-l-6-1.html">Chapter 6 overview</a>
+<a href="clrs-sup-1-l-6-2.html">Heaps</a>
+<a href="clrs-sup-1-l-6-3.html">Maintaining the heap property</a>
+<a href="clrs-sup-1-l-6-4.html">Building a heap</a>
+<a href="clrs-sup-1-l-6-5.html">The heapsort algorithm</a>
+<a href="clrs-sup-1-l-6-6.html" aria-current="page">Priority queues</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h3" href="#b2">Priority queue</a>
+<a class="depth-h3" href="#b24">Finding the maximum element</a>
+<a class="depth-h4" href="#b27">Time</a>
+<a class="depth-h3" href="#b29">Extracting the maximum element</a>
+<a class="depth-h4" href="#b37">Analysis</a>
+<a class="depth-h4" href="#b39">Time</a>
+<a class="depth-h4" href="#b41">Example</a>
+<a class="depth-h3" href="#b48">Increasing the value of an object’s key</a>
+<a class="depth-h4" href="#b55">Analysis</a>
+<a class="depth-h4" href="#b57">Time</a>
+<a class="depth-h4" href="#b59">Example</a>
+<a class="depth-h3" href="#b61">Inserting into the heap</a>
+<a class="depth-h4" href="#b70">Analysis</a>
+<a class="depth-h4" href="#b72">Time</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-6-6">← Interactive reader</a>
+<div class="meta">Lecture Notes · Chapter 6 · Heapsort · Original pages 69–72</div>
+<h1>Priority queues</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-6-5.html#b0" title="6.5 Priority queues">Textbook</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Heaps efficiently implement priority queues. These notes will deal with max-priority queues implemented with max-heaps. Min-priority queues are implemented with min-heaps similarly.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">A heap gives a good compromise between fast insertion but slow extraction and vice versa. Both operations take <span class="math">O(lg n)</span> time.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b2"><h3 class="cell">Priority queue</h3><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell">• Maintains a dynamic set <span class="math">S</span> of elements.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell">• Each set element has a <strong><em>key</em></strong>—an associated value.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell">• Max-priority queue supports dynamic-set operations:</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell">• <code>INSERT</code><span class="math">(S, x, k)</span>: inserts element <span class="math">x</span> with key <span class="math">k</span> into set <span class="math">S</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b7"><div class="cell">• <code>MAXIMUM</code><span class="math">(S)</span>: returns element of <span class="math">S</span> with largest key.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b8"><div class="cell">• <code>EXTRACT-MAX</code><span class="math">(S)</span>: removes and returns element of <span class="math">S</span> with largest key.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b9"><div class="cell">• <code>INCREASE-KEY</code><span class="math">(S, x, k)</span>: increases value of element <span class="math">x</span>’s key to <span class="math">k</span>. Assumes <span class="math">k ≥ x</span>’s current key value.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b10"><div class="cell">• Example max-priority queue application: schedule jobs on shared computer. Scheduler adds new jobs to run by calling <code>INSERT</code> and runs the job with the highest priority among those pending by calling <code>EXTRACT-MAX</code>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b11"><div class="cell">• Min-priority queue supports similar operations:</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell">• <code>INSERT</code><span class="math">(S, x, k)</span>: inserts element <span class="math">x</span> with key <span class="math">k</span> into set <span class="math">S</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b13"><div class="cell">• <code>MINIMUM</code><span class="math">(S)</span>: returns element of <span class="math">S</span> with smallest key.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b14"><div class="cell">• <code>EXTRACT-MIN</code><span class="math">(S)</span>: removes and returns element of <span class="math">S</span> with smallest key.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b15"><div class="cell">• <code>DECREASE-KEY</code><span class="math">(S, x, k)</span>: decreases value of element <span class="math">x</span>’s key to <span class="math">k</span>. Assumes <span class="math">k ≤ x</span>’s current key value.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b16"><div class="cell">• Example min-priority queue application: event-driven simulator. Events are simulated in order of time of occurrence by calling <code>EXTRACT-MIN</code>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b17"><p class="cell">Elements in the priority queue correspond to objects in the application that uses the priority queue. Each object contains a key. Need to be able to map between application objects and array indices in the heap. Two suggested ways:</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b18"><div class="cell">• Each heap element has a <strong><em>handle</em></strong> that allows access to an object in the application, and each object in the application has a handle (likely an array index) to access the heap element. Good software engineering practice is to make the handles opaque to the surrounding code.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b19"><div class="cell">• Store within the priority queue a mapping from application objects to array indices in the heap.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell">Advantage: application objects don’t need to use handles.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b21"><p class="cell">Disadvantage: need to establish and maintain the mapping.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b22"><p class="cell">One option would be to use a hash table (see <a href="clrs-11.html">Chapter 11</a>) [which is how Python dictionaries are implemented].</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b23"><p class="cell">Will examine how to implement max-priority queue operations.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b23" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b24"><h3 class="cell">Finding the maximum element</h3><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b25"><p class="cell">Getting the maximum element is easy: it’s the root. First, check that the heap is not empty.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b25" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b26"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MAX-HEAP-MAXIMUM(A)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if A.heap-size &lt; 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">error “heap underflow”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return the element in A[1]</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b26" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b27"><h4 class="cell">Time</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b27" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b28"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\Theta (1) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Θ</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b28" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b29"><h3 class="cell">Extracting the maximum element</h3><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b29" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b30"><p class="cell">Given the array <span class="math">A</span>:</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b30" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b31"><div class="cell">• Identify the maximum element by calling <code>MAX-HEAP-MAXIMUM</code>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b31" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b32"><div class="cell">• Make the last node in the tree the new root.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b32" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b33"><div class="cell">• Remove the last node from the heap by decrementing <em>heap</em>-<em>size</em>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b33" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b34"><div class="cell">• Re-heapify the heap by calling <code>MAX-HEAPIFY</code>. Implicitly assume that <code>MAX-HEAPIFY</code> compares objects based on keys, and also that it updates the mapping between objects and array indices as necessary.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b34" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b35"><div class="cell">• Return the copy of the maximum element.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b35" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b36"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MAX-HEAP-EXTRACT-MAX(A)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">max = MAX-HEAP-MAXIMUM(A)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">A[1] = A[A.heap-size]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">A.heap-size = A.heap-size − 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">MAX-HEAPIFY(A, 1)  // remakes heap</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return max</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b36" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b37"><h4 class="cell">Analysis</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b37" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b38"><p class="cell">Constant-time assignments plus time for <code>MAX-HEAPIFY</code>.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b38" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b39"><h4 class="cell">Time</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b39" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b40"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>lg</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">O(\lg  n) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b40" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b41"><h4 class="cell">Example</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b41" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b42"><p class="cell">Run <code>HEAP-EXTRACT-MAX</code> on first heap example.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b42" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b43"><div class="cell">• Take 16 out of node 1.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b43" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b44"><div class="cell">• Move 1 from node 10 to node 1.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b44" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b45"><div class="cell">• Erase node 10.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b45" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b46"><div class="cell">• <code>MAX-HEAPIFY</code> from the root to preserve max-heap property.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b46" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b47"><div class="cell">• Note that successive extractions will remove items in reverse sorted order.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b47" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b48"><h3 class="cell">Increasing the value of an object’s key</h3><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b48" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b49"><p class="cell">Given set <span class="math">S</span>, object <span class="math">x</span>, and new key value <span class="math">k</span>:</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b49" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b50"><div class="cell">• Make sure <span class="math">k ≥ x</span>’s current key.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b50" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b51"><div class="cell">• Update <span class="math">x</span>’s key value to <span class="math">k</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b51" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b52"><div class="cell">• Find where in the array where <span class="math">x</span> occurs.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b52" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b53"><div class="cell">• Traverse the tree upward comparing the key to its parent’s key and swapping keys if necessary, until the node’s key is smaller than its parent’s key or reach the root. Update the mapping between objects and array indices as necessary.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b53" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b54"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MAX-HEAP-INCREASE-KEY(A, x, k)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if k &lt; x.key</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">error “new key is smaller than current key”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x.key = k</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">find the index i in array A where object x occurs</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i &gt; 1 and A[PARENT(i)].key &lt; A[i].key</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">exchange A[i] with A[PARENT(i)], updating the information that maps</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">priority queue objects to array indices</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">i = PARENT(i)</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b54" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b55"><h4 class="cell">Analysis</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b55" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b56"><p class="cell">Upward path from node <span class="math">i</span> has length <span class="math">O(lg n)</span> in an <span class="math">n</span>-element heap.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b56" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b57"><h4 class="cell">Time</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b57" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b58"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>lg</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">O(\lg  n) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b58" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b59"><h4 class="cell">Example</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b59" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b60"><p class="cell">Increase key of node 9 in first heap example to have value 15. Exchange keys of nodes 4 and 9, then of nodes 2 and 4.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b60" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b61"><h3 class="cell">Inserting into the heap</h3><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b61" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b62"><p class="cell">Given an object <span class="math">x</span> to insert into the heap:</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b62" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b63"><div class="cell">• Check that the heap has space for a new object.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b63" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b64"><div class="cell">• Add a new node to the heap by incrementing <em>heap</em>-<em>size</em>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b64" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b65"><div class="cell">• Insert a new node in the last position in the heap, with key <span class="math">−∞</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b65" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b66"><div class="cell">• Save the value of <span class="math">x</span>’s key in the variable <span class="math">k</span>, and set <span class="math">x</span>’s key to <span class="math">−∞</span>.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b66" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b67"><div class="cell">• Make <span class="math">x</span> be the last node in the heap, updating the mapping between objects and array indices as necessary.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b67" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b68"><div class="cell">• Increase the <span class="math">−∞</span> key to <span class="math">k</span> using the <code>HEAP-INCREASE-KEY</code> procedure defined above.</div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b68" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b69"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MAX-HEAP-INSERT(A, x, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if A.heap-size == n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">error “heap overflow”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">A.heap-size = A.heap-size + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">k = x.key</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x.key = −∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">A[A.heap-size] = x</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">map x to index heap-size in the array</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">MAX-HEAP-INCREASE-KEY(A, x, k)</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b69" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b70"><h4 class="cell">Analysis</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b70" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b71"><p class="cell">Constant time assignments <span class="math">+</span> time for <code>HEAP-INCREASE-KEY</code>.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b71" lang="zh-Hans">中文</a></div>
+<div class="row k-h4" id="b72"><h4 class="cell">Time</h4><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b72" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b73"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>lg</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">O(\lg  n) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b73" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b74"><p class="cell">Min-priority queue operations are implemented similarly with min-heaps.</p><a class="pair" href="../zh/clrs-sup-1-l-6-6.html#b74" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-1-l-6-5.html" rel="prev"><small>← Previous</small>The heapsort algorithm</a><a href="clrs-sup-1-l-7-1.html" rel="next"><small>Next →</small>Chapter 7 overview</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-6-6">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

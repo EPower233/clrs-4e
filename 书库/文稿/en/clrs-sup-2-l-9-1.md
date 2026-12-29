@@ -2,6 +2,8 @@
 
 Source page 194 · [中文](../zh/clrs-sup-2-l-9-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-9.md#b0)
+
 <a id="b0"></a>
 
 - i <strong><em>th order statistic</em></strong> is the ith smallest element of a set of n elements.

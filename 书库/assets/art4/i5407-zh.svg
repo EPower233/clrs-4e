@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="406" viewBox="0 0 1090 406" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">RANDOMIZED-SELECT 中各代的集合</title>
+<desc id="desc">深色粗线表示每代的第一个集合，橙线表示本代其余集合。最后一个集合至多含一个元素。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+    text.formula{font-family:"Cambria Math","Times New Roman","Noto Sans CJK SC",serif}
+    svg{--tan:#f6dfbf;--orange:#ed8d32;--red:#b92536;--ivory:#fff}
+    @media(prefers-color-scheme:dark){svg{--tan:#533e29;--orange:#ffa245;--red:#d03848}}
+    </style>
+<path d="M38 47L38 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="36.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(0)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M93 63L93 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="93" y="52.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(1)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M145 71L145 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="60.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(2)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M225 79L225 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="225" y="68.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">1</tspan><tspan dy="-3">−1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M291 145L291 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="291" y="134.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">1</tspan><tspan dy="-3">&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M355 153L355 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="355" y="142.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">1</tspan><tspan dy="-3">+1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M422 161L422 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="422" y="150.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">1</tspan><tspan dy="-3">+2&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M509 166L509 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="509" y="155.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">2</tspan><tspan dy="-3">−1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M569 208L569 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="569" y="197.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M671 233L671 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="671" y="222.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘</tspan><tspan dy="-3">−1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M731 259L731 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="731" y="248.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘</tspan><tspan dy="-3">&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M790 265L790 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="254.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘</tspan><tspan dy="-3">+1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M858 271L858 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="858" y="260.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘</tspan><tspan dy="-3">+2&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M941 277L941 325" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="941" y="266.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘+1</tspan><tspan dy="-3">−1&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M1000 291L1000 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1000" y="280.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑘+1</tspan><tspan dy="-3">&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<path d="M1052 315L1052 325" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1052" y="304.76" class="formula" text-anchor="middle" font-size="18" fill="var(--ink)">𝐴<tspan font-size="72%" dy="-7">(ℎ<tspan font-size="80%" dy="3">𝑚</tspan><tspan dy="-3">&#8203;</tspan>)</tspan><tspan dy="7">&#8203;</tspan></text>
+<text x="184" y="320.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--sub)" class="formula">⋯</text>
+<text x="464" y="320.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--sub)" class="formula">⋯</text>
+<text x="618" y="320.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--sub)" class="formula">⋯</text>
+<text x="900" y="320.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--sub)" class="formula">⋯</text>
+<text x="1019" y="320.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--sub)" class="formula">⋯</text>
+<path d="M32 340C32 348 121.5 340 131.5 356C141.5 340 231 348 231 340" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="131.5" y="383.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)">第 0 代</text>
+<path d="M285 340C285 348 390.0 340 400.0 356C410.0 340 515 348 515 340" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="383.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)">第 1 代</text>
+<path d="M725 340C725 348 826.0 340 836.0 356C846.0 340 947 348 947 340" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="383.12" text-anchor="middle" font-size="18" font-weight="400" fill="var(--ink)">第 𝑘 代</text>
+</svg>

@@ -2,6 +2,8 @@
 
 Source pages 41–42 · [中文](../zh/clrs-sup-2-s-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-2-problems.md#b16)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The procedure `HORNER` runs in Θ(n) time. The <strong>for</strong> loop iterates n + 1 times, and each iteration takes constant time.

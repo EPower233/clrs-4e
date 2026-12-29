@@ -2,6 +2,8 @@
 
 Source pages 44–53 · [中文](../zh/clrs-2-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-2-2.md#b0) · [Manual](clrs-sup-2-l-2-2.md#b0)
+
 参校 · 中文第 3 版 · 2.1 插入排序 · 第 23 页
 
 <a id="b0"></a>
@@ -65,6 +67,8 @@ INSERTION-SORT(A, n)
 <a id="b12"></a>
 
 ![Figure 2.2 The operation of INSERTION-SORT(A, n), where A initially contains the sequen…](../../assets/merge-redraw/i1622.svg)
+
+Panels　[(a)](../../assets/merge-redraw/i1622-a.svg) · [(b)](../../assets/merge-redraw/i1622-b.svg) · [(c)](../../assets/merge-redraw/i1622-c.svg) · [(d)](../../assets/merge-redraw/i1622-d.svg) · [(e)](../../assets/merge-redraw/i1622-e.svg) · [(f)](../../assets/merge-redraw/i1622-f.svg)
 
 <a id="b13"></a>
 
@@ -202,7 +206,7 @@ Sometimes a pointer refers to no object at all. In this case, we give it the spe
 
 <strong>2.1-2</strong> Consider the procedure [SUM-ARRAY](clrs-2-1.md#b47). It computes the sum of the <em>n</em> numbers in array <em>A</em>\[1 : <em>n</em>\]. State a loop invariant for this procedure, and use its initialization, maintenance, and termination properties to show that the SUM-ARRAY procedure returns the sum of the numbers in <em>A</em>\[1 : <em>n</em>\].
 
-[答案](clrs-sup-3-s-2-1-2.md#b0) · [手册](clrs-sup-2-s-2-1-2.md#b0)
+[Solution](clrs-sup-3-s-2-1-2.md#b0) · [Manual](clrs-sup-2-s-2-1-2.md#b0)
 
 <a id="b47"></a>
 
@@ -218,13 +222,13 @@ SUM-ARRAY(A, n)
 
 <strong>2.1-3</strong> Rewrite the INSERTION-SORT procedure to sort into monotonically decreasing instead of monotonically increasing order.
 
-[答案](clrs-sup-3-s-2-1-3.md#b0) · [手册](clrs-sup-2-s-2-1-3.md#b0)
+[Solution](clrs-sup-3-s-2-1-3.md#b0) · [Manual](clrs-sup-2-s-2-1-3.md#b0)
 
 <a id="b49"></a>
 
 <strong>2.1-4</strong> Consider the <strong><em>searching problem</em></strong>:
 
-[答案](clrs-sup-3-s-2-1-4.md#b0) · [手册](clrs-sup-2-s-2-1-4.md#b0)
+[Solution](clrs-sup-3-s-2-1-4.md#b0) · [Manual](clrs-sup-2-s-2-1-4.md#b0)
 
 <a id="b50"></a>
 
@@ -242,4 +246,4 @@ Write pseudocode for <strong><em>linear search</em></strong>, which scans throug
 
 <strong>2.1-5</strong> Consider the problem of adding two <em>n</em>-bit binary integers <em>a</em> and <em>b</em>, stored in two <em>n</em>-element arrays <em>A</em>\[0 : <em>n</em> – 1\] and <em>B</em>\[0 : <em>n</em> – 1\], where each element is either 0 or 1, $a=\sum_{i=0}^{n-1}A[i]\cdot 2^i$, and $b=\sum_{i=0}^{n-1}B[i]\cdot 2^i$. The sum <em>c</em> = <em>a</em> + <em>b</em> of the two integers should be stored in binary form in an (<em>n</em> + 1)-element array <em>C</em> \[0 : <em>n</em>\], where $c=\sum_{i=0}^{n}C[i]\cdot 2^i$. Write a procedure ADD-BINARY-INTEGERS that takes as input arrays <em>A</em> and <em>B</em>, along with the length <em>n</em>, and returns array <em>C</em> holding the sum.
 
-[答案](clrs-sup-3-s-2-1-5.md#b0) · [手册](clrs-sup-2-s-2-1-5.md#b0)
+[Solution](clrs-sup-3-s-2-1-5.md#b0) · [Manual](clrs-sup-2-s-2-1-5.md#b0)

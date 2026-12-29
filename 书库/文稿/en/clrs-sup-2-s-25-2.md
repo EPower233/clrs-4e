@@ -2,6 +2,8 @@
 
 Source page 661 · [中文](../zh/clrs-sup-2-s-25-2.md) · [目录](../目录.md)
 
+[Question](clrs-25-problems.md#b4)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Compute δ = min {r.σ: r ∈ R − F<sub>R</sub>}.

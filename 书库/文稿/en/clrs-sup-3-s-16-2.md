@@ -2,6 +2,8 @@
 
 Source pages 246–248 · [中文](../zh/clrs-sup-3-s-16-2.md) · [目录](../目录.md)
 
+[Question](clrs-16-problems.md#b7)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The `SEARCH` operation can be performed by searching each of the individually sorted arrays. Since all the individual arrays are sorted, searching one of them using a binary search algorithm takes O(lg m) time, where m is the size of the array. In an unsuccessful search, the time is Θ(lg m). In the worst case, we may assume that all the arrays A<sub>0</sub>, A<sub>1</sub>, …, A<sub>k −1</sub> are full, k = ⌈lg(n + 1)⌉, and we perform an unsuccessful search. The total time taken is

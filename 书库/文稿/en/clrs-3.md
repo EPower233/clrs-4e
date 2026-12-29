@@ -2,6 +2,8 @@
 
 Source pages 85–86 · [中文](../zh/clrs-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-3-1.md#b0) · [Manual](clrs-sup-2-l-3-1.md#b0)
+
 参校 · 中文第 3 版 · 第3章 函数的增长 · 第 39 页
 
 <a id="b0"></a>

@@ -2,6 +2,8 @@
 
 Source pages 157–159 · [中文](../zh/clrs-sup-2-l-7-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-7-4.md#b0)
+
 <a id="b0"></a>
 
 We will analyze

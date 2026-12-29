@@ -2,6 +2,8 @@
 
 Source pages 133–136 · [中文](../zh/clrs-sup-2-l-6-6.md) · [目录](../目录.md)
 
+[Textbook](clrs-6-5.md#b0)
+
 <a id="b0"></a>
 
 Heaps efficiently implement priority queues. These notes will deal with max-priority queues implemented with max-heaps. Min-priority queues are implemented with min-heaps similarly.

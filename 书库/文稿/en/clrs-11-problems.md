@@ -6,7 +6,7 @@ Source pages 413–416 · [中文](../zh/clrs-11-problems.md) · [目录](../目
 
 <strong><em>11-1 Longest-probe bound for hashing</em></strong>
 
-[答案](clrs-sup-3-s-11-1.md#b0) · [手册](clrs-sup-2-s-11-1.md#b0)
+[Solution](clrs-sup-3-s-11-1.md#b0) · [Manual](clrs-sup-2-s-11-1.md#b0)
 
 <a id="b1"></a>
 
@@ -36,7 +36,7 @@ Let the random variable <em>X</em><sub><em>i</em></sub> denote the number of pro
 
 <strong><em>11-2 Searching a static set</em></strong>
 
-[答案](clrs-sup-3-s-11-2.md#b0) · [手册](clrs-sup-2-s-11-2.md#b0)
+[Solution](clrs-sup-3-s-11-2.md#b0) · [Manual](clrs-sup-2-s-11-2.md#b0)
 
 <a id="b8"></a>
 
@@ -54,7 +54,7 @@ You are asked to implement a searchable set of <em>n</em> elements in which the 
 
 <strong><em>11-3 Slot-size bound for chaining</em></strong>
 
-[答案](clrs-sup-3-s-11-3.md#b0) · [手册](clrs-sup-2-s-11-3.md#b0)
+[Solution](clrs-sup-3-s-11-3.md#b0) · [Manual](clrs-sup-2-s-11-3.md#b0)
 
 <a id="b12"></a>
 

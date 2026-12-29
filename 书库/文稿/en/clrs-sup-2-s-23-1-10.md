@@ -2,13 +2,11 @@
 
 Source pages 589–591 · [中文](../zh/clrs-sup-2-s-23-1-10.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-23-1.md#b58)
 
-Run `SLOW-APSP` on the graph. Look at the diagonal elements of L<sup>(r)</sup>. Return the
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-first value of r for which one (or more) of the diagonal elements (l<sup>(r)</sup><sub>ii</sub>) is negative. If r reaches n + 1, then stop and declare that there are no negative-weight cycles.
+Run `SLOW-APSP` on the graph. Look at the diagonal elements of L<sup>(r)</sup>. Return the first value of r for which one (or more) of the diagonal elements (l<sup>(r)</sup><sub>ii</sub>) is negative. If r reaches n + 1, then stop and declare that there are no negative-weight cycles.
 
 <a id="b2"></a>
 
@@ -18,17 +16,9 @@ Let the number of edges in a minimum-length negative-weight cycle be r<sup>∗</
 
 #### Correctness
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a><a id="b6"></a>
 
-Let’s assume that for some value r<sup>∗</sup> ≤ n and some value of i, we find that $l^{(r^{\ast})}_{ii}<0$. Then the graph has a cycle with r<sup>∗</sup> edges that goes from vertex i to itself, and this
-
-<a id="b5"></a>
-
-cycle has negative weight (stored in $l^{(r^{\ast})}_{ii}$). This is the minimum-length negative-weight cycle because `SLOW-APSP` computes all paths of 1 edge, then all paths of 2 edges, and so on, and all cycles shorter than r<sup>∗</sup> edges were checked before and did
-
-<a id="b6"></a>
-
-not have negative weight. Now assume that for all r ≤ n, there is no negative l<sup>(r)</sup><sub>ii</sub> element. Then, there is no negative-weight cycle in the graph, because all cycles have length at most n.
+Let’s assume that for some value r<sup>∗</sup> ≤ n and some value of i, we find that $l^{(r^{\ast})}_{ii}<0$. Then the graph has a cycle with r<sup>∗</sup> edges that goes from vertex i to itself, and this cycle has negative weight (stored in $l^{(r^{\ast})}_{ii}$). This is the minimum-length negative-weight cycle because `SLOW-APSP` computes all paths of 1 edge, then all paths of 2 edges, and so on, and all cycles shorter than r<sup>∗</sup> edges were checked before and did not have negative weight. Now assume that for all r ≤ n, there is no negative l<sup>(r)</sup><sub>ii</sub> element. Then, there is no negative-weight cycle in the graph, because all cycles have length at most n.
 
 <a id="b7"></a>
 

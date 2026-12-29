@@ -2,6 +2,8 @@
 
 Source page 356 · [中文](../zh/clrs-sup-3-s-24-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-24-2.md#b136)
+
 <a id="b0"></a>
 
 #### Lemma

@@ -2,6 +2,8 @@
 
 Source pages 687–692 · [中文](../zh/clrs-19-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-19-3.md#b0) · [Manual](clrs-sup-2-l-19-3.md#b0)
+
 参校 · 中文第 3 版 · 21.2 不相交集合的链表表示 · 第 340 页
 
 <a id="b0"></a>
@@ -92,13 +94,13 @@ The time for the entire sequence of <em>m</em> operations follows. Each MAKE-SET
 
 <strong>19.2-1</strong> Write pseudocode for MAKE-SET, FIND-SET, and UNION using the linked-list representation and the weighted-union heuristic. Make sure to specify the attributes that you assume for set objects and list objects.
 
-[答案](clrs-sup-3-s-19-2-1.md#b0) · [手册](clrs-sup-2-s-19-2-1.md#b0)
+[Solution](clrs-sup-3-s-19-2-1.md#b0) · [Manual](clrs-sup-2-s-19-2-1.md#b0)
 
 <a id="b19"></a>
 
 <strong>19.2-2</strong> Show the data structure that results and the answers returned by the FIND-SET operations in the following program. Use the linked-list representation with the weighted-union heuristic. Assume that if the sets containing <em>x</em><sub><em>i</em></sub> and <em>x</em><sub><em>j</em></sub> have the same size, then the operation UNION(<em>x</em><sub><em>i</em></sub>, <em>x</em><sub><em>j</em></sub>) appends <em>x</em><sub><em>j</em></sub>’s list onto <em>x</em><sub><em>i</em></sub>’s list.
 
-[答案](clrs-sup-3-s-19-2-2.md#b0) · [手册](clrs-sup-2-s-19-2-2.md#b0)
+[Solution](clrs-sup-3-s-19-2-2.md#b0) · [Manual](clrs-sup-2-s-19-2-2.md#b0)
 
 <a id="b20"></a>
 
@@ -120,22 +122,22 @@ The time for the entire sequence of <em>m</em> operations follows. Each MAKE-SET
 
 <strong>19.2-3</strong> Adapt the aggregate proof of [Theorem 19.1](clrs-19-2.md#b13) to obtain amortized time bounds of <em>O</em>(1) for MAKE-SET and FIND-SET and <em>O</em>(lg <em>n</em>) for UNION using the linked-list representation and the weighted-union heuristic.
 
-[答案](clrs-sup-3-s-19-2-3.md#b0) · [手册](clrs-sup-2-s-19-2-3.md#b0)
+[Solution](clrs-sup-3-s-19-2-3.md#b0) · [Manual](clrs-sup-2-s-19-2-3.md#b0)
 
 <a id="b22"></a>
 
 <strong>19.2-4</strong> Give a tight asymptotic bound on the running time of the sequence of operations in [Figure 19.3](clrs-19-2.md#b7) assuming the linked-list representation and the weighted-union heuristic.
 
-[答案](clrs-sup-3-s-19-2-4.md#b0) · [手册](clrs-sup-2-s-19-2-4.md#b0)
+[Solution](clrs-sup-3-s-19-2-4.md#b0) · [Manual](clrs-sup-2-s-19-2-4.md#b0)
 
 <a id="b23"></a>
 
 <strong>19.2-5</strong> Professor Gompers suspects that it might be possible to keep just one pointer in each set object, rather than two (<em>head</em> and <em>tail</em>), while keeping the number of pointers in each list element at two. Show that the professor’s suspicion is well founded by describing how to represent each set by a linked list such that each operation has the same running time as the operations described in this section. Describe also how the operations work. Your scheme should allow for the weighted-union heuristic, with the same effect as described in this section. (<em>Hint</em>: Use the tail of a linked list as its set’s representative.)
 
-[答案](clrs-sup-3-s-19-2-5.md#b0) · [手册](clrs-sup-2-s-19-2-5.md#b0)
+[Solution](clrs-sup-3-s-19-2-5.md#b0) · [Manual](clrs-sup-2-s-19-2-5.md#b0)
 
 <a id="b24"></a>
 
 <strong>19.2-6</strong> Suggest a simple change to the UNION procedure for the linked-list representation that removes the need to keep the <em>tail</em> pointer to the last object in each list. Regardless of whether the weighted-union heuristic is used, your change should not change the asymptotic running time of the UNION procedure. (<em>Hint</em>: Rather than appending one list to another, splice them together.)
 
-[答案](clrs-sup-3-s-19-2-6.md#b0) · [手册](clrs-sup-2-s-19-2-6.md#b0)
+[Solution](clrs-sup-3-s-19-2-6.md#b0) · [Manual](clrs-sup-2-s-19-2-6.md#b0)

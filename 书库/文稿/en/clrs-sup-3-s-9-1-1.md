@@ -2,6 +2,8 @@
 
 Source page 114 · [中文](../zh/clrs-sup-3-s-9-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-9-1.md#b11)
+
 <a id="b0"></a>
 
 The smallest of n numbers can be found with n − 1 comparisons by conducting a tournament as follows: Compare all the numbers in pairs. Only the smaller of each pair could possibly be the smallest of all n, so the problem has been reduced to that of finding the smallest of ⌈n/2⌉ numbers. Compare those numbers in pairs, and so on, until there’s just one number left, which is the answer.

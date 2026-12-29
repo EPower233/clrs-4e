@@ -2,6 +2,8 @@
 
 原版第 482–495 页 · [English](../en/clrs-14-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-14-2.md#b0) · [手册](clrs-sup-2-l-14-2.md#b0)
+
 参校 · 中文第 3 版 · 15.1 钢条切割 · 第 218 页
 
 <a id="b0"></a>
@@ -42,7 +44,7 @@ $$
 
 <a id="b8"></a>
 
-![Figure 14.2 The 8 possible ways of cutting up a rod of length 4. Above each piece is th…](../../assets/clrs/i7994.jpg)
+![图 14.2 · 长度为 4 的钢条的八种切法](../../assets/art4/i7994-zh.svg)
 
 <a id="b9"></a>
 
@@ -167,7 +169,7 @@ $$
 
 <a id="b32"></a>
 
-![Figure 14.3 The recursion tree showing recursive calls resulting from a call CUT-ROD(p,…](../../assets/clrs/i8013.jpg)
+![图 14.3 · CUT-ROD(p, 4) 的递归树](../../assets/art4/i8013-zh.svg)
 
 <a id="b33"></a>
 
@@ -262,7 +264,7 @@ BOTTOM-UP-CUT-ROD 的第 1 行新建一个数组 <em>r</em>\[0 : <em>n</em>\]，
 
 <a id="b49"></a>
 
-![Figure 14.4 The subproblem graph for the rod-cutting problem with n = 4. The vertex lab…](../../assets/clrs/i8025.jpg)
+![图 14.4 · 钢条切割的子问题图](../../assets/art4/i8025-zh.svg)
 
 <a id="b50"></a>
 

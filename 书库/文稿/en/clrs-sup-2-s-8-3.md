@@ -2,6 +2,8 @@
 
 Source pages 188–190 · [中文](../zh/clrs-sup-2-s-8-3.md) · [目录](../目录.md)
 
+[Question](clrs-8-problems.md#b19)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The usual, unadorned radix sort algorithm will not solve this problem in the required time bound. The number of passes, d, would have to be the number of digits in the largest integer. Suppose that there are m integers; we always have m ≤ n. In the worst case, we would have one integer with n/2 digits and n/2 integers with one digit each. We assume that the range of a single digit is constant. Therefore, we would have d = n/2 and m = n/2 + 1, and so the running time would be Θ(dm) = Θ(n<sup>2</sup>).

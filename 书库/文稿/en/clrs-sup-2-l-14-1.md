@@ -2,6 +2,8 @@
 
 Source page 322 · [中文](../zh/clrs-sup-2-l-14-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-14.md#b0)
+
 <a id="b0"></a>
 
 - Not a specific algorithm, but a technique (like divide-and-conquer).

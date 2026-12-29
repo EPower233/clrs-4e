@@ -2,6 +2,8 @@
 
 Source page 56 · [中文](../zh/clrs-sup-2-s-3-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-3-1.md#b25)
+
 <a id="b0"></a>
 
 The constant α must be any constant fraction in the range 0 &lt; α &lt; 1/2.

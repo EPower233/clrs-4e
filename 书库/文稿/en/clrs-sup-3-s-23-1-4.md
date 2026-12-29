@@ -2,6 +2,8 @@
 
 Source pages 337–338 · [中文](../zh/clrs-sup-3-s-23-1-4.md) · [目录](../目录.md)
 
+[Question](clrs-23-1.md#b52)
+
 <a id="b0"></a>
 
 To show that matrix multiplication, as used in `EXTEND-SHORTEST-PATHS`, is associative, we first establish two properties of the operations:

@@ -2,6 +2,8 @@
 
 Source pages 257–259 · [中文](../zh/clrs-sup-2-l-11-6.md) · [目录](../目录.md)
 
+[Textbook](clrs-11-5.md#b0)
+
 <a id="b0"></a>
 
 Modern CPUs have features that affect hashing:

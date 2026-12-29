@@ -2,6 +2,8 @@
 
 Source pages 370–372 · [中文](../zh/clrs-sup-3-s-24-5.md) · [目录](../目录.md)
 
+[Question](clrs-24-problems.md#b24)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The capacity of a cut is defined to be the sum of the capacities of the edges crossing it. Since the number of such edges is at most |E|, and the capacity of each edge is at most C, the capacity of <em>any</em> cut of G is at most C |E|.

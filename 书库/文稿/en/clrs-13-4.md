@@ -2,6 +2,8 @@
 
 Source pages 462–472 · [中文](../zh/clrs-13-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-13-5.md#b0) · [Manual](clrs-sup-2-l-13-5.md#b0)
+
 参校 · 中文第 3 版 · 13.4 删除 · 第 197 页
 
 <a id="b0"></a>
@@ -250,19 +252,19 @@ What is the running time of RB-DELETE? Since the height of a red-black tree of <
 
 <strong>13.4-1</strong> Show that if node <em>y</em> in RB-DELETE is red, then no black-heights change.
 
-[答案](clrs-sup-3-s-13-4-1.md#b0) · [手册](clrs-sup-2-s-13-4-1.md#b0)
+[Solution](clrs-sup-3-s-13-4-1.md#b0) · [Manual](clrs-sup-2-s-13-4-1.md#b0)
 
 <a id="b42"></a>
 
 <strong>13.4-2</strong> Argue that after RB-DELETE-FIXUP executes, the root of the tree must be black.
 
-[答案](clrs-sup-3-s-13-4-2.md#b0) · [手册](clrs-sup-2-s-13-4-2.md#b0)
+[Solution](clrs-sup-3-s-13-4-2.md#b0) · [Manual](clrs-sup-2-s-13-4-2.md#b0)
 
 <a id="b43"></a>
 
 <strong>13.4-3</strong> Argue that if in RB-DELETE both <em>x</em> and <em>x</em><em>.</em><em>p</em> are red, then property 4 is restored by the call to RB-DELETE-FIXUP(<em>T</em>, <em>x</em>).
 
-[答案](clrs-sup-3-s-13-4-3.md#b0) · [手册](clrs-sup-2-s-13-4-3.md#b0)
+[Solution](clrs-sup-3-s-13-4-3.md#b0) · [Manual](clrs-sup-2-s-13-4-3.md#b0)
 
 <a id="b44"></a>
 
@@ -272,7 +274,7 @@ What is the running time of RB-DELETE? Since the height of a red-black tree of <
 
 <strong>13.4-5</strong> Which lines of the code for RB-DELETE-FIXUP might examine or modify the sentinel <em>T</em><em>.nil</em>?
 
-[答案](clrs-sup-3-s-13-4-5.md#b0) · [手册](clrs-sup-2-s-13-4-5.md#b0)
+[Solution](clrs-sup-3-s-13-4-5.md#b0) · [Manual](clrs-sup-2-s-13-4-5.md#b0)
 
 <a id="b46"></a>
 
@@ -282,16 +284,16 @@ What is the running time of RB-DELETE? Since the height of a red-black tree of <
 
 <strong>13.4-7</strong> Professors Skelton and Baron worry that at the start of case 1 of RB-DELETE-FIXUP, the node <em>x</em><em>.</em><em>p</em> might not be black. If <em>x</em><em>.</em><em>p</em> is not black, then lines 5–6 are wrong. Show that <em>x</em><em>.</em><em>p</em> must be black at the start of case 1, so that the professors need not be concerned.
 
-[答案](clrs-sup-3-s-13-4-7.md#b0) · [手册](clrs-sup-2-s-13-4-7.md#b0)
+[Solution](clrs-sup-3-s-13-4-7.md#b0) · [Manual](clrs-sup-2-s-13-4-7.md#b0)
 
 <a id="b48"></a>
 
 <strong>13.4-8</strong> A node <em>x</em> is inserted into a red-black tree with RB-INSERT and then is immediately deleted with RB-DELETE. Is the resulting red-black tree always the same as the initial red-black tree? Justify your answer.
 
-[答案](clrs-sup-3-s-13-4-8.md#b0) · [手册](clrs-sup-2-s-13-4-8.md#b0)
+[Solution](clrs-sup-3-s-13-4-8.md#b0) · [Manual](clrs-sup-2-s-13-4-8.md#b0)
 
 <a id="b49"></a>
 
 <strong>★ 13.4-9</strong> Consider the operation RB-ENUMERATE(<em>T</em>, <em>r</em>, <em>a</em>, <em>b</em>), which outputs all the keys <em>k</em> such that <em>a</em> ≤ <em>k</em> ≤ <em>b</em> in a subtree rooted at node <em>r</em> in an <em>n</em>-node red-black tree <em>T</em>. Describe how to implement RB-ENUMERATE in Θ(<em>m</em> + lg <em>n</em>) time, where <em>m</em> is the number of keys that are output. Assume that the keys in <em>T</em> are unique and that the values <em>a</em> and <em>b</em> appear as keys in <em>T</em>. How does your solution change if <em>a</em> and <em>b</em> might not appear in <em>T</em>?
 
-[答案](clrs-sup-3-s-13-4-9.md#b0) · [手册](clrs-sup-2-s-13-4-9.md#b0)
+[Solution](clrs-sup-3-s-13-4-9.md#b0) · [Manual](clrs-sup-2-s-13-4-9.md#b0)

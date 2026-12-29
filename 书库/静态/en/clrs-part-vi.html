@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Introduction · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-part-vi.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-part-vi"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-part-vi">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-part-vi.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Part VI Graph Algorithms</h2><a href="clrs-part-vi.html" aria-current="page">Introduction</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-part-vi">← Interactive reader</a>
+<div class="meta">Part VI Graph Algorithms · Original pages 716–717</div>
+<h1>Introduction</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Graph problems pervade computer science, and algorithms for working with them are fundamental to the field. Hundreds of interesting computational problems are couched in terms of graphs. This part touches on a few of the more significant ones.</p><a class="pair" href="../zh/clrs-part-vi.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell"><a href="clrs-20.html">Chapter 20</a> shows how to represent a graph in a computer and then discusses algorithms based on searching a graph using either breadth-first search or depth-first search. The chapter gives two applications of depth-first search: topologically sorting a directed acyclic graph and decomposing a directed graph into its strongly connected components.</p><a class="pair" href="../zh/clrs-part-vi.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell"><a href="clrs-21.html">Chapter 21</a> describes how to compute a minimum-weight spanning tree of a graph: the least-weight way of connecting all of the vertices together when each edge has an associated weight. The algorithms for computing minimum spanning trees serve as good examples of greedy algorithms (see <a href="clrs-15.html">Chapter 15</a>).</p><a class="pair" href="../zh/clrs-part-vi.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">Chapters 22 and 23 consider how to compute shortest paths between vertices when each edge has an associated length or “weight.” <a href="clrs-22.html">Chapter 22</a> shows how to find shortest paths from a given source vertex to all other vertices, and <a href="clrs-23.html">Chapter 23</a> examines methods to compute shortest paths between every pair of vertices.</p><a class="pair" href="../zh/clrs-part-vi.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell"><a href="clrs-24.html">Chapter 24</a> shows how to compute a maximum flow of material in a flow network, which is a directed graph having a specified source vertex of material, a specified sink vertex, and specified capacities for the amount of material that can traverse each directed edge. This general problem arises in many forms, and a good algorithm for computing maximum flows can help solve a variety of related problems efficiently.</p><a class="pair" href="../zh/clrs-part-vi.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">Finally, <a href="clrs-25.html">Chapter 25</a> explores matchings in bipartite graphs: methods for pairing up vertices that are partitioned into two sets by selecting edges that go between the sets. Bipartite-matching problems model several situations that arise in the real world. The chapter examines how to find a matching of maximum cardinality; the “stable-marriage problem,” which has the highly practical application of matching medical residents to hospitals; and assignment problems, which maximize the total weight of a bipartite matching.</p><a class="pair" href="../zh/clrs-part-vi.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">When we characterize the running time of a graph algorithm on a given graph <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span>, we usually measure the size of the input in terms of the number of vertices |<span class="math"><em>V</em></span>| and the number of edges |<span class="math"><em>E</em></span>| of the graph. That is, we denote the size of the input with two parameters, not just one. We adopt a common notational convention for these parameters. Inside asymptotic notation (such as <span class="math"><em>O</em></span>-notation or <span class="math"><em>Θ</em></span>-notation), and <em>only</em> inside such notation, the symbol <span class="math"><em>V</em></span> denotes |<span class="math"><em>V</em></span> | and the symbol <span class="math"><em>E</em></span> denotes |<span class="math"><em>E</em></span>|. For example, we might say, “the algorithm runs in <span class="math"><em>O</em>(<em>VE</em>)</span> time,” meaning that the algorithm runs in <span class="math"><em>O</em>(|<em>V</em>| |<em>E</em>|)</span> time. This convention makes the running-time formulas easier to read, without risk of ambiguity.</p><a class="pair" href="../zh/clrs-part-vi.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Another convention we adopt appears in pseudocode. We denote the vertex set of a graph <span class="math"><em>G</em></span> by <span class="math"><em>G</em></span>.<span class="math"><em>V</em></span> and its edge set by <span class="math"><em>G</em></span>.<span class="math"><em>E</em></span>. That is, the pseudocode views vertex and edge sets as attributes of a graph.</p><a class="pair" href="../zh/clrs-part-vi.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-19-notes.html" rel="prev"><small>← Previous</small>Chapter notes</a><a href="clrs-20.html" rel="next"><small>Next →</small>20 Elementary Graph Algorithms</a></nav>
+<footer><a href="../index.html#clrs-part-vi">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

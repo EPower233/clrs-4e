@@ -2,6 +2,8 @@
 
 原版第 332–333 页 · [English](../en/clrs-sup-3-s-22-2.md) · [目录](../目录.md)
 
+[原题](clrs-22-problems.md#b6)
+
 <a id="b0"></a>
 
 a. 考虑各维长度分别为 x = (x<sub>1</sub>, …, x<sub>d</sub>)、y = (y<sub>1</sub>, …, y<sub>d</sub>) 和 z = (z<sub>1</sub>, …, z<sub>d</sub>) 的三个箱子。假设存在置换 π，使得对 i = 1, …, d 都有 x<sub>π(i)</sub> &lt; y<sub>i</sub>，并且存在置换 π′，使得对 i = 1, …, d 都有 y<sub>π</sub>′<sub>(i)</sub> &lt; z<sub>i</sub>。于是 x 可以嵌入 y 中，y 可以嵌入 z 中。构造置换 π′′，其中 π′′(i) = π(π′(i))。那么对于 i = 1, …, d，有 x<sub>π</sub>′′<sub>(i)</sub> = x<sub>π(π</sub>′<sub>(i))</sub> &lt; y<sub>π</sub>′<sub>(i)</sub> &lt; z<sub>i</sub>，因此 x 可以嵌入 z 中。

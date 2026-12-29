@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="328" viewBox="0 0 1086 328" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">20.10 · 割点、桥和双连通分量</title>
+<desc id="desc">橙色标出 8 个割点。6 条蓝色桥连接着 6 个有编号的双连通分量以及两个度为 1 的顶点。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<path d="M44 126 L125 45 L206 126 L125 207Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 45 L366 45 L366 126Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 126 L285 207 L366 207Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M488 126 L569 45 L650 126 L569 207Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M731 207 L731 288 L812 288Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M812 126 L893 45 L1042 126 L893 207Z" fill="var(--water)" stroke="var(--water)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224 126L348 126" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 126L470 126" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 225L285 270" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M668 126L794 126" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M824.73 275.27L880.27 219.73" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M905.73 219.73L961.27 275.27" fill="none" stroke="var(--sea)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.73 113.27L112.27 57.73" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 126L188 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.73 138.73L112.27 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137.73 57.73L193.27 113.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 63L125 189" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.27 138.73L137.73 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303 45L348 45" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 63L366 108" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353.27 113.27L297.73 57.73" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353.27 138.73L297.73 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303 207L348 207" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 144L366 189" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500.73 113.27L556.27 57.73" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581.73 57.73L637.27 113.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M637.27 138.73L581.73 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M556.27 194.27L500.73 138.73" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M731 225L731 270" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M743.73 219.73L799.27 275.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749 288L794 288" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830 126L956 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M824.73 138.73L880.27 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M905.73 57.73L961.27 113.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M893 63L893 189" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M908.81 53.6L1026.19 117.4" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M961.27 138.73L905.73 194.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M992 126L1024 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224 126L348 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 126L470 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 225L285 270" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M668 126L794 126" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M824.73 275.27L880.27 219.73" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M905.73 219.73L961.27 275.27" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="126" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="125" cy="45" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="206" cy="126" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="125" cy="207" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="285" cy="45" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="366" cy="45" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="366" cy="126" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="285" cy="207" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="366" cy="207" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="285" cy="288" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="488" cy="126" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="569" cy="45" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="650" cy="126" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="569" cy="207" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="731" cy="207" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="731" cy="288" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="812" cy="288" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="812" cy="126" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="893" cy="45" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="974" cy="126" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="893" cy="207" r="18" fill="var(--orange)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="1042" cy="126" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<circle cx="974" cy="288" r="18" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.9"/>
+<text x="148" y="111.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">1</text>
+<text x="345" y="75.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">2</text>
+<text x="345" y="191.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">3</text>
+<text x="569" y="133.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">4</text>
+<text x="754" y="272.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">5</text>
+<text x="869" y="110.14" text-anchor="middle" font-size="21" font-weight="600" fill="var(--ink)">6</text>
+</svg>

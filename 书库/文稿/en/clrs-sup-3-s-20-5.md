@@ -2,6 +2,8 @@
 
 Source page 304 · [中文](../zh/clrs-sup-3-s-20-5.md) · [目录](../目录.md)
 
+[Question](clrs-20-problems.md#b26)
+
 <a id="b0"></a>
 
 Use an adjacency list, but augmented to store two additional attributes per vertex: v.number is the order in which vertex v was inserted, starting from 1, and v.newest = max {u.number: (u, v) ∈ E} is the <em>number</em> value of v’s newest neighbor (`NIL` if v has no neighbors).
@@ -14,22 +16,10 @@ To implement `NEWEST-NEIGHBOR`(G, v), just return v.newest, taking O(1) actual t
 
 To analyze the amortized cost of `INSERT`, use the potential function Φ(G) = 3 |V | − |E|. This value is initially 0, and because |E| &lt; 3 |V |, it can never go negative and is a valid potential function. Let G<sub>i</sub> be the graph after the ith operation. If the ith operation is `NEWEST-NEIGHBOR`, then c<sub>i</sub> = O(1) and G<sub>i</sub> = G<sub>i −1</sub>, so that Φ(G<sub>i</sub>) = Φ(G<sub>i −1</sub>). The amortized cost is then
 
-<a id="b3"></a>
+<a id="b3"></a><a id="b4"></a><a id="b5"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Phi(G_{i})-\Phi(G_{i-1})
-$$
-
-<a id="b4"></a>
-
-$$
-= c_{i}
-$$
-
-<a id="b5"></a>
-
-$$
-= O(1).
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi(G_{i})-\Phi(G_{i-1})\\&= c_{i}\\&= O(1).\end{aligned}
 $$
 
 <a id="b6"></a>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="893" height="336" viewBox="0 0 893 336" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 24.8 · Bipartite matching and maximum flow</title>
+<desc id="desc">Figure 24.8 A bipartite graph G = (V, E) with vertex partition V = L ∪ R. (a) A matching with cardinality 2, indicated by blue edges. (b) A maximum matching with cardinality 3. (c) The corresponding flow network G′ with a maximum flow shown. Each edge has unit capacity. Blue edges have a flow of 1, and all other edges carry no flow. The blue edges from L to R correspond to those in the maximum matching from (b).</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m8sub" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8L2 4Z" fill="var(--sub)"/></marker><marker id="m12blue" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--blue)"/></marker></defs>
+<path d="M52.73 85.27L156.27 64.73" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51.03 95.16L157.97 158.84" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 137.27L156.27 116.73" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51.03 147.16L157.97 210.84" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 189.27L156.27 168.73" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51.03 236.84L157.97 173.16" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 38.73L156.27 59.27" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 38.73L156.27 59.27" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 142.73L156.27 163.27" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.73 142.73L156.27 163.27" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="39" cy="88" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="39" cy="140" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="39" cy="192" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="39" cy="244" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="170" cy="62" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="170" cy="114" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="170" cy="166" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="170" cy="218" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="39" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">L</text>
+<text class="math" x="170" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">R</text>
+<text x="104.5" y="314.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M286.73 38.73L390.27 59.27" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.03 95.16L391.97 158.84" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 142.73L390.27 163.27" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.03 147.16L391.97 210.84" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 189.27L390.27 168.73" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 85.27L390.27 64.73" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 85.27L390.27 64.73" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 137.27L390.27 116.73" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.73 137.27L390.27 116.73" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.03 236.84L391.97 173.16" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.03 236.84L391.97 173.16" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="273" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="273" cy="88" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="273" cy="140" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="273" cy="192" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="273" cy="244" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="404" cy="62" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="404" cy="114" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="404" cy="166" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="404" cy="218" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="273" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">L</text>
+<text class="math" x="404" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">R</text>
+<text x="338.5" y="314.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(b)</text>
+<path d="M618.66 39.5C640.3 43.8 693.08 52.48 708.69 56.3" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M616.47 97.21C640.3 111.4 697.61 135.84 713.96 150.17" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M618.71 143.21C640.43 147.13 693.08 156.48 708.69 160.3" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M615.23 151.02C637.16 168.01 692.7 194.6 711.38 205.72" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M618.66 188.5C640.3 184.2 693.08 175.52 708.69 171.7" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M490.33 125.26C507.47 100.8 564.7 67.2 582.8 51.64" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M495.97 148.31C515.05 158.24 564.7 176.4 578.95 182.52" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M747.13 208.25C768.3 194.6 820.53 168.48 834.96 155.83" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m8sub)"/>
+<path d="M618.66 84.5C640.3 80.2 693.08 71.52 705.77 68.42" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M618.66 84.5C640.3 80.2 693.08 71.52 705.77 68.42" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M618.19 134.66C639.27 128.12 692.7 121.8 705.52 119.26" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M618.19 134.66C639.27 128.12 692.7 121.8 705.52 119.26" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M616.47 234.79C640.3 220.6 697.61 196.16 711.7 183.8" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M616.47 234.79C640.3 220.6 697.61 196.16 711.7 183.8" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M495.97 131.69C515.05 121.76 564.7 103.6 576.19 98.66" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495.97 131.69C515.05 121.76 564.7 103.6 576.19 98.66" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M498 140C516.3 140 564.7 140 574 140" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M498 140C516.3 140 564.7 140 574 140" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M490.33 154.74C507.46 179.21 564.7 212.8 580.52 226.4" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.33 154.74C507.46 179.21 564.7 212.8 580.52 226.4" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M747.13 71.75C768.3 85.4 820.53 111.52 832.7 122.2" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M747.13 71.75C768.3 85.4 820.53 111.52 832.7 122.2" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M749.6 117.78C768.3 121.8 816.94 131.17 826.77 133.58" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749.6 117.78C768.3 121.8 816.94 131.17 826.77 133.58" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<path d="M749.6 162.22C768.3 158.2 816.94 148.83 826.77 146.42" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749.6 162.22C768.3 158.2 816.94 148.83 826.77 146.42" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12blue)"/>
+<circle cx="601" cy="36" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="601" cy="88" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="601" cy="140" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="601" cy="192" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="601" cy="244" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="732" cy="62" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="732" cy="114" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="732" cy="166" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="732" cy="218" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<circle cx="480" cy="140" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="479" y="144.7" text-anchor="middle" font-size="19" fill="var(--ink)">s</text>
+<circle cx="853" cy="140" r="14" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="852" y="144.7" text-anchor="middle" font-size="19" fill="var(--ink)">t</text>
+<text class="math" x="601" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">L</text>
+<text class="math" x="732" y="284.3" text-anchor="middle" font-size="21" fill="var(--ink)">R</text>
+<text x="666.5" y="314.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(c)</text>
+</svg>

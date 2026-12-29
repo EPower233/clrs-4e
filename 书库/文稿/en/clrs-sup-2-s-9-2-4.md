@@ -2,6 +2,8 @@
 
 Source pages 205–206 · [中文](../zh/clrs-sup-2-s-9-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-9-2.md#b38)
+
 <a id="b0"></a>
 
 As suggested, we provide an argument by induction on the length of the input array. The base cases (n ≤ 1) are trivial.

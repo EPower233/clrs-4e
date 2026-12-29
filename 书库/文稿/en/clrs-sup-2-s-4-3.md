@@ -2,6 +2,8 @@
 
 Source pages 93–95 · [中文](../zh/clrs-sup-2-s-4-3.md) · [目录](../目录.md)
 
+[Question](clrs-4-problems.md#b20)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Since m = lg n, we also have n = 2<sup>m</sup>. The recurrence becomes T(2<sup>m</sup>) = 2T(2<sup>m/2</sup>) + Θ(m). As a recurrence for S(m), it becomes

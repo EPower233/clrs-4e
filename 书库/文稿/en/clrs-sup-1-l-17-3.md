@@ -2,6 +2,8 @@
 
 Source pages 206–207 · [中文](../zh/clrs-sup-1-l-17-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-17-2.md#b0)
+
 <a id="b0"></a>
 
 1\. Choose an underlying data structure.

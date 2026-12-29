@@ -2,6 +2,8 @@
 
 Source page 407 · [中文](../zh/clrs-sup-3-s-35-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-35-1.md#b21)
+
 <a id="b0"></a>
 
 In order to prove that the set of edges A picked in line 4 of `APPROX-VERTEX-COVER` forms a maximal matching in G, we will first show that A forms a matching.

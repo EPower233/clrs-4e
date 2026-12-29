@@ -2,6 +2,8 @@
 
 Source pages 695–697 · [中文](../zh/clrs-sup-2-l-32-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-32-2.md#b0)
+
 <a id="b0"></a>
 
 Based on two ideas:
@@ -132,7 +134,7 @@ RABIN-KARP(T, P, n, m, d, q)
       if P[1 : m] == T[s + 1 : s + m] // valid shift?
         print “Pattern occurs with shift” s
     if s < n − m
-      
+      t_{s+1}=\left(d(t_s-T[s+1]h)+T[s+m+1]\right)\bmod q
 ```
 
 <a id="b25"></a>

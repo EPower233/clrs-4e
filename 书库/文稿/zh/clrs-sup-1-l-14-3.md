@@ -2,6 +2,8 @@
 
 原版第 156–159 页 · [English](../en/clrs-sup-1-l-14-3.md) · [目录](../目录.md)
 
+[教材](clrs-14-2.md#b0)
+
 <a id="b0"></a>
 
 问题　给定由 n 个矩阵组成的序列（链）⟨A<sub>1</sub>, A<sub>2</sub>, …, A<sub>n</sub>⟩，用标准矩阵乘法（不使用 Strassen 方法）计算乘积 A<sub>1</sub>A<sub>2</sub> ⋯ A<sub>n</sub>，并使标量乘法的次数最少。
@@ -14,15 +16,9 @@
 
 假设要把矩阵 A 和 B 相乘，即 C = A ⋅ B。\[教材给出了计算 C = C + A ⋅ B 的过程，但在课堂上直接用 C = A ⋅ B 更简单。\]矩阵的维度必须相容，即 A 的列数等于 B 的行数。如果 A 的维度为 p × q，B 的维度为 q × r，那么 C 的维度为 p × r，计算时需要做 pqr 次标量乘法。
 
-<a id="b3"></a>
+<a id="b3"></a><a id="b4"></a>
 
-例如，设 A<sub>1</sub>: 10 × 100，A<sub>2</sub>: 100 × 5，A<sub>3</sub>: 5 × 50。计算 A<sub>1</sub>A<sub>2</sub>A<sub>3</sub>，结果为
-
-<a id="b4"></a>
-
-$$
-10 \times  50 .
-$$
+例如，设 A<sub>1</sub>: 10 × 100，A<sub>2</sub>: 100 × 5，A<sub>3</sub>: 5 × 50。计算 A<sub>1</sub>A<sub>2</sub>A<sub>3</sub>，结果为 $10 \times  50$。
 
 <a id="b5"></a>
 

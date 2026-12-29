@@ -2,6 +2,8 @@
 
 Source pages 168–174 · [中文](../zh/clrs-sup-1-l-14-6.md) · [目录](../目录.md)
 
+[Textbook](clrs-14-3.md#b0)
+
 <a id="b0"></a>
 
 Mentioned already:
@@ -124,13 +126,9 @@ $$
 
 ### Longest commmon subsequence
 
-<a id="b30"></a>
+<a id="b30"></a><a id="b31"></a>
 
-- Space of subproblems for ⟨x<sub>1</sub>, …, x<sub>i</sub>⟩ and ⟨y<sub>1</sub>, …, y<sub>j</sub>⟩ was just ⟨x<sub>1</sub>, …,
-
-<a id="b31"></a>
-
-x<sub>i −1</sub>⟩ and ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩.
+- Space of subproblems for ⟨x<sub>1</sub>, …, x<sub>i</sub>⟩ and ⟨y<sub>1</sub>, …, y<sub>j</sub>⟩ was just ⟨x<sub>1</sub>, …, x<sub>i −1</sub>⟩ and ⟨y<sub>1</sub>, …, y<sub>j −1</sub>⟩.
 
 <a id="b32"></a>
 
@@ -340,13 +338,9 @@ Shortest path has optimal substructure.
 
 - Then p<sub>1</sub> is a shortest path u ⇝ w.
 
-<a id="b84"></a>
+<a id="b84"></a><a id="b85"></a>
 
-<strong><em>Proof</em></strong> Suppose there exists a shorter path p′<sub>1</sub> going u ⇝ w. Cut out p<sub>1</sub>, replace it
-
-<a id="b85"></a>
-
-with p′<sub>1</sub>, get path $u\overset{p'_1}{\rightsquigarrow}w\overset{p_2}{\rightsquigarrow}v$ with fewer edges than p. ∎
+<strong><em>Proof</em></strong> Suppose there exists a shorter path p′<sub>1</sub> going u ⇝ w. Cut out p<sub>1</sub>, replace it with p′<sub>1</sub>, get path $u\overset{p'_1}{\rightsquigarrow}w\overset{p_2}{\rightsquigarrow}v$ with fewer edges than p. ∎
 
 <a id="b86"></a>
 

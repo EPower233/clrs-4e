@@ -2,6 +2,8 @@
 
 Source pages 244–246 · [中文](../zh/clrs-sup-1-l-22-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-22-3.md#b0)
+
 <a id="b0"></a>
 
 No negative-weight <em>edges</em>.
@@ -136,15 +138,9 @@ If there is a path from s to u:
 
 - x ∈ S ⇒ x.d = δ(s, x). Edge (x, y) was relaxed when x was added into S. Convergence property ⇒ set y.d = δ(s, y) at that time.
 
-<a id="b30"></a>
+<a id="b30"></a><a id="b31"></a>
 
-- Thus, we have δ(s, y) ≤ δ(s, u) ≤ u.d ≤ y.d and y.d = δ(s, y) ⇒ δ(s, y) =
-
-<a id="b31"></a>
-
-$$
-δ(s,\allowbreak  u) = u.d = y.d .
-$$
+- Thus, we have δ(s, y) ≤ δ(s, u) ≤ u.d ≤ y.d and $y.d=\delta(s,y)\Rightarrow\delta(s,y)=\delta(s,u)=u.d=y.d$.
 
 <a id="b32"></a>
 

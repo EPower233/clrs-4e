@@ -28,7 +28,7 @@
 
 <a id="b6"></a>
 
-![Figure 33.3 A function f : ℝ → ℝ, shown in blue. Its gradient at point x(0), in orange,…](../../assets/clrs/i18934.jpg)
+![图 33.3　梯度与局部极小点](../../assets/art4/i18934-zh.svg)
 
 <a id="b7"></a>
 
@@ -102,7 +102,9 @@ $$
 
 <a id="b22"></a>
 
-<em>f</em>(<em>λ</em><strong>x</strong> + (1 – <em>λ</em>)<strong>y</strong>) ≤ <em>λf</em>(<strong>x</strong>) + (1 – <em>λ</em>)<em>f</em>(<strong>y</strong>)（由不等式 (33.18)）<br> &lt; <em>λf</em>(<strong>x</strong>) + (1 – <em>λ</em>)<em>f</em>(<strong>x</strong>)<br> = <em>f</em>(<strong>x</strong>)。
+$$
+\begin{aligned}f(\lambda x+(1-\lambda)y)&\le\lambda f(x)+(1-\lambda)f(y)&&\text{(由不等式 (33.18))}\\&<\lambda f(x)+(1-\lambda)f(x)\\&=f(x).\end{aligned}
+$$
 
 <a id="b23"></a>
 

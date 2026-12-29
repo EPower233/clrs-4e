@@ -125,10 +125,15 @@
    if(!root.contains(el))continue
    let tex=el.dataset.tex||''
    const inCompactCell=!!el.closest('td,th,code,pre,h1,h2,h3,h4')&&!el.parentElement.matches('.eq-item')
+   if(el.dataset.display==='1'&&!el.dataset.narrow){
+    const narrow=compactFormula(tex)
+    if(narrow)el.dataset.narrow=narrow
+   }
    const hasTag=/(?:^|[^\\])\\tag\*?\s*\{/.test(tex)
    const standalone=el.parentElement.matches('.k-p .cell,.k-math .cell')&&
     el.parentElement.childElementCount===1&&!Array.from(el.parentElement.childNodes).some(n=>n.nodeType===3&&n.textContent.trim())
    const display=(el.dataset.display==='1'||hasTag||standalone)&&!inCompactCell
+   if(!display&&el.closest('pre'))tex=inlineBreaks(tex)
    if(hasTag&&inCompactCell){
     tex=tex.replace(/\\tag\*?\s*\{([^{}]*)\}/g,'\\;\\text{($1)}')
    }

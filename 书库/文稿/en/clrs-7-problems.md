@@ -65,7 +65,7 @@ The PARTITION procedure in [Section 7.1](clrs-7-1.md) separates the pivot value 
 
 <strong><em>7-2 Quicksort with equal element values</em></strong>
 
-[答案](clrs-sup-3-s-7-2.md#b0) · [手册](clrs-sup-2-s-7-2.md#b0)
+[Solution](clrs-sup-3-s-7-2.md#b0) · [Manual](clrs-sup-2-s-7-2.md#b0)
 
 <a id="b12"></a>
 
@@ -107,7 +107,7 @@ Like PARTITION, your PARTITION′ procedure should take Θ(<em>r</em> – <em>p<
 
 <strong><em>7-3 Alternative quicksort analysis</em></strong>
 
-[答案](clrs-sup-3-s-7-3.md#b0) · [手册](clrs-sup-2-s-7-3.md#b0)
+[Solution](clrs-sup-3-s-7-3.md#b0) · [Manual](clrs-sup-2-s-7-3.md#b0)
 
 <a id="b22"></a>
 
@@ -159,7 +159,7 @@ for <em>n</em> ≥ 2. (<em>Hint:</em> Split the summation into two parts, one su
 
 <strong><em>7-4 Stooge sort</em></strong>
 
-[答案](clrs-sup-3-s-7-4.md#b0) · [手册](clrs-sup-2-s-7-4.md#b0)
+[Solution](clrs-sup-3-s-7-4.md#b0) · [Manual](clrs-sup-2-s-7-4.md#b0)
 
 <a id="b33"></a>
 
@@ -194,7 +194,7 @@ STOOGE-SORT(A, p, r)
 
 <strong><em>7-5 Stack depth for quicksort</em></strong>
 
-[答案](clrs-sup-3-s-7-5.md#b0) · [手册](clrs-sup-2-s-7-5.md#b0)
+[Solution](clrs-sup-3-s-7-5.md#b0) · [Manual](clrs-sup-2-s-7-5.md#b0)
 
 <a id="b39"></a>
 

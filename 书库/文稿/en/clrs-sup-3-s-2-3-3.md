@@ -2,6 +2,8 @@
 
 Source pages 14–15 · [中文](../zh/clrs-sup-3-s-2-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-2-3.md#b55)
+
 <a id="b0"></a>
 
 > <strong>Loop invariant:</strong> At the start of each iteration of the <strong>while</strong> loop of lines 12–18, the subarray A\[p: k − 1\] contains the i + j smallest elements of L\[0: n<sub>L</sub> − 1\] and R\[0: n<sub>R</sub> − 1\], in sorted order. Moreover, L\[i\] and R\[j\] are the smallest elements of their arrays that have not been copied back into A.

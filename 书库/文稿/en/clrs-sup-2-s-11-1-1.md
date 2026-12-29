@@ -2,6 +2,8 @@
 
 Source page 260 · [中文](../zh/clrs-sup-2-s-11-1-1.md) · [目录](../目录.md)
 
+[Question](clrs-11-1.md#b10)
+
 <a id="b0"></a>
 
 The obvious way is to scan the entire table from m down to 1, looking for a `non-NIL` entry. Finding the maximum element takes Θ(m) time in the worst case.

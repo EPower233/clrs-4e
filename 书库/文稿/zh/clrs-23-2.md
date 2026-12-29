@@ -2,6 +2,8 @@
 
 原版第 849–858 页 · [English](../en/clrs-23-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-23-3.md#b0) · [手册](clrs-sup-2-l-23-3.md#b0)
+
 参校 · 中文第 3 版 · 25.2 Floyd-Warshall算法 · 第 418 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@ Floyd-Warshall 算法基于以下观察。将 <em>G</em> 的顶点编号为 <em>
 
 <a id="b4"></a>
 
-![Figure 23.3 Optimal substructure used by the Floyd-Warshall algorithm. Path p is a shor…](../../assets/clrs/i12942.jpg)
+![23.3 · 在顶点 k 处分解最短路径](../../assets/art4/i12942-zh.svg)
 
 <a id="b5"></a>
 
@@ -145,7 +147,7 @@ $$
 
 <a id="b31"></a>
 
-![有向图，顶点 1 至 4](../../assets/cfig/graph-120.png)$T^{(0)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(1)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(2)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{bmatrix}$$T^{(3)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{bmatrix}$$T^{(4)}=\begin{bmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$
+![23.5 · 用于计算传递闭包的有向图](../../assets/art4/graph-120-zh.svg)$T^{(0)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(1)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(2)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{bmatrix}$$T^{(3)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{bmatrix}$$T^{(4)}=\begin{bmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$
 
 <a id="b32"></a>
 

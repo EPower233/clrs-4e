@@ -2,6 +2,8 @@
 
 原版第 91–103 页 · [English](../en/clrs-3-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-3-3.md#b0) · [手册](clrs-sup-2-l-3-3.md#b0)
+
 参校 · 中文第 3 版 · 3.1 渐近记号 · 第 39 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@
 
 <a id="b1"></a>
 
-![Figure 3.2 Graphic examples of the O, Ω, and Θ notations. In each part, the value of n0…](../../assets/clrs/i2178.jpg)
+![图 3.2 · 渐近上界、下界与紧确界](../../assets/art4/i2178-zh.svg)
 
 <a id="b2"></a>
 

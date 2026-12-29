@@ -34,97 +34,49 @@ Operations on a dynamic set can be grouped into two categories: <strong><em>quer
 
 SEARCH(<em>S</em>, <em>k</em>)
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a><a id="b10"></a>
 
-A query that, given a set <em>S</em> and a key value <em>k</em>, returns a pointer <em>x</em> to
-
-<a id="b9"></a>
-
-an element in <em>S</em> such that <em>x</em><em>.</em><em>key</em> = <em>k</em>, or NIL if no such element
-
-<a id="b10"></a>
-
-belongs to <em>S</em>.
+A query that, given a set <em>S</em> and a key value <em>k</em>, returns a pointer <em>x</em> to an element in <em>S</em> such that <em>x</em><em>.</em><em>key</em> = <em>k</em>, or NIL if no such element belongs to <em>S</em>.
 
 <a id="b11"></a>
 
 INSERT(<em>S</em>, <em>x</em>)
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a><a id="b14"></a>
 
-A modifying operation that adds the element pointed to by <em>x</em> to the
-
-<a id="b13"></a>
-
-set <em>S</em>. We usually assume that any attributes in element <em>x</em> needed by
-
-<a id="b14"></a>
-
-the set implementation have already been initialized.
+A modifying operation that adds the element pointed to by <em>x</em> to the set <em>S</em>. We usually assume that any attributes in element <em>x</em> needed by the set implementation have already been initialized.
 
 <a id="b15"></a>
 
 DELETE(<em>S</em>, <em>x</em>)
 
-<a id="b16"></a>
+<a id="b16"></a><a id="b17"></a><a id="b18"></a>
 
-A modifying operation that, given a pointer <em>x</em> to an element in the
-
-<a id="b17"></a>
-
-set <em>S</em>, removes <em>x</em> from <em>S</em>. (Note that this operation takes a pointer to
-
-<a id="b18"></a>
-
-an element <em>x</em>, not a key value.)
+A modifying operation that, given a pointer <em>x</em> to an element in the set <em>S</em>, removes <em>x</em> from <em>S</em>. (Note that this operation takes a pointer to an element <em>x</em>, not a key value.)
 
 <a id="b19"></a>
 
 MINIMUM(<em>S</em>) and MAXIMUM(<em>S</em>)
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a><a id="b22"></a>
 
-Queries on a totally ordered set <em>S</em> that return a pointer to the
-
-<a id="b21"></a>
-
-element of <em>S</em> with the smallest (for MINIMUM) or largest (for
-
-<a id="b22"></a>
-
-MAXIMUM) key.
+Queries on a totally ordered set <em>S</em> that return a pointer to the element of <em>S</em> with the smallest (for MINIMUM) or largest (for MAXIMUM) key.
 
 <a id="b23"></a>
 
 SUCCESSOR(<em>S</em>, <em>x</em>)
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a><a id="b26"></a>
 
-A query that, given an element <em>x</em> whose key is from a totally ordered
-
-<a id="b25"></a>
-
-set <em>S</em>, returns a pointer to the next larger element in <em>S</em>, or NIL if <em>x</em> is
-
-<a id="b26"></a>
-
-the maximum element.
+A query that, given an element <em>x</em> whose key is from a totally ordered set <em>S</em>, returns a pointer to the next larger element in <em>S</em>, or NIL if <em>x</em> is the maximum element.
 
 <a id="b27"></a>
 
 PREDECESSOR(<em>S</em>, <em>x</em>)
 
-<a id="b28"></a>
+<a id="b28"></a><a id="b29"></a><a id="b30"></a>
 
-A query that, given an element <em>x</em> whose key is from a totally ordered
-
-<a id="b29"></a>
-
-set <em>S</em>, returns a pointer to the next smaller element in <em>S</em>, or NIL if <em>x</em>
-
-<a id="b30"></a>
-
-is the minimum element.
+A query that, given an element <em>x</em> whose key is from a totally ordered set <em>S</em>, returns a pointer to the next smaller element in <em>S</em>, or NIL if <em>x</em> is the minimum element.
 
 <a id="b31"></a>
 

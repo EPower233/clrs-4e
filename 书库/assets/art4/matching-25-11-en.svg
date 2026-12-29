@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="606" viewBox="0 0 296 606" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 25.11 · Final equality subgraph and maximum-weight matching</title>
+<desc id="desc">Figure 25.11 The final matching, shown for the equality subgraph G_{h} with blue edges and blue entries in the matrix. The weights of the edges in the matching sum to 65, which is the maximum for any matching in the original complete bipartite graph G, as well as the sum of all the final feasible vertex labels.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<text class="math" x="148" y="35.9" text-anchor="middle" font-size="23" fill="var(--ink)">G<tspan dy="5.52" font-size="16.56" font-style="normal">h</tspan><tspan dy="-5.52">​</tspan></text>
+<path d="M61.39 81.66C107.75 94.07 197 178.51 237 205.05" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57.28 89.15C92.7 121.54 212.25 231.32 241.16 269.63" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.84 160.37C83.75 198.68 211.79 300.66 241.03 338.73" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.83 229.37C83.72 267.71 212.28 438.29 241.17 476.63" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.08 289.67C106.4 304.7 192.4 325.25 235.68 345.4" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.19 336.1C66.68 291.02 216.08 132.37 242.2 92.1" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.87 340.41C91.18 306.85 212.25 198.68 241.16 160.37" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.74 356.04C105.5 363.54 189.66 355.76 234.02 353.8" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.33 363.89C96.35 392.77 189.6 401.3 234.92 416.33" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.58 483.99C104.55 465.39 189.6 442.7 234.92 427.67" fill="none" stroke="var(--sub)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.19 93.9C66.68 138.98 217.92 365.48 242.71 406.58" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.19 93.9C66.68 138.98 217.92 365.48 242.71 406.58" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.25 153.74C103.59 174.37 192.41 255.63 235.75 276.26" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.25 153.74C103.59 174.37 192.41 255.63 235.75 276.26" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 205.05C99 178.51 194.57 109.53 236.34 85.87" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 205.05C99 178.51 194.57 109.53 236.34 85.87" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 274.05C99 247.51 192.41 174.37 235.75 153.74" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 274.05C99 247.51 192.41 174.37 235.75 153.74" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.17 347.6C106.95 333.18 197 251.49 237 224.95" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.17 347.6C106.95 333.18 197 251.49 237 224.95" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.08 416.33C106.4 401.3 195.09 385.91 236.42 362.01" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.08 416.33C106.4 401.3 195.09 385.91 236.42 362.01" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.94 492.44C106.2 495.98 189.6 491 234 491" fill="none" stroke="#5fc2ec" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.94 492.44C106.2 495.98 189.6 491 234 491" fill="none" stroke="var(--blue)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="77" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="82.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="146" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="151.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="215" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="220.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="284" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="289.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="353" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="358.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="422" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="427.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="44" cy="491" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="43" y="496.3" text-anchor="middle" font-size="21" fill="var(--ink)">l<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="77" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="82.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">1</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="146" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="151.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">2</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="215" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="220.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">3</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="284" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="289.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">4</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="353" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="358.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">5</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="422" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="427.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">6</tspan><tspan dy="-5.04">​</tspan></text>
+<circle cx="252" cy="491" r="18" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.65"/>
+<text class="math" x="251" y="496.3" text-anchor="middle" font-size="21" fill="var(--ink)">r<tspan dy="5.04" font-size="15.12" font-style="normal">7</tspan><tspan dy="-5.04">​</tspan></text>
+<text class="math" x="44" y="542.9" text-anchor="middle" font-size="23" fill="var(--sub)">L</text>
+<text class="math" x="252" y="542.9" text-anchor="middle" font-size="23" fill="var(--sub)">R</text>
+<text x="148" y="584.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

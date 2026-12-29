@@ -2,6 +2,8 @@
 
 原版第 661 页 · [English](../en/clrs-sup-2-s-25-1.md) · [目录](../目录.md)
 
+[原题](clrs-25-problems.md#b0)
+
 <a id="b0"></a>
 
 (c) 问的解答。

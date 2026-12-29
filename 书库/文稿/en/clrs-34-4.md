@@ -228,7 +228,7 @@ Satisfiability of boolean formulas in 3-conjunctive normal form is NP-complete.
 
 <a id="b49"></a>
 
-![Figure 34.11 The tree corresponding to the formula ϕ = ((x1 →x2)∨¬((¬x1 ↔ x3)∨x4))∧¬x2.](../../assets/clrs/i19610.jpg)
+![Figure 34.11  Boolean formula tree](../../assets/art4/i19610-en.svg)
 
 <a id="b50"></a>
 

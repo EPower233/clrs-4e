@@ -26,7 +26,7 @@ RSA 公钥密码体制所依据的是，寻找大素数相当容易，而将两�
 
 <a id="b5"></a>
 
-![Figure 31.5 Encryption in a public key system. Bob encrypts the message M using Alice’s…](../../assets/clrs/i17580.jpg)
+![图 31.5　公钥系统中的加密](../../assets/art4/i17580-zh.svg)
 
 <a id="b6"></a>
 
@@ -66,7 +66,7 @@ $$
 
 <a id="b13"></a>
 
-![Figure 31.6 Digital signatures in a public-key system. Alice signs the message M′ by ap…](../../assets/clrs/i17589.jpg)
+![图 31.6　公钥系统中的数字签名](../../assets/art4/i17589-zh.svg)
 
 <a id="b14"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 371–380 · [中文](../zh/clrs-11-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-3.md#b0) · [Manual](clrs-sup-2-l-11-3.md#b0)
+
 参校 · 中文第 3 版 · 11.2 散列表 · 第 157 页
 
 <a id="b0"></a>
@@ -36,7 +38,7 @@ Of course, the ideal solution is to avoid collisions altogether. We might try to
 
 <a id="b7"></a>
 
-![Figure 11.2 Using a hash function h to map keys to hash-table slots. Because keys k2 an…](../../assets/clrs/i6424.jpg)
+![Figure 11.2 · A collision in a hash table](../../assets/art4/i6424-en.svg)
 
 <a id="b8"></a>
 
@@ -64,7 +66,7 @@ Independent uniform hashing is an ideal theoretical abstraction, but it is not s
 
 <a id="b14"></a>
 
-![Figure 11.3 Collision resolution by chaining. Each nonempty hash-table slot Tj points…](../../assets/clrs/i6428.jpg)
+![Figure 11.3 · Resolving collisions by chaining](../../assets/art4/i6428-en.svg)
 
 <a id="b15"></a>
 
@@ -247,7 +249,7 @@ The analysis in the preceding two theorems depends only on two essential propert
 
 <strong>11.2-1</strong> You use a hash function <em>h</em> to hash <em>n</em> distinct keys into an array <em>T</em> of length <em>m</em>. Assuming independent uniform hashing, what is the expected number of collisions? More precisely, what is the expected cardinality of {{<em>k</em><sub>1</sub>, <em>k</em><sub>2</sub>} : <em>k</em><sub>1</sub> ≠ <em>k</em><sub>2</sub> and <em>h</em>(<em>k</em><sub>1</sub>) = <em>h</em>(<em>k</em><sub>2</sub>)}?
 
-[答案](clrs-sup-3-s-11-2-1.md#b0) · [手册](clrs-sup-2-s-11-2-1.md#b0)
+[Solution](clrs-sup-3-s-11-2-1.md#b0) · [Manual](clrs-sup-2-s-11-2-1.md#b0)
 
 <a id="b56"></a>
 
@@ -257,22 +259,22 @@ The analysis in the preceding two theorems depends only on two essential propert
 
 <strong>11.2-3</strong> Professor Marley hypothesizes that he can obtain substantial performance gains by modifying the chaining scheme to keep each list in sorted order. How does the professor’s modification affect the running time for successful searches, unsuccessful searches, insertions, and deletions?
 
-[答案](clrs-sup-3-s-11-2-3.md#b0) · [手册](clrs-sup-2-s-11-2-3.md#b0)
+[Solution](clrs-sup-3-s-11-2-3.md#b0) · [Manual](clrs-sup-2-s-11-2-3.md#b0)
 
 <a id="b58"></a>
 
 <strong>11.2-4</strong> Suggest how to allocate and deallocate storage for elements within the hash table itself by creating a “free list”: a linked list of all the unused slots. Assume that one slot can store a flag and either one element plus a pointer or two pointers. All dictionary and free-list operations should run in <em>O</em>(1) expected time. Does the free list need to be doubly linked, or does a singly linked free list suffice?
 
-[答案](clrs-sup-3-s-11-2-4.md#b0) · [手册](clrs-sup-2-s-11-2-4.md#b0)
+[Solution](clrs-sup-3-s-11-2-4.md#b0) · [Manual](clrs-sup-2-s-11-2-4.md#b0)
 
 <a id="b59"></a>
 
 <strong>11.2-5</strong> You need to store a set of <em>n</em> keys in a hash table of size <em>m</em>. Show that if the keys are drawn from a universe <em>U</em> with |<em>U</em>| &gt; (<em>n</em> − 1)<em>m</em>, then <em>U</em> has a subset of size <em>n</em> consisting of keys that all hash to the same slot, so that the worst-case searching time for hashing with chaining is Θ(<em>n</em>).
 
-[答案](clrs-sup-3-s-11-2-5.md#b0) · [手册](clrs-sup-2-s-11-2-5.md#b0)
+[Solution](clrs-sup-3-s-11-2-5.md#b0) · [Manual](clrs-sup-2-s-11-2-5.md#b0)
 
 <a id="b60"></a>
 
 <strong>11.2-6</strong> You have stored <em>n</em> keys in a hash table of size <em>m</em>, with collisions resolved by chaining, and you know the length of each chain, including the length <em>L</em> of the longest chain. Describe a procedure that selects a key uniformly at random from among the keys in the hash table and returns it in expected time <em>O</em>(<em>L</em> · (1 + 1/<em>α</em>)).
 
-[答案](clrs-sup-3-s-11-2-6.md#b0) · [手册](clrs-sup-2-s-11-2-6.md#b0)
+[Solution](clrs-sup-3-s-11-2-6.md#b0) · [Manual](clrs-sup-2-s-11-2-6.md#b0)

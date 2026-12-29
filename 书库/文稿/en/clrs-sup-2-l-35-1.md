@@ -2,6 +2,8 @@
 
 Source pages 718–719 · [中文](../zh/clrs-sup-2-l-35-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-35.md#b0)
+
 <a id="b0"></a>
 
 What to do about the optimization versions of NP-complete problems? We cannot just give up, because some of them are too important to ignore.

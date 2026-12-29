@@ -2,6 +2,8 @@
 
 Source page 399 · [中文](../zh/clrs-sup-3-s-32-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-32-2.md#b30)
+
 <a id="b0"></a>
 
 If files A and B are the same, then obviously A(x) = B(x). So now suppose that the files differ, but that A(x) = B(x) or, equivalently,

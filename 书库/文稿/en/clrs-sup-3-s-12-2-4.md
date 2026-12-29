@@ -2,6 +2,8 @@
 
 Source page 154 · [中文](../zh/clrs-sup-3-s-12-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-12-2.md#b33)
+
 <a id="b0"></a>
 
 Search for 3 in this binary search tree:

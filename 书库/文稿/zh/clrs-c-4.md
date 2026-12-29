@@ -18,7 +18,7 @@
 
 <a id="b3"></a>
 
-![Figure C.1 A geometric distribution with probability p = 1/3 of success and a probabili…](../../assets/clrs/i21982.jpg)
+![图 C.1  几何分布](../../assets/art4/i21982-zh.svg)
 
 <a id="b4"></a>
 
@@ -102,7 +102,7 @@ $$
 
 <a id="b21"></a>
 
-![Figure C.2 The binomial distribution b(k; 15, 1/3) resulting from n = 15 Bernoulli tria…](../../assets/clrs/i21996.jpg)
+![图 C.2  二项分布](../../assets/art4/i21996-zh.svg)
 
 <a id="b22"></a>
 

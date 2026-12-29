@@ -18,7 +18,7 @@
 
 <a id="b3"></a>
 
-![Figure B.2 Directed and undirected graphs. (a) A directed graph G = (V, E), where V = {…](../../assets/clrs/i21406.jpg)
+![图 B.2  有向图、无向图和诱导子图](../../assets/art4/i21406-zh.svg)
 
 <a id="b4"></a>
 
@@ -76,7 +76,7 @@ $$
 
 <a id="b17"></a>
 
-![Figure B.3 (a) A pair of isomorphic graphs. The vertices of the top graph are mapped to…](../../assets/clrs/i21433.jpg)
+![图 B.3  图的同构](../../assets/art4/i21433-zh.svg)
 
 <a id="b18"></a>
 

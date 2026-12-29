@@ -2,6 +2,8 @@
 
 Source pages 330–334 · [中文](../zh/clrs-sup-2-l-14-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-14-4.md#b0)
+
 <a id="b0"></a>
 
 > \[The textbook has the section on elements of dynamic programming next, but these lecture notes reserve that section for the end of the chapter so that it may refer to two more examples of dynamic programming.\]

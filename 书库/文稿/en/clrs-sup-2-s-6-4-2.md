@@ -2,6 +2,8 @@
 
 Source pages 142–143 · [中文](../zh/clrs-sup-2-s-6-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-6-4.md#b8)
+
 <a id="b0"></a>
 
 <strong>Initialization:</strong> Prior to the first iteration, i = n. The subarray A\[1: i\] is the entire array, which is a heap from having already called `BUILD-MAX-HEAP`, and the subarray A\[i + 1: n\] is empty.

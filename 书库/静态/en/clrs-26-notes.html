@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter notes · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-26-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-26-notes"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-26-notes">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-26-notes.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 26 · Parallel Algorithms</h2><a href="clrs-26.html">26 Parallel Algorithms</a>
+<a href="clrs-26-1.html">26.1 The basics of fork-join parallelism</a>
+<a href="clrs-26-2.html">26.2 Parallel matrix multiplication</a>
+<a href="clrs-26-3.html">26.3 Parallel merge sort</a>
+<a href="clrs-26-problems.html">Problems</a>
+<a href="clrs-26-notes.html" aria-current="page">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-26-notes">← Interactive reader</a>
+<div class="meta">Chapter 26 · Parallel Algorithms · Original pages 1023–1024</div>
+<h1>Chapter notes</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Parallel computers and algorithmic models for parallel programming have been around in various forms for years. Prior editions of this book included material on sorting networks and the PRAM (Parallel Random-Access Machine) model. The data-parallel model <span class="math">[58, 217]</span> is another popular algorithmic programming model, which features operations on vectors and matrices as primitives. The notion of sequential consistency is due to Lamport <a href="clrs-bibliography-251.html#b24">[275]</a>.</p><a class="pair" href="../zh/clrs-26-notes.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">Graham <a href="clrs-bibliography-151.html#b46">[197]</a> and Brent <a href="clrs-bibliography-51.html#b20">[71]</a> showed that there exist schedulers achieving the bound of <a href="clrs-26-1.html#b55">Theorem 26.1</a>. Eager, Zahorjan, and Lazowska <a href="clrs-bibliography-101.html#b28">[129]</a> showed that any greedy scheduler achieves this bound and proposed the methodology of using work and span (although not by those names) to analyze parallel algorithms. Blelloch <a href="clrs-bibliography-51.html#b6">[57]</a> developed an algorithmic programming model based on work and span (which he called “depth”) for data-parallel programming. Blumofe and Leiserson <a href="clrs-bibliography-51.html#b12">[63]</a> gave a distributed scheduling algorithm for task-parallel computations based on randomized “work-stealing” and showed that it achieves the bound <span class="math"><em>E</em>[<em>T</em><sub><em>P</em></sub>] ≤ <em>T</em><sub>1</sub>/<em>P</em> + <em>O</em>(<em>T</em><sub>∞</sub>)</span>. Arora, Blumofe, and Plaxton <a href="clrs-bibliography.html#b19">[20]</a> and Blelloch, Gibbons, and Matias <a href="clrs-bibliography-51.html#b10">[61]</a> also provided provably good algorithms for scheduling task-parallel computations. The recent literature contains many algorithms and strategies for scheduling parallel programs.</p><a class="pair" href="../zh/clrs-26-notes.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">The parallel pseudocode and programming model were influenced by Cilk <span class="math">[290, 291, 383, 396]</span>. The open-source project OpenCilk (www.opencilk.org) provides Cilk programming as an extension to the C and C<span class="math">++</span> programming languages. All of the parallel algorithms in this chapter can be coded straightforwardly in Cilk.</p><a class="pair" href="../zh/clrs-26-notes.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">Concerns about nondeterministic parallel programs were expressed by Lee <a href="clrs-bibliography-251.html#b30">[281]</a> and Bocchino, Adve, Adve, and Snir <a href="clrs-bibliography-51.html#b13">[64]</a>. The algorithms literature contains many algorithmic strategies (see, for example, <span class="math">[60, 85, 118, 140, 160, 282, 283, 412, 461]</span>) for detecting races and extending the fork-join model to avoid or safely embrace various kinds of nondeterminism. Blelloch, Fineman, Gibbons, and Shun <a href="clrs-bibliography-51.html#b8">[59]</a> showed that deterministic parallel algorithms can often be as fast as, or even faster than, their nondeterministic counterparts.</p><a class="pair" href="../zh/clrs-26-notes.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">Several of the parallel algorithms in this chapter appeared in unpublished lecture notes by C. E. Leiserson and H. Prokop and were originally implemented in Cilk. The parallel merge-sorting algorithm was inspired by an algorithm due to Akl <a href="clrs-bibliography.html#b11">[12]</a>.</p><a class="pair" href="../zh/clrs-26-notes.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-26-1.html#b18" title="Source p. 975"><sup>1</sup></a> In mathematics, a projection is an idempotent function, that is, a function <span class="math"><em>f</em></span> such that <span class="math"><em>f</em></span> ○ <span class="math"><em>f</em> = <em>f</em></span>. In this case, the function <span class="math"><em>f</em></span> maps the set <span class="math">𝒫</span> of fork-join programs to the set <span class="math">𝒫<sub><em>S</em></sub> ⊂ 𝒫</span> of serial programs, which are themselves fork-join programs with no parallelism. For a fork-join program <span class="math"><em>x</em> ∈ 𝒫</span>, since we have <span class="math"><em>f</em> (<em>f</em> (<em>x</em>)) = <em>f</em> (<em>x</em>)</span>, the serial projection, as we have defined it, is indeed a mathematical projection.</aside><a class="pair" href="../zh/clrs-26-notes.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-2"><aside class="cell"><a href="clrs-26-1.html#b25" title="Source p. 976"><sup>2</sup></a> Also called a <strong><em>computation dag</em></strong> in the literature.</aside><a class="pair" href="../zh/clrs-26-notes.html#b6" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-26-problems.html" rel="prev"><small>← Previous</small>Problems</a><a href="clrs-27.html" rel="next"><small>Next →</small>27 Online Algorithms</a></nav>
+<footer><a href="../index.html#clrs-26-notes">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

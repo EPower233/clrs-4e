@@ -2,6 +2,8 @@
 
 原版第 736–746 页 · [English](../en/clrs-20-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-20-3.md#b0) · [手册](clrs-sup-2-l-20-3.md#b0)
+
 参校 · 中文第 3 版 · 22.3 深度优先搜索 · 第 363 页
 
 <a id="b0"></a>
@@ -251,7 +253,7 @@ DFS 算法掌握的信息足以让它在遇到某些边时就确定其类型。�
 
 <a id="b55"></a>
 
-![Figure 20.6 A directed graph for use in Exercises 20.3-2 and 20.5-2.](../../assets/clrs/i11412.jpg)
+![20.6 · 练习用有向图](../../assets/art4/i11412-zh.svg)
 
 <a id="b56"></a>
 

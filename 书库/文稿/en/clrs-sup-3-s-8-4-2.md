@@ -2,6 +2,8 @@
 
 Source page 103 · [中文](../zh/clrs-sup-3-s-8-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-8-4.md#b21)
+
 <a id="b0"></a>
 
 The worst-case running time for the bucket-sort algorithm occurs when the assumption of uniformly distributed input does not hold. If, for example, all the input ends up in the first bucket, then in the insertion sort phase it needs to sort all the input, which takes Θ(n<sup>2</sup>) time in the worst case.

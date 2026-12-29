@@ -2,6 +2,8 @@
 
 原版第 161 页 · [English](../en/clrs-sup-2-s-7-2-1.md) · [目录](../目录.md)
 
+[原题](clrs-7-2.md#b26)
+
 <a id="b0"></a>
 
 为证明 T(n) = O(n<sup>2</sup>)，用 c 表示 Θ(n) 项中隐含的常数。猜测 T(n) ≤ dn<sup>2</sup>，其中 d 为待选取的常数。有

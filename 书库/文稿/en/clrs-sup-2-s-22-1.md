@@ -2,6 +2,8 @@
 
 Source pages 572–573 · [中文](../zh/clrs-sup-2-s-22-1.md) · [目录](../目录.md)
 
+[Question](clrs-22-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Assume for the purpose contradiction that G<sub>f</sub> is not acyclic; thus G<sub>f</sub> has a cycle. A cycle must have at least one edge (u, v) in which u has higher index than v. This edge is not in E<sub>f</sub> (by the definition of E<sub>f</sub>), in contradition to the assumption that G<sub>f</sub> has a cycle. Thus G<sub>f</sub> is acyclic.

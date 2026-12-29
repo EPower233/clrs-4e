@@ -2,6 +2,8 @@
 
 Source page 267 · [中文](../zh/clrs-sup-3-s-19-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-19-3.md#b24)
+
 <a id="b0"></a>
 
 You need to find a sequence of m operations on n elements that takes Ω(m lg n) time. Let n be a power of 2. Start with n `MAKE-SET` operations to create singleton sets {x<sub>1</sub>}, {x<sub>2</sub>}, …, {x<sub>n</sub>}. Next, perform the n − 1 `UNION` operations shown below to create a single set whose tree has depth lg n.

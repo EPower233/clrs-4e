@@ -2,6 +2,8 @@
 
 Source pages 297–302 · [中文](../zh/clrs-sup-1-l-30-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-30-2.md#b0)
+
 <a id="b0"></a>
 
 ### Complex roots of unity
@@ -118,16 +120,10 @@ For any integer n ≥ 1 and nonzero integer k not divisible by n, $\sum_{j=0}^{n
 
 <strong><em>Proof</em></strong> The summation formula for a geometric series applies to complex numbers as well as to reals ⇒
 
-<a id="b27"></a>
+<a id="b27"></a><a id="b28"></a>
 
 $$
-\begin{aligned}\sum_{j=0}^{n-1}\left(\omega_n^k\right)^j&=\frac{(\omega_n^k)^n-1}{\omega_n^k-1}\\&=\frac{(\omega_n^n)^k-1}{\omega_n^k-1}\\&=\frac{(1)^k-1}{\omega_n^k-1}\end{aligned}
-$$
-
-<a id="b28"></a>
-
-$$
-= 0.
+\begin{aligned}\sum_{j=0}^{n-1}\left(\omega_n^k\right)^j&=\frac{(\omega_n^k)^n-1}{\omega_n^k-1}\\&=\frac{(\omega_n^n)^k-1}{\omega_n^k-1}\\&=\frac{(1)^k-1}{\omega_n^k-1}\\&= 0.\end{aligned}
 $$
 
 <a id="b29"></a>

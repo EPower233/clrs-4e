@@ -2,6 +2,8 @@
 
 Source page 56 · [中文](../zh/clrs-sup-2-s-3-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-3-2.md#b91)
+
 <a id="b0"></a>
 
 First, let’s clarify what the function max {f(n), g(n)} is. Let’s define the function h(n) = max {f(n), g(n)}. Then

@@ -2,6 +2,8 @@
 
 Source pages 897–902 · [中文](../zh/clrs-24-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-24-4.md#b0) · [Manual](clrs-sup-2-l-24-4.md#b0)
+
 参校 · 中文第 3 版 · 26.3 最大二分匹配 · 第 442 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@ The problem of finding a maximum matching in a bipartite graph has many practica
 
 <a id="b4"></a>
 
-![Figure 24.8 A bipartite graph G = (V, E) with vertex partition V = L ∪ R. (a) A matchin…](../../assets/clrs/i13561.jpg)
+![Figure 24.8 · Bipartite matching and maximum flow](../../assets/art4/i13561-en.svg)
 
 <a id="b5"></a>
 
@@ -142,10 +144,10 @@ Thus, to find a maximum matching in a bipartite undirected graph <em>G</em>, cre
 
 <strong>24.3-2</strong> Prove [Theorem 24.10](clrs-24-3.md#b22). Use induction on the number of iterations of the Ford-Fulkerson method.
 
-[答案](clrs-sup-3-s-24-3-2.md#b0) · [手册](clrs-sup-2-s-24-3-2.md#b0)
+[Solution](clrs-sup-3-s-24-3-2.md#b0) · [Manual](clrs-sup-2-s-24-3-2.md#b0)
 
 <a id="b33"></a>
 
 <strong>24.3-3</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a bipartite graph with vertex partition <em>V</em> = <em>L</em> ∪ <em>R</em>, and let <em>G</em>′ be its corresponding flow network. Give a good upper bound on the length of any augmenting path found in <em>G</em>′ during the execution of FORD-FULKERSON.
 
-[答案](clrs-sup-3-s-24-3-3.md#b0) · [手册](clrs-sup-2-s-24-3-3.md#b0)
+[Solution](clrs-sup-3-s-24-3-3.md#b0) · [Manual](clrs-sup-2-s-24-3-3.md#b0)

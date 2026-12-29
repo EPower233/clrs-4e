@@ -6,7 +6,7 @@ Source pages 1015–1023 · [中文](../zh/clrs-26-problems.md) · [目录](../�
 
 <strong><em>26-1 Implementing parallel loops using recursive spawning</em></strong>
 
-[答案](clrs-sup-3-s-26-1.md#b0) · [手册](clrs-sup-2-s-26-1.md#b0)
+[Solution](clrs-sup-3-s-26-1.md#b0) · [Manual](clrs-sup-2-s-26-1.md#b0)
 
 <a id="b1"></a>
 
@@ -59,7 +59,7 @@ ADD-SUBARRAY (A, B, C, i, j)
 
 <strong><em>26-2 Avoiding a temporary matrix in recursive matrix multiplication</em></strong>
 
-[答案](clrs-sup-3-s-26-2.md#b0) · [手册](clrs-sup-2-s-26-2.md#b0)
+[Solution](clrs-sup-3-s-26-2.md#b0) · [Manual](clrs-sup-2-s-26-2.md#b0)
 
 <a id="b10"></a>
 
@@ -105,7 +105,7 @@ Before attempting this problem, it may be helpful to read [Chapter 28](clrs-28.m
 
 <strong><em>26-4 Parallel reductions and scan (prefix) computations</em></strong>
 
-[答案](clrs-sup-3-s-26-4.md#b0) · [手册](clrs-sup-2-s-26-4.md#b0)
+[Solution](clrs-sup-3-s-26-4.md#b0) · [Manual](clrs-sup-2-s-26-4.md#b0)
 
 <a id="b21"></a>
 
@@ -279,7 +279,7 @@ P-SCAN-DOWN (v, x, t, y, i, j)
 
 <strong><em>26-5 Parallelizing a simple stencil calculation</em></strong>
 
-[答案](clrs-sup-3-s-26-5.md#b0) · [手册](clrs-sup-2-s-26-5.md#b0)
+[Solution](clrs-sup-3-s-26-5.md#b0) · [Manual](clrs-sup-2-s-26-5.md#b0)
 
 <a id="b47"></a>
 

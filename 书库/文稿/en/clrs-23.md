@@ -2,6 +2,8 @@
 
 Source pages 838–841 · [中文](../zh/clrs-23.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-23-1.md#b0) · [Manual](clrs-sup-2-l-23-1.md#b0)
+
 参校 · 中文第 3 版 · 第25章 所有结点对的最短路径问题 · 第 413 页
 
 <a id="b0"></a>

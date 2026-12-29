@@ -2,6 +2,8 @@
 
 Source pages 77–79 · [中文](../zh/clrs-sup-2-l-4-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-4-5.md#b0)
+
 <a id="b0"></a>
 
 Used for many divide-and-conquer <strong><em>master recurrences</em></strong> of the form

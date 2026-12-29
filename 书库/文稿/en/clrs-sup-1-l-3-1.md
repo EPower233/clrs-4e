@@ -2,6 +2,8 @@
 
 Source page 30 · [中文](../zh/clrs-sup-1-l-3-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-3.md#b0)
+
 <a id="b0"></a>
 
 - A way to describe behavior of functions <em>in the limit</em>. We’re studying <strong><em>asymptotic</em></strong> efficiency.

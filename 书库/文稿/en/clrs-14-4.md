@@ -2,6 +2,8 @@
 
 Source pages 521–529 · [中文](../zh/clrs-14-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-14-4.md#b0) · [Manual](clrs-sup-2-l-14-4.md#b0)
+
 参校 · 中文第 3 版 · 15.4 最长公共子序列 · 第 236 页
 
 <a id="b0"></a>
@@ -186,31 +188,31 @@ You can, however, reduce the asymptotic space requirements for LCS-LENGTH, since
 
 <strong>14.4-1</strong> Determine an LCS of 〈1, 0, 0, 1, 0, 1, 0, 1〉 and 〈0, 1, 0, 1, 1, 0, 1, 1, 0〉.
 
-[答案](clrs-sup-3-s-14-4-1.md#b0) · [手册](clrs-sup-2-s-14-4-1.md#b0)
+[Solution](clrs-sup-3-s-14-4-1.md#b0) · [Manual](clrs-sup-2-s-14-4-1.md#b0)
 
 <a id="b38"></a>
 
 <strong>14.4-2</strong> Give pseudocode to reconstruct an LCS from the completed <em>c</em> table and the original sequences <em>X</em> = 〈<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, …, <em>x</em><sub><em>m</em></sub>〉 and <em>Y</em> = 〈<em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, …, <em>y</em><sub><em>n</em></sub>〉 in <em>O</em>(<em>m</em> + <em>n</em>) time, without using the <em>b</em> table.
 
-[答案](clrs-sup-3-s-14-4-2.md#b0) · [手册](clrs-sup-2-s-14-4-2.md#b0)
+[Solution](clrs-sup-3-s-14-4-2.md#b0) · [Manual](clrs-sup-2-s-14-4-2.md#b0)
 
 <a id="b39"></a>
 
 <strong>14.4-3</strong> Give a memoized version of LCS-LENGTH that runs in <em>O</em>(<em>mn</em>) time.
 
-[答案](clrs-sup-3-s-14-4-3.md#b0) · [手册](clrs-sup-2-s-14-4-3.md#b0)
+[Solution](clrs-sup-3-s-14-4-3.md#b0) · [Manual](clrs-sup-2-s-14-4-3.md#b0)
 
 <a id="b40"></a>
 
 <strong>14.4-4</strong> Show how to compute the length of an LCS using only 2 · min {<em>m</em>, <em>n</em>} entries in the <em>c</em> table plus <em>O</em>(1) additional space. Then show how to do the same thing, but using min {<em>m</em>, <em>n</em>} entries plus <em>O</em>(1) additional space.
 
-[答案](clrs-sup-3-s-14-4-4.md#b0) · [手册](clrs-sup-2-s-14-4-4.md#b0)
+[Solution](clrs-sup-3-s-14-4-4.md#b0) · [Manual](clrs-sup-2-s-14-4-4.md#b0)
 
 <a id="b41"></a>
 
 <strong>14.4-5</strong> Give an <em>O</em>(<em>n</em><sup>2</sup>)-time algorithm to find the longest monotonically increasing subsequence of a sequence of <em>n</em> numbers.
 
-[答案](clrs-sup-3-s-14-4-5.md#b0) · [手册](clrs-sup-2-s-14-4-5.md#b0)
+[Solution](clrs-sup-3-s-14-4-5.md#b0) · [Manual](clrs-sup-2-s-14-4-5.md#b0)
 
 <a id="b42"></a>
 

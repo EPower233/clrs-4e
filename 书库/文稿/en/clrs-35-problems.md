@@ -70,7 +70,7 @@ Show how to generalize the greedy set-covering heuristic in a natural manner to 
 
 <strong><em>35-4 Maximum matching</em></strong>
 
-[答案](clrs-sup-3-s-35-4.md#b0) · [手册](clrs-sup-2-s-35-4.md#b0)
+[Solution](clrs-sup-3-s-35-4.md#b0) · [Manual](clrs-sup-2-s-35-4.md#b0)
 
 <a id="b17"></a>
 

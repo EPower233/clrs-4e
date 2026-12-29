@@ -2,6 +2,8 @@
 
 Source pages 110–112 · [中文](../zh/clrs-sup-3-s-8-4.md) · [目录](../目录.md)
 
+[Question](clrs-8-problems.md#b22)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Compare each red jug with each blue jug. Since there are n red jugs and n blue jugs, that will take Θ(n<sup>2</sup>) comparisons in the worst case.

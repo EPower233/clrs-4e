@@ -2,6 +2,8 @@
 
 原版第 270–278 页 · [English](../en/clrs-sup-1-l-25-1.md) · [目录](../目录.md)
 
+[教材](clrs-25-1.md#b0)
+
 <a id="b0"></a>
 
 [第 24.3 节](clrs-24-3.md)用最大流求二分图的最大匹配。这里介绍一种更高效的方法，即 Hopcroft-Karp 算法，其运行时间为 $O(\sqrt{V}E)$。
@@ -303,7 +305,7 @@ E<sub>H</sub> = {(l, r) ∈ E<sub>M</sub>: r.d ≤ q 且 r.d = l.d + 1} ∪ {(r,
 
 <a id="b70"></a>
 
-![Diagram from Maximum matching in bipartite graphs](../../assets/supfig/c118.svg)
+![二分图匹配中的分层图](../../assets/supfig/c118-zh.svg)
 
 <a id="b71"></a>
 
@@ -327,7 +329,7 @@ H 中从第 0 层某顶点到第 q 层某个未匹配顶点的每条路径，都
 
 <a id="b76"></a>
 
-![Diagram from Maximum matching in bipartite graphs](../../assets/supfig/c119.svg)
+![二分图匹配中的分层图](../../assets/supfig/c119-zh.svg)
 
 <a id="b77"></a>
 
@@ -347,7 +349,7 @@ H 中从第 0 层某顶点到第 q 层某个未匹配顶点的每条路径，都
 
 <a id="b81"></a>
 
-![Diagram from Maximum matching in bipartite graphs](../../assets/supfig/c120.svg)
+![二分图匹配中的分层图](../../assets/supfig/c120-zh.svg)
 
 <a id="b82"></a>
 
@@ -375,15 +377,9 @@ $$
 
 1\. 构造 G<sub>M</sub>：给 G 中的每条边定向。耗时 O(E)。|V<sub>M</sub>| = |V |，|E<sub>M</sub>| = |E|。
 
-<a id="b88"></a>
+<a id="b88"></a><a id="b89"></a>
 
-2\. 构造 H：在 G<sub>M</sub> 上执行 BFS。一旦 BFS 队列中队头顶点的距离超过 q，就可以停止。对有向无环图 H，有 |V<sub>H</sub>| ≤ |V<sub>M</sub>|，|E<sub>H</sub>| ≤ |E<sub>M</sub>|。O(V<sub>M</sub> + E<sub>M</sub>) =
-
-<a id="b89"></a>
-
-$$
-O(E_{M}) = O(E) .
-$$
+2\. 构造 H：在 G<sub>M</sub> 上执行 BFS。一旦 BFS 队列中队头顶点的距离超过 q，就可以停止。对有向无环图 H，有 |V<sub>H</sub>| ≤ |V<sub>M</sub>|，|E<sub>H</sub>| ≤ |E<sub>M</sub>|。$O(V_M+E_M)=O(E_M)=O(E)$。
 
 <a id="b90"></a>
 

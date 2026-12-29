@@ -72,7 +72,7 @@ The number of disk accesses required for most operations on a B-tree is proporti
 
 <a id="b16"></a>
 
-![Figure 18.4 A B-tree of height 3 containing a minimum possible number of keys. Shown in…](../../assets/clrs/i10277.jpg)
+![18.4 · Minimum occupancy at height three](../../assets/art4/i10277-en.svg)
 
 <a id="b17"></a>
 

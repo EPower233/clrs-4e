@@ -2,6 +2,8 @@
 
 Source pages 138–144 · [中文](../zh/clrs-4-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-4-3.md#b0) · [Manual](clrs-sup-2-l-4-3.md#b0)
+
 参校 · 中文第 3 版 · 4.3 用代入法求解递归式 · 第 61 页
 
 <a id="b0"></a>
@@ -200,7 +202,7 @@ In this case, we must explicitly prove that <em>T</em>(<em>n</em>) ≤ <em>cn</e
 
 <strong>4.3-1</strong> Use the substitution method to show that each of the following recurrences defined on the reals has the asymptotic solution specified:
 
-[答案](clrs-sup-3-s-4-3-1.md#b0) · [手册](clrs-sup-2-s-4-3-1.md#b0)
+[Solution](clrs-sup-3-s-4-3-1.md#b0) · [Manual](clrs-sup-2-s-4-3-1.md#b0)
 
 <a id="b45"></a>
 
@@ -230,10 +232,10 @@ In this case, we must explicitly prove that <em>T</em>(<em>n</em>) ≤ <em>cn</e
 
 <strong>4.3-2</strong> The solution to the recurrence <em>T</em> (<em>n</em>) = 4<em>T</em> (<em>n</em>/2)+<em>n</em> turns out to be <em>T</em> (<em>n</em>) = Θ(<em>n</em><sup>2</sup>). Show that a substitution proof with the assumption <em>T</em> (<em>n</em>) ≤ <em>cn</em><sup>2</sup> fails. Then show how to subtract a lower-order term to make a substitution proof work.
 
-[答案](clrs-sup-3-s-4-3-2.md#b0) · [手册](clrs-sup-2-s-4-3-2.md#b0)
+[Solution](clrs-sup-3-s-4-3-2.md#b0) · [Manual](clrs-sup-2-s-4-3-2.md#b0)
 
 <a id="b52"></a>
 
 <strong>4.3-3</strong> The recurrence <em>T</em> (<em>n</em>) = 2<em>T</em> (<em>n</em> – 1) + 1 has the solution <em>T</em> (<em>n</em>) = <em>O</em>(2<sup><em>n</em></sup>). Show that a substitution proof fails with the assumption <em>T</em> (<em>n</em>) ≤ <em>c</em> 2<sup><em>n</em></sup>, where <em>c</em> &gt; 0 is constant. Then show how to subtract a lower-order term to make a substitution proof work.
 
-[答案](clrs-sup-3-s-4-3-3.md#b0) · [手册](clrs-sup-2-s-4-3-3.md#b0)
+[Solution](clrs-sup-3-s-4-3-3.md#b0) · [Manual](clrs-sup-2-s-4-3-3.md#b0)

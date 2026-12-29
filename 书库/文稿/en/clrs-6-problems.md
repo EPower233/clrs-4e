@@ -6,7 +6,7 @@ Source pages 251–252 · [中文](../zh/clrs-6-problems.md) · [目录](../目�
 
 <strong><em>6-1 Building a heap using insertion</em></strong>
 
-[答案](clrs-sup-3-s-6-1.md#b0) · [手册](clrs-sup-2-s-6-1.md#b0)
+[Solution](clrs-sup-3-s-6-1.md#b0) · [Manual](clrs-sup-2-s-6-1.md#b0)
 
 <a id="b1"></a>
 
@@ -33,7 +33,7 @@ BUILD-MAX-HEAP′ (A, n)
 
 <strong><em>6-2 Analysis of d-ary heaps</em></strong>
 
-[答案](clrs-sup-3-s-6-2.md#b0) · [手册](clrs-sup-2-s-6-2.md#b0)
+[Solution](clrs-sup-3-s-6-2.md#b0) · [Manual](clrs-sup-2-s-6-2.md#b0)
 
 <a id="b6"></a>
 
@@ -63,7 +63,7 @@ A <strong><em>d-ary heap</em></strong> is like a binary heap, but (with one poss
 
 <strong><em>6-3 Young tableaus</em></strong>
 
-[答案](clrs-sup-3-s-6-3.md#b0) · [手册](clrs-sup-2-s-6-3.md#b0)
+[Solution](clrs-sup-3-s-6-3.md#b0) · [Manual](clrs-sup-2-s-6-3.md#b0)
 
 <a id="b13"></a>
 

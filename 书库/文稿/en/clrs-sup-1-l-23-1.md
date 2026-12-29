@@ -2,6 +2,8 @@
 
 Source page 250 · [中文](../zh/clrs-sup-1-l-23-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-23.md#b0)
+
 <a id="b0"></a>
 
 Given a directed graph G = (V, E), weight function w: E → ℝ, |V | = n. Assume that the vertices are numbered 1, 2, …, n.

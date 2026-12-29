@@ -2,6 +2,8 @@
 
 Source pages 394–396 · [中文](../zh/clrs-sup-2-l-15-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-15-4.md#b0)
+
 <a id="b0"></a>
 
 In a computer, a <strong><em>cache</em></strong> is memory that is smaller but faster than main memory. It holds a small subset of what’s in main memory. Caches store data in <strong><em>blocks</em></strong>, also known as <strong><em>cache lines</em></strong>, usually 32, 64, or 128 bytes. \[We use the term blocks in this discussion, rather than cache lines.\]
@@ -82,15 +84,9 @@ Define subproblem (C, i): processing requests for blocks b<sub>i</sub>, …, b<s
 
 A solution to (C, i) is a sequence of decisions that specifies which block, if any, to evict for each request. An optimal solution minimizes the number of cache misses.
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a>
 
-Let S be an optimal solution to (C, i). Let C′ be the contents of the cache after processing the request for b<sub>i</sub> and S′ be the solution to subproblem (C′, i + 1) (the next subproblem). Request for b<sub>i</sub> gives a cache hit ⇒ C′ = C. A cache miss ⇒
-
-<a id="b21"></a>
-
-$$
-C' \ne  C .
-$$
+Let S be an optimal solution to (C, i). Let C′ be the contents of the cache after processing the request for b<sub>i</sub> and S′ be the solution to subproblem (C′, i + 1) (the next subproblem). Request for b<sub>i</sub> gives a cache hit ⇒ C′ = C. A cache miss ⇒ $C' \ne  C$.
 
 <a id="b22"></a>
 

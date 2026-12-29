@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="509" viewBox="0 0 568 509" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure C.1  Geometric distribution</title>
+<desc id="desc">With success probability 1/3 the bars start at 1/3 for k = 1 and decrease by a factor of 2/3. The mean is 3.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12ink" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--ink)"/></marker></defs>
+<text x="29" y="49.88" text-anchor="middle" font-size="32" font-weight="400" fill="var(--ink)">(</text>
+<text x="59" y="49.88" text-anchor="middle" font-size="32" font-weight="400" fill="var(--ink)">)</text>
+<text x="44" y="34.1" text-anchor="middle" font-size="15" font-weight="400" fill="var(--ink)">2</text>
+<path d="M36 39L52 39" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="54.1" text-anchor="middle" font-size="15" font-weight="400" fill="var(--ink)">3</text>
+<text x="112" y="49.88" text-anchor="middle" font-size="32" font-weight="400" fill="var(--ink)">(</text>
+<text x="142" y="49.88" text-anchor="middle" font-size="32" font-weight="400" fill="var(--ink)">)</text>
+<text x="127" y="34.1" text-anchor="middle" font-size="15" font-weight="400" fill="var(--ink)">1</text>
+<path d="M119 39L135 39" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="127" y="54.1" text-anchor="middle" font-size="15" font-weight="400" fill="var(--ink)">3</text>
+<text x="83" y="28.76" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)" class="math">k−1</text>
+<text x="36" y="405.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.05</text>
+<path d="M64 400L73 400" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="356.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.10</text>
+<path d="M64 351L73 351" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="307.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.15</text>
+<path d="M64 302L73 302" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="258.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.20</text>
+<path d="M64 253L73 253" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="209.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.25</text>
+<path d="M64 204L73 204" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="160.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.30</text>
+<path d="M64 155L73 155" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="111.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">0.35</text>
+<path d="M64 106L73 106" fill="none" stroke="var(--ink)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="73" y="122.333333333" width="26" height="326.666666667" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="1" data-probability="0.33333333333333"/>
+<text x="86" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">1</text>
+<rect x="99" y="231.222222222" width="26" height="217.777777778" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="2" data-probability="0.22222222222222"/>
+<text x="112" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">2</text>
+<rect x="125" y="303.814814815" width="26" height="145.185185185" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="3" data-probability="0.14814814814815"/>
+<text x="138" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">3</text>
+<rect x="151" y="352.209876543" width="26" height="96.790123457" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="4" data-probability="0.098765432098765"/>
+<text x="164" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">4</text>
+<rect x="177" y="384.473251029" width="26" height="64.526748971" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="5" data-probability="0.065843621399177"/>
+<text x="190" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">5</text>
+<rect x="203" y="405.982167353" width="26" height="43.017832647" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="6" data-probability="0.043895747599451"/>
+<text x="216" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">6</text>
+<rect x="229" y="420.321444902" width="26" height="28.678555098" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="7" data-probability="0.029263831732968"/>
+<text x="242" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">7</text>
+<rect x="255" y="429.880963268" width="26" height="19.119036732" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="8" data-probability="0.019509221155312"/>
+<text x="268" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">8</text>
+<rect x="281" y="436.253975512" width="26" height="12.746024488" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="9" data-probability="0.013006147436874"/>
+<text x="294" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">9</text>
+<rect x="307" y="440.502650341" width="26" height="8.497349659" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="10" data-probability="0.0086707649579163"/>
+<text x="320" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">10</text>
+<rect x="333" y="443.335100227" width="26" height="5.664899773" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="11" data-probability="0.0057805099719442"/>
+<text x="346" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">11</text>
+<rect x="359" y="445.223400152" width="26" height="3.776599848" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="12" data-probability="0.0038536733146295"/>
+<text x="372" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">12</text>
+<rect x="385" y="446.482266768" width="26" height="2.517733232" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="13" data-probability="0.0025691155430863"/>
+<text x="398" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">13</text>
+<rect x="411" y="447.321511179" width="26" height="1.678488821" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="14" data-probability="0.0017127436953909"/>
+<text x="424" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">14</text>
+<rect x="437" y="447.881007452" width="26" height="1.118992548" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.3" data-k="15" data-probability="0.0011418291302606"/>
+<text x="450" y="476.44" text-anchor="middle" font-size="16" font-weight="400" fill="var(--ink)">15</text>
+<path d="M73 449L73 88" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<path d="M73 449L516 449" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="544" y="455.8" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink)" class="math">k</text>
+</svg>

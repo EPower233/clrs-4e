@@ -2,6 +2,8 @@
 
 原版第 750–757 页 · [English](../en/clrs-20-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-20-5.md#b0) · [手册](clrs-sup-2-l-20-5.md#b0)
+
 参校 · 中文第 3 版 · 22.5 强连通分量 · 第 371 页
 
 <a id="b0"></a>
@@ -26,7 +28,7 @@
 
 <a id="b5"></a>
 
-![Figure 20.9 (a) A directed graph G. Each region shaded light blue is a strongly connect…](../../assets/clrs/i11448.jpg)
+![20.9 · 强连通分量](../../assets/art4/i11448-zh.svg)
 
 <a id="b6"></a>
 

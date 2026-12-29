@@ -2,6 +2,8 @@
 
 Source page 187 · [中文](../zh/clrs-sup-3-s-14-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-14-3.md#b66)
+
 <a id="b0"></a>
 
 Let p<sub>0</sub> = 1, p<sub>1</sub> = 1, p<sub>2</sub> = 10, and p<sub>3</sub> = 2.

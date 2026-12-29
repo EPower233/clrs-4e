@@ -2,6 +2,8 @@
 
 原版第 401–402 页 · [English](../en/clrs-sup-2-s-15-1-5.md) · [目录](../目录.md)
 
+[原题](clrs-15-1.md#b46)
+
 <a id="b0"></a>
 
 已经不能用原来的贪心算法求解这个问题。不过，下面将说明这个问题仍具有最优子结构，因此可以设计动态规划解法。这里的分析紧随教材[第 15.1 节](clrs-15-1.md)的分析。将一组相容活动的价值定义为集合中各项活动的价值之和。沿用[第 15.1 节](clrs-15-1.md)对 S<sub>ij</sub> 的定义。S<sub>ij</sub> 的最优解是 S<sub>ij</sub> 中价值最大的、由相互相容的活动组成的子集。设 A<sub>ij</sub> 为 S<sub>ij</sub> 的最优解。假设 A<sub>ij</sub> 包含活动 a<sub>k</sub>。沿用[第 15.1 节](clrs-15-1.md)对 A<sub>ik</sub> 和 A<sub>kj</sub> 的定义。于是有 A<sub>ij</sub> = A<sub>ik</sub> ∪ {a<sub>k</sub>} ∪ A<sub>kj</sub>，所以最大价值集合 A<sub>ij</sub> 的价值等于 A<sub>ik</sub> 的价值、A<sub>kj</sub> 的价值与 v<sub>k</sub> 三者之和。

@@ -2,6 +2,8 @@
 
 Source pages 499–500 · [中文](../zh/clrs-sup-2-s-20-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-20-1.md#b23)
+
 <a id="b0"></a>
 
 With the adjacency-matrix representation, computing the square of a graph is akin to squaring a matrix, but keeping all entries as 0 or 1. We also have to add self-loops for all vertices because each vertex contains a path with 0 edges from itself to itself.

@@ -2,6 +2,8 @@
 
 Source pages 692–697 · [中文](../zh/clrs-19-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-19-4.md#b0) · [Manual](clrs-sup-2-l-19-4.md#b0)
+
 参校 · 中文第 3 版 · 21.3 不相交集合森林 · 第 342 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@ The three disjoint-set operations have simple implementations. A MAKE-SET operat
 
 <a id="b2"></a>
 
-![Figure 19.4 A disjoint-set forest. (a) Trees representing the two sets of Figure 19.2. …](../../assets/clrs/i10730.jpg)
+![19.4 · Disjoint-set forest](../../assets/art4/i10730-en.svg)
 
 <a id="b3"></a>
 
@@ -46,7 +48,7 @@ The union-by-rank heuristic requires its implementation to keep track of ranks. 
 
 <a id="b10"></a>
 
-![Figure 19.5 Path compression during the operation FIND-SET. Arrows and self-loops at ro…](../../assets/clrs/i10735.jpg)
+![19.5 · Path compression](../../assets/art4/i10735-en.svg)
 
 <a id="b11"></a>
 
@@ -115,28 +117,28 @@ Combining union by rank and path compression gives a worst-case running time of 
 
 <strong>19.3-1</strong> Redo [Exercise 19.2-2](clrs-19-2.md#b19) using a disjoint-set forest with union by rank and path compression. Show the resulting forest with each node including its <em>x</em><sub><em>i</em></sub> and rank.
 
-[答案](clrs-sup-3-s-19-3-1.md#b0) · [手册](clrs-sup-2-s-19-3-1.md#b0)
+[Solution](clrs-sup-3-s-19-3-1.md#b0) · [Manual](clrs-sup-2-s-19-3-1.md#b0)
 
 <a id="b23"></a>
 
 <strong>19.3-2</strong> Write a nonrecursive version of FIND-SET with path compression.
 
-[答案](clrs-sup-3-s-19-3-2.md#b0) · [手册](clrs-sup-2-s-19-3-2.md#b0)
+[Solution](clrs-sup-3-s-19-3-2.md#b0) · [Manual](clrs-sup-2-s-19-3-2.md#b0)
 
 <a id="b24"></a>
 
 <strong>19.3-3</strong> Give a sequence of <em>m</em> MAKE-SET, UNION, and FIND-SET operations, <em>n</em> of which are MAKE-SET operations, that takes Ω(<em>m</em> lg <em>n</em>) time when using only union by rank and not path compression.
 
-[答案](clrs-sup-3-s-19-3-3.md#b0) · [手册](clrs-sup-2-s-19-3-3.md#b0)
+[Solution](clrs-sup-3-s-19-3-3.md#b0) · [Manual](clrs-sup-2-s-19-3-3.md#b0)
 
 <a id="b25"></a>
 
 <strong>19.3-4</strong> Consider the operation PRINT-SET(<em>x</em>), which is given a node <em>x</em> and prints all the members of <em>x</em>’s set, in any order. Show how to add just a single attribute to each node in a disjoint-set forest so that PRINT-SET(<em>x</em>) takes time linear in the number of members of <em>x</em>’s set and the asymptotic running times of the other operations are unchanged. Assume that you can print each member of the set in <em>O</em>(1) time.
 
-[答案](clrs-sup-3-s-19-3-4.md#b0) · [手册](clrs-sup-2-s-19-3-4.md#b0)
+[Solution](clrs-sup-3-s-19-3-4.md#b0) · [Manual](clrs-sup-2-s-19-3-4.md#b0)
 
 <a id="b26"></a>
 
 <strong>★ 19.3-5</strong> Show that any sequence of <em>m</em> MAKE-SET, FIND-SET, and LINK operations, where all the LINK operations appear before any of the FIND-SET operations, takes only <em>O</em>(<em>m</em>) time when using both path compression and union by rank. You may assume that the arguments to LINK are roots within the disjoint-set forest. What happens in the same situation when using only path compression and not union by rank?
 
-[答案](clrs-sup-3-s-19-3-5.md#b0) · [手册](clrs-sup-2-s-19-3-5.md#b0)
+[Solution](clrs-sup-3-s-19-3-5.md#b0) · [Manual](clrs-sup-2-s-19-3-5.md#b0)

@@ -2,6 +2,8 @@
 
 Source pages 275–279 · [中文](../zh/clrs-sup-2-l-12-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-12-3.md#b0)
+
 <a id="b0"></a>
 
 Insertion and deletion allow the dynamic set represented by a binary search tree to change. The binary-search-tree property must hold after the change. Insertion is more straightforward than deletion.

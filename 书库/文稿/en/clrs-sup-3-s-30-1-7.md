@@ -2,21 +2,15 @@
 
 Source page 395 · [中文](../zh/clrs-sup-3-s-30-1-7.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-30-1.md#b64)
 
-Construct a polynomial $A(x)=\sum^{10n-1}_{j=0}a_{j}x^{j}$ of degree-bound 10n, where a<sub>j</sub> = 1
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
+Construct a polynomial $A(x)=\sum^{10n-1}_{j=0}a_{j}x^{j}$ of degree-bound 10n, where a<sub>j</sub> = 1 if j ∈ A, otherwise a<sub>j</sub> = 0.
 
-if j ∈ A, otherwise a<sub>j</sub> = 0.
+<a id="b2"></a><a id="b3"></a>
 
-<a id="b2"></a>
-
-Construct B(x) in the same way: $B(x)=\sum^{10n-1}_{j=0}b_{j}x^{j}$, where b<sub>j</sub> = 1 if j ∈ B,
-
-<a id="b3"></a>
-
-otherwise b<sub>j</sub> = 0.
+Construct B(x) in the same way: $B(x)=\sum^{10n-1}_{j=0}b_{j}x^{j}$, where b<sub>j</sub> = 1 if j ∈ B, otherwise b<sub>j</sub> = 0.
 
 <a id="b4"></a>
 

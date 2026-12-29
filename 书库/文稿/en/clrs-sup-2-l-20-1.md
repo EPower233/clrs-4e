@@ -2,6 +2,8 @@
 
 Source pages 484–486 · [中文](../zh/clrs-sup-2-l-20-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-20-1.md#b0)
+
 <a id="b0"></a>
 
 Given graph G = (V, E). In pseudocode, represent vertex set by G.V and edge set by G.E.

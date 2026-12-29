@@ -2,6 +2,8 @@
 
 Source pages 387–390 · [中文](../zh/clrs-sup-2-l-15-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-15-2.md#b0)
+
 <a id="b0"></a>
 
 The choice that seems best at the moment is the one we go with.

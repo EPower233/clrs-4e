@@ -2,6 +2,8 @@
 
 原版第 365–367 页 · [English](../en/clrs-sup-2-s-14-4.md) · [目录](../目录.md)
 
+[原题](clrs-14-problems.md#b12)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布

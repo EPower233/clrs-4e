@@ -2,6 +2,8 @@
 
 Source pages 576–577 · [中文](../zh/clrs-sup-2-s-22-6.md) · [目录](../目录.md)
 
+[Question](clrs-22-problems.md#b55)
+
 <a id="b0"></a>
 
 Observe that a bitonic sequence can increase, then decrease, then increase, or it can decrease, then increase, then decrease. That is, there can be at most two changes of direction in a bitonic sequence. Any sequence that increases, then decreases, then increases, then decreases has a bitonic sequence as a subsequence.

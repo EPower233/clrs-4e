@@ -2,6 +2,8 @@
 
 Source page 180 · [中文](../zh/clrs-sup-2-s-8-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-8-2.md#b17)
+
 <a id="b0"></a>
 
 > <strong>Loop invariant:</strong> At the start of each iteration of the <strong>for</strong> loop of lines 11–13, the last element in A with value i that has not yet been copied into B belongs in B\[C\[i\]\].

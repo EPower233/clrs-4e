@@ -2,6 +2,8 @@
 
 原版第 194–196 页 · [English](../en/clrs-sup-3-s-14-2.md) · [目录](../目录.md)
 
+[原题](clrs-14-problems.md#b2)
+
 <a id="b0"></a>
 
 我们采用与[第 14.4 节](clrs-14-4.md)计算最长公共子序列类似的方法，求解最长回文子序列（LPS）问题。
@@ -38,15 +40,9 @@ LPS 问题具有最优子结构性质，其中每个子问题对应输入序列�
 
 3\. 若 n = 2 且 x<sub>1</sub> ≠ x<sub>2</sub>，则 m = 1，且 z<sub>1</sub> 等于 x<sub>1</sub> 或 x<sub>n</sub>。
 
-<a id="b9"></a>
+<a id="b9"></a><a id="b10"></a>
 
-4\. 若 n &gt; 2 且 x<sub>1</sub> = x<sub>n</sub>，则 m &gt; 2、z<sub>1</sub> = z<sub>m</sub> = x<sub>1</sub> = x<sub>n</sub>，且 Z<sub>2, m−1</sub> 是下列序列的一个 LPS，即
-
-<a id="b10"></a>
-
-$$
-X_{2,\allowbreak  n-1} 。
-$$
+4\. 若 n &gt; 2 且 x<sub>1</sub> = x<sub>n</sub>，则 m &gt; 2、z<sub>1</sub> = z<sub>m</sub> = x<sub>1</sub> = x<sub>n</sub>，且 Z<sub>2, m−1</sub> 是 $X_{2,n-1}$ 的一个 LPS。
 
 <a id="b11"></a>
 

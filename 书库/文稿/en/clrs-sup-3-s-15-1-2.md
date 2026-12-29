@@ -2,6 +2,8 @@
 
 Source pages 218–219 · [中文](../zh/clrs-sup-3-s-15-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-15-1.md#b42)
+
 <a id="b0"></a>
 
 The proposed approach—selecting the last activity to start that is compatible with all previously selected activities—is really the greedy algorithm but starting from the end rather than the beginning.

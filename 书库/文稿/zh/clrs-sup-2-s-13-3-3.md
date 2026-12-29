@@ -2,6 +2,8 @@
 
 原版第 310–311 页 · [English](../en/clrs-sup-2-s-13-3-3.md) · [目录](../目录.md)
 
+[原题](clrs-13-3.md#b51)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布
@@ -24,7 +26,7 @@
 
 <a id="b5"></a>
 
-![Diagram from Solution to Exercise 13.3-3](../../assets/supfig/c159.svg)
+![红黑树修复的情形转换](../../assets/supfig/c159-zh.svg)
 
 <a id="b6"></a>
 

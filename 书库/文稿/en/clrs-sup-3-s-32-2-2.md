@@ -2,6 +2,8 @@
 
 Source page 398 · [中文](../zh/clrs-sup-3-s-32-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-32-2.md#b28)
+
 <a id="b0"></a>
 
 Let the patterns be P<sub>1</sub>, P<sub>2</sub>, …, P<sub>k</sub>.

@@ -2,6 +2,8 @@
 
 原版第 303 页 · [English](../en/clrs-sup-3-s-20-4.md) · [目录](../目录.md)
 
+[原题](clrs-20-problems.md#b24)
+
 <a id="b0"></a>
 
 按通常的方法计算 G<sup>T</sup>，即将 G 的所有边反向得到 G<sup>T</sup>。然后对 G<sup>T</sup> 做深度优先搜索，但在 DFS 的主循环中按 L(v) 的值递增的顺序考察各顶点。若顶点 u 位于以 v 为根的深度优先树中，则 min(u) = v。显然，该算法耗时 O(V + E)。

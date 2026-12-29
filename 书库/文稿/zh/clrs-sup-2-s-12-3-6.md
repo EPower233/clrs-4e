@@ -2,6 +2,8 @@
 
 原版第 287–289 页 · [English](../en/clrs-sup-2-s-12-3-6.md) · [目录](../目录.md)
 
+[原题](clrs-12-3.md#b36)
+
 <a id="b0"></a>
 
 用 succ 属性代替 p 属性时，`TREE-SEARCH`、`TREE-MINIMUM` 和 `TREE-MAXIMUM` 的伪代码不变，但本章其余所有过程的伪代码都必须更新。由于许多过程需要访问二叉搜索树的根，我们将它作为一个参数传入。

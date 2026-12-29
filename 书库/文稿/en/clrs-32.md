@@ -2,6 +2,8 @@
 
 Source pages 1234–1237 · [中文](../zh/clrs-32.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-32-1.md#b0) · [Manual](clrs-sup-2-l-32-1.md#b0)
+
 参校 · 中文第 3 版 · 第32章 字符串匹配 · 第 591 页
 
 <a id="b0"></a>
@@ -56,7 +58,7 @@ We denote by Σ<sup>\*</sup> (read “sigma-star”) the set of all finite-lengt
 
 <a id="b11"></a>
 
-![Figure 32.2 A graphical proof of Lemma 32.1. Suppose that x ⊐ z and y ⊐ z. The three pa…](../../assets/clrs/i18174.jpg)
+![Figure 32.2 · Three cases of the suffix relation](../../assets/art4/i18174-en.svg)
 
 <a id="b12"></a>
 

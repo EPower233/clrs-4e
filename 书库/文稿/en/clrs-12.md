@@ -2,6 +2,8 @@
 
 Source page 418 · [中文](../zh/clrs-12.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-12-1.md#b0) · [Manual](clrs-sup-2-l-12-1.md#b0)
+
 参校 · 中文第 3 版 · 第12章 二叉搜索树 · 第 175 页
 
 <a id="b0"></a>

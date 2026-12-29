@@ -2,6 +2,8 @@
 
 Source pages 308–309 · [中文](../zh/clrs-sup-2-s-13-2-4.md) · [目录](../目录.md)
 
+[Question](clrs-13-2.md#b12)
+
 <a id="b0"></a>
 
 Since the exercise asks about binary search trees rather than the more specific red-black trees, we assume here that leaves are full-fledged nodes, and we ignore the sentinels.

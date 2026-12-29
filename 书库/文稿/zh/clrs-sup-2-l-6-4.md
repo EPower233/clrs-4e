@@ -2,6 +2,8 @@
 
 原版第 130–131 页 · [English](../en/clrs-sup-2-l-6-4.md) · [目录](../目录.md)
 
+[教材](clrs-6-3.md#b0)
+
 <a id="b0"></a>
 
 给定无序数组 A\[1: n\]，下面的过程将用 A 中的 n 个元素构造一个最大堆。
@@ -31,15 +33,9 @@ BUILD-MAX-HEAP(A, n)
 
 - i 的初值为 5。
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-- 依次对以下列结点为根的子树调用 `MAX-HEAPIFY`：A\[5\]、A\[4\]、
-
-<a id="b7"></a>
-
-$$
-A[3] ,  A[2] ,  A[1] .
-$$
+- 依次对以下列结点为根的子树调用 `MAX-HEAPIFY`：A\[5\]、A\[4\]、$A[3]$、$A[2]$、$A[1]$。
 
 <a id="b8"></a>
 
@@ -91,16 +87,10 @@ $$
 
 为计算最后一个求和式，将 x = 1/2 代入式 (A.11) $\left(\sum_{k=0}^{\infty}kx^k\right)$，得到
 
-<a id="b20"></a>
+<a id="b20"></a><a id="b21"></a>
 
 $$
-\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}\end{aligned}
-$$
-
-<a id="b21"></a>
-
-$$
-= 2.
+\begin{aligned}\sum_{h=0}^{\lfloor\lg n\rfloor}\frac h{2^h}&<\sum_{h=0}^{\infty}\frac h{2^h}\\&=\frac{\frac{1}{2}}{\left(1-\frac{1}{2}\right)^2}\\&= 2.\end{aligned}
 $$
 
 <a id="b22"></a>

@@ -2,6 +2,8 @@
 
 原版第 91–94 页 · [English](../en/clrs-sup-1-l-9-3.md) · [目录](../目录.md)
 
+[教材](clrs-9-2.md#b0)
+
 <a id="b0"></a>
 
 从数组 A 中选出第 i 小的元素可以在 Θ(n) 时间内完成。
@@ -37,15 +39,9 @@ RANDOMIZED-SELECT(A, p, r, i)
 
 - 子数组 A\[q + 1: r\] 中的元素都 &gt; A\[q\]。
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-- 主元是子数组 A\[p: r\] 中的第 k 个元素，其中 k =
-
-<a id="b7"></a>
-
-$$
-q - p + 1 .
-$$
+- 主元是子数组 A\[p: r\] 中的第 k 个元素，其中 $k=q-p+1$。
 
 <a id="b8"></a>
 
@@ -207,7 +203,7 @@ $$
 
 <a id="b46"></a>
 
-![Diagram from Selection in expected linear time](../../assets/supfig/c023.svg)
+![随机选择算法中各代集合的规模](../../assets/supfig/c023-zh.svg)
 
 <a id="b47"></a>
 

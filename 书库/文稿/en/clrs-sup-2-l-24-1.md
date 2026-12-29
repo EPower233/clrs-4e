@@ -2,6 +2,8 @@
 
 Source page 599 · [中文](../zh/clrs-sup-2-l-24-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-24.md#b0)
+
 <a id="b0"></a>
 
 ### Network flow

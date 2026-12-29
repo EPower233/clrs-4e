@@ -2,6 +2,8 @@
 
 Source page 307 · [中文](../zh/clrs-sup-2-s-13-1-6.md) · [目录](../目录.md)
 
+[Question](clrs-13-1.md#b29)
+
 <a id="b0"></a>
 
 First, we answer for the smallest number of internal nodes in a red-black tree with black-height k. Such a red-black tree contains only black nodes and k levels of internal nodes. The total number of internal nodes is then 2<sup>k +1</sup> − 1.

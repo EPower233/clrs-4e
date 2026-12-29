@@ -2,6 +2,8 @@
 
 Source page 503 · [中文](../zh/clrs-sup-2-s-20-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-20-2.md#b68)
+
 <a id="b0"></a>
 
 The BFS procedure cares only whether a vertex is white or not. A vertex v must become non-white at the same time that v.d is assigned a finite value so that the procedure does not attempt to assign to v.d again. That is why lines 5 and 14 change the color of a vertex. Once a vertex’s becomes non-white, its color does not need to change again.

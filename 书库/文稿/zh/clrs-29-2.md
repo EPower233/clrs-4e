@@ -112,7 +112,7 @@ $$
 
 <a id="b25"></a>
 
-![Figure 29.3 (a) An example of a minimum-cost-flow problem. Capacities are denoted by c …](../../assets/clrs/i16423.jpg)
+![图 29.3　最小费用流](../../assets/art4/i16423-zh.svg)
 
 <a id="b26"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 258–262 · [中文](../zh/clrs-sup-1-l-24-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-24-1.md#b0)
+
 <a id="b0"></a>
 
 G = (V, E) directed.
@@ -112,15 +114,9 @@ What if really need antiparallel edges?
 
 - Create a new vertex v′.
 
-<a id="b26"></a>
+<a id="b26"></a><a id="b27"></a>
 
-- Replace (u, v) by two new edges (u, v′) and (v′, v), with c(u, v′) = c(v′, v) =
-
-<a id="b27"></a>
-
-$$
-c(u,\allowbreak  v) .
-$$
+- Replace (u, v) by two new edges (u, v′) and (v′, v), with $c(u,v')=c(v',v)=c(u,v)$.
 
 <a id="b28"></a>
 

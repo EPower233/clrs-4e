@@ -2,6 +2,8 @@
 
 原版第 195–201 页 · [English](../en/clrs-sup-1-l-16-5.md) · [目录](../目录.md)
 
+[教材](clrs-16-4.md#b0)
+
 <a id="b0"></a>
 
 摊还分析的一个很好的应用。
@@ -289,22 +291,10 @@ size<sub>i</sub> = 第 i 次操作后表的容量.
 
 插入前：size<sub>i −1</sub> = num<sub>i −1</sub> = i − 1 ⇒
 
-<a id="b65"></a>
+<a id="b65"></a><a id="b66"></a><a id="b67"></a>
 
 $$
-\Phi _{i -1} = 2\left(\mathrm{size}_{i -1} - \frac{\mathrm{size}_{i -1}}{2}\right)
-$$
-
-<a id="b66"></a>
-
-$$
-= \mathrm{size}_{i -1}
-$$
-
-<a id="b67"></a>
-
-$$
-= i - 1.
+\begin{aligned}\Phi _{i -1} &= 2\left(\mathrm{size}_{i -1} - \frac{\mathrm{size}_{i -1}}{2}\right)\\&= \mathrm{size}_{i -1}\\&= i - 1.\end{aligned}
 $$
 
 <a id="b68"></a>
@@ -321,16 +311,10 @@ $$
 
 实际代价 c<sub>i</sub> = i（i − 1 次重新插入 + 1 次插入新元素）⇒ 摊还代价为
 
-<a id="b71"></a>
+<a id="b71"></a><a id="b72"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&=i+(3-i)\end{aligned}
-$$
-
-<a id="b72"></a>
-
-$$
-= 3,\allowbreak
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&=i+(3-i)\\&= 3,\allowbreak\end{aligned}
 $$
 
 <a id="b73"></a>
@@ -511,56 +495,30 @@ $$
 
 对于触发收缩的删除操作，删除前有 num<sub>i −1</sub> = size<sub>i −1</sub>/4 ⇒
 
-<a id="b114"></a>
-
-Φ<sub>i −1</sub> = size<sub>i −1</sub>/2 − num<sub>i −1</sub>
-
-<a id="b115"></a>
+<a id="b114"></a><a id="b115"></a><a id="b116"></a>
 
 $$
-= \frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{4}
-$$
-
-<a id="b116"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{4}.
+\begin{aligned}\Phi_{i-1}&=\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\\&=\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}4\\&=\frac{\mathit{size}_{i-1}}4.\end{aligned}
 $$
 
 <a id="b117"></a>
 
 随后删除该元素，于是 num<sub>i</sub> = size/2 − 1 ⇒ α<sub>i</sub> &lt; 1/2 ⇒
 
-<a id="b118"></a>
-
-Φ<sub>i</sub> = size<sub>i</sub>/2 − num<sub>i</sub>
-
-<a id="b119"></a>
+<a id="b118"></a><a id="b119"></a>
 
 $$
-= 1
+\Phi_i=\frac{\mathit{size}_i}{2}-\mathit{num}_i=1
 $$
 
 <a id="b120"></a>
 
 ⇒ ΔΦ<sub>i</sub> = 1 − size<sub>i −1</sub>/4。实际代价为 c<sub>i</sub> = size<sub>i −1</sub>/4，其中包括删除 1 个元素和复制 size<sub>i −1</sub>/4 − 1 个元素的代价 ⇒
 
-<a id="b121"></a>
+<a id="b121"></a><a id="b122"></a><a id="b123"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Delta\Phi_{i}
-$$
-
-<a id="b122"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{4} + \left(1 - \frac{\mathrm{size}_{i -1}}{4}\right)
-$$
-
-<a id="b123"></a>
-
-$$
-= 1.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&= \frac{\mathrm{size}_{i -1}}{4} + \left(1 - \frac{\mathrm{size}_{i -1}}{4}\right)\\&= 1.\end{aligned}
 $$
 
 <a id="b124"></a>

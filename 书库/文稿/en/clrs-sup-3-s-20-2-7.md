@@ -2,6 +2,8 @@
 
 Source page 282 · [中文](../zh/clrs-sup-3-s-20-2-7.md) · [目录](../目录.md)
 
+[Question](clrs-20-2.md#b72)
+
 <a id="b0"></a>
 
 Create a graph G where each vertex represents a wrestler and each edge represents a rivalry. The graph contains n vertices and r edges.

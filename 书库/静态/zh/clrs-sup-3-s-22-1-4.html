@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 22.1-4 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-22-1-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-22-1-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-22-1-4">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-22-1-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 22 章 · 单源最短路径</h2><a href="clrs-sup-3-s-22-1-2.html">练习 22.1-2 解答</a>
+<a href="clrs-sup-3-s-22-1-3.html">练习 22.1-3 解答</a>
+<a href="clrs-sup-3-s-22-1-4.html" aria-current="page">练习 22.1-4 解答</a>
+<a href="clrs-sup-3-s-22-1-5.html">练习 22.1-5 解答</a>
+<a href="clrs-sup-3-s-22-1-6.html">练习 22.1-6 解答</a>
+<a href="clrs-sup-3-s-22-1-7.html">练习 22.1-7 解答</a>
+<a href="clrs-sup-3-s-22-2-2.html">练习 22.2-2 解答</a>
+<a href="clrs-sup-3-s-22-2-3.html">练习 22.2-3 解答</a>
+<a href="clrs-sup-3-s-22-2-4.html">练习 22.2-4 解答</a>
+<a href="clrs-sup-3-s-22-3-2.html">练习 22.3-2 解答</a>
+<a href="clrs-sup-3-s-22-3-3.html">练习 22.3-3 解答</a>
+<a href="clrs-sup-3-s-22-3-4.html">练习 22.3-4 解答</a>
+<a href="clrs-sup-3-s-22-3-5.html">练习 22.3-5 解答</a>
+<a href="clrs-sup-3-s-22-3-6.html">练习 22.3-6 解答</a>
+<a href="clrs-sup-3-s-22-3-7.html">练习 22.3-7 解答</a>
+<a href="clrs-sup-3-s-22-3-9.html">练习 22.3-9 解答</a>
+<a href="clrs-sup-3-s-22-3-10.html">练习 22.3-10 解答</a>
+<a href="clrs-sup-3-s-22-3-11.html">练习 22.3-11 解答</a>
+<a href="clrs-sup-3-s-22-3-12.html">练习 22.3-12 解答</a>
+<a href="clrs-sup-3-s-22-4-3.html">练习 22.4-3 解答</a>
+<a href="clrs-sup-3-s-22-4-4.html">练习 22.4-4 解答</a>
+<a href="clrs-sup-3-s-22-4-5.html">练习 22.4-5 解答</a>
+<a href="clrs-sup-3-s-22-4-6.html">练习 22.4-6 解答</a>
+<a href="clrs-sup-3-s-22-4-7.html">练习 22.4-7 解答</a>
+<a href="clrs-sup-3-s-22-4-10.html">练习 22.4-10 解答</a>
+<a href="clrs-sup-3-s-22-4-11.html">练习 22.4-11 解答</a>
+<a href="clrs-sup-3-s-22-5-2.html">练习 22.5-2 解答</a>
+<a href="clrs-sup-3-s-22-5-3.html">练习 22.5-3 解答</a>
+<a href="clrs-sup-3-s-22-5-4.html">练习 22.5-4 解答</a>
+<a href="clrs-sup-3-s-22-5-5.html">练习 22.5-5 解答</a>
+<a href="clrs-sup-3-s-22-5-6.html">练习 22.5-6 解答</a>
+<a href="clrs-sup-3-s-22-5-7.html">练习 22.5-7 解答</a>
+<a href="clrs-sup-3-s-22-5-8.html">练习 22.5-8 解答</a>
+<a href="clrs-sup-3-s-22-1.html">思考题 22-1 解答</a>
+<a href="clrs-sup-3-s-22-2.html">思考题 22-2 解答</a>
+<a href="clrs-sup-3-s-22-3.html">思考题 22-3 解答</a>
+<a href="clrs-sup-3-s-22-4.html">思考题 22-4 解答</a>
+<a href="clrs-sup-3-s-22-6.html">思考题 22-6 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-22-1-4">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 22 章 · 单源最短路径 · 原版第 319 页</div>
+<h1>练习 22.1-4 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-22-1.html#b32" title="22.1 Bellman–Ford 算法">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">如果第 5–7 行的 <strong>for</strong> 循环返回 <code>FALSE</code>，那是因为边 <span class="math">(u, v)</span> 位于一个从源点可达的负权环上。将这个循环改为建立一张表，列出已知位于这种负权环上的顶点，取消返回 <code>FALSE</code> 的操作。建好这张表后，可以运行一个类似深度优先搜索的过程，找出从表中顶点可达的所有顶点。无须维护发现时间和完成时间，只用顶点颜色（白色和黑色，无须灰色）记录顶点是否访问过。</p><a class="pair" href="../en/clrs-sup-3-s-22-1-4.html#b0" lang="en">English</a></div>
+<div class="row k-code" id="b1"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">BELLMAN-FORD-NEGATIVE-INFINITY(G, w, s)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">INITIALIZE-SINGLE-SOURCE(G, s)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 1 to |G.V| − 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">for each edge (u, v) ∈ G.E</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">RELAX(u, v, w)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">create an empty linked list L of vertices</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for each edge (u, v) ∈ G.E</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if v.d &gt; u.d + w(u, v)</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">LIST-PREPEND(L, u)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for each vertex u ∈ G.V</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">u.color = WHITE</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for each vertex u in list L</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if u.color == WHITE</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">DFS-VISIT′(G, u)</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-22-1-4.html#b1" lang="en">English</a></div>
+<div class="row k-code" id="b2"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DFS-VISIT′(G, u)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">u.d = −∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for each vertex v in G.Adj[u]</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if v.color == WHITE</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">DFS-VISIT′(G, v)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">u.color = BLACK</span></span></code></pre><a class="pair" href="../en/clrs-sup-3-s-22-1-4.html#b2" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-22-1-3.html" rel="prev"><small>← 上一节</small>练习 22.1-3 解答</a><a href="clrs-sup-3-s-22-1-5.html" rel="next"><small>下一节 →</small>练习 22.1-5 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-22-1-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

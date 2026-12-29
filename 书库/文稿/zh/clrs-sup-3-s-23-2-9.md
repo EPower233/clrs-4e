@@ -2,13 +2,11 @@
 
 原版第 346 页 · [English](../en/clrs-sup-3-s-23-2-9.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[原题](clrs-23-2.md#b51)
 
-首先计算分量图 G<sup>SCC</sup> = (V<sup>SCC</sup>, E<sup>SCC</sup>)，需要 Θ(V + E) 时间。计算分量图时，为每个强连通分量建立一个顶点链表，记录其中包含的各个顶点。由于 G<sup>SCC</sup> 是有向无环图，可以在 f(|V<sup>SCC</sup>|, |E<sup>SCC</sup>|) 时间内计算其传递闭包 G<sup>SCC∗</sup>。这个时间为 O(f(|V |, |E|))，因为
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-|V<sup>SCC</sup>| ≤ |V | 且 |E<sup>SCC</sup>| ≤ |E|。
+首先计算分量图 G<sup>SCC</sup> = (V<sup>SCC</sup>, E<sup>SCC</sup>)，需要 Θ(V + E) 时间。计算分量图时，为每个强连通分量建立一个顶点链表，记录其中包含的各个顶点。由于 G<sup>SCC</sup> 是有向无环图，可以在 f(|V<sup>SCC</sup>|, |E<sup>SCC</sup>|) 时间内计算其传递闭包 G<sup>SCC∗</sup>。这个时间为 O(f(|V |, |E|))，因为 |V<sup>SCC</sup>| ≤ |V | 且 |E<sup>SCC</sup>| ≤ |E|。
 
 <a id="b2"></a>
 

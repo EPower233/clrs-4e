@@ -2,6 +2,8 @@
 
 Source pages 15–16 · [中文](../zh/clrs-sup-3-s-2-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-2-3.md#b59)
+
 <a id="b0"></a>
 
 The pseudocode for a recursive insertion sort is as follows:

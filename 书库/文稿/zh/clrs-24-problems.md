@@ -18,7 +18,7 @@
 
 <a id="b3"></a>
 
-![Figure 24.9 Grids for the escape problem. Starting points are blue, and other grid vert…](../../assets/clrs/i13580.jpg)
+![图 24.9　逃逸问题的两种网格](../../assets/art4/i13580-zh.svg)
 
 <a id="b4"></a>
 

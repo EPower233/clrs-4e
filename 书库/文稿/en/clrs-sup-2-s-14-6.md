@@ -2,6 +2,8 @@
 
 Source pages 370–372 · [中文](../zh/clrs-sup-2-s-14-6.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b34)
+
 <a id="b0"></a>
 
 We want to maximize the conviviality of the party, while not inviting an employee and their immediate supervisor to the party. Starting with any employee x, we can choose whether or not to include x in the party. Think of x as a node in the tree representing the company hierarchy and the children of x as the direct reports of node x, that is, the employees for whom x is their immediate supervisor. If we choose to not include x, then we can include the direct reports of node x and maximize the sum of the conviviality of each subtree rooted at the direct reports, possibly including the direct reports. If we include x, then we cannot include the direct reports of x, but we can maximize the sum of the subtrees rooted at their direct reports. In order to solve this problem, we work in a bottom-up fashion to get to the president, P, of the hierarchy and maximize the conviviality of the entire party.

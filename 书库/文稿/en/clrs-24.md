@@ -2,6 +2,8 @@
 
 Source pages 869–870 · [中文](../zh/clrs-24.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-24-1.md#b0) · [Manual](clrs-sup-2-l-24-1.md#b0)
+
 参校 · 中文第 3 版 · 第26章 最大流 · 第 428 页
 
 <a id="b0"></a>

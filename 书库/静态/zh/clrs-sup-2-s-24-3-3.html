@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 24.3-3 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-24-3-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-24-3-3"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-24-3-3">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-24-3-3.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 24 章 · 最大流</h2><a href="clrs-sup-2-l-24-1.html">第 24 章 · 概述</a>
+<a href="clrs-sup-2-l-24-2.html">流网络</a>
+<a href="clrs-sup-2-l-24-3.html">Ford–Fulkerson 方法</a>
+<a href="clrs-sup-2-l-24-4.html">二分图最大匹配</a>
+<a href="clrs-sup-2-s-24-1-1.html">练习 24.1-1 解答</a>
+<a href="clrs-sup-2-s-24-1-2.html">练习 24.1-2 解答</a>
+<a href="clrs-sup-2-s-24-1-3.html">练习 24.1-3 解答</a>
+<a href="clrs-sup-2-s-24-1-4.html">练习 24.1-4 解答</a>
+<a href="clrs-sup-2-s-24-1-5.html">练习 24.1-5 解答</a>
+<a href="clrs-sup-2-s-24-1-6.html">练习 24.1-6 解答</a>
+<a href="clrs-sup-2-s-24-1-7.html">练习 24.1-7 解答</a>
+<a href="clrs-sup-2-s-24-2-1.html">练习 24.2-1 解答</a>
+<a href="clrs-sup-2-s-24-2-2.html">练习 24.2-2 解答</a>
+<a href="clrs-sup-2-s-24-2-4.html">练习 24.2-4 解答</a>
+<a href="clrs-sup-2-s-24-2-6.html">练习 24.2-6 解答</a>
+<a href="clrs-sup-2-s-24-2-7.html">练习 24.2-7 解答</a>
+<a href="clrs-sup-2-s-24-2-8.html">练习 24.2-8 解答</a>
+<a href="clrs-sup-2-s-24-2-9.html">练习 24.2-9 解答</a>
+<a href="clrs-sup-2-s-24-2-10.html">练习 24.2-10 解答</a>
+<a href="clrs-sup-2-s-24-2-11.html">练习 24.2-11 解答</a>
+<a href="clrs-sup-2-s-24-2-12.html">练习 24.2-12 解答</a>
+<a href="clrs-sup-2-s-24-2-13.html">练习 24.2-13 解答</a>
+<a href="clrs-sup-2-s-24-3-2.html">练习 24.3-2 解答</a>
+<a href="clrs-sup-2-s-24-3-3.html" aria-current="page">练习 24.3-3 解答</a>
+<a href="clrs-sup-2-s-24-1.html">思考题 24-1 解答</a>
+<a href="clrs-sup-2-s-24-2.html">思考题 24-2 解答</a>
+<a href="clrs-sup-2-s-24-3.html">思考题 24-3 解答</a>
+<a href="clrs-sup-2-s-24-4.html">思考题 24-4 解答</a>
+<a href="clrs-sup-2-s-24-5.html">思考题 24-5 解答</a>
+<a href="clrs-sup-2-s-24-6.html">思考题 24-6 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-24-3-3">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 24 章 · 最大流 · 原版第 622 页</div>
+<h1>练习 24.3-3 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-24-3.html#b33" title="24.3 二分图最大匹配">原题</a></nav>
+<div id="flow"><div class="row k-note" id="b0"><aside class="cell">本解答也已公开发布</aside><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">根据定义，增广路径是残量网络 <span class="math">G′<sub>f</sub></span> 中的一条简单路径 <span class="math">s ⇝ t</span>。由于 <span class="math">G</span> 中 <span class="math">L</span> 内部顶点之间没有边，<span class="math">R</span> 内部顶点之间也没有边，流网络 <span class="math">G′</span> 中同样没有这样的边，因此 <span class="math">G′<sub>f</sub></span> 中也没有。此外，涉及 <span class="math">s</span> 或 <span class="math">t</span> 的边只可能从 <span class="math">s</span> 连到 <span class="math">L</span>，或从 <span class="math">R</span> 连到 <span class="math">t</span>。注意，虽然 <span class="math">G′</span> 中这两部分之间的边只能从 <span class="math">L</span> 指向 <span class="math">R</span>，但 <span class="math">G′<sub>f</sub></span> 中的边也可以从 <span class="math">R</span> 指向 <span class="math">L</span>。</p><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">因此，任何增广路径都必须按下述方式前进：</p><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b2" lang="en">English</a></div>
+<div class="row k-math" id="b3"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>s</mi><mo>→</mo><mi>L</mi><mo>→</mo><mi>R</mi><mo>→</mo><mo>⋯</mo><mo>→</mo><mi>L</mi><mo>→</mo><mi>R</mi><mo>→</mo><mi>t</mi><mo separator="true">,</mo><mspace></mspace></mrow><annotation encoding="application/x-tex">s → L → R → \cdots  → L → R → t,\allowbreak</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">t</span><span class="mpunct">,</span><span class="mspace allowbreak"></span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">在 <span class="math">L</span> 和 <span class="math">R</span> 之间来回穿行，次数以不重复经过任何顶点为限。它包含 <span class="math">s</span>、<span class="math">t</span> 以及分别来自 <span class="math">L</span> 和 <span class="math">R</span> 的数目相等的互异顶点，总共至多有 <span class="math">2 + 2 ⋅ min(|L|, |R|)</span> 个顶点。因此，增广路径长度（即其边数）的上界为</p><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b4" lang="en">English</a></div>
+<div class="row k-math" id="b5"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><mo>⋅</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∣</mi><mi>L</mi><mi mathvariant="normal">∣</mi><mo separator="true">,</mo><mspace></mspace><mi mathvariant="normal">∣</mi><mi>R</mi><mi mathvariant="normal">∣</mi><mo stretchy="false">)</mo><mo>+</mo><mn>1.</mn></mrow><annotation encoding="application/x-tex">2 \cdot  \min (|L|,\allowbreak  |R|) + 1 .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">min</span><span class="mopen">(</span><span class="mord">∣</span><span class="mord mathnormal">L</span><span class="mord">∣</span><span class="mpunct">,</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mord">∣</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-2-s-24-3-3.html#b5" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-24-3-2.html" rel="prev"><small>← 上一节</small>练习 24.3-2 解答</a><a href="clrs-sup-2-s-24-1.html" rel="next"><small>下一节 →</small>思考题 24-1 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-24-3-3">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

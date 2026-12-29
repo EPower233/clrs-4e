@@ -2,6 +2,8 @@
 
 Source pages 293–296 · [中文](../zh/clrs-sup-1-l-30-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-30-1.md#b0)
+
 <a id="b0"></a>
 
 Each polynomial in point-value form has a unique counterpart in coefficient form. We’ll see these two ways to represent polynomials and how to combine the two representations in order to multiply two degree-bound n polynomials in Θ(n lg n) time.
@@ -104,15 +106,9 @@ The coefficients of A can be computed in Θ(n<sup>2</sup>) time using Lagrange�
 
 ### Operations on point-value representations
 
-<a id="b24"></a>
+<a id="b24"></a><a id="b25"></a>
 
-<strong><em>Addition:</em></strong> If C(x) = A(x) + B(x), then C(x<sub>k</sub>) = A(x<sub>k</sub>) + B(x<sub>k</sub>) for any point x<sub>k</sub>. Given point-value representations for A, {(x<sub>0</sub>, y<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub>)}, and for B, {(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>n−1</sub>, y′<sub>n−1</sub>)}, where A and B are evaluated at the <em>same</em> n points, then a point-value representation for C is {(x<sub>0</sub>, y<sub>0</sub> + y′<sub>0</sub>),
-
-<a id="b25"></a>
-
-$$
-(x_{1},\allowbreak  y_{1} + y'_{1}),\allowbreak  \ldots ,\allowbreak  (x_{n-1},\allowbreak  y_{n-1} + y'_{n-1})\} .
-$$
+<strong><em>Addition:</em></strong> If C(x) = A(x) + B(x), then C(x<sub>k</sub>) = A(x<sub>k</sub>) + B(x<sub>k</sub>) for any point x<sub>k</sub>. Given point-value representations for A, {(x<sub>0</sub>, y<sub>0</sub>), (x<sub>1</sub>, y<sub>1</sub>), …, (x<sub>n−1</sub>, y<sub>n−1</sub>)}, and for B, {(x<sub>0</sub>, y′<sub>0</sub>), (x<sub>1</sub>, y′<sub>1</sub>), …, (x<sub>n−1</sub>, y′<sub>n−1</sub>)}, where A and B are evaluated at the <em>same</em> n points, then a point-value representation for C is $\{(x_0,y_0+y'_0),\allowbreak (x_1,y_1+y'_1),\allowbreak\ldots,\allowbreak (x_{n-1},y_{n-1}+y'_{n-1})\}$.
 
 <a id="b26"></a>
 

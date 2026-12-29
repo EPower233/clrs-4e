@@ -2,6 +2,8 @@
 
 原版第 371–380 页 · [English](../en/clrs-11-2.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-11-3.md#b0) · [手册](clrs-sup-2-l-11-3.md#b0)
+
 参校 · 中文第 3 版 · 11.2 散列表 · 第 157 页
 
 <a id="b0"></a>
@@ -36,7 +38,7 @@ $$
 
 <a id="b7"></a>
 
-![Figure 11.2 Using a hash function h to map keys to hash-table slots. Because keys k2 an…](../../assets/clrs/i6424.jpg)
+![图 11.2 · 散列表中的一次冲突](../../assets/art4/i6424-zh.svg)
 
 <a id="b8"></a>
 
@@ -64,7 +66,7 @@ $$
 
 <a id="b14"></a>
 
-![Figure 11.3 Collision resolution by chaining. Each nonempty hash-table slot Tj points…](../../assets/clrs/i6428.jpg)
+![图 11.3 · 用链接法解决冲突](../../assets/art4/i6428-zh.svg)
 
 <a id="b15"></a>
 

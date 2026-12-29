@@ -2,6 +2,8 @@
 
 原版第 200–203 页 · [English](../en/clrs-sup-2-l-9-4.md) · [目录](../目录.md)
 
+[教材](clrs-9-3.md#b0)
+
 <a id="b0"></a>
 
 即使在最坏情况下，我们也能在 O(n) 时间内找出第 i 小的元素。下面介绍一个能做到这一点的过程 `SELECT`。它不太实用，主要具有理论价值。
@@ -70,23 +72,13 @@ SELECT(A, p, r, i)
 
 - 第一组为 ⟨A\[p\], A\[p + g\], A\[p + 2g\], A\[p + 3g\], A\[3 + 4g\]⟩。
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-- 第二组为 ⟨A\[p + 1\], A\[p + g + 1\], A\[p + 2g + 1\], A\[p + 3g + 1\],
+- 第二组为 ⟨A\[p + 1\], A\[p + g + 1\], A\[p + 2g + 1\], A\[p + 3g + 1\], A\[p + 4g + 1\]⟩。
 
-<a id="b11"></a>
+<a id="b12"></a><a id="b13"></a>
 
-$$
-A[p + 4g + 1]\rangle .
-$$
-
-<a id="b12"></a>
-
-- 依此类推。最后一组（第 (g − 1) 组）为 ⟨A\[p + g − 1\], A\[p + 2g − 1\],
-
-<a id="b13"></a>
-
-A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩. (r = p + 5g − 1.)
+- 依此类推。最后一组（第 (g − 1) 组）为 ⟨A\[p + g − 1\], A\[p + 2g − 1\], A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩。（r = p + 5g − 1）
 
 <a id="b14"></a>
 
@@ -200,16 +192,10 @@ A\[p + 3g − 1\], A\[p + 4g − 1\], A\[r\]⟩. (r = p + 5g − 1.)
 
 - 假设 n ≥ 5，可得
 
-<a id="b42"></a>
+<a id="b42"></a><a id="b43"></a>
 
 $$
-\begin{aligned}T(n)&\le c\left(\frac{n}{5}\right)+c\left(\frac{7n}{10}\right)+\Theta(n)\\&\le\frac{9cn}{10}+\Theta(n)\\&=cn-\frac{cn}{10}+\Theta(n)\end{aligned}
-$$
-
-<a id="b43"></a>
-
-$$
-\le  cn
+\begin{aligned}T(n)&\le c\left(\frac{n}{5}\right)+c\left(\frac{7n}{10}\right)+\Theta(n)\\&\le\frac{9cn}{10}+\Theta(n)\\&=cn-\frac{cn}{10}+\Theta(n)\\&\le  cn\end{aligned}
 $$
 
 <a id="b44"></a>

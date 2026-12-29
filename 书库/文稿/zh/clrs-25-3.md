@@ -2,6 +2,8 @@
 
 原版第 936–958 页 · [English](../en/clrs-25-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-25-3.md#b0) · [手册](clrs-sup-2-l-25-3.md#b0)
+
 <a id="b0"></a>
 
 再次给完全二分图 <em>G</em> = (<em>V</em>, <em>E</em>) 添加一些信息，其中 <em>V</em> = <em>L</em> ∪ <em>R</em>。这次不再让每一侧的顶点对另一侧的顶点进行偏好排序，而是给每条边赋予一个权重。仍假设顶点集 <em>L</em> 和 <em>R</em> 各含 <em>n</em> 个顶点，因此图中有 <em>n</em><sup>2</sup> 条边。对于 <em>l</em> ∈ <em>L</em> 和 <em>r</em> ∈ <em>R</em>，用 <em>w</em>(<em>l</em>, <em>r</em>) 表示边 (<em>l</em>, <em>r</em>) 的权重，它代表将顶点 <em>l</em> 与顶点 <em>r</em> 匹配所获得的效用。
@@ -154,7 +156,7 @@ GREEDY-BIPARTITE-MATCHING (G)
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td><span>l<sub>1</sub></span></td><td>10</td><td>4</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td>9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>12</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td>15</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td>9</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td>6</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td>5</td><td>3</td><td>2</td><td>4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="color: rgb(176, 22, 29);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td style="color: rgb(176, 22, 29);">11</td></tr><tr><td><span>l<sub>7</sub></span></td><td>8</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.4](../../assets/audit-clrs-native/matching-25-4.png)
+![Figure 25.4 · Initial equality subgraph and matching](../../assets/art4/matching-25-4-en.svg)
 
 <a id="b34"></a>
 
@@ -174,7 +176,7 @@ GREEDY-BIPARTITE-MATCHING (G)
 
 <a id="b38"></a>
 
-由于有向相等子图 <em>G</em><sub><em>M.h</em></sub> 中的一条 <em>M</em>-增广路径也是相等子图 <em>G</em><sub><em>h</em></sub> 中的一条 <em>M</em>-增广路径，因此只需在 <em>G</em><sub><em>M.h</em></sub> 中寻找 <em>M</em>-增广路径即可。[图 25.4](clrs-25-3.md#b33)(c) 展示了与图 (b) 中的相等子图 <em>G</em><sub><em>h</em></sub> 和匹配 <em>M</em> 对应的有向相等子图 <em>G</em><sub><em>M,h</em></sub>。
+由于有向相等子图 <em>G</em><sub><em>M,h</em></sub> 中的一条 <em>M</em>-增广路径也是相等子图 <em>G</em><sub><em>h</em></sub> 中的一条 <em>M</em>-增广路径，因此只需在 <em>G</em><sub><em>M,h</em></sub> 中寻找 <em>M</em>-增广路径即可。[图 25.4](clrs-25-3.md#b33)(c) 展示了与图 (b) 中的相等子图 <em>G</em><sub><em>h</em></sub> 和匹配 <em>M</em> 对应的有向相等子图 <em>G</em><sub><em>M,h</em></sub>。
 
 <a id="b39"></a>
 
@@ -226,11 +228,13 @@ GREEDY-BIPARTITE-MATCHING (G)
 
 <a id="b51"></a>
 
-![Figure 25.6 (a) The new matching M and the new directed equality subgraph GM.h after](../../assets/clrs/i14110.jpg)
+![图 25.6　更新匹配后的广度优先森林](../../assets/art4/i14110-zh.svg)
 
 <a id="b52"></a>
 
-[图 25.6](clrs-25-3.md#b51)　(a) 用[图 25.5](clrs-25-3.md#b49)(g) 中的 <em>M</em>-增广路径更新[图 25.5](clrs-25-3.md#b49)(a) 中的匹配后，得到的新匹配 <em>M</em> 和新的有向相等子图 <em>G</em><sub><em>M.h</em></sub>。(b)～(d) 在以 <em>l</em><sub>5</sub> 和 <em>l</em><sub>7</sub> 为根的新一轮广度优先搜索中，广度优先森林 <em>F</em> 的变化过程。在图 (d) 中，将顶点 <em>l</em><sub>4</sub> 和 <em>l</em><sub>3</sub> 移出队列后，搜索还未发现 <em>R</em> 中的未匹配顶点，队列就已变空。
+[图 25.6](clrs-25-3.md#b51)　(a) 用[图 25.5](clrs-25-3.md#b49)(g) 中的 <em>M</em>-增广路径更新[图 25.5](clrs-25-3.md#b49)(a) 中的匹配后，得到的新匹配 <em>M</em> 和新的有向相等子图 <em>G</em><sub><em>M,h</em></sub>。(b)～(d) 在以 <em>l</em><sub>5</sub> 和 <em>l</em><sub>7</sub> 为根的新一轮广度优先搜索中，广度优先森林 <em>F</em> 的变化过程。在图 (d) 中，将顶点 <em>l</em><sub>4</sub> 和 <em>l</em><sub>3</sub> 移出队列后，搜索还未发现 <em>R</em> 中的未匹配顶点，队列就已变空。
+
+> 校注　原书在图 25.6 的图注和第 942 页说明图 25.4(c) 的段落中，把有向相等子图 G 的下标 M,h 印作 M.h。这里按该子图的定义及图 25.6(a) 的标记，统一用逗号分隔匹配 M 与标号 h。
 
 <a id="b53"></a>
 
@@ -332,7 +336,7 @@ $$
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">1</td><td>0</td><td>0</td><td>0</td><td>0</td><td style="background-color: rgb(255, 241, 163);">1</td></tr><tr><td><span>l<sub>1</sub></span></td><td>10</td><td>4</td><td style="background-color: rgb(255, 241, 163);">10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td>9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>12</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">14</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">8</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">5</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">5</td><td>3</td><td>2</td><td>4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="color: rgb(176, 22, 29);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td style="background-color: rgb(255, 241, 163);">11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.7](../../assets/audit-clrs-native/matching-25-7.png)
+![Figure 25.7 · Continuing the search after relabeling](../../assets/art4/matching-25-7-en.svg)
 
 <a id="b76"></a>
 
@@ -350,7 +354,7 @@ $$
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163);">1</td><td style="background-color: rgb(255, 241, 163);">1</td><td>0</td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td></tr><tr><td><span>l<sub>1</sub></span></td><td style="background-color: rgb(255, 241, 163);">9</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td style="background-color: rgb(255, 241, 163);">11</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td>9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">13</td><td>11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td>5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">4</td><td>2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">5</td><td>3</td><td>2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td style="background-color: rgb(255, 241, 163);">11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">6</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.8](../../assets/audit-clrs-native/matching-25-8.png)
+![Figure 25.8 · Augmenting path to the unmatched vertex r₆](../../assets/art4/matching-25-8-en.svg)
 
 <a id="b80"></a>
 
@@ -384,7 +388,7 @@ $$
 
 <table><caption>(a)</caption><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td style="background-color: rgb(255, 241, 163);">4</td><td style="background-color: rgb(255, 241, 163);">3</td><td style="background-color: rgb(255, 241, 163);">3</td><td>0</td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163);">4</td></tr><tr><td><span>l<sub>1</sub></span></td><td style="background-color: rgb(255, 241, 163);">7</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="color: rgb(176, 22, 29);">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td style="background-color: rgb(255, 241, 163);">9</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(176, 22, 29);">12</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td style="background-color: rgb(255, 241, 163);">11</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td style="background-color: rgb(255, 241, 163);">5</td><td>3</td><td style="color: rgb(176, 22, 29);">9</td><td>6</td><td>7</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td style="background-color: rgb(255, 241, 163);">2</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">5</td><td>3</td><td style="background-color: rgb(255, 241, 163); color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td>11</td><td>4</td><td style="color: rgb(176, 22, 29);">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td style="background-color: rgb(255, 241, 163);">4</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(176, 22, 29);">8</td></tr></tbody></table>
 
-![Figure 25.10](../../assets/audit-clrs-native/matching-25-10.png)
+![Figure 25.10 · Augmenting path to the unmatched vertex r₁](../../assets/art4/matching-25-10-en.svg)
 
 <a id="b88"></a>
 
@@ -398,7 +402,7 @@ $$
 
 <table><thead><tr><th></th><th></th><th><span>r<sub>1</sub></span></th><th><span>r<sub>2</sub></span></th><th><span>r<sub>3</sub></span></th><th><span>r<sub>4</sub></span></th><th><span>r<sub>5</sub></span></th><th><span>r<sub>6</sub></span></th><th><span>r<sub>7</sub></span></th></tr></thead><tbody><tr><td></td><td><span>h</span></td><td>0</td><td>4</td><td>3</td><td>3</td><td>0</td><td>2</td><td>4</td></tr><tr><td><span>l<sub>1</sub></span></td><td>7</td><td>4</td><td>10</td><td style="color: rgb(176, 22, 29);">10</td><td style="color: rgb(176, 22, 29);">10</td><td>2</td><td style="color: rgb(0, 93, 170); font-weight: bold;">9</td><td>3</td></tr><tr><td><span>l<sub>2</sub></span></td><td>9</td><td>6</td><td>8</td><td>5</td><td style="color: rgb(0, 93, 170); font-weight: bold;">12</td><td style="color: rgb(176, 22, 29);">9</td><td>7</td><td>2</td></tr><tr><td><span>l<sub>3</sub></span></td><td>11</td><td style="color: rgb(0, 93, 170); font-weight: bold;">11</td><td>9</td><td>6</td><td>7</td><td>9</td><td>5</td><td style="color: rgb(176, 22, 29);">15</td></tr><tr><td><span>l<sub>4</sub></span></td><td>5</td><td>3</td><td style="color: rgb(0, 93, 170); font-weight: bold;">9</td><td>6</td><td>7</td><td style="color: rgb(176, 22, 29);">5</td><td>6</td><td>3</td></tr><tr><td><span>l<sub>5</sub></span></td><td>2</td><td style="color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(0, 93, 170); font-weight: bold;">5</td><td>3</td><td style="color: rgb(176, 22, 29);">2</td><td style="color: rgb(176, 22, 29);">4</td><td>2</td></tr><tr><td><span>l<sub>6</sub></span></td><td>11</td><td>10</td><td>8</td><td>11</td><td>4</td><td style="color: rgb(0, 93, 170); font-weight: bold;">11</td><td>2</td><td>11</td></tr><tr><td><span>l<sub>7</sub></span></td><td>4</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td style="color: rgb(176, 22, 29);">6</td><td style="color: rgb(0, 93, 170); font-weight: bold;">8</td></tr></tbody></table>
 
-![Figure 25.11](../../assets/audit-clrs-native/matching-25-11.png)
+![Figure 25.11 · Final equality subgraph and maximum-weight matching](../../assets/art4/matching-25-11-en.svg)
 
 <a id="b91"></a>
 
@@ -444,8 +448,7 @@ FIND-AUGMENTING-PATH (G_{M,h})
 17              if r ∉ F_{R}
 18                  r.π = l   // 发现 r，将其加入 F
 19                  if r is unmatched
-20                      an M-augmenting path has been found
-20                          (exit the repeat loop)
+20                      an M-augmenting path has been found (exit the repeat loop)
 21                  else ENQUEUE (Q, r)   // 稍后可从 r 开始搜索
 22                      F_{R} = F_{R} ∪ {r}
 23      u = DEQUEUE (Q)   // 从 u 开始搜索

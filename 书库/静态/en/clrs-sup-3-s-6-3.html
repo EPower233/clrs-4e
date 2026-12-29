@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 6-3 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-3-s-6-3.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-6-3"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-3-s-6-3">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-3-s-6-3.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Solutions · Chapter 6 · Heapsort</h2><a href="clrs-sup-3-s-6-1-1.html">Solution to Exercise 6.1-1</a>
+<a href="clrs-sup-3-s-6-1-2.html">Solution to Exercise 6.1-2</a>
+<a href="clrs-sup-3-s-6-1-3.html">Solution to Exercise 6.1-3</a>
+<a href="clrs-sup-3-s-6-1-4.html">Solution to Exercise 6.1-4</a>
+<a href="clrs-sup-3-s-6-1-5.html">Solution to Exercise 6.1-5</a>
+<a href="clrs-sup-3-s-6-1-6.html">Solution to Exercise 6.1-6</a>
+<a href="clrs-sup-3-s-6-1-7.html">Solution to Exercise 6.1-7</a>
+<a href="clrs-sup-3-s-6-1-8.html">Solution to Exercise 6.1-8</a>
+<a href="clrs-sup-3-s-6-2-2.html">Solution to Exercise 6.2-2</a>
+<a href="clrs-sup-3-s-6-2-4.html">Solution to Exercise 6.2-4</a>
+<a href="clrs-sup-3-s-6-2-5.html">Solution to Exercise 6.2-5</a>
+<a href="clrs-sup-3-s-6-2-6.html">Solution to Exercise 6.2-6</a>
+<a href="clrs-sup-3-s-6-2-7.html">Solution to Exercise 6.2-7</a>
+<a href="clrs-sup-3-s-6-3-2.html">Solution to Exercise 6.3-2</a>
+<a href="clrs-sup-3-s-6-3-3.html">Solution to Exercise 6.3-3</a>
+<a href="clrs-sup-3-s-6-3-4.html">Solution to Exercise 6.3-4</a>
+<a href="clrs-sup-3-s-6-4-1.html">Solution to Exercise 6.4-1</a>
+<a href="clrs-sup-3-s-6-4-2.html">Solution to Exercise 6.4-2</a>
+<a href="clrs-sup-3-s-6-5-2.html">Solution to Exercise 6.5-2</a>
+<a href="clrs-sup-3-s-6-5-4.html">Solution to Exercise 6.5-4</a>
+<a href="clrs-sup-3-s-6-5-5.html">Solution to Exercise 6.5-5</a>
+<a href="clrs-sup-3-s-6-5-7.html">Solution to Exercise 6.5-7</a>
+<a href="clrs-sup-3-s-6-5-8.html">Solution to Exercise 6.5-8</a>
+<a href="clrs-sup-3-s-6-5-9.html">Solution to Exercise 6.5-9</a>
+<a href="clrs-sup-3-s-6-5-10.html">Solution to Exercise 6.5-10</a>
+<a href="clrs-sup-3-s-6-5-11.html">Solution to Exercise 6.5-11</a>
+<a href="clrs-sup-3-s-6-1.html">Solution to Problem 6-1</a>
+<a href="clrs-sup-3-s-6-2.html">Solution to Problem 6-2</a>
+<a href="clrs-sup-3-s-6-3.html" aria-current="page">Solution to Problem 6-3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-6-3">← Interactive reader</a>
+<div class="meta">Solutions · Chapter 6 · Heapsort · Original pages 84–87</div>
+<h1>Solution to Problem 6-3</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-6-problems.html#b12" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell"><strong><em>a.</em></strong> There are many ways to arrange these elements in a Young tableau. Here are three of them:</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-table" id="b1"><div class="cell" tabindex="0" role="region" aria-label="Table"><table><tr><td>2</td><td>3</td><td>9</td><td>12</td></tr><tr><td>4</td><td>8</td><td>14</td><td><span class="math">∞</span></td></tr><tr><td>5</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr><tr><td>16</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr></table></div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-table" id="b2"><div class="cell" tabindex="0" role="region" aria-label="Table"><table><tr><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>8</td><td>9</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr><tr><td>12</td><td>14</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr><tr><td>16</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr></table></div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-table" id="b3"><div class="cell" tabindex="0" role="region" aria-label="Table"><table><tr><td>2</td><td>4</td><td>12</td><td><span class="math">∞</span></td></tr><tr><td>3</td><td>5</td><td>16</td><td><span class="math">∞</span></td></tr><tr><td>8</td><td>14</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr><tr><td>9</td><td><span class="math">∞</span></td><td><span class="math">∞</span></td><td><span class="math">∞</span></td></tr></table></div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong><em>b.</em></strong> In a Young tableau, each row and each column is in nondecreasing order. If an entry of a row is <span class="math">∞</span>, then all entries to its right must also be <span class="math">∞</span>. Likewise, if an entry of a column is <span class="math">∞</span>, then all entries below it must also be <span class="math">∞</span>. Therefore, if <span class="math">Y [1, 1] = ∞</span>, then the rest of row <span class="math">1</span> must be <span class="math">∞</span>. Since columns <span class="math">1</span> through <span class="math">n</span> in row <span class="math">1</span> are <span class="math">∞</span>, columns <span class="math">1</span> through <span class="math">n</span> must be <span class="math">∞</span> in all rows. Hence, the Young tableau <span class="math">Y</span> is emmpty.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell">The argument goes the other way if <span class="math">Y [m, n] &lt; ∞</span>. Each entry in row <span class="math">m</span> must be finite. Because each entry in every column of row <span class="math">m</span> is finite, each entry in every column of every row is finite, so that Young tableau <span class="math">Y</span> is full.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell"><strong><em>c.</em></strong> <code>MAX-HEAPIFY</code> compares a heap element with its children and, if either of the children is greater than the element, swaps the greater of the children with the heap element and recurses on that child’s position. The procedure <code>SINK</code> follows the same idea, but instead of children of a node, it looks at the neighboring elements to the right and below of element <span class="math">Y [i, j]</span> and uses the smaller of the two.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b7"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">SINK(Y, i, j, m, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if i &lt; m</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">below = Y [i + 1, j]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else below = ∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if j &lt; n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">right = Y [i, j + 1]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else right = ∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if min {below, right} &lt; ∞</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if below &lt; right</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">exchange Y [i, j] with Y [i + 1, j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">SINK(A, i + 1, j, m, n)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else exchange Y [i, j] with Y [i, j + 1]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">SINK(A, i, j + 1, m, n)</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b8"><p class="cell"><code>EXTRACT-MIN</code> saves the element in <span class="math">Y [1, 1]</span> in a local variable, places <span class="math">∞</span> into <span class="math">Y [1, 1]</span>, calls <code>SINK</code> to let this <span class="math">∞</span> “sink down” into the Young tableau, and returns the saved value. Before making any changes, however, it checks for the error condition of an empty Young tableau.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b9"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">EXTRACT-MIN(Y, m, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">min = Y [1, 1]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if min == ∞</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">error “Young tableau is empty”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">Y [1, 1] = ∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">SINK(Y, 1, 1)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return min</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b10"><p class="cell">Clearly, <code>EXTRACT-MIN</code> runs in <span class="math">O(1)</span> time plus the time for <code>SINK</code>. To see that <code>SINK</code> runs in <span class="math">O(m + n)</span> time, observe that each recursive call moves either down by one row or to the right by one column. It must get to <span class="math">Y [m, n]</span> after at most <span class="math">(m − 1) + (n − 1)</span> recursive calls. Since each call takes <span class="math">O(1)</span> time plus the time for the recursive calls, the total time for <code>SINK</code> is <span class="math">O(m + n)</span>. In general, the call <code>SINK</code><span class="math">(Y, i, j, m, n)</span> takes <span class="math">O(m + n − (i + j))</span> time.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b11"><div class="cell"><strong><em>d.</em></strong> If the Young tableau <span class="math">Y</span> is not full, then <span class="math">Y [m, n] = ∞</span>. <code>INSERT</code> works by inserting the new element <span class="math">k</span> in <span class="math">Y [m, n]</span> and then letting it float up and/or to the left. The procedure <code>FLOAT</code> is analogous to <code>SINK</code>, replacing <span class="math">∞</span> by <span class="math">−∞</span> and going up instead of down and left instead of right.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b12"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">INSERT(Y, k, m, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if Y [m.n] ≠ ∞</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">error “Young tableau is full”</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">Y [m, n] = k</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">FLOAT(Y, m, n)</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b13"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">FLOAT(Y, i, j)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if i &gt; 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">above = Y [i − 1, j]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else above = −∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if j &gt; 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">left = Y [i, j − 1]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else left = −∞</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if max {above, left} &gt; −∞</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if above &gt; left</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">exchange Y [i, j] with Y [i − 1, j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">FLOAT(Y, i − 1, j)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else exchange Y [i, j] with Y [i, j − 1]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">FLOAT(Y, i, j − 1)</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b14"><p class="cell">Just as <code>SINK</code> runs in <span class="math">O(m + n)</span> time, so does <code>FLOAT</code>, since each recursive call decrements either <span class="math">i</span> or <span class="math">j</span>.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b15"><div class="cell"><strong><em>e.</em></strong> To sort <span class="math">n<sup>2</sup></span> numbers in <span class="math">O(n<sup>3</sup>)</span> with a Young tableau:</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b16"><div class="cell">1. Create an empty <span class="math">n × n</span> Young tableau. Time: <span class="math">Θ(n<sup>2</sup>)</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b17"><div class="cell">2. Call <code>INSERT</code> for each of the <span class="math">n<sup>2</sup></span> numbers. Time: <span class="math">O(n<sup>3</sup>)</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b18"><div class="cell">3. Create an index <span class="math">l</span> into the output array, and initialize it to <span class="math">1</span>. Time: <span class="math">Θ(1)</span>, or <span class="math">O(n)</span> if the output array needs to be created.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b19"><div class="cell">4. Call <code>EXTRACT-MIN</code> <span class="math">n<sup>2</sup></span> times, placing each returned number into index <span class="math">l</span> of the output array, then incrementing <span class="math">l</span>. Time: <span class="math">O(n<sup>3</sup>)</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell">Total time: <span class="math">O(n<sup>3</sup>)</span>.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b21"><div class="cell"><strong><em>f.</em></strong> The following procedure returns either the position <span class="math">(i, j)</span> of the number <span class="math">k</span> in Young tableau <span class="math">Y</span>, or <code>NIL</code> if <span class="math">k</span> does not appear in <span class="math">Y</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b22"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">SEARCH(Y, k, m, n)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">i = 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">j = n</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while i ≤ m and j ≥ 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if k == Y [i, j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">return (i, j)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">elseif k &lt; Y [i, j]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">j = j − 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else i = i + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return NIL</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b23"><p class="cell">The <code>SEARCH</code> procedure maintains the following loop invariant:</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b23" lang="zh-Hans">中文</a></div>
+<div class="row k-definition" id="b24"><div class="cell"><strong>Loop invariant:</strong> At the start of each iteration of the <strong>while</strong> loop, <span class="math">Y [i′, j′] ≠ k</span> for all <span class="math">i′ &lt; i</span> or <span class="math">j′ &gt; j</span>.</div><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b25"><p class="cell">Pictorially, the loop invariant looks like this:</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b25" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b26"><figure class="cell"><a class="plate" href="../../assets/supfig/c150.svg"><img src="../../assets/supfig/c150.svg" class="paper diagram vector-art" alt="Diagram from Solution to Problem 6-3" width="749" height="416" style="width:15.604em;max-width:100%;height:auto;aspect-ratio:749.0 / 416.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b26" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b27"><p class="cell"><strong>Initialization:</strong> Initially, <span class="math">i = 1</span> and <span class="math">j = n</span>, so that no row numbers are less than <span class="math">i</span> and no column numbers are greater than <span class="math">j</span>. That is, <span class="math">{Y [i′, j′]: i′ &lt; i</span> and <span class="math">j′ &gt; j}</span> is an empty set.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b27" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b28"><p class="cell"><strong>Maintenance:</strong> If <span class="math">k &lt; Y [i, j]</span>, then as the figure shows, <span class="math">k &lt; Y [i′, j]</span> for all <span class="math">i′ &gt; i</span>. The section labeled “<span class="math">≥ Y [i, j]</span>” contains only numbers that are greater than <span class="math">k</span>. Therefore, this section can be ruled out. Decrementing <span class="math">j</span> does so and maintains the loop invariant for the next iteration. If instead, <span class="math">k &gt; Y [i, j]</span>, then <span class="math">k &gt; Y [i, j′]</span> for all <span class="math">j′ &lt; j</span>, so that the section labeled “<span class="math">≤ Y [i, j]</span>” contains only numbers that are less than <span class="math">k</span>. Thus, this section can be ruled out, and incrementing <span class="math">i</span> does so, maintaining the loop invariant for the next iteration.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b28" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b29"><p class="cell"><strong>Termination:</strong> The loop terminates for one of three reasons. If <span class="math">k = Y [i, j]</span>, then <code>SEARCH</code> returns <span class="math">(i, j)</span>, having found an element equal to <span class="math">k</span>. If <span class="math">i &gt; m</span>, then all rows have been determined to contain only numbers not equal to <span class="math">k</span>. In other words, no row contains a number equal to <span class="math">k</span>. The loop terminates, and the procedure returns <code>NIL</code>. Likewise, if <span class="math">j &lt; 1</span>, then all columns have been determined to contain only numbers not equal to <span class="math">k</span>, i.e., no column contains a number equal to <span class="math">k</span>. As in the case for <span class="math">i &gt; m</span>, the loop terminates, and the procedure returns <code>NIL</code>. The loop is guaranteed to terminate, since each iteration either increments <span class="math">i</span> or decrements <span class="math">j</span>.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b29" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b30"><p class="cell">The <code>SEARCH</code> procedure runs in <span class="math">O(m + n)</span> time, since in the worst case, the <strong>while</strong> loop increments <span class="math">i m</span> times and decrements <span class="math">j n</span> times, with each iteration taking <span class="math">O(1)</span> time.</p><a class="pair" href="../zh/clrs-sup-3-s-6-3.html#b30" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-3-s-6-2.html" rel="prev"><small>← Previous</small>Solution to Problem 6-2</a><a href="clrs-sup-3-s-7-1-2.html" rel="next"><small>Next →</small>Solution to Exercise 7.1-2</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-6-3">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

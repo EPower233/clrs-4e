@@ -1,0 +1,19 @@
+{
+  "name": "reader-theme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run check && node verify.cjs",
+    "sync": "node documents.cjs --write",
+    "check": "node build-guide.mjs --check && node static.mjs --check && node documents.cjs",
+    "test:file": "node verify.cjs chromium file"
+  },
+  "devDependencies": {
+    "esbuild": "0.21.5",
+    "playwright": "1.62.1",
+    "vitepress": "1.6.4",
+    "vitepress-theme-teek": "1.6.3",
+    "vue": "3.5.45"
+  }
+}

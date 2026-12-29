@@ -2,6 +2,8 @@
 
 原版第 544–546 页 · [English](../en/clrs-sup-2-s-21-3.md) · [目录](../目录.md)
 
+[原题](clrs-21-problems.md#b17)
+
 <a id="b0"></a>
 
 a. `MAYBE-MST-A` 返回的树 T 是一棵最小生成树。
@@ -58,15 +60,9 @@ c. `MAYBE-MST-C` 返回一棵最小生成树。我们用一个循环不变式来
 
 <strong>保持：</strong> 假设考察完前 k 条边后，T 是 G<sub>k</sub> 的一片最小生成森林。接下来考察的边为 e<sub>k +1</sub> = (u, v)，其中 u, v ∈ V。需要分三种情况考虑。
 
-<a id="b13"></a>
+<a id="b13"></a><a id="b14"></a>
 
-- 情况 1，$u,v\notin V_{k}$。此时，e<sub>k</sub> 在森林 T 中单独构成一棵树，覆盖此前尚未见过的顶点 u 和 v。有 V<sub>k +1</sub> = V<sub>k</sub> ∪ {u, v} 且 E<sub>k +1</sub> = E<sub>k</sub> ∪ e<sub>k +1</sub>，而 T 是以下图的一片最小生成森林，G<sub>k</sub> =
-
-<a id="b14"></a>
-
-$$
-(V_{k},\allowbreak  E_{k}) .
-$$
+- 情况 1，$u,v\notin V_{k}$。此时，e<sub>k</sub> 在森林 T 中单独构成一棵树，覆盖此前尚未见过的顶点 u 和 v。有 V<sub>k +1</sub> = V<sub>k</sub> ∪ {u, v} 且 E<sub>k +1</sub> = E<sub>k</sub> ∪ e<sub>k +1</sub>，而 T 是以下图的一片最小生成森林，$G_k=(V_k,E_k)$。
 
 <a id="b15"></a>
 

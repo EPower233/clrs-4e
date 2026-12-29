@@ -2,6 +2,8 @@
 
 原版第 333–334 页 · [English](../en/clrs-sup-3-s-22-3.md) · [目录](../目录.md)
 
+[原题](clrs-22-problems.md#b11)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布

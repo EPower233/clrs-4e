@@ -2,6 +2,8 @@
 
 原版第 131 页 · [English](../en/clrs-sup-3-s-10-1-7.md) · [目录](../目录.md)
 
+[原题](clrs-10-1.md#b43)
+
 <a id="b0"></a>
 
 将两个栈分别记为 S<sub>1</sub> 和 S<sub>2</sub>。

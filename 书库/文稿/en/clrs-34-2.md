@@ -30,7 +30,7 @@ How might an algorithm decide the language HAM-CYCLE? Given a problem instance �
 
 <a id="b6"></a>
 
-![Figure 34.2 (a) A graph representing the vertices, edges, and faces of a dodecahedron, …](../../assets/clrs/i19522.jpg)
+![Figure 34.2  Hamiltonian and nonhamiltonian graphs](../../assets/art4/i19522-en.svg)
 
 <a id="b7"></a>
 
@@ -82,7 +82,7 @@ That leaves the question of whether P = NP. A definitive answer is unknown, but 
 
 <a id="b19"></a>
 
-![Figure 34.3 Four possibilities for relationships among complexity classes. In each diag…](../../assets/clrs/i19528.jpg)
+![Figure 34.3  Four possibilities for complexity classes](../../assets/art4/i19528-en.svg)
 
 <a id="b20"></a>
 

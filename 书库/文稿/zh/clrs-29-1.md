@@ -168,7 +168,7 @@ $$
 
 <a id="b30"></a>
 
-![Figure 29.2 (a) The linear program given in (29.18)–(29.21). Each constraint is represe…](../../assets/clrs/i16388.jpg)
+![图 29.2　线性规划的可行域与目标值](../../assets/art4/i16388-zh.svg)
 
 <a id="b31"></a>
 

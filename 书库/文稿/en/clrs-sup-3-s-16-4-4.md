@@ -2,6 +2,8 @@
 
 Source pages 245–246 · [中文](../zh/clrs-sup-3-s-16-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-16-4.md#b81)
+
 <a id="b0"></a>
 
 Let’s rewrite the potential function as
@@ -20,32 +22,10 @@ Note that when α ≥ 1/2, that is, when T.num ≥ T.size/2, this potential func
 
 Now, suppose that α<sub>i −1</sub> = 1/3, so that `TABLE-DELETE` causes the table to contract. Then we have <em>num</em><sub>i −1</sub> = size<sub>i −1</sub>/3, size<sub>i</sub> = (2/3)size<sub>i −1</sub>, and <em>num</em><sub>i</sub> = <em>num</em><sub>i −1</sub> − 1. The actual cost is <em>num</em><sub>i −1</sub>, since one item is deleted, and the remaining <em>num</em><sub>i −1</sub> − 1 items are copied to the new table upon contraction. The potential just before the call of `TABLE-DELETE` is
 
-<a id="b4"></a>
-
-Φ<sub>i −1</sub> = 2(size<sub>i −1</sub>/2 − <em>num</em><sub>i −1</sub>)
-
-<a id="b5"></a>
+<a id="b4"></a><a id="b5"></a><a id="b6"></a><a id="b7"></a><a id="b8"></a>
 
 $$
-= 2\left(\frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{3}\right)
-$$
-
-<a id="b6"></a>
-
-$$
-= 2\left(\frac{\mathrm{size}_{i -1}}{6}\right)
-$$
-
-<a id="b7"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{3}
-$$
-
-<a id="b8"></a>
-
-$$
-=\mathit{num}_{i-1}.
+\begin{aligned}\Phi_{i-1}&=2\left(\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\right)\\&=2\left(\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}3\right)\\&=2\left(\frac{\mathit{size}_{i-1}}6\right)\\&=\frac{\mathit{size}_{i-1}}3\\&=\mathit{num}_{i-1}.\end{aligned}
 $$
 
 <a id="b9"></a>

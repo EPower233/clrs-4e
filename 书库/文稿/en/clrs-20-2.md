@@ -2,6 +2,8 @@
 
 Source pages 724–735 · [中文](../zh/clrs-20-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-20-2.md#b0) · [Manual](clrs-sup-2-l-20-2.md#b0)
+
 参校 · 中文第 3 版 · 22.2 广度优先搜索 · 第 357 页
 
 <a id="b0"></a>
@@ -316,46 +318,46 @@ PRINT-PATH(G, s, v)
 
 <strong>20.2-1</strong> Show the <em>d</em> and <em>π</em> values that result from running breadth-first search on the directed graph of [Figure 20.2](clrs-20-1.md#b3)(a), using vertex 3 as the source.
 
-[答案](clrs-sup-3-s-20-2-1.md#b0) · [手册](clrs-sup-2-s-20-2-1.md#b0)
+[Solution](clrs-sup-3-s-20-2-1.md#b0) · [Manual](clrs-sup-2-s-20-2-1.md#b0)
 
 <a id="b67"></a>
 
 <strong>20.2-2</strong> Show the <em>d</em> and <em>π</em> values that result from running breadth-first search on the undirected graph of [Figure 20.3](clrs-20-2.md#b18), using vertex <em>u</em> as the source. Assume that neighbors of a vertex are visited in alphabetical order.
 
-[答案](clrs-sup-3-s-20-2-2.md#b0) · [手册](clrs-sup-2-s-20-2-2.md#b0)
+[Solution](clrs-sup-3-s-20-2-2.md#b0) · [Manual](clrs-sup-2-s-20-2-2.md#b0)
 
 <a id="b68"></a>
 
 <strong>20.2-3</strong> Show that using a single bit to store each vertex color suffices by arguing that the BFS procedure produces the same result if line 18 is removed. Then show how to obviate the need for vertex colors altogether.
 
-[答案](clrs-sup-3-s-20-2-3.md#b0) · [手册](clrs-sup-2-s-20-2-3.md#b0)
+[Solution](clrs-sup-3-s-20-2-3.md#b0) · [Manual](clrs-sup-2-s-20-2-3.md#b0)
 
 <a id="b69"></a>
 
 <strong>20.2-4</strong> What is the running time of BFS if we represent its input graph by an adjacency matrix and modify the algorithm to handle this form of input?
 
-[答案](clrs-sup-3-s-20-2-4.md#b0) · [手册](clrs-sup-2-s-20-2-4.md#b0)
+[Solution](clrs-sup-3-s-20-2-4.md#b0) · [Manual](clrs-sup-2-s-20-2-4.md#b0)
 
 <a id="b70"></a>
 
 <strong>20.2-5</strong> Argue that in a breadth-first search, the value <em>u</em><em>.</em><em>d</em> assigned to a vertex <em>u</em> is independent of the order in which the vertices appear in each adjacency list. Using [Figure 20.3](clrs-20-2.md#b18) as an example, show that the breadth-first tree computed by BFS can depend on the ordering within adjacency lists.
 
-[答案](clrs-sup-3-s-20-2-5.md#b0) · [手册](clrs-sup-2-s-20-2-5.md#b0)
+[Solution](clrs-sup-3-s-20-2-5.md#b0) · [Manual](clrs-sup-2-s-20-2-5.md#b0)
 
 <a id="b71"></a>
 
 <strong>20.2-6</strong> Give an example of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>), a source vertex <em>s</em> ∈ <em>V</em>, and a set of tree edges <em>E</em><sub><em>π</em></sub> ⊆ <em>E</em> such that for each vertex <em>v</em> ∈ <em>V</em>, the unique simple path in the graph (<em>V</em>, <em>E</em><sub><em>π</em></sub>) from <em>s</em> to <em>v</em> is a shortest path in <em>G</em>, yet the set of edges <em>E</em><sub><em>π</em></sub> cannot be produced by running BFS on <em>G</em>, no matter how the vertices are ordered in each adjacency list.
 
-[答案](clrs-sup-3-s-20-2-6.md#b0) · [手册](clrs-sup-2-s-20-2-6.md#b0)
+[Solution](clrs-sup-3-s-20-2-6.md#b0) · [Manual](clrs-sup-2-s-20-2-6.md#b0)
 
 <a id="b72"></a>
 
 <strong>20.2-7</strong> There are two types of professional wrestlers: “faces” (short for “babyfaces,” i.e., “good guys”) and “heels” (“bad guys”). Between any pair of professional wrestlers, there may or may not be a rivalry. You are given the names of <em>n</em> professional wrestlers and a list of <em>r</em> pairs of wrestlers for which there are rivalries. Give an <em>O</em>(<em>n</em> + <em>r</em>)-time algorithm that determines whether it is possible to designate some of the wrestlers as faces and the remainder as heels such that each rivalry is between a face and a heel. If it is possible to perform such a designation, your algorithm should produce it.
 
-[答案](clrs-sup-3-s-20-2-7.md#b0) · [手册](clrs-sup-2-s-20-2-7.md#b0)
+[Solution](clrs-sup-3-s-20-2-7.md#b0) · [Manual](clrs-sup-2-s-20-2-7.md#b0)
 
 <a id="b73"></a>
 
 <strong>★ 20.2-8</strong> The <strong><em>diameter</em></strong> of a tree <em>T</em> = (<em>V</em>, <em>E</em>) is defined as max {δ(<em>u</em>, <em>v</em>) : <em>u</em>, <em>v</em> ∈ <em>V</em>}, that is, the largest of all shortest-path distances in the tree. Give an efficient algorithm to compute the diameter of a tree, and analyze the running time of your algorithm.
 
-[答案](clrs-sup-3-s-20-2-8.md#b0) · [手册](clrs-sup-2-s-20-2-8.md#b0)
+[Solution](clrs-sup-3-s-20-2-8.md#b0) · [Manual](clrs-sup-2-s-20-2-8.md#b0)

@@ -2,6 +2,8 @@
 
 Source page 246 · [中文](../zh/clrs-sup-3-s-16-1.md) · [目录](../目录.md)
 
+[Question](clrs-16-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The bit that flips is the rightmost 1 in the binary representation of i.

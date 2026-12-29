@@ -2,6 +2,8 @@
 
 原版第 110 页 · [English](../en/clrs-sup-1-l-11-2.md) · [目录](../目录.md)
 
+[教材](clrs-11-1.md#b0)
+
 <a id="b0"></a>
 
 #### 情景
@@ -36,7 +38,7 @@
 
 <a id="b8"></a>
 
-![Diagram from Direct-address tables](../../assets/supfig/c032.svg)
+![直接寻址表与记录](../../assets/supfig/c032-zh.svg)
 
 <a id="b9"></a>
 

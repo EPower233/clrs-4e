@@ -2,6 +2,8 @@
 
 原版第 224–226 页 · [English](../en/clrs-sup-1-l-20-4.md) · [目录](../目录.md)
 
+[教材](clrs-20-4.md#b0)
+
 <a id="b0"></a>
 
 ### 有向无环图（dag）
@@ -38,7 +40,7 @@
 
 <a id="b8"></a>
 
-![Diagram from Topological sort](../../assets/supfig/c091.svg)
+![冰球守门员穿戴装备的次序](../../assets/supfig/c091-zh.svg)
 
 <a id="b9"></a>
 

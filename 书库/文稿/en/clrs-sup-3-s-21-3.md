@@ -2,6 +2,8 @@
 
 Source pages 315–317 · [中文](../zh/clrs-sup-3-s-21-3.md) · [目录](../目录.md)
 
+[Question](clrs-21-problems.md#b17)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> The tree T that `MAYBE-MST-A` returns is a minimum spanning tree.
@@ -58,15 +60,9 @@ After considering the first k edges, T is a minimum spanning forest for the grap
 
 <strong>Maintenance:</strong> Assume that after considering the first k edges, T is a minimum spanning forest for G<sub>k</sub>. The next edge considered is e<sub>k +1</sub> = (u, v) for some vertices u, v ∈ V. There are three cases to consider.
 
-<a id="b13"></a>
+<a id="b13"></a><a id="b14"></a>
 
-- Case 1: $u,v\notin V_{k}$. Then e<sub>k</sub> forms its own tree in the forest T, spanning u and v, which have not been seen before. We have V<sub>k +1</sub> = V<sub>k</sub> ∪ {u, v} and E<sub>k +1</sub> = E<sub>k</sub> ∪ e<sub>k +1</sub>, and T is a minimum spanning forest for G<sub>k</sub> =
-
-<a id="b14"></a>
-
-$$
-(V_{k},\allowbreak  E_{k}) .
-$$
+- Case 1: $u,v\notin V_{k}$. Then e<sub>k</sub> forms its own tree in the forest T, spanning u and v, which have not been seen before. We have V<sub>k +1</sub> = V<sub>k</sub> ∪ {u, v} and E<sub>k +1</sub> = E<sub>k</sub> ∪ e<sub>k +1</sub>, and T is a minimum spanning forest for $G_k=(V_k,E_k)$.
 
 <a id="b15"></a>
 

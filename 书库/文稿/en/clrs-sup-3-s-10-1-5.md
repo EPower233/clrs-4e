@@ -2,6 +2,8 @@
 
 Source pages 130–131 · [中文](../zh/clrs-sup-3-s-10-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-10-1.md#b41)
+
 <a id="b0"></a>
 
 ```

@@ -2,6 +2,8 @@
 
 原版第 142–145 页 · [English](../en/clrs-sup-1-l-13-4.md) · [目录](../目录.md)
 
+[教材](clrs-13-3.md#b0)
+
 <a id="b0"></a>
 
 先执行普通的二叉搜索树插入操作。
@@ -150,7 +152,7 @@ b. 至多有一处违反红黑性质的情形。
 
 <a id="b27"></a>
 
-![Diagram from Insertion](../../assets/supfig/c048.svg)
+![红黑树插入修复中结点的两种位置](../../assets/supfig/c048-zh.svg)
 
 <a id="b28"></a>
 
@@ -174,7 +176,7 @@ b. 至多有一处违反红黑性质的情形。
 
 <a id="b33"></a>
 
-![Diagram from Insertion](../../assets/supfig/c049.svg)
+![红黑树修复的情形转换](../../assets/supfig/c049-zh.svg)
 
 <a id="b34"></a>
 

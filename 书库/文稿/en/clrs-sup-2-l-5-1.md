@@ -2,6 +2,8 @@
 
 Source pages 105–107 · [中文](../zh/clrs-sup-2-l-5-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-5-1.md#b0)
+
 <a id="b0"></a>
 
 #### Scenario

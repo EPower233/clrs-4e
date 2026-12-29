@@ -2,6 +2,8 @@
 
 原版第 110–115 页 · [English](../en/clrs-sup-1-l-11-3.md) · [目录](../目录.md)
 
+[教材](clrs-11-2.md#b0)
+
 <a id="b0"></a>
 
 直接寻址的问题在于，如果全域 U 很大，存储大小为 |U | 的表可能不切实际，甚至根本做不到。
@@ -92,7 +94,7 @@
 
 <a id="b22"></a>
 
-![Diagram from Hash tables](../../assets/supfig/c033.svg)
+![采用链接法的散列表](../../assets/supfig/c033-zh.svg)
 
 <a id="b23"></a>
 
@@ -377,16 +379,10 @@ $$
 
 再定义一个随机变量 $Z=\sum^{n}_{j=1}Y_{j}$，它记录链表中位于待查找元素之前的元素个数。计入待查找元素本身及所在链表中位于它之前的全部元素，我们要求的是 E \[Z + 1\]：
 
-<a id="b88"></a>
+<a id="b88"></a><a id="b89"></a>
 
 $$
-\begin{aligned}\mathrm E[Z+1]&=\mathrm E\left[1+\sum_{j=1}^nY_j\right]\\&=1+\mathrm E\left[\sum_{j=1}^n\sum_{q=0}^{m-1}\sum_{i=1}^{j-1}X_{ijq}\right]\end{aligned}
-$$
-
-<a id="b89"></a>
-
-$$
-=1+\mathrm E\left[\sum_{q=0}^{m-1}\sum_{j=1}^n\sum_{i=1}^{j-1}X_{ijq}\right]
+\begin{aligned}\mathrm E[Z+1]&=\mathrm E\left[1+\sum_{j=1}^nY_j\right]\\&=1+\mathrm E\left[\sum_{j=1}^n\sum_{q=0}^{m-1}\sum_{i=1}^{j-1}X_{ijq}\right]\\&=1+\mathrm E\left[\sum_{q=0}^{m-1}\sum_{j=1}^n\sum_{i=1}^{j-1}X_{ijq}\right]\end{aligned}
 $$
 
 <a id="b90"></a>

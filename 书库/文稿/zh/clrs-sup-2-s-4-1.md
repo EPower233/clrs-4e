@@ -2,6 +2,8 @@
 
 原版第 92–93 页 · [English](../en/clrs-sup-2-s-4-1.md) · [目录](../目录.md)
 
+[原题](clrs-4-problems.md#b0)
+
 <a id="b0"></a>
 
 注意，在下面的 (a)、(b) 和 (e) 三小题中，我们应用主定理的情况 3。它要求满足正则条件，即对某个常数 c &lt; 1 有 af(n/b) ≤ cf(n)。这些小题中的 f(n) 都具有 n<sup>k</sup> 的形式。正则条件成立，因为 af(n/b) = an<sup>k</sup>/b<sup>k</sup> = (a/b<sup>k</sup>)n<sup>k</sup> = (a/b<sup>k</sup>)f(n)，且在下述各情形中 a/b<sup>k</sup> 都是严格小于 1 的常数。
@@ -20,25 +22,13 @@ $$
 
 b. T(n) = T(8n/11) + n = Θ(n)。这是一个分治递归式，其中 a = 1、b = 11/8、f(n) = n 且 <math style="font-family:Cambria Math,math;font-size:1em"><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mi>b</mi></msub><mspace width=".15em"></mspace><mi>a</mi></mrow></msup></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">=</mo><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mrow><mn>11</mn><mo stretchy="false" lspace="0" rspace="0">/</mo><mn>8</mn></mrow></msub><mspace width=".15em"></mspace><mn>1</mn></mrow></msup></math><math style="font-family:Cambria Math,math;font-size:1em"><mo form="infix">=</mo><msup><mi>n</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>。由于 <math style="font-family:Cambria Math,math;font-size:1em"><mi>n</mi><mo>=</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><msup><mi>n</mi><mrow><msub><mi mathvariant="normal">log</mi><mrow><mn>11</mn><mo stretchy="false" lspace="0" rspace="0">/</mo><mn>8</mn></mrow></msub><mspace width=".15em"></mspace><mn>1</mn><mo>+</mo><mn>1</mn></mrow></msup><mo stretchy="false" lspace="0" rspace="0">)</mo></math> 且 a/b<sup>k</sup> = 1/(11/8)<sup>1</sup> = 8/11 &lt; 1，主定理的情况 3 适用，得到 T(n) = Θ(n)。
 
-<a id="b4"></a>
+<a id="b4"></a><a id="b5"></a>
 
-c. T(n) = 16T(n/4) + n<sup>2</sup> = Θ(n<sup>2</sup> lg n)。这是一个分治递归式，其中 a = 16、b = 4、f(n) = n<sup>2</sup> 且 $n^{\log_{b}a}=n^{\log_{4}16}=n^{2}$。由于 n<sup>2</sup> = $\Theta(n^{\log_{4}16})$，主定理的情况 2 适用，其中 k = 0，得到 T(n) =
+c. T(n) = 16T(n/4) + n<sup>2</sup> = Θ(n<sup>2</sup> lg n)。这是一个分治递归式，其中 a = 16、b = 4、f(n) = n<sup>2</sup> 且 $n^{\log_{b}a}=n^{\log_{4}16}=n^{2}$。由于 n<sup>2</sup> = $\Theta(n^{\log_{4}16})$，主定理的情况 2 适用，其中 k = 0，得到 $T(n)=\Theta(n^2\lg n)$。
 
-<a id="b5"></a>
+<a id="b6"></a><a id="b7"></a>
 
-$$
-\Theta (n^{2} \lg  n) .
-$$
-
-<a id="b6"></a>
-
-d. T(n) = 4T(n/2) + n<sup>2</sup> lg n = Θ(n<sup>2</sup> lg<sup>2</sup> n)。这是一个分治递归式，其中 a = 4、b = 2、f(n) = n<sup>2</sup> lg n 且 $n^{\log_{b}a}=n^{\log_{2}4}=n^{2}$。主定理的情况 2 仍然适用，这次 k = 1，得到 T(n) =
-
-<a id="b7"></a>
-
-$$
-\Theta (n^{2} \lg ^{2} n) .
-$$
+d. T(n) = 4T(n/2) + n<sup>2</sup> lg n = Θ(n<sup>2</sup> lg<sup>2</sup> n)。这是一个分治递归式，其中 a = 4、b = 2、f(n) = n<sup>2</sup> lg n 且 $n^{\log_{b}a}=n^{\log_{2}4}=n^{2}$。主定理的情况 2 仍然适用，这次 k = 1，得到 $T(n)=\Theta(n^2\lg^2 n)$。
 
 <a id="b8"></a>
 

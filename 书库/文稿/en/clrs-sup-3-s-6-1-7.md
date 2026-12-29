@@ -2,12 +2,8 @@
 
 Source page 74 · [中文](../zh/clrs-sup-3-s-6-1-7.md) · [目录](../目录.md)
 
-<a id="b0"></a>
+[Question](clrs-6-1.md#b25)
 
-No, this array is not a max-heap. Element 15 has 13 and 16 as children, and
+<a id="b0"></a><a id="b1"></a>
 
-<a id="b1"></a>
-
-$$
-16 > 15 .
-$$
+No, this array is not a max-heap. Element 15 has 13 and 16 as children, and $16 > 15$.

@@ -2,6 +2,8 @@
 
 Source pages 737–738 · [中文](../zh/clrs-sup-2-s-35-4.md) · [目录](../目录.md)
 
+[Question](clrs-35-problems.md#b16)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Consider a path of four vertices: G = (V, E), with V = {a, b, c, d} and E = {(a, b), (b, c), (c, d)}. The set {(b, c)} is a maximal matching, while {(a, b), (c, d)} is a maximum matching.

@@ -2,6 +2,8 @@
 
 Source pages 583–585 · [中文](../zh/clrs-sup-2-l-23-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-23-3.md#b0)
+
 <a id="b0"></a>
 
 #### Idea
@@ -10,15 +12,9 @@ Source pages 583–585 · [中文](../zh/clrs-sup-2-l-23-4.md) · [目录](../�
 
 If the graph is sparse, it pays to run Dijkstra’s algorithm once from each vertex.
 
-<a id="b2"></a>
+<a id="b2"></a><a id="b3"></a>
 
-If we use a Fibonacci heap for the priority queue, the running time is down to O(V<sup>2</sup> lg V + VE), which is better than `FLOYD-WARSHALL`’s Θ(V<sup>3</sup>) time if
-
-<a id="b3"></a>
-
-$$
-E = o(V^{2}) .
-$$
+If we use a Fibonacci heap for the priority queue, the running time is down to O(V<sup>2</sup> lg V + VE), which is better than `FLOYD-WARSHALL`’s Θ(V<sup>3</sup>) time if $E = o(V^{2})$.
 
 <a id="b4"></a>
 

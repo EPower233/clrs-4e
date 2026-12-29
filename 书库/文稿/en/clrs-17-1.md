@@ -2,6 +2,8 @@
 
 Source pages 633–640 · [中文](../zh/clrs-17-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-17-2.md#b0) · [Manual](clrs-sup-2-l-17-2.md#b0)
+
 参校 · 中文第 3 版 · 14.1 动态顺序统计 · 第 207 页
 
 <a id="b0"></a>
@@ -169,7 +171,7 @@ Since inserting into a red-black tree requires at most two rotations, updating t
 
 <a id="b34"></a>
 
-![Figure 17.2 Updating subtree sizes during rotations. The updates are local, requiring o…](../../assets/clrs/i9905.jpg)
+![Figure 17.2 · Updating subtree sizes during rotation](../../assets/art4/i9905-en.svg)
 
 <a id="b35"></a>
 
@@ -187,46 +189,46 @@ Deletion from a red-black tree also consists of two phases: the first operates o
 
 <strong>17.1-1</strong> Show how OS-SELECT(<em>T</em>.<em>root</em>, 10) operates on the red-black tree <em>T</em> shown in [Figure 17.1](clrs-17-1.md#b1).
 
-[答案](clrs-sup-3-s-17-1-1.md#b0) · [手册](clrs-sup-2-s-17-1-1.md#b0)
+[Solution](clrs-sup-3-s-17-1-1.md#b0) · [Manual](clrs-sup-2-s-17-1-1.md#b0)
 
 <a id="b39"></a>
 
 <strong>17.1-2</strong> Show how OS-RANK(<em>T</em>, <em>x</em>) operates on the red-black tree <em>T</em> shown in [Figure 17.1](clrs-17-1.md#b1) and the node <em>x</em> with <em>x</em>.<em>key</em> = 35.
 
-[答案](clrs-sup-3-s-17-1-2.md#b0) · [手册](clrs-sup-2-s-17-1-2.md#b0)
+[Solution](clrs-sup-3-s-17-1-2.md#b0) · [Manual](clrs-sup-2-s-17-1-2.md#b0)
 
 <a id="b40"></a>
 
 <strong>17.1-3</strong> Write a nonrecursive version of OS-SELECT.
 
-[答案](clrs-sup-3-s-17-1-3.md#b0) · [手册](clrs-sup-2-s-17-1-3.md#b0)
+[Solution](clrs-sup-3-s-17-1-3.md#b0) · [Manual](clrs-sup-2-s-17-1-3.md#b0)
 
 <a id="b41"></a>
 
 <strong>17.1-4</strong> Write a procedure OS-KEY-RANK(<em>T</em>, <em>k</em>) that takes an order-statistic tree <em>T</em> and a key <em>k</em> and returns the rank of <em>k</em> in the dynamic set represented by <em>T</em>. Assume that the keys of <em>T</em> are distinct.
 
-[答案](clrs-sup-3-s-17-1-4.md#b0) · [手册](clrs-sup-2-s-17-1-4.md#b0)
+[Solution](clrs-sup-3-s-17-1-4.md#b0) · [Manual](clrs-sup-2-s-17-1-4.md#b0)
 
 <a id="b42"></a>
 
 <strong>17.1-5</strong> Given an element <em>x</em> in an <em>n</em>-node order-statistic tree and a natural number <em>i</em>, show how to determine the <em>i</em>th successor of <em>x</em> in the linear order of the tree in <em>O</em>(lg <em>n</em>) time.
 
-[答案](clrs-sup-3-s-17-1-5.md#b0) · [手册](clrs-sup-2-s-17-1-5.md#b0)
+[Solution](clrs-sup-3-s-17-1-5.md#b0) · [Manual](clrs-sup-2-s-17-1-5.md#b0)
 
 <a id="b43"></a>
 
 <strong>17.1-6</strong> The procedures OS-SELECT and OS-RANK use the <em>size</em> attribute of a node only to compute a rank. Suppose that you store in each node its rank in the subtree of which it is the root instead of the <em>size</em> attribute. Show how to maintain this information during insertion and deletion. (Remember that these two operations can cause rotations.)
 
-[答案](clrs-sup-3-s-17-1-6.md#b0) · [手册](clrs-sup-2-s-17-1-6.md#b0)
+[Solution](clrs-sup-3-s-17-1-6.md#b0) · [Manual](clrs-sup-2-s-17-1-6.md#b0)
 
 <a id="b44"></a>
 
 <strong>17.1-7</strong> Show how to use an order-statistic tree to count the number of inversions (see [Problem 2-4](clrs-2-problems.md#b28) on page 47) in an array of <em>n</em> distinct elements in <em>O</em>(<em>n</em> lg <em>n</em>) time.
 
-[答案](clrs-sup-3-s-17-1-7.md#b0) · [手册](clrs-sup-2-s-17-1-7.md#b0)
+[Solution](clrs-sup-3-s-17-1-7.md#b0) · [Manual](clrs-sup-2-s-17-1-7.md#b0)
 
 <a id="b45"></a>
 
 <strong>★ 17.1-8</strong> Consider <em>n</em> chords on a circle, each defined by its endpoints. Describe an <em>O</em>(<em>n</em> lg <em>n</em>)-time algorithm to determine the number of pairs of chords that intersect inside the circle. (For example, if the <em>n</em> chords are all diameters that meet at the center, then the answer is $\binom n2$.) Assume that no two chords share an endpoint.
 
-[答案](clrs-sup-3-s-17-1-8.md#b0) · [手册](clrs-sup-2-s-17-1-8.md#b0)
+[Solution](clrs-sup-3-s-17-1-8.md#b0) · [Manual](clrs-sup-2-s-17-1-8.md#b0)

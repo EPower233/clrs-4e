@@ -2,6 +2,8 @@
 
 Source pages 45–47 · [中文](../zh/clrs-sup-2-l-3-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-3-1.md#b0)
+
 <a id="b0"></a>
 
 > \[[Section 3.1](clrs-3-1.md) does not go over formal definitions of O-notation, Ω-notation, and Θ-notation, but is intended to informally introduce the three most commonly used types of asymptotic notation and show how to use these notations to reason about the worst-case running time of insertion sort.\]

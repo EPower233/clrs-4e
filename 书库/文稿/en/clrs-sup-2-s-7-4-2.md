@@ -2,6 +2,8 @@
 
 Source pages 163–165 · [中文](../zh/clrs-sup-2-s-7-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-7-4.md#b48)
+
 <a id="b0"></a>
 
 To show that quicksort’s best-case running time is Ω(n lg n), we use a technique similar to the one used in [Section 7.4.1](clrs-7-4.md#b1) to show that its worst-case running time is O(n<sup>2</sup>).
@@ -64,15 +66,9 @@ $$
 \begin{aligned}&=cn\lg n-cn-c\lg(n-1)-cn+c+\Theta(n)\\&=cn\lg n-(2cn+c\lg(n-1)-c)+\Theta(n)\\&\ge cn\lg n,\end{aligned}
 $$
 
-<a id="b12"></a>
+<a id="b12"></a><a id="b13"></a>
 
-since we can pick the constant c small enough so that the Θ(n) term dominates the quantity 2cn + c lg(n − 1) − c. Thus, the best-case running time of quicksort is
-
-<a id="b13"></a>
-
-$$
-\Omega (n \lg  n) .
-$$
+since we can pick the constant c small enough so that the Θ(n) term dominates the quantity 2cn + c lg(n − 1) − c. Thus, the best-case running time of quicksort is $\Omega (n \lg  n)$.
 
 <a id="b14"></a>
 

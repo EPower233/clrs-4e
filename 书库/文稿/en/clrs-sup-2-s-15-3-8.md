@@ -2,6 +2,8 @@
 
 Source page 409 · [中文](../zh/clrs-sup-2-s-15-3-8.md) · [目录](../目录.md)
 
+[Question](clrs-15-3.md#b69)
+
 <a id="b0"></a>
 
 Suppose that the input file consists of n bits. There are 2<sup>n</sup> possible n-bit input files. The total number of bits in all possible n-bit input files is n2<sup>n</sup>, so that decompression must be able to recover n2<sup>n</sup> bits in all. Since the compression scheme is lossless, there must be at least 2<sup>n</sup> different output files.

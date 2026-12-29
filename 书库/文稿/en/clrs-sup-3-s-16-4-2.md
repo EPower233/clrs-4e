@@ -2,6 +2,8 @@
 
 Source page 244 · [中文](../zh/clrs-sup-3-s-16-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-16-4.md#b79)
+
 <a id="b0"></a>
 
 [Theorem 11.6](clrs-11-4.md#b35), [Corollary 11.7](clrs-11-4.md#b46), and [Theorem 11.8](clrs-11-4.md#b50) all require the load factor α to be less than 1. Otherwise, because the number of probes has a fraction 1/(1 − α), the number of probes for inserting and searching could be unbounded.

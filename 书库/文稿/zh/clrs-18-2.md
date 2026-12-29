@@ -165,7 +165,7 @@ B-TREE-INSERT 的工作原理如下。如果根已满，第 3 行就调用 B-TRE
 
 <a id="b28"></a>
 
-![Figure 18.6 Splitting the root with t = 4. Root node r splits in two, and a new root no…](../../assets/clrs/i10305.jpg)
+![18.6 · t = 4 时根的分裂](../../assets/art4/i10305-zh.svg)
 
 <a id="b29"></a>
 

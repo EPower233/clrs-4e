@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>快速排序的随机化版本 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-l-7-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-l-7-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-l-7-4">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-l-7-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 7 章 · 快速排序</h2><a href="clrs-sup-2-l-7-1.html">第 7 章 · 概述</a>
+<a href="clrs-sup-2-l-7-2.html">快速排序的过程</a>
+<a href="clrs-sup-2-l-7-3.html">快速排序的性能</a>
+<a href="clrs-sup-2-l-7-4.html" aria-current="page">快速排序的随机化版本</a>
+<a href="clrs-sup-2-l-7-5.html">快速排序分析</a>
+<a href="clrs-sup-2-s-7-1-2.html">练习 7.1-2 解答</a>
+<a href="clrs-sup-2-s-7-1-3.html">练习 7.1-3 解答</a>
+<a href="clrs-sup-2-s-7-1-4.html">练习 7.1-4 解答</a>
+<a href="clrs-sup-2-s-7-2-1.html">练习 7.2-1 解答</a>
+<a href="clrs-sup-2-s-7-2-2.html">练习 7.2-2 解答</a>
+<a href="clrs-sup-2-s-7-2-3.html">练习 7.2-3 解答</a>
+<a href="clrs-sup-2-s-7-2-4.html">练习 7.2-4 解答</a>
+<a href="clrs-sup-2-s-7-2-5.html">练习 7.2-5 解答</a>
+<a href="clrs-sup-2-s-7-2-6.html">练习 7.2-6 解答</a>
+<a href="clrs-sup-2-s-7-3-1.html">练习 7.3-1 解答</a>
+<a href="clrs-sup-2-s-7-3-2.html">练习 7.3-2 解答</a>
+<a href="clrs-sup-2-s-7-4-2.html">练习 7.4-2 解答</a>
+<a href="clrs-sup-2-s-7-2.html">思考题 7-2 解答</a>
+<a href="clrs-sup-2-s-7-3.html">思考题 7-3 解答</a>
+<a href="clrs-sup-2-s-7-4.html">思考题 7-4 解答</a>
+<a href="clrs-sup-2-s-7-5.html">思考题 7-5 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-l-7-4">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 7 章 · 快速排序 · 原版第 156–157 页</div>
+<h1>快速排序的随机化版本</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-7-3.html#b0" title="7.3 随机化快速排序">教材</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell">• 我们一直假设所有输入排列出现的可能性都相同。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b0" lang="en">English</a></div>
+<div class="row k-li" id="b1"><div class="cell">• 这一假设并不总是成立。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">• 为了解决这个问题，我们在快速排序中引入随机化。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">• 可以对输入数组进行随机排列。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">• 这里采用随机抽样，即随机选取一个元素。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b4" lang="en">English</a></div>
+<div class="row k-li" id="b5"><div class="cell">• 不再总以 <span class="math">A[r]</span> 为主元，而是从正在排序的子数组中随机选取一个元素作为主元。</div><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b5" lang="en">English</a></div>
+<div class="row k-code" id="b6"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">RANDOMIZED-PARTITION(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">i = RANDOM(p, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">exchange A[r] with A[i]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return PARTITION(A, p, r)</span></span></code></pre><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">随机选取主元使得输入数组的划分平均而言相当均衡。</p><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b7" lang="en">English</a></div>
+<div class="row k-code" id="b8"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">RANDOMIZED-QUICKSORT(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if p &lt; r</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">q = RANDOMIZED-PARTITION(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">RANDOMIZED-QUICKSORT(A, p, q − 1)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">RANDOMIZED-QUICKSORT(A, q + 1, r)</span></span></code></pre><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">将快速排序随机化后，就没有哪一类特定的数组必定导致最坏情况。例如，已排序的数组会使非随机化的 <code>QUICKSORT</code> 出现最坏情况，但在 <code>RANDOMIZED-QUICKSORT</code> 中导致最坏情况的可能性极小。</p><a class="pair" href="../en/clrs-sup-2-l-7-4.html#b9" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-l-7-3.html" rel="prev"><small>← 上一节</small>快速排序的性能</a><a href="clrs-sup-2-l-7-5.html" rel="next"><small>下一节 →</small>快速排序分析</a></nav>
+<footer><a href="../index.html#clrs-sup-2-l-7-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

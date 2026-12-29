@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 7-5 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-7-5.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-7-5"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-7-5">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-7-5.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 7 · Quicksort</h2><a href="clrs-sup-2-l-7-1.html">Chapter 7 overview</a>
+<a href="clrs-sup-2-l-7-2.html">Description of quicksort</a>
+<a href="clrs-sup-2-l-7-3.html">Performance of quicksort</a>
+<a href="clrs-sup-2-l-7-4.html">Randomized version of quicksort</a>
+<a href="clrs-sup-2-l-7-5.html">Analysis of quicksort</a>
+<a href="clrs-sup-2-s-7-1-2.html">Solution to Exercise 7.1-2</a>
+<a href="clrs-sup-2-s-7-1-3.html">Solution to Exercise 7.1-3</a>
+<a href="clrs-sup-2-s-7-1-4.html">Solution to Exercise 7.1-4</a>
+<a href="clrs-sup-2-s-7-2-1.html">Solution to Exercise 7.2-1</a>
+<a href="clrs-sup-2-s-7-2-2.html">Solution to Exercise 7.2-2</a>
+<a href="clrs-sup-2-s-7-2-3.html">Solution to Exercise 7.2-3</a>
+<a href="clrs-sup-2-s-7-2-4.html">Solution to Exercise 7.2-4</a>
+<a href="clrs-sup-2-s-7-2-5.html">Solution to Exercise 7.2-5</a>
+<a href="clrs-sup-2-s-7-2-6.html">Solution to Exercise 7.2-6</a>
+<a href="clrs-sup-2-s-7-3-1.html">Solution to Exercise 7.3-1</a>
+<a href="clrs-sup-2-s-7-3-2.html">Solution to Exercise 7.3-2</a>
+<a href="clrs-sup-2-s-7-4-2.html">Solution to Exercise 7.4-2</a>
+<a href="clrs-sup-2-s-7-2.html">Solution to Problem 7-2</a>
+<a href="clrs-sup-2-s-7-3.html">Solution to Problem 7-3</a>
+<a href="clrs-sup-2-s-7-4.html">Solution to Problem 7-4</a>
+<a href="clrs-sup-2-s-7-5.html" aria-current="page">Solution to Problem 7-5</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-7-5">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 7 · Quicksort · Original pages 168–169</div>
+<h1>Solution to Problem 7-5</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-7-problems.html#b38" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell"><strong><em>a.</em></strong> <code>TRE-QUICKSORT</code> does exactly what <code>QUICKSORT</code> does, so that it sorts correctly.</div><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell"><code>QUICKSORT</code> and <code>TRE-QUICKSORT</code> do the same partitioning, and then each calls itself with arguments <span class="math">A, p, q − 1</span>. <code>QUICKSORT</code> then calls itself again, with</p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b2"><aside class="cell"><span class="math"><sup>1</sup></span> And Curly’s a dope.</aside><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">arguments <span class="math">A, q + 1, r</span>. <code>TRE-QUICKSORT</code> instead sets <span class="math">p = q + 1</span> and performs another iteration of its <strong>while</strong> loop. This executes the same operations as calling itself with <span class="math">A, q + 1, r</span>, because in both cases, the first and third arguments (<span class="math">A</span> and <span class="math">r</span>) have the same values as before, and <span class="math">p</span> has the old value of <span class="math">q + 1</span>.</p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong><em>b.</em></strong> The stack depth of <code>TRE-QUICKSORT</code> will be <span class="math">Θ(n)</span> on an <span class="math">n</span>-element input array if there are <span class="math">Θ(n)</span> recursive calls to <code>TRE-QUICKSORT</code>. This happens if every call to <code>PARTITION</code><span class="math">(A, p, r)</span> returns <span class="math">q = r</span>. The sequence of recursive calls in this scenario is</div><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b5"><p class="cell"><code>TRE-QUICKSORT</code><span class="math">(A, 1, n),</span> <code>TRE-QUICKSORT</code><span class="math">(A, 1, n − 1),</span> <code>TRE-QUICKSORT</code><span class="math">(A, 1, n − 2),</span> <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">⋮</mi><mpadded height="0em" voffset="0em"><mspace mathbackground="black" width="0em" height="1.5em"></mspace></mpadded></mrow><annotation encoding="application/x-tex">\vdots</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.53em;vertical-align:-0.03em;"></span><span class="mord"><span class="mord">⋮</span><span class="mord katex-rule" style="border-right-width:0em;border-top-width:1.5em;bottom:0em;"></span></span></span></span></span></span></p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell"><code>TRE-QUICKSORT</code><span class="math">(A, 1, 1).</span></p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Any array that is already sorted in increasing order will cause TRE-<code>QUICKSORT</code> to behave this way.</p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b8"><div class="cell"><strong><em>c.</em></strong> The problem demonstrated by the scenario in part (b) is that each invocation of <code>TRE-QUICKSORT</code> calls <code>TRE-QUICKSORT</code> again with almost the same range. To avoid such behavior, we must change <code>TRE-QUICKSORT</code> so that the recursive call is on a smaller interval of the array. The following variation of TRE-<code>QUICKSORT</code> checks which of the two subarrays returned from <code>PARTITION</code> is smaller and recurses on the smaller subarray, which is at most half the size of the current array. Since the array size is reduced by at least half on each recursive call, the number of recursive calls, and hence the stack depth, is <span class="math">Θ(lg n)</span> in the worst case. Note that this method works no matter how partitioning is performed (as long as the <code>PARTITION</code> procedure has the same functionality as the procedure given in <a href="clrs-7-1.html">Section 7.1</a>).</div><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b9"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">TRE-QUICKSORT′(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">while p &lt; r</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">// Partition and sort the small subarray first.</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">q = PARTITION(A, p, r)</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if q − p &lt; r − q</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">TRE-QUICKSORT′(A, p, q − 1)</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">p = q + 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">else TRE-QUICKSORT′(A, q + 1, r)</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">r = q − 1</span></span></code></pre><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b10"><p class="cell">The expected running time is not affected, because exactly the same work is done as before: the same partitions are produced, and the same subarrays are sorted.</p><a class="pair" href="../zh/clrs-sup-2-s-7-5.html#b10" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-7-4.html" rel="prev"><small>← Previous</small>Solution to Problem 7-4</a><a href="clrs-sup-2-l-8-1.html" rel="next"><small>Next →</small>Chapter 8 overview</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-7-5">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Exercise 11.2-6 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-11-2-6.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-11-2-6"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-11-2-6">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-11-2-6.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 11 · Hash Tables</h2><a href="clrs-sup-2-l-11-1.html">Chapter 11 overview</a>
+<a href="clrs-sup-2-l-11-2.html">Direct-address tables</a>
+<a href="clrs-sup-2-l-11-3.html">Hash tables</a>
+<a href="clrs-sup-2-l-11-4.html">Hash functions</a>
+<a href="clrs-sup-2-l-11-5.html">Open addressing</a>
+<a href="clrs-sup-2-l-11-6.html">Practical considerations</a>
+<a href="clrs-sup-2-s-11-1-1.html">Solution to Exercise 11.1-1</a>
+<a href="clrs-sup-2-s-11-1-2.html">Solution to Exercise 11.1-2</a>
+<a href="clrs-sup-2-s-11-1-3.html">Solution to Exercise 11.1-3</a>
+<a href="clrs-sup-2-s-11-1-4.html">Solution to Exercise 11.1-4</a>
+<a href="clrs-sup-2-s-11-2-1.html">Solution to Exercise 11.2-1</a>
+<a href="clrs-sup-2-s-11-2-3.html">Solution to Exercise 11.2-3</a>
+<a href="clrs-sup-2-s-11-2-4.html">Solution to Exercise 11.2-4</a>
+<a href="clrs-sup-2-s-11-2-5.html">Solution to Exercise 11.2-5</a>
+<a href="clrs-sup-2-s-11-2-6.html" aria-current="page">Solution to Exercise 11.2-6</a>
+<a href="clrs-sup-2-s-11-3-1.html">Solution to Exercise 11.3-1</a>
+<a href="clrs-sup-2-s-11-3-2.html">Solution to Exercise 11.3-2</a>
+<a href="clrs-sup-2-s-11-3-3.html">Solution to Exercise 11.3-3</a>
+<a href="clrs-sup-2-s-11-3-5.html">Solution to Exercise 11.3-5</a>
+<a href="clrs-sup-2-s-11-4-3.html">Solution to Exercise 11.4-3</a>
+<a href="clrs-sup-2-s-11-1.html">Solution to Problem 11-1</a>
+<a href="clrs-sup-2-s-11-2.html">Solution to Problem 11-2</a>
+<a href="clrs-sup-2-s-11-3.html">Solution to Problem 11-3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-11-2-6">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 11 · Hash Tables · Original pages 263–264</div>
+<h1>Solution to Exercise 11.2-6</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-11-2.html#b60" title="11.2 Hash tables">Question</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">We can view the hash table as if it had <span class="math">m</span> rows and <span class="math">L</span> columns; each row stores one chain. This imaginary array has <span class="math">mL</span> entries storing <span class="math">n</span> keys, and <span class="math">mL − n</span> empty values. Suppose that we also have an array <span class="math">length[0: m − 1]</span> giving the length of each chain. Randomly pick a row <span class="math">i ∈ {0, …, m − 1}</span> and a column <span class="math">j ∈ {1, …, L}</span> until <span class="math">j ≤ length[i]</span>, so that <span class="math">i</span> and <span class="math">j</span> represent an element that is in the <span class="math">j</span> th position of the chain for slot <span class="math">i</span>. Then, go to the chain in slot <span class="math">i</span>, traverse <span class="math">j</span> places down the chain, and return the key in the <span class="math">j</span> th position.</p><a class="pair" href="../zh/clrs-sup-2-s-11-2-6.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">We can view the process of selecting row <span class="math">i</span> and column <span class="math">j</span> by a geometric distribution with the probability of success as <span class="math">n/mL = α/L</span>. By equation (C.36), the expected number of trials is <span class="math">L/α</span>. Then <span class="math">O(L)</span> time is needed to traverse the chain to find the element, giving an expected time of <span class="math">O(L ⋅ (1 + 1/α))</span>.</p><a class="pair" href="../zh/clrs-sup-2-s-11-2-6.html#b1" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-11-2-5.html" rel="prev"><small>← Previous</small>Solution to Exercise 11.2-5</a><a href="clrs-sup-2-s-11-3-1.html" rel="next"><small>Next →</small>Solution to Exercise 11.3-1</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-11-2-6">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

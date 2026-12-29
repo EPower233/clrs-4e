@@ -2,6 +2,8 @@
 
 原版第 237–239 页 · [English](../en/clrs-sup-2-s-10-3.md) · [目录](../目录.md)
 
+[原题](clrs-10-problems.md#b8)
+
 <a id="b0"></a>
 
 a. 根据题意，`COMPACT-LIST-SEARCH` 显然正确。为了说明两个算法返回相同的结果，下面证明 `COMPACT-LIST-SEARCH`′ 是正确的。
@@ -42,15 +44,9 @@ a. 根据题意，`COMPACT-LIST-SEARCH` 显然正确。为了说明两个算法�
 
 在这种情况下，`COMPACT-LIST-SEARCH`′ 接着执行第 8 行，在线性扫描链表的过程中查找满足 key\[i\] ≥ k 的 i，直到找到为止。`COMPACT-LIST-SEARCH` 的 <strong>while</strong> 循环中第 8 行沿链表逐个位置前进。第 t 次迭代之后，`COMPACT-LIST-SEARCH` 还剩 r − t 次迭代。因此，到其 <strong>while</strong> 循环的第 r 次迭代时，`COMPACT-LIST-SEARCH` 在链表中至少已前进到位置 î + r − t。
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-因此，`COMPACT-LIST-SEARCH`′ 至少要检查链表中接下来的 r − t 个位置，所以第 8–9 行的 <strong>while</strong> 循环至少迭代 r − t 次。于是，<strong>for</strong> 循环和 <strong>while</strong> 循环的迭代总次数至少为
-
-<a id="b11"></a>
-
-$$
-t + (r - t) = r .
-$$
+因此，`COMPACT-LIST-SEARCH`′ 至少要检查链表中接下来的 r − t 个位置，所以第 8–9 行的 <strong>while</strong> 循环至少迭代 r − t 次。于是，<strong>for</strong> 循环和 <strong>while</strong> 循环的迭代总次数至少为 $t + (r - t) = r$。
 
 <a id="b12"></a>
 
@@ -134,12 +130,12 @@ $$
 
 <a id="b29"></a>
 
-f. 由 (b) 可知，`COMPACT-LIST-SEARCH`′ 的期望运行时间为 O(t + E \[X<sub>t</sub>\])。因此有 t + E \[X<sub>t</sub>\] ≤ t + n/(t + 1) =
+f. 由 (b) 可知，`COMPACT-LIST-SEARCH`′ 的期望运行时间为 O(t + E \[X<sub>t</sub>\])。因此有
 
 <a id="b30"></a>
 
 $$
-O\left(t + \frac{n}{t}\right) .
+t+\mathrm E[X_t]\le t+\frac{n}{t+1}=O\left(t+\frac{n}{t}\right).
 $$
 
 <a id="b31"></a>

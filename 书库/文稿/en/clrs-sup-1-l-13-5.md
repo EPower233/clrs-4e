@@ -2,6 +2,8 @@
 
 Source pages 145–150 · [中文](../zh/clrs-sup-1-l-13-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-13-4.md#b0)
+
 <a id="b0"></a>
 
 > \[Because deletion from a binary search tree changed in the third edition, so did deletion from a red-black tree. As with deletion from a binary search tree, the node z deleted from a red-black tree is always the node z passed to the deletion procedure.\]

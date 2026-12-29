@@ -2,6 +2,8 @@
 
 Source pages 229–233 · [中文](../zh/clrs-6-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-6-2.md#b0) · [Manual](clrs-sup-2-l-6-2.md#b0)
+
 参校 · 中文第 3 版 · 6.1 堆 · 第 98 页
 
 <a id="b0"></a>
@@ -10,7 +12,7 @@ The <strong><em>(binary) heap</em></strong> data structure is an array object th
 
 <a id="b1"></a>
 
-![Figure 6.1 A max-heap viewed as (a) a binary tree and (b) an array. The number within t…](../../assets/clrs/i4088.jpg)
+![Figure 6.1 · Two views of a max-heap](../../assets/art4/i4088-en.svg)
 
 <a id="b2"></a>
 
@@ -93,46 +95,46 @@ Viewing a heap as a tree, we define the <strong><em>height</em></strong> of a no
 
 <strong>6.1-1</strong> What are the minimum and maximum numbers of elements in a heap of height <em>h</em>?
 
-[答案](clrs-sup-3-s-6-1-1.md#b0) · [手册](clrs-sup-2-s-6-1-1.md#b0)
+[Solution](clrs-sup-3-s-6-1-1.md#b0) · [Manual](clrs-sup-2-s-6-1-1.md#b0)
 
 <a id="b20"></a>
 
 <strong>6.1-2</strong> Show that an <em>n</em>-element heap has height ⌊lg <em>n</em>⌋.
 
-[答案](clrs-sup-3-s-6-1-2.md#b0) · [手册](clrs-sup-2-s-6-1-2.md#b0)
+[Solution](clrs-sup-3-s-6-1-2.md#b0) · [Manual](clrs-sup-2-s-6-1-2.md#b0)
 
 <a id="b21"></a>
 
 <strong>6.1-3</strong> Show that in any subtree of a max-heap, the root of the subtree contains the largest value occurring anywhere in that subtree.
 
-[答案](clrs-sup-3-s-6-1-3.md#b0) · [手册](clrs-sup-2-s-6-1-3.md#b0)
+[Solution](clrs-sup-3-s-6-1-3.md#b0) · [Manual](clrs-sup-2-s-6-1-3.md#b0)
 
 <a id="b22"></a>
 
 <strong>6.1-4</strong> Where in a max-heap might the smallest element reside, assuming that all elements are distinct?
 
-[答案](clrs-sup-3-s-6-1-4.md#b0) · [手册](clrs-sup-2-s-6-1-4.md#b0)
+[Solution](clrs-sup-3-s-6-1-4.md#b0) · [Manual](clrs-sup-2-s-6-1-4.md#b0)
 
 <a id="b23"></a>
 
 <strong>6.1-5</strong> At which levels in a max-heap might the <em>k</em>th largest element reside, for 2 ≤ <em>k</em> ≤ ⌊<em>n</em>/2⌋, assuming that all elements are distinct?
 
-[答案](clrs-sup-3-s-6-1-5.md#b0) · [手册](clrs-sup-2-s-6-1-5.md#b0)
+[Solution](clrs-sup-3-s-6-1-5.md#b0) · [Manual](clrs-sup-2-s-6-1-5.md#b0)
 
 <a id="b24"></a>
 
 <strong>6.1-6</strong> Is an array that is in sorted order a min-heap?
 
-[答案](clrs-sup-3-s-6-1-6.md#b0) · [手册](clrs-sup-2-s-6-1-6.md#b0)
+[Solution](clrs-sup-3-s-6-1-6.md#b0) · [Manual](clrs-sup-2-s-6-1-6.md#b0)
 
 <a id="b25"></a>
 
 <strong>6.1-7</strong> Is the array with values 〈33, 19, 20, 15, 13, 10, 2, 13, 16, 12〉 a max-heap?
 
-[答案](clrs-sup-3-s-6-1-7.md#b0) · [手册](clrs-sup-2-s-6-1-7.md#b0)
+[Solution](clrs-sup-3-s-6-1-7.md#b0) · [Manual](clrs-sup-2-s-6-1-7.md#b0)
 
 <a id="b26"></a>
 
 <strong>6.1-8</strong> Show that, with the array representation for storing an <em>n</em>-element heap, the leaves are the nodes indexed by ⌊<em>n</em>/2⌋ + 1, ⌊<em>n</em>/2⌋ + 2, … , <em>n</em>.
 
-[答案](clrs-sup-3-s-6-1-8.md#b0) · [手册](clrs-sup-2-s-6-1-8.md#b0)
+[Solution](clrs-sup-3-s-6-1-8.md#b0) · [Manual](clrs-sup-2-s-6-1-8.md#b0)

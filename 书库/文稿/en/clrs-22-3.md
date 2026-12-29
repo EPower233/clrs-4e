@@ -2,6 +2,8 @@
 
 Source pages 804–812 · [中文](../zh/clrs-22-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-4.md#b0) · [Manual](clrs-sup-2-l-22-4.md#b0)
+
 参校 · 中文第 3 版 · 24.3 Dijkstra算法 · 第 397 页
 
 <a id="b0"></a>
@@ -52,7 +54,7 @@ Because Dijkstra’s algorithm always chooses the “lightest” or “closest�
 
 <a id="b8"></a>
 
-![Figure 22.7 The proof of Theorem 22.6. Vertex u is selected to be added into set S in l…](../../assets/clrs/i12353.jpg)
+![22.7 · First vertex outside S](../../assets/art4/i12353-en.svg)
 
 <a id="b9"></a>
 
@@ -150,13 +152,13 @@ Dijkstra’s algorithm resembles both breadth-first search (see [Section 20.2](c
 
 <strong>22.3-2</strong> Give a simple example of a directed graph with negative-weight edges for which Dijkstra’s algorithm produces an incorrect answer. Why doesn’t the proof of [Theorem 22.6](clrs-22-3.md#b10) go through when negative-weight edges are allowed?
 
-[答案](clrs-sup-3-s-22-3-2.md#b0) · [手册](clrs-sup-2-s-22-3-2.md#b0)
+[Solution](clrs-sup-3-s-22-3-2.md#b0) · [Manual](clrs-sup-2-s-22-3-2.md#b0)
 
 <a id="b32"></a>
 
 <strong>22.3-3</strong> Suppose that you change line 6 of Dijkstra’s algorithm to read
 
-[答案](clrs-sup-3-s-22-3-3.md#b0) · [手册](clrs-sup-2-s-22-3-3.md#b0)
+[Solution](clrs-sup-3-s-22-3-3.md#b0) · [Manual](clrs-sup-2-s-22-3-3.md#b0)
 
 <a id="b33"></a>
 
@@ -170,25 +172,25 @@ This change causes the <strong>while</strong> loop to execute |<em>V</em>| − 1
 
 <strong>22.3-4</strong> Modify the DIJKSTRA procedure so that the priority queue <em>Q</em> is more like the queue in the BFS procedure in that it contains only vertices that have been reached from source <em>s</em> so far: <em>Q</em> ⊆ <em>V</em> − <em>S</em> and <em>v</em> ∈ <em>Q</em> implies <em>v</em><em>.</em><em>d</em> ≠ ∞.
 
-[答案](clrs-sup-3-s-22-3-4.md#b0) · [手册](clrs-sup-2-s-22-3-4.md#b0)
+[Solution](clrs-sup-3-s-22-3-4.md#b0) · [Manual](clrs-sup-2-s-22-3-4.md#b0)
 
 <a id="b36"></a>
 
 <strong>22.3-5</strong> Professor Gaedel has written a program that he claims implements Dijkstra’s algorithm. The program produces <em>v</em><em>.</em><em>d</em> and <em>v</em>.π for each vertex <em>v</em> ∈ <em>V</em>. Give an <em>O</em>(<em>V</em> + <em>E</em>)-time algorithm to check the output of the professor’s program. It should determine whether the <em>d</em> and π attributes match those of some shortest-paths tree. You may assume that all edge weights are nonnegative.
 
-[答案](clrs-sup-3-s-22-3-5.md#b0) · [手册](clrs-sup-2-s-22-3-5.md#b0)
+[Solution](clrs-sup-3-s-22-3-5.md#b0) · [Manual](clrs-sup-2-s-22-3-5.md#b0)
 
 <a id="b37"></a>
 
 <strong>22.3-6</strong> Professor Newman thinks that he has worked out a simpler proof of correctness for Dijkstra’s algorithm. He claims that Dijkstra’s algorithm relaxes the edges of every shortest path in the graph in the order in which they appear on the path, and therefore the path-relaxation property applies to every vertex reachable from the source. Show that the professor is mistaken by constructing a directed graph for which Dijkstra’s algorithm relaxes the edges of a shortest path out of order.
 
-[答案](clrs-sup-3-s-22-3-6.md#b0) · [手册](clrs-sup-2-s-22-3-6.md#b0)
+[Solution](clrs-sup-3-s-22-3-6.md#b0) · [Manual](clrs-sup-2-s-22-3-6.md#b0)
 
 <a id="b38"></a>
 
 <strong>22.3-7</strong> Consider a directed graph <em>G</em> = (<em>V</em>, <em>E</em>) on which each edge (<em>u</em>, <em>v</em>) ∈ <em>E</em> has an associated value <em>r</em>(<em>u</em>, <em>v</em>), which is a real number in the range 0 ≤ <em>r</em>(<em>u</em>, <em>v</em>) ≤ 1 that represents the reliability of a communication channel from vertex <em>u</em> to vertex <em>v</em>. Interpret <em>r</em>(<em>u</em>, <em>v</em>) as the probability that the channel from <em>u</em> to <em>v</em> will not fail, and assume that these probabilities are independent. Give an efficient algorithm to find the most reliable path between two given vertices.
 
-[答案](clrs-sup-3-s-22-3-7.md#b0) · [手册](clrs-sup-2-s-22-3-7.md#b0)
+[Solution](clrs-sup-3-s-22-3-7.md#b0) · [Manual](clrs-sup-2-s-22-3-7.md#b0)
 
 <a id="b39"></a>
 
@@ -198,22 +200,22 @@ This change causes the <strong>while</strong> loop to execute |<em>V</em>| − 1
 
 <strong>22.3-9</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with nonnegative weight function <em>w</em> : <em>E</em> → {0, 1, … , <em>W</em>} for some nonnegative integer <em>W</em>. Modify Dijkstra’s algorithm to compute the shortest paths from a given source vertex <em>s</em> in <em>O</em>(<em>W V</em> + <em>E</em>) time.
 
-[答案](clrs-sup-3-s-22-3-9.md#b0) · [手册](clrs-sup-2-s-22-3-9.md#b0)
+[Solution](clrs-sup-3-s-22-3-9.md#b0) · [Manual](clrs-sup-2-s-22-3-9.md#b0)
 
 <a id="b41"></a>
 
 <strong>22.3-10</strong> Modify your algorithm from [Exercise 22.3-9](clrs-22-3.md#b40) to run in <em>O</em>((<em>V</em> + <em>E</em>) lg <em>W</em>) time. (<em>Hint:</em> How many distinct shortest-path estimates can <em>V</em> − <em>S</em> contain at any point in time?)
 
-[答案](clrs-sup-3-s-22-3-10.md#b0) · [手册](clrs-sup-2-s-22-3-10.md#b0)
+[Solution](clrs-sup-3-s-22-3-10.md#b0) · [Manual](clrs-sup-2-s-22-3-10.md#b0)
 
 <a id="b42"></a>
 
 <strong>22.3-11</strong> Suppose that you are given a weighted, directed graph <em>G</em> = (<em>V</em>, <em>E</em>) in which edges that leave the source vertex <em>s</em> may have negative weights, all other edge weights are nonnegative, and there are no negative-weight cycles. Argue that Dijkstra’s algorithm correctly finds shortest paths from <em>s</em> in this graph.
 
-[答案](clrs-sup-3-s-22-3-11.md#b0) · [手册](clrs-sup-2-s-22-3-11.md#b0)
+[Solution](clrs-sup-3-s-22-3-11.md#b0) · [Manual](clrs-sup-2-s-22-3-11.md#b0)
 
 <a id="b43"></a>
 
 <strong>22.3-12</strong> Suppose that you have a weighted directed graph <em>G</em> = (<em>V</em>, <em>E</em>) in which all edge weights are positive real values in the range \[<em>C</em>, 2<em>C</em>\] for some positive constant <em>C</em>. Modify Dijkstra’s algorithm so that it runs in <em>O</em>(<em>V</em> + <em>E</em>) time.
 
-[答案](clrs-sup-3-s-22-3-12.md#b0) · [手册](clrs-sup-2-s-22-3-12.md#b0)
+[Solution](clrs-sup-3-s-22-3-12.md#b0) · [Manual](clrs-sup-2-s-22-3-12.md#b0)

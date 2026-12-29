@@ -2,6 +2,8 @@
 
 Source page 230 · [中文](../zh/clrs-sup-3-s-15-4-4.md) · [目录](../目录.md)
 
+[Question](clrs-15-4.md#b48)
+
 <a id="b0"></a>
 
 For a given request sequence, let S be the sequence of blocks brought into the cache upon each request, where some requests may entail multiple blocks brought into the cache. We’ll construct a sequence S′ that brings in at most one block per request and at most as many blocks as S brings in altogether.

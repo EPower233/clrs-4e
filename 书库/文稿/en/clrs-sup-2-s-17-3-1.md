@@ -2,6 +2,8 @@
 
 Source page 459 · [中文](../zh/clrs-sup-2-s-17-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-17-3.md#b49)
+
 <a id="b0"></a>
 
 To the end of `LEFT-ROTATE`, add the following two lines:

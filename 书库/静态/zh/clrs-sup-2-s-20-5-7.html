@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 20.5-7 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-20-5-7.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-20-5-7"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-20-5-7">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-20-5-7.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 20 章 · 基本图算法</h2><a href="clrs-sup-2-l-20-1.html">图的表示</a>
+<a href="clrs-sup-2-l-20-2.html">广度优先搜索</a>
+<a href="clrs-sup-2-l-20-3.html">深度优先搜索</a>
+<a href="clrs-sup-2-l-20-4.html">拓扑排序</a>
+<a href="clrs-sup-2-l-20-5.html">强连通分量</a>
+<a href="clrs-sup-2-s-20-1-1.html">练习 20.1-1 解答</a>
+<a href="clrs-sup-2-s-20-1-2.html">练习 20.1-2 解答</a>
+<a href="clrs-sup-2-s-20-1-3.html">练习 20.1-3 解答</a>
+<a href="clrs-sup-2-s-20-1-4.html">练习 20.1-4 解答</a>
+<a href="clrs-sup-2-s-20-1-5.html">练习 20.1-5 解答</a>
+<a href="clrs-sup-2-s-20-1-6.html">练习 20.1-6 解答</a>
+<a href="clrs-sup-2-s-20-1-7.html">练习 20.1-7 解答</a>
+<a href="clrs-sup-2-s-20-1-8.html">练习 20.1-8 解答</a>
+<a href="clrs-sup-2-s-20-2-1.html">练习 20.2-1 解答</a>
+<a href="clrs-sup-2-s-20-2-2.html">练习 20.2-2 解答</a>
+<a href="clrs-sup-2-s-20-2-3.html">练习 20.2-3 解答</a>
+<a href="clrs-sup-2-s-20-2-4.html">练习 20.2-4 解答</a>
+<a href="clrs-sup-2-s-20-2-5.html">练习 20.2-5 解答</a>
+<a href="clrs-sup-2-s-20-2-6.html">练习 20.2-6 解答</a>
+<a href="clrs-sup-2-s-20-2-7.html">练习 20.2-7 解答</a>
+<a href="clrs-sup-2-s-20-2-8.html">练习 20.2-8 解答</a>
+<a href="clrs-sup-2-s-20-3-1.html">练习 20.3-1 解答</a>
+<a href="clrs-sup-2-s-20-3-2.html">练习 20.3-2 解答</a>
+<a href="clrs-sup-2-s-20-3-3.html">练习 20.3-3 解答</a>
+<a href="clrs-sup-2-s-20-3-4.html">练习 20.3-4 解答</a>
+<a href="clrs-sup-2-s-20-3-5.html">练习 20.3-5 解答</a>
+<a href="clrs-sup-2-s-20-3-6.html">练习 20.3-6 解答</a>
+<a href="clrs-sup-2-s-20-3-7.html">练习 20.3-7 解答</a>
+<a href="clrs-sup-2-s-20-3-8.html">练习 20.3-8 解答</a>
+<a href="clrs-sup-2-s-20-3-9.html">练习 20.3-9 解答</a>
+<a href="clrs-sup-2-s-20-3-10.html">练习 20.3-10 解答</a>
+<a href="clrs-sup-2-s-20-3-11.html">练习 20.3-11 解答</a>
+<a href="clrs-sup-2-s-20-3-12.html">练习 20.3-12 解答</a>
+<a href="clrs-sup-2-s-20-3-13.html">练习 20.3-13 解答</a>
+<a href="clrs-sup-2-s-20-4-1.html">练习 20.4-1 解答</a>
+<a href="clrs-sup-2-s-20-4-2.html">练习 20.4-2 解答</a>
+<a href="clrs-sup-2-s-20-4-3.html">练习 20.4-3 解答</a>
+<a href="clrs-sup-2-s-20-4-4.html">练习 20.4-4 解答</a>
+<a href="clrs-sup-2-s-20-4-5.html">练习 20.4-5 解答</a>
+<a href="clrs-sup-2-s-20-5-1.html">练习 20.5-1 解答</a>
+<a href="clrs-sup-2-s-20-5-2.html">练习 20.5-2 解答</a>
+<a href="clrs-sup-2-s-20-5-3.html">练习 20.5-3 解答</a>
+<a href="clrs-sup-2-s-20-5-4.html">练习 20.5-4 解答</a>
+<a href="clrs-sup-2-s-20-5-5.html">练习 20.5-5 解答</a>
+<a href="clrs-sup-2-s-20-5-6.html">练习 20.5-6 解答</a>
+<a href="clrs-sup-2-s-20-5-7.html" aria-current="page">练习 20.5-7 解答</a>
+<a href="clrs-sup-2-s-20-5-8.html">练习 20.5-8 解答</a>
+<a href="clrs-sup-2-s-20-1.html">思考题 20-1 解答</a>
+<a href="clrs-sup-2-s-20-3.html">思考题 20-3 解答</a>
+<a href="clrs-sup-2-s-20-4.html">思考题 20-4 解答</a>
+<a href="clrs-sup-2-s-20-5.html">思考题 20-5 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-20-5-7">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 20 章 · 基本图算法 · 原版第 519–520 页</div>
+<h1>练习 20.5-7 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-20-5.html#b36" title="20.5 强连通分量">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">要判断 <span class="math">G = (V, E)</span> 是否半连通，按以下步骤处理。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b0" lang="en">English</a></div>
+<div class="row k-li" id="b1"><div class="cell">1. 调用 <code>STRONGLY-CONNECTED-COMPONENTS</code>。</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b1" lang="en">English</a></div>
+<div class="row k-li" id="b2"><div class="cell">2. 构造分量图。（根据<a href="clrs-20-5.html#b34">练习 20.5-5</a>，这一步需要 <span class="math">O(V + E)</span> 时间。）</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b2" lang="en">English</a></div>
+<div class="row k-li" id="b3"><div class="cell">3. 对分量图进行拓扑排序。（回顾一下，它是有向无环图。）假设 <span class="math">G</span> 包含 <span class="math">k</span> 个强连通分量，拓扑排序给出的顶点线性次序为 <span class="math">⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>k</sub>⟩</span>。</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell">4. 验证拓扑排序给出的顶点序列 <span class="math">⟨v<sub>1</sub>, v<sub>2</sub>, …, v<sub>k</sub>⟩</span> 在分量图中是否形成一条线性链。也就是说，检查分量图中是否存在各条边 <span class="math">(v<sub>1</sub>, v<sub>2</sub>), (v<sub>2</sub>, v<sub>3</sub>), …, (v<sub>k −1</sub>, v<sub>k</sub>)</span>。若这些顶点形成一条线性链，则原图 <span class="math">G</span> 是半连通的，否则就不是。</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">由于每个强连通分量中的所有顶点都相互可达，关键在于证明分量图半连通当且仅当它包含一条线性链。还必须证明，若分量图中存在这样的线性链，拓扑排序返回的就是这条链。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">先证明若分量图中存在一条线性链，拓扑排序返回的就是这条链。拓扑排序必须遵循图中每条边规定的先后关系。若存在线性链，拓扑排序就必须按链上的次序输出各顶点。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">现在证明，<span class="math">G</span> 是半连通的，当且仅当它的分量图包含一条线性链。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">首先假设分量图包含一条线性链。那么，对于分量图中任意两个顶点 <span class="math">u</span> 和 <span class="math">v</span>，二者之间都存在一条路径。若在线性链中 <span class="math">u</span> 排在 <span class="math">v</span> 之前，则有一条路径 <span class="math">u ⇝ v</span>，所以从 <span class="math">u</span> 对应的分量中的每个顶点到 <span class="math">v</span> 对应的分量中的每个顶点都有路径。否则，<span class="math">v</span> 排在 <span class="math">u</span> 之前，所以有一条路径 <span class="math">v ⇝ u</span>，从而从 <span class="math">v</span> 对应的分量中的每个顶点到 <span class="math">u</span> 对应的分量中的每个顶点都有路径。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">反过来，假设分量图不包含线性链。那么，拓扑排序所返回的序列中存在两个相邻顶点 <span class="math">v<sub>i</sub></span> 和 <span class="math">v<sub>i +1</sub></span>，使得边 <span class="math">(v<sub>i</sub>, v<sub>i +1</sub>)</span> 不在分量图中。从 <span class="math">v<sub>i</sub></span> 出发的边都指向满足 <span class="math">j &gt; i + 1</span> 的顶点 <span class="math">v<sub>j</sub></span>，所以分量图中没有从 <span class="math">v<sub>i</sub></span> 到 <span class="math">v<sub>i +1</sub></span> 的路径。又因为拓扑排序中 <span class="math">v<sub>i +1</sub></span> 排在 <span class="math">v<sub>i</sub></span> 之后，也不可能有从 <span class="math">v<sub>i +1</sub></span> 到 <span class="math">v<sub>i</sub></span> 的路径。因此，从 <span class="math">v<sub>i</sub></span> 对应的分量中的顶点到 <span class="math">v<sub>i +1</sub></span> 对应的分量中的顶点没有路径，从 <span class="math">v<sub>i +1</sub></span> 对应的分量中的顶点到 <span class="math">v<sub>i</sub></span> 对应的分量中的顶点也没有路径，原图 <span class="math">G</span> 不是半连通的。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">各步骤的运行时间如下。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b10" lang="en">English</a></div>
+<div class="row k-li" id="b11"><div class="cell">1. <span class="math">Θ(V + E)</span>.</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b11" lang="en">English</a></div>
+<div class="row k-li" id="b12"><div class="cell">2. <span class="math">O(V + E)</span>.</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell">3. 由于分量图至多有 <span class="math">|V |</span> 个顶点和 <span class="math">|E|</span> 条边，</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b13" lang="en">English</a></div>
+<div class="row k-math" id="b14"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>V</mi><mo>+</mo><mi>E</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">O(V + E) .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b14" lang="en">English</a></div>
+<div class="row k-li" id="b15"><div class="cell">4. 同样为 <span class="math">O(V +E)</span>。只需检查分量图中每个顶点 <span class="math">v<sub>i</sub></span> 的邻接表，验证是否存在边 <span class="math">(v<sub>i</sub>, v<sub>i +1</sub>)</span>。每个邻接表遍历一次即可。</div><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">因此，总运行时间为 <span class="math">Θ(V + E)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-20-5-7.html#b16" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-20-5-6.html" rel="prev"><small>← 上一节</small>练习 20.5-6 解答</a><a href="clrs-sup-2-s-20-5-8.html" rel="next"><small>下一节 →</small>练习 20.5-8 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-20-5-7">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

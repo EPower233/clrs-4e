@@ -2,6 +2,8 @@
 
 Source page 399 · [中文](../zh/clrs-sup-3-s-32-2-3.md) · [目录](../目录.md)
 
+[Question](clrs-32-2.md#b29)
+
 <a id="b0"></a>
 
 Extending the Rabin-Karp method to a 2-dimensional m × m pattern is more complicated than a 1-dimensional pattern. As the pattern slides along the n × n character array, m values leave p and m values enter. Moreover, we must treat vertical and horizontal groups of m values differently.

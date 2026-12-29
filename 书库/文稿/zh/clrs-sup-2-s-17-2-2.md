@@ -2,6 +2,8 @@
 
 原版第 456–459 页 · [English](../en/clrs-sup-2-s-17-2-2.md) · [目录](../目录.md)
 
+[原题](clrs-17-2.md#b22)
+
 <a id="b0"></a>
 
 > 本解答也已公开发布
@@ -52,7 +54,7 @@
 
 <a id="b12"></a>
 
-![Diagram from Solution to Exercise 17.2-2](../../assets/supfig/c167.svg)
+![红黑树修复的情形转换](../../assets/supfig/c167-zh.svg)
 
 <a id="b13"></a>
 
@@ -72,7 +74,7 @@
 
 <a id="b17"></a>
 
-![Diagram from Solution to Exercise 17.2-2](../../assets/supfig/c050.svg)
+![红黑树修复的情形转换](../../assets/supfig/c050-zh.svg)
 
 <a id="b18"></a>
 
@@ -88,7 +90,7 @@
 
 <a id="b21"></a>
 
-![Diagram from Solution to Exercise 17.2-2](../../assets/supfig/c168.svg)
+![红黑树修复的情形转换](../../assets/supfig/c168-zh.svg)
 
 <a id="b22"></a>
 
@@ -108,7 +110,7 @@
 
 <a id="b26"></a>
 
-![Diagram from Solution to Exercise 17.2-2](../../assets/supfig/c169.svg)
+![红黑树修复的情形转换](../../assets/supfig/c169-zh.svg)
 
 <a id="b27"></a>
 
@@ -124,7 +126,7 @@
 
 <a id="b30"></a>
 
-![Diagram from Solution to Exercise 17.2-2](../../assets/supfig/c170.svg)
+![红黑树修复的情形转换](../../assets/supfig/c170-zh.svg)
 
 <a id="b31"></a>
 

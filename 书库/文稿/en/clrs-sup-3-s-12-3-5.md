@@ -2,6 +2,8 @@
 
 Source pages 157–158 · [中文](../zh/clrs-sup-3-s-12-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-12-3.md#b35)
+
 <a id="b0"></a>
 
 Deletion is not commutative. In the following binary search tree, delete 1, then delete 2:

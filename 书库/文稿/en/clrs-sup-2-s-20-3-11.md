@@ -2,6 +2,8 @@
 
 Source pages 511–512 · [中文](../zh/clrs-sup-2-s-20-3-11.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b71)
+
 <a id="b0"></a>
 
 To compute a path in connected, undirected graph G = (V, E) that traverses each edge exactly once in each direction, first perform a depth-first search of G. Since G is connected and undirected, it doesn’t matter which vertex is passed to the call of `DFS-VISIT`. A single depth-first tree, let’s say T, is produced. (For the first part of this question, a breadth-first search and breadth-first tree would do just as well, but not for the second part of this question.) Then perform a full walk of T, where a full walk is as defined in the proof of [Theorem 35.2](clrs-35-2.md#b16) on page 1112: it lists the vertices when they are first visited and also whenever they are returned to after a visit to a subtree. When visiting vertex v from vertex u in the full walk, append edge (u, v) to the path.

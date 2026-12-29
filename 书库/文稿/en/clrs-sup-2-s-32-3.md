@@ -2,6 +2,8 @@
 
 Source pages 715–717 · [中文](../zh/clrs-sup-2-s-32-3.md) · [目录](../目录.md)
 
+[Question](clrs-32-problems.md#b40)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Look again at the sorted cyclic rotations of T′. For the example of T′ = `rutabaga$`,
@@ -42,13 +44,9 @@ utabaga$
 
 The rows are the suffixes of T′, sorted lexicographically. Now take the suffix array of T′, which in this example is ⟨9, 8, 4, 6, 5, 7, 1, 3, 2⟩. Since the character in the last column of the sorted full rows precedes the character in the first column (with that one exception), T′\[<em>SA</em>\[i − 1\]\] gives the ith character of the BWT when <em>SA</em>\[i\] &gt; 1. If <em>SA</em>\[i\] = 1, then the “preceding” character of T′ is `$`, and so the ith character of the BWT is `$` if <em>SA</em>\[i\] = 1.
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-In our example, the characters of the BWT are, in order, T′\[8\] = `a`, T′\[7\] = `g`,
-
-<a id="b6"></a>
-
-T′\[3\] = `t`, T′\[5\] = `b`, T′\[4\] = `a`, T′\[6\] = `a`, `$`, T′\[2\] = `u`, T′\[1\] = `r`.
+In our example, the characters of the BWT are, in order, T′\[8\] = `a`, T′\[7\] = `g`, T′\[3\] = `t`, T′\[5\] = `b`, T′\[4\] = `a`, T′\[6\] = `a`, `$`, T′\[2\] = `u`, T′\[1\] = `r`.
 
 <a id="b7"></a>
 

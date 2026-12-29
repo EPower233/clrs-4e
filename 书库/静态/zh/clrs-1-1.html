@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>1.1 算法 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-1-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-1-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-1-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-1-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 1 章 · 算法在计算中的作用</h2><a href="clrs-1.html">1 算法在计算中的作用</a>
+<a href="clrs-1-1.html" aria-current="page">1.1 算法</a>
+<a href="clrs-1-2.html">1.2 算法也是一种技术</a>
+<a href="clrs-1-problems.html">思考题</a>
+<a href="clrs-1-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b9">算法能解决哪些问题？</a>
+<a class="depth-h3" href="#b24">数据结构</a>
+<a class="depth-h3" href="#b26">解题技巧</a>
+<a class="depth-h3" href="#b28">难解问题</a>
+<a class="depth-h3" href="#b33">其他计算模型</a>
+<a class="depth-h3" href="#b36">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-1-1">← 返回交互阅读版</a>
+<div class="meta">第 1 章 · 算法在计算中的作用 · 原版第 28–36 页</div>
+<h1>1.1 算法</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">非形式地说，<strong>算法</strong>是一个定义明确的计算过程。它以某个值或一组值作为<strong>输入</strong>，在有限时间内产生某个值或一组值作为<strong>输出</strong>。因此，算法就是把输入转换为输出的一系列计算步骤。</p><a class="pair" href="../en/clrs-1-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">也可以把算法看作求解某个表述明确的<strong>计算问题</strong>的工具。问题的陈述概括地说明了每个问题实例的输入与输出之间应有的关系，实例的规模通常可以任意大。算法则给出一个具体的计算过程，对每个实例都能产生符合这一关系的输出。</p><a class="pair" href="../en/clrs-1-1.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">例如，假设要把一个数列按单调递增的顺序排列。这个问题在实践中经常出现，很适合用来介绍多种常用的设计技术和分析工具。下面给出<strong>排序问题</strong>的形式化定义。</p><a class="pair" href="../en/clrs-1-1.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell"><strong>输入：</strong> 由 <span class="math"><em>n</em></span> 个数组成的序列 <span class="math">〈<em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, … , <em>a</em><sub><em>n</em></sub>〉</span>。</p><a class="pair" href="../en/clrs-1-1.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell"><strong>输出：</strong> 输入序列的一个排列（重新排序）<span class="math"><span class="math">〈a′<sub>1</sub>, a′<sub>2</sub>, …, a′<sub>n</sub>〉</span></span>，满足 <span class="math"><span class="math">a′<sub>1</sub> ≤ a′<sub>2</sub> ≤ ⋯ ≤ a′<sub>n</sub></span></span>。</p><a class="pair" href="../en/clrs-1-1.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">因此，给定输入序列 <span class="math">〈31, 41, 59, 26, 41, 58〉</span>，正确的排序算法会输出序列 <span class="math">〈26, 31, 41, 41, 58, 59〉</span>。这样的输入序列称为排序问题的一个<strong>实例</strong>。一般来说，<strong>问题实例</strong><a href="clrs-1-notes.html#b1"><sup>1</sup></a> 由求解该问题所需的输入组成，这些输入须满足问题陈述中规定的所有约束。</p><a class="pair" href="../en/clrs-1-1.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">许多程序都把排序作为中间步骤，因此排序是计算机科学中的一项基本操作。也正因如此，你有许多优秀的排序算法可供选择。对于给定的应用，哪种算法最好取决于诸多因素，其中包括待排序元素的数量、这些元素已有序的程度、元素取值可能受到的限制、计算机的体系结构，以及所用存储设备的类型，如主存、磁盘，甚至是早年使用的磁带。</p><a class="pair" href="../en/clrs-1-1.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">对于一个计算问题，如果给定任意问题实例作为输入，某个算法都能停机，即在有限时间内完成计算，并输出该实例的正确解，就称这个算法是正确的。正确的算法能够求解给定的计算问题。不正确的算法在某些输入实例上可能根本不会停机，也可能停机却给出错误答案。或许出乎你的意料，只要能控制错误率，不正确的算法有时也能派上用场。<a href="clrs-31.html">第 31 章</a>研究寻找大素数的算法时，我们将看到一个错误率可控的算法实例。不过，通常我们只关注正确的算法。</p><a class="pair" href="../en/clrs-1-1.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">可以用英语、计算机程序，甚至硬件设计来描述算法。唯一的要求是，必须精确描述所要遵循的计算过程。</p><a class="pair" href="../en/clrs-1-1.html#b8" lang="en">English</a></div>
+<div class="row k-h3" id="b9"><h3 class="cell">算法能解决哪些问题？</h3><a class="pair" href="../en/clrs-1-1.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">人们已经为许多计算问题设计出了算法，排序只是其中之一。（看到这本书的厚度，你大概就猜到了。）算法的实际应用无处不在，下面举几个例子。</p><a class="pair" href="../en/clrs-1-1.html#b10" lang="en">English</a></div>
+<div class="row k-li" id="b11"><div class="cell">• 人类基因组计划的目标包括鉴定人类 DNA 中全部约 30,000 个基因，测定构成人类 DNA 的约 30 亿个化学碱基对的序列，将这些信息存入数据库，并开发数据分析工具。该计划在实现这些目标方面已取得长足进展。每一步都需要精巧的算法。虽然解决其中各种问题的方法超出了本书的范围，但有许多解决这些生物学问题的方法都运用了本书介绍的思想，使科学家能够在高效利用资源的同时完成任务。<a href="clrs-14.html">第 14 章</a>介绍的动态规划是解决其中若干生物学问题的重要技术，尤其适用于确定 DNA 序列相似性的问题。这样既节省了人和机器的时间，又由于能借助实验室技术提取更多信息而节约了经费。</div><a class="pair" href="../en/clrs-1-1.html#b11" lang="en">English</a></div>
+<div class="row k-li" id="b12"><div class="cell">• 互联网让世界各地的人们都能快速访问和检索海量信息。借助巧妙的算法，互联网上的站点能够管理和处理如此大量的数据。许多问题的解决都离不开算法，例如为数据传输寻找良好的路由（<a href="clrs-22.html">第 22 章</a>介绍解决这类问题的技术），以及利用搜索引擎快速找到包含特定信息的网页（相关技术见<a href="clrs-11.html">第 11 章</a>和<a href="clrs-32.html">第 32 章</a>）。</div><a class="pair" href="../en/clrs-1-1.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell">• 电子商务让人们能够以电子方式洽谈和交易商品与服务，其运作有赖于对信用卡号、密码和银行对账单等个人信息的保密。电子商务采用的核心技术包括公钥密码技术和数字签名（见<a href="clrs-31.html">第 31 章</a>），这些技术以数值算法和数论为基础。</div><a class="pair" href="../en/clrs-1-1.html#b13" lang="en">English</a></div>
+<div class="row k-li" id="b14"><div class="cell">• 制造企业和其他工商企业往往需要以最有利的方式分配稀缺资源。石油公司可能想知道在哪里打井才能使预期利润最大。竞选公职的候选人可能想确定把钱花在哪些地方购买竞选广告，才能使当选的机会最大。航空公司可能希望以尽可能低的成本为各航班安排机组人员，同时确保每个航班都有机组执飞，而且机组排班符合政府规定。互联网服务提供商可能希望确定在哪些地方增配资源，才能更有效地服务客户。所有这些问题都可以通过建立线性规划模型来求解，<a href="clrs-29.html">第 29 章</a>将探讨线性规划。</div><a class="pair" href="../en/clrs-1-1.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">尽管上述例子中的某些细节超出了本书的范围，但我们确实介绍了适用于这些问题及其所属领域的基本技术。我们还将展示如何解决许多具体问题，下面举几个例子。</p><a class="pair" href="../en/clrs-1-1.html#b15" lang="en">English</a></div>
+<div class="row k-li" id="b16"><div class="cell">• 你有一张公路图，上面标出了每两个相邻路口之间的距离，你想确定从一个路口到另一个路口的最短路线。即使排除与自身相交的路线，可能的路线数目依然十分庞大。怎样从所有可能的路线中选出最短的一条呢？你可以先用图（将在第 VI 部分和<a href="clrs-b.html">附录 B</a> 中介绍）来为公路图建模，而公路图本身就是实际道路的模型。在这个图中，你要找出从一个顶点到另一个顶点的最短路径。<a href="clrs-22.html">第 22 章</a>将介绍如何高效地解决这个问题。</div><a class="pair" href="../en/clrs-1-1.html#b16" lang="en">English</a></div>
+<div class="row k-li" id="b17"><div class="cell">• 给定一份用零件库中的零件表示的机械设计，其中每个零件都可能包含其他零件的实例。请按顺序列出各个零件，使每个零件都排在所有用到它的零件之前。如果设计中共有 <span class="math"><em>n</em></span> 个零件，就有 <span class="math"><em>n</em>!</span> 种可能的排列顺序，其中 <span class="math"><em>n</em>!</span> 表示阶乘函数。由于阶乘函数的增长速度甚至超过指数函数，因此除非零件数很少，否则逐一生成所有可能的顺序，再逐一检查每个零件是否排在所有用到它的零件之前，是行不通的。这个问题是拓扑排序的一个实例，<a href="clrs-20.html">第 20 章</a>将介绍如何高效地解决它。</div><a class="pair" href="../en/clrs-1-1.html#b17" lang="en">English</a></div>
+<div class="row k-li" id="b18"><div class="cell">• 医生需要判断一幅影像显示的是恶性肿瘤还是良性肿瘤。医生手头还有许多其他肿瘤的影像，其中一些已确诊为恶性，另一些已确诊为良性。与良性肿瘤相比，恶性肿瘤很可能更像其他恶性肿瘤，而良性肿瘤则更可能与其他良性肿瘤相似。利用<a href="clrs-33.html">第 33 章</a>介绍的聚类算法，医生可以判断哪种结果更有可能。</div><a class="pair" href="../en/clrs-1-1.html#b18" lang="en">English</a></div>
+<div class="row k-li" id="b19"><div class="cell">• 你需要压缩一个包含文本的大文件，以减少它占用的空间。人们已经找到了许多压缩方法，其中包括寻找重复字符序列的“LZW 压缩”。<a href="clrs-15.html">第 15 章</a>研究另一种方法，即“哈夫曼编码”。这种方法用长短不同的比特序列给字符编码，出现频率较高的字符用较短的比特序列编码。</div><a class="pair" href="../en/clrs-1-1.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">上面列举的例子远不止这些（从本书的分量，你大概又猜到了），不过它们体现了许多有趣的算法问题共有的两个特征。</p><a class="pair" href="../en/clrs-1-1.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">1. 这些问题有许多候选解，其中绝大多数都无法解决眼前的问题。要在不逐一考察所有可能解的前提下，找到一个可行解或一个“最佳”解，可能颇具挑战性。</p><a class="pair" href="../en/clrs-1-1.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">2. 这些问题都有实际应用。在上面列举的问题中，寻找最短路径最容易举例说明。对卡车运输公司、铁路公司等运输企业来说，在公路网或铁路网中找到最短路径有经济上的好处，因为走较短的路径可以降低人工和燃料成本。互联网上的路由结点可能需要找到网络中的最短路径，以便迅速转发消息。想从纽约开车去波士顿的人也可能希望用导航应用查找行车路线。</p><a class="pair" href="../en/clrs-1-1.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">并非每个用算法求解的问题都有一个容易确定的候选解集合。例如，给定一组对信号按固定时间间隔采样得到的数值，离散傅里叶变换将信号从时域转换到频域。也就是说，它用正弦波的加权和来近似表示信号，给出各个频率分量的强度，按这些强度把各频率分量叠加起来，就能近似得到采样信号。离散傅里叶变换除了是信号处理的核心，还可用于数据压缩、高次多项式相乘和大整数相乘。<a href="clrs-30.html">第 30 章</a>将给出解决这个问题的一种高效算法，即快速傅里叶变换（通常简称 FFT）。该章还将简要介绍 FFT 硬件电路的设计。</p><a class="pair" href="../en/clrs-1-1.html#b23" lang="en">English</a></div>
+<div class="row k-h3" id="b24"><h3 class="cell">数据结构</h3><a class="pair" href="../en/clrs-1-1.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">本书还介绍了几种数据结构。数据结构是为便于访问和修改数据而存储和组织数据的方式。选用一种或多种合适的数据结构是算法设计的重要环节。没有哪一种数据结构能很好地满足所有用途，因此你应当了解多种数据结构各自的长处和局限。</p><a class="pair" href="../en/clrs-1-1.html#b25" lang="en">English</a></div>
+<div class="row k-h3" id="b26"><h3 class="cell">解题技巧</h3><a class="pair" href="../en/clrs-1-1.html#b26" lang="en">English</a></div>
+<div class="row k-p" id="b27"><p class="cell">尽管你可以把本书当作算法“食谱”来用，但总有一天，你可能会遇到很难找到现成已发表算法的问题（本书中的许多练习题和思考题便是如此）。本书将教你算法设计和分析的技术，使你能独立设计算法，证明它们能给出正确答案，并分析它们的效率。各章从不同方面探讨如何用算法解决问题。有些章讨论具体问题，例如<a href="clrs-9.html">第 9 章</a>讨论寻找中位数和顺序统计量，<a href="clrs-21.html">第 21 章</a>讨论计算最小生成树，<a href="clrs-24.html">第 24 章</a>讨论确定网络中的最大流。另一些章介绍各种技术，例如<a href="clrs-2.html">第 2 章</a>和<a href="clrs-4.html">第 4 章</a>介绍分治法，<a href="clrs-14.html">第 14 章</a>介绍动态规划，<a href="clrs-16.html">第 16 章</a>介绍摊还分析。</p><a class="pair" href="../en/clrs-1-1.html#b27" lang="en">English</a></div>
+<div class="row k-h3" id="b28"><h3 class="cell">难解问题</h3><a class="pair" href="../en/clrs-1-1.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">本书的大部分篇幅都在讨论高效算法。我们通常用速度来衡量效率，即算法需要多长时间才能得出结果？然而，对于某些问题，我们还不知道有什么算法能在合理的时间内运行完毕。<a href="clrs-34.html">第 34 章</a>研究这类问题中一个有趣的子集，其中的问题称为 NP 完全问题。</p><a class="pair" href="../en/clrs-1-1.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">NP 完全问题为什么有趣呢？首先，尽管至今还没有人找到过求解某个 NP 完全问题的高效算法，但也从未有人证明这样的高效算法不可能存在。换句话说，谁也不知道 NP 完全问题是否存在高效算法。其次，NP 完全问题的集合有一个非同寻常的性质，只要其中任意一个问题存在高效算法，所有这些问题就都存在高效算法。NP 完全问题之间的这种联系，使得至今找不到高效解法这一事实越发耐人寻味。第三，有几个 NP 完全问题与我们已知有高效算法的问题相似，却又不尽相同。为什么问题的表述稍有变化，已知最佳算法的效率就可能大不一样？这令计算机科学家们深感兴趣。</p><a class="pair" href="../en/clrs-1-1.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">你应当了解 NP 完全问题，因为其中有些问题在实际应用中出现的频繁程度令人吃惊。如果有人要你为某个 NP 完全问题设计高效算法，你很可能花费大量时间却一无所获。要是你能证明这个问题是 NP 完全的，就可以把时间用来设计高效的近似算法，即能给出一个好解、但未必给出最优解的算法。</p><a class="pair" href="../en/clrs-1-1.html#b31" lang="en">English</a></div>
+<div class="row k-p" id="b32"><p class="cell">举个具体的例子，假设一家配送公司有一个中心仓库。公司每天在仓库给配送卡车装货，再派车到各处的若干个地址送货。每天工作结束时，每辆卡车都必须回到仓库，以便第二天装货。为了降低成本，公司希望选定一个送货地点的访问顺序，使每辆卡车行驶的总路程最短。这就是著名的“旅行商问题”，它是 NP 完全的。<a href="clrs-1-notes.html#b2"><sup>2</sup></a> 目前还没有已知的高效算法能解决这个问题。不过，在某些假设下，我们知道有些高效算法能算出接近最短路程的总路程。<a href="clrs-35.html">第 35 章</a>将讨论这类“近似算法”。</p><a class="pair" href="../en/clrs-1-1.html#b32" lang="en">English</a></div>
+<div class="row k-h3" id="b33"><h3 class="cell">其他计算模型</h3><a class="pair" href="../en/clrs-1-1.html#b33" lang="en">English</a></div>
+<div class="row k-p" id="b34"><p class="cell">多年来，我们一直可以指望处理器的时钟频率稳步提高。然而，时钟频率要想一直提高下去，就会遭遇根本性的物理障碍。由于功率密度随时钟频率的升高而呈超线性增长，一旦时钟频率高到一定程度，芯片就有熔化的危险。因此，为了每秒完成更多的计算，如今的芯片在设计时都配有多个处理“核心”。我们可以把这种多核计算机比作集成在一块芯片上的多台顺序计算机。换句话说，它们是一类“并行计算机”。为了充分发挥多核计算机的性能，我们在设计算法时就要考虑并行性。<a href="clrs-26.html">第 26 章</a>介绍了一种利用多个处理核心的“任务并行”算法模型。这种模型在理论和实践两方面都具有优势，许多现代并行编程平台采用的并行模型都与之类似。</p><a class="pair" href="../en/clrs-1-1.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">本书中的大多数例子都假定算法开始运行时已经有了全部输入数据。算法设计方面的许多工作也都基于同样的假设。然而，在许多重要的实际问题中，输入数据是随时间陆续到达的，算法必须在不知道将来会收到哪些数据的情况下决定下一步怎么做。在数据中心，作业不断到来又不断离去，调度算法必须在不知道将来会有哪些作业到达的情况下，决定何时、何地运行某个作业。互联网上的流量必须根据当前状况来选路，事先无从知道将来的流量会到达何处。医院急诊室在分诊时要决定先救治哪些患者，却不知道其他患者何时会到达，也不知道他们需要怎样的治疗。像这样在运行过程中陆续收到输入、开始时尚无全部输入的算法称为在线算法，<a href="clrs-27.html">第 27 章</a>将对此展开讨论。</p><a class="pair" href="../en/clrs-1-1.html#b35" lang="en">English</a></div>
+<div class="row k-h3" id="b36"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-1-1.html#b36" lang="en">English</a></div>
+<div class="row k-exercise" id="b37" data-a="ex-1-1-1"><div class="cell"><strong>1.1-1</strong> 自己举出一个需要排序的实际例子，并加以描述。再描述一个需要求两点之间最短距离的实际例子。</div><a class="pair" href="../en/clrs-1-1.html#b37" lang="en">English</a></div>
+<div class="row k-exercise" id="b38" data-a="ex-1-1-2"><div class="cell"><strong>1.1-2</strong> 在实际应用中，除了速度，你可能还需要考虑哪些效率指标？</div><a class="pair" href="../en/clrs-1-1.html#b38" lang="en">English</a></div>
+<div class="row k-exercise" id="b39" data-a="ex-1-1-3"><div class="cell"><strong>1.1-3</strong> 选取一种你接触过的数据结构，讨论它的长处和局限性。</div><a class="pair" href="../en/clrs-1-1.html#b39" lang="en">English</a></div>
+<div class="row k-exercise" id="b40" data-a="ex-1-1-4"><div class="cell"><strong>1.1-4</strong> 上面介绍的最短路径问题和旅行商问题有哪些相似之处？又有哪些不同之处？</div><a class="pair" href="../en/clrs-1-1.html#b40" lang="en">English</a></div>
+<div class="row k-exercise" id="b41" data-a="ex-1-1-5"><div class="cell"><strong>1.1-5</strong> 举出一个非得找到最优解才行的实际问题。再想一个只要求得“近似”最优解就足够好的实际问题。</div><a class="pair" href="../en/clrs-1-1.html#b41" lang="en">English</a></div>
+<div class="row k-exercise" id="b42" data-a="ex-1-1-6"><div class="cell"><strong>1.1-6</strong> 描述这样一个实际问题：有时在需要求解之前就能得到全部输入，有时却无法预先得到全部输入，只能随时间陆续接收。</div><a class="pair" href="../en/clrs-1-1.html#b42" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 1.1 算法 · 第 17 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-1.html" rel="prev"><small>← 上一节</small>1 算法在计算中的作用</a><a href="clrs-1-2.html" rel="next"><small>下一节 →</small>1.2 算法也是一种技术</a></nav>
+<footer><a href="../index.html#clrs-1-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

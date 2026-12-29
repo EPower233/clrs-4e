@@ -2,6 +2,8 @@
 
 Source pages 131–132 · [中文](../zh/clrs-sup-2-l-6-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-6-4.md#b0)
+
 <a id="b0"></a>
 
 Given an input array, the heapsort algorithm acts as follows:

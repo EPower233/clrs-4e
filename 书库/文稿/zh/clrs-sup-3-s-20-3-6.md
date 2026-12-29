@@ -2,6 +2,8 @@
 
 原版第 286 页 · [English](../en/clrs-sup-3-s-20-3-6.md) · [目录](../目录.md)
 
+[原题](clrs-20-3.md#b66)
+
 <a id="b0"></a>
 
 要实现非递归版本的 DFS，需要修改 `DFS-VISIT` 过程，无须修改 DFS 过程。

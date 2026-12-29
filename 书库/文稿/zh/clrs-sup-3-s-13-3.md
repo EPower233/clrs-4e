@@ -2,6 +2,8 @@
 
 原版第 176–179 页 · [English](../en/clrs-sup-3-s-13-3.md) · [目录](../目录.md)
 
+[原题](clrs-13-problems.md#b20)
+
 <a id="b0"></a>
 
 a. 设 N(h) 为高度为 h 的 AVL 树的最少结点数。我们将对 h 用归纳法证明 N(h) ≥ F<sub>h</sub>。

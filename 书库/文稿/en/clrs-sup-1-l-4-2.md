@@ -2,6 +2,8 @@
 
 Source pages 42–46 · [中文](../zh/clrs-sup-1-l-4-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-4-1.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> Three n × n (square) matrices, A = (a<sub>ij</sub>), B = (b<sub>ij</sub>), and C = (c<sub>ij</sub>).
@@ -157,7 +159,7 @@ Recurrence (omitting the base case) is T(n) = 8T(n/2) + Θ(1). Can use master me
 
 ### Strassen’s algorithm
 
-[教材](clrs-4-2.md#b0)
+[Textbook](clrs-4-2.md#b0)
 
 <a id="b30"></a>
 

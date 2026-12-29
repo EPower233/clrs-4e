@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="794" viewBox="0 0 768 794" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">18.8 (a)–(c) · 从 B 树中删除键</title>
+<desc id="desc">先从叶结点中删除 F，再用前驱 L 替换 M，并从叶结点中删除 L。浅蓝色表示改动的结点。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<style>
+svg{--tan:#ffedcd;--ochre:#b96216;--orange:#f78b32;--deep:#13273b;--onblue:#fff;--water:#cae8fa;--sea:#0d73b2;--metal:#fbc57d;--head:#c53528}
+@media(prefers-color-scheme:dark){svg{--tan:#493721;--ochre:#ffba73;--orange:#ff993c;--onblue:#13273b;--water:#183e5b;--sea:#6fc6ff;--metal:#926029;--head:#ff7966}}
+</style>
+<text x="24" y="47.14" text-anchor="start" font-size="21" font-weight="600" fill="var(--sub)">(a)  初始树</text>
+<path d="M371 80L227 125" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M397 80L615 125" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188 163L57 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 163L166 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 163L288 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266 163L397 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M589 163L506 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615 163L615 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641 163L711 208" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362" y="42" width="44" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="384" y="67.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">P</text>
+<rect x="179" y="125" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="201" y="150.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">C</text>
+<text x="227" y="150.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">G</text>
+<text x="253" y="150.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">M</text>
+<rect x="580" y="125" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="602" y="150.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">T</text>
+<text x="628" y="150.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">X</text>
+<rect x="22" y="208" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="44" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">A</text>
+<text x="70" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">B</text>
+<rect x="118" y="208" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="140" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">D</text>
+<text x="166" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">E</text>
+<text x="192" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">F</text>
+<rect x="240" y="208" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="262" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">J</text>
+<text x="288" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">K</text>
+<text x="314" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">L</text>
+<rect x="362" y="208" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="384" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">N</text>
+<text x="410" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">O</text>
+<rect x="458" y="208" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="480" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Q</text>
+<text x="506" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">R</text>
+<text x="532" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S</text>
+<rect x="580" y="208" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="602" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">U</text>
+<text x="628" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">V</text>
+<rect x="676" y="208" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="698" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Y</text>
+<text x="724" y="233.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Z</text>
+<text x="24" y="309.14" text-anchor="start" font-size="21" font-weight="600" fill="var(--sub)">(b)  删除 F，情况 1</text>
+<path d="M371 342L220.5 387" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M397 342L602 387" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.5 425L70 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207.5 425L166 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.5 425L275 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M259.5 425L384 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 425L493 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602 425L602 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M628 425L698 470" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362" y="304" width="44" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="384" y="329.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">P</text>
+<rect x="172.5" y="387" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="194.5" y="412.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">C</text>
+<text x="220.5" y="412.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">G</text>
+<text x="246.5" y="412.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">M</text>
+<rect x="567" y="387" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="589" y="412.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">T</text>
+<text x="615" y="412.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">X</text>
+<rect x="35" y="470" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="57" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">A</text>
+<text x="83" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">B</text>
+<rect x="131" y="470" width="70" height="38" rx="2" fill="var(--water)" stroke="var(--sea)" stroke-width="1.7"/>
+<text x="153" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">D</text>
+<text x="179" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">E</text>
+<rect x="227" y="470" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="249" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">J</text>
+<text x="275" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">K</text>
+<text x="301" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">L</text>
+<rect x="349" y="470" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="371" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">N</text>
+<text x="397" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">O</text>
+<rect x="445" y="470" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="467" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Q</text>
+<text x="493" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">R</text>
+<text x="519" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S</text>
+<rect x="567" y="470" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="589" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">U</text>
+<text x="615" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">V</text>
+<rect x="663" y="470" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="685" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Y</text>
+<text x="711" y="495.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Z</text>
+<text x="24" y="571.14" text-anchor="start" font-size="21" font-weight="600" fill="var(--sub)">(c)  删除 M，情况 2a</text>
+<path d="M371 604L227 649" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M397 604L589 649" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188 687L83 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 687L179 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 687L275 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266 687L371 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M563 687L480 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M589 687L589 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615 687L685 732" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362" y="566" width="44" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="384" y="591.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">P</text>
+<rect x="179" y="649" width="96" height="38" rx="2" fill="var(--water)" stroke="var(--sea)" stroke-width="1.7"/>
+<text x="201" y="674.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">C</text>
+<text x="227" y="674.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">G</text>
+<text x="253" y="674.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">L</text>
+<rect x="554" y="649" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="576" y="674.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">T</text>
+<text x="602" y="674.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">X</text>
+<rect x="48" y="732" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="70" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">A</text>
+<text x="96" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">B</text>
+<rect x="144" y="732" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="166" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">D</text>
+<text x="192" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">E</text>
+<rect x="240" y="732" width="70" height="38" rx="2" fill="var(--water)" stroke="var(--sea)" stroke-width="1.7"/>
+<text x="262" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">J</text>
+<text x="288" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">K</text>
+<rect x="336" y="732" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="358" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">N</text>
+<text x="384" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">O</text>
+<rect x="432" y="732" width="96" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="454" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Q</text>
+<text x="480" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">R</text>
+<text x="506" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S</text>
+<rect x="554" y="732" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="576" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">U</text>
+<text x="602" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">V</text>
+<rect x="650" y="732" width="70" height="38" rx="2" fill="var(--tan)" stroke="var(--ochre)" stroke-width="1.7"/>
+<text x="672" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Y</text>
+<text x="698" y="757.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">Z</text>
+</svg>

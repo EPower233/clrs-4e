@@ -2,6 +2,8 @@
 
 原版第 377–380 页 · [English](../en/clrs-sup-2-s-14-11.md) · [目录](../目录.md)
 
+[原题](clrs-14-problems.md#b56)
+
 <a id="b0"></a>
 
 我们把子问题 (k, s) 表述为「若在第 k 个月开始前有 s 台库存，怎样才能以最低成本满足第 k, …, n 个月的所有需求？」子问题 (k, s) 的一个方案要指定第 k, …, n 个月中每个月应生产的机器数量，以满足需求。
@@ -60,7 +62,7 @@ $$
 
 ```
 INVENTORY-PLANNING(d, n, m, c, h)
-  compute 
+  compute D=\sum^{n}_{i=1}d_{i}
   let cost[1 : n, 0 : D] and make[1 : n, 0 : D] be new tables
   // 计算 cost[n, 0 : D] 和 make[n, 0 : D]。
   for s = 0 to D

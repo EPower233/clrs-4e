@@ -2,6 +2,8 @@
 
 原版第 142–143 页 · [English](../en/clrs-sup-2-s-6-4-2.md) · [目录](../目录.md)
 
+[原题](clrs-6-4.md#b8)
+
 <a id="b0"></a>
 
 <strong>初始化：</strong> 第一次迭代之前，i = n。子数组 A\[1: i\] 就是整个数组，由于已经调用过 `BUILD-MAX-HEAP`，它是一个堆，而子数组 A\[i + 1: n\] 为空。

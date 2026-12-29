@@ -2,6 +2,8 @@
 
 Source pages 285–286 · [中文](../zh/clrs-sup-3-s-20-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-20-3.md#b62)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Edge (u, v) is a tree edge or forward edge if and only if v is a descendant of u in the depth-first forest. (If (u, v) is a back edge, then u is a descendant of v, and if (u, v) is a cross edge, then neither of u or v is a descendant of the other.) By [Corollary 20.8](clrs-20-3.md#b29), therefore, (u, v) is a tree edge or forward edge if and only if

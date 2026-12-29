@@ -2,6 +2,8 @@
 
 原版第 390–394 页 · [English](../en/clrs-sup-2-l-15-4.md) · [目录](../目录.md)
 
+[教材](clrs-15-3.md#b0)
+
 <a id="b0"></a>
 
 目标：压缩一个由字符组成的数据文件。已知每个字符在文件中出现的次数，即频数。每个字符用一个比特序列表示，该序列称为码字。要用尽可能少的比特表示整个文件。
@@ -175,34 +177,10 @@ $$
 
 #### 断言的证明
 
-<a id="b37"></a>
+<a id="b37"></a><a id="b38"></a><a id="b39"></a><a id="b40"></a><a id="b41"></a>
 
 $$
-\begin{aligned}&B(T)-B(T^{\prime})\\&=\sum_{c\in C}c.\mathit{freq}\cdot d_{T}(c)-\sum_{c\in C}c.\mathit{freq}\cdot d_{T^{\prime}}(c)\end{aligned}
-$$
-
-<a id="b38"></a>
-
-$$
-= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}'(x) - a.\mathrm{freq} \cdot  d_{T}'(a)
-$$
-
-<a id="b39"></a>
-
-$$
-= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}(a) - a.\mathrm{freq} \cdot  d_{T}(x)
-$$
-
-<a id="b40"></a>
-
-$$
-= (a.\mathrm{freq} - x.\mathrm{freq})(d_{T}(a) - d_{T}(x))
-$$
-
-<a id="b41"></a>
-
-$$
-\ge  0.
+\begin{aligned}&B(T)-B(T^{\prime})\\&=\sum_{c\in C}c.\mathit{freq}\cdot d_{T}(c)-\sum_{c\in C}c.\mathit{freq}\cdot d_{T^{\prime}}(c)\\&= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}'(x) - a.\mathrm{freq} \cdot  d_{T}'(a)\\&= x.\mathrm{freq} \cdot  d_{T}(x) + a.\mathrm{freq} \cdot  d_{T}(a) - x.\mathrm{freq} \cdot  d_{T}(a) - a.\mathrm{freq} \cdot  d_{T}(x)\\&= (a.\mathrm{freq} - x.\mathrm{freq})(d_{T}(a) - d_{T}(x))\\&\ge  0.\end{aligned}
 $$
 
 <a id="b42"></a>
@@ -235,16 +213,10 @@ $$
 d_{T}(x) = d_{T}(y) = d_{T}'(z) + 1 ⇒
 $$
 
-<a id="b49"></a>
+<a id="b49"></a><a id="b50"></a>
 
 $$
-x.\mathrm{freq} \cdot  d_{T}(x) + y.\mathrm{freq} \cdot  d_{T}(y) = (x.\mathrm{freq} + y.\mathrm{freq})(d_{T}'(z) + 1)
-$$
-
-<a id="b50"></a>
-
-$$
-= z.\mathrm{freq} \cdot  d_{T}'(z) + (x.\mathrm{freq} + y.\mathrm{freq}),\allowbreak
+\begin{aligned}x.\mathrm{freq} \cdot  d_{T}(x) + y.\mathrm{freq} \cdot  d_{T}(y) &= (x.\mathrm{freq} + y.\mathrm{freq})(d_{T}'(z) + 1)\\&= z.\mathrm{freq} \cdot  d_{T}'(z) + (x.\mathrm{freq} + y.\mathrm{freq}),\allowbreak\end{aligned}
 $$
 
 <a id="b51"></a>
@@ -255,22 +227,10 @@ $$
 
 现假设 T 所表示的不是 C 的最优无前缀码。那么，存在某棵最优树 T′′ 使得 B(T′′) &lt; B(T)。由上一个引理，不失一般性，可设 T′′ 中的 x 和 y 互为兄弟。将 x 和 y 的共同父结点替换为一个满足 z.freq = x.freq + y.freq 的叶结点 z，将所得的树记为 T′′′。于是，
 
-<a id="b53"></a>
+<a id="b53"></a><a id="b54"></a><a id="b55"></a>
 
 $$
-B(T''') = B(T'') - x.\mathrm{freq} - y.\mathrm{freq}
-$$
-
-<a id="b54"></a>
-
-$$
-< B(T) - x.\mathrm{freq} - y.\mathrm{freq}
-$$
-
-<a id="b55"></a>
-
-$$
-= B(T'),\allowbreak
+\begin{aligned}B(T''') &= B(T'') - x.\mathrm{freq} - y.\mathrm{freq}\\&< B(T) - x.\mathrm{freq} - y.\mathrm{freq}\\&= B(T'),\allowbreak\end{aligned}
 $$
 
 <a id="b56"></a>

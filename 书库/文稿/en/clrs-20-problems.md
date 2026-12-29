@@ -6,7 +6,7 @@ Source pages 757–760 · [中文](../zh/clrs-20-problems.md) · [目录](../目
 
 <strong><em>20-1 Classifying edges by breadth-first search</em></strong>
 
-[答案](clrs-sup-3-s-20-1.md#b0) · [手册](clrs-sup-2-s-20-1.md#b0)
+[Solution](clrs-sup-3-s-20-1.md#b0) · [Manual](clrs-sup-2-s-20-1.md#b0)
 
 <a id="b1"></a>
 
@@ -14,7 +14,7 @@ A depth-first forest classifies the edges of a graph into tree, back, forward, a
 
 <a id="b2"></a>
 
-![Figure 20.10 The articulation points, bridges, and biconnected components of a connecte…](../../assets/clrs/i11463.jpg)
+![20.10 · Articulation points, bridges and biconnected components](../../assets/art4/i11463-en.svg)
 
 <a id="b3"></a>
 
@@ -90,7 +90,7 @@ Show how to compute <em>v</em><em>.</em><em>low</em> for all vertices <em>v</em>
 
 <strong><em>20-3 Euler tour</em></strong>
 
-[答案](clrs-sup-3-s-20-3.md#b0) · [手册](clrs-sup-2-s-20-3.md#b0)
+[Solution](clrs-sup-3-s-20-3.md#b0) · [Manual](clrs-sup-2-s-20-3.md#b0)
 
 <a id="b21"></a>
 
@@ -108,7 +108,7 @@ An <strong><em>Euler tour</em></strong> of a strongly connected, directed graph 
 
 <strong><em>20-4 Reachability</em></strong>
 
-[答案](clrs-sup-3-s-20-4.md#b0) · [手册](clrs-sup-2-s-20-4.md#b0)
+[Solution](clrs-sup-3-s-20-4.md#b0) · [Manual](clrs-sup-2-s-20-4.md#b0)
 
 <a id="b25"></a>
 
@@ -118,7 +118,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a directed graph in which each vert
 
 <strong><em>20-5 Inserting and querying vertices in planar graphs</em></strong>
 
-[答案](clrs-sup-3-s-20-5.md#b0) · [手册](clrs-sup-2-s-20-5.md#b0)
+[Solution](clrs-sup-3-s-20-5.md#b0) · [Manual](clrs-sup-2-s-20-5.md#b0)
 
 <a id="b27"></a>
 

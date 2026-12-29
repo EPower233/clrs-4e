@@ -2,6 +2,8 @@
 
 Source pages 94–95 · [中文](../zh/clrs-sup-3-s-7-3.md) · [目录](../目录.md)
 
+[Question](clrs-7-problems.md#b21)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> For any given element, `RANDOMIZED-PARTITION` has a 1/n probability of placing it into the pivot position, A\[r\]. Since we assume that the elements are distinct, the probability that the ith smallest element is chosen as the pivot is 1/n. Therefore, Pr {X<sub>i</sub>} = E \[X<sub>i</sub>\] = 1/n.

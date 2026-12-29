@@ -2,6 +2,8 @@
 
 原版第 120–121 页 · [English](../en/clrs-sup-2-s-5-3-5.md) · [目录](../目录.md)
 
+[原题](clrs-5-3.md#b38)
+
 <a id="b0"></a>
 
 首先证明 `RANDOM-SAMPLE` 返回的集合 S 包含 m 个元素。<strong>for</strong> 循环每次迭代恰好向 S 中加入一个元素。迭代次数为 n − (n − m + 1) + 1 = m，所以结束时 |S| = m。

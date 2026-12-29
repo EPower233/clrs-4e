@@ -2,6 +2,8 @@
 
 Source page 263 · [中文](../zh/clrs-sup-3-s-19-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-19-1.md#b18)
+
 <a id="b0"></a>
 
 Denote the number of edges by m (so that m = |E|). For k = 0, 1, 2, …, m, define E<sub>k</sub> to be the set of edges considered in iterations 1 through k of the <strong>for</strong> loop of lines 3–5 of `CONNECTED-COMPONENTS`, where E<sub>0</sub> = ∅, and define G<sub>k</sub> = (V, E<sub>k</sub>). We use the following loop invariant:

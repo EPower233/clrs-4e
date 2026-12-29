@@ -2,6 +2,8 @@
 
 原版第 692–697 页 · [English](../en/clrs-19-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-19-4.md#b0) · [手册](clrs-sup-2-l-19-4.md#b0)
+
 参校 · 中文第 3 版 · 21.3 不相交集合森林 · 第 342 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@
 
 <a id="b2"></a>
 
-![Figure 19.4 A disjoint-set forest. (a) Trees representing the two sets of Figure 19.2. …](../../assets/clrs/i10730.jpg)
+![19.4 · 不相交集合森林](../../assets/art4/i10730-zh.svg)
 
 <a id="b3"></a>
 
@@ -46,7 +48,7 @@
 
 <a id="b10"></a>
 
-![Figure 19.5 Path compression during the operation FIND-SET. Arrows and self-loops at ro…](../../assets/clrs/i10735.jpg)
+![19.5 · 路径压缩](../../assets/art4/i10735-zh.svg)
 
 <a id="b11"></a>
 

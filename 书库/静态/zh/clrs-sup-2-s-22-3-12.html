@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 22.3-12 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-2-s-22-3-12.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-22-3-12"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-2-s-22-3-12">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-2-s-22-3-12.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>教师手册 · 第 22 章 · 单源最短路径</h2><a href="clrs-sup-2-l-22-1.html">最短路径</a>
+<a href="clrs-sup-2-l-22-2.html">Bellman–Ford 算法</a>
+<a href="clrs-sup-2-l-22-3.html">有向无环图中的单源最短路径</a>
+<a href="clrs-sup-2-l-22-4.html">Dijkstra 算法</a>
+<a href="clrs-sup-2-l-22-5.html">差分约束</a>
+<a href="clrs-sup-2-s-22-1-2.html">练习 22.1-2 解答</a>
+<a href="clrs-sup-2-s-22-1-3.html">练习 22.1-3 解答</a>
+<a href="clrs-sup-2-s-22-1-4.html">练习 22.1-4 解答</a>
+<a href="clrs-sup-2-s-22-1-5.html">练习 22.1-5 解答</a>
+<a href="clrs-sup-2-s-22-1-6.html">练习 22.1-6 解答</a>
+<a href="clrs-sup-2-s-22-1-7.html">练习 22.1-7 解答</a>
+<a href="clrs-sup-2-s-22-2-2.html">练习 22.2-2 解答</a>
+<a href="clrs-sup-2-s-22-2-3.html">练习 22.2-3 解答</a>
+<a href="clrs-sup-2-s-22-2-4.html">练习 22.2-4 解答</a>
+<a href="clrs-sup-2-s-22-3-2.html">练习 22.3-2 解答</a>
+<a href="clrs-sup-2-s-22-3-3.html">练习 22.3-3 解答</a>
+<a href="clrs-sup-2-s-22-3-4.html">练习 22.3-4 解答</a>
+<a href="clrs-sup-2-s-22-3-5.html">练习 22.3-5 解答</a>
+<a href="clrs-sup-2-s-22-3-6.html">练习 22.3-6 解答</a>
+<a href="clrs-sup-2-s-22-3-7.html">练习 22.3-7 解答</a>
+<a href="clrs-sup-2-s-22-3-9.html">练习 22.3-9 解答</a>
+<a href="clrs-sup-2-s-22-3-10.html">练习 22.3-10 解答</a>
+<a href="clrs-sup-2-s-22-3-11.html">练习 22.3-11 解答</a>
+<a href="clrs-sup-2-s-22-3-12.html" aria-current="page">练习 22.3-12 解答</a>
+<a href="clrs-sup-2-s-22-4-3.html">练习 22.4-3 解答</a>
+<a href="clrs-sup-2-s-22-4-4.html">练习 22.4-4 解答</a>
+<a href="clrs-sup-2-s-22-4-5.html">练习 22.4-5 解答</a>
+<a href="clrs-sup-2-s-22-4-6.html">练习 22.4-6 解答</a>
+<a href="clrs-sup-2-s-22-4-7.html">练习 22.4-7 解答</a>
+<a href="clrs-sup-2-s-22-4-10.html">练习 22.4-10 解答</a>
+<a href="clrs-sup-2-s-22-4-11.html">练习 22.4-11 解答</a>
+<a href="clrs-sup-2-s-22-5-2.html">练习 22.5-2 解答</a>
+<a href="clrs-sup-2-s-22-5-3.html">练习 22.5-3 解答</a>
+<a href="clrs-sup-2-s-22-5-4.html">练习 22.5-4 解答</a>
+<a href="clrs-sup-2-s-22-5-5.html">练习 22.5-5 解答</a>
+<a href="clrs-sup-2-s-22-5-6.html">练习 22.5-6 解答</a>
+<a href="clrs-sup-2-s-22-5-7.html">练习 22.5-7 解答</a>
+<a href="clrs-sup-2-s-22-5-8.html">练习 22.5-8 解答</a>
+<a href="clrs-sup-2-s-22-1.html">思考题 22-1 解答</a>
+<a href="clrs-sup-2-s-22-2.html">思考题 22-2 解答</a>
+<a href="clrs-sup-2-s-22-3.html">思考题 22-3 解答</a>
+<a href="clrs-sup-2-s-22-4.html">思考题 22-4 解答</a>
+<a href="clrs-sup-2-s-22-6.html">思考题 22-6 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-22-3-12">← 返回交互阅读版</a>
+<div class="meta">教师手册 · 第 22 章 · 单源最短路径 · 原版第 567 页</div>
+<h1>练习 22.3-12 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-22-3.html#b43" title="22.3 Dijkstra 算法">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">用数组 <span class="math">B[0:(|V | − 1)C]</span> 实现优先队列，其中 <span class="math">B[i]</span> 是一个桶，包含满足 <span class="math">(i − 1)C ≤ v.d ≤ iC</span> 的所有顶点 <span class="math">v</span>，另设一个桶存放满足 <span class="math">v.d = ∞</span> 的所有顶点 <span class="math">v</span>。每个桶只需用一个链表维护其中的顶点。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-12.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">关键思路是修改 <code>EXTRACT-MIN</code> 操作，使其返回下标最小的非空桶中的任意顶点 <span class="math">u</span>。顶点 <span class="math">u</span> 的 <span class="math">d</span> 值可能并非 <span class="math">V − S</span> 中所有顶点里最小的，但算法仍能得到正确的最短路径。要了解原因，回顾<a href="clrs-22-3.html#b10">定理 22.6</a> 的证明中从 <span class="math">s</span> 到 <span class="math">u</span> 存在路径的情形。我们用 <span class="math">y</span> 表示从 <span class="math">s</span> 到 <span class="math">u</span> 的一条最短路径上第一个属于 <span class="math">V − S</span> 的顶点。虽然 <span class="math">V − S</span> 中可能有一些顶点的 <span class="math">d</span> 值小于 <span class="math">u.d</span>，但我们断言，它们都不在从 <span class="math">s</span> 到 <span class="math">u</span> 的任何最短路径上。若此断言成立，则 <span class="math">y = u</span>，且在将 <span class="math">y</span> 的前驱 <span class="math">x</span> 加入 <span class="math">S</span> 时已经松弛了边 <span class="math">(x, u)</span>，因此 <span class="math">u.d = δ(s, u)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-12.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">要说明上述断言成立，注意所有边的权重都至少为 <span class="math">C</span>。若存在这样的顶点 <span class="math">y ≠ u</span>，则在从 <span class="math">s</span> 出发的最短路径上，<span class="math">y</span> 和 <span class="math">u</span> 之间至少有一条权重不小于 <span class="math">C</span> 的边，因此必有 <span class="math">δ(s, y) ≤ δ(s, u) − C</span>。但这样一来，若顶点 <span class="math">u</span> 位于桶 <span class="math">B[i]</span> 中，则顶点 <span class="math">y</span> 必须位于某个满足 <span class="math">j &lt; i</span> 的桶 <span class="math">B[j]</span> 中，顶点 <span class="math">u</span> 就不会被这次（模拟的）<code>EXTRACT-MIN</code> 调用选中。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-12.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">与<a href="clrs-22-3.html#b40">练习 22.3-9</a> 一样，运行时间为 <span class="math">O(W V + E)</span>，其中 <span class="math">W = 2C</span>。由于 <span class="math">C</span> 是常数，运行时间为 <span class="math">O(V + E)</span>。</p><a class="pair" href="../en/clrs-sup-2-s-22-3-12.html#b3" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-2-s-22-3-11.html" rel="prev"><small>← 上一节</small>练习 22.3-11 解答</a><a href="clrs-sup-2-s-22-4-3.html" rel="next"><small>下一节 →</small>练习 22.4-3 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-22-3-12">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

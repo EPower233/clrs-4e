@@ -1,40 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="922" height="554" viewBox="0 0 922 554" role="img" aria-labelledby="head detail">
-<title id="head">Figure 12.3 · Binary search tree insertion</title><desc id="detail">12 → 18 → 15. Insert 13 as the left child of 15.</desc>
-<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:#171a20;text-anchor:middle}
+<title id="head">Figure 12.3 · Binary search tree insertion</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c171a20:#e4edf6;--c55bce9:#328ab3;--cef8725:#fba150;--cabdff7:#203f58;--c118dc4:#6dc2ed;--cfce3b3:#543c24;--ccf7d39:#edaf6a;}circle[fill*="ef8725"]{fill:#a7470f}}</style><desc id="detail">12 → 18 → 15. Insert 13 as the left child of 15.</desc>
+<style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;fill:var(--c171a20,#171a20);text-anchor:middle}
 .roman{font-family:'Times New Roman','Liberation Serif','Noto Serif','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif;font-variant-numeric:lining-nums tabular-nums}
 .var{font-style:italic}
 .chinese{font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif}
 .white{fill:white;font-weight:bold}
 </style>
-<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#171a20"/></marker></defs>
-<rect width="922" height="554" fill="#fff"/>
-<path d="M426.72 76.6 L226.28 185.4" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="12-5"/>
-<path d="M495.28 76.6 L687.81 181.1" fill="none" stroke="#55bce9" stroke-width="15" data-highlight="18"/>
-<path d="M495.28 76.6 L687.81 181.1" fill="none" stroke="#171a20" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-edge="12-18"/>
-<path d="M165.63 232.73 L84.37 321.27" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="5-2"/>
-<path d="M218.37 232.73 L299.63 321.27" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="5-9"/>
-<path d="M703.63 232.73 L628.46 314.64" fill="none" stroke="#55bce9" stroke-width="15" data-highlight="15"/>
-<path d="M703.63 232.73 L628.46 314.64" fill="none" stroke="#171a20" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-edge="18-15"/>
-<path d="M756.37 232.73 L837.63 321.27" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="18-19"/>
-<path d="M579.73 385.45 L545.27 460.55" fill="none" stroke="#ef8725" stroke-width="15" data-highlight="13"/>
-<path d="M579.73 385.45 L545.27 460.55" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="15-13"/>
-<path d="M612.27 385.45 L646.73 460.55" fill="none" stroke="#171a20" stroke-width="2.5" data-edge="15-17"/>
-<circle cx="461" cy="58" r="35" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-vertex="12"/>
+<defs><marker id="arrow171a2012" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="3" refY="6"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="var(--c171a20,#171a20)"/></marker></defs>
+
+<path d="M426.72 76.6 L226.28 185.4" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="12-5"/>
+<path d="M495.28 76.6 L687.81 181.1" fill="none" stroke="var(--c55bce9,#55bce9)" stroke-width="15" data-highlight="18"/>
+<path d="M495.28 76.6 L687.81 181.1" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-edge="12-18"/>
+<path d="M165.63 232.73 L84.37 321.27" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="5-2"/>
+<path d="M218.37 232.73 L299.63 321.27" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="5-9"/>
+<path d="M703.63 232.73 L628.46 314.64" fill="none" stroke="var(--c55bce9,#55bce9)" stroke-width="15" data-highlight="15"/>
+<path d="M703.63 232.73 L628.46 314.64" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" marker-end="url(#arrow171a2012)" data-edge="18-15"/>
+<path d="M756.37 232.73 L837.63 321.27" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="18-19"/>
+<path d="M579.73 385.45 L545.27 460.55" fill="none" stroke="var(--cef8725,#ef8725)" stroke-width="15" data-highlight="13"/>
+<path d="M579.73 385.45 L545.27 460.55" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="15-13"/>
+<path d="M612.27 385.45 L646.73 460.55" fill="none" stroke="var(--c171a20,#171a20)" stroke-width="2.5" data-edge="15-17"/>
+<circle cx="461" cy="58" r="35" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-vertex="12"/>
 <text x="461" y="69.55" class="roman" font-size="35" data-value="12">12</text>
-<circle cx="192" cy="204" r="35" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="5"/>
+<circle cx="192" cy="204" r="35" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="5"/>
 <text x="192" y="215.55" class="roman" font-size="35" data-value="5">5</text>
-<circle cx="730" cy="204" r="35" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-vertex="18"/>
+<circle cx="730" cy="204" r="35" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-vertex="18"/>
 <text x="730" y="215.55" class="roman" font-size="35" data-value="18">18</text>
-<circle cx="58" cy="350" r="35" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="2"/>
+<circle cx="58" cy="350" r="35" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="2"/>
 <text x="58" y="361.55" class="roman" font-size="35" data-value="2">2</text>
-<circle cx="326" cy="350" r="35" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="9"/>
+<circle cx="326" cy="350" r="35" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="9"/>
 <text x="326" y="361.55" class="roman" font-size="35" data-value="9">9</text>
-<circle cx="596" cy="350" r="35" fill="#abdff7" stroke="#118dc4" stroke-width="2.4" data-vertex="15"/>
+<circle cx="596" cy="350" r="35" fill="var(--cabdff7,#abdff7)" stroke="var(--c118dc4,#118dc4)" stroke-width="2.4" data-vertex="15"/>
 <text x="596" y="361.55" class="roman" font-size="35" data-value="15">15</text>
-<circle cx="864" cy="350" r="35" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="19"/>
+<circle cx="864" cy="350" r="35" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="19"/>
 <text x="864" y="361.55" class="roman" font-size="35" data-value="19">19</text>
-<circle cx="529" cy="496" r="35" fill="#ef8725" stroke="#ef8725" stroke-width="2.4" data-vertex="13"/>
+<circle cx="529" cy="496" r="35" fill="var(--cef8725,#ef8725)" stroke="var(--cef8725,#ef8725)" stroke-width="2.4" data-vertex="13"/>
 <text x="529" y="507.55" class="roman white" font-size="35" data-value="13">13</text>
-<circle cx="663" cy="496" r="35" fill="#fce3b3" stroke="#cf7d39" stroke-width="2.4" data-vertex="17"/>
+<circle cx="663" cy="496" r="35" fill="var(--cfce3b3,#fce3b3)" stroke="var(--ccf7d39,#cf7d39)" stroke-width="2.4" data-vertex="17"/>
 <text x="663" y="507.55" class="roman" font-size="35" data-value="17">17</text>
 </svg>

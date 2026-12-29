@@ -2,6 +2,8 @@
 
 Source pages 86–89 · [中文](../zh/clrs-sup-2-s-4-4-1.md) · [目录](../目录.md)
 
+[Question](clrs-4-4.md#b41)
+
 <a id="b0"></a>
 
 #### <strong><em>a.</em></strong>

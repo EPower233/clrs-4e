@@ -2,6 +2,8 @@
 
 原版第 167–168 页 · [English](../en/clrs-sup-3-s-13-2-5.md) · [目录](../目录.md)
 
+[原题](clrs-13-2.md#b13)
+
 <a id="b0"></a>
 
 设 T<sub>1</sub> 和 T<sub>2</sub> 各自都包含结点 x 和 y。在 T<sub>1</sub> 中，x 是根，y 是其右孩子。在 T<sub>2</sub> 中，y 是根，x 是其左孩子。虽然对 x 做一次左旋可以把 T<sub>1</sub> 变成 T<sub>2</sub>，但无法对 T<sub>1</sub> 做任何右旋。

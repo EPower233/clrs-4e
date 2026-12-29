@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="354" viewBox="0 0 454 354" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 35.3  Set covering</title>
+<desc id="desc">Twelve points in four rows. S₁ covers the first two rows, S₂ the right two columns of the middle rows. S₃, S₄, S₅ each cover a column, with S₄ also reaching left to row 3. S₆ covers the left two points in the last row.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<rect x="47" y="21" width="86" height="312" rx="34" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="321" y="21" width="86" height="312" rx="34" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<path d="M184 55 Q184 21 218 21 H236 Q270 21 270 55 V299 Q270 333 236 333 H218 Q184 333 184 299 V241 Q184 218 162 218 H90 A24 24 0 0 1 90 170 H162 Q184 170 184 146 Z" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="37" width="412" height="105" rx="32" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="201" y="99" width="189" height="119" rx="26" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="66" y="238" width="185" height="48" rx="24" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<text x="158.5" y="93.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₁</text>
+<text x="295.5" y="199.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₂</text>
+<text x="90" y="312.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₃</text>
+<text x="227" y="312.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₄</text>
+<text x="364" y="312.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₅</text>
+<text x="158.5" y="269.48" text-anchor="middle" font-size="22" font-weight="400" fill="var(--ink)" class="math">S₆</text>
+<circle cx="90" cy="58" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="90" cy="126" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="90" cy="194" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="90" cy="262" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="227" cy="58" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="227" cy="126" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="227" cy="194" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="227" cy="262" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="364" cy="58" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="364" cy="126" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="364" cy="194" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<circle cx="364" cy="262" r="8.6" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+</svg>

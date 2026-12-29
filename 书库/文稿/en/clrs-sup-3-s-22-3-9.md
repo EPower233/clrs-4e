@@ -2,6 +2,8 @@
 
 Source pages 324–325 · [中文](../zh/clrs-sup-3-s-22-3-9.md) · [目录](../目录.md)
 
+[Question](clrs-22-3.md#b40)
+
 <a id="b0"></a>
 
 Observe that if a shortest-path estimate is not ∞, then it’s at most (|V | − 1)W. Why? In order to have v.d &lt; ∞, the algorithm must have relaxed an edge (u, v) with u.d &lt; ∞. By induction, we can show that if edge (u, v) is relaxed, then v.d is at most the number of edges on a path from s to v times the maximum edge weight. Since any acyclic path has at most |V | − 1 edges and the maximum edge weight is W, we see that v.d ≤ (|V | − 1)W. Note also that v.d must also be an integer, unless it is ∞.

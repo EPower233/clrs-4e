@@ -2,6 +2,8 @@
 
 Source pages 189–194 · [中文](../zh/clrs-5-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-5-2.md#b0) · [Manual](clrs-sup-2-l-5-2.md#b0)
+
 参校 · 中文第 3 版 · 5.2 指示器随机变量 · 第 81 页
 
 <a id="b0"></a>
@@ -192,34 +194,34 @@ The average-case hiring cost is a significant improvement over the worst-case hi
 
 <strong>5.2-1</strong> In HIRE-ASSISTANT, assuming that the candidates are presented in a random order, what is the probability that you hire exactly one time? What is the probability that you hire exactly <em>n</em> times?
 
-[答案](clrs-sup-3-s-5-2-1.md#b0) · [手册](clrs-sup-2-s-5-2-1.md#b0)
+[Solution](clrs-sup-3-s-5-2-1.md#b0) · [Manual](clrs-sup-2-s-5-2-1.md#b0)
 
 <a id="b41"></a>
 
 <strong>5.2-2</strong> In HIRE-ASSISTANT, assuming that the candidates are presented in a random order, what is the probability that you hire exactly twice?
 
-[答案](clrs-sup-3-s-5-2-2.md#b0) · [手册](clrs-sup-2-s-5-2-2.md#b0)
+[Solution](clrs-sup-3-s-5-2-2.md#b0) · [Manual](clrs-sup-2-s-5-2-2.md#b0)
 
 <a id="b42"></a>
 
 <strong>5.2-3</strong> Use indicator random variables to compute the expected value of the sum of <em>n</em> dice.
 
-[答案](clrs-sup-3-s-5-2-3.md#b0) · [手册](clrs-sup-2-s-5-2-3.md#b0)
+[Solution](clrs-sup-3-s-5-2-3.md#b0) · [Manual](clrs-sup-2-s-5-2-3.md#b0)
 
 <a id="b43"></a>
 
 <strong>5.2-4</strong> This exercise asks you to (partly) verify that linearity of expectation holds even if the random variables are not independent. Consider two 6-sided dice that are rolled independently. What is the expected value of the sum? Now consider the case where the first die is rolled normally and then the second die is set equal to the value shown on the first die. What is the expected value of the sum? Now consider the case where the first die is rolled normally and the second die is set equal to 7 minus the value of the first die. What is the expected value of the sum?
 
-[答案](clrs-sup-3-s-5-2-4.md#b0) · [手册](clrs-sup-2-s-5-2-4.md#b0)
+[Solution](clrs-sup-3-s-5-2-4.md#b0) · [Manual](clrs-sup-2-s-5-2-4.md#b0)
 
 <a id="b44"></a>
 
 <strong>5.2-5</strong> Use indicator random variables to solve the following problem, which is known as the <strong><em>hat-check problem</em></strong>. Each of <em>n</em> customers gives a hat to a hat-check person at a restaurant. The hat-check person gives the hats back to the customers in a random order. What is the expected number of customers who get back their own hat?
 
-[答案](clrs-sup-3-s-5-2-5.md#b0) · [手册](clrs-sup-2-s-5-2-5.md#b0)
+[Solution](clrs-sup-3-s-5-2-5.md#b0) · [Manual](clrs-sup-2-s-5-2-5.md#b0)
 
 <a id="b45"></a>
 
 <strong>5.2-6</strong> Let <em>A</em>\[1 : <em>n</em>\] be an array of <em>n</em> distinct numbers. If <em>i</em> &lt; <em>j</em> and <em>A</em>\[<em>i</em>\] &gt; <em>A</em>\[<em>j</em>\], then the pair (<em>i</em>, <em>j</em>) is called an <strong><em>inversion</em></strong> of <em>A</em>. (See [Problem 2-4](clrs-2-problems.md#b28) on page 47 for more on inversions.) Suppose that the elements of <em>A</em> form a uniform random permutation of 〈1, 2, … , <em>n</em>〉. Use indicator random variables to compute the expected number of inversions.
 
-[答案](clrs-sup-3-s-5-2-6.md#b0) · [手册](clrs-sup-2-s-5-2-6.md#b0)
+[Solution](clrs-sup-3-s-5-2-6.md#b0) · [Manual](clrs-sup-2-s-5-2-6.md#b0)

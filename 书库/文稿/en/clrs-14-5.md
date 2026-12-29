@@ -2,6 +2,8 @@
 
 Source pages 529–539 · [中文](../zh/clrs-14-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-14-5.md#b0) · [Manual](clrs-sup-2-l-14-5.md#b0)
+
 参校 · 中文第 3 版 · 15.5 最优二叉搜索树 · 第 240 页
 
 <a id="b0"></a>
@@ -20,7 +22,7 @@ $$
 
 <a id="b3"></a>
 
-(a)<br>![Tree (a)](../../assets/audit-clrs-native/bst-a.png)
+(a)<br>![Figure 14.9 · Binary search tree (a)](../../assets/art4/bst-a-en.svg)
 
 | node | depth | probability | contribution |
 | --- | --- | --- | --- |
@@ -39,7 +41,7 @@ $$
 
 
 
-(b)<br>![Tree (b)](../../assets/audit-clrs-native/bst-b.png)
+(b)<br>![Figure 14.9 · Binary search tree (b)](../../assets/art4/bst-b-en.svg)
 
 | node | depth | probability | contribution |
 | --- | --- | --- | --- |
@@ -258,7 +260,7 @@ The OPTIMAL-BST procedure takes Θ(<em>n</em><sup>3</sup>) time, just like MATRI
 
 <strong>14.5-1</strong> Write pseudocode for the procedure CONSTRUCT-OPTIMAL-BST(<em>root, n</em>) which, given the table <em>root</em>\[1 : <em>n</em>, 1 : <em>n</em>\], outputs the structure of an optimal binary search tree. For the example in [Figure 14.10](clrs-14-5.md#b40), your procedure should print out the structure
 
-[答案](clrs-sup-3-s-14-5-1.md#b0) · [手册](clrs-sup-2-s-14-5-1.md#b0)
+[Solution](clrs-sup-3-s-14-5-1.md#b0) · [Manual](clrs-sup-2-s-14-5-1.md#b0)
 
 <a id="b44"></a>
 
@@ -272,7 +274,7 @@ corresponding to the optimal binary search tree shown in [Figure 14.9](clrs-14-5
 
 <strong>14.5-2</strong> Determine the cost and structure of an optimal binary search tree for a set of <em>n</em> = 7 keys with the following probabilities:
 
-[答案](clrs-sup-3-s-14-5-2.md#b0) · [手册](clrs-sup-2-s-14-5-2.md#b0)
+[Solution](clrs-sup-3-s-14-5-2.md#b0) · [Manual](clrs-sup-2-s-14-5-2.md#b0)
 
 <a id="b47"></a>
 
@@ -285,7 +287,7 @@ corresponding to the optimal binary search tree shown in [Figure 14.9](clrs-14-5
 
 <strong>14.5-3</strong> Suppose that instead of maintaining the table <em>w</em>\[<em>i</em>, <em>j</em>\], you computed the value of <em>w</em>(<em>i</em>, <em>j</em>) directly from equation (14.12) in line 9 of OPTIMAL-BST and used this computed value in line 11. How would this change affect the asymptotic running time of OPTIMAL-BST?
 
-[答案](clrs-sup-3-s-14-5-3.md#b0) · [手册](clrs-sup-2-s-14-5-3.md#b0)
+[Solution](clrs-sup-3-s-14-5-3.md#b0) · [Manual](clrs-sup-2-s-14-5-3.md#b0)
 
 <a id="b49"></a>
 

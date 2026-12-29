@@ -2,6 +2,8 @@
 
 Source pages 241–246 · [中文](../zh/clrs-sup-2-l-11-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-11-2.md#b0)
+
 <a id="b0"></a>
 
 The problem with direct addressing is if the universe U is large, storing a table of size |U | may be impractical or impossible.
@@ -377,16 +379,10 @@ At most one of the X<sub>ijq</sub> equals 1, which occurs when x<sub>i</sub> is 
 
 One more random variable: $Z=\sum^{n}_{j=1}Y_{j}$ counts how many elements appear in the list prior to the element being searched for. Counting the element being searched for plus all the elements appearing before it in its list, we want E \[Z + 1\]:
 
-<a id="b88"></a>
+<a id="b88"></a><a id="b89"></a>
 
 $$
-\begin{aligned}\mathrm E[Z+1]&=\mathrm E\left[1+\sum_{j=1}^nY_j\right]\\&=1+\mathrm E\left[\sum_{j=1}^n\sum_{q=0}^{m-1}\sum_{i=1}^{j-1}X_{ijq}\right]\end{aligned}
-$$
-
-<a id="b89"></a>
-
-$$
-=1+\mathrm E\left[\sum_{q=0}^{m-1}\sum_{j=1}^n\sum_{i=1}^{j-1}X_{ijq}\right]
+\begin{aligned}\mathrm E[Z+1]&=\mathrm E\left[1+\sum_{j=1}^nY_j\right]\\&=1+\mathrm E\left[\sum_{j=1}^n\sum_{q=0}^{m-1}\sum_{i=1}^{j-1}X_{ijq}\right]\\&=1+\mathrm E\left[\sum_{q=0}^{m-1}\sum_{j=1}^n\sum_{i=1}^{j-1}X_{ijq}\right]\end{aligned}
 $$
 
 <a id="b90"></a>

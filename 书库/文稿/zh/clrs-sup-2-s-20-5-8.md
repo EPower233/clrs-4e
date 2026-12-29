@@ -2,6 +2,8 @@
 
 原版第 521 页 · [English](../en/clrs-sup-2-s-20-5-8.md) · [目录](../目录.md)
 
+[原题](clrs-20-5.md#b37)
+
 <a id="b0"></a>
 
 该算法先找出 G 的强连通分量，再利用[练习 20.5-5](clrs-20-5.md#b34) 计算其分量图 G<sup>SCC</sup>。对于每个分量 C，需要找出一条终点在 C 中且使 Δ 值最大的路径。为此，在 C 中找出标号最大的顶点 C<sub>max</sub>，并在 G 中找出能到达 C<sub>max</sub> 且标号最小的顶点 C<sub>min</sub>。实现 Δl(s, t) 的顶点 s 和 t 就是使差值 l(C<sub>max</sub>) − l(C<sub>min</sub>) 最大的那两个顶点。

@@ -2,6 +2,8 @@
 
 Source pages 37–39 · [中文](../zh/clrs-sup-3-s-4-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-4-3.md#b44)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> We guess that T(n) ≤ cn<sup>2</sup> for some constant c &gt; 0. We have
@@ -92,22 +94,10 @@ $$
 
 <strong><em>e.</em></strong> Let c be the constant in the Θ(n) term. We need to show only the upper bound of O(n), since the lower bound of Ω(n) follows immediately from the Θ(n) term in the recurrence. We guess that T(n) ≤ dn, where d is a constant that we will choose. We have
 
-<a id="b18"></a>
+<a id="b18"></a><a id="b19"></a><a id="b20"></a>
 
 $$
-\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\end{aligned}
-$$
-
-<a id="b19"></a>
-
-$$
-= n\left(\frac{2d}{3} + c\right)
-$$
-
-<a id="b20"></a>
-
-$$
-\le  dn
+\begin{aligned}T(n)&=2T\left(\frac{n}{3}\right)+cn\\&\le\frac{2dn}{3}+cn\\&= n\left(\frac{2d}{3} + c\right)\\&\le  dn\end{aligned}
 $$
 
 <a id="b21"></a>

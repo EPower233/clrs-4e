@@ -2,6 +2,8 @@
 
 Source pages 91–94 · [中文](../zh/clrs-sup-1-l-9-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-9-2.md#b0)
+
 <a id="b0"></a>
 
 Selection of the ith smallest element of the array A can be done in Θ(n) time.
@@ -37,15 +39,9 @@ After the call to `RANDOMIZED-PARTITION`, the array is partitioned into two suba
 
 - The elements of subarray A\[q + 1: r\] are all &gt; A\[q\].
 
-<a id="b6"></a>
+<a id="b6"></a><a id="b7"></a>
 
-- The pivot element is the kth element of the subarray A\[p: r\], where k =
-
-<a id="b7"></a>
-
-$$
-q - p + 1 .
-$$
+- The pivot element is the kth element of the subarray A\[p: r\], where $k=q-p+1$.
 
 <a id="b8"></a>
 

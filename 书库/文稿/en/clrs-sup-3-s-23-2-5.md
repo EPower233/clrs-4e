@@ -2,6 +2,8 @@
 
 Source pages 344–345 · [中文](../zh/clrs-sup-3-s-23-2-5.md) · [目录](../目录.md)
 
+[Question](clrs-23-2.md#b45)
+
 <a id="b0"></a>
 
 The alternative definition of Π is incorrect. Try it on the following matrix W:

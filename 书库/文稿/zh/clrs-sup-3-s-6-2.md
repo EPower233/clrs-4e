@@ -2,6 +2,8 @@
 
 原版第 82–83 页 · [English](../en/clrs-sup-3-s-6-2.md) · [目录](../目录.md)
 
+[原题](clrs-6-problems.md#b5)
+
 <a id="b0"></a>
 
 a. 用 1 维数组表示 d 叉堆的方法如下。根存放在 A\[1\] 中，它的 d 个孩子依次存放在 A\[2\] 至 A\[d + 1\] 中，这些孩子的孩子再依次存放在 A\[d + 2\] 至 A\[d<sup>2</sup> + d + 1\] 中，依此类推。深度为 k 的结点从下标 $\left(\sum_{i=0}^{k-1}d^i\right)+1$ 开始，到下标 $\sum^{k}_{i=0}d^{i}$ 结束。下面两个过程分别将下标为 i 的结点映射到它的父结点和第 j 个孩子（其中 1 ≤ j ≤ d）。
@@ -68,12 +70,12 @@ MAX-HEAPIFY(A, i)
 
 <a id="b11"></a>
 
-d. 将对 `PARENT` 的调用改为对 `D-ARY-PARENT` 的调用后，教材中针对二叉堆给出的过程 `MAX-HEAP-INCREASE-KEY` 也适用于 d 叉堆。最坏情况运行时间仍为 Θ(h)，其中 h 是堆高。对于 d 叉堆，这一运行时间为 Θ(log<sub>d</sub> n) =
+d. 将对 `PARENT` 的调用改为对 `D-ARY-PARENT` 的调用后，教材中针对二叉堆给出的过程 `MAX-HEAP-INCREASE-KEY` 也适用于 d 叉堆。最坏情况运行时间仍为 Θ(h)，其中 h 是堆高。对于 d 叉堆，这一运行时间为
 
 <a id="b12"></a>
 
 $$
-\Theta \left(\frac{\lg n}{\lg d}\right) .
+\Theta(\log_d n)=\Theta\left(\frac{\lg n}{\lg d}\right).
 $$
 
 <a id="b13"></a>

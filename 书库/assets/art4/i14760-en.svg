@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1114" height="489" viewBox="0 0 1114 489" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 26.1 · Invocation tree for FIB(6)</title>
+<desc id="desc">Figure 26.1 The invocation tree for FIB(6). Each node in the tree represents a procedure instance whose children are the procedure instances it calls during its execution. Since each instance of FIB with the same argument does the same work to produce the same result, the inefficiency of this algorithm for computing the Fibonacci numbers can be seen by the vast number of repeated calls to compute the same thing. The portion of the tree shaded blue appears in task-parallel form in Figure 26.2.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M21 451 C0 406 56 278 119 221 C199 134 264 130 347 201 C425 263 488 351 421 395 C358 453 54 502 21 451Z" fill="var(--azure)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.96 352L65.98 430" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.96 352L162.36 430" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162.36 274L114.96 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162.36 274L209.76 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M257.16 196L162.36 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.96 274L304.56 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.96 274L399.36 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M257.16 196L351.96 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M423.06 118L257.16 196" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543.14 274L495.74 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543.14 274L590.54 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590.54 196L543.14 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590.54 196L637.94 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M423.06 118L590.54 196" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M661.64 40L423.06 118" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765.92 274L718.52 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765.92 274L813.32 352" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M813.32 196L765.92 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M813.32 196L860.72 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M908.12 118L813.32 196" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1004.5 196L957.1 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1004.5 196L1051.9 274" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M908.12 118L1004.5 196" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M661.64 40L908.12 118" fill="none" stroke="var(--sub)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-label="1">
+<rect x="622.64" y="22" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="661.64" y="45.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(6)</text>
+</g>
+<g data-label="1">
+<rect x="384.06" y="100" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="423.06" y="123.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(5)</text>
+</g>
+<g data-label="1">
+<rect x="218.16" y="178" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="257.16" y="201.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(4)</text>
+</g>
+<g data-label="1">
+<rect x="123.36" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="162.36" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(3)</text>
+</g>
+<g data-label="1">
+<rect x="75.96" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="114.96" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(2)</text>
+</g>
+<g data-label="1">
+<rect x="26.98" y="412" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="65.98" y="435.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="123.36" y="412" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="162.36" y="435.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(0)</text>
+</g>
+<g data-label="1">
+<rect x="170.76" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="209.76" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="312.96" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="351.96" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(2)</text>
+</g>
+<g data-label="1">
+<rect x="265.56" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="304.56" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="360.36" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="399.36" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(0)</text>
+</g>
+<g data-label="1">
+<rect x="551.54" y="178" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="590.54" y="201.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(3)</text>
+</g>
+<g data-label="1">
+<rect x="504.14" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="543.14" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(2)</text>
+</g>
+<g data-label="1">
+<rect x="456.74" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="495.74" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="551.54" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="590.54" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(0)</text>
+</g>
+<g data-label="1">
+<rect x="598.94" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="637.94" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="869.12" y="100" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="908.12" y="123.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(4)</text>
+</g>
+<g data-label="1">
+<rect x="774.32" y="178" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="813.32" y="201.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(3)</text>
+</g>
+<g data-label="1">
+<rect x="726.92" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="765.92" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(2)</text>
+</g>
+<g data-label="1">
+<rect x="679.52" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="718.52" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="774.32" y="334" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="813.32" y="357.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(0)</text>
+</g>
+<g data-label="1">
+<rect x="821.72" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="860.72" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="965.5" y="178" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="1004.5" y="201.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(2)</text>
+</g>
+<g data-label="1">
+<rect x="918.1" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="957.1" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(1)</text>
+</g>
+<g data-label="1">
+<rect x="1012.9" y="256" width="78" height="36" rx="9" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.45"/>
+<text x="1051.9" y="279.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)">FIB(0)</text>
+</g>
+</svg>

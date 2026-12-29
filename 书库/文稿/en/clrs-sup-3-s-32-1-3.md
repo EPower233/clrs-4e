@@ -2,6 +2,8 @@
 
 Source pages 397–398 · [中文](../zh/clrs-sup-3-s-32-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-32-1.md#b10)
+
 <a id="b0"></a>
 
 For any given shift amount, the ith character of the pattern is compared—that is, at least i characters are compared—only if the first i − 1 characters match the text. The probability that a pattern character matches a text character is 1/d, and so the probability that the first i − 1 characters match is 1/d<sup>i −1</sup>.
@@ -44,16 +46,10 @@ $$
 
 Because d ≥ 2, we have
 
-<a id="b8"></a>
+<a id="b8"></a><a id="b9"></a>
 
 $$
-\begin{aligned}\frac{1-d^{-m}}{1-d^{-1}}&\le\frac{1-d^{-m}}{1-\frac{1}{2}}\\&=2(1-d^{-m})\end{aligned}
-$$
-
-<a id="b9"></a>
-
-$$
-< 2,\allowbreak
+\begin{aligned}\frac{1-d^{-m}}{1-d^{-1}}&\le\frac{1-d^{-m}}{1-\frac{1}{2}}\\&=2(1-d^{-m})\\&< 2,\allowbreak\end{aligned}
 $$
 
 <a id="b10"></a>

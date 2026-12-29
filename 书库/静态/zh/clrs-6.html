@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>6 堆排序 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-6.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-6"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-6">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-6.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 6 章 · 堆排序</h2><a href="clrs-6.html" aria-current="page">6 堆排序</a>
+<a href="clrs-6-1.html">6.1 堆</a>
+<a href="clrs-6-2.html">6.2 维护堆性质</a>
+<a href="clrs-6-3.html">6.3 建堆</a>
+<a href="clrs-6-4.html">6.4 堆排序算法</a>
+<a href="clrs-6-5.html">6.5 优先队列</a>
+<a href="clrs-6-problems.html">思考题</a>
+<a href="clrs-6-notes.html">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-6">← 返回交互阅读版</a>
+<div class="meta">第 6 章 · 堆排序 · 原版第 229 页</div>
+<h1>6 堆排序</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-6-1.html#b0" title="第 6 章 · 概述">讲义</a><a href="clrs-sup-2-l-6-1.html#b0" title="第 6 章 · 概述">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">本章介绍另一种排序算法，即堆排序。就运行时间而言，堆排序与归并排序相同，与插入排序不同，其运行时间为 <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span>。就空间使用而言，堆排序与插入排序相同，与归并排序不同，它采用原址排序，即在任一时刻，存放在输入数组之外的数组元素只有常数个。因此，堆排序兼具我们已讨论过的两种排序算法的优点。</p><a class="pair" href="../en/clrs-6.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">堆排序还引出另一种算法设计技术，即利用数据结构来管理信息。这里用到的数据结构称为“堆”。堆这种数据结构除了用于堆排序，还能用来实现高效的优先队列。在后续各章的算法中，我们还会见到堆这种数据结构。</p><a class="pair" href="../en/clrs-6.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">“堆”一词最初是为堆排序而创造的，后来也用来指“实行垃圾回收的存储区”，例如 Java 和 Python 等编程语言提供的这类存储区。请不要混淆这两个概念。堆这种数据结构与实行垃圾回收的存储区是两回事。本书一律用“堆”一词指这种数据结构，不用它指存储类别。</p><a class="pair" href="../en/clrs-6.html#b2" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第6章 堆排序 · 第 98 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-part-ii.html" rel="prev"><small>← 上一节</small>引言</a><a href="clrs-6-1.html" rel="next"><small>下一节 →</small>6.1 堆</a></nav>
+<footer><a href="../index.html#clrs-6">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

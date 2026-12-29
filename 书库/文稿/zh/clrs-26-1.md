@@ -73,7 +73,7 @@ $$
 
 <a id="b13"></a>
 
-![Figure 26.1 The invocation tree for FIB(6). Each node in the tree represents a procedur…](../../assets/clrs/i14760.jpg)
+![图 26.1　FIB(6) 的递归调用树](../../assets/art4/i14760-zh.svg)
 
 <a id="b14"></a>
 
@@ -141,7 +141,7 @@ P-FIB (n)
 
 <a id="b28"></a>
 
-![Figure 26.2 The trace of P-FIB(4) corresponding to the shaded portion of Figure 26.1. E…](../../assets/clrs/i14777.jpg)
+![图 26.2　P-FIB(4) 的执行轨迹与关键路径](../../assets/art4/i14777-zh.svg)
 
 <a id="b29"></a>
 
@@ -476,7 +476,7 @@ P-MAT-VEC-RECURSIVE (A, x, y, n, i, i′)
 
 <a id="b102"></a>
 
-![Trace (a)](../../assets/audit-clrs-native/race.png)
+![图 26.5　确定性竞争的指令依赖](../../assets/art4/race-zh.svg)
 
 (b)
 

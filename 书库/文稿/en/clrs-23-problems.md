@@ -6,7 +6,7 @@ Source pages 865–866 · [中文](../zh/clrs-23-problems.md) · [目录](../目
 
 <strong><em>23-1 Transitive closure of a dynamic graph</em></strong>
 
-[答案](clrs-sup-3-s-23-1.md#b0) · [手册](clrs-sup-2-s-23-1.md#b0)
+[Solution](clrs-sup-3-s-23-1.md#b0) · [Manual](clrs-sup-2-s-23-1.md#b0)
 
 <a id="b1"></a>
 

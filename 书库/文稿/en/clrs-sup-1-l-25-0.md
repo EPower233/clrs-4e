@@ -2,6 +2,8 @@
 
 Source page 269 · [中文](../zh/clrs-sup-1-l-25-0.md) · [目录](../目录.md)
 
+[Textbook](clrs-25.md#b0)
+
 <a id="b0"></a>
 
 In an undirected graph G = (V, E), a <strong><em>matching</em></strong> is a subset of edges M ⊆ E such that every vertex in V has at most one incident edge in M.

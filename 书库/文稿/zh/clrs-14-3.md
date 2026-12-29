@@ -2,6 +2,8 @@
 
 原版第 506–521 页 · [English](../en/clrs-14-3.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-14-6.md#b0) · [手册](clrs-sup-2-l-14-6.md#b0)
+
 参校 · 中文第 3 版 · 15.3 动态规划原理 · 第 229 页
 
 <a id="b0"></a>
@@ -106,7 +108,7 @@
 
 <a id="b25"></a>
 
-![Figure 14.6 A directed graph showing that the problem of finding a longest simple path …](../../assets/clrs/i8099.jpg)
+![图 14.6 · 最长简单路径的反例](../../assets/art4/i8099-zh.svg)
 
 <a id="b26"></a>
 

@@ -2,6 +2,8 @@
 
 Source pages 404–413 · [中文](../zh/clrs-11-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-6.md#b0) · [Manual](clrs-sup-2-l-11-6.md#b0)
+
 <a id="b0"></a>
 
 Efficient hash table algorithms are not only of theoretical interest, but also of immense practical importance. Constant factors can matter. For this reason, this section discusses two aspects of modern CPUs that are not included in the standard RAM model presented in [Section 2.2](clrs-2-2.md):
@@ -139,7 +141,9 @@ Let <em>w</em> denote the word size of the machine (e.g., <em>w</em> = 64), assu
 
 <a id="b30"></a>
 
-swap(<em>x</em>) = (<em>x</em> ⋙ (<em>w</em>/2)) + (<em>x</em> ⋘ (<em>w</em>/2))
+$$
+\operatorname{swap}(x)=\left(x\ggg\frac w2\right)+\left(x\lll\frac w2\right)
+$$
 
 <a id="b31"></a>
 

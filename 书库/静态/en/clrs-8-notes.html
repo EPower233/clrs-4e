@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Chapter notes · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-8-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-8-notes"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-8-notes">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-8-notes.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 8 · Sorting in Linear Time</h2><a href="clrs-8.html">8 Sorting in Linear Time</a>
+<a href="clrs-8-1.html">8.1 Lower bounds for sorting</a>
+<a href="clrs-8-2.html">8.2 Counting sort</a>
+<a href="clrs-8-3.html">8.3 Radix sort</a>
+<a href="clrs-8-4.html">8.4 Bucket sort</a>
+<a href="clrs-8-problems.html">Problems</a>
+<a href="clrs-8-notes.html" aria-current="page">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-8-notes">← Interactive reader</a>
+<div class="meta">Chapter 8 · Sorting in Linear Time · Original pages 310–311</div>
+<h1>Chapter notes</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">The decision-tree model for studying comparison sorts was introduced by Ford and Johnson <a href="clrs-bibliography-101.html#b49">[150]</a>. Knuth’s comprehensive treatise on sorting <a href="clrs-bibliography-251.html#b10">[261]</a> covers many variations on the sorting problem, including the information-theoretic lower bound on the complexity of sorting given here. Ben-Or <a href="clrs-bibliography.html#b45">[46]</a> studied lower bounds for sorting using generalizations of the decision-tree model.</p><a class="pair" href="../zh/clrs-8-notes.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell">Knuth credits H. H. Seward with inventing counting sort in 1954, as well as with the idea of combining counting sort with radix sort. Radix sorting starting with the least significant digit appears to be a folk algorithm widely used by operators of mechanical card-sorting machines. According to Knuth, the first published reference to the method is a 1929 document by L. J. Comrie describing punched-card equipment. Bucket sorting has been in use since 1956, when the basic idea was proposed by Isaac and Singleton <a href="clrs-bibliography-201.html#b34">[235]</a>.</p><a class="pair" href="../zh/clrs-8-notes.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">Munro and Raman <a href="clrs-bibliography-301.html#b37">[338]</a> give a stable sorting algorithm that performs <span class="math"><em>O</em>(<em>n</em><sup>1+<em>ϵ</em></sup>)</span> comparisons in the worst case, where <span class="math">0 &lt; <em>ϵ</em> ≤ 1</span> is any fixed constant. Although any of the <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span>-time algorithms make fewer comparisons, the algorithm by Munro and Raman moves data only <span class="math"><em>O</em>(<em>n</em>)</span> times and operates in place.</p><a class="pair" href="../zh/clrs-8-notes.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b3"><p class="cell">The case of sorting <span class="math"><em>n</em></span> <span class="math"><em>b</em></span>-bit integers in <span class="math"><em>o</em>(<em>n</em> lg <em>n</em>)</span> time has been considered by many researchers. Several positive results have been obtained, each under slightly different assumptions about the model of computation and the restrictions placed on the algorithm. All the results assume that the computer memory is divided into addressable <span class="math"><em>b</em></span>-bit words. Fredman and Willard <a href="clrs-bibliography-151.html#b6">[157]</a> introduced the fusion tree data structure and used it to sort <span class="math"><em>n</em></span> integers in <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>/lg lg <em>n</em>)</span> time. This bound was later improved to <span class="math"><span class="math">O(n√(lg n))</span></span> time by Andersson <a href="clrs-bibliography.html#b16">[17]</a>. These algorithms require the use of multiplication and several precomputed constants. Andersson, Hagerup, Nilsson, and Raman <a href="clrs-bibliography.html#b17">[18]</a> have shown how to sort <span class="math"><em>n</em></span> integers in <span class="math"><em>O</em>(<em>n</em> lg lg <em>n</em>)</span> time without using multiplication, but their method requires storage that can be unbounded in terms of <span class="math"><em>n</em></span>. Using multiplicative hashing, we can reduce the storage needed to <span class="math"><em>O</em>(<em>n</em>)</span>, but then the <span class="math"><em>O</em>(<em>n</em> lg lg <em>n</em>)</span> worst-case bound on the running time becomes an expected-time bound. Generalizing the exponential search trees of Andersson <a href="clrs-bibliography.html#b16">[17]</a>, Thorup <a href="clrs-bibliography-401.html#b33">[434]</a> gave an <span class="math"><em>O</em>(<em>n</em>(lg lg <em>n</em>)<sup>2</sup>)</span>-time sorting algorithm that does not use multiplication or randomization, and it uses linear space. Combining these techniques with some new ideas, Han <a href="clrs-bibliography-201.html#b6">[207]</a> improved the bound for sorting to <span class="math"><em>O</em>(<em>n</em> lg lg <em>n</em> lg lg lg <em>n</em>)</span> time. Although these algorithms are important theoretical breakthroughs, they are all fairly complicated and at the present time seem unlikely to compete with existing sorting algorithms in practice.</p><a class="pair" href="../zh/clrs-8-notes.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">The columnsort algorithm in <a href="clrs-8-problems.html#b45">Problem 8-7</a> is by Leighton <a href="clrs-bibliography-251.html#b35">[286]</a>.</p><a class="pair" href="../zh/clrs-8-notes.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-8-3.html#b18" title="Source p. 295"><sup>1</sup></a> The choice of <span class="math"><em>r</em> = ⌊lg <em>n</em>⌋</span> assumes that <span class="math"><em>n</em> &gt; 1</span>. If <span class="math"><em>n</em> ≤ 1</span>, there is nothing to sort.</aside><a class="pair" href="../zh/clrs-8-notes.html#b5" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-8-problems.html" rel="prev"><small>← Previous</small>Problems</a><a href="clrs-9.html" rel="next"><small>Next →</small>9 Medians and Order Statistics</a></nav>
+<footer><a href="../index.html#clrs-8-notes">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

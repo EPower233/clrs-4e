@@ -2,6 +2,8 @@
 
 Source pages 66–67 · [中文](../zh/clrs-sup-3-s-5-3-5.md) · [目录](../目录.md)
 
+[Question](clrs-5-3.md#b38)
+
 <a id="b0"></a>
 
 First, we show that the set S returned by `RANDOM-SAMPLE` contains m elements. Each iteration of the <strong>for</strong> loop adds exactly one element into S. The number of iterations is n − (n − m + 1) + 1 = m, and so |S| = m at completion.

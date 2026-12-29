@@ -2,6 +2,8 @@
 
 原版第 125–131 页 · [English](../en/clrs-4-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-4-2.md#b0) · [手册](clrs-sup-2-l-4-2.md#b0)
+
 <a id="b0"></a>
 
 我们可以用分治法计算方阵的乘积。如果以前接触过矩阵，你大概已经知道如何计算矩阵乘积。（否则，请先阅读[第 D.1 节](clrs-d-1.md)。）设 <em>A</em> = (<em>a</em><sub><em>ik</em></sub>) 和 <em>B</em> = (<em>b</em><sub><em>jk</em></sub>) 是 <em>n</em> × <em>n</em> 方阵。矩阵乘积 <em>C</em> = <em>A</em> · <em>B</em> 也是一个 <em>n</em> × <em>n</em> 矩阵，其中对于 <em>i</em>, <em>j</em> = 1, 2，…，<em>n</em>，<em>C</em> 的第 (<em>i</em>, <em>j</em>) 个元素由下式给出。

@@ -2,6 +2,8 @@
 
 Source page 75 · [中文](../zh/clrs-sup-3-s-6-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-6-2.md#b10)
+
 <a id="b0"></a>
 
 The greatest imbalance occurs when the left subtree of the root is a full binary tree with k levels and the right subtree of the root is a full binary tree with k − 1 levels. The left subtree then contains 2<sup>k</sup> − 1 nodes, and the right subtree contains 2<sup>k −1</sup> − 1 nodes. With the root, the total number of nodes is n = (2<sup>k</sup> − 1) +(2<sup>k −1</sup> − 1) + 1 = 2<sup>k</sup> + 2<sup>k −1</sup> − 1. Therefore, the ratio of nodes in the left subtree to the total number of nodes is

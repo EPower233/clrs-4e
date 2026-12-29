@@ -2,6 +2,8 @@
 
 Source page 141 · [中文](../zh/clrs-sup-3-s-11-1-4.md) · [目录](../目录.md)
 
+[Question](clrs-11-1.md#b13)
+
 <a id="b0"></a>
 
 We denote the huge array by T and, taking the hint from the book, we also have a stack implemented by an array S. The size of S equals the number of keys actually stored, so that S should be allocated at the dictionary’s maximum size. The stack has an attribute S.top, so that only entries S\[1: S.top\] are valid.

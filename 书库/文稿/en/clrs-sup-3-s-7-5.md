@@ -2,6 +2,8 @@
 
 Source pages 96–97 · [中文](../zh/clrs-sup-3-s-7-5.md) · [目录](../目录.md)
 
+[Question](clrs-7-problems.md#b38)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> `TRE-QUICKSORT` does exactly what `QUICKSORT` does, so that it sorts correctly.

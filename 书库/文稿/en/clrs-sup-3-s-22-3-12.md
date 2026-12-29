@@ -2,6 +2,8 @@
 
 Source page 326 · [中文](../zh/clrs-sup-3-s-22-3-12.md) · [目录](../目录.md)
 
+[Question](clrs-22-3.md#b43)
+
 <a id="b0"></a>
 
 Implement the priority queue as an array B\[0:(|V | − 1)C\], where B\[i\] is a bucket containing all vertices v such that (i − 1)C ≤ v.d ≤ iC, plus a bucket for vertices v such that v.d = ∞. Each bucket can just maintain its vertices in a linked list.

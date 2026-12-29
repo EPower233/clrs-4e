@@ -2,6 +2,8 @@
 
 原版第 532–533 页 · [English](../en/clrs-sup-2-l-21-4.md) · [目录](../目录.md)
 
+[教材](clrs-21-2.md#b0)
+
 <a id="b0"></a>
 
 - 只构造一棵树，因此 A 始终是一棵树。
@@ -16,7 +18,7 @@
 
 <a id="b3"></a>
 
-![Diagram from Prim’s algorithm](../../assets/supfig/c099.svg)
+![连接树与孤立顶点的轻边](../../assets/supfig/c099-zh.svg)
 
 <a id="b4"></a>
 

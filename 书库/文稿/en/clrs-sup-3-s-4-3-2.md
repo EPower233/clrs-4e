@@ -2,6 +2,8 @@
 
 Source page 39 · [中文](../zh/clrs-sup-3-s-4-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-4-3.md#b51)
+
 <a id="b0"></a>
 
 We want to solve the recurrence T(n) = 4T(n/2) + n. Using the substitution method while assuming that T(n) ≤ cn<sup>2</sup> will fail:

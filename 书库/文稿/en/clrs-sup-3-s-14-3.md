@@ -2,6 +2,8 @@
 
 Source pages 197–199 · [中文](../zh/clrs-sup-3-s-14-3.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b5)
+
 <a id="b0"></a>
 
 Taking the book’s hint, we sort the points by x-coordinate, left to right, in O(n lg n) time. Let the sorted points be, left to right, ⟨p<sub>1</sub>, p<sub>2</sub>, p<sub>3</sub>, …, p<sub>n</sub>⟩. Therefore, p<sub>1</sub> is the leftmost point and p<sub>n</sub> is the rightmost.

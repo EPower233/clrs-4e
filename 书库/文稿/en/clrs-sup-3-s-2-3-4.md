@@ -2,6 +2,8 @@
 
 Source page 15 · [中文](../zh/clrs-sup-3-s-2-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-2-3.md#b56)
+
 <a id="b0"></a>
 
 The base case is when n = 2, and we have n lg n = 2 lg 2 = 2 ⋅ 1 = 2.

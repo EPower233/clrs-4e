@@ -2,6 +2,8 @@
 
 Source pages 539–540 · [中文](../zh/clrs-sup-2-s-21-2-7.md) · [目录](../目录.md)
 
+[Question](clrs-21-2.md#b36)
+
 <a id="b0"></a>
 
 If the edge weights are uniformly distributed over \[0, 1), then by using `BUCKET-SORT` ([Section 8.4](clrs-8-4.md)) with |E| buckets, the <em>expected</em> sorting time in Kruskal’s algorithm goes down to O(E), giving a total expected running time of

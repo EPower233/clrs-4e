@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>11.1 直接寻址表 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-11-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-11-1"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-11-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-11-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 11 章 · 散列表</h2><a href="clrs-11.html">11 散列表</a>
+<a href="clrs-11-1.html" aria-current="page">11.1 直接寻址表</a>
+<a href="clrs-11-2.html">11.2 散列表</a>
+<a href="clrs-11-3.html">11.3 散列函数</a>
+<a href="clrs-11-4.html">11.4 开放寻址法</a>
+<a href="clrs-11-5.html">11.5 实践中的注意事项</a>
+<a href="clrs-11-problems.html">思考题</a>
+<a href="clrs-11-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b9">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-11-1">← 返回交互阅读版</a>
+<div class="meta">第 11 章 · 散列表 · 原版第 369–371 页</div>
+<h1>11.1 直接寻址表</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-11-2.html#b0" title="直接寻址表">讲义</a><a href="clrs-sup-2-l-11-2.html#b0" title="直接寻址表">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">直接寻址是一种简单的技术，当键的全域 <span class="math"><em>U</em></span> 较小时，效果很好。假设某个应用需要一个动态集合，其中各元素的键互不相同，都取自全域 <span class="math"><em>U</em> = {0, 1, …, <em>m</em> − 1}</span>，且 <span class="math"><em>m</em></span> 不太大。</p><a class="pair" href="../en/clrs-11-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">可以用一个数组来表示这个动态集合。该数组也称为直接寻址表，记为 <span class="math"><em>T</em>[0 : <em>m</em> − 1]</span>，其中每个位置（或称槽）对应全域 <span class="math"><em>U</em></span> 中的一个键。<a href="#b4">图 11.1</a> 展示了这种方法。槽 <span class="math"><em>k</em></span> 指向集合中键为 <span class="math"><em>k</em></span> 的元素。如果集合中不存在键为 <span class="math"><em>k</em></span> 的元素，则 <span class="math"><em>T</em>[<em>k</em>] = NIL</span>。</p><a class="pair" href="../en/clrs-11-1.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">字典操作 <a href="#b6">DIRECT-ADDRESS-SEARCH</a>、<a href="#b7">DIRECT-ADDRESS-INSERT</a> 和 <a href="#b8">DIRECT-ADDRESS-DELETE</a> 实现起来非常简单，每个操作都只需 <span class="math"><em>O</em>(1)</span> 时间。</p><a class="pair" href="../en/clrs-11-1.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">在某些应用中，直接寻址表本身就能容纳动态集合中的元素。通常的做法是将元素的键和卫星数据存储在直接寻址表之外的对象中，再从表中的槽引出一个指向该对象的指针。为了节省空间，可以把对象直接存储在槽中，并用特殊的键表示空槽。不过，话又说回来，为什么还要存储对象的键呢？对象的下标就是它的键！当然，这样一来，就需要用某种方法判断槽是否为空。</p><a class="pair" href="../en/clrs-11-1.html#b3" lang="en">English</a></div>
+<div class="row k-figure" id="b4" data-a="fig-11-1"><figure class="cell"><a class="plate" href="../../assets/art4/i6413-zh.svg"><img src="../../assets/art4/i6413-zh.svg" class="natural diagram vector-art" alt="图 11.1 · 直接寻址表" width="778" height="434" style="width:45.765em;max-width:100%;height:auto;aspect-ratio:778 / 434" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-11-1.html#b4" lang="en">English</a></div>
+<div class="row k-caption" id="b5"><div class="cell"><strong><a href="#b4">图 11.1</a></strong> 如何用直接寻址表 <span class="math"><em>T</em></span> 实现动态集合。全域 <span class="math"><em>U</em> = {0, 1, …, 9}</span> 中的每个键都对应表中的一个下标。实际使用的键组成集合 <span class="math"><em>K</em> = {2, 3, 5, 8}</span>，它决定表中哪些槽存放指向元素的指针。其余用蓝色表示的槽存放 <span class="math">NIL</span>。</div><a class="pair" href="../en/clrs-11-1.html#b5" lang="en">English</a></div>
+<div class="row k-code" id="b6"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DIRECT-ADDRESS-SEARCH(<em>T</em>, <em>k</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><strong>return</strong> <em>T</em>[<em>k</em>]</span></span></code></pre><a class="pair" href="../en/clrs-11-1.html#b6" lang="en">English</a></div>
+<div class="row k-code" id="b7"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DIRECT-ADDRESS-INSERT(<em>T</em>, <em>x</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><em>T</em>[<em>x.key</em>] = <em>x</em></span></span></code></pre><a class="pair" href="../en/clrs-11-1.html#b7" lang="en">English</a></div>
+<div class="row k-code" id="b8"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DIRECT-ADDRESS-DELETE(<em>T</em>, <em>x</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement"><em>T</em>[<em>x.key</em>] = NIL</span></span></code></pre><a class="pair" href="../en/clrs-11-1.html#b8" lang="en">English</a></div>
+<div class="row k-h3" id="b9"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-11-1.html#b9" lang="en">English</a></div>
+<div class="row k-exercise" id="b10" data-a="ex-11-1-1"><div class="cell"><strong>11.1-1</strong> 用长度为 <span class="math"><em>m</em></span> 的直接寻址表 <span class="math"><em>T</em></span> 表示动态集合 <span class="math"><em>S</em></span>。描述一个查找 <span class="math"><em>S</em></span> 中最大元素的过程。你的过程在最坏情况下的性能如何？</div><a class="pair" href="../en/clrs-11-1.html#b10" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-11-1-1.html#b0" title="练习 11.1-1 解答">答案</a><a href="clrs-sup-2-s-11-1-1.html#b0" title="练习 11.1-1 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b11" data-a="ex-11-1-2"><div class="cell"><strong>11.1-2</strong> 位向量就是由位组成的数组，每一位为 0 或 1。长度为 <span class="math"><em>m</em></span> 的位向量所占的空间比含 <span class="math"><em>m</em></span> 个指针的数组小得多。说明如何用位向量表示一个动态集合，其中的元素取自集合 <span class="math">{0, 1, …, <em>m</em> − 1}</span>，互不相同，且不含卫星数据。字典操作的运行时间应为 <span class="math"><em>O</em>(1)</span>。</div><a class="pair" href="../en/clrs-11-1.html#b11" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-11-1-2.html#b0" title="练习 11.1-2 解答">答案</a><a href="clrs-sup-2-s-11-1-2.html#b0" title="练习 11.1-2 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b12" data-a="ex-11-1-3"><div class="cell"><strong>11.1-3</strong> 给出一种直接寻址表的实现方法，允许存储的元素具有相同的键，并且可以带有卫星数据。三种字典操作（INSERT、DELETE 和 SEARCH）的运行时间都应为 <span class="math"><em>O</em>(1)</span>。（别忘了，DELETE 的参数是指向待删除对象的指针，而非键。）</div><a class="pair" href="../en/clrs-11-1.html#b12" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-11-1-3.html#b0" title="练习 11.1-3 解答">答案</a><a href="clrs-sup-2-s-11-1-3.html#b0" title="练习 11.1-3 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b13" data-a="ex-11-1-4"><div class="cell">★ 11.1-4 假设要在一个巨大的数组上用直接寻址实现字典。也就是说，若数组大小为 <span class="math"><em>m</em></span>，字典在任一时刻至多含 <span class="math"><em>n</em></span> 个元素，则 <span class="math"><em>m</em> ≫ <em>n</em></span>。起初，数组各项可能含有无用数据，而数组太大，初始化整个数组并不现实。请描述一种在巨大数组上实现直接寻址字典的方案。每个存储的对象应占用 <span class="math"><em>O</em>(1)</span> 空间，SEARCH、INSERT 和 DELETE 操作各需 <span class="math"><em>O</em>(1)</span> 时间，初始化该数据结构应需 <span class="math"><em>O</em>(1)</span> 时间。（提示：使用一个辅助数组，帮助判断巨大数组中的给定项是否有效。这个辅助数组的用法有点像栈，栈的大小等于字典中实际存储的键数。）</div><a class="pair" href="../en/clrs-11-1.html#b13" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-11-1-4.html#b0" title="练习 11.1-4 解答">答案</a><a href="clrs-sup-2-s-11-1-4.html#b0" title="练习 11.1-4 解答">手册</a></nav></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 11.1 直接寻址表 · 第 156 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-11.html" rel="prev"><small>← 上一节</small>11 散列表</a><a href="clrs-11-2.html" rel="next"><small>下一节 →</small>11.2 散列表</a></nav>
+<footer><a href="../index.html#clrs-11-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

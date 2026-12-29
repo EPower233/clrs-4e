@@ -2,6 +2,8 @@
 
 Source page 351 · [中文](../zh/clrs-sup-3-s-24-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-24-1.md#b30)
+
 <a id="b0"></a>
 
 Let f be a flow in original multiple-source, multiple-sink network G and f′ be a flow in the corresponding single-source, single sink network G′. The value |f | of the flow in G is just the sum of the flow values from the individual sources:

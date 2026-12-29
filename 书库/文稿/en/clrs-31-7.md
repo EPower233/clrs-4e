@@ -26,7 +26,7 @@ Each participant creates his or her own public and secret keys. Secret keys are 
 
 <a id="b5"></a>
 
-![Figure 31.5 Encryption in a public key system. Bob encrypts the message M using Alice’s…](../../assets/clrs/i17580.jpg)
+![Figure 31.5 · Encryption in a public-key system](../../assets/art4/i17580-en.svg)
 
 <a id="b6"></a>
 
@@ -66,7 +66,7 @@ In a public-key cryptosystem, encryption works as shown in [Figure 31.5](clrs-31
 
 <a id="b13"></a>
 
-![Figure 31.6 Digital signatures in a public-key system. Alice signs the message M′ by ap…](../../assets/clrs/i17589.jpg)
+![Figure 31.6 · Digital signatures in a public-key system](../../assets/art4/i17589-en.svg)
 
 <a id="b14"></a>
 

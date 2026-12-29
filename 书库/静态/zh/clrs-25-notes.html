@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>本章注记 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-25-notes.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-25-notes"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-25-notes">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-25-notes.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 25 章 · 二分图中的匹配</h2><a href="clrs-25.html">25 二分图中的匹配</a>
+<a href="clrs-25-1.html">25.1 再论二分图最大匹配</a>
+<a href="clrs-25-2.html">25.2 稳定婚姻问题</a>
+<a href="clrs-25-3.html">25.3 求解指派问题的匈牙利算法</a>
+<a href="clrs-25-problems.html">思考题</a>
+<a href="clrs-25-notes.html" aria-current="page">本章注记</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-25-notes">← 返回交互阅读版</a>
+<div class="meta">第 25 章 · 二分图中的匹配 · 原版第 962–963 页</div>
+<h1>本章注记</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">匹配算法有着悠久的历史，在算法设计与分析的许多突破中发挥了核心作用。Lovász 和 Plummer <a href="clrs-bibliography-301.html#b5">[306]</a> 的著作是研究匹配问题的优秀参考书，Ahuja、Magnanti 和 Orlin <a href="clrs-bibliography.html#b9">[10]</a> 的著作中讨论匹配的章节也列出了大量参考文献。</p><a class="pair" href="../en/clrs-25-notes.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">Hopcroft-Karp 算法由 Hopcroft 和 Karp <a href="clrs-bibliography-201.html#b23">[224]</a> 提出。Madry <a href="clrs-bibliography-301.html#b7">[308]</a> 给出了一个运行时间为 <em>Õ</em><span class="math">(<em>E</em><sup>10/7</sup>)</span> 的算法，对于稀疏图，它的渐近速度快于 Hopcroft-Karp 算法。</p><a class="pair" href="../en/clrs-25-notes.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell"><a href="clrs-25-1.html#b23">推论 25.4</a> 由 Berge <a href="clrs-bibliography-51.html#b2">[53]</a> 提出，对非二分图也成立。一般图中的匹配问题需要更复杂的算法。第一个多项式时间算法由 Edmonds <a href="clrs-bibliography-101.html#b29">[130]</a> 提出，运行时间为 <span class="math"><em>O</em>(<em>V</em> <sup>4</sup>)</span>（他在同一篇论文中还引入了多项式时间算法的概念）。与二分图的情形一样，该算法也使用增广路径，不过，在一般图中寻找增广路径的算法比二分图中的更复杂。随后又出现了几种 <span class="math"><span class="math">O(√V E)</span></span> 时间算法，包括 Gabow 和 Tarjan <a href="clrs-bibliography-151.html#b17">[168]</a> 作为带权匹配算法的一部分提出的算法，以及 Gabow <a href="clrs-bibliography-151.html#b13">[164]</a> 提出的一种更简单的算法。</p><a class="pair" href="../en/clrs-25-notes.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">Bondy 和 Murty <a href="clrs-bibliography-51.html#b16">[67]</a> 的书中介绍了匈牙利算法，该算法以 Kuhn <a href="clrs-bibliography-251.html#b22">[273]</a> 和 Munkres <a href="clrs-bibliography-301.html#b36">[337]</a> 的工作为基础。Kuhn 采用“匈牙利算法”这一名称，是因为该算法源于匈牙利数学家 D. Kőnig 和 J. Egervéry 的研究。这是原始–对偶算法的早期例子之一。当边权为 0 到 <span class="math"><em>W</em></span> 之间的整数时，Gabow 和 Tarjan <a href="clrs-bibliography-151.html#b16">[167]</a> 给出了一种更快的算法，其运行时间为 <span class="math"><span class="math">O(√V E log(VW))</span></span>。Duan、Pettie 和 Su <a href="clrs-bibliography-101.html#b26">[127]</a> 给出了求一般图中最大权重匹配的算法，具有相同的时间界。</p><a class="pair" href="../en/clrs-25-notes.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">稳定婚姻问题最早由 Gale 和 Shapley <a href="clrs-bibliography-151.html#b18">[169]</a> 定义和分析。稳定婚姻问题有许多变体。要了解这些变体的分类和求解方法，可以参考 Gusfield 和 Irving <a href="clrs-bibliography-201.html#b2">[203]</a>、Knuth <a href="clrs-bibliography-251.html#b15">[266]</a> 以及 Manlove <a href="clrs-bibliography-301.html#b12">[313]</a> 的著作。</p><a class="pair" href="../en/clrs-25-notes.html#b4" lang="en">English</a></div>
+<div class="row k-footnote" id="b5" data-a="fn-1"><aside class="cell"><a href="clrs-25-2.html#b0" title="原版第 927 页"><sup>1</sup></a> 完全二分图的定义与第 1167 页给出的完全图的定义不同，因为在二分图中，<span class="math"><em>L</em></span> 内部的顶点之间没有边，<span class="math"><em>R</em></span> 内部的顶点之间也没有边。</aside><a class="pair" href="../en/clrs-25-notes.html#b5" lang="en">English</a></div>
+<div class="row k-footnote" id="b6" data-a="fn-2"><aside class="cell"><a href="clrs-25-2.html#b2" title="原版第 927 页"><sup>2</sup></a> 尽管婚姻观念在变化，传统上还是从异性婚姻的角度来看待稳定婚姻问题。</aside><a class="pair" href="../en/clrs-25-notes.html#b6" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-25-problems.html" rel="prev"><small>← 上一节</small>思考题</a><a href="clrs-part-vii.html" rel="next"><small>下一节 →</small>引言</a></nav>
+<footer><a href="../index.html#clrs-25-notes">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

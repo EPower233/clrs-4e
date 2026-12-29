@@ -2,6 +2,8 @@
 
 Source pages 1438–1442 · [中文](../zh/clrs-35-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-35-4.md#b0) · [Manual](clrs-sup-2-l-35-4.md#b0)
+
 参校 · 中文第 3 版 · 35.3 集合覆盖问题 · 第 672 页
 
 <a id="b0"></a>
@@ -56,11 +58,13 @@ The greedy method in the procedure [GREEDY-SET-COVER](clrs-35-3.md#b13) works by
 
 <a id="b11"></a>
 
-![Figure 35.3 An instance (X, ℱ) of the set-covering problem, where X consists of the 12 …](../../assets/clrs/i20361.jpg)
+![Figure 35.3  Set covering](../../assets/art4/i20361-en.svg)
 
 <a id="b12"></a>
 
-<strong>[Figure 35.3](clrs-35-3.md#b11)</strong> An instance (<em>X</em>, <em>ℱ</em>) of the set-covering problem, where <em>X</em> consists of the 12 tan points and <em>ℱ</em> = {<em>S</em><sub>1</sub>, <em>S</em><sub>2</sub>, <em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, <em>S</em><sub>6</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}, Each set <em>S</em><sub><em>i</em></sub> ∈ <em>ℱ</em> is outlined in blue. A minimum-size set cover 𝒞 = {<em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}, with size 3. The greedy algorithm produces a cover of size 4 by selecting either the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, and <em>S</em><sub>3</sub> or the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, and <em>S</em><sub>6</sub>, in order.
+<strong>[Figure 35.3](clrs-35-3.md#b11)</strong> An instance (<em>X</em>, <em>ℱ</em>) of the set-covering problem, where <em>X</em> consists of the 12 tan points and <em>ℱ</em> = {<em>S</em><sub>1</sub>, <em>S</em><sub>2</sub>, <em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, <em>S</em><sub>6</sub>}. Each set <em>S</em><sub><em>i</em></sub> ∈ <em>ℱ</em> is outlined in blue. A minimum-size set cover 𝒞 = {<em>S</em><sub>3</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>}, with size 3. The greedy algorithm produces a cover of size 4 by selecting either the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, and <em>S</em><sub>3</sub> or the sets <em>S</em><sub>1</sub>, <em>S</em><sub>4</sub>, <em>S</em><sub>5</sub>, and <em>S</em><sub>6</sub>, in order.
+
+> 校注　图 35.3 的原图注在 S₆ 之后又列了一遍 S₄ 和 S₅。图中共有六个集合，这里按图只列 S₁ 至 S₆ 各一次。
 
 <a id="b13"></a>
 
@@ -167,13 +171,13 @@ Multiplying both sides by <em>e</em><sup><em>c</em></sup> and then taking the na
 
 <strong>35.3-1</strong> Consider each of the following words as a set of letters: {`arid`, `dash`, `drain`, `heard`, `lost`, `nose`, `shun`, `slate`, `snare`, `thread`}. Show which set cover GREEDY-SET-COVER produces when you break ties in favor of the word that appears first in the dictionary.
 
-[答案](clrs-sup-3-s-35-3-1.md#b0) · [手册](clrs-sup-2-s-35-3-1.md#b0)
+[Solution](clrs-sup-3-s-35-3-1.md#b0) · [Manual](clrs-sup-2-s-35-3-1.md#b0)
 
 <a id="b33"></a>
 
 <strong>35.3-2</strong> Show that the decision version of the set-covering problem is NP-complete by reducing the vertex-cover problem to it.
 
-[答案](clrs-sup-3-s-35-3-2.md#b0) · [手册](clrs-sup-2-s-35-3-2.md#b0)
+[Solution](clrs-sup-3-s-35-3-2.md#b0) · [Manual](clrs-sup-2-s-35-3-2.md#b0)
 
 <a id="b34"></a>
 
@@ -183,7 +187,7 @@ Multiplying both sides by <em>e</em><sup><em>c</em></sup> and then taking the na
 
 <strong>35.3-4</strong> The proof of [Theorem 35.4](clrs-35-3.md#b17) says that when GREEDY-SET-COVER, run on the instance (<em>X</em>, <em>ℱ</em>), returns the subfamily 𝒞, then |𝒞| ≤ |𝒞<sup>\*</sup>| ⌈ln <em>X</em>⌉. Show that the following weaker bound is trivially true:
 
-[答案](clrs-sup-3-s-35-3-4.md#b0) · [手册](clrs-sup-2-s-35-3-4.md#b0)
+[Solution](clrs-sup-3-s-35-3-4.md#b0) · [Manual](clrs-sup-2-s-35-3-4.md#b0)
 
 <a id="b36"></a>
 

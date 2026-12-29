@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Problem 8-2 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-3-s-8-2.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-8-2"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-3-s-8-2">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-3-s-8-2.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Solutions · Chapter 8 · Sorting in Linear Time</h2><a href="clrs-sup-3-s-8-1-2.html">Solution to Exercise 8.1-2</a>
+<a href="clrs-sup-3-s-8-1-3.html">Solution to Exercise 8.1-3</a>
+<a href="clrs-sup-3-s-8-1-4.html">Solution to Exercise 8.1-4</a>
+<a href="clrs-sup-3-s-8-2-3.html">Solution to Exercise 8.2-3</a>
+<a href="clrs-sup-3-s-8-2-4.html">Solution to Exercise 8.2-4</a>
+<a href="clrs-sup-3-s-8-2-5.html">Solution to Exercise 8.2-5</a>
+<a href="clrs-sup-3-s-8-2-6.html">Solution to Exercise 8.2-6</a>
+<a href="clrs-sup-3-s-8-2-7.html">Solution to Exercise 8.2-7</a>
+<a href="clrs-sup-3-s-8-3-2.html">Solution to Exercise 8.3-2</a>
+<a href="clrs-sup-3-s-8-3-3.html">Solution to Exercise 8.3-3</a>
+<a href="clrs-sup-3-s-8-3-4.html">Solution to Exercise 8.3-4</a>
+<a href="clrs-sup-3-s-8-3-5.html">Solution to Exercise 8.3-5</a>
+<a href="clrs-sup-3-s-8-4-1.html">Solution to Exercise 8.4-1</a>
+<a href="clrs-sup-3-s-8-4-2.html">Solution to Exercise 8.4-2</a>
+<a href="clrs-sup-3-s-8-4-3.html">Solution to Exercise 8.4-3</a>
+<a href="clrs-sup-3-s-8-4-5.html">Solution to Exercise 8.4-5</a>
+<a href="clrs-sup-3-s-8-1.html">Solution to Problem 8-1</a>
+<a href="clrs-sup-3-s-8-2.html" aria-current="page">Solution to Problem 8-2</a>
+<a href="clrs-sup-3-s-8-3.html">Solution to Problem 8-3</a>
+<a href="clrs-sup-3-s-8-4.html">Solution to Problem 8-4</a>
+<a href="clrs-sup-3-s-8-7.html">Solution to Problem 8-7</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-8-2">← Interactive reader</a>
+<div class="meta">Solutions · Chapter 8 · Sorting in Linear Time · Original pages 106–108</div>
+<h1>Solution to Problem 8-2</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-8-problems.html#b9" title="Problems">Question</a></nav>
+<div id="flow"><div class="row k-li" id="b0"><div class="cell"><strong><em>a.</em></strong> <code>COUNTING-SORT</code> sorts records with keys <span class="math">0</span> and <span class="math">1</span> in <span class="math">O(n)</span> time and is stable.</div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b1"><div class="cell"><strong><em>b.</em></strong> To sort in <span class="math">O(n)</span> time in place, use a variation of the <code>PARTITION</code> method. Require that the pivot value be <span class="math">1</span>, and change the test in line 4 from “<strong>if</strong> <span class="math">A[j] ≤ x</span>” to “‘<strong>if</strong> <span class="math">A[j] &lt; x</span>” so that all records with key <span class="math">0</span> go left and all records with key <span class="math">1</span> go right. To ensure that the pivot equals <span class="math">1</span>, if the record in position <span class="math">n</span> of the array does not have a key of <span class="math">1</span>, perform a linear search for a record with key <span class="math">0</span> and swap it with the record in position <span class="math">n</span>. If no record has key <span class="math">0</span>, then the array is already sorted.</div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell"><strong><em>c.</em></strong> <code>INSERTION-SORT</code> is stable and sorts in place.</div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell"><strong><em>d.</em></strong> <code>COUNTING-SORT</code> can be used as the sorting method in <code>RADIX-SORT</code> so that <code>RADIX-SORT</code> sorts <span class="math">n</span> records with <span class="math">b</span>-bit keys in <span class="math">O(bn)</span> time.</div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong><em>e.</em></strong> The procedure <code>IN-PLACE-COUNTING-SORT</code> uses <span class="math">O(k)</span> storage outside the input array and sortes in <span class="math">O(n + k)</span> time. It works because sorting is permuting, and any permutation is the union of disjoint cyclic permutations. The procedure must guard against processing an element that it has already moved within a cyclic permutation, as processing an element more than once can wreak havoc with the <span class="math">C</span> array. The trick is to take advantage of the keys being <span class="math">1</span> to <span class="math">k</span> and negating each key when it is processed. When looking to start a cyclic permutation, the procedure checks the element’s sign. If positive, it starts the cycle. If negative, it skips over the element. At the end, all elements have been processed and therefore have negative keys. One additional <span class="math">Θ(n)</span>-time pass over the elements restores the original positive key values. (If the keys were <span class="math">0</span> to <span class="math">k</span>, then instead of negating, the procedure could subtract <span class="math">k + 1</span> from each key to ensure negativity and then add back <span class="math">k + 1</span> at the end.)</div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b5"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">IN-PLACE-COUNTING-SORT(A, n, k)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">let C[1 : k] be a new array</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 1 to k</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">C[i] = 0</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = 1 to n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">C[A[j]] = C[A[j]] + 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">// C[i] now contains the number of elements equal to i.</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for i = 2 to k</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">C[i] = C[i] + C[i − 1]</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">// C[i] now contains the number of elements less than or equal to i.</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = n downto 1</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x = A[j]</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if x &gt; 0  // new element, start a cycle</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">pos = C[x]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">while pos ≠ j  // cycle continues until it comes back to j</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">y = A[pos]  // next element in cycle</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">A[pos] = −x  // put this element where it belongs, negated</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">C[x] = C[x] − 1</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">x = y  // prepare for next element in cycle</span></span>
+<span class="code-line" style="--indent:min(8ch,21.333%)"><span class="code-indent"><span>        </span></span><span class="statement">pos = C[x]</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">A[pos] = −x  // process last element in cycle</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">C[x] = C[x] − 1</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">for j = 1 to n</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">A[j] = |A[j]|  // restore positive values</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return A</span></span></code></pre><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b6"><p class="cell">This algorithm is not stable. If the input is <span class="math">⟨2<sub>1</sub>, 2<sub>2</sub>, 2<sub>3</sub>, 1<sub>1</sub>⟩</span>, where subscripts show the order of equal keys in the input, this algorithm produces the output</p><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-math" id="b7"><div class="cell"><span class="display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">⟨</mo><msub><mn>1</mn><mn>1</mn></msub><mo separator="true">,</mo><mspace></mspace><msub><mn>2</mn><mn>2</mn></msub><mo separator="true">,</mo><mspace></mspace><msub><mn>2</mn><mn>3</mn></msub><mo separator="true">,</mo><mspace></mspace><msub><mn>2</mn><mn>1</mn></msub><mo stretchy="false">⟩</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\langle 1_{1},\allowbreak  2_{2},\allowbreak  2_{3},\allowbreak  2_{1}\rangle .</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⟨</span><span class="mord"><span class="mord">1</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:0.1667em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">⟩</span><span class="mord">.</span></span></span></span></span></span></div><a class="pair" href="../zh/clrs-sup-3-s-8-2.html#b7" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-3-s-8-1.html" rel="prev"><small>← Previous</small>Solution to Problem 8-1</a><a href="clrs-sup-3-s-8-3.html" rel="next"><small>Next →</small>Solution to Problem 8-3</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-8-2">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

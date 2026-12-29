@@ -2,6 +2,8 @@
 
 原版第 353–354 页 · [English](../en/clrs-sup-3-s-24-1-4.md) · [目录](../目录.md)
 
+[原题](clrs-24-1.md#b32)
+
 <a id="b0"></a>
 
 要说明所有流构成一个凸集，我们证明，若 f<sub>1</sub> 和 f<sub>2</sub> 是流，则对所有满足 0 ≤ α ≤ 1 的 α，αf<sub>1</sub> + (1 − α)f<sub>2</sub> 也是流。
@@ -10,16 +12,10 @@
 
 对于容量约束，首先注意到 α ≤ 1 意味着 1 − α ≥ 0。因此，对任意 u, v ∈ V，有
 
-<a id="b2"></a>
+<a id="b2"></a><a id="b3"></a>
 
 $$
-\alpha f_{1}(u,\allowbreak  v) + (1 - \alpha )f_{2}(u,\allowbreak  v) \ge  0 \cdot  f_{1}(u,\allowbreak  v) + 0 \cdot  (1 - \alpha )f_{2}(u,\allowbreak  v)
-$$
-
-<a id="b3"></a>
-
-$$
-= 0.
+\begin{aligned}\alpha f_{1}(u,\allowbreak  v) + (1 - \alpha )f_{2}(u,\allowbreak  v) &\ge  0 \cdot  f_{1}(u,\allowbreak  v) + 0 \cdot  (1 - \alpha )f_{2}(u,\allowbreak  v)\\&= 0.\end{aligned}
 $$
 
 <a id="b4"></a>

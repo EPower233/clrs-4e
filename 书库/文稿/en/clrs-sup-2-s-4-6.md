@@ -2,6 +2,8 @@
 
 Source pages 102–104 · [中文](../zh/clrs-sup-2-s-4-6.md) · [目录](../目录.md)
 
+[Question](clrs-4-problems.md#b56)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> We will prove by contradiction that if at least n/2 chips are bad, there is no algorithm A that can determine which chips are good using a strategy based on pairwise tests.

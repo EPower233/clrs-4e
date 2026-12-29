@@ -2,6 +2,8 @@
 
 Source page 588 · [中文](../zh/clrs-sup-2-s-23-1-8.md) · [目录](../目录.md)
 
+[Question](clrs-23-1.md#b56)
+
 <a id="b0"></a>
 
 The idea is to update the Π matrix whenever the L matrix is updated.

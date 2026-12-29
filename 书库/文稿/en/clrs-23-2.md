@@ -2,6 +2,8 @@
 
 Source pages 849–858 · [中文](../zh/clrs-23-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-23-3.md#b0) · [Manual](clrs-sup-2-l-23-3.md#b0)
+
 参校 · 中文第 3 版 · 25.2 Floyd-Warshall算法 · 第 418 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@ The Floyd-Warshall algorithm relies on the following observation. Numbering the 
 
 <a id="b4"></a>
 
-![Figure 23.3 Optimal substructure used by the Floyd-Warshall algorithm. Path p is a shor…](../../assets/clrs/i12942.jpg)
+![23.3 · Decomposing a shortest path at k](../../assets/art4/i12942-en.svg)
 
 <a id="b5"></a>
 
@@ -145,7 +147,7 @@ There is another, similar way to compute the transitive closure of <em>G</em> in
 
 <a id="b31"></a>
 
-![Directed graph, vertices 1–4](../../assets/cfig/graph-120.png)$T^{(0)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(1)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(2)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{bmatrix}$$T^{(3)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{bmatrix}$$T^{(4)}=\begin{bmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$
+![23.5 · Directed graph for transitive closure](../../assets/art4/graph-120-en.svg)$T^{(0)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(1)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&0\\1&0&1&1\end{bmatrix}$$T^{(2)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&0&1&1\end{bmatrix}$$T^{(3)}=\begin{bmatrix}1&0&0&0\\0&1&1&1\\0&1&1&1\\1&1&1&1\end{bmatrix}$$T^{(4)}=\begin{bmatrix}1&0&0&0\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{bmatrix}$
 
 <a id="b32"></a>
 
@@ -205,7 +207,7 @@ TRANSITIVE-CLOSURE(G, n)
 
 <strong>23.2-2</strong> Show how to compute the transitive closure using the technique of [Section 23.1](clrs-23-1.md).
 
-[答案](clrs-sup-3-s-23-2-2.md#b0) · [手册](clrs-sup-2-s-23-2-2.md#b0)
+[Solution](clrs-sup-3-s-23-2-2.md#b0) · [Manual](clrs-sup-2-s-23-2-2.md#b0)
 
 <a id="b42"></a>
 
@@ -215,7 +217,7 @@ TRANSITIVE-CLOSURE(G, n)
 
 <strong>23.2-4</strong> As it appears on page 657, the Floyd-Warshall algorithm requires Θ(<em>n</em><sup>3</sup>) space, since it creates d<sub>ij</sub><sup>(k)</sup> for <em>i</em>, <em>j</em>, <em>k</em> = 1, 2, … , <em>n</em>. Show that the procedure FLOYD-WARSHALL′, which simply drops all the superscripts, is correct, and thus only Θ(<em>n</em><sup>2</sup>) space is required.
 
-[答案](clrs-sup-3-s-23-2-4.md#b0) · [手册](clrs-sup-2-s-23-2-4.md#b0)
+[Solution](clrs-sup-3-s-23-2-4.md#b0) · [Manual](clrs-sup-2-s-23-2-4.md#b0)
 
 <a id="b44"></a>
 
@@ -233,7 +235,7 @@ FLOYD-WARSHALL′(W, n)
 
 <strong>23.2-5</strong> Consider the following change to how equation (23.8) handles equality:
 
-[答案](clrs-sup-3-s-23-2-5.md#b0) · [手册](clrs-sup-2-s-23-2-5.md#b0)
+[Solution](clrs-sup-3-s-23-2-5.md#b0) · [Manual](clrs-sup-2-s-23-2-5.md#b0)
 
 <a id="b46"></a>
 
@@ -249,7 +251,7 @@ Is this alternative definition of the predecessor matrix Π correct?
 
 <strong>23.2-6</strong> Show how to use the output of the Floyd-Warshall algorithm to detect the presence of a negative-weight cycle.
 
-[答案](clrs-sup-3-s-23-2-6.md#b0) · [手册](clrs-sup-2-s-23-2-6.md#b0)
+[Solution](clrs-sup-3-s-23-2-6.md#b0) · [Manual](clrs-sup-2-s-23-2-6.md#b0)
 
 <a id="b49"></a>
 
@@ -259,10 +261,10 @@ Is this alternative definition of the predecessor matrix Π correct?
 
 <strong>23.2-8</strong> Give an <em>O</em>(<em>VE</em>)-time algorithm for computing the transitive closure of a directed graph <em>G</em> = (<em>V</em>, <em>E</em>). Assume that |<em>V</em>| = <em>O</em>(<em>E</em>) and that the graph is represented with adjacency lists.
 
-[答案](clrs-sup-3-s-23-2-8.md#b0) · [手册](clrs-sup-2-s-23-2-8.md#b0)
+[Solution](clrs-sup-3-s-23-2-8.md#b0) · [Manual](clrs-sup-2-s-23-2-8.md#b0)
 
 <a id="b51"></a>
 
 <strong>23.2-9</strong> Suppose that it takes <em>f</em>(|<em>V</em>|, |<em>E</em>|) time to compute the transitive closure of a directed acyclic graph, where <em>f</em> is a monotonically increasing function of both |<em>V</em>| and |<em>E</em>|. Show that the time to compute the transitive closure <em>G</em><sup>\*</sup> = (<em>V</em>, <em>E</em><sup>\*</sup>) of a general directed graph <em>G</em> = (<em>V</em>, <em>E</em>) is then <em>f</em>(|<em>V</em>|, |<em>E</em>|) + <em>O</em>(<em>V</em> + <em>E</em><sup>\*</sup>).
 
-[答案](clrs-sup-3-s-23-2-9.md#b0) · [手册](clrs-sup-2-s-23-2-9.md#b0)
+[Solution](clrs-sup-3-s-23-2-9.md#b0) · [Manual](clrs-sup-2-s-23-2-9.md#b0)

@@ -26,7 +26,7 @@ a. 对于一棵可持久化二叉搜索树（只是普通二叉搜索树，不�
 
 <a id="b5"></a>
 
-![Figure 13.8 (a) A binary search tree with keys 2, 3, 4, 7, 8, 10. (b) The persistent bi…](../../assets/clrs/i7494.jpg)
+![图 13.8 · 插入 5 时共享的子树](../../assets/art4/i7494-zh.svg)
 
 <a id="b6"></a>
 

@@ -2,6 +2,8 @@
 
 Source page 535 · [中文](../zh/clrs-sup-2-s-21-1-5.md) · [目录](../目录.md)
 
+[Question](clrs-21-1.md#b36)
+
 <a id="b0"></a>
 
 Let T be a minimum spanning tree for G. If T does not contain e, then we are done.

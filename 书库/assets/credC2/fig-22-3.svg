@@ -1,71 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 312" width="670" height="312" role="img" aria-labelledby="title">
 <title id="title">22.3 · RELAX(u, v, w)</title>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c233245:#e4edf6;--c0097c8:#6dc2ed;--cffebbd:#543c24;--cdc882c:#edaf6a;--c1e293b:#e4edf6;}}</style>
 <style>
-text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:#1e293b; }
+text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif; text-anchor:middle; fill:var(--c1e293b,#1e293b); }
 .math,.italic,.weight,.caption { font-family:'Cambria','Times New Roman','STIX Two Text','Noto Serif',serif; }
 .italic { font-style:italic; } .caption { font-weight:600; } .sub { font-size:70%; }
 </style>
 <defs>
-<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
-<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#233245"/></marker>
-<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#0097c8"/></marker>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="8" markerHeight="8" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c233245,#233245)"/></marker>
+<marker id="arrL" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="12" markerHeight="12" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c233245,#233245)"/></marker>
+<marker id="shift" markerUnits="userSpaceOnUse" viewBox="0 0 8 8" orient="auto" markerWidth="16" markerHeight="16" refX="2" refY="4"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="var(--c0097c8,#0097c8)"/></marker>
 </defs>
-<rect width="670" height="312" fill="white"/>
+
 <g transform="translate(57,10)" data-panel="a">
-<path d="M26.5,65 L121.5,65" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
+<path d="M26.5,65 L121.5,65" stroke="var(--c233245,#233245)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
 <text x="78.5" y="48.48" font-size="22" class="weight" data-for="uv">2</text>
 <g data-node="u">
-<circle cx="0" cy="65" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="0" cy="65" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="0" y="72.82" font-size="23" class="math">5</text>
 </g>
 <text x="0" y="32.82" font-size="23" class="italic">u</text>
 <g data-node="v">
-<circle cx="157" cy="65" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="157" cy="65" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="157" y="72.82" font-size="23" class="math">9</text>
 </g>
 <text x="157" y="32.82" font-size="23" class="italic">v</text>
-<path d="M26.5,224 L121.5,224" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
+<path d="M26.5,224 L121.5,224" stroke="var(--c233245,#233245)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
 <text x="78.5" y="207.48" font-size="22" class="weight" data-for="uv">2</text>
 <g data-node="u">
-<circle cx="0" cy="224" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="0" cy="224" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="0" y="231.82" font-size="23" class="math">5</text>
 </g>
 <text x="0" y="191.82" font-size="23" class="italic">u</text>
 <g data-node="v">
-<circle cx="157" cy="224" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="157" cy="224" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="157" y="231.82" font-size="23" class="math">7</text>
 </g>
 <text x="157" y="191.82" font-size="23" class="italic">v</text>
-<path d="M78.5,88 L78.5,167" stroke="#0097c8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#shift)"/>
+<path d="M78.5,88 L78.5,167" stroke="var(--c0097c8,#0097c8)" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#shift)"/>
 <text x="169" y="141.48" font-size="22" class="math"><tspan font-variant="small-caps">Relax</tspan>(<tspan font-style="italic">u, v, w</tspan>)</text>
 <text x="78.5" y="276.8" font-size="20" class="caption">(a)</text>
 </g>
 <g transform="translate(401,10)" data-panel="b">
-<path d="M26.5,65 L121.5,65" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
+<path d="M26.5,65 L121.5,65" stroke="var(--c233245,#233245)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
 <text x="78.5" y="48.48" font-size="22" class="weight" data-for="uv">2</text>
 <g data-node="u">
-<circle cx="0" cy="65" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="0" cy="65" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="0" y="72.82" font-size="23" class="math">5</text>
 </g>
 <text x="0" y="32.82" font-size="23" class="italic">u</text>
 <g data-node="v">
-<circle cx="157" cy="65" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="157" cy="65" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="157" y="72.82" font-size="23" class="math">6</text>
 </g>
 <text x="157" y="32.82" font-size="23" class="italic">v</text>
-<path d="M26.5,224 L121.5,224" stroke="#233245" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
+<path d="M26.5,224 L121.5,224" stroke="var(--c233245,#233245)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" data-edge="uv" data-w="2" marker-end="url(#arrL)"/>
 <text x="78.5" y="207.48" font-size="22" class="weight" data-for="uv">2</text>
 <g data-node="u">
-<circle cx="0" cy="224" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="0" cy="224" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="0" y="231.82" font-size="23" class="math">5</text>
 </g>
 <text x="0" y="191.82" font-size="23" class="italic">u</text>
 <g data-node="v">
-<circle cx="157" cy="224" r="22" fill="#ffebbd" stroke="#dc882c" stroke-width="1.6"/>
+<circle cx="157" cy="224" r="22" fill="var(--cffebbd,#ffebbd)" stroke="var(--cdc882c,#dc882c)" stroke-width="1.6"/>
 <text x="157" y="231.82" font-size="23" class="math">6</text>
 </g>
 <text x="157" y="191.82" font-size="23" class="italic">v</text>
-<path d="M78.5,88 L78.5,167" stroke="#0097c8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#shift)"/>
+<path d="M78.5,88 L78.5,167" stroke="var(--c0097c8,#0097c8)" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#shift)"/>
 <text x="169" y="141.48" font-size="22" class="math"><tspan font-variant="small-caps">Relax</tspan>(<tspan font-style="italic">u, v, w</tspan>)</text>
 <text x="78.5" y="276.8" font-size="20" class="caption">(b)</text>
 </g>

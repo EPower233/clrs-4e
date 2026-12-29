@@ -2,6 +2,8 @@
 
 Source pages 794–800 · [中文](../zh/clrs-22-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-2.md#b0) · [Manual](clrs-sup-2-l-22-2.md#b0)
+
 参校 · 中文第 3 版 · 24.1 Bellman-Ford算法 · 第 393 页
 
 <a id="b0"></a>
@@ -84,7 +86,9 @@ Let BELLMAN-FORD be run on a weighted, directed graph <em>G</em> = (<em>V</em>, 
 
 <a id="b17"></a>
 
-<em>v</em><em>.</em><em>d</em> = δ(<em>s</em>, <em>v</em>)<br>≤ δ(<em>s</em>, <em>u</em>) + <em>w</em>(<em>u</em>, <em>v</em>) (by the triangle inequality)<br>= <em>u</em><em>.</em><em>d</em> + <em>w</em>(<em>u</em>, <em>v</em>),
+$$
+\begin{aligned}v.d&=\delta(s,v)\\&\le\delta(s,u)+w(u,v)&&\text{(by the triangle inequality)}\\&=u.d+w(u,v),\end{aligned}
+$$
 
 <a id="b18"></a>
 
@@ -146,34 +150,34 @@ which contradicts inequality (22.1). We conclude that the Bellman-Ford algorithm
 
 <strong>22.1-2</strong> Prove [Corollary 22.3](clrs-22-1.md#b11).
 
-[答案](clrs-sup-3-s-22-1-2.md#b0) · [手册](clrs-sup-2-s-22-1-2.md#b0)
+[Solution](clrs-sup-3-s-22-1-2.md#b0) · [Manual](clrs-sup-2-s-22-1-2.md#b0)
 
 <a id="b31"></a>
 
 <strong>22.1-3</strong> Given a weighted, directed graph <em>G</em> = (<em>V</em>, <em>E</em>) with no negative-weight cycles, let <em>m</em> be the maximum over all vertices <em>v</em> ∈ <em>V</em> of the minimum number of edges in a shortest path from the source <em>s</em> to <em>v</em>. (Here, the shortest path is by weight, not the number of edges.) Suggest a simple change to the Bellman-Ford algorithm that allows it to terminate in <em>m</em> + 1 passes, even if <em>m</em> is not known in advance.
 
-[答案](clrs-sup-3-s-22-1-3.md#b0) · [手册](clrs-sup-2-s-22-1-3.md#b0)
+[Solution](clrs-sup-3-s-22-1-3.md#b0) · [Manual](clrs-sup-2-s-22-1-3.md#b0)
 
 <a id="b32"></a>
 
 <strong>22.1-4</strong> Modify the Bellman-Ford algorithm so that it sets <em>v</em><em>.</em><em>d</em> to −∞ for all vertices <em>v</em> for which there is a negative-weight cycle on some path from the source to <em>v</em>.
 
-[答案](clrs-sup-3-s-22-1-4.md#b0) · [手册](clrs-sup-2-s-22-1-4.md#b0)
+[Solution](clrs-sup-3-s-22-1-4.md#b0) · [Manual](clrs-sup-2-s-22-1-4.md#b0)
 
 <a id="b33"></a>
 
 <strong>22.1-5</strong> Suppose that the graph given as input to the Bellman-Ford algorithm is represented with a list of |<em>E</em>| edges, where each edge indicates the vertices it leaves and enters, along with its weight. Argue that the Bellman-Ford algorithm runs in <em>O</em>(<em>VE</em>) time without the constraint that |<em>E</em>| = Ω(<em>V</em>). Modify the Bellman-Ford algorithm so that it runs in <em>O</em>(<em>VE</em>) time in all cases when the input graph is represented with adjacency lists.
 
-[答案](clrs-sup-3-s-22-1-5.md#b0) · [手册](clrs-sup-2-s-22-1-5.md#b0)
+[Solution](clrs-sup-3-s-22-1-5.md#b0) · [Manual](clrs-sup-2-s-22-1-5.md#b0)
 
 <a id="b34"></a>
 
 <strong>22.1-6</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a weighted, directed graph with weight function <em>w</em> : <em>E</em> → ℝ. Give an <em>O</em>(<em>VE</em>)-time algorithm to find, for all vertices <em>v</em> ∈ <em>V</em>, the value δ<sup>\*</sup>(<em>v</em>) = min {δ(<em>u</em>, <em>v</em>) : <em>u</em> ∈ <em>V</em>}.
 
-[答案](clrs-sup-3-s-22-1-6.md#b0) · [手册](clrs-sup-2-s-22-1-6.md#b0)
+[Solution](clrs-sup-3-s-22-1-6.md#b0) · [Manual](clrs-sup-2-s-22-1-6.md#b0)
 
 <a id="b35"></a>
 
 <strong>22.1-7</strong> Suppose that a weighted, directed graph <em>G</em> = (<em>V</em>, <em>E</em>) contains a negative-weight cycle. Give an efficient algorithm to list the vertices of one such cycle. Prove that your algorithm is correct.
 
-[答案](clrs-sup-3-s-22-1-7.md#b0) · [手册](clrs-sup-2-s-22-1-7.md#b0)
+[Solution](clrs-sup-3-s-22-1-7.md#b0) · [Manual](clrs-sup-2-s-22-1-7.md#b0)

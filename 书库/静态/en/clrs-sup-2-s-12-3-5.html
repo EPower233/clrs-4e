@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Solution to Exercise 12.3-5 · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-2-s-12-3-5.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-2-s-12-3-5"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-2-s-12-3-5">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-2-s-12-3-5.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Instructor’s Manual · Chapter 12 · Binary Search Trees</h2><a href="clrs-sup-2-l-12-1.html">Chapter 12 overview</a>
+<a href="clrs-sup-2-l-12-2.html">Binary search trees</a>
+<a href="clrs-sup-2-l-12-3.html">Querying a binary search tree</a>
+<a href="clrs-sup-2-l-12-4.html">Insertion and deletion</a>
+<a href="clrs-sup-2-s-12-1-2.html">Solution to Exercise 12.1-2</a>
+<a href="clrs-sup-2-s-12-1-3.html">Solution to Exercise 12.1-3</a>
+<a href="clrs-sup-2-s-12-1-4.html">Solution to Exercise 12.1-4</a>
+<a href="clrs-sup-2-s-12-1-5.html">Solution to Exercise 12.1-5</a>
+<a href="clrs-sup-2-s-12-2-1.html">Solution to Exercise 12.2-1</a>
+<a href="clrs-sup-2-s-12-2-2.html">Solution to Exercise 12.2-2</a>
+<a href="clrs-sup-2-s-12-2-3.html">Solution to Exercise 12.2-3</a>
+<a href="clrs-sup-2-s-12-2-4.html">Solution to Exercise 12.2-4</a>
+<a href="clrs-sup-2-s-12-2-5.html">Solution to Exercise 12.2-5</a>
+<a href="clrs-sup-2-s-12-2-6.html">Solution to Exercise 12.2-6</a>
+<a href="clrs-sup-2-s-12-2-7.html">Solution to Exercise 12.2-7</a>
+<a href="clrs-sup-2-s-12-2-8.html">Solution to Exercise 12.2-8</a>
+<a href="clrs-sup-2-s-12-2-9.html">Solution to Exercise 12.2-9</a>
+<a href="clrs-sup-2-s-12-3-1.html">Solution to Exercise 12.3-1</a>
+<a href="clrs-sup-2-s-12-3-2.html">Solution to Exercise 12.3-2</a>
+<a href="clrs-sup-2-s-12-3-3.html">Solution to Exercise 12.3-3</a>
+<a href="clrs-sup-2-s-12-3-5.html" aria-current="page">Solution to Exercise 12.3-5</a>
+<a href="clrs-sup-2-s-12-3-6.html">Solution to Exercise 12.3-6</a>
+<a href="clrs-sup-2-s-12-2.html">Solution to Problem 12-2</a>
+<a href="clrs-sup-2-s-12-3.html">Solution to Problem 12-3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-2-s-12-3-5">← Interactive reader</a>
+<div class="meta">Instructor’s Manual · Chapter 12 · Binary Search Trees · Original pages 286–287</div>
+<h1>Solution to Exercise 12.3-5</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-12-3.html#b35" title="12.3 Insertion and deletion">Question</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Deletion is not commutative. In the following binary search tree, delete <span class="math">1</span>, then delete <span class="math">2</span>:</p><a class="pair" href="../zh/clrs-sup-2-s-12-3-5.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b1"><figure class="cell"><a class="plate" href="../../assets/supfig/c155.svg"><img src="../../assets/supfig/c155.svg" class="paper diagram vector-art" alt="Diagram from Solution to Exercise 12.3-5" width="914" height="238" style="width:25.389em;max-width:100%;height:auto;aspect-ratio:914.0 / 238.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-2-s-12-3-5.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">Starting from the same binary search tree, delete <span class="math">2</span>, then delete <span class="math">1</span>:</p><a class="pair" href="../zh/clrs-sup-2-s-12-3-5.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b3"><figure class="cell"><a class="plate" href="../../assets/supfig/c156.svg"><img src="../../assets/supfig/c156.svg" class="paper diagram vector-art" alt="Diagram from Solution to Exercise 12.3-5" width="1022" height="238" style="width:28.389em;max-width:100%;height:auto;aspect-ratio:1022.0 / 238.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-2-s-12-3-5.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b4"><p class="cell">The resulting binary search trees differ.</p><a class="pair" href="../zh/clrs-sup-2-s-12-3-5.html#b4" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-2-s-12-3-3.html" rel="prev"><small>← Previous</small>Solution to Exercise 12.3-3</a><a href="clrs-sup-2-s-12-3-6.html" rel="next"><small>Next →</small>Solution to Exercise 12.3-6</a></nav>
+<footer><a href="../index.html#clrs-sup-2-s-12-3-5">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

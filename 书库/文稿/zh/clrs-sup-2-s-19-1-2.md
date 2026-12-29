@@ -2,6 +2,8 @@
 
 原版第 471 页 · [English](../en/clrs-sup-2-s-19-1-2.md) · [目录](../目录.md)
 
+[原题](clrs-19-1.md#b18)
+
 <a id="b0"></a>
 
 用 m 表示边数（即 m = |E|）。对于 k = 0, 1, 2, …, m，定义 E<sub>k</sub> 为 `CONNECTED-COMPONENTS` 第 3–5 行的 <strong>for</strong> 循环中第 1 次到第 k 次迭代所考察的边的集合，其中 E<sub>0</sub> = ∅，并定义 G<sub>k</sub> = (V, E<sub>k</sub>)。采用以下循环不变式。

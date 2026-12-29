@@ -2,6 +2,8 @@
 
 原版第 171–173 页 · [English](../en/clrs-sup-3-s-13-4-9.md) · [目录](../目录.md)
 
+[原题](clrs-13-4.md#b49)
+
 <a id="b0"></a>
 
 假设已经修改了过程 `TREE-MINIMUM` 和 `TREE-SEARCH`，使其用 T.nil 代替 `NIL`。

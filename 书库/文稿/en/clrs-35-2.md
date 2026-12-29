@@ -2,6 +2,8 @@
 
 Source pages 1430–1437 · [中文](../zh/clrs-35-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-35-3.md#b0) · [Manual](clrs-sup-2-l-35-3.md#b0)
+
 参校 · 中文第 3 版 · 35.2 旅行商问题 · 第 668 页
 
 <a id="b0"></a>
@@ -232,7 +234,7 @@ The proof of [Theorem 35.3](clrs-35-2.md#b36) serves as an example of a general 
 
 <strong>35.2-1</strong> Let <em>G</em> = (<em>V</em>, <em>E</em>) be a complete undirected graph containing at least 3 vertices, and let <em>c</em> be a cost function that satisfies the triangle inequality. Prove that <em>c</em>(<em>u, v</em>) ≥ 0 for all <em>u, v</em> ∈ <em>V</em>.
 
-[答案](clrs-sup-3-s-35-2-1.md#b0) · [手册](clrs-sup-2-s-35-2-1.md#b0)
+[Solution](clrs-sup-3-s-35-2-1.md#b0) · [Manual](clrs-sup-2-s-35-2-1.md#b0)
 
 <a id="b51"></a>
 

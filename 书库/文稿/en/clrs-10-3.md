@@ -2,6 +2,8 @@
 
 Source pages 359–363 · [中文](../zh/clrs-10-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-10-4.md#b0) · [Manual](clrs-sup-2-l-10-4.md#b0)
+
 参校 · 中文第 3 版 · 10.4 有根树的表示 · 第 151 页
 
 <a id="b0"></a>
@@ -46,7 +48,7 @@ If node <em>x</em> has no children, then <em>x</em><em>.</em><em>left-child</em>
 
 <a id="b10"></a>
 
-![Figure 10.6 The representation of a binary tree T. Each node x has the attributes x.p (…](../../assets/clrs/i6052.jpg)
+![Figure 10.6 · Binary tree with parent pointers](../../assets/art4/i6052-en.svg)
 
 <a id="b11"></a>
 
@@ -54,7 +56,7 @@ If node <em>x</em> has no children, then <em>x</em><em>.</em><em>left-child</em>
 
 <a id="b12"></a>
 
-![Figure 10.7 The left-child, right-sibling representation of a tree T. Each node x has a…](../../assets/clrs/i6053.jpg)
+![Figure 10.7 · Left-child, right-sibling representation](../../assets/art4/i6053-en.svg)
 
 <a id="b13"></a>
 
@@ -95,28 +97,28 @@ We sometimes represent rooted trees in other ways. In [Chapter 6](clrs-6.md), fo
 
 <strong>10.3-2</strong> Write an <em>O</em>(<em>n</em>)-time recursive procedure that, given an <em>n</em>-node binary tree, prints out the key of each node in the tree.
 
-[答案](clrs-sup-3-s-10-3-2.md#b0) · [手册](clrs-sup-2-s-10-3-2.md#b0)
+[Solution](clrs-sup-3-s-10-3-2.md#b0) · [Manual](clrs-sup-2-s-10-3-2.md#b0)
 
 <a id="b20"></a>
 
 <strong>10.3-3</strong> Write an <em>O</em>(<em>n</em>)-time nonrecursive procedure that, given an <em>n</em>-node binary tree, prints out the key of each node in the tree. Use a stack as an auxiliary data structure.
 
-[答案](clrs-sup-3-s-10-3-3.md#b0) · [手册](clrs-sup-2-s-10-3-3.md#b0)
+[Solution](clrs-sup-3-s-10-3-3.md#b0) · [Manual](clrs-sup-2-s-10-3-3.md#b0)
 
 <a id="b21"></a>
 
 <strong>10.3-4</strong> Write an <em>O</em>(<em>n</em>)-time procedure that prints out all the keys of an arbitrary rooted tree with <em>n</em> nodes, where the tree is stored using the left-child, right-sibling representation.
 
-[答案](clrs-sup-3-s-10-3-4.md#b0) · [手册](clrs-sup-2-s-10-3-4.md#b0)
+[Solution](clrs-sup-3-s-10-3-4.md#b0) · [Manual](clrs-sup-2-s-10-3-4.md#b0)
 
 <a id="b22"></a>
 
 <strong>★ 10.3-5</strong> Write an <em>O</em>(<em>n</em>)-time nonrecursive procedure that, given an <em>n</em>-node binary tree, prints out the key of each node. Use no more than constant extra space outside of the tree itself and do not modify the tree, even temporarily, during the procedure.
 
-[答案](clrs-sup-3-s-10-3-5.md#b0) · [手册](clrs-sup-2-s-10-3-5.md#b0)
+[Solution](clrs-sup-3-s-10-3-5.md#b0) · [Manual](clrs-sup-2-s-10-3-5.md#b0)
 
 <a id="b23"></a>
 
 <strong>★ 10.3-6</strong> The left-child, right-sibling representation of an arbitrary rooted tree uses three pointers in each node: <em>left-child</em>, <em>right</em><em>-sibling</em>, and <em>parent</em>. From any node, its parent can be accessed in constant time and all its children can be accessed in time linear in the number of children. Show how to use only two pointers and one boolean value in each node <em>x</em> so that <em>x</em>’s parent or all of <em>x</em>’s children can be accessed in time linear in the number of <em>x</em>’s children.
 
-[答案](clrs-sup-3-s-10-3-6.md#b0) · [手册](clrs-sup-2-s-10-3-6.md#b0)
+[Solution](clrs-sup-3-s-10-3-6.md#b0) · [Manual](clrs-sup-2-s-10-3-6.md#b0)

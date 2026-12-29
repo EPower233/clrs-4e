@@ -2,6 +2,8 @@
 
 Source pages 380–394 · [中文](../zh/clrs-11-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-11-4.md#b0) · [Manual](clrs-sup-2-l-11-4.md#b0)
+
 参校 · 中文第 3 版 · 11.3 散列函数 · 第 161 页
 
 <a id="b0"></a>
@@ -120,7 +122,7 @@ where “<em>kA</em> mod 1” means the fractional part of <em>kA</em>, that is,
 
 <a id="b27"></a>
 
-![Figure 11.4 The multiply-shift method to compute a hash function. The w-bit representat…](../../assets/clrs/i6463.jpg)
+![Figure 11.4 · Multiply-shift hashing](../../assets/art4/i6463-en.svg)
 
 <a id="b28"></a>
 
@@ -450,19 +452,19 @@ Cryptographic approaches to hash-function design are becoming more practical as 
 
 <strong>11.3-1</strong> You wish to search a linked list of length <em>n</em>, where each element contains a key <em>k</em> along with a hash value <em>h</em>(<em>k</em>). Each key is a long character string. How might you take advantage of the hash values when searching the list for an element with a given key?
 
-[答案](clrs-sup-3-s-11-3-1.md#b0) · [手册](clrs-sup-2-s-11-3-1.md#b0)
+[Solution](clrs-sup-3-s-11-3-1.md#b0) · [Manual](clrs-sup-2-s-11-3-1.md#b0)
 
 <a id="b105"></a>
 
 <strong>11.3-2</strong> You hash a string of <em>r</em> characters into <em>m</em> slots by treating it as a radix-128 number and then using the division method. You can represent the number <em>m</em> as a 32-bit computer word, but the string of <em>r</em> characters, treated as a radix-128 number, takes many words. How can you apply the division method to compute the hash value of the character string without using more than a constant number of words of storage outside the string itself?
 
-[答案](clrs-sup-3-s-11-3-2.md#b0) · [手册](clrs-sup-2-s-11-3-2.md#b0)
+[Solution](clrs-sup-3-s-11-3-2.md#b0) · [Manual](clrs-sup-2-s-11-3-2.md#b0)
 
 <a id="b106"></a>
 
 <strong>11.3-3</strong> Consider a version of the division method in which <em>h</em>(<em>k</em>) = <em>k</em> mod <em>m</em>, where <em>m</em> = 2<sup><em>p</em></sup> − 1 and <em>k</em> is a character string interpreted in radix 2<sup><em>p</em></sup>. Show that if string <em>x</em> can be converted to string <em>y</em> by permuting its characters, then <em>x</em> and <em>y</em> hash to the same value. Give an example of an application in which this property would be undesirable in a hash function.
 
-[答案](clrs-sup-3-s-11-3-3.md#b0) · [手册](clrs-sup-2-s-11-3-3.md#b0)
+[Solution](clrs-sup-3-s-11-3-3.md#b0) · [Manual](clrs-sup-2-s-11-3-3.md#b0)
 
 <a id="b107"></a>
 
@@ -472,7 +474,7 @@ Cryptographic approaches to hash-function design are becoming more practical as 
 
 <strong>★ 11.3-5</strong> Show that any <em>ϵ</em>-universal family ℋ of hash functions from a finite set <em>U</em> to a finite set <em>Q</em> has <em>ϵ</em> ≥ 1/|<em>Q</em>| − 1/|<em>U</em>|.
 
-[答案](clrs-sup-3-s-11-3-5.md#b0) · [手册](clrs-sup-2-s-11-3-5.md#b0)
+[Solution](clrs-sup-3-s-11-3-5.md#b0) · [Manual](clrs-sup-2-s-11-3-5.md#b0)
 
 <a id="b109"></a>
 

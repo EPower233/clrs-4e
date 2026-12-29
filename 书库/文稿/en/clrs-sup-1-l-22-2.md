@@ -2,6 +2,8 @@
 
 Source pages 242–244 · [中文](../zh/clrs-sup-1-l-22-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-22-1.md#b0)
+
 <a id="b0"></a>
 
 - Allows negative-weight edges.
@@ -52,15 +54,9 @@ But guaranteed to converge after |V | − 1 passes, assuming no negative-weight 
 
 <strong><em>Proof</em></strong> Use path-relaxation property.
 
-<a id="b10"></a>
+<a id="b10"></a><a id="b11"></a>
 
-Let v be reachable from s, and let p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩ be a shortest path from s to v, where v<sub>0</sub> = s and v<sub>k</sub> = v. Since p is acyclic, it has ≤ |V | − 1 edges, so that
-
-<a id="b11"></a>
-
-$$
-k \le  |V | - 1 .
-$$
+Let v be reachable from s, and let p = ⟨v<sub>0</sub>, v<sub>1</sub>, …, v<sub>k</sub>⟩ be a shortest path from s to v, where v<sub>0</sub> = s and v<sub>k</sub> = v. Since p is acyclic, it has ≤ |V | − 1 edges, so that $k \le  |V | - 1$.
 
 <a id="b12"></a>
 

@@ -2,6 +2,8 @@
 
 Source page 694 · [中文](../zh/clrs-sup-2-l-32-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-32.md#b0)
+
 <a id="b0"></a>
 
 > \[These notes cover [Sections 32.1](clrs-32-1.md)–[32.3](clrs-32-3.md) and [32.5](clrs-32-5.md), but not the Knuth-Morris-Pratt algorithm in [Section 32.4](clrs-32-4.md). The treatment is lighter than in <em>Introduction to Algorithms</em>. The discussion of string matching with finite automata is adapted from <em>Algorithms Unlocked</em>.\]

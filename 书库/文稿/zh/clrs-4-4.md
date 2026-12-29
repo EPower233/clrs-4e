@@ -2,6 +2,8 @@
 
 原版第 144–153 页 · [English](../en/clrs-4-4.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-4-4.md#b0) · [手册](clrs-sup-2-l-4-4.md#b0)
+
 参校 · 中文第 3 版 · 4.4 用递归树方法求解递归式 · 第 64 页
 
 <a id="b0"></a>
@@ -76,16 +78,10 @@ $$
 
 现在用代入法验证我们的猜测是正确的，即 <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em><sup>2</sup>) 是递归式 <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em>/4)+Θ(<em>n</em><sup>2</sup>) 的上界。我们想证明，对于某个常数 <em>d</em> &gt; 0，有 <em>T</em> (<em>n</em>) ≤ <em>dn</em><sup>2</sup>。沿用先前的常数 <em>c</em> &gt; 0，得到
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a>
 
 $$
-\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\end{aligned}
-$$
-
-<a id="b18"></a>
-
-$$
-\le  dn^{2},\allowbreak
+\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\\&\le  dn^{2},\allowbreak\end{aligned}
 $$
 
 <a id="b19"></a>
@@ -124,7 +120,7 @@ $$
 
 <a id="b27"></a>
 
-![Figure 4.2 A recursion tree for the recurrence T (n) = T (n/3) + T (2n/3) + cn.](../../assets/clrs/i2784.jpg)
+![图 4.2 · 子问题规模不等的递归树](../../assets/art4/i2784-zh.svg)
 
 <a id="b28"></a>
 

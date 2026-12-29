@@ -2,6 +2,8 @@
 
 Source pages 125–131 · [中文](../zh/clrs-4-1.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-4-2.md#b0) · [Manual](clrs-sup-2-l-4-2.md#b0)
+
 <a id="b0"></a>
 
 We can use the divide-and-conquer method to multiply square matrices. If you’ve seen matrices before, then you probably know how to multiply them. (Otherwise, you should read [Section D.1](clrs-d-1.md).) Let <em>A</em> = (<em>a</em><sub><em>ik</em></sub>) and <em>B</em> = (<em>b</em><sub><em>jk</em></sub>) be square <em>n</em> × <em>n</em> matrices. The matrix product <em>C</em> = <em>A</em> · <em>B</em> is also an <em>n</em> × <em>n</em> matrix, where for <em>i</em>, <em>j</em> = 1, 2, … , <em>n</em>, the (<em>i</em>, <em>j</em>) entry of <em>C</em> is given by
@@ -167,19 +169,19 @@ Let’s think about what the recursion tree for recurrence (4.9) would look like
 
 <strong>4.1-1</strong> Generalize MATRIX-MULTIPLY-RECURSIVE to multiply <em>n</em> × <em>n</em> matrices for which <em>n</em> is not necessarily an exact power of 2. Give a recurrence describing its running time. Argue that it runs in Θ(<em>n</em><sup>3</sup>) time in the worst case.
 
-[答案](clrs-sup-3-s-4-1-1.md#b0) · [手册](clrs-sup-2-s-4-1-1.md#b0)
+[Solution](clrs-sup-3-s-4-1-1.md#b0) · [Manual](clrs-sup-2-s-4-1-1.md#b0)
 
 <a id="b33"></a>
 
 <strong>4.1-2</strong> How quickly can you multiply a <em>k n</em> × <em>n</em> matrix (<em>k n</em> rows and <em>n</em> columns) by an <em>n</em> × <em>k n</em> matrix, where <em>k</em> ≥ 1, using MATRIX-MULTIPLY-RECURSIVE as a subroutine? Answer the same question for multiplying an <em>n</em> × <em>k n</em> matrix by a <em>k n</em> × <em>n</em> matrix. Which is asymptotically faster, and by how much?
 
-[答案](clrs-sup-3-s-4-1-2.md#b0) · [手册](clrs-sup-2-s-4-1-2.md#b0)
+[Solution](clrs-sup-3-s-4-1-2.md#b0) · [Manual](clrs-sup-2-s-4-1-2.md#b0)
 
 <a id="b34"></a>
 
 <strong>4.1-3</strong> Suppose that instead of partitioning matrices by index calculation in MATRIX-MULTIPLY-RECURSIVE, you copy the appropriate elements of <em>A</em>, <em>B</em>, and <em>C</em> into separate <em>n</em>/2 × <em>n</em>/2 submatrices <em>A</em><sub>11</sub>, <em>A</em><sub>12</sub>, <em>A</em><sub>21</sub>, <em>A</em><sub>22</sub>; <em>B</em><sub>11</sub>, <em>B</em><sub>12</sub>, <em>B</em><sub>21</sub>, <em>B</em><sub>22</sub>; and <em>C</em><sub>11</sub>, <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub>, <em>C</em><sub>22</sub>, respectively. After the recursive calls, you copy the results from <em>C</em><sub>11</sub>, <em>C</em><sub>12</sub>, <em>C</em><sub>21</sub>, and <em>C</em><sub>22</sub> back into the appropriate places in <em>C</em>. How does recurrence (4.9) change, and what is its solution?
 
-[答案](clrs-sup-3-s-4-1-3.md#b0) · [手册](clrs-sup-2-s-4-1-3.md#b0)
+[Solution](clrs-sup-3-s-4-1-3.md#b0) · [Manual](clrs-sup-2-s-4-1-3.md#b0)
 
 <a id="b35"></a>
 

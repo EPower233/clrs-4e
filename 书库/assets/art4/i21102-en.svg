@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="654" height="730" viewBox="0 0 654 730" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure A.1  Approximating sums by integrals</title>
+<desc id="desc">The shaded area under the increasing curve represents the integral. Moving each rectangle one unit right changes a right-endpoint sum to a left-endpoint sum.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12ink" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--ink)"/></marker></defs>
+<g transform="translate(0 0)">
+<path d="M60 287 L60 195C77 194.33 94 193.83 111 188C128 182.17 145 167.33 162 160C179 152.67 196 151 213 144C230 137 247 127.67 264 118C281 108.33 298 92.67 315 86C332 79.33 349 83.17 366 78C383 72.83 400 61 417 55C434 49 451 45.33 468 42C485 38.67 502 37.5 519 35L519 287Z" fill="var(--azure)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="188" width="51" height="99" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="85.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 85.5 231)">f(m)</text>
+<rect x="111" y="160" width="51" height="127" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="136.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 136.5 231)">f(m+1)</text>
+<rect x="162" y="144" width="51" height="143" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="187.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 187.5 231)">f(m+2)</text>
+<rect x="213" y="118" width="51" height="169" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="238.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<rect x="264" y="86" width="51" height="201" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<rect x="315" y="78" width="51" height="209" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="340.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<rect x="366" y="55" width="51" height="232" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="391.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 391.5 231)">f(n−2)</text>
+<rect x="417" y="42" width="51" height="245" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="442.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 442.5 231)">f(n−1)</text>
+<rect x="468" y="35" width="51" height="252" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="493.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 493.5 231)">f(n)</text>
+<path d="M28 195 Q46 195 60 195C77 194.33 94 193.83 111 188C128 182.17 145 167.33 162 160C179 152.67 196 151 213 144C230 137 247 127.67 264 118C281 108.33 298 92.67 315 86C332 79.33 349 83.17 366 78C383 72.83 400 61 417 55C434 49 451 45.33 468 42C485 38.67 502 37.5 519 35C536 32.5 553 29.33 570 27L594 24" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="616" y="31.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">f(x)</text>
+<path d="M22 287L604 287" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="630" y="293.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x</text>
+<text x="60" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m−1</text>
+<text x="111" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m</text>
+<text x="162" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m+1</text>
+<text x="213" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m+2</text>
+<text x="264" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<text x="366" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<text x="417" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n−2</text>
+<text x="468" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n−1</text>
+<text x="519" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n</text>
+<text x="570" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n+1</text>
+<path d="M570 282L570 292" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315" y="346.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(a)</text>
+</g>
+<g transform="translate(0 362)">
+<path d="M111 287 L111 188C128 182.17 145 167.33 162 160C179 152.67 196 151 213 144C230 137 247 127.67 264 118C281 108.33 298 92.67 315 86C332 79.33 349 83.17 366 78C383 72.83 400 61 417 55C434 49 451 45.33 468 42C485 38.67 502 37.5 519 35C536 32.5 553 29.33 570 27L570 287Z" fill="var(--azure)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="111" y="188" width="51" height="99" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="136.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 136.5 231)">f(m)</text>
+<rect x="162" y="160" width="51" height="127" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="187.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 187.5 231)">f(m+1)</text>
+<rect x="213" y="144" width="51" height="143" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="238.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 238.5 231)">f(m+2)</text>
+<rect x="264" y="118" width="51" height="169" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="289.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<rect x="315" y="86" width="51" height="201" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<rect x="366" y="78" width="51" height="209" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="391.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<rect x="417" y="55" width="51" height="232" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="442.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 442.5 231)">f(n−2)</text>
+<rect x="468" y="42" width="51" height="245" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="493.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 493.5 231)">f(n−1)</text>
+<rect x="519" y="35" width="51" height="252" rx="0" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+<text x="544.5" y="236.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math" transform="rotate(90 544.5 231)">f(n)</text>
+<path d="M28 195 Q46 195 60 195C77 194.33 94 193.83 111 188C128 182.17 145 167.33 162 160C179 152.67 196 151 213 144C230 137 247 127.67 264 118C281 108.33 298 92.67 315 86C332 79.33 349 83.17 366 78C383 72.83 400 61 417 55C434 49 451 45.33 468 42C485 38.67 502 37.5 519 35C536 32.5 553 29.33 570 27L594 24" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="616" y="31.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">f(x)</text>
+<path d="M22 287L604 287" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12ink)"/>
+<text x="630" y="293.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)" class="math">x</text>
+<text x="60" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m−1</text>
+<text x="111" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m</text>
+<text x="162" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m+1</text>
+<text x="213" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">m+2</text>
+<text x="264" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<text x="366" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">…</text>
+<text x="417" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n−2</text>
+<text x="468" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n−1</text>
+<text x="519" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n</text>
+<text x="570" y="312.78" text-anchor="middle" font-size="17" font-weight="400" fill="var(--ink)" class="math">n+1</text>
+<path d="M60 282L60 292" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315" y="346.78" text-anchor="middle" font-size="17" font-weight="600" fill="var(--sub)">(b)</text>
+</g>
+</svg>

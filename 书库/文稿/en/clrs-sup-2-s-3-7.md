@@ -2,6 +2,8 @@
 
 Source page 64 · [中文](../zh/clrs-sup-2-s-3-7.md) · [目录](../目录.md)
 
+[Question](clrs-3-problems.md#b49)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> f<sub>0</sub>(n) = n. Since f(n) just subtracts 1, the answer is how many times you subtract 1 from n before reaching 0, which is just n.

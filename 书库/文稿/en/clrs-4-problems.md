@@ -6,7 +6,7 @@ Source pages 175–181 · [中文](../zh/clrs-4-problems.md) · [目录](../目�
 
 <strong><em>4-1 Recurrence examples</em></strong>
 
-[答案](clrs-sup-3-s-4-1.md#b0) · [手册](clrs-sup-2-s-4-1.md#b0)
+[Solution](clrs-sup-3-s-4-1.md#b0) · [Manual](clrs-sup-2-s-4-1.md#b0)
 
 <a id="b1"></a>
 
@@ -120,7 +120,7 @@ Give nine recurrences <em>T</em><sub><em>a</em>1</sub>(<em>N, n</em>), <em>T</em
 
 <strong><em>4-3 Solving recurrences with a change of variables</em></strong>
 
-[答案](clrs-sup-3-s-4-3.md#b0) · [手册](clrs-sup-2-s-4-3.md#b0)
+[Solution](clrs-sup-3-s-4-3.md#b0) · [Manual](clrs-sup-2-s-4-3.md#b0)
 
 <a id="b21"></a>
 
@@ -176,7 +176,7 @@ $$
 
 <strong><em>4-4 More recurrence examples</em></strong>
 
-[答案](clrs-sup-3-s-4-4.md#b0) · [手册](clrs-sup-2-s-4-4.md#b0)
+[Solution](clrs-sup-3-s-4-4.md#b0) · [Manual](clrs-sup-2-s-4-4.md#b0)
 
 <a id="b32"></a>
 
@@ -266,7 +266,7 @@ $$
 
 <strong><em>4-5 Fibonacci numbers</em></strong>
 
-[答案](clrs-sup-3-s-4-5.md#b0) · [手册](clrs-sup-2-s-4-5.md#b0)
+[Solution](clrs-sup-3-s-4-5.md#b0) · [Manual](clrs-sup-2-s-4-5.md#b0)
 
 <a id="b44"></a>
 
@@ -326,7 +326,7 @@ You may use without proof the generating-function version of equation (A.7) on p
 
 <strong><em>4-6 Chip testing</em></strong>
 
-[答案](clrs-sup-3-s-4-6.md#b0) · [手册](clrs-sup-2-s-4-6.md#b0)
+[Solution](clrs-sup-3-s-4-6.md#b0) · [Manual](clrs-sup-2-s-4-6.md#b0)
 
 <a id="b57"></a>
 

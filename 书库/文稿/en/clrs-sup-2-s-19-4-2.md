@@ -2,6 +2,8 @@
 
 Source pages 477–478 · [中文](../zh/clrs-sup-2-s-19-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-19-4.md#b120)
+
 <a id="b0"></a>
 
 Define x.size to be the number of nodes in the tree rooted at node x, including x itself.

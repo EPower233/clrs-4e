@@ -2,6 +2,8 @@
 
 Source pages 68–70 · [中文](../zh/clrs-sup-3-s-5-1.md) · [目录](../目录.md)
 
+[Question](clrs-5-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> To determine the expected value represented by the counter after n `INCREMENT` operations, we define some random variables:
@@ -20,15 +22,13 @@ Then V<sub>n</sub> = X<sub>1</sub> + X<sub>2</sub> + ⋯ + X<sub>n</sub>. We wan
 
 <a id="b4"></a>
 
-E \[V<sub>n</sub>\] = E \[X<sub>1</sub> + X<sub>2</sub> + ⋯ + X<sub>n</sub>\] = E \[X<sub>1</sub>\] + E \[X<sub>2</sub>\] + ⋯ + E \[X<sub>n</sub>\].
+$$
+\begin{aligned}\mathrm E[V_n]&=\mathrm E[X_1+X_2+\cdots+X_n]\\&=\mathrm E[X_1]+\mathrm E[X_2]+\cdots+\mathrm E[X_n].\end{aligned}
+$$
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
-We shall show that E \[X<sub>j</sub>\] = 1 for j = 1, 2, …, n, which will prove that
-
-<a id="b6"></a>
-
-E \[V<sub>n</sub>\] = n.
+We shall show that E \[X<sub>j</sub>\] = 1 for j = 1, 2, …, n, which will prove that $\mathrm E[V_n]=n$.
 
 <a id="b7"></a>
 
@@ -38,24 +38,10 @@ We actually show that E \[X<sub>j</sub>\] = 1 in two ways, the second more rigor
 
 1\. Suppose that at the start of the j th `INCREMENT` operation, the counter holds the value i, which represents n<sub>i</sub>. If the counter increases due to this `INCREMENT` operation, then the value it represents increases by n<sub>i +1</sub> − n<sub>i</sub>. The counter increases with probability 1/(n<sub>i +1</sub> − n<sub>i</sub>), and so
 
-<a id="b9"></a>
-
-E \[X<sub>j</sub>\] = (0 ⋅ Pr {counter does not increase})
-
-<a id="b10"></a>
-
-\+ ((n<sub>i +1</sub> − n<sub>i</sub>) ⋅ Pr {counter increases})
-
-<a id="b11"></a>
+<a id="b9"></a><a id="b10"></a><a id="b11"></a><a id="b12"></a>
 
 $$
-=\left(0\cdot\left(1-\frac1{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac1{n_{i+1}-n_i}\right)
-$$
-
-<a id="b12"></a>
-
-$$
-= 1,\allowbreak
+\begin{aligned}\mathrm E[X_j]&=0\cdot\Pr\{\text{counter does not increase}\}\\&\quad+(n_{i+1}-n_i)\cdot\Pr\{\text{counter increases}\}\\&=0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\\&\quad+(n_{i+1}-n_i)\cdot\frac1{n_{i+1}-n_i}\\&=1,\end{aligned}
 $$
 
 <a id="b13"></a>
@@ -78,11 +64,19 @@ To compute E \[X<sub>j</sub> | C<sub>j</sub> = i\], we note that
 
 <a id="b17"></a>
 
-- Pr {X<sub>j</sub> = 0 | C<sub>j</sub> = i} = 1 − 1/(n<sub>i +1</sub> − n<sub>i</sub>),
+•
+
+$$
+\Pr\{X_j=0\mid C_j=i\}=1-\frac1{n_{i+1}-n_i},
+$$
 
 <a id="b18"></a>
 
-- Pr {X<sub>j</sub> = n<sub>i +1</sub> − n<sub>i</sub> | C<sub>j</sub> = i} = 1/(n<sub>i +1</sub> − n<sub>i</sub>), and
+•
+
+$$
+\Pr\{X_j=n_{i+1}-n_i\mid C_j=i\}=\frac1{n_{i+1}-n_i},\text{ and}
+$$
 
 <a id="b19"></a>
 
@@ -92,16 +86,10 @@ To compute E \[X<sub>j</sub> | C<sub>j</sub> = i\], we note that
 
 Thus,
 
-<a id="b21"></a>
+<a id="b21"></a><a id="b22"></a>
 
 $$
-\begin{aligned}\mathrm{E}[X_j\mid C_j=i]&=\sum_k k\cdot\Pr\{X_j=k\mid C_j=i\}\\&=\left(0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac{1}{n_{i+1}-n_i}\right)\end{aligned}
-$$
-
-<a id="b22"></a>
-
-$$
-= 1.
+\begin{aligned}\mathrm{E}[X_j\mid C_j=i]&=\sum_k k\cdot\Pr\{X_j=k\mid C_j=i\}\\&=\left(0\cdot\left(1-\frac{1}{n_{i+1}-n_i}\right)\right)+\left((n_{i+1}-n_i)\cdot\frac{1}{n_{i+1}-n_i}\right)\\&= 1.\end{aligned}
 $$
 
 <a id="b23"></a>
@@ -118,16 +106,10 @@ $$
 
 we have
 
-<a id="b26"></a>
+<a id="b26"></a><a id="b27"></a>
 
 $$
-\mathrm{E}[X_{j}]=\sum^{2^{b}-1}_{i=0}1\cdot\Pr\{C_{j}=i\}
-$$
-
-<a id="b27"></a>
-
-$$
-= 1.
+\begin{aligned}\mathrm{E}[X_{j}]&=\sum^{2^{b}-1}_{i=0}1\cdot\Pr\{C_{j}=i\}\\&= 1.\end{aligned}
 $$
 
 <a id="b28"></a>

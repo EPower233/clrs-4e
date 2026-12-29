@@ -2,6 +2,8 @@
 
 原版第 127–129 页 · [English](../en/clrs-sup-3-s-9-5.md) · [目录](../目录.md)
 
+[原题](clrs-9-problems.md#b32)
+
 <a id="b0"></a>
 
 a. 与[第 7.4.2 节](clrs-7-4.md#b13)的分析一样，若在 z<sub>j</sub> 和 z<sub>k</sub> 之前先选中 z<sub>j +1</sub>, …, z<sub>k −1</sub> 中的某个元素作为主元，元素 z<sub>j</sub> 和 z<sub>k</sub> 就永远不会相互比较，因为此时 z<sub>j</sub> 和 z<sub>k</sub> 将分处划分所得的两个部分。z<sub>j</sub> 和 z<sub>k</sub> 还有可能因另一个原因而不相互比较。假设 i &lt; j，从而 z<sub>i</sub> &lt; z<sub>j</sub>，再假设选中 z<sub>l</sub> 作为主元，其中 i ≤ l &lt; j。此时，由于 i ≤ l，今后的所有递归调用甚至都不会再考察 z<sub>l +1</sub>, …, z<sub>n</sub> 中的任何元素。也就是说，以 z<sub>l</sub> 为主元进行划分后，今后的递归调用都不会再考察 z<sub>j</sub> 或 z<sub>k</sub>，它们也就永远不会相互比较。同样，若 k &lt; i，且主元为 z<sub>l</sub>，其中 k &lt; l ≤ i，则以 z<sub>l</sub> 为主元进行划分后，z<sub>j</sub> 和 z<sub>k</sub> 在今后的任何递归调用中都不会相互比较。剩下的情况是 j ≤ i ≤ k，且至少有一个不等式严格成立。这时的分析与快速排序相同，只有当 z<sub>j</sub> 和 z<sub>k</sub> 之一成为主元时，两者才会相互比较。
@@ -34,15 +36,11 @@ $$
 
 在 Z<sub>ijk</sub> 中某个元素被选为主元之前，整个集合 Z<sub>ijk</sub> 始终处在同一划分部分内，因此 Z<sub>ijk</sub> 中每个元素最先被选为主元的概率都相同。现在可以计算 E \[X<sub>ijk</sub>\]。由[引理 5.1](clrs-5-2.md#b7)，有
 
-<a id="b7"></a>
+<a id="b7"></a><a id="b8"></a>
 
 $$
 \mathrm{E}[X_{ijk}]=\Pr\{z_j\text{ 与 }z_k\text{ 在算法查找 }z_i\text{ 的过程中进行过比较}\}
 $$
-
-<a id="b8"></a>
-
-
 
 <a id="b9"></a>
 

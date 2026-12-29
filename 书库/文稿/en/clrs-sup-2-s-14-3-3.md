@@ -2,6 +2,8 @@
 
 Source page 353 · [中文](../zh/clrs-sup-2-s-14-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-14-3.md#b65)
+
 <a id="b0"></a>
 
 Yes, this problem exhibits optimal substructure.

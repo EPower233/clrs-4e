@@ -2,6 +2,8 @@
 
 Source pages 451–461 · [中文](../zh/clrs-13-3.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-13-4.md#b0) · [Manual](clrs-sup-2-l-13-4.md#b0)
+
 参校 · 中文第 3 版 · 13.3 插入 · 第 192 页
 
 <a id="b0"></a>
@@ -153,7 +155,7 @@ Case 1 differs from cases 2 and 3 by the color of <em>z</em>’s uncle <em>y</em
 
 <a id="b24"></a>
 
-![Figure 13.5 Case 1 of the procedure RB-INSERT-FIXUP. Both z and its parent z.p are red,](../../assets/clrs/i7439.jpg)
+![Figure 13.5 · Insertion fix-up, case 1](../../assets/art4/i7439-en.svg)
 
 <a id="b25"></a>
 
@@ -161,7 +163,7 @@ Case 1 differs from cases 2 and 3 by the color of <em>z</em>’s uncle <em>y</em
 
 <a id="b26"></a>
 
-![Figure 13.6 Cases 2 and 3 of the procedure RB-INSERT-FIXUP. As in case 1, property 4 is](../../assets/clrs/i7443.jpg)
+![Figure 13.6 · Insertion fix-up, cases 2 and 3](../../assets/art4/i7443-en.svg)
 
 <a id="b27"></a>
 
@@ -255,7 +257,7 @@ What is the running time of RB-INSERT? Since the height of a red-black tree on <
 
 <strong>13.3-1</strong> Line 16 of RB-INSERT sets the color of the newly inserted node <em>z</em> to red. If instead <em>z</em>’s color were set to black, then property 4 of a red-black tree would not be violated. Why not set <em>z</em>’s color to black?
 
-[答案](clrs-sup-3-s-13-3-1.md#b0) · [手册](clrs-sup-2-s-13-3-1.md#b0)
+[Solution](clrs-sup-3-s-13-3-1.md#b0) · [Manual](clrs-sup-2-s-13-3-1.md#b0)
 
 <a id="b50"></a>
 
@@ -265,19 +267,19 @@ What is the running time of RB-INSERT? Since the height of a red-black tree on <
 
 <strong>13.3-3</strong> Suppose that the black-height of each of the subtrees <em>α</em>, <em>β</em>, <em>γ</em>, <em>δ</em>, <em>ϵ</em> in [Figures 13.5](clrs-13-3.md#b24) and [13.6](clrs-13-3.md#b26) is <em>k</em>. Label each node in each figure with its black-height to verify that the indicated transformation preserves property 5.
 
-[答案](clrs-sup-3-s-13-3-3.md#b0) · [手册](clrs-sup-2-s-13-3-3.md#b0)
+[Solution](clrs-sup-3-s-13-3-3.md#b0) · [Manual](clrs-sup-2-s-13-3-3.md#b0)
 
 <a id="b52"></a>
 
 <strong>13.3-4</strong> Professor Teach is concerned that RB-INSERT-FIXUP might set <em>T</em><em>.nil.</em><em>color</em> to RED, in which case the test in line 1 would not cause the loop to terminate when <em>z</em> is the root. Show that the professor’s concern is unfounded by arguing that RB-INSERT-FIXUP never sets <em>T</em><em>.nil.</em><em>color</em> to RED.
 
-[答案](clrs-sup-3-s-13-3-4.md#b0) · [手册](clrs-sup-2-s-13-3-4.md#b0)
+[Solution](clrs-sup-3-s-13-3-4.md#b0) · [Manual](clrs-sup-2-s-13-3-4.md#b0)
 
 <a id="b53"></a>
 
 <strong>13.3-5</strong> Consider a red-black tree formed by inserting <em>n</em> nodes with RB-INSERT. Argue that if <em>n</em> &gt; 1, the tree has at least one red node.
 
-[答案](clrs-sup-3-s-13-3-5.md#b0) · [手册](clrs-sup-2-s-13-3-5.md#b0)
+[Solution](clrs-sup-3-s-13-3-5.md#b0) · [Manual](clrs-sup-2-s-13-3-5.md#b0)
 
 <a id="b54"></a>
 

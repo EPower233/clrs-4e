@@ -2,6 +2,8 @@
 
 Source pages 246–251 · [中文](../zh/clrs-sup-2-l-11-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-11-3.md#b0)
+
 <a id="b0"></a>
 
 We discuss hash-function properties and several ways to design hash functions.
@@ -164,15 +166,9 @@ A special case of the multiplication method.
 
 - Need only three machine instructions to compute h<sub>a</sub>(k): multiply, subtract, logical right shift.
 
-<a id="b40"></a>
+<a id="b40"></a><a id="b41"></a>
 
-- <strong><em>Example:</em></strong> k = 123456, ℓ = 14, m = 2<sup>14</sup> = 16384, w = 32. Choose a = 2654435759. Then $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864\Rightarrow r_1=76300$ and r<sub>0</sub> = 17612864. The 14 most significant bits of r<sub>0</sub> give
-
-<a id="b41"></a>
-
-$$
-h_{a}(k) = 67 .
-$$
+- <strong><em>Example:</em></strong> k = 123456, ℓ = 14, m = 2<sup>14</sup> = 16384, w = 32. Choose a = 2654435759. Then $ka=327706022297664\allowbreak{}=(76300\cdot 2^{32})+17612864\Rightarrow r_1=76300$ and r<sub>0</sub> = 17612864. The 14 most significant bits of r<sub>0</sub> give $h_{a}(k) = 67$.
 
 <a id="b42"></a>
 
@@ -280,16 +276,10 @@ $$
 
 <strong><em>Example:</em></strong> p = 17, m = 6, a = 3, b = 4 ⇒
 
-<a id="b68"></a>
+<a id="b68"></a><a id="b69"></a>
 
 $$
-\begin{aligned}h_{3,4}(8)&=((3\cdot8+4)\bmod17)\bmod6\\&=(28\bmod17)\bmod6\\&=11\bmod6\end{aligned}
-$$
-
-<a id="b69"></a>
-
-$$
-= 5.
+\begin{aligned}h_{3,4}(8)&=((3\cdot8+4)\bmod17)\bmod6\\&=(28\bmod17)\bmod6\\&=11\bmod6\\&= 5.\end{aligned}
 $$
 
 <a id="b70"></a>
@@ -318,15 +308,9 @@ Each maps ℤ<sub>p</sub> to ℤ<sub>m</sub>.
 
 The family 𝓗<sub>pm</sub> of hash functions defined above is universal.
 
-<a id="b76"></a>
+<a id="b76"></a><a id="b77"></a>
 
-<strong><em>Proof</em></strong> Let k<sub>1</sub>, k<sub>2</sub> ∈ ℤ<sub>p</sub>, k<sub>1</sub> ≠ k<sub>2</sub>. For hash function h<sub>ab</sub>, let r<sub>1</sub> = (ak<sub>1</sub> + b) mod p,
-
-<a id="b77"></a>
-
-$$
-r_{2} = (ak_{2} + b) \bmod  p .
-$$
+<strong><em>Proof</em></strong> Let k<sub>1</sub>, k<sub>2</sub> ∈ ℤ<sub>p</sub>, k<sub>1</sub> ≠ k<sub>2</sub>. For hash function h<sub>ab</sub>, let r<sub>1</sub> = (ak<sub>1</sub> + b) mod p, $r_{2} = (ak_{2} + b) \bmod  p$.
 
 <a id="b78"></a>
 

@@ -6,7 +6,7 @@ Source pages 332–336 · [中文](../zh/clrs-9-problems.md) · [目录](../目�
 
 <strong><em>9-1 Largest i numbers in sorted order</em></strong>
 
-[答案](clrs-sup-3-s-9-1.md#b0) · [手册](clrs-sup-2-s-9-1.md#b0)
+[Solution](clrs-sup-3-s-9-1.md#b0) · [Manual](clrs-sup-2-s-9-1.md#b0)
 
 <a id="b1"></a>
 
@@ -28,7 +28,7 @@ You are given a set of <em>n</em> numbers, and you wish to find the <em>i</em> l
 
 <strong><em>9-2 Variant of randomized selection</em></strong>
 
-[答案](clrs-sup-3-s-9-2.md#b0) · [手册](clrs-sup-2-s-9-2.md#b0)
+[Solution](clrs-sup-3-s-9-2.md#b0) · [Manual](clrs-sup-2-s-9-2.md#b0)
 
 <a id="b6"></a>
 
@@ -59,7 +59,7 @@ SIMPLER-RANDOMIZED-SELECT(A, p, r, i)
 
 <strong><em>9-3 Weighted median</em></strong>
 
-[答案](clrs-sup-3-s-9-3.md#b0) · [手册](clrs-sup-2-s-9-3.md#b0)
+[Solution](clrs-sup-3-s-9-3.md#b0) · [Manual](clrs-sup-2-s-9-3.md#b0)
 
 <a id="b11"></a>
 
@@ -124,7 +124,7 @@ The <strong><em>post-office location problem</em></strong> is defined as follows
 
 <strong><em>9-4 Small order statistics</em></strong>
 
-[答案](clrs-sup-3-s-9-4.md#b0) · [手册](clrs-sup-2-s-9-4.md#b0)
+[Solution](clrs-sup-3-s-9-4.md#b0) · [Manual](clrs-sup-2-s-9-4.md#b0)
 
 <a id="b25"></a>
 
@@ -160,7 +160,7 @@ $$
 
 <strong><em>9-5 Alternative analysis of randomized selection</em></strong>
 
-[答案](clrs-sup-3-s-9-5.md#b0) · [手册](clrs-sup-2-s-9-5.md#b0)
+[Solution](clrs-sup-3-s-9-5.md#b0) · [Manual](clrs-sup-2-s-9-5.md#b0)
 
 <a id="b33"></a>
 

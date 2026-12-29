@@ -2,6 +2,8 @@
 
 Source pages 243–251 · [中文](../zh/clrs-6-5.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-6-6.md#b0) · [Manual](clrs-sup-2-l-6-6.md#b0)
+
 参校 · 中文第 3 版 · 6.5 优先队列 · 第 104 页
 
 <a id="b0"></a>
@@ -127,7 +129,7 @@ MAX-HEAP-INSERT(A, x, n)
 
 <strong>6.5-2</strong> Suppose that the objects in a max-priority queue are just keys. Illustrate the operation of MAX-HEAP-INSERT(<em>A</em>, 10) on the heap <em>A</em> = 〈15, 13, 9, 5, 12, 8, 7, 4, 0, 6, 2, 1〉.
 
-[答案](clrs-sup-3-s-6-5-2.md#b0) · [手册](clrs-sup-2-s-6-5-2.md#b0)
+[Solution](clrs-sup-3-s-6-5-2.md#b0) · [Manual](clrs-sup-2-s-6-5-2.md#b0)
 
 <a id="b23"></a>
 
@@ -137,11 +139,11 @@ MAX-HEAP-INSERT(A, x, n)
 
 <strong>6.5-4</strong> Write pseudocode for the procedure MAX-HEAP-DECREASE-KEY(<em>A</em>, <em>x</em>, <em>k</em>) in a max-heap. What is the running time of your procedure?
 
-[答案](clrs-sup-3-s-6-5-4.md#b0) · [手册](clrs-sup-2-s-6-5-4.md#b0)
+[Solution](clrs-sup-3-s-6-5-4.md#b0) · [Manual](clrs-sup-2-s-6-5-4.md#b0)
 
 <a id="b25"></a>
 
-![Figure 6.5 The operation of MAX-HEAP-INCREASE-KEY. Only the key of each element in](../../assets/clrs/i4155.jpg)
+![Figure 6.5 · Increasing a key in a max-heap](../../assets/art4/i4155-en.svg)
 
 <a id="b26"></a>
 
@@ -151,7 +153,7 @@ MAX-HEAP-INSERT(A, x, n)
 
 <strong>6.5-5</strong> Why does MAX-HEAP-INSERT bother setting the key of the inserted object to –∞ in line 5 given that line 8 will set the object’s key to the desired value?
 
-[答案](clrs-sup-3-s-6-5-5.md#b0) · [手册](clrs-sup-2-s-6-5-5.md#b0)
+[Solution](clrs-sup-3-s-6-5-5.md#b0) · [Manual](clrs-sup-2-s-6-5-5.md#b0)
 
 <a id="b28"></a>
 
@@ -161,7 +163,7 @@ MAX-HEAP-INSERT(A, x, n)
 
 <strong>6.5-7</strong> Argue the correctness of MAX-HEAP-INCREASE-KEY using the following loop invariant:
 
-[答案](clrs-sup-3-s-6-5-7.md#b0) · [手册](clrs-sup-2-s-6-5-7.md#b0)
+[Solution](clrs-sup-3-s-6-5-7.md#b0) · [Manual](clrs-sup-2-s-6-5-7.md#b0)
 
 <a id="b30"></a>
 
@@ -187,22 +189,22 @@ You may assume that the subarray <em>A</em>\[1 : <em>A</em><em>.heap-</em><em>si
 
 <strong>6.5-8</strong> Each exchange operation on line 6 of MAX-HEAP-INCREASE-KEY typically requires three assignments, not counting the updating of the mapping from objects to array indices. Show how to use the idea of the inner loop of INSERTION-SORT to reduce the three assignments to just one assignment.
 
-[答案](clrs-sup-3-s-6-5-8.md#b0) · [手册](clrs-sup-2-s-6-5-8.md#b0)
+[Solution](clrs-sup-3-s-6-5-8.md#b0) · [Manual](clrs-sup-2-s-6-5-8.md#b0)
 
 <a id="b36"></a>
 
 <strong>6.5-9</strong> Show how to implement a first-in, first-out queue with a priority queue. Show how to implement a stack with a priority queue. (Queues and stacks are defined in [Section 10.1.3](clrs-10-1.md#b16).)
 
-[答案](clrs-sup-3-s-6-5-9.md#b0) · [手册](clrs-sup-2-s-6-5-9.md#b0)
+[Solution](clrs-sup-3-s-6-5-9.md#b0) · [Manual](clrs-sup-2-s-6-5-9.md#b0)
 
 <a id="b37"></a>
 
 <strong>6.5-10</strong> The operation MAX-HEAP-DELETE(<em>A</em>, <em>x</em>) deletes the object <em>x</em> from max-heap <em>A</em>. Give an implementation of MAX-HEAP-DELETE for an <em>n</em>-element max-heap that runs in <em>O</em>(lg <em>n</em>) time plus the overhead for mapping priority queue objects to array indices.
 
-[答案](clrs-sup-3-s-6-5-10.md#b0) · [手册](clrs-sup-2-s-6-5-10.md#b0)
+[Solution](clrs-sup-3-s-6-5-10.md#b0) · [Manual](clrs-sup-2-s-6-5-10.md#b0)
 
 <a id="b38"></a>
 
 <strong>6.5-11</strong> Give an <em>O</em>(<em>n</em> lg <em>k</em>)-time algorithm to merge <em>k</em> sorted lists into one sorted list, where <em>n</em> is the total number of elements in all the input lists. (<em>Hint:</em> Use a min-heap for <em>k</em>-way merging.)
 
-[答案](clrs-sup-3-s-6-5-11.md#b0) · [手册](clrs-sup-2-s-6-5-11.md#b0)
+[Solution](clrs-sup-3-s-6-5-11.md#b0) · [Manual](clrs-sup-2-s-6-5-11.md#b0)

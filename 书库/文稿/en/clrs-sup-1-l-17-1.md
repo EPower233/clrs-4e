@@ -2,6 +2,8 @@
 
 Source page 202 · [中文](../zh/clrs-sup-1-l-17-1.md) · [目录](../目录.md)
 
+[Textbook](clrs-17.md#b0)
+
 <a id="b0"></a>
 
 - It’s unusual to have to design an all-new data structure from scratch.

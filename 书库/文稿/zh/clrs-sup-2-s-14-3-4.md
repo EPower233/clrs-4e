@@ -2,6 +2,8 @@
 
 原版第 353 页 · [English](../en/clrs-sup-2-s-14-3-4.md) · [目录](../目录.md)
 
+[原题](clrs-14-3.md#b66)
+
 <a id="b0"></a>
 
 令 p<sub>0</sub> = 1、p<sub>1</sub> = 1、p<sub>2</sub> = 10、p<sub>3</sub> = 2。

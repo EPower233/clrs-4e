@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="209" viewBox="0 0 282 209" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Figure 34.6  P, NP, and NPC</title>
+<desc id="desc">P and NPC occupy disjoint regions within NP.</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<ellipse cx="141" cy="104" rx="120" ry="83" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.6"/>
+<text x="90" y="73.14" text-anchor="middle" font-size="21" font-weight="400" fill="var(--ink)">NP</text>
+<ellipse cx="184" cy="83" rx="42" ry="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="184" y="89.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)">NPC</text>
+<ellipse cx="106" cy="134" rx="42" ry="24" fill="var(--azure)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="106" y="140.46" text-anchor="middle" font-size="19" font-weight="400" fill="var(--ink)">P</text>
+</svg>

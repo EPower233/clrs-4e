@@ -2,6 +2,8 @@
 
 Source pages 30–32 · [中文](../zh/clrs-sup-3-s-3-3.md) · [目录](../目录.md)
 
+[Question](clrs-3-problems.md#b12)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Here is the ordering, where functions on the same line are in the same equivalence class, and those higher on the page are Ω of those below them:

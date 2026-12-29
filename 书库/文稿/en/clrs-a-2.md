@@ -254,7 +254,7 @@ $$
 
 <a id="b52"></a>
 
-![Figure A.1 Approximation of @21103 by integrals. The area of each rectangle is shown wi…](../../assets/clrs/i21102.jpg)
+![Figure A.1  Approximating sums by integrals](../../assets/art4/i21102-en.svg)
 
 <a id="b53"></a>
 

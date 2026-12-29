@@ -2,6 +2,8 @@
 
 原版第 170–171 页 · [English](../en/clrs-sup-2-l-8-2.md) · [目录](../目录.md)
 
+[教材](clrs-8-1.md#b0)
+
 <a id="b0"></a>
 
 ### 下界
@@ -52,7 +54,7 @@
 
 <a id="b12"></a>
 
-![Diagram from Lower bounds for sorting](../../assets/supfig/c020.svg)
+![对三个元素排序的决策树](../../assets/supfig/c020-zh.svg)
 
 <a id="b13"></a>
 

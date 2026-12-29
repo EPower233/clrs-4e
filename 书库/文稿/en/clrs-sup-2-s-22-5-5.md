@@ -2,6 +2,8 @@
 
 Source page 571 · [中文](../zh/clrs-sup-2-s-22-5-5.md) · [目录](../目录.md)
 
+[Question](clrs-22-5.md#b68)
+
 <a id="b0"></a>
 
 > \[The same graph as in the solution to [Exercise 22.5-2](clrs-22-5.md#b65) works here.\]

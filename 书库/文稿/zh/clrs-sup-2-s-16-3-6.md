@@ -2,6 +2,8 @@
 
 原版第 436–437 页 · [English](../en/clrs-sup-2-s-16-3-6.md) · [目录](../目录.md)
 
+[原题](clrs-16-3.md#b41)
+
 <a id="b0"></a>
 
 只需用最简单的数据结构，即一个未排序的数组。`INSERT` 操作的实际最坏情况运行时间为 O(1)。要输出多重集 S 的元素，只需打印数组中的元素，花费 O(|S|) 时间。要执行 `DELETE-LARGER-HALF`，先用线性时间中位数算法找出中位数，再用 `PARTITION` 过程以中位数为主元划分数组，最后删除较大的一半即可。
@@ -24,16 +26,10 @@ $$
 
 对于 `DELETE-LARGER-HALF` 操作，有 c<sub>i</sub> = kn<sub>i −1</sub> 且 n<sub>i</sub> = n<sub>i −1</sub>/2，因此
 
-<a id="b5"></a>
+<a id="b5"></a><a id="b6"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k\left(\frac{n_{i-1}}{2}\right)-2kn_{i-1}\end{aligned}
-$$
-
-<a id="b6"></a>
-
-$$
-= 0.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Phi_{i}-\Phi_{i-1}\\&=kn_{i-1}+2k\left(\frac{n_{i-1}}{2}\right)-2kn_{i-1}\\&= 0.\end{aligned}
 $$
 
 <a id="b7"></a>

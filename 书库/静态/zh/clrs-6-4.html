@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>6.4 堆排序算法 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-6-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-6-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-6-4">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-6-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 6 章 · 堆排序</h2><a href="clrs-6.html">6 堆排序</a>
+<a href="clrs-6-1.html">6.1 堆</a>
+<a href="clrs-6-2.html">6.2 维护堆性质</a>
+<a href="clrs-6-3.html">6.3 建堆</a>
+<a href="clrs-6-4.html" aria-current="page">6.4 堆排序算法</a>
+<a href="clrs-6-5.html">6.5 优先队列</a>
+<a href="clrs-6-problems.html">思考题</a>
+<a href="clrs-6-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b6">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-6-4">← 返回交互阅读版</a>
+<div class="meta">第 6 章 · 堆排序 · 原版第 240–243 页</div>
+<h1>6.4 堆排序算法</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-6-5.html#b0" title="堆排序算法">讲义</a><a href="clrs-sup-2-l-6-5.html#b0" title="堆排序算法">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">过程 HEAPSORT 给出了堆排序算法。它首先调用过程 BUILD-MAX-HEAP，在输入数组 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 上构建最大堆。由于数组的最大元素存放在根结点 <span class="math"><em>A</em>[1]</span> 中，HEAPSORT 只需将它与 <span class="math"><em>A</em>[<em>n</em>]</span> 交换，就能把它放到正确的最终位置。随后，只需将 <span class="math"><em>A</em></span>.heap-<span class="math"><em>size</em></span> 减 1，即可从堆中去掉结点 <span class="math"><em>n</em></span>。此时，以根结点的各个子结点为根的子树仍为最大堆，但新的根元素可能违反最大堆性质。为了恢复最大堆性质，过程只需调用 MAX-HEAPIFY<span class="math">(<em>A</em>, 1)</span>，使 <span class="math"><em>A</em>[1 : <em>n</em> – 1]</span> 重新成为最大堆。接下来，HEAPSORT 从大小为 <span class="math"><em>n</em> – 1</span> 的最大堆开始重复这一过程，直到处理完大小为 2 的堆。（精确的循环不变式见<a href="#b8">练习 6.4-2</a>。）</p><a class="pair" href="../en/clrs-6-4.html#b0" lang="en">English</a></div>
+<div class="row k-code" id="b1"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">HEAPSORT(<em>A</em>, <em>n</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement">BUILD-MAX-HEAP(<em>A</em>, <em>n</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">2</span><span>  </span></span><span class="statement"><strong>for</strong> <em>i</em> = <em>n</em> <strong>downto</strong> 2</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">3</span><span>      </span></span><span class="statement">exchange <em>A</em>[1] with <em>A</em>[<em>i</em>]</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">4</span><span>      </span></span><span class="statement"><em>A.heap-size</em> = <em>A.heap-size</em> – 1</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">5</span><span>      </span></span><span class="statement">MAX-HEAPIFY(<em>A</em>, 1)</span></span></code></pre><a class="pair" href="../en/clrs-6-4.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell"><a href="#b3">图 6.4</a> 给出了第 1 行构建初始最大堆后 HEAPSORT 执行过程的一个例子。图中展示了第 2–5 行 <strong>for</strong> 循环第一次迭代之前和每次迭代之后的最大堆。</p><a class="pair" href="../en/clrs-6-4.html#b2" lang="en">English</a></div>
+<div class="row k-figure" id="b3" data-a="fig-6-4"><figure class="cell"><a class="plate" href="../../assets/credA/i4131.svg"><img src="../../assets/credA/i4131.svg" class="natural diagram vector-art" alt="Figure 6.4 The operation of HEAPSORT. (a) The max-heap data structure just after BUILD-" width="1757" height="1722" style="width:42.854em;max-width:100%;height:auto;aspect-ratio:1757.0 / 1722.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-6-4.html#b3" lang="en">English</a></div>
+<div class="row k-caption" id="b4"><div class="cell"><strong><a href="#b3">图 6.4</a></strong> HEAPSORT 的执行过程。(a) 第 1 行的 BUILD-MAX-HEAP 刚构建好的最大堆。(b)–(j) 第 5 行每次调用 MAX-HEAPIFY 结束时的最大堆，图中标出了此时 <span class="math"><em>i</em></span> 的值。只有蓝色结点仍在堆中。浅棕色结点存放着数组中最大的那些值，并已排好序。(k) 最终得到的有序数组 <span class="math"><em>A</em></span>。</div><a class="pair" href="../en/clrs-6-4.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">HEAPSORT 过程需要 <span class="math"><em>O</em>(<em>n</em> lg <em>n</em>)</span> 时间，因为调用 BUILD-MAX-HEAP 需要 <span class="math"><em>O</em>(<em>n</em>)</span> 时间，而对 MAX-HEAPIFY 的 <span class="math"><em>n</em> – 1</span> 次调用每次都需要 <span class="math"><em>O</em>(lg <em>n</em>)</span> 时间。</p><a class="pair" href="../en/clrs-6-4.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-6-4.html#b6" lang="en">English</a></div>
+<div class="row k-exercise" id="b7" data-a="ex-6-4-1"><div class="cell"><strong>6.4-1</strong> 仿照<a href="#b3">图 6.4</a>，图示 HEAPSORT 在数组 <span class="math"><em>A</em> = 〈5, 13, 2, 25, 7, 17, 20, 8, 4〉</span> 上的执行过程。</div><a class="pair" href="../en/clrs-6-4.html#b7" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-4-1.html#b0" title="练习 6.4-1 解答">答案</a><a href="clrs-sup-2-s-6-4-1.html#b0" title="练习 6.4-1 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b8" data-a="ex-6-4-2"><div class="cell"><strong>6.4-2</strong> 利用以下循环不变式论证 HEAPSORT 的正确性。</div><a class="pair" href="../en/clrs-6-4.html#b8" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-6-4-2.html#b0" title="练习 6.4-2 解答">答案</a><a href="clrs-sup-2-s-6-4-2.html#b0" title="练习 6.4-2 解答">手册</a></nav></div>
+<div class="row k-quote" id="b9"><blockquote class="cell">在第 2–5 行 <strong>for</strong> 循环的每次迭代开始时，子数组 <span class="math"><em>A</em>[1 : <em>i</em>]</span> 是一个最大堆，包含 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 中最小的 <span class="math"><em>i</em></span> 个元素，而子数组 <span class="math"><em>A</em>[<em>i</em> + 1 : <em>n</em>]</span> 包含 <span class="math"><em>A</em>[1 : <em>n</em>]</span> 中最大的 <span class="math"><em>n</em> – <em>i</em></span> 个元素，且这些元素已排好序。</blockquote><a class="pair" href="../en/clrs-6-4.html#b9" lang="en">English</a></div>
+<div class="row k-exercise" id="b10" data-a="ex-6-4-3"><div class="cell"><strong>6.4-3</strong> 对于长度为 <span class="math"><em>n</em></span>、已按递增顺序排好的数组 <span class="math"><em>A</em></span>，HEAPSORT 的运行时间是多少？如果数组已按递减顺序排好呢？</div><a class="pair" href="../en/clrs-6-4.html#b10" lang="en">English</a></div>
+<div class="row k-exercise" id="b11" data-a="ex-6-4-4"><div class="cell"><strong>6.4-4</strong> 证明 HEAPSORT 的最坏情况运行时间为 <span class="math">Ω(<em>n</em> lg <em>n</em>)</span>。</div><a class="pair" href="../en/clrs-6-4.html#b11" lang="en">English</a></div>
+<div class="row k-exercise" id="b12" data-a="ex-6-4-5"><div class="cell">★ 6.4-5 证明当 <span class="math"><em>A</em></span> 的所有元素互不相同时，HEAPSORT 的最好情况运行时间为 <span class="math">Ω(<em>n</em> lg <em>n</em>)</span>。</div><a class="pair" href="../en/clrs-6-4.html#b12" lang="en">English</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 6.4 堆排序算法 · 第 103 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-6-3.html" rel="prev"><small>← 上一节</small>6.3 建堆</a><a href="clrs-6-5.html" rel="next"><small>下一节 →</small>6.5 优先队列</a></nav>
+<footer><a href="../index.html#clrs-6-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

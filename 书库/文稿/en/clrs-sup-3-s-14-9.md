@@ -2,6 +2,8 @@
 
 Source pages 209–211 · [中文](../zh/clrs-sup-3-s-14-9.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b47)
+
 <a id="b0"></a>
 
 Our first step will be to identify the subproblems that satisfy the optimal-substructure property. Before we frame the subproblem, we make two simplifying modifications to the input:

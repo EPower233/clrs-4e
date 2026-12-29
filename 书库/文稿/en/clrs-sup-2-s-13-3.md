@@ -2,6 +2,8 @@
 
 Source pages 318–321 · [中文](../zh/clrs-sup-2-s-13-3.md) · [目录](../目录.md)
 
+[Question](clrs-13-problems.md#b20)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> Let N(h) be the minimum number of nodes in an AVL tree of height h. We will show by induction on h that N(h) ≥ F<sub>h</sub>.

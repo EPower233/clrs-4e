@@ -2,6 +2,8 @@
 
 Source page 666 · [中文](../zh/clrs-sup-2-s-26-1-10.md) · [目录](../目录.md)
 
+[Question](clrs-26-1.md#b137)
+
 <a id="b0"></a>
 
 Based on the values of work and span given for the two versions of the chess program, we solve for P using

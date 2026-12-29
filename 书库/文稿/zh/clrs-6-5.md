@@ -2,6 +2,8 @@
 
 原版第 243–251 页 · [English](../en/clrs-6-5.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-6-6.md#b0) · [手册](clrs-sup-2-l-6-6.md#b0)
+
 参校 · 中文第 3 版 · 6.5 优先队列 · 第 104 页
 
 <a id="b0"></a>
@@ -141,7 +143,7 @@ MAX-HEAP-INSERT(A, x, n)
 
 <a id="b25"></a>
 
-![Figure 6.5 The operation of MAX-HEAP-INCREASE-KEY. Only the key of each element in](../../assets/clrs/i4155.jpg)
+![图 6.5 · 增大最大堆中的键](../../assets/art4/i4155-zh.svg)
 
 <a id="b26"></a>
 

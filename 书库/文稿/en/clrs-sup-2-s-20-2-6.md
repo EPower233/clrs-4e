@@ -2,6 +2,8 @@
 
 Source page 504 · [中文](../zh/clrs-sup-2-s-20-2-6.md) · [目录](../目录.md)
 
+[Question](clrs-20-2.md#b71)
+
 <a id="b0"></a>
 
 The edges in E<sub>π</sub> are drawn with heavy lines in the following graph:

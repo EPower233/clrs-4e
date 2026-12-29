@@ -22,7 +22,7 @@ B 树是二叉搜索树的一种自然推广。[图 18.1](clrs-18.md#b4) 给出�
 
 <a id="b4"></a>
 
-![Figure 18.1 A B-tree whose keys are the consonants of English. An internal node x conta…](../../assets/clrs/i10253.jpg)
+![18.1 · 在 B 树中查找](../../assets/art4/i10253-zh.svg)
 
 <a id="b5"></a>
 
@@ -46,7 +46,7 @@ B 树是二叉搜索树的一种自然推广。[图 18.1](clrs-18.md#b4) 给出�
 
 <a id="b10"></a>
 
-![Figure 18.2 A typical magnetic disk drive. It consists of one or more platters covered …](../../assets/clrs/i10263.jpg)
+![18.2 · 磁盘驱动器](../../assets/art4/i10263-zh.svg)
 
 <a id="b11"></a>
 
@@ -100,7 +100,7 @@ other operations that access but do not modify attributes of x
 
 <a id="b22"></a>
 
-![Figure 18.3 A B-tree of height 2 containing over one billion keys. Shown inside each no…](../../assets/clrs/i10269.jpg)
+![18.3 · 含十亿多个键的 B 树](../../assets/art4/i10269-zh.svg)
 
 <a id="b23"></a>
 

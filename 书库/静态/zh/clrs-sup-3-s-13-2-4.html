@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>练习 13.2-4 解答 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-sup-3-s-13-2-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-3-s-13-2-4"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-sup-3-s-13-2-4">全书目录</a>
+
+<a class="switch" lang="en" href="../en/clrs-sup-3-s-13-2-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>习题解答 · 第 13 章 · 红黑树</h2><a href="clrs-sup-3-s-13-1-3.html">练习 13.1-3 解答</a>
+<a href="clrs-sup-3-s-13-1-4.html">练习 13.1-4 解答</a>
+<a href="clrs-sup-3-s-13-1-5.html">练习 13.1-5 解答</a>
+<a href="clrs-sup-3-s-13-1-6.html">练习 13.1-6 解答</a>
+<a href="clrs-sup-3-s-13-1-7.html">练习 13.1-7 解答</a>
+<a href="clrs-sup-3-s-13-1-8.html">练习 13.1-8 解答</a>
+<a href="clrs-sup-3-s-13-2-1.html">练习 13.2-1 解答</a>
+<a href="clrs-sup-3-s-13-2-2.html">练习 13.2-2 解答</a>
+<a href="clrs-sup-3-s-13-2-3.html">练习 13.2-3 解答</a>
+<a href="clrs-sup-3-s-13-2-4.html" aria-current="page">练习 13.2-4 解答</a>
+<a href="clrs-sup-3-s-13-2-5.html">练习 13.2-5 解答</a>
+<a href="clrs-sup-3-s-13-3-1.html">练习 13.3-1 解答</a>
+<a href="clrs-sup-3-s-13-3-3.html">练习 13.3-3 解答</a>
+<a href="clrs-sup-3-s-13-3-4.html">练习 13.3-4 解答</a>
+<a href="clrs-sup-3-s-13-3-5.html">练习 13.3-5 解答</a>
+<a href="clrs-sup-3-s-13-4-1.html">练习 13.4-1 解答</a>
+<a href="clrs-sup-3-s-13-4-2.html">练习 13.4-2 解答</a>
+<a href="clrs-sup-3-s-13-4-3.html">练习 13.4-3 解答</a>
+<a href="clrs-sup-3-s-13-4-5.html">练习 13.4-5 解答</a>
+<a href="clrs-sup-3-s-13-4-7.html">练习 13.4-7 解答</a>
+<a href="clrs-sup-3-s-13-4-8.html">练习 13.4-8 解答</a>
+<a href="clrs-sup-3-s-13-4-9.html">练习 13.4-9 解答</a>
+<a href="clrs-sup-3-s-13-1.html">思考题 13-1 解答</a>
+<a href="clrs-sup-3-s-13-2.html">思考题 13-2 解答</a>
+<a href="clrs-sup-3-s-13-3.html">思考题 13-3 解答</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-3-s-13-2-4">← 返回交互阅读版</a>
+<div class="meta">习题解答 · 第 13 章 · 红黑树 · 原版第 166–167 页</div>
+<h1>练习 13.2-4 解答</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-13-2.html#b12" title="13.2 旋转">原题</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">由于本练习讨论的是二叉搜索树，并未特指红黑树，这里假设叶结点都是普通结点，忽略哨兵。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">按照书中的提示，我们先证明，至多经过 <span class="math">n − 1</span> 次右旋，任意二叉搜索树都能转化为一条向右延伸的链。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">思路很简单。将根和从根出发只沿右指针就能到达的所有后代合称为右脊。若一棵二叉搜索树只含一条向右延伸的链，那么全部 <span class="math">n</span> 个结点都在右脊上。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">只要树中还有不在右脊上的结点，就反复在右脊上找一个有非叶左孩子 <span class="math">x</span> 的结点 <span class="math">y</span>，再对 <span class="math">y</span> 做一次右旋。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b3" lang="en">English</a></div>
+<div class="row k-figure" id="b4"><figure class="cell"><a class="plate" href="../../assets/supfig/c157.svg"><img src="../../assets/supfig/c157.svg" class="paper diagram vector-art" alt="Diagram from Solution to Exercise 13.2-4" width="870" height="284" style="width:18.125em;max-width:100%;height:auto;aspect-ratio:870.0 / 284.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">（注意，上图中的 <span class="math">α</span>、<span class="math">β</span> 和 <span class="math">γ</span> 都可以是空子树。）</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">注意，这次右旋将 <span class="math">x</span> 加入右脊，而原有的结点都没有离开右脊。因此，右旋使右脊上的结点数增加了 <span class="math">1</span>。任意一棵二叉搜索树最初在右脊上都至少有一个结点，即根。此外，只要存在不在右脊上的结点，就至少有一个这样的结点的父结点在右脊上。因此，至多需要 <span class="math">n − 1</span> 次右旋，就能把所有结点都放到右脊上，使整棵树只剩一条向右延伸的链。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">如果已知将任意二叉搜索树 <span class="math">T</span> 变成一条向右延伸的链 <span class="math">T′</span> 的右旋序列，那么按相反的次序执行这个序列，并将每次右旋改为其逆操作左旋，就可以把 <span class="math">T′</span> 变回 <span class="math">T</span>。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">因此，要将任意二叉搜索树 <span class="math">T<sub>1</sub></span> 变为另一棵二叉搜索树 <span class="math">T<sub>2</sub></span>，可以采用如下方法。设 <span class="math">T′</span> 为由 <span class="math">T<sub>1</sub></span> 的结点（与 <span class="math">T<sub>2</sub></span> 的结点相同）组成的唯一一条向右延伸的链。设 <span class="math">r = ⟨r<sub>1</sub>, r<sub>2</sub>, …, r<sub>k</sub>⟩</span> 为将 <span class="math">T<sub>1</sub></span> 变成 <span class="math">T′</span> 的右旋序列，<span class="math">r′ = ⟨r′<sub>1</sub>, r′<sub>2</sub>, …, r′<sub>k</sub>′⟩</span> 为将 <span class="math">T<sub>2</sub></span> 变成 <span class="math">T′</span> 的右旋序列。已知存在满足 <span class="math">k, k′ ≤ n − 1</span> 的序列 <span class="math">r</span> 和 <span class="math">r′</span>。对于每次右旋 <span class="math">r′<sub>i</sub></span>，设 <span class="math">l′<sub>i</sub></span> 为对应的逆操作左旋。于是，序列 <span class="math">⟨r<sub>1</sub>, r<sub>2</sub>, …, r<sub>k</sub>, l′<sub>k</sub>′, l′<sub>k</sub>′ <sub>−1</sub>, …, l′<sub>2</sub>, l′<sub>1</sub>⟩</span> 至多通过 <span class="math">2n − 2</span> 次旋转，就能将 <span class="math">T<sub>1</sub></span> 变成 <span class="math">T<sub>2</sub></span>。</p><a class="pair" href="../en/clrs-sup-3-s-13-2-4.html#b8" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-sup-3-s-13-2-3.html" rel="prev"><small>← 上一节</small>练习 13.2-3 解答</a><a href="clrs-sup-3-s-13-2-5.html" rel="next"><small>下一节 →</small>练习 13.2-5 解答</a></nav>
+<footer><a href="../index.html#clrs-sup-3-s-13-2-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

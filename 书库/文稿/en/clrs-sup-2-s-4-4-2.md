@@ -2,6 +2,8 @@
 
 Source page 89 · [中文](../zh/clrs-sup-2-s-4-4-2.md) · [目录](../目录.md)
 
+[Question](clrs-4-4.md#b46)
+
 <a id="b0"></a>
 
 We guess that L(n) ≥ dn, where d &gt; 0 is a constant that we will choose. We have

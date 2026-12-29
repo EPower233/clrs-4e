@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="670" height="302" viewBox="0 0 670 302" role="img" aria-labelledby="title">
 <title id="title">Figure 33.5</title>
-<defs><marker id="arr202934a" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="#202934"/></marker></defs>
-<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="#202934" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
-<path d="M24,242 L24,27" fill="none" stroke="#202934" stroke-width="1.65" marker-end="url(#arr202934a)"/>
-<path d="M24,242 L639,242" fill="none" stroke="#202934" stroke-width="1.65" marker-end="url(#arr202934a)"/>
-<path d="M141,87 L141,242" fill="none" stroke="#80909c" stroke-width="1.1"/>
-<path d="M242,99.656 L242,242" fill="none" stroke="#80909c" stroke-width="1.1"/>
-<path d="M407,220 L407,242" fill="none" stroke="#80909c" stroke-width="1.1"/>
-<path d="M548,138 L548,242" fill="none" stroke="#80909c" stroke-width="1.1"/>
-<path d="M99 24 Q120 64 141 87 C172 121 207 149 242 165 C312 197 359 220 407 220 C475 220 521 197 548 138 Q571 88 590 24" fill="none" stroke="#299ac9" stroke-width="2.1"/>
-<path d="M141,87 L548,138" fill="none" stroke="#e97822" stroke-width="2.1"/>
-<circle cx="141" cy="87" r="4.4" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="141" cy="242" r="4.1" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="242" cy="99.656" r="4.4" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="242" cy="242" r="4.1" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="242" cy="165" r="4.4" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="548" cy="138" r="4.4" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="548" cy="242" r="4.1" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="407" cy="220" r="4.4" fill="#202934" stroke="none" stroke-width="1.5"/>
-<circle cx="407" cy="242" r="4.1" fill="#202934" stroke="none" stroke-width="1.5"/>
+<style>@media(prefers-color-scheme:dark){svg{fill:#e4edf6;--c202934:#e4edf6;--c80909c:#bfcbd9;--c299ac9:#6dc2ed;--ce97822:#fba150;}}</style>
+<defs><marker id="arr202934a" markerWidth="12" markerHeight="12" refX="3" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12 L3 6 Z" fill="var(--c202934,#202934)"/></marker></defs>
+<g font-family="Cambria, Times New Roman, STIX Two Text, serif" fill="var(--c202934,#202934)" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24,242 L24,27" fill="none" stroke="var(--c202934,#202934)" stroke-width="1.65" marker-end="url(#arr202934a)"/>
+<path d="M24,242 L639,242" fill="none" stroke="var(--c202934,#202934)" stroke-width="1.65" marker-end="url(#arr202934a)"/>
+<path d="M141,87 L141,242" fill="none" stroke="var(--c80909c,#80909c)" stroke-width="1.1"/>
+<path d="M242,99.656 L242,242" fill="none" stroke="var(--c80909c,#80909c)" stroke-width="1.1"/>
+<path d="M407,220 L407,242" fill="none" stroke="var(--c80909c,#80909c)" stroke-width="1.1"/>
+<path d="M548,138 L548,242" fill="none" stroke="var(--c80909c,#80909c)" stroke-width="1.1"/>
+<path d="M99 24 Q120 64 141 87 C172 121 207 149 242 165 C312 197 359 220 407 220 C475 220 521 197 548 138 Q571 88 590 24" fill="none" stroke="var(--c299ac9,#299ac9)" stroke-width="2.1"/>
+<path d="M141,87 L548,138" fill="none" stroke="var(--ce97822,#e97822)" stroke-width="2.1"/>
+<circle cx="141" cy="87" r="4.4" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="141" cy="242" r="4.1" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="242" cy="99.656" r="4.4" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="242" cy="242" r="4.1" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="242" cy="165" r="4.4" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="548" cy="138" r="4.4" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="548" cy="242" r="4.1" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="407" cy="220" r="4.4" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
+<circle cx="407" cy="242" r="4.1" fill="var(--c202934,#202934)" stroke="none" stroke-width="1.5"/>
 <text x="98" y="94" font-size="21" font-style="italic" font-weight="400">f(x)</text>
 <text x="591" y="146" font-size="21" font-style="italic" font-weight="400">f(y)</text>
 <text x="354" y="73" font-size="21" font-style="italic" font-weight="400">λ f(x) + (1 − λ) f(y)</text>

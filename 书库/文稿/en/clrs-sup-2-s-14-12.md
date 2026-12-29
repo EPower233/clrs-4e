@@ -2,6 +2,8 @@
 
 Source pages 380–382 · [中文](../zh/clrs-sup-2-s-14-12.md) · [目录](../目录.md)
 
+[Question](clrs-14-problems.md#b59)
+
 <a id="b0"></a>
 
 Since the order of choosing players for the positions does not matter, we may assume that we make our decisions starting from position 1, moving toward position N. For each position, we decide to either sign one player or sign no players. Suppose we decide to sign player p, who plays position 1. Then, we are left with an amount of X − p.cost dollars to sign players at positions 2, …, N. This observation guides us in how to frame the subproblems.

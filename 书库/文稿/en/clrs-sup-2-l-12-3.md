@@ -2,6 +2,8 @@
 
 Source pages 273–275 · [中文](../zh/clrs-sup-2-l-12-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-12-2.md#b0)
+
 <a id="b0"></a>
 
 ### Searching

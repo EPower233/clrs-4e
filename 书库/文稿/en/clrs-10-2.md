@@ -2,6 +2,8 @@
 
 Source pages 352–359 · [中文](../zh/clrs-10-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-10-3.md#b0) · [Manual](clrs-sup-2-l-10-3.md#b0)
+
 参校 · 中文第 3 版 · 10.2 链表 · 第 145 页
 
 <a id="b0"></a>
@@ -178,34 +180,34 @@ Sentinels often simplify code and, as in searching a linked list, they might spe
 
 <strong>10.2-1</strong> Explain why the dynamic-set operation INSERT on a singly linked list can be implemented in <em>O</em>(1) time, but the worst-case time for DELETE is Θ(<em>n</em>).
 
-[答案](clrs-sup-3-s-10-2-1.md#b0) · [手册](clrs-sup-2-s-10-2-1.md#b0)
+[Solution](clrs-sup-3-s-10-2-1.md#b0) · [Manual](clrs-sup-2-s-10-2-1.md#b0)
 
 <a id="b32"></a>
 
 <strong>10.2-2</strong> Implement a stack using a singly linked list. The operations PUSH and POP should still take <em>O</em>(1) time. Do you need to add any attributes to the list?
 
-[答案](clrs-sup-3-s-10-2-2.md#b0) · [手册](clrs-sup-2-s-10-2-2.md#b0)
+[Solution](clrs-sup-3-s-10-2-2.md#b0) · [Manual](clrs-sup-2-s-10-2-2.md#b0)
 
 <a id="b33"></a>
 
 <strong>10.2-3</strong> Implement a queue using a singly linked list. The operations ENQUEUE and DEQUEUE should still take <em>O</em>(1) time. Do you need to add any attributes to the list?
 
-[答案](clrs-sup-3-s-10-2-3.md#b0) · [手册](clrs-sup-2-s-10-2-3.md#b0)
+[Solution](clrs-sup-3-s-10-2-3.md#b0) · [Manual](clrs-sup-2-s-10-2-3.md#b0)
 
 <a id="b34"></a>
 
 <strong>10.2-4</strong> The dynamic-set operation UNION takes two disjoint sets <em>S</em><sub>1</sub> and <em>S</em><sub>2</sub> as input, and it returns a set <em>S</em> = <em>S</em><sub>1</sub> ⋃ <em>S</em><sub>2</sub> consisting of all the elements of <em>S</em><sub>1</sub> and <em>S</em><sub>2</sub>. The sets <em>S</em><sub>1</sub> and <em>S</em><sub>2</sub> are usually destroyed by the operation. Show how to support UNION in <em>O</em>(1) time using a suitable list data structure.
 
-[答案](clrs-sup-3-s-10-2-4.md#b0) · [手册](clrs-sup-2-s-10-2-4.md#b0)
+[Solution](clrs-sup-3-s-10-2-4.md#b0) · [Manual](clrs-sup-2-s-10-2-4.md#b0)
 
 <a id="b35"></a>
 
 <strong>10.2-5</strong> Give a Θ(<em>n</em>)-time nonrecursive procedure that reverses a singly linked list of <em>n</em> elements. The procedure should use no more than constant storage beyond that needed for the list itself.
 
-[答案](clrs-sup-3-s-10-2-5.md#b0) · [手册](clrs-sup-2-s-10-2-5.md#b0)
+[Solution](clrs-sup-3-s-10-2-5.md#b0) · [Manual](clrs-sup-2-s-10-2-5.md#b0)
 
 <a id="b36"></a>
 
 <strong>★ 10.2-6</strong> Explain how to implement doubly linked lists using only one pointer value <em>x</em><em>.</em><em>np</em> per item instead of the usual two (<em>next</em> and <em>prev</em>). Assume that all pointer values can be interpreted as <em>k</em>-bit integers, and define <em>x</em><em>.</em><em>np</em> = <em>x</em><em>.</em><em>next</em> XOR <em>x</em><em>.</em><em>prev</em>, the <em>k</em>-bit “exclusive-or” of <em>x</em><em>.</em><em>next</em> and <em>x</em><em>.</em><em>prev</em>. The value NIL is represented by 0. Be sure to describe what information you need to access the head of the list. Show how to implement the SEARCH, INSERT, and DELETE operations on such a list. Also show how to reverse such a list in <em>O</em>(1) time.
 
-[答案](clrs-sup-3-s-10-2-6.md#b0) · [手册](clrs-sup-2-s-10-2-6.md#b0)
+[Solution](clrs-sup-3-s-10-2-6.md#b0) · [Manual](clrs-sup-2-s-10-2-6.md#b0)

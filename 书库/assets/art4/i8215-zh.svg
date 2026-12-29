@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="353" viewBox="0 0 824 353" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">最短巡回路线与最短双调巡回路线</title>
+<desc id="desc">相同的 7 个网格点，(a) 最短巡回路线长度 24.89，(b) 最短双调巡回路线长度 25.58。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M42 22L42 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 22L82 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 22L122 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 22L162 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 22L202 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 22L242 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282 22L282 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 22L322 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 22L362 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 42L382 42" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 82L382 82" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 122L382 122" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 162L382 162" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 202L382 202" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 242L382 242" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 282L382 282" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 42L122 162L82 282L282 242L362 202L322 82L242 122Z" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="42" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="82" cy="282" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="122" cy="162" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="242" cy="122" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="282" cy="242" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="322" cy="82" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="362" cy="202" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<text x="202" y="329.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M462 22L462 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M502 22L502 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542 22L542 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M582 22L582 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M622 22L622 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662 22L662 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 22L702 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M742 22L742 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M782 22L782 302" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 42L802 42" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 82L802 82" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 122L802 122" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 162L802 162" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 202L802 202" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 242L802 242" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442 282L802 282" fill="none" stroke="var(--shade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M462 42L502 282L702 242L782 202L742 82L662 122L542 162Z" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="462" cy="42" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="502" cy="282" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="542" cy="162" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="662" cy="122" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="702" cy="242" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="742" cy="82" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<circle cx="782" cy="202" r="5.5" fill="var(--blue)" stroke="var(--paper)" stroke-width="1.2"/>
+<text x="622" y="329.12" text-anchor="middle" font-size="18" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

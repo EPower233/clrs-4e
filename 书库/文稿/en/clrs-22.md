@@ -2,6 +2,8 @@
 
 Source pages 785–794 · [中文](../zh/clrs-22.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-22-1.md#b0) · [Manual](clrs-sup-2-l-22-1.md#b0)
+
 参校 · 中文第 3 版 · 第24章 单源最短路径 · 第 388 页
 
 <a id="b0"></a>

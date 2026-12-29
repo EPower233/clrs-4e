@@ -2,6 +2,8 @@
 
 Source page 442 · [中文](../zh/clrs-13.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-13-1.md#b0) · [Manual](clrs-sup-2-l-13-1.md#b0)
+
 参校 · 中文第 3 版 · 第13章 红黑树 · 第 188 页
 
 <a id="b0"></a>

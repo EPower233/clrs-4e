@@ -2,6 +2,8 @@
 
 Source pages 11–15 · [中文](../zh/clrs-sup-1-l-2-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-2-1.md#b0)
+
 <a id="b0"></a>
 
 ### The sorting problem

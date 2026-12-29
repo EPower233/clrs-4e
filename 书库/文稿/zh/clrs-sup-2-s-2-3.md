@@ -2,6 +2,8 @@
 
 原版第 41–42 页 · [English](../en/clrs-sup-2-s-2-3.md) · [目录](../目录.md)
 
+[原题](clrs-2-problems.md#b16)
+
 <a id="b0"></a>
 
 a. 过程 `HORNER` 的运行时间为 Θ(n)。<strong>for</strong> 循环迭代 n + 1 次，每次迭代需要常数时间。

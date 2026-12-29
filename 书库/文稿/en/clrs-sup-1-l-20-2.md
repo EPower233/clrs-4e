@@ -2,6 +2,8 @@
 
 Source pages 219–222 · [中文](../zh/clrs-sup-1-l-20-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-20-2.md#b0)
+
 <a id="b0"></a>
 
 <strong>Input:</strong> Graph G = (V, E), either directed or undirected, and <strong><em>source vertex</em></strong> s ∈ V.

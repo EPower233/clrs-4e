@@ -2,6 +2,8 @@
 
 Source page 113 · [中文](../zh/clrs-sup-2-s-5-1-3.md) · [目录](../目录.md)
 
+[Question](clrs-5-1.md#b22)
+
 <a id="b0"></a>
 
 To get an unbiased random bit, given only calls to `BIASED-RANDOM`, call `BIASED-RANDOM` twice. Repeatedly do so until the two calls return different values, and when this occurs, return the first of the two bits:

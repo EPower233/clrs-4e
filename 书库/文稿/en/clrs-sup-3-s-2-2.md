@@ -2,6 +2,8 @@
 
 Source pages 19–20 · [中文](../zh/clrs-sup-3-s-2-2.md) · [目录](../目录.md)
 
+[Question](clrs-2-problems.md#b6)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> You need to show that the elements of A′ form a permutation of the elements of A.

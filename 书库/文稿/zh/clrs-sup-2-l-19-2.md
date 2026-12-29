@@ -2,6 +2,8 @@
 
 原版第 465–466 页 · [English](../en/clrs-sup-2-l-19-2.md) · [目录](../目录.md)
 
+[教材](clrs-19-1.md#b0)
+
 <a id="b0"></a>
 
 - `MAKE-SET` (x)：创建一个新集合 S<sub>i</sub> = {x}，再将 S<sub>i</sub> 加入 𝓢。

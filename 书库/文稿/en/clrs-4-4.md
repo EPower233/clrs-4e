@@ -2,6 +2,8 @@
 
 Source pages 144–153 · [中文](../zh/clrs-4-4.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-4-4.md#b0) · [Manual](clrs-sup-2-l-4-4.md#b0)
+
 参校 · 中文第 3 版 · 4.4 用递归树方法求解递归式 · 第 64 页
 
 <a id="b0"></a>
@@ -76,16 +78,10 @@ In fact, if <em>O</em>(<em>n</em><sup>2</sup>) is indeed an upper bound for the 
 
 Let’s now use the substitution method to verify that our guess is correct, namely, that <em>T</em> (<em>n</em>) = <em>O</em>(<em>n</em><sup>2</sup>) is an upper bound for the recurrence <em>T</em> (<em>n</em>) = 3<em>T</em> (<em>n</em>/4)+Θ(<em>n</em><sup>2</sup>). We want to show that <em>T</em> (<em>n</em>) ≤ <em>dn</em><sup>2</sup> for some constant <em>d</em> &gt; 0. Using the same constant <em>c</em> &gt; 0 as before, we have
 
-<a id="b17"></a>
+<a id="b17"></a><a id="b18"></a>
 
 $$
-\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\end{aligned}
-$$
-
-<a id="b18"></a>
-
-$$
-\le  dn^{2},\allowbreak
+\begin{aligned}T (n) &\le 3T \left(\frac{n}{4}\right) + cn^{2}\\&\le 3d\left(\frac{n}{4}\right)^{2} + cn^{2}\\&= {\frac3{16}dn^2+cn^2}\\&\le  dn^{2},\allowbreak\end{aligned}
 $$
 
 <a id="b19"></a>
@@ -124,7 +120,7 @@ Let <em>n</em><sub>0</sub> &gt; 0 be the implicit threshold constant such that <
 
 <a id="b27"></a>
 
-![Figure 4.2 A recursion tree for the recurrence T (n) = T (n/3) + T (2n/3) + cn.](../../assets/clrs/i2784.jpg)
+![Figure 4.2 · Unequal subproblems in a recursion tree](../../assets/art4/i2784-en.svg)
 
 <a id="b28"></a>
 
@@ -186,7 +182,7 @@ It’s wise to verify any bound obtained with a recursion tree by using the subs
 
 <strong>4.4-1</strong> For each of the following recurrences, sketch its recursion tree, and guess a good asymptotic upper bound on its solution. Then use the substitution method to verify your answer.
 
-[答案](clrs-sup-3-s-4-4-1.md#b0) · [手册](clrs-sup-2-s-4-4-1.md#b0)
+[Solution](clrs-sup-3-s-4-4-1.md#b0) · [Manual](clrs-sup-2-s-4-4-1.md#b0)
 
 <a id="b42"></a>
 
@@ -224,16 +220,16 @@ $$
 
 <strong>4.4-2</strong> Use the substitution method to prove that recurrence (4.15) has the asymptotic lower bound <em>L</em>(<em>n</em>) = Ω(<em>n</em>). Conclude that <em>L</em>(<em>n</em>) = Θ(<em>n</em>).
 
-[答案](clrs-sup-3-s-4-4-2.md#b0) · [手册](clrs-sup-2-s-4-4-2.md#b0)
+[Solution](clrs-sup-3-s-4-4-2.md#b0) · [Manual](clrs-sup-2-s-4-4-2.md#b0)
 
 <a id="b47"></a>
 
 <strong>4.4-3</strong> Use the substitution method to prove that recurrence (4.14) has the solution <em>T</em> (<em>n</em>) = Ω(<em>n</em> lg <em>n</em>). Conclude that <em>T</em> (<em>n</em>) = Θ(<em>n</em> lg <em>n</em>).
 
-[答案](clrs-sup-3-s-4-4-3.md#b0) · [手册](clrs-sup-2-s-4-4-3.md#b0)
+[Solution](clrs-sup-3-s-4-4-3.md#b0) · [Manual](clrs-sup-2-s-4-4-3.md#b0)
 
 <a id="b48"></a>
 
 <strong>4.4-4</strong> Use a recursion tree to justify a good guess for the solution to the recurrence <em>T</em> (<em>n</em>) = <em>T</em> (<em>αn</em>)+<em>T</em> ((1–<em>α</em>)<em>n</em>)+Θ(<em>n</em>), where <em>α</em> is a constant in the range 0 &lt; <em>α</em> &lt; 1.
 
-[答案](clrs-sup-3-s-4-4-4.md#b0) · [手册](clrs-sup-2-s-4-4-4.md#b0)
+[Solution](clrs-sup-3-s-4-4-4.md#b0) · [Manual](clrs-sup-2-s-4-4-4.md#b0)

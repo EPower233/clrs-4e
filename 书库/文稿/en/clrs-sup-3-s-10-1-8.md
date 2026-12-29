@@ -2,6 +2,8 @@
 
 Source page 131 · [中文](../zh/clrs-sup-3-s-10-1-8.md) · [目录](../目录.md)
 
+[Question](clrs-10-1.md#b44)
+
 <a id="b0"></a>
 
 Call the two queues Q<sub>1</sub> and Q<sub>2</sub>.

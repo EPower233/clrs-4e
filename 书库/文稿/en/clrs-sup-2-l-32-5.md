@@ -2,6 +2,8 @@
 
 Source pages 700–707 · [中文](../zh/clrs-sup-2-l-32-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-32-5.md#b0)
+
 <a id="b0"></a>
 
 Different goal from the string-matching algorithms in the preceding sections. Can use a suffix array to find all occurrences of a pattern in a text, but that’s not the most efficient way. But can use suffix arrays to solve additional problems.

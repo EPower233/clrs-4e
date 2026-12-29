@@ -2,6 +2,8 @@
 
 Source pages 233–236 · [中文](../zh/clrs-6-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-6-3.md#b0) · [Manual](clrs-sup-2-l-6-3.md#b0)
+
 参校 · 中文第 3 版 · 6.2 维护堆的性质 · 第 99 页
 
 <a id="b0"></a>
@@ -14,7 +16,7 @@ The procedure [MAX-HEAPIFY](clrs-6-2.md#b4) maintains the max-heap property. Its
 
 <a id="b2"></a>
 
-![Figure 6.2 The action of MAX-HEAPIFY(A, 2), where A.heap-size = 10. The node that](../../assets/clrs/i4103.jpg)
+![Figure 6.2 · MAX-HEAPIFY(A, 2)](../../assets/art4/i4103-en.svg)
 
 <a id="b3"></a>
 
@@ -62,7 +64,7 @@ The solution to this recurrence, by case 2 of the master theorem ([Theorem 4.1](
 
 <strong>6.2-2</strong> Show that each child of the root of an <em>n</em>-node heap is the root of a subtree containing at most 2<em>n</em>/3 nodes. What is the smallest constant <em>α</em> such that each subtree has at most <em>α n</em> nodes? How does that affect the recurrence (6.1) and its solution?
 
-[答案](clrs-sup-3-s-6-2-2.md#b0) · [手册](clrs-sup-2-s-6-2-2.md#b0)
+[Solution](clrs-sup-3-s-6-2-2.md#b0) · [Manual](clrs-sup-2-s-6-2-2.md#b0)
 
 <a id="b11"></a>
 
@@ -72,22 +74,22 @@ The solution to this recurrence, by case 2 of the master theorem ([Theorem 4.1](
 
 <strong>6.2-4</strong> What is the effect of calling MAX-HEAPIFY(<em>A</em>, <em>i</em>) when the element <em>A</em>\[<em>i</em>\] is larger than its children?
 
-[答案](clrs-sup-3-s-6-2-4.md#b0) · [手册](clrs-sup-2-s-6-2-4.md#b0)
+[Solution](clrs-sup-3-s-6-2-4.md#b0) · [Manual](clrs-sup-2-s-6-2-4.md#b0)
 
 <a id="b13"></a>
 
 <strong>6.2-5</strong> What is the effect of calling MAX-HEAPIFY(<em>A</em>, <em>i</em>) for <em>i</em> &gt; <em>A</em><em>.heap-</em><em>size</em>/2?
 
-[答案](clrs-sup-3-s-6-2-5.md#b0) · [手册](clrs-sup-2-s-6-2-5.md#b0)
+[Solution](clrs-sup-3-s-6-2-5.md#b0) · [Manual](clrs-sup-2-s-6-2-5.md#b0)
 
 <a id="b14"></a>
 
 <strong>6.2-6</strong> The code for MAX-HEAPIFY is quite efficient in terms of constant factors, except possibly for the recursive call in line 10, for which some compilers might produce inefficient code. Write an efficient MAX-HEAPIFY that uses an iterative control construct (a loop) instead of recursion.
 
-[答案](clrs-sup-3-s-6-2-6.md#b0) · [手册](clrs-sup-2-s-6-2-6.md#b0)
+[Solution](clrs-sup-3-s-6-2-6.md#b0) · [Manual](clrs-sup-2-s-6-2-6.md#b0)
 
 <a id="b15"></a>
 
 <strong>6.2-7</strong> Show that the worst-case running time of MAX-HEAPIFY on a heap of size <em>n</em> is Ω(lg <em>n</em>). (<em>Hint:</em> For a heap with <em>n</em> nodes, give node values that cause MAX-HEAPIFY to be called recursively at every node on a simple path from the root down to a leaf.)
 
-[答案](clrs-sup-3-s-6-2-7.md#b0) · [手册](clrs-sup-2-s-6-2-7.md#b0)
+[Solution](clrs-sup-3-s-6-2-7.md#b0) · [Manual](clrs-sup-2-s-6-2-7.md#b0)

@@ -2,6 +2,8 @@
 
 Source pages 193–194 · [中文](../zh/clrs-sup-1-l-16-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-16-3.md#b0)
+
 <a id="b0"></a>
 
 Like the accounting method, but think of the credit as <em>potential</em> stored with the entire data structure.

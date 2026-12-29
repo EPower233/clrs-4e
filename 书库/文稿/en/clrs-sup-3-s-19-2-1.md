@@ -2,6 +2,8 @@
 
 Source page 264 · [中文](../zh/clrs-sup-3-s-19-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-19-2.md#b18)
+
 <a id="b0"></a>
 
 Assume that a set object has attributes <em>head</em> and <em>tail</em>, pointing to the first and last elements in the list, and <em>size</em>, giving the size of the set, and that an element object has attributes <em>set</em>, pointing to its set object, and <em>next</em>, pointing to the next element in the list.

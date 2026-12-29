@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1072" height="314" viewBox="0 0 1072 314" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">图 24.1　运输网络及其流量</title>
+<desc id="desc">图 24.1　(a) 幸运冰球公司卡车运输问题的流网络 G = (V, E)。温哥华的工厂是源点 s，温尼伯的仓库是汇点 t。公司经由一些中转城市运送冰球，但每天从城市 u 到城市 v 最多只能运送 c(u, v) 箱。每条边上都标有其容量。(b) G 中的一个流 f，其值为 |f | = 19。每条边 (u, v) 上都标有 f (u, v)/c(u, v)。斜线仅用于分隔流量和容量，不表示除法。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<defs><marker id="m12sub" markerWidth="12" markerHeight="12" refX="3" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12L3 6Z" fill="var(--sub)"/></marker></defs>
+<path d="M97.26 132.37L186.7 87.65" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="138.84" y="99.81" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-26.565 138.84 93.69)">16</text>
+<path d="M97.26 155.63L186.7 200.35" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="138.84" y="200.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(26.565 138.84 194.31)">13</text>
+<path d="M218 190L218 107" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="234" y="150.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-90.0 234 144)">4</text>
+<path d="M244 72L327 72" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="290" y="62.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">12</text>
+<path d="M244 216L327 216" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="290" y="238.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">14</text>
+<path d="M343.62 90.38L242.75 191.25" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="301.31" y="161.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-45.0 301.31 155.31)">9</text>
+<path d="M362 190L362 107" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="378" y="150.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-90.0 378 144)">7</text>
+<path d="M385.26 83.63L474.7 128.35" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="441.16" y="99.81" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(26.565 441.16 93.69)">20</text>
+<path d="M385.26 204.37L474.7 159.65" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="441.16" y="200.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-26.565 441.16 194.31)">4</text>
+<circle cx="74" cy="144" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="73" y="149.9" text-anchor="middle" font-size="23" fill="var(--ink)">s</text>
+<circle cx="218" cy="72" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="217" y="77.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">1</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="218" cy="216" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="217" y="221.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">2</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="362" cy="72" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="361" y="77.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">3</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="362" cy="216" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="361" y="221.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">4</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="506" cy="144" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="505" y="149.9" text-anchor="middle" font-size="23" fill="var(--ink)">t</text>
+<text x="70" y="102.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">温哥华</text>
+<text x="218" y="30.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">埃德蒙顿</text>
+<text x="218" y="268.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">卡尔加里</text>
+<text x="362" y="30.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">萨斯卡通</text>
+<text x="362" y="268.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">里贾纳</text>
+<text x="510" y="102.78" text-anchor="middle" font-size="17" font-weight="500" fill="var(--sub)">温尼伯</text>
+<text x="290" y="290.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(a)</text>
+<path d="M614.26 132.37L703.7 87.65" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="655.84" y="99.81" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-26.565 655.84 93.69)">11/16</text>
+<path d="M614.26 155.63L703.7 200.35" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="655.84" y="200.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(26.565 655.84 194.31)">8/13</text>
+<path d="M735 190L735 107" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="751" y="150.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-90.0 751 144)">1/4</text>
+<path d="M761 72L844 72" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="807" y="62.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">12/12</text>
+<path d="M761 216L844 216" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="807" y="238.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)">11/14</text>
+<path d="M860.62 90.38L759.75 191.25" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="818.31" y="161.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-45.0 818.31 155.31)">4/9</text>
+<path d="M879 190L879 107" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="895" y="150.12" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-90.0 895 144)">7/7</text>
+<path d="M902.26 83.63L991.7 128.35" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="958.16" y="99.81" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(26.565 958.16 93.69)">15/20</text>
+<path d="M902.26 204.37L991.7 159.65" fill="none" stroke="var(--sub)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m12sub)"/>
+<text x="958.16" y="200.43" text-anchor="middle" font-size="18" font-weight="500" fill="var(--ink)" transform="rotate(-26.565 958.16 194.31)">4/4</text>
+<circle cx="591" cy="144" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="590" y="149.9" text-anchor="middle" font-size="23" fill="var(--ink)">s</text>
+<circle cx="735" cy="72" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="734" y="77.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">1</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="735" cy="216" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="734" y="221.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">2</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="879" cy="72" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="878" y="77.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">3</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="879" cy="216" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="878" y="221.9" text-anchor="middle" font-size="23" fill="var(--ink)">v<tspan dy="5.52" font-size="16.56" font-style="normal">4</tspan><tspan dy="-5.52">​</tspan></text>
+<circle cx="1023" cy="144" r="22" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.65"/>
+<text class="math" x="1022" y="149.9" text-anchor="middle" font-size="23" fill="var(--ink)">t</text>
+<text x="807" y="290.46" text-anchor="middle" font-size="19" font-weight="600" fill="var(--sub)">(b)</text>
+</svg>

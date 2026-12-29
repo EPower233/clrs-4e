@@ -2,6 +2,8 @@
 
 Source pages 411–414 · [中文](../zh/clrs-sup-2-s-15-1.md) · [目录](../目录.md)
 
+[Question](clrs-15-problems.md#b0)
+
 <a id="b0"></a>
 
 Before we go into the various parts of this problem, let us first prove once and for all that the coin-changing problem has optimal substructure.

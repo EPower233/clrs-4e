@@ -2,6 +2,8 @@
 
 Source page 44 · [中文](../zh/clrs-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-2-1.md#b0) · [Manual](clrs-sup-2-l-2-1.md#b0)
+
 参校 · 中文第 3 版 · 第2章 算法基础 · 第 23 页
 
 <a id="b0"></a>

@@ -2,6 +2,8 @@
 
 Source page 89 · [中文](../zh/clrs-sup-3-s-7-2-1.md) · [目录](../目录.md)
 
+[Question](clrs-7-2.md#b26)
+
 <a id="b0"></a>
 
 To show that T(n) = O(n<sup>2</sup>), denote by c the constant hidden in the Θ(n) term. Guess that T(n) ≤ dn<sup>2</sup> for a constant d to be chosen. We have

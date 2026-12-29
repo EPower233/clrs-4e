@@ -6,7 +6,7 @@ Source pages 219–221 · [中文](../zh/clrs-5-problems.md) · [目录](../目�
 
 <strong><em>5-1 Probabilistic counting</em></strong>
 
-[答案](clrs-sup-3-s-5-1.md#b0) · [手册](clrs-sup-2-s-5-1.md#b0)
+[Solution](clrs-sup-3-s-5-1.md#b0) · [Manual](clrs-sup-2-s-5-1.md#b0)
 
 <a id="b1"></a>
 
@@ -36,7 +36,7 @@ For this problem, assume that n<sub>2<sup>b</sup>−1</sub> is large enough that
 
 <strong><em>5-2 Searching an unsorted array</em></strong>
 
-[答案](clrs-sup-3-s-5-2.md#b0) · [手册](clrs-sup-2-s-5-2.md#b0)
+[Solution](clrs-sup-3-s-5-2.md#b0) · [Manual](clrs-sup-2-s-5-2.md#b0)
 
 <a id="b8"></a>
 

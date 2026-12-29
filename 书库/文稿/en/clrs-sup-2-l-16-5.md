@@ -2,6 +2,8 @@
 
 Source pages 422–428 · [中文](../zh/clrs-sup-2-l-16-5.md) · [目录](../目录.md)
 
+[Textbook](clrs-16-4.md#b0)
+
 <a id="b0"></a>
 
 A nice use of amortized analysis.
@@ -289,22 +291,10 @@ size<sub>i</sub> = size of the table after the ith operation .
 
 Before insertion: size<sub>i −1</sub> = <em>num</em><sub>i −1</sub> = i − 1 ⇒
 
-<a id="b65"></a>
+<a id="b65"></a><a id="b66"></a><a id="b67"></a>
 
 $$
-\Phi _{i -1} = 2\left(\mathrm{size}_{i -1} - \frac{\mathrm{size}_{i -1}}{2}\right)
-$$
-
-<a id="b66"></a>
-
-$$
-= \mathrm{size}_{i -1}
-$$
-
-<a id="b67"></a>
-
-$$
-= i - 1.
+\begin{aligned}\Phi _{i -1} &= 2\left(\mathrm{size}_{i -1} - \frac{\mathrm{size}_{i -1}}{2}\right)\\&= \mathrm{size}_{i -1}\\&= i - 1.\end{aligned}
 $$
 
 <a id="b68"></a>
@@ -321,16 +311,10 @@ $$
 
 Actual cost c<sub>i</sub> = i (i − 1 reinsertions + 1 insertion of new item) ⇒ amortized cost is
 
-<a id="b71"></a>
+<a id="b71"></a><a id="b72"></a>
 
 $$
-\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&=i+(3-i)\end{aligned}
-$$
-
-<a id="b72"></a>
-
-$$
-= 3,\allowbreak
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&=i+(3-i)\\&= 3,\allowbreak\end{aligned}
 $$
 
 <a id="b73"></a>
@@ -511,56 +495,30 @@ An insertion that causes expansion is the same as when the only operation was in
 
 <strong><em>For a deletion that causes contraction:</em></strong> <em>num</em><sub>i −1</sub> = size<sub>i −1</sub>/4 beforehand ⇒
 
-<a id="b114"></a>
-
-Φ<sub>i −1</sub> = size<sub>i −1</sub>/2 − <em>num</em><sub>i −1</sub>
-
-<a id="b115"></a>
+<a id="b114"></a><a id="b115"></a><a id="b116"></a>
 
 $$
-= \frac{\mathrm{size}_{i -1}}{2} - \frac{\mathrm{size}_{i -1}}{4}
-$$
-
-<a id="b116"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{4}.
+\begin{aligned}\Phi_{i-1}&=\frac{\mathit{size}_{i-1}}2-\mathit{num}_{i-1}\\&=\frac{\mathit{size}_{i-1}}2-\frac{\mathit{size}_{i-1}}4\\&=\frac{\mathit{size}_{i-1}}4.\end{aligned}
 $$
 
 <a id="b117"></a>
 
 Then the item is deleted, then <em>num</em><sub>i</sub> = size/2 − 1 ⇒ α<sub>i</sub> &lt; 1/2 ⇒
 
-<a id="b118"></a>
-
-Φ<sub>i</sub> = size<sub>i</sub>/2 − <em>num</em><sub>i</sub>
-
-<a id="b119"></a>
+<a id="b118"></a><a id="b119"></a>
 
 $$
-= 1
+\Phi_i=\frac{\mathit{size}_i}{2}-\mathit{num}_i=1
 $$
 
 <a id="b120"></a>
 
 ⇒ ΔΦ<sub>i</sub> = 1 − size<sub>i −1</sub>/4. Actual cost c<sub>i</sub> = size<sub>i −1</sub>/4, for deleting 1 item and copying size<sub>i −1</sub>/4 − 1 items ⇒
 
-<a id="b121"></a>
+<a id="b121"></a><a id="b122"></a><a id="b123"></a>
 
 $$
-\hat{c}_{i}=c_{i}+\Delta\Phi_{i}
-$$
-
-<a id="b122"></a>
-
-$$
-= \frac{\mathrm{size}_{i -1}}{4} + \left(1 - \frac{\mathrm{size}_{i -1}}{4}\right)
-$$
-
-<a id="b123"></a>
-
-$$
-= 1.
+\begin{aligned}\hat{c}_{i}&=c_{i}+\Delta\Phi_{i}\\&= \frac{\mathrm{size}_{i -1}}{4} + \left(1 - \frac{\mathrm{size}_{i -1}}{4}\right)\\&= 1.\end{aligned}
 $$
 
 <a id="b124"></a>

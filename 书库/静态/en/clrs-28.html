@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>28 Matrix Operations · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-28.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-28"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-28">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/clrs-28.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 28 · Matrix Operations</h2><a href="clrs-28.html" aria-current="page">28 Matrix Operations</a>
+<a href="clrs-28-1.html">28.1 Solving systems of linear equations</a>
+<a href="clrs-28-2.html">28.2 Inverting matrices</a>
+<a href="clrs-28-3.html">28.3 Symmetric positive-definite matrices and least-squares approximation</a>
+<a href="clrs-28-problems.html">Problems</a>
+<a href="clrs-28-notes.html">Chapter notes</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-28">← Interactive reader</a>
+<div class="meta">Chapter 28 · Matrix Operations · Original page 1060</div>
+<h1>28 Matrix Operations</h1>
+
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Because operations on matrices lie at the heart of scientific computing, efficient algorithms for working with matrices have many practical applications. This chapter focuses on how to multiply matrices and solve sets of simultaneous linear equations. <a href="clrs-d.html">Appendix D</a> reviews the basics of matrices.</p><a class="pair" href="../zh/clrs-28.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b1"><p class="cell"><a href="clrs-28-1.html">Section 28.1</a> shows how to solve a set of linear equations using LUP decompositions. Then, <a href="clrs-28-2.html">Section 28.2</a> explores the close relationship between multiplying and inverting matrices. Finally, <a href="clrs-28-3.html">Section 28.3</a> discusses the important class of symmetric positive-definite matrices and shows how to use them to find a least-squares solution to an overdetermined set of linear equations.</p><a class="pair" href="../zh/clrs-28.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b2"><p class="cell">One important issue that arises in practice is <strong><em>numerical stability</em></strong>. Because actual computers have limits to how precisely they can represent floating-point numbers, round-off errors in numerical computations may become amplified over the course of a computation, leading to incorrect results. Such computations are called <strong><em>numerically unstable</em></strong>. Although we’ll briefly consider numerical stability on occasion, we won’t focus on it in this chapter. We refer you to the excellent book by Higham <a href="clrs-bibliography-201.html#b15">[216]</a> for a thorough discussion of stability issues.</p><a class="pair" href="../zh/clrs-28.html#b2" lang="zh-Hans">中文</a></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 第28章 矩阵运算 · 第 492 页</p></article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-27-notes.html" rel="prev"><small>← Previous</small>Chapter notes</a><a href="clrs-28-1.html" rel="next"><small>Next →</small>28.1 Solving systems of linear equations</a></nav>
+<footer><a href="../index.html#clrs-28">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

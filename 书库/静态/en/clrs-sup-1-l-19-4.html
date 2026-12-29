@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>Disjoint-set forest · Introduction to Algorithms, 4th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/clrs-sup-1-l-19-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-sup-1-l-19-4"><span class="book" aria-hidden="true"></span>Introduction to Algorithms<span class="edition">4th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#clrs-sup-1-l-19-4">Contents</a>
+<a class="local" href="#outline">On this page</a>
+<a class="switch" lang="zh-Hans" href="../zh/clrs-sup-1-l-19-4.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Lecture Notes · Chapter 19 · Data Structures for Disjoint Sets</h2><a href="clrs-sup-1-l-19-1.html">Chapter 19 overview</a>
+<a href="clrs-sup-1-l-19-2.html">Operations</a>
+<a href="clrs-sup-1-l-19-3.html">Linked list representation</a>
+<a href="clrs-sup-1-l-19-4.html" aria-current="page">Disjoint-set forest</a></nav>
+<nav class="outline" id="outline" aria-label="On this page"><h2>On this page</h2><a class="depth-h3" href="#b8">Great heuristics</a>
+<a class="depth-h3" href="#b21">Running time</a><a class="close" href="#main">Close ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-sup-1-l-19-4">← Interactive reader</a>
+<div class="meta">Lecture Notes · Chapter 19 · Data Structures for Disjoint Sets · Original pages 214–216</div>
+<h1>Disjoint-set forest</h1>
+<nav class="resources" aria-label="Related material"><a href="clrs-19-3.html#b0" title="19.3 Disjoint-set forests">Textbook</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">Forest of trees.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b0" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b1"><div class="cell">• 1 tree per set. Root is representative.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell">• Each node points only to its parent.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b3"><figure class="cell"><a class="plate" href="../../assets/supfig/c085.svg"><img src="../../assets/supfig/c085.svg" class="paper diagram vector-art" alt="Diagram from Disjoint-set forest" width="1250" height="441" style="width:26.042em;max-width:100%;height:auto;aspect-ratio:1250.0 / 441.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b4"><div class="cell">• <code>MAKE-SET</code>: make a single-node tree.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b4" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b5"><div class="cell">• <code>UNION</code>: make one root a child of the other.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b5" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b6"><div class="cell">• <code>FIND-SET</code>: follow pointers to the root.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b7"><p class="cell">Not so good—could get a linear chain of nodes.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b7" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b8"><h3 class="cell">Great heuristics</h3><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b9"><div class="cell">• <strong><em>Union by rank:</em></strong> make the root of the smaller tree (fewer nodes) a child of the root of the larger tree.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b9" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b10"><div class="cell">• Don’t actually use <em>size</em>.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b11"><div class="cell">• Use <em>rank</em>, which is an upper bound on height of node.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b11" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b12"><div class="cell">• Make the root with the smaller rank into a child of the root with the larger rank.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b13"><div class="cell">• <strong><em>Path compression: Find path</em></strong> <span class="math">=</span> nodes visited during <code>FIND-SET</code> on the trip to the root. Make all nodes on the find path direct children of root.</div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b13" lang="zh-Hans">中文</a></div>
+<div class="row k-figure" id="b14"><figure class="cell"><a class="plate" href="../../assets/supfig/c086.svg"><img src="../../assets/supfig/c086.svg" class="paper diagram vector-art" alt="Diagram from Disjoint-set forest" width="1373" height="590" style="width:28.604em;max-width:100%;height:auto;aspect-ratio:1373.0 / 590.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b15"><p class="cell">Each node has two attributes, <span class="math">p</span> (parent) and <em>rank</em>.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b15" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b16"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">MAKE-SET(x)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x.p = x</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">x.rank = 0</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b17"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">UNION(x, y)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">LINK(FIND-SET(x), FIND-SET(y))</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b17" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b18"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">LINK(x, y)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if x.rank &gt; y.rank</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">y.p = x</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">else x.p = y</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">// If equal ranks, choose y as parent and increment its rank.</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">if x.rank == y.rank</span></span>
+<span class="code-line" style="--indent:min(6ch,16%)"><span class="code-indent"><span>      </span></span><span class="statement">y.rank = y.rank + 1</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b19"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">FIND-SET(x)</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">if x ≠ x.p  // not the root?</span></span>
+<span class="code-line" style="--indent:min(4ch,10.667%)"><span class="code-indent"><span>    </span></span><span class="statement">x.p = FIND-SET(x.p)  // the root becomes the parent</span></span>
+<span class="code-line" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span>  </span></span><span class="statement">return x.p  // return the root</span></span></code></pre><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b19" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b20"><p class="cell"><code>FIND-SET</code> makes a pass up to find the root, and a pass down as recursion unwinds to update each node on find path to point directly to root.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-h3" id="b21"><h3 class="cell">Running time</h3><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b21" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b22"><p class="cell">If use both union by rank and path compression, <span class="math">O(m α(n))</span>.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b23"><p class="cell"><span class="math">α(n)</span> is a <em>very</em> slowly growing function:</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b23" lang="zh-Hans">中文</a></div>
+<div class="row k-table" id="b24"><div class="cell" tabindex="0" role="region" aria-label="Table"><table><tr><th><span class="math">n</span></th><th><span class="math">α(n)</span></th></tr><tr><td>0–2</td><td>0</td></tr><tr><td>3</td><td>1</td></tr><tr><td>4–7</td><td>2</td></tr><tr><td>8–2047</td><td>3</td></tr><tr><td>2048–<span class="math">A<sub>4</sub>(1)</span></td><td>4</td></tr></table></div><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b25"><p class="cell">What’s <span class="math">A<sub>4</sub>(1)</span>? See <a href="clrs-19-4.html">Section 19.4</a>, if you dare. It’s <span class="math">≫ 10<sup>80</sup> ≈</span> # of atoms in observable universe.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b25" lang="zh-Hans">中文</a></div>
+<div class="row k-p" id="b26"><p class="cell">This bound is tight—there exists a sequence of operations that takes <span class="math">Ω(m α(n))</span> time.</p><a class="pair" href="../zh/clrs-sup-1-l-19-4.html#b26" lang="zh-Hans">中文</a></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="clrs-sup-1-l-19-3.html" rel="prev"><small>← Previous</small>Linked list representation</a><a href="clrs-sup-1-l-20-1.html" rel="next"><small>Next →</small>Graph representation</a></nav>
+<footer><a href="../index.html#clrs-sup-1-l-19-4">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

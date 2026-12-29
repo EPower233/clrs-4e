@@ -2,6 +2,8 @@
 
 Source page 377 · [中文](../zh/clrs-sup-3-s-25-3-2.md) · [目录](../目录.md)
 
+[Question](clrs-25-3.md#b96)
+
 <a id="b0"></a>
 
 We’ll show something much stronger: that in a general undirected graph (i.e., not necessarily bipartite), any maximal matching (not necessarily the greedy matching) is at least half the size of a maximum matching.

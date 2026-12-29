@@ -2,6 +2,8 @@
 
 Source pages 235–236 · [中文](../zh/clrs-sup-2-s-10-3-4.md) · [目录](../目录.md)
 
+[Question](clrs-10-3.md#b21)
+
 <a id="b0"></a>
 
 The initial call is at T.root.

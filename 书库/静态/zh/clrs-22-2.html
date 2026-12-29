@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>22.2 有向无环图中的单源最短路径 · 算法导论（第 4 版）</title>
+<link rel="alternate" hreflang="en" href="../en/clrs-22-2.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#clrs-22-2"><span class="book" aria-hidden="true"></span>算法导论<span class="edition">第 4 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#clrs-22-2">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/clrs-22-2.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 22 章 · 单源最短路径</h2><a href="clrs-22.html">22 单源最短路径</a>
+<a href="clrs-22-1.html">22.1 Bellman–Ford 算法</a>
+<a href="clrs-22-2.html" aria-current="page">22.2 有向无环图中的单源最短路径</a>
+<a href="clrs-22-3.html">22.3 Dijkstra 算法</a>
+<a href="clrs-22-4.html">22.4 差分约束与最短路径</a>
+<a href="clrs-22-5.html">22.5 最短路径性质的证明</a>
+<a href="clrs-22-problems.html">思考题</a>
+<a href="clrs-22-notes.html">本章注记</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b13">练习</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/clrs-22-2">← 返回交互阅读版</a>
+<div class="meta">第 22 章 · 单源最短路径 · 原版第 800–804 页</div>
+<h1>22.2 有向无环图中的单源最短路径</h1>
+<nav class="resources" aria-label="配套资料"><a href="clrs-sup-1-l-22-3.html#b0" title="有向无环图中的单源最短路径">讲义</a><a href="clrs-sup-2-l-22-3.html#b0" title="有向无环图中的单源最短路径">手册</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">本节对带权有向图再加一条限制，即图中无环。也就是说，我们研究的是带权有向无环图。在有向无环图中，最短路径总是有明确定义的，因为即使存在负权边，也不可能出现负权环。我们将看到，若按照带权有向无环图 <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span> 的顶点的拓扑排序对边进行松弛，就只需 <span class="math">Θ(<em>V</em> + <em>E</em>)</span> 时间便能计算出单源最短路径。</p><a class="pair" href="../en/clrs-22-2.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">算法首先对有向无环图做拓扑排序（见<a href="clrs-20-4.html">第 20.4 节</a>），从而为顶点确定一个线性序。若图中存在一条从顶点 <span class="math"><em>u</em></span> 到顶点 <span class="math"><em>v</em></span> 的路径，那么在拓扑排序中 <span class="math"><em>u</em></span> 位于 <span class="math"><em>v</em></span> 之前。过程 DAG-SHORTEST-PATHS 只按拓扑排序的顺序遍历一趟顶点。处理每个顶点时，对从该顶点出发的每条边都进行松弛。<a href="#b11">图 22.5</a> 展示了该算法的执行过程。</p><a class="pair" href="../en/clrs-22-2.html#b1" lang="en">English</a></div>
+<div class="row k-code" id="b2"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line"><span class="code-indent"><span></span></span><span class="statement">DAG-SHORTEST-PATHS(<em>G</em>, <em>w</em>, <em>s</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">1</span><span>  </span></span><span class="statement">topologically sort the vertices of <em>G</em></span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">2</span><span>  </span></span><span class="statement">INITIALIZE-SINGLE-SOURCE(<em>G</em>, <em>s</em>)</span></span>
+<span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">3</span><span>  </span></span><span class="statement"><strong>for</strong> each vertex <em>u</em> ∈ <em>G.V</em>, taken in topologically sorted order</span></span>
+<span class="code-line numbered" style="--indent:min(6ch,16%)"><span class="code-indent"><span class="ln">4</span><span>      </span></span><span class="statement"><strong>for</strong> each vertex <em>v</em> in <em>G.Adj</em>[<em>u</em>]</span></span>
+<span class="code-line numbered" style="--indent:min(10ch,26.667%)"><span class="code-indent"><span class="ln">5</span><span>          </span></span><span class="statement">RELAX(<em>u</em>, <em>v</em>, <em>w</em>)</span></span></code></pre><a class="pair" href="../en/clrs-22-2.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">下面分析这个算法的运行时间。如<a href="clrs-20-4.html">第 20.4 节</a>所示，第 1 行的拓扑排序需要 <span class="math">Θ(<em>V</em> + <em>E</em>)</span> 时间。第 2 行调用 INITIALIZE-SINGLE-SOURCE 需要 <span class="math">Θ(<em>V</em>)</span> 时间。第 3～5 行的 <strong>for</strong> 循环对每个顶点迭代一次。总的来看，第 4～5 行的 <strong>for</strong> 循环对每条边恰好松弛一次。（这里使用了聚合分析。）由于内层 <strong>for</strong> 循环的每次迭代需要 <span class="math">Θ(1)</span> 时间，总运行时间为 <span class="math">Θ(<em>V</em> + <em>E</em>)</span>，与图的邻接表表示的规模成线性关系。</p><a class="pair" href="../en/clrs-22-2.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">下面的定理表明，DAG-SHORTEST-PATHS 过程能正确地计算最短路径。</p><a class="pair" href="../en/clrs-22-2.html#b4" lang="en">English</a></div>
+<div class="row k-theorem" id="b5" data-a="theorem-22-5"><div class="cell">定理 22.5</div><a class="pair" href="../en/clrs-22-2.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">若带权有向图 <span class="math"><em>G</em> = (<em>V</em>, <em>E</em>)</span> 的源顶点为 <span class="math"><em>s</em></span> 且图中无环，则 DAG-SHORTEST-PATHS 过程终止时，对所有顶点 <span class="math"><em>v</em> ∈ <em>V</em></span> 都有 <span class="math"><em>v</em></span>.<span class="math"><em>d</em> = δ(<em>s</em>, <em>v</em>)</span>，并且前驱子图 <span class="math"><em>G</em><sub>π</sub></span> 是一棵最短路径树。</p><a class="pair" href="../en/clrs-22-2.html#b6" lang="en">English</a></div>
+<div class="row k-proof" id="b7"><div class="cell">证明　首先证明，过程终止时，对所有顶点 <span class="math"><em>v</em> ∈ <em>V</em></span> 都有 <span class="math"><em>v</em></span>.<span class="math"><em>d</em> = δ(<em>s</em>, <em>v</em>)</span>。若从 <span class="math"><em>s</em></span> 不可达 <span class="math"><em>v</em></span>，则由无路径性质可知 <span class="math"><em>v</em></span>.<span class="math"><em>d</em> = δ(<em>s</em>, <em>v</em>) = 1</span>。现在，假设从 <span class="math"><em>s</em></span> 可达 <span class="math"><em>v</em></span>，因而存在一条最短路径 <span class="math"><em>p</em> = 〈<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>k</em></sub>〉</span>，其中 <span class="math"><em>v</em><sub>0</sub> = <em>s</em></span> 且 <span class="math"><em>v</em><sub><em>k</em></sub> = <em>v</em></span>。由于 DAG-SHORTEST-PATHS 按拓扑序处理顶点，因此它按 <span class="math">(<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>), (<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>)</span>，…，<span class="math">(<em>v</em><sub><em>k</em>−1</sub>, <em>v</em><sub><em>k</em></sub>)</span> 的次序松弛 <span class="math"><em>p</em></span> 上的各条边。由路径松弛性质可知，过程终止时，对 <span class="math"><em>i</em> = 0, 1</span>，…，<span class="math"><em>k</em></span> 都有 <span class="math"><em>v</em><sub><em>i</em></sub></span>.<span class="math"><em>d</em> = δ(<em>s</em>, <em>v</em><sub><em>i</em></sub>)</span>。最后，根据前驱子图性质，<span class="math"><em>G</em><sub>π</sub></span> 是一棵最短路径树。▪</div><a class="pair" href="../en/clrs-22-2.html#b7" lang="en">English</a><aside class="note" lang="zh-Hans"><strong>校注</strong>　原页将不可达时的距离写成 1。同章的无路径性质规定这个距离为 ∞。</aside></div>
+<div class="row k-p" id="b8"><p class="cell">这种算法的一个实用场合是在 PERT 图<a href="clrs-22-notes.html#b6"><sup>2</sup></a>分析中确定关键路径。一项工程由若干任务组成。每项任务都需要一定的时间，有些任务必须完成后才能开始其他任务。例如，如果工程是建造一栋房屋，那么必须先打好地基才能开始搭建外墙框架，外墙框架完成后才能开始修建屋顶。有些任务必须等到多项其他任务完成后才能开始，例如在墙体框架上安装石膏板之前，必须先完成电气系统和给排水管道的安装。可以用有向无环图为各项任务及其依赖关系建模。边表示任务，边的权重表示完成该任务所需的时间。顶点表示“里程碑”，当进入该顶点的边所代表的所有任务都完成时，就达到了这个里程碑。如果边 <span class="math">(<em>u</em>, <em>v</em>)</span> 进入顶点 <span class="math"><em>v</em></span>，而边 <span class="math">(<em>v</em>, <em>x</em>)</span> 离开 <span class="math"><em>v</em></span>，那么任务 <span class="math">(<em>u</em>, <em>v</em>)</span> 必须在任务 <span class="math">(<em>v</em>, <em>x</em>)</span> 开始之前完成。这个有向无环图中的一条路径表示必须按特定顺序执行的一系列任务。关键路径是这个有向无环图中的一条最长路径，对应于执行各种任务序列所需时间中的最大值。 因此，即使尽可能多地并行执行任务，关键路径的权重仍然给出了完成所有任务所需总时间的一个下界。可以用以下两种方法之一找出关键路径：</p><a class="pair" href="../en/clrs-22-2.html#b8" lang="en">English</a></div>
+<div class="row k-li" id="b9"><div class="cell">• 将各条边的权重取相反数，再运行 DAG-SHORTEST-PATHS；或者</div><a class="pair" href="../en/clrs-22-2.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell">• 运行 DAG-SHORTEST-PATHS，但先将 INITIALIZE-SINGLE-SOURCE 第 2 行中的“<span class="math">∞</span>”替换为“<span class="math">−∞</span>”，并将 RELAX 过程中的“<span class="math">&gt;</span>”替换为“<span class="math">&lt;</span>”。</div><a class="pair" href="../en/clrs-22-2.html#b10" lang="en">English</a></div>
+<div class="row k-figure" id="b11" data-a="fig-22-5"><figure class="cell"><a class="plate" href="../../assets/credA/i12338.svg"><img src="../../assets/credA/i12338.svg" class="natural diagram vector-art" alt="Figure 22.5 The execution of the algorithm for shortest paths in a directed acyclic gra…" width="1585" height="1437" style="width:45.000em;max-width:100%;height:auto;aspect-ratio:1585.0 / 1437.0" decoding="async" loading="lazy"></a></figure><a class="pair" href="../en/clrs-22-2.html#b11" lang="en">English</a></div>
+<div class="row k-caption" id="b12"><div class="cell"><strong><a href="#b11">图 22.5</a></strong> 求解有向无环图最短路径问题的算法的执行过程。顶点从左到右按拓扑序排列。源顶点为 <span class="math"><em>s</em></span>。顶点内部标有 <span class="math"><em>d</em></span> 值，蓝色边表示 <span class="math">π</span> 值。(a) 第 3～5 行的 <strong>for</strong> 循环第一次迭代之前的情形。(b)～(g) 第 3～5 行的 <strong>for</strong> 循环每次迭代之后的情形。蓝色顶点的所有出边都已被松弛。橙色突出显示的顶点是该次迭代中用作 <span class="math"><em>u</em></span> 的顶点。每条橙色突出显示的边在该次迭代中被松弛时都使某个 <span class="math"><em>d</em></span> 值发生了变化。图 (g) 给出的值是最终值。</div><a class="pair" href="../en/clrs-22-2.html#b12" lang="en">English</a></div>
+<div class="row k-h3" id="b13"><h3 class="cell">练习</h3><a class="pair" href="../en/clrs-22-2.html#b13" lang="en">English</a></div>
+<div class="row k-exercise" id="b14" data-a="ex-22-2-1"><div class="cell"><strong>22.2-1</strong> 以顶点 <span class="math"><em>r</em></span> 为源，给出在<a href="#b11">图 22.5</a> 的有向无环图上运行 DAG-SHORTEST-PATHS 的结果。</div><a class="pair" href="../en/clrs-22-2.html#b14" lang="en">English</a></div>
+<div class="row k-exercise" id="b15" data-a="ex-22-2-2"><div class="cell"><strong>22.2-2</strong> 假设将 DAG-SHORTEST-PATHS 的第 3 行改为</div><a class="pair" href="../en/clrs-22-2.html#b15" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-22-2-2.html#b0" title="练习 22.2-2 解答">答案</a><a href="clrs-sup-2-s-22-2-2.html#b0" title="练习 22.2-2 解答">手册</a></nav></div>
+<div class="row k-code" id="b16"><pre class="cell" tabindex="0" role="region" aria-label="代码"><code><span class="code-line numbered" style="--indent:min(2ch,5.333%)"><span class="code-indent"><span class="ln">3</span><span>  </span></span><span class="statement"><strong>for</strong> the first |<em>V</em>| − 1 vertices, taken in topologically sorted order</span></span></code></pre><a class="pair" href="../en/clrs-22-2.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">证明该过程仍然正确。</p><a class="pair" href="../en/clrs-22-2.html#b17" lang="en">English</a></div>
+<div class="row k-exercise" id="b18" data-a="ex-22-2-3"><div class="cell"><strong>22.2-3</strong> PERT 图的另一种表示方法更像第 574 页<a href="clrs-20-4.html#b8">图 20.7</a> 中的有向无环图。顶点代表任务，边代表先后次序的约束，即边 <span class="math">(<em>u</em>, <em>v</em>)</span> 表示必须先执行任务 <span class="math"><em>u</em></span>，才能执行任务 <span class="math"><em>v</em></span>。此时权重赋给顶点，边没有权重。修改 DAG-SHORTEST-PATHS 过程，使其能在线性时间内找出顶点带权的有向无环图中的一条最长路径。</div><a class="pair" href="../en/clrs-22-2.html#b18" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-22-2-3.html#b0" title="练习 22.2-3 解答">答案</a><a href="clrs-sup-2-s-22-2-3.html#b0" title="练习 22.2-3 解答">手册</a></nav></div>
+<div class="row k-exercise" id="b19" data-a="ex-22-2-4"><div class="cell">★ 22.2-4 给出一个高效算法，统计有向无环图中路径的总数。计数时应包括所有顶点对之间的所有路径以及所有含 0 条边的路径。分析你的算法。</div><a class="pair" href="../en/clrs-22-2.html#b19" lang="en">English</a><nav class="resources" aria-label="配套资料"><a href="clrs-sup-3-s-22-2-4.html#b0" title="练习 22.2-4 解答">答案</a><a href="clrs-sup-2-s-22-2-4.html#b0" title="练习 22.2-4 解答">手册</a></nav></div></div>
+<p class="legend" lang="zh-Hans">参校 · 中文第 3 版 · 24.2 有向无环图中的单源最短路径问题 · 第 395 页</p></article>
+<nav class="pager" aria-label="相邻章节"><a href="clrs-22-1.html" rel="prev"><small>← 上一节</small>22.1 Bellman–Ford 算法</a><a href="clrs-22-3.html" rel="next"><small>下一节 →</small>22.3 Dijkstra 算法</a></nav>
+<footer><a href="../index.html#clrs-22-2">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

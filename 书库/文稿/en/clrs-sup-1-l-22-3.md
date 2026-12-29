@@ -2,6 +2,8 @@
 
 Source page 244 · [中文](../zh/clrs-sup-1-l-22-3.md) · [目录](../目录.md)
 
+[Textbook](clrs-22-2.md#b0)
+
 <a id="b0"></a>
 
 Since a dag, we’re guaranteed no negative-weight cycles.

@@ -2,6 +2,8 @@
 
 原版第 70–72 页 · [English](../en/clrs-sup-3-s-5-2.md) · [目录](../目录.md)
 
+[原题](clrs-5-problems.md#b7)
+
 <a id="b0"></a>
 
 a. `RANDOM-SEARCH` 的伪代码如下。

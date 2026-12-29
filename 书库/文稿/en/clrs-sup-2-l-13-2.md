@@ -2,6 +2,8 @@
 
 Source pages 293–295 · [中文](../zh/clrs-sup-2-l-13-2.md) · [目录](../目录.md)
 
+[Textbook](clrs-13-1.md#b0)
+
 <a id="b0"></a>
 
 A <strong><em>red-black tree</em></strong> is a binary search tree + 1 bit per node: an attribute <em>color</em>, which is either red or black.

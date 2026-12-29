@@ -2,6 +2,8 @@
 
 Source pages 641–644 · [中文](../zh/clrs-17-2.md) · [目录](../目录.md)
 
+[Lecture notes](clrs-sup-1-l-17-3.md#b0) · [Manual](clrs-sup-2-l-17-3.md#b0)
+
 参校 · 中文第 3 版 · 14.2 如何扩张数据结构 · 第 210 页
 
 <a id="b0"></a>
@@ -92,16 +94,16 @@ On the other hand, when an update after a rotation requires a traversal all the 
 
 <strong>17.2-1</strong> Show, by adding pointers to the nodes, how to support each of the dynamic-set queries MINIMUM, MAXIMUM, SUCCESSOR, and PREDECESSOR in <em>O</em>(1) worst-case time on an augmented order-statistic tree. The asymptotic performance of other operations on order-statistic trees should not be affected.
 
-[答案](clrs-sup-3-s-17-2-1.md#b0) · [手册](clrs-sup-2-s-17-2-1.md#b0)
+[Solution](clrs-sup-3-s-17-2-1.md#b0) · [Manual](clrs-sup-2-s-17-2-1.md#b0)
 
 <a id="b22"></a>
 
 <strong>17.2-2</strong> Can you maintain the black-heights of nodes in a red-black tree as attributes in the nodes of the tree without affecting the asymptotic performance of any of the red-black tree operations? Show how, or argue why not. How about maintaining the depths of nodes?
 
-[答案](clrs-sup-3-s-17-2-2.md#b0) · [手册](clrs-sup-2-s-17-2-2.md#b0)
+[Solution](clrs-sup-3-s-17-2-2.md#b0) · [Manual](clrs-sup-2-s-17-2-2.md#b0)
 
 <a id="b23"></a>
 
 <strong>17.2-3</strong> Let ⊗ be an associative binary operator, and let <em>a</em> be an attribute maintained in each node of a red-black tree. Suppose that you want to include in each node <em>x</em> an additional attribute <em>f</em> such that <em>x</em>.<em>f</em> = <em>x</em><sub>1</sub>.<em>a</em> ⊗ <em>x</em><sub>2</sub>.<em>a</em> ⊗ … ⊗ <em>x</em><sub><em>m</em></sub>.<em>a</em>, where <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, … , <em>x</em><sub><em>m</em></sub> is the inorder listing of nodes in the subtree rooted at <em>x</em>. Show how to update the <em>f</em> attributes in <em>O</em>(1) time after a rotation. Modify your argument slightly to apply it to the <em>size</em> attributes in order-statistic trees.
 
-[答案](clrs-sup-3-s-17-2-3.md#b0) · [手册](clrs-sup-2-s-17-2-3.md#b0)
+[Solution](clrs-sup-3-s-17-2-3.md#b0) · [Manual](clrs-sup-2-s-17-2-3.md#b0)

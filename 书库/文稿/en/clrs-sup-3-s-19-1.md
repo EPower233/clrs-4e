@@ -2,6 +2,8 @@
 
 Source pages 272–273 · [中文](../zh/clrs-sup-3-s-19-1.md) · [目录](../目录.md)
 
+[Question](clrs-19-problems.md#b0)
+
 <a id="b0"></a>
 
 <strong><em>a.</em></strong> For the input sequence

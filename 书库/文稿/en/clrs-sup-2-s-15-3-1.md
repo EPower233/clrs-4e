@@ -2,6 +2,8 @@
 
 Source page 406 · [中文](../zh/clrs-sup-2-s-15-3-1.md) · [目录](../目录.md)
 
+[Question](clrs-15-3.md#b60)
+
 <a id="b0"></a>
 
 We are given that x.freq ≤ y.freq are the two lowest frequencies in order, and that a.freq ≤ b.freq. Now,

@@ -2,6 +2,8 @@
 
 Source pages 77–78 · [中文](../zh/clrs-sup-1-l-7-4.md) · [目录](../目录.md)
 
+[Textbook](clrs-7-3.md#b0)
+
 <a id="b0"></a>
 
 - We have assumed that all input permutations are equally likely.

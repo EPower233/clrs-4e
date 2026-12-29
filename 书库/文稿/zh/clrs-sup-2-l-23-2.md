@@ -2,6 +2,8 @@
 
 原版第 578–581 页 · [English](../en/clrs-sup-2-l-23-2.md) · [目录](../目录.md)
 
+[教材](clrs-23-1.md#b0)
+
 <a id="b0"></a>
 
 假设 G 以权重邻接矩阵 W = (w<sub>ij</sub>) 给出，顶点编号从 1 到 n。
@@ -132,7 +134,7 @@ EXTEND-SHORTEST-PATHS(L^{(r −1)}, W, L^{(r)}, n)
   for i = 1 to n
     for j = 1 to n
       for k = 1 to n
-        
+        l_{ij}^{(r)}=\min\left\{l_{ij}^{(r)},l_{ik}^{(r-1)}+w_{kj}\right\}
 ```
 
 <a id="b27"></a>

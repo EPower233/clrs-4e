@@ -2,6 +2,8 @@
 
 Source page 88 · [中文](../zh/clrs-sup-3-s-7-1-2.md) · [目录](../目录.md)
 
+[Question](clrs-7-1.md#b28)
+
 <a id="b0"></a>
 
 If all the elements in subarray A\[p: r\] have the same value, then the test in line 4 of `PARTITION` evaluates to true every time. When the <strong>for</strong> loop of lines 3–6 terminates, all elements other than the pivot will be in the subarray A\[p: i\], where i = r − 1. Line 7 leaves the pivot in A\[r\], and line 8 returns r as the pivot index. The result is unbalanced partitioning.

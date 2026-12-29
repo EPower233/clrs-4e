@@ -2,6 +2,8 @@
 
 原版第 369–371 页 · [English](../en/clrs-11-1.md) · [目录](../目录.md)
 
+[讲义](clrs-sup-1-l-11-2.md#b0) · [手册](clrs-sup-2-l-11-2.md#b0)
+
 参校 · 中文第 3 版 · 11.1 直接寻址表 · 第 156 页
 
 <a id="b0"></a>
@@ -22,7 +24,7 @@
 
 <a id="b4"></a>
 
-![Figure 11.1 How to implement a dynamic set by a direct-address table T. Each key in the](../../assets/clrs/i6413.jpg)
+![图 11.1 · 直接寻址表](../../assets/art4/i6413-zh.svg)
 
 <a id="b5"></a>
 

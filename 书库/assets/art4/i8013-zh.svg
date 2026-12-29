@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="379" viewBox="0 0 612 379" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">CUT-ROD(p, 4) 的递归树</title>
+<desc id="desc">每个规模为 s 的结点从左到右有规模为 s − 1 到 0 的孩子，共 16 个结点、8 个叶结点。</desc>
+<style>svg{--ink:#172c42;--sub:#415976;--minor:#5a748e;--edge:#567087;--paper:#fff;--panel:#f2f6fa;--blue:#12629c;--azure:#cde5fa;--mint:#d7efe9;--teal:#08796c;--rose:#f9dcd4;--rust:#ab412b;--lemon:#fff1c6;--purple:#574caa;--lilac:#e5e2fc;--gray:#dee5eb;--shade:#d7dde4;--gold:#905804}
+@media(prefers-color-scheme:dark){svg{--ink:#e2edf4;--sub:#c3d3df;--minor:#afc1d1;--edge:#8da9be;--paper:#1c1d21;--panel:#252c36;--blue:#81c1fa;--azure:#224666;--mint:#144942;--teal:#73dfc7;--rose:#512f33;--rust:#ffad99;--lemon:#4b3e1c;--purple:#bab6ff;--lilac:#3b3b65;--gray:#38434f;--shade:#465261;--gold:#f6cd85}}
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}text.math{font-family:"Cambria Math",Georgia,serif;font-style:italic}text.mono{white-space:pre;font-family:Consolas,"SFMono-Regular",monospace}</style>
+<path d="M326.81 50.31L201.19 107.69" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353.75 59.98L372.25 98.02" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362.91 50.9L476.09 107.1" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M364 48.25L551 109.75" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.04 128.05L100.96 177.95" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188.7 135.17L199.3 170.83" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.02 127.97L265.98 178.03" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74.95 207.29L52.05 246.71" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M93.55 208.08L111.45 245.92" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 284L42 318" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M205 210L205 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M372.25 133.98L353.75 172.02" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390.32 133.69L410.68 172.31" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M345 210L345 244" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 136L494 170" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="345" cy="42" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="345" y="48.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">4</text>
+<circle cx="183" cy="116" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="183" y="122.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">3</text>
+<circle cx="381" cy="116" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="381" y="122.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">2</text>
+<circle cx="494" cy="116" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="494" y="122.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<circle cx="570" cy="116" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="570" y="122.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="85" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="85" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">2</text>
+<circle cx="205" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="205" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<circle cx="282" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="282" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="345" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="345" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<circle cx="420" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="420" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="494" cy="190" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="494" y="196.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="42" cy="264" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="42" y="270.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">1</text>
+<circle cx="120" cy="264" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="120" y="270.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="205" cy="264" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="205" y="270.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="345" cy="264" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="345" y="270.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+<circle cx="42" cy="338" r="20" fill="var(--lemon)" stroke="var(--gold)" stroke-width="1.7"/>
+<text x="42" y="344.46" text-anchor="middle" font-size="19" font-weight="550" fill="var(--ink)">0</text>
+</svg>
