@@ -12,6 +12,9 @@ const repo=path.resolve(__dirname,'../..'),prefix='/clrs-4e/'
 const gh='https://github.com/EPower233/clrs-4e'
 const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml',
  '.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.png':'image/png','.woff2':'font/woff2','.woff':'font/woff','.ttf':'font/ttf'}
+// Only the selected test asset is delayed and cacheable. Intercepting
+// requests through Playwright would disable the actual browser cache.
+const delayedPlates=new Map()
 const server=http.createServer((req,res)=>{
  const fail=()=>{res.writeHead(404);res.end()}
  let name
@@ -20,12 +23,85 @@ const server=http.createServer((req,res)=>{
  name=name.slice(prefix.length)||'index.html'
  const file=path.resolve(repo,name),type=mime[path.extname(file)]
  if(!type||!file.startsWith(repo+path.sep)||!(name.startsWith('书库/')||/^[^/\\]+\.html$/.test(name)))return fail()
- fs.readFile(file,(err,body)=>{
+ fs.readFile(file,async(err,body)=>{
   if(err)return fail()
-  res.writeHead(200,{'Content-Type':type+(type.startsWith('text/')?'; charset=utf-8':''),'Cache-Control':'no-store'})
+  const delayed=delayedPlates.get(name)
+  if(delayed){
+   delayed.requests++
+   await delayed.ready
+   if(res.destroyed)return
+  }
+  res.writeHead(200,{'Content-Type':type+(type.startsWith('text/')?'; charset=utf-8':''),'Cache-Control':delayed?'private, max-age=120':'no-store'})
   res.end(body)
  })
 })
+async function verifyResponsivePlates(browser,open){
+ for(const [section,row,stem,last,width,other] of [
+  ['clrs-2-3',19,'i1698','h',390,1440],
+  ['clrs-2-3',19,'i1698','h',1440,390],
+  ['clrs-2-1',12,'i1622','f',600,601]
+ ]){
+  const size=w=>({width:w,height:870})
+  const file=w=>stem+(w<=600?'-narrow':'')+'.svg'
+  const context=await browser.newContext({viewport:size(width),locale:'zh-CN',reducedMotion:'reduce'})
+  let release
+  const delayed={requests:0,ready:new Promise(r=>release=r)}
+  const name='书库/assets/merge-redraw/'+file(width)
+  delayedPlates.set(name,delayed)
+  try{
+   const page=await open(context,'#read/'+section+'/'+row)
+   const source=page.locator('#b'+row+' picture img')
+   const steps=page.locator('#media .plate-steps button')
+   const selected=()=>page.locator('#viewer-img').evaluate(el=>new URL(el.src).pathname.split('/').pop())
+   const decoded=async expected=>{
+    const image=page.locator('#viewer-img[src$="'+expected+'"]')
+    await image.evaluate(el=>el.decode())
+    await image.waitFor()
+    assert.equal(await image.evaluate(el=>el.naturalWidth>0&&el.complete),true)
+   }
+   await source.click()
+   const original=await source.evaluate(el=>({complete:el.complete,current:el.currentSrc.split('/').pop()}))
+   const opened=await selected()
+   await steps.nth(1).click()
+   await decoded(stem+'-a.svg')
+   await steps.nth(1).press('End')
+   await decoded(stem+'-'+last+'.svg')
+   assert(delayed.requests>0&&!original.complete,'Expected an outstanding picture request')
+   await steps.last().press('Home')
+   const restored=await selected()
+   console.log('Delayed plate',width,stem,original,'open',opened,'Home',restored)
+   assert.equal(restored,file(width))
+   assert.equal(opened,file(width))
+   release()
+   await source.evaluate(el=>el.decode())
+   await decoded(file(width))
+
+   // Reopen from cache, then change orientation with a panel selected.
+   const before=delayed.requests
+   await page.keyboard.press('Escape')
+   await source.click()
+   await decoded(file(width))
+   await steps.last().click()
+   await decoded(stem+'-'+last+'.svg')
+   await steps.last().press('Home')
+   await decoded(file(width))
+   assert.equal(delayed.requests,before,'A warm overview should reuse the cached response')
+   await steps.last().click()
+   await decoded(stem+'-'+last+'.svg')
+   await page.setViewportSize(size(other))
+   await decoded(stem+'-'+last+'.svg')
+   await steps.last().press('Home')
+   await decoded(file(other))
+   await page.setViewportSize(size(width))
+   await decoded(file(width))
+   console.log('Cached plate and resize',width,'→',other,'→',width,'OK')
+  }finally{
+   release()
+   delayedPlates.delete(name)
+   await context.close()
+  }
+ }
+}
 async function run(){
  let base
  if(mode==='file')base=pathToFileURL(path.join(repo,'双语书架.html')).href
@@ -56,6 +132,8 @@ async function run(){
  })
  try{
   console.log(engine,browser.version(),mode)
+  if(mode==='local'&&!process.argv.includes('--state-only'))await verifyResponsivePlates(browser,open)
+  if(process.argv.includes('--steps-only')){assert.equal(mode,'local');assert.deepEqual(failures,[]);return}
   if(mode==='local')await require('./reader-state.cjs')({browser,base,open,visible,measure,engine})
   if(process.argv.includes('--state-only')){assert.deepEqual(failures,[]);return}
   for(const width of [1440,390]){
@@ -149,7 +227,7 @@ async function run(){
    await steps.nth(1).press('End')
    await stepImage('i1698-h.svg')
    await steps.last().press('Home')
-   await stepImage(width<600?'i1698-narrow.svg':'i1698.svg')
+   await stepImage(width<=600?'i1698-narrow.svg':'i1698.svg')
    await p.keyboard.press('Escape')
    await p.goBack()
    await visible(p,'#flow[data-section=clrs-2-1]')

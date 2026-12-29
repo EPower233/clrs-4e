@@ -1873,6 +1873,21 @@ function wheelScale(e){
  const delta=e.deltaY*(e.deltaMode?16:1)
  return Math.exp(-Math.max(-250,Math.min(250,delta))/500)
 }
+// currentSrc can be empty during the first download or still refer to the
+// previous layout after a rotation. The book's responsive plates use one
+// SVG per media query. Leave format and density selection to the browser.
+function plateSource(image){
+ const picture=image.parentElement
+ if(picture?.localName!=='picture')return image.currentSrc||image.src
+ for(const source of picture.querySelectorAll('source[srcset]')){
+  if(source.media&&!matchMedia(source.media).matches)continue
+  const src=source.srcset.trim()
+  if(!src)continue
+  if(source.type||/[\s,]/.test(src))return image.currentSrc||image.src
+  return new URL(src,image.baseURI).href
+ }
+ return image.src
+}
 function stepButtons(t){
  const steps=diagramSteps(t.outerHTML)
  if(!steps.length)return
@@ -1880,7 +1895,7 @@ function stepButtons(t){
  set.className='plate-steps'
  set.setAttribute('role','group')
  set.setAttribute('aria-label',english?'Individual panels':'分步图')
- const options=[['',t.currentSrc||t.src],...steps]
+ const options=[[''],...steps]
  for(const [i,[letter,src]] of options.entries()){
   const label=letter?'('+letter+')':english?'All':'总览'
   const button=document.createElement('button')
@@ -1892,8 +1907,9 @@ function stepButtons(t){
   button.onclick=()=>{
    if(button.getAttribute('aria-pressed')==='true')return
    for(const item of set.children)item.setAttribute('aria-pressed',String(item===button))
-   const alt=letter?label+' · '+t.alt:t.alt
-   media.zoom.swap({src,alt},true)
+   // Resolve the overview at selection time, even if a panel was open
+   // while the viewport changed.
+   media.zoom.swap(letter?{src,alt:label+' · '+t.alt}:t,true)
   }
   button.onkeydown=e=>{
    if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return
@@ -1909,7 +1925,7 @@ function stepButtons(t){
 function largeImage(t){
  media.dataset.trace=''
  media.className='lightbox';media.dataset.doc='';media.dataset.page=t.closest('.row')?.dataset.p||''
- const src=t.currentSrc||t.src
+ const src=plateSource(t)
  const controls=t.closest('figure.cell')?.previousElementSibling
  const language=controls?.matches('.figure-language')?controls.cloneNode(true):null
  const alt=t.getAttribute('alt')||'插图'
@@ -1936,7 +1952,7 @@ function largeImage(t){
   },{once:true})
   media.showModal()
  }
- installZoom(false)
+ installZoom(false,t)
  by('viewer-img').classList.toggle('paper',t.classList.contains('paper'))
  by('viewer-img').src=src
  $('[data-act="hide-media"]',media).focus({preventScroll:true})
@@ -1958,7 +1974,7 @@ function locateGap(focus=false){
  Object.assign(mark.style,{left:left+'px',top:top+'px',width:width+'px',height:height+'px'})
  if(focus)wrap.scrollTo(left+width/2-wrap.clientWidth/2,top+height/2-wrap.clientHeight/2)
 }
-function installZoom(isPage){
+function installZoom(isPage,activeImage){
  const img=by('viewer-img'),pane=img.parentElement
  const widthButton=$('.media-width',media),detailButton=$('.media-detail',media),error=$('[role="alert"]',pane)
  const controls=scaleControls(.5,16)
@@ -2021,10 +2037,14 @@ function installZoom(isPage){
   img.hidden=false
   img.style.visibility='hidden'
   full=0
-  img.src=next.currentSrc||next.src
+  activeImage=next
+  img.src=plateSource(next)
  }
  media.zoom={change:dir=>dir?zoom(dir>0?1.25:.8):fit(),wide:()=>fit('wide'),detail,swap}
- media.refit=measure
+ media.refit=()=>{
+  if(activeImage?.parentElement?.localName==='picture'&&img.src!==plateSource(activeImage))swap(activeImage,true)
+  else measure()
+ }
  if(widthButton)widthButton.onclick=media.zoom.wide
  if(detailButton)detailButton.onclick=()=>detail()
  img.style.visibility='hidden'
