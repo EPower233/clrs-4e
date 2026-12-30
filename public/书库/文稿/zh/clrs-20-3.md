@@ -63,16 +63,16 @@ DFS(G)
 
 ```
 DFS-VISIT(G, u)
- 1  time = time + 1   // white vertex u has just been discovered
+ 1  time = time + 1   // 刚刚发现白色顶点 u
  2  u.d = time
  3  u.color = GRAY
- 4  for each vertex v in G.Adj[u]   // explore each edge (u, v)
+ 4  for each vertex v in G.Adj[u]   // 探索每条边 (u, v)
  5      if v.color == WHITE
  6          v.π = u
  7          DFS-VISIT(G, v)
  8  time = time + 1
  9  u.f = time
-10  u.color = BLACK   // blacken u; it is finished
+10  u.color = BLACK   // 将 u 染成黑色，对它的访问已结束
 ```
 
 <a id="b11"></a>

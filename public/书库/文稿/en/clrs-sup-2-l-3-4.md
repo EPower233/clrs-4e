@@ -28,7 +28,7 @@ Source pages 52–54 · [中文](../zh/clrs-sup-2-l-3-4.md) · [目录](../目�
 
 <a id="b5"></a>
 
-- f(n) is <strong><em>strictly decreasing</em></strong> if m &gt; n ⇒ f(m) &gt; f(n).
+- f(n) is <strong><em>strictly decreasing</em></strong> if m &gt; n ⇒ f(m) &lt; f(n).
 
 > 校注　严格递减要求自变量增大时函数值严格减小。这里应为 m &gt; n ⇒ f(m) &lt; f(n)，原页后件误印为大于号。
 

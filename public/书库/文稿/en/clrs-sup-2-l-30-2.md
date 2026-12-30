@@ -90,7 +90,7 @@ $$
 
 <a id="b20"></a>
 
-The matrix on the left is the <strong><em>Vandermonde matrix</em></strong>, denoted V(x<sub>0</sub>, x<sub>1</sub>, …, x<sub>n−1</sub>), and its determinant is well defined. \[The formula for the determinant appears in the textbook. We don’t need the formula for the determinant, just that there is one.\] Because the Vandermonde matrix has a determinant, it is invertible. Thus, given the vector y = (y<sub>0</sub>, y<sub>1</sub>, …, y<sub>n−1</sub>), the coefficients a = (a<sub>0</sub>, a<sub>1</sub>, …, a<sub>n−1</sub>) are given by a = V(x<sub>0</sub>, x<sub>1</sub>, …, x<sub>n−1</sub>)<sup>−1</sup>y. ∎
+The matrix on the left is the <strong><em>Vandermonde matrix</em></strong>, denoted V(x<sub>0</sub>, x<sub>1</sub>, …, x<sub>n−1</sub>), and its determinant is nonzero because the interpolation points are distinct. \[The formula for the determinant appears in the textbook. We don’t need the formula for the determinant, just that it is nonzero.\] Because the Vandermonde matrix has a nonzero determinant, it is invertible. Thus, given the vector y = (y<sub>0</sub>, y<sub>1</sub>, …, y<sub>n−1</sub>), the coefficients a = (a<sub>0</sub>, a<sub>1</sub>, …, a<sub>n−1</sub>) are given by a = V(x<sub>0</sub>, x<sub>1</sub>, …, x<sub>n−1</sub>)<sup>−1</sup>y. ∎
 
 > 校注　方阵可逆的条件是行列式非零。这里各插值点互异，范德蒙德行列式是各对插值点之差的乘积，因而非零。原页只说明行列式存在，理由不充分。
 

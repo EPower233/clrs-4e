@@ -86,7 +86,7 @@ B 树的各个过程需要能够将信息从磁盘读入主存，并将信息从
 x = a pointer to some object
 DISK-READ(x)
 operations that access and/or modify the attributes of x
-DISK-WRITE(x)  // omitted if no attributes of x were changed
+DISK-WRITE(x)  // 若 x 的各个属性均未改变，可省略这一步
 other operations that access but do not modify attributes of x
 ```
 

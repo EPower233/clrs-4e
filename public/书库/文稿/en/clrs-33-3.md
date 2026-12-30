@@ -108,7 +108,7 @@ $$
 
 <a id="b23"></a>
 
-Thus, letting approach 1, we see that there is another point near <strong>x</strong>, say <strong>x</strong>′, such that <em>f</em>(<strong>x</strong>′) &lt; <em>f</em>(<strong>x</strong>), so <strong>x</strong> is not a local minimum.
+Thus, letting λ approach 1, we see that there is another point near <strong>x</strong>, say <strong>x</strong>′, such that <em>f</em>(<strong>x</strong>′) &lt; <em>f</em>(<strong>x</strong>), so <strong>x</strong> is not a local minimum.
 
 > 校注　原页在 letting 和 approach 之间留空。上式中的插值参数是 λ，这里是让 λ 趋近于 1。
 

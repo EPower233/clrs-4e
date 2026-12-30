@@ -144,7 +144,7 @@ The order in which the leaves appear in the tree is a <strong><em>bit-reversal p
 
 <a id="b34"></a>
 
-<strong><em>Example:</em></strong> In the above tree, the leaves appear in the order 0, 4, 2, 6, 1, 5, 3, 7. This sequence in binary is 000, 100, 010, 110, 001, 101, 011, 111. Can obtain it by reversing the bits of each number in the sequence 0, 1, 2, 3, 4, 6, 7 or, in binary, 000, 001, 010, 011, 100, 101, 110, 111.
+<strong><em>Example:</em></strong> In the above tree, the leaves appear in the order 0, 4, 2, 6, 1, 5, 3, 7. This sequence in binary is 000, 100, 010, 110, 001, 101, 011, 111. Can obtain it by reversing the bits of each number in the sequence 0, 1, 2, 3, 4, 5, 6, 7 or, in binary, 000, 001, 010, 011, 100, 101, 110, 111.
 
 > 校注　位逆序前的十进制序列在 4 和 6 之间漏印了 5。下方对应的三位二进制序列中保留了 101。
 

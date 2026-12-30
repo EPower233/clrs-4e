@@ -98,7 +98,7 @@ STRONGLY-CONNECTED-COMPONENTS(G)
 
 <a id="b21"></a>
 
-设 <em>C</em> 和 <em>C</em>′ 是有向图 <em>G</em> = (<em>V</em>, <em>E</em>) 中两个不同的强连通分量，并假设 <em>f</em>(<em>C</em>) &gt; <em>f</em>(<em>C</em>′)。那么，<em>E</em><sup>T</sup> 中不存在满足 <em>u</em> = <em>C</em>′ 且 <em>v</em> ∈ <em>C</em> 的边 (<em>v</em>, <em>u</em>)。
+设 <em>C</em> 和 <em>C</em>′ 是有向图 <em>G</em> = (<em>V</em>, <em>E</em>) 中两个不同的强连通分量，并假设 <em>f</em>(<em>C</em>) &gt; <em>f</em>(<em>C</em>′)。那么，<em>E</em><sup>T</sup> 中不存在满足 <em>u</em> ∈ <em>C</em>′ 且 <em>v</em> ∈ <em>C</em> 的边 (<em>v</em>, <em>u</em>)。
 
 > 校注　前提中的 u = C′ 是底本印文。结合后面的 v ∈ C 和分量的定义，这里应为 u ∈ C′。
 

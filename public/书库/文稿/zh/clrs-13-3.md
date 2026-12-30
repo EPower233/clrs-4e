@@ -45,15 +45,15 @@ RB-INSERT-FIXUP(T, z)
  2      if z.p == z.p.p.left   // z 的双亲是左孩子吗？
  3          y = z.p.p.right   // y 是 z 的叔结点
  4          if y.color == RED   // z 的双亲和叔结点都为红色吗？
- 5              z.p.color = BLACK    // case 1 (5–8)
+ 5              z.p.color = BLACK    // 情形 1（第 5–8 行）
  6              y.color = BLACK
  7              z.p.p.color = RED
  8              z = z.p.p
  9          else
 10              if z == z.p.right
-11                  z = z.p    // case 2 (11–12)
+11                  z = z.p    // 情形 2（第 11–12 行）
 12                  LEFT-ROTATE(T, z)
-13              z.p.color = BLACK    // case 3 (13–15)
+13              z.p.color = BLACK    // 情形 3（第 13–15 行）
 14              z.p.p.color = RED
 15              RIGHT-ROTATE(T, z.p.p)
 16      else   // 与第 3～15 行相同，但将“右”和“左”互换

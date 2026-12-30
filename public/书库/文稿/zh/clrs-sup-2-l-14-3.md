@@ -116,7 +116,7 @@ $$
 
 <a id="b27"></a>
 
-如果 i &lt; j，假设最优分割点位于 A<sub>k</sub> 和 A<sub>k +1</sub> 之间，其中 i ≤ k &lt; j。那么 m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>i</sub>p<sub>j</sub>。
+如果 i &lt; j，假设最优分割点位于 A<sub>k</sub> 和 A<sub>k +1</sub> 之间，其中 i ≤ k &lt; j。那么 m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>。
 
 > 校注　此处给出了分割点 k。左右子链分别以 k 结尾和从 k + 1 开始，原页最后一项把 pₖ 印成了 pᵢ。可对照本页下方递推式。
 
@@ -132,7 +132,7 @@ $$
 
 <a id="b30"></a>
 
-这个公式给出了最优解的代价，却没有告诉我们如何构造最优解。定义 s\[i, j\] 为在最优加括号方式中划分 A<sub>i:j</sub> 的某个 k 值。于是有 s\[i, j\] = k，且 m\[i, j\] = m\[i, k\] + m\[k<sub>1</sub>, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>。
+这个公式给出了最优解的代价，却没有告诉我们如何构造最优解。定义 s\[i, j\] 为在最优加括号方式中划分 A<sub>i:j</sub> 的某个 k 值。于是有 s\[i, j\] = k，且 m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>。
 
 > 校注　此处将右子问题的起点印成 k₁。根据上方的分割定义，右子问题应为 m\[k + 1, j\]。
 

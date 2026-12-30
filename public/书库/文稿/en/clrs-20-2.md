@@ -44,7 +44,7 @@ The breadth-first-search procedure [BFS](clrs-20-2.md#b15) assumes that the grap
 
 <a id="b9"></a>
 
-- <em>v</em>.<em>π</em> is <em>v</em>’s predecessor in the breadth-first tree. If <em>v</em> has no predecessor because it is the source vertex or is undiscovered, then <em>v</em>.<em>π</em> NIL.
+- <em>v</em>.<em>π</em> is <em>v</em>’s predecessor in the breadth-first tree. If <em>v</em> has no predecessor because it is the source vertex or is undiscovered, then <em>v</em>.<em>π</em> = NIL.
 
 > 校注　第二句末的 v.π 和 NIL 之间没有比较符号。对照 BFS 的初始化步骤，此处表示 v.π = NIL。
 
@@ -75,10 +75,10 @@ BFS(G, s)
  1  for each vertex u ∈ G.V – {s}
  2      u.color = WHITE
  3      u.d = ∞
- 4      u.π NIL
+ 4      u.π = NIL
  5  s.color = GRAY
  6  s.d = 0
- 7  s.π NIL
+ 7  s.π = NIL
  8  Q = Ø
  9  ENQUEUE(Q, s)
 10  while Q ≠ Ø
@@ -88,7 +88,7 @@ BFS(G, s)
 14              v.color = GRAY
 15              v.d = u.d + 1
 16              v.π = u
-17              ENQUEUEd(Q, v)   // v is now on the frontier
+17              ENQUEUE(Q, v)   // v is now on the frontier
 18      u.color = BLACK   // u is now behind the frontier
 ```
 
@@ -160,7 +160,7 @@ Let <em>G</em> = (<em>V</em>, <em>E</em>) be a directed or undirected graph, and
 
 <a id="b32"></a>
 
-The base case of the induction is the situation immediately after enqueuing <em>s</em> in line 9 of BFS. The inductive hypothesis holds here, because <em>s</em><em>.</em><em>d</em> = 0 = δ(<em>s</em>, <em>s</em>) and <em>v</em><em>.</em><em>d</em> = 1 ∞ δ(<em>s</em>, <em>v</em>) for all <em>v</em> ∈ <em>V</em> – {<em>s</em>}.
+The base case of the induction is the situation immediately after enqueuing <em>s</em> in line 9 of BFS. The inductive hypothesis holds here, because <em>s</em><em>.</em><em>d</em> = 0 = δ(<em>s</em>, <em>s</em>) and <em>v</em><em>.</em><em>d</em> = ∞ ≥ δ(<em>s</em>, <em>v</em>) for all <em>v</em> ∈ <em>V</em> – {<em>s</em>}.
 
 > 校注　原页将距离关系排成了“1 ∞ δ(s, v)”。在源点刚入队时，其他顶点的距离估计均为无穷大，应按 v.d = ∞ ≥ δ(s, v) 理解。
 
@@ -290,7 +290,7 @@ When applied to a directed or undirected graph <em>G</em> = (<em>V</em>, <em>E</
 
 <a id="b62"></a>
 
-<strong><em>Proof</em></strong> Line 16 of BFS sets <em>v</em>.<em>π</em> = <em>u</em> if and only if (<em>u</em>, <em>v</em>) = <em>E</em> and δ(<em>s</em>, <em>v</em>) &lt; ∞—that is, if <em>v</em> is reachable from <em>s</em>—and thus <em>V</em><sub><em>π</em></sub> consists of the vertices in <em>V</em> reachable from <em>s</em>. Since the predecessor subgraph <em>G</em><sub><em>π</em></sub> forms a tree, by [Theorem B.2](clrs-b-5.md#b4), it contains a unique simple path from <em>s</em> to each vertex in <em>V</em><sub><em>π</em></sub>. Applying [Theorem 20.5](clrs-20-2.md#b47) inductively yields that every such path is a shortest path in <em>G</em>.
+<strong><em>Proof</em></strong> Line 16 of BFS sets <em>v</em>.<em>π</em> = <em>u</em> exactly when scanning the edge (<em>u</em>, <em>v</em>) ∈ <em>E</em> first discovers <em>v</em>. Every vertex <em>v</em> ≠ <em>s</em> with δ(<em>s</em>, <em>v</em>) &lt; ∞ is discovered this way, and no unreachable vertex is discovered. Thus <em>V</em><sub><em>π</em></sub> consists of the vertices in <em>V</em> reachable from <em>s</em>. Since the predecessor subgraph <em>G</em><sub><em>π</em></sub> forms a tree, by [Theorem B.2](clrs-b-5.md#b4), it contains a unique simple path from <em>s</em> to each vertex in <em>V</em><sub><em>π</em></sub>. Applying [Theorem 20.5](clrs-20-2.md#b47) inductively yields that every such path is a shortest path in <em>G</em>.
 
 > 校注　原页写成了 (u, v) = E。这里描述的是一条边属于边集，应读作 (u, v) ∈ E。
 

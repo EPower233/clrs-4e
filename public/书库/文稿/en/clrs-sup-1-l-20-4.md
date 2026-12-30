@@ -22,7 +22,7 @@ Good for modeling processes and structures that have a <strong><em>partial order
 
 <a id="b4"></a>
 
-- But may have a and b such that neither a &gt; b nor b &gt; c.
+- But may have a and b such that neither a &gt; b nor b &gt; a.
 
 > 校注　这里讨论 a 和 b 在偏序下可能不可比。原页末尾的 b &gt; c 应读作 b &gt; a。
 

@@ -97,7 +97,7 @@ Some definitions: Let S ⊂ V and A ⊆ E.
 
 <a id="b21"></a>
 
-- A <strong><em>cut</em></strong> (S, V − S) is a partition of vertices into disjoint sets V and S − V.
+- A <strong><em>cut</em></strong> (S, V − S) is a partition of vertices into disjoint sets S and V − S.
 
 > 校注　原页在句末交换了 S 和 V。割 (S, V − S) 将顶点集 V 划分为两个不相交的集合 S 和 V − S。
 

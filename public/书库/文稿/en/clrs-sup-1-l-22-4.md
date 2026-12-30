@@ -168,7 +168,7 @@ Like Prim’s algorithm, depends on implementation of priority queue.
 
 <a id="b38"></a>
 
-- Each `EXTRACT-MIN` takes O(1) amortized time.
+- Each `DECREASE-KEY` takes O(1) amortized time.
 
 > 校注　本项的操作名应为 DECREASE-KEY。斐波那契堆中，减小键和插入的摊还时间为 O(1)，抽取最小值的摊还时间为 O(lg V)。下一项对插入采用了较宽松的上界。
 

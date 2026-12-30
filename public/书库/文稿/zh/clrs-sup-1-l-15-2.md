@@ -350,7 +350,7 @@ GREEDY-ACTIVITY-SELECTOR(s, f, n)
   A = {a₁}
   k = 1
   for m = 2 to n
-    if s[m] ≥ f [k]  // is a_{m} in S_{k}?
+    if s[m] ≥ f [k]  // a_{m} 是否属于 S_{k}？
       A = A ∪ {a_{m}}  // 是，选取该活动
       k = m  // 然后从那里继续
   return A

@@ -110,8 +110,8 @@ MST-PRIM(G, w, r)
  6  for each vertex u ∈ G.V
  7      INSERT(Q, u)
  8  while Q ≠ Ø
- 9      u = EXTRACT-MIN(Q)   // add u to the tree
-10      for each vertex  v in G.Adj[u]   // update keys of  u’s non-tree neighbors
+ 9      u = EXTRACT-MIN(Q)   // 将 u 加入树中
+10      for each vertex  v in G.Adj[u]   // 更新 u 的邻接顶点中尚未入树的那些顶点的键值
 11          if v ∈ Q and w(u, v) < v.key
 12              v.π = u
 13              v.key = w(u, v)

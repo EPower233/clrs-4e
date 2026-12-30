@@ -43,7 +43,7 @@ DAG-SHORTEST-PATHS(G, w, s)
 
 <a id="b7"></a>
 
-证明　首先证明，过程终止时，对所有顶点 <em>v</em> ∈ <em>V</em> 都有 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>)。若从 <em>s</em> 不可达 <em>v</em>，则由无路径性质可知 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>) = 1。现在，假设从 <em>s</em> 可达 <em>v</em>，因而存在一条最短路径 <em>p</em> = 〈<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>k</em></sub>〉，其中 <em>v</em><sub>0</sub> = <em>s</em> 且 <em>v</em><sub><em>k</em></sub> = <em>v</em>。由于 DAG-SHORTEST-PATHS 按拓扑序处理顶点，因此它按 (<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>), (<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>)，…，(<em>v</em><sub><em>k</em>−1</sub>, <em>v</em><sub><em>k</em></sub>) 的次序松弛 <em>p</em> 上的各条边。由路径松弛性质可知，过程终止时，对 <em>i</em> = 0, 1，…，<em>k</em> 都有 <em>v</em><sub><em>i</em></sub>.<em>d</em> = δ(<em>s</em>, <em>v</em><sub><em>i</em></sub>)。最后，根据前驱子图性质，<em>G</em><sub>π</sub> 是一棵最短路径树。▪
+证明　首先证明，过程终止时，对所有顶点 <em>v</em> ∈ <em>V</em> 都有 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>)。若从 <em>s</em> 不可达 <em>v</em>，则由无路径性质可知 <em>v</em>.<em>d</em> = δ(<em>s</em>, <em>v</em>) = ∞。现在，假设从 <em>s</em> 可达 <em>v</em>，因而存在一条最短路径 <em>p</em> = 〈<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>, … , <em>v</em><sub><em>k</em></sub>〉，其中 <em>v</em><sub>0</sub> = <em>s</em> 且 <em>v</em><sub><em>k</em></sub> = <em>v</em>。由于 DAG-SHORTEST-PATHS 按拓扑序处理顶点，因此它按 (<em>v</em><sub>0</sub>, <em>v</em><sub>1</sub>), (<em>v</em><sub>1</sub>, <em>v</em><sub>2</sub>)，…，(<em>v</em><sub><em>k</em>−1</sub>, <em>v</em><sub><em>k</em></sub>) 的次序松弛 <em>p</em> 上的各条边。由路径松弛性质可知，过程终止时，对 <em>i</em> = 0, 1，…，<em>k</em> 都有 <em>v</em><sub><em>i</em></sub>.<em>d</em> = δ(<em>s</em>, <em>v</em><sub><em>i</em></sub>)。最后，根据前驱子图性质，<em>G</em><sub>π</sub> 是一棵最短路径树。▪
 
 > 校注　原页将不可达时的距离写成 1。同章的无路径性质规定这个距离为 ∞。
 

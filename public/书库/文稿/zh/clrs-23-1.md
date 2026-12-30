@@ -94,7 +94,7 @@ $$
 
 ```
 EXTEND-SHORTEST-PATHS(L^{(r−1)}, W, L^{(r)}, n)
-1  // Assume that the elements of L^{(r)} are initialized to ∞.
+1  // 假设 L^{(r)} 的所有元素均已初始化为 ∞。
 2  for i = 1 to n
 3      for j = 1 to n
 4          for k = 1 to n
@@ -184,8 +184,8 @@ SLOW-APSP(W, L^{(0)}, n)
 1  let L = (l_{ij}) and M = (m_{ij}) be new n × n matrices
 2  L = L^{(0)}
 3  for r = 1 to n − 1
-4      M = ∞   // initialize M
-5      // Compute the matrix “product” M = L · W.
+4      M = ∞   // 初始化 M
+5      // 计算矩阵“乘积” M = L · W。
 6      EXTEND-SHORTEST-PATHS(L, W, M, n)
 7      L = M
 8  return L
@@ -221,10 +221,10 @@ FASTER-APSP(W, n)
 2  L = W
 3  r = 1
 4  while r < n − 1
-5      M = ∞   // initialize M
-6      EXTEND-SHORTEST-PATHS(L, L, M, n)   // compute M = L²
+5      M = ∞   // 初始化 M
+6      EXTEND-SHORTEST-PATHS(L, L, M, n)   // 计算 M = L²
 7      r = 2r
-8      L = M   // ready for the next iteration
+8      L = M   // 为下一次迭代做好准备
 9  return L
 ```
 

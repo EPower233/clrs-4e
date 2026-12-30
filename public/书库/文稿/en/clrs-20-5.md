@@ -98,7 +98,7 @@ Otherwise, <em>d</em>(<em>C</em>′) &gt; <em>d</em>(<em>C</em>). Let y be the f
 
 <a id="b21"></a>
 
-Let <em>C</em> and <em>C</em>′ be distinct strongly connected components in directed graph <em>G</em> = (<em>V</em>, <em>E</em>), and suppose that <em>f</em>(<em>C</em>) &gt; <em>f</em>(<em>C</em>′). Then <em>E</em><sup>T</sup> contains no edge (<em>v</em>, <em>u</em>) such that <em>u</em> = <em>C</em>′ and <em>v</em> ∈ <em>C</em>.
+Let <em>C</em> and <em>C</em>′ be distinct strongly connected components in directed graph <em>G</em> = (<em>V</em>, <em>E</em>), and suppose that <em>f</em>(<em>C</em>) &gt; <em>f</em>(<em>C</em>′). Then <em>E</em><sup>T</sup> contains no edge (<em>v</em>, <em>u</em>) such that <em>u</em> ∈ <em>C</em>′ and <em>v</em> ∈ <em>C</em>.
 
 > 校注　前提中的 u = C′ 是底本印文。结合后面的 v ∈ C 和分量的定义，这里应为 u ∈ C′。
 

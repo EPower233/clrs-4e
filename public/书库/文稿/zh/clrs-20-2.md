@@ -44,7 +44,7 @@
 
 <a id="b9"></a>
 
-- <em>v</em>.<em>π</em> 是 <em>v</em> 在广度优先树中的前驱。若 <em>v</em> 因为是源顶点或尚未被发现而没有前驱，则 <em>v</em>.<em>π</em> NIL。
+- <em>v</em>.<em>π</em> 是 <em>v</em> 在广度优先树中的前驱。若 <em>v</em> 因为是源顶点或尚未被发现而没有前驱，则 <em>v</em>.<em>π</em> = NIL。
 
 > 校注　第二句末的 v.π 和 NIL 之间没有比较符号。对照 BFS 的初始化步骤，此处表示 v.π = NIL。
 
@@ -75,21 +75,21 @@ BFS(G, s)
  1  for each vertex u ∈ G.V – {s}
  2      u.color = WHITE
  3      u.d = ∞
- 4      u.π NIL
+ 4      u.π = NIL
  5  s.color = GRAY
  6  s.d = 0
- 7  s.π NIL
+ 7  s.π = NIL
  8  Q = Ø
  9  ENQUEUE(Q, s)
 10  while Q ≠ Ø
 11      u = DEQUEUE(Q)
-12      for each vertex v in G.Adj[u]   // search the neighbors of u
-13          if v.color == WHITE   // is v being discovered now?
+12      for each vertex v in G.Adj[u]   // 搜索 u 的邻接顶点
+13          if v.color == WHITE   // 是否刚刚发现 v？
 14              v.color = GRAY
 15              v.d = u.d + 1
 16              v.π = u
-17              ENQUEUEd(Q, v)   // v is now on the frontier
-18      u.color = BLACK   // u is now behind the frontier
+17              ENQUEUE(Q, v)   // v 现在位于搜索前沿
+18      u.color = BLACK   // u 现在位于搜索前沿的后方
 ```
 
 <a id="b16"></a>
@@ -160,7 +160,7 @@ $$
 
 <a id="b32"></a>
 
-归纳的基本情形是 BFS 第 9 行刚将 <em>s</em> 入队后的状态。此时归纳假设成立，因为 <em>s</em>.<em>d</em> = 0 = δ(<em>s</em>, <em>s</em>)，且对所有 <em>v</em> ∈ <em>V</em> – {<em>s</em>} 都有 <em>v</em>.<em>d</em> = 1 ∞ δ(<em>s</em>, <em>v</em>)。
+归纳的基本情形是 BFS 第 9 行刚将 <em>s</em> 入队后的状态。此时归纳假设成立，因为 <em>s</em>.<em>d</em> = 0 = δ(<em>s</em>, <em>s</em>)，且对所有 <em>v</em> ∈ <em>V</em> – {<em>s</em>} 都有 <em>v</em>.<em>d</em> = ∞ ≥ δ(<em>s</em>, <em>v</em>)。
 
 > 校注　原页将距离关系排成了“1 ∞ δ(s, v)”。在源点刚入队时，其他顶点的距离估计均为无穷大，应按 v.d = ∞ ≥ δ(s, v) 理解。
 
@@ -290,7 +290,7 @@ $$
 
 <a id="b62"></a>
 
-证明　当且仅当 (<em>u</em>, <em>v</em>) = <em>E</em> 且 δ(<em>s</em>, <em>v</em>) &lt; ∞，即从 <em>s</em> 可达 <em>v</em> 时，BFS 的第 16 行才将 <em>v</em>.<em>π</em> = <em>u</em>。因此，<em>V</em><sub><em>π</em></sub> 由 <em>V</em> 中从 <em>s</em> 可达的顶点组成。由于前驱子图 <em>G</em><sub><em>π</em></sub> 构成一棵树，根据[定理 B.2](clrs-b-5.md#b4)，其中从 <em>s</em> 到 <em>V</em><sub><em>π</em></sub> 中每个顶点都存在唯一一条简单路径。归纳地应用[定理 20.5](clrs-20-2.md#b47) 可知，每条这样的路径都是 <em>G</em> 中的一条最短路径。
+证明　当且仅当扫描边 (<em>u</em>, <em>v</em>) ∈ <em>E</em> 时首次发现顶点 <em>v</em>，BFS 才在第 16 行设置 <em>v</em>.<em>π</em> = <em>u</em>。每个满足 δ(<em>s</em>, <em>v</em>) &lt; ∞ 的顶点 <em>v</em> ≠ <em>s</em> 都会以这种方式被发现，不可达的顶点则不会被发现。因此，<em>V</em><sub><em>π</em></sub> 由 <em>V</em> 中从 <em>s</em> 可达的顶点组成。由于前驱子图 <em>G</em><sub><em>π</em></sub> 构成一棵树，根据[定理 B.2](clrs-b-5.md#b4)，其中从 <em>s</em> 到 <em>V</em><sub><em>π</em></sub> 中每个顶点都存在唯一一条简单路径。归纳地应用[定理 20.5](clrs-20-2.md#b47) 可知，每条这样的路径都是 <em>G</em> 中的一条最短路径。
 
 > 校注　原页写成了 (u, v) = E。这里描述的是一条边属于边集，应读作 (u, v) ∈ E。
 

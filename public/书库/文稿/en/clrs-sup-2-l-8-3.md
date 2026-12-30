@@ -65,7 +65,7 @@ Sorted output is ⟨0<sub>1</sub>, 0<sub>2</sub>, 2<sub>1</sub>, 2<sub>2</sub>, 
 
 <a id="b10"></a>
 
-<strong><em>Idea:</em></strong> After the third <strong>for</strong> loop, C\[i\] counts how many keys are less than or equal to i. If all elements are distinct, then an element with value i should go into B\[i\]. But if elements are not distinct, by examining values in A in reverse order, the last <strong>for</strong> loop puts A\[j\] into B\[C\[A\[j\]\]\] and then decrements C\[A\[j\]\] so that the next time it finds element with the same value as A\[j\], that element goes into the position of B just before A\[j\].
+<strong><em>Idea:</em></strong> After the third <strong>for</strong> loop, C\[i\] counts how many keys are less than or equal to i. If all elements are distinct, then an element with value i should go into B\[C\[i\]\]. But if elements are not distinct, by examining values in A in reverse order, the last <strong>for</strong> loop puts A\[j\] into B\[C\[A\[j\]\]\] and then decrements C\[A\[j\]\] so that the next time it finds element with the same value as A\[j\], that element goes into the position of B just before A\[j\].
 
 > 校注　这里的 B\[i\] 应读作 B\[C\[i\]\]。即使所有键都不相同，键值 i 也未必等于它在有序输出中的位置 C\[i\]。
 

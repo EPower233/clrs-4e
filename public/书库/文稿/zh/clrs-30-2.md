@@ -282,7 +282,7 @@ FFT(a, n)
  6  a^{odd} = (a₁, a₃, … , a_{n−1})
  7  y^{even} = FFT(a^{even}, n/2)
  8  y^{odd} = FFT(a^{odd}, n/2)
- 9  for k = 0 to n/2 − 1   // at this point, ω = ω_{n}^{k}
+ 9  for k = 0 to n/2 − 1   // 此时，ω = ω_{n}^{k}
 10      y_{k} = y_{k}^{even} + ω y_{k}^{odd}
 11      y_{k+(n/2)} = y_{k}^{even} − ω y_{k}^{odd}
 12      ω = ωω_{n}

@@ -108,7 +108,7 @@ $$
 
 <a id="b23"></a>
 
-因此，令其趋近于 1，可见在 <strong>x</strong> 附近还有另一个点，不妨记作 <strong>x</strong>′，满足 <em>f</em>(<strong>x</strong>′) &lt; <em>f</em>(<strong>x</strong>)，所以 <strong>x</strong> 不是局部极小点。
+因此，令 λ 趋近于 1，可见在 <strong>x</strong> 附近还有另一个点，不妨记作 <strong>x</strong>′，满足 <em>f</em>(<strong>x</strong>′) &lt; <em>f</em>(<strong>x</strong>)，所以 <strong>x</strong> 不是局部极小点。
 
 > 校注　原页在 letting 和 approach 之间留空。上式中的插值参数是 λ，这里是让 λ 趋近于 1。
 

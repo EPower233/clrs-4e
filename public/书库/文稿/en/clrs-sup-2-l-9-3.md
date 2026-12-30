@@ -149,7 +149,7 @@ A partitioning is helpful with probability ≥ 1/2.
 
 <a id="b34"></a>
 
-- Then, at most n − ⌈n/4⌉ = ⌊3n/4⌋ &lt; 3n/4 elements in play ⇒ partitioning is helpful. (n − ⌈n/4⌉ = ⌊3n/4⌋ is from [Exercise 3.3-2](clrs-3-3.md#b106).)
+- Then, at most n − ⌈n/4⌉ = ⌊3n/4⌋ ≤ 3n/4 elements in play ⇒ partitioning is helpful. (n − ⌈n/4⌉ = ⌊3n/4⌋ is from [Exercise 3.3-2](clrs-3-3.md#b106).)
 
 > 校注　末尾的严格不等号应读作 ≤。当 n 是 4 的倍数时，⌊3n/4⌋ 恰好等于 3n/4。
 

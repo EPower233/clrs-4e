@@ -146,20 +146,20 @@ RB-DELETE-FIXUP(T, x)
  2      if x == x.p.left   // x 是左孩子吗？
  3          w = x.p.right   // w 是 x 的兄弟结点
  4          if w.color == RED
- 5              w.color = BLACK    // case 1 (5–7)
+ 5              w.color = BLACK    // 情形 1（第 5–7 行）
  6              x.p.color = RED
  7              LEFT-ROTATE(T, x.p)
  8              w = x.p.right
  9          if w.left.color == BLACK and w.right.color == BLACK
-10              w.color = RED    // case 2 (10–11)
+10              w.color = RED    // 情形 2（第 10–11 行）
 11              x = x.p
 12          else
 13              if w.right.color == BLACK
-14                  w.left.color = BLACK    // case 3 (14–16)
+14                  w.left.color = BLACK    // 情形 3（第 14–16 行）
 15                  w.color = RED
 16                  RIGHT-ROTATE(T, w)
 17                  w = x.p.right
-18              w.color = x.p.color    // case 4 (18–21)
+18              w.color = x.p.color    // 情形 4（第 18–21 行）
 19              x.p.color = BLACK
 20              w.right.color = BLACK
 21              LEFT-ROTATE(T, x.p)

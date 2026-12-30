@@ -116,7 +116,7 @@ If i = j, then just one matrix ⇒ m\[i, i\] = 0 for i = 1, 2, …, n.
 
 <a id="b27"></a>
 
-If i &lt; j, then suppose the optimal split is between A<sub>k</sub> and A<sub>k +1</sub>, where i ≤ k &lt; j. Then m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>i</sub>p<sub>j</sub>.
+If i &lt; j, then suppose the optimal split is between A<sub>k</sub> and A<sub>k +1</sub>, where i ≤ k &lt; j. Then m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>.
 
 > 校注　此处给出了分割点 k。左右子链分别以 k 结尾和从 k + 1 开始，原页最后一项把 pₖ 印成了 pᵢ。可对照本页下方递推式。
 
@@ -132,7 +132,7 @@ $$
 
 <a id="b30"></a>
 
-That formula gives the cost of an optimal solution, but not how to construct it. Define s\[i, j\] to be a value of k to split A<sub>i:j</sub> in an optimal parenthesization. Then s\[i, j\] = k such that m\[i, j\] = m\[i, k\] + m\[k<sub>1</sub>, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>.
+That formula gives the cost of an optimal solution, but not how to construct it. Define s\[i, j\] to be a value of k to split A<sub>i:j</sub> in an optimal parenthesization. Then s\[i, j\] = k such that m\[i, j\] = m\[i, k\] + m\[k + 1, j\] + p<sub>i −1</sub>p<sub>k</sub>p<sub>j</sub>.
 
 > 校注　此处将右子问题的起点印成 k₁。根据上方的分割定义，右子问题应为 m\[k + 1, j\]。
 

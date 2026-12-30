@@ -207,7 +207,7 @@ FINITE-AUTOMATON-MATCHER(T, δ, n, m)
 
 <a id="b44"></a>
 
-证明　由 <em>σ</em> 的定义可知 <em>P</em>\[:<em>q</em>\] ⊐ <em>x</em>。如[图 32.8](clrs-32-3.md#b39) 所示，还有 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>。令 <em>r</em> = <em>σ</em>(<em>xa</em>)，则 <em>P</em>\[:<em>r</em>\] ⊐ <em>xa</em>，且由[引理 32.2](clrs-32-3.md#b35) 可知 <em>r</em> ≤ <em>q</em> + 1。于是有 |<em>P</em>\[:<em>r</em>\]| = <em>r</em> ≤ <em>q</em> + 1 = |<em>P</em>\[:<em>q</em>\]<em>a</em>|。由于 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>, <em>P</em>\[:<em>r</em>\] ⊐ <em>xa</em>，且 |<em>P</em>\[:<em>r</em>\]| ≤ |<em>P</em>\[:<em>q</em>\]<em>a</em>|，由第 959 页的[引理 32.1](clrs-32.md#b14) 可知 <em>P</em>\[:<em>r</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em>。因此 <em>r</em> ≤ (<em>P</em>\[:<em>q</em>\]<em>a</em>)，即 <em>σ</em>(<em>xa</em>) ≤ <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)。另一方面，由于 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>，还有 <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>) ≤ <em>σ</em>(<em>xa</em>)。故 <em>σ</em>(<em>xa</em>) = <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)。▪
+证明　由 <em>σ</em> 的定义可知 <em>P</em>\[:<em>q</em>\] ⊐ <em>x</em>。如[图 32.8](clrs-32-3.md#b39) 所示，还有 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>。令 <em>r</em> = <em>σ</em>(<em>xa</em>)，则 <em>P</em>\[:<em>r</em>\] ⊐ <em>xa</em>，且由[引理 32.2](clrs-32-3.md#b35) 可知 <em>r</em> ≤ <em>q</em> + 1。于是有 |<em>P</em>\[:<em>r</em>\]| = <em>r</em> ≤ <em>q</em> + 1 = |<em>P</em>\[:<em>q</em>\]<em>a</em>|。由于 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>, <em>P</em>\[:<em>r</em>\] ⊐ <em>xa</em>，且 |<em>P</em>\[:<em>r</em>\]| ≤ |<em>P</em>\[:<em>q</em>\]<em>a</em>|，由第 959 页的[引理 32.1](clrs-32.md#b14) 可知 <em>P</em>\[:<em>r</em>\] ⊐ <em>P</em>\[:<em>q</em>\]<em>a</em>。因此 <em>r</em> ≤ σ(<em>P</em>\[:<em>q</em>\]<em>a</em>)，即 <em>σ</em>(<em>xa</em>) ≤ <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)。另一方面，由于 <em>P</em>\[:<em>q</em>\]<em>a</em> ⊐ <em>xa</em>，还有 <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>) ≤ <em>σ</em>(<em>xa</em>)。故 <em>σ</em>(<em>xa</em>) = <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)。▪
 
 > 校注　原页在 r ≤ (P\[:q\]a) 处漏印了函数符号。对照紧接着的等价式，应读作 r ≤ σ(P\[:q\]a)。
 
@@ -245,7 +245,7 @@ $$
 
 <a id="b52"></a>
 
-<em>ϕ</em>(<em>T</em>\[:<em>i</em> + 1\]) = <em>ϕ</em>(<em>T</em>\[:<em>i</em>\]<em>a</em>)（由 <em>T</em>\[:<em>i</em> + 1\] 和 <em>a</em> 的定义）= <em>δ</em>(<em>ϕ</em>(<em>T</em>\[:<em>i</em>\]), <em>a</em>)（由 <em>ϕ</em> 的定义）= <em>δ</em>(<em>q</em>, <em>a</em>)（由 <em>q</em> 的定义）= <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)（由 <em>δ</em> 的定义式 (32.4)）= <em>σ</em>(<em>T</em>\[:<em>i</em>\]<em>a</em>)（由[引理 32.3](clrs-32-3.md#b42)）= (<em>T</em>\[:<em>i</em> + 1\])（由 <em>T</em>\[:<em>i</em> + 1\] 的定义）。▪
+<em>ϕ</em>(<em>T</em>\[:<em>i</em> + 1\]) = <em>ϕ</em>(<em>T</em>\[:<em>i</em>\]<em>a</em>)（由 <em>T</em>\[:<em>i</em> + 1\] 和 <em>a</em> 的定义）= <em>δ</em>(<em>ϕ</em>(<em>T</em>\[:<em>i</em>\]), <em>a</em>)（由 <em>ϕ</em> 的定义）= <em>δ</em>(<em>q</em>, <em>a</em>)（由 <em>q</em> 的定义）= <em>σ</em>(<em>P</em>\[:<em>q</em>\]<em>a</em>)（由 <em>δ</em> 的定义式 (32.4)）= <em>σ</em>(<em>T</em>\[:<em>i</em>\]<em>a</em>)（由[引理 32.3](clrs-32-3.md#b42)）= σ(<em>T</em>\[:<em>i</em> + 1\])（由 <em>T</em>\[:<em>i</em> + 1\] 的定义）。▪
 
 > 校注　推导的最后一行只印了括号内的串。结合上一行和代换关系，这里应读作 σ(T\[:i + 1\])。
 
