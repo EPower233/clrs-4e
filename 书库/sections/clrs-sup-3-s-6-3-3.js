@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-6-3-3",[{"p":77,"k":"p","e":"We want to proceed from the leaves to the root because <code>MAX-HEAPIFY</code> assumes that both subtrees of node <span class=\"math\">i</span> have the max-heap property.","z":"我们要从叶结点逐步向根处理，因为 <code>MAX-HEAPIFY</code> 假设结点 <span class=\"math\">i</span> 的两棵子树都满足最大堆性质。"}]);

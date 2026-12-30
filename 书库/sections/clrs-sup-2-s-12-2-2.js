@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-12-2-2",[{"p":282,"k":"code","e":"RECURSIVE-TREE-MINIMUM(x)\n  if x.left == NIL\n    return x\n  else return RECURSIVE-TREE-MINIMUM(x.left)"},{"p":282,"k":"code","e":"RECURSIVE-TREE-MAXIMUM(x)\n  if x.right == NIL\n    return x\n  else return RECURSIVE-TREE-MAXIMUM(x.right)"}]);

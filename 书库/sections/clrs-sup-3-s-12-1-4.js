@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-12-1-4",[{"p":152,"k":"code","e":"PREORDER-TREE-WALK(x)\n  if x ≠ NIL\n    print x.key\n    PREORDER-TREE-WALK(x.left)\n    PREORDER-TREE-WALK(x.right)"},{"p":153,"k":"code","e":"POSTORDER-TREE-WALK(x)\n  if x ≠ NIL\n    POSTORDER-TREE-WALK(x.left)\n    POSTORDER-TREE-WALK(x.right)\n    print x.key"}]);

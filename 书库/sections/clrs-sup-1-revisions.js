@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-1-revisions",[{"p":5,"k":"p","e":"Revisions to the lecture notes and solutions are listed by date rather than being numbered.","z":"讲义和解答的修订记录按日期列出，不另行编号。"},{"p":5,"k":"li","e":"• 14 March 2022. Initial release.","z":"• 2022 年 3 月 14 日。首次发布。"}]);

@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-2-1-5",[{"p":12,"k":"code","e":"ADD-BINARY-INTEGERS(A, B, n)\n  allocate array C[0 : n]\n  carry = 0\n  for i = 0 to n − 1\n    sum = A[i] + B[i] + carry\n    C[i] = sum mod 2\n    if sum ≤ 1\n      carry = 0\n    else carry = 1\n  C[n] = carry\n  return C"}]);

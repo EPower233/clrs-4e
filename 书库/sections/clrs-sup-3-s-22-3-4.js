@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-22-3-4",[{"p":322,"k":"code","e":"DIJKSTRA(G, w, s)\n  INITIALIZE-SINGLE-SOURCE(G, s)\n  S = ∅\n  Q = ∅\n  INSERT(Q, s)\n  while Q ≠ ∅\n    u = EXTRACT-MIN(Q)\n    S = S ∪ {u}\n    for each vertex v in G.Adj[u]\n      if v.d == ∞\n        INSERT(Q, v)\n      RELAX(u, v, w)\n      if the call of RELAX decreased v.d\n        DECREASE-KEY(Q, v, v.d)"}]);

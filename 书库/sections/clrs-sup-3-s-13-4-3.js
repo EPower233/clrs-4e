@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-13-4-3",[{"p":170,"k":"p","e":"If <span class=\"math\">x</span> is red, then the test in line 1 of <code>RB-DELETE-FIXUP</code> fails the first time, and <span class=\"math\">x</span> is colored black in line 44.","z":"若 <span class=\"math\">x</span> 为红色，则 <code>RB-DELETE-FIXUP</code> 第 1 行的条件在第一次判断时就不成立，第 44 行将 <span class=\"math\">x</span> 染为黑色。"}]);

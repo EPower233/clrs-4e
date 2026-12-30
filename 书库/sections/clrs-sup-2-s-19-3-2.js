@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-19-3-2",[{"p":475,"k":"code","e":"FIND-SET(x)\n  y = x\n  while y ≠ y.p\n    y = y.p\n  while x ≠ x.p\n    z = x.p\n    x.p = y  // y is the root\n    x = z\n  return y","z":"FIND-SET(x)\n  y = x\n  while y ≠ y.p\n    y = y.p\n  while x ≠ x.p\n    z = x.p\n    x.p = y  // y 是根\n    x = z\n  return y"}]);

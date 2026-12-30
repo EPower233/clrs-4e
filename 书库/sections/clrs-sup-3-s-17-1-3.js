@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-17-1-3",[{"p":250,"k":"code","e":"OS-SELECT(x, i)\n  r = x.left.size + 1\n  while i ≠ r\n    if i &lt; r\n      x = x.left\n    else x = x.right\n      i = i − r\n  return x"}]);

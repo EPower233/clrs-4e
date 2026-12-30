@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-7-1-4",[{"p":89,"k":"p","e":"Just change the test in line 4 to <span class=\"math\">A[j] ≥ x</span>.","z":"只需将第 4 行的判断条件改为 <span class=\"math\">A[j] ≥ x</span>。"}]);

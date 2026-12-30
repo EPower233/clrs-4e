@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-32-3-3",[{"p":401,"k":"p","e":"In a nonoverlappable pattern, no prefix is a suffix of any other prefix, and so all transitions are to state <span class=\"math\">0</span> except for those along the spine.","z":"对于不可重叠的模式，没有一个前缀是其他任何前缀的后缀。因此，除沿主链的转移外，所有转移都到达状态 <span class=\"math\">0</span>。"}]);

@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-3-3-6",[{"p":59,"k":"p","e":"<span class=\"math\">lg<sup>∗</sup>(lg n)</span> is asymptotically larger because <span class=\"math\">lg<sup>∗</sup>(lg n) = lg<sup>∗</sup> n − 1</span>.","z":"<span class=\"math\">lg<sup>∗</sup>(lg n)</span> 渐近更大，因为 <span class=\"math\">lg<sup>∗</sup>(lg n) = lg<sup>∗</sup> n − 1</span>。"}]);

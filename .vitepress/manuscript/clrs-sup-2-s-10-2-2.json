@@ -1,0 +1,1 @@
+[{"p":232,"k":"p","e":"To implement a stack by a singly linked list, <code>PUSH</code> is <code>LIST-PREPEND</code> and <code>POP</code> is <code>LIST-DELETE</code><span class=\"math\">(L, L.head)</span>.","z":"要用单链表实现栈，用 <code>LIST-PREPEND</code> 实现 <code>PUSH</code>，用 <code>LIST-DELETE</code><span class=\"math\">(L, L.head)</span> 实现 <code>POP</code>。"}]

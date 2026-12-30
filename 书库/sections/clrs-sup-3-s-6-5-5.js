@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-6-5-5",[{"p":80,"k":"p","e":"Setting the key of the inserted object to <span class=\"math\">−∞</span> avoids the “new key is smaller than current key” error in <code>MAX-HEAP-INCREASE-KEY</code>.","z":"将插入对象的键设为 <span class=\"math\">−∞</span>，可以避免 <code>MAX-HEAP-INCREASE-KEY</code> 报出「新键小于当前键」的错误。"}]);

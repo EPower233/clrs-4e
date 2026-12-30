@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-10-2-5",[{"p":133,"k":"code","e":"LIST-REVERSE(L)\n  previous = NIL\n  current = L.head\n  while current ≠ NIL\n    successor = current.next\n    current.next = previous\n    previous = current\n    current = successor\n  L.head = previous"}]);

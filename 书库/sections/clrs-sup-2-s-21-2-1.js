@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-21-2-1",[{"p":537,"k":"p","e":"When sorting and edges have equal weight, put the edges in <span class=\"math\">T</span> before the edges not in <span class=\"math\">T</span>.","z":"排序时，若边的权重相等，就将属于 <span class=\"math\">T</span> 的边排在不属于 <span class=\"math\">T</span> 的边之前。"}]);

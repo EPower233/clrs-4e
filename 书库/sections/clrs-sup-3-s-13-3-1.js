@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-13-3-1",[{"p":168,"k":"p","e":"If the inserted node <span class=\"math\">z</span> was set to black, then black-heights would be inconsistent, violating property 5. Correcting this problem would be harder than fixing two consecutive red nodes.","z":"如果将插入的结点 <span class=\"math\">z</span> 设为黑色，就会导致黑高不一致，违反性质 5。纠正这个问题比修复两个连续的红色结点更困难。"}]);

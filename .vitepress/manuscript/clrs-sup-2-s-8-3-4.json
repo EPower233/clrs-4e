@@ -1,0 +1,1 @@
+[{"p":182,"k":"p","e":"Do all the census in a single pass, storing the result in a 2D array indexed by which digit (<span class=\"math\">i</span> in <code>RADIX-SORT</code>) and digit value.","z":"扫描一遍就完成所有计数，将结果存入一个二维数组，其两个下标分别为数位（<code>RADIX-SORT</code> 中的 <span class=\"math\">i</span>）和该数位上的数字。"}]

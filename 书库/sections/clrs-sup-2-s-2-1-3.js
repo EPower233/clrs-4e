@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-2-1-3",[{"p":32,"k":"p","e":"In line 5 of <code>INSERTION-SORT</code>, change the test <span class=\"math\">A[j] &gt; key</span> to <span class=\"math\">A[j] &lt; key</span>.","z":"在 <code>INSERTION-SORT</code> 的第 5 行，把判断条件 <span class=\"math\">A[j] &gt; key</span> 改为 <span class=\"math\">A[j] &lt; key</span>。"}]);

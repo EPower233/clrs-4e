@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-10-3-2",[{"p":135,"k":"p","e":"Perform a recursive inorder tree traversal. The initial call is at <span class=\"math\">T.root</span>.","z":"递归地对树进行中序遍历。初始调用从 <span class=\"math\">T.root</span> 开始。"},{"p":135,"k":"code","e":"PRINT-BINARY-TREE(x)\n  if x ≠ NIL\n    PRINT-BINARY-TREE(x.left-child)\n    print x.key\n    PRINT-BINARY-TREE(x.right-child)"}]);

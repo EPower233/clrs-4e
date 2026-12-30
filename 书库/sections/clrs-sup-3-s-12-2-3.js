@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-3-s-12-2-3",[{"p":154,"k":"code","e":"TREE-PREDECESSOR(x)\n  if x.left ≠ NIL\n    return TREE-MAXIMUM(x.left)\n  else y = x.p\n    while y ≠ NIL and x == y.left\n      x = y\n      y = y.p\n    return y"}]);

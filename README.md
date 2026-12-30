@@ -1,53 +1,34 @@
-# 算法导论（原书第 4 版）· 中英双语阅读版
+# 算法导论（原书第 4 版）
 
-[打开阅读版](https://epower233.github.io/clrs-4e/) · [无脚本版](https://epower233.github.io/clrs-4e/书库/静态/index.html) · [校对记录](https://epower233.github.io/clrs-4e/校对记录.html) · [Markdown 文稿](./书库/文稿/目录.md)
+[在线阅读](https://epower233.github.io/clrs-4e/) · [版本说明与校对记录](https://epower233.github.io/clrs-4e/proof/index.html) · [无脚本版目录](https://epower233.github.io/clrs-4e/书库/静态/index.html) · [Markdown 文稿](./public/书库/文稿/目录.md) · [EPower 的计算机书架](https://github.com/EPower233/EPower-Books)
 
-主书包含 35 章和附录 A–D，另有讲义、教师手册和习题解答。英文第 4 版是正文、算法和题号的依据。中文为新译，中文第 3 版仅供参校。版本差异和已发现的疑误见校对记录。
+Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein 著。英文第 4 版是正文、伪代码和题号的依据。中文为新译，中文第 3 版仅供参校。
 
-下载并解压仓库，保留文件夹结构，双击 [双语书架.html](./双语书架.html) 或 [index.html](./index.html) 即可离线阅读，无需服务器。仓库不含底本 PDF 或整页扫描件。
+## 从一道练习开始
 
-## 从一道题开始
+教材含 35 章和附录 A–D。先读 [2.1 插入排序](https://epower233.github.io/clrs-4e/read/clrs-2-1.html)，再试着用循环不变式证明[练习 2.1-2 中的 SUM-ARRAY](https://epower233.github.io/clrs-4e/read/clrs-2-1.html#b46) 正确。可对照[习题解答](https://epower233.github.io/clrs-4e/read/clrs-sup-3-s-2-1-2.html)和[教师手册](https://epower233.github.io/clrs-4e/read/clrs-sup-2-s-2-1-2.html)，也可回看[第 2 章讲义](https://epower233.github.io/clrs-4e/read/clrs-sup-1-l-2-1.html)。全书 1,093 道练习与思考题中，574 道附有解答链接。
 
-- 用 **Ctrl + K**、**⌘ + K** 或 **/** 搜索。输入 `2.1-2` 定位 [SUM-ARRAY 题](https://epower233.github.io/clrs-4e/#read/clrs-2-1/46)。输入 `答案 2.1-2`、`手册 2.1-2` 或 `讲义 2.1-2` 查配套资料。支持全角数字。也可输入 `§2.3`、`图 9.2` 或多个关键词。
-- 在题目下点 **速览** 原位查看解答。按 Esc 回原题，也可以打开完整解答。合并解答保留各题的回链，例如 [8.2-2 和 8.2-3](https://epower233.github.io/clrs-4e/#read/clrs-sup-3-s-8-2-3/0)。只给实际收录了解答的题目添加答案入口。
-- 本节目录可查标题、习题与编号插图。习题旁的小圆点表示有解答，在本节可以只输入末位题号。窄屏或双栏阅读时，从上方 **本节目录** 进入。
-- [校对记录](https://epower233.github.io/clrs-4e/校对记录.html)可以按分册、PDF 页码和关键词筛选。筛选条件与分页保留在网址中，每条记录均可回到阅读版或无脚本版的对应段落。
+## 版本与出处
 
-## 阅读和导出
+教材、讲义、教师手册、习题解答分别收录 314、124、704、584 节。按主题查阅[版本对应](https://epower233.github.io/clrs-4e/proof/catalog-1.html)，按原书页码核对 [136 条校注](https://epower233.github.io/clrs-4e/proof/notes-1.html)和 [8 处保留英文的段落](https://epower233.github.io/clrs-4e/proof/kept-1.html)。各册页码分别从第 1 页算起。译文和推导尚未逐项复核。
 
-- 可切换中文、English 和中英对照。宽屏左右并列，窄屏按段上下对照。点标题旁的 **#** 可以定位，右键可复制地址。伪代码按阅读区宽度自动换行，保留行号和缩进。点 **不换行** 可按原行查看，也可切换已有的中英文注释。复制时保留原始行与空格，行内公式以 TeX 表示。
-- 点 **Aa** 调整字号、字体、行距、纸色、边注和语言，宽屏还可调整栏宽。点顶栏书本图标可改布局、主题色和聚光灯，键盘可用 Enter、空格键打开，Esc 关闭。聚光灯会跟随鼠标和滚轮。小屏的 GitHub 与明暗切换入口在菜单中。
-- 点独立公式可放大、适宽和复制 LaTeX。有 TeX 源码的行内式可直接复制。宽表按列组重排或局部横滑，放大器可看完整原表。点插图可缩放和平移。对照时，提供两套标注的图在正文和放大器中都可切换语言。图 2.2 与 2.3 可逐步放大，图 33.1 与 33.2 可展开数据表。
-- 点书签图标或按 **M** 标记段落，也可先选中文字。浏览器分别保存四册进度。清除进度会保留书签和笔记。在线与离线存储相互独立，更换设备或清除浏览器数据前请导出 JSON 备份。
-- 从 **Aa** 导出当前语言或对照版 Markdown、打印本节或进入 **无脚本版**。离线导出的 Markdown 放在双语书架旁即可使用相对路径。分享打印的 PDF 前，建议关闭浏览器页眉和页脚，避免带出本机路径。
-- [无脚本版目录](https://epower233.github.io/clrs-4e/书库/静态/index.html)提供两种语言的完整分节 HTML。段落地址保留原编号，点已定位段落旁的语言链接可在对应段之间切换。
+版权与出版信息见[教材](https://epower233.github.io/clrs-4e/read/clrs-copyright.html)、[讲义](https://epower233.github.io/clrs-4e/read/clrs-sup-1-imprint.html)、[教师手册](https://epower233.github.io/clrs-4e/read/clrs-sup-2-imprint.html)和[习题解答](https://epower233.github.io/clrs-4e/read/clrs-sup-3-imprint.html)。四册均注明 © 2022 Massachusetts Institute of Technology。
 
-## 内容统计
+## 阅读与检索
 
-| 项目 | 数量 |
-| --- | ---: |
-| 教材、讲义、教师手册、习题解答 | 314、124、704、584 节，共 1,726 节 |
-| 对应英文底本 | 4 份，共 3,176 页 |
-| 练习与思考题 | 1,093 道，574 道有解答链接 |
-| 题答及配套资料的双向链接 | 2,792 条 |
-| 编号插图速查 | 231 幅 |
-| 在用图像文件 | 533 个 SVG 与 5 个 JPEG，按独立文件计，含分步图、窄屏图和双语标注 |
-| 原生表格 | 344 张，含图中附表 |
-| 分节无脚本 HTML、便携 Markdown | 各 3,452 份 |
+有两种语言的章节可选“中文”“English”或“中英对照”。对照时，宽屏左右并排，窄屏上下排列，两种语言随页面一起滚动。
 
-## 维护和复验
+按 `Ctrl+K`、`⌘K` 或 `/` 搜索全书。打开 **Aa** 可调字号、行距和纸色，也可打开“单页与打印版”。用“书签与笔记”标记段落，回到首页可继续阅读。进度、书签和笔记保存在当前浏览器。
 
-阅读文件已生成。需要维护时，在 [tools/reader-theme](./tools/reader-theme) 目录内使用 Node.js 22 或更新版本运行以下命令。
+## 本地预览
+
+在仓库根目录使用 Node.js 22，以下命令适用于 Bash。
 
 ```sh
 npm ci
-npx playwright install chromium
-npm run sync
+export PAGES_BASE_PATH=/clrs-4e/
 npm run build
-npm test
-npm run test:file
+npm run preview
 ```
 
-`sync` 通过阅读器自身的导出逻辑同步 Markdown 和检索索引。`build` 用 VitePress、Teek、KaTeX 构建主题、速查索引、校对统计和无脚本 HTML。`npm test` 核对索引、段落、伪代码、题答回链、图像路径和生成物，再用临时浏览器数据测试搜索、预览、滚轮聚光灯、纸色、慢速加载、打印、笔记迁移和禁脚本阅读。`test:file` 使用本地双击入口。
-
-小范围复查可运行 `node static.mjs --sample` 或 `node widths.cjs reader 320 bi clrs-2-1 clrs-14-2`。省略节名可逐节测量，`node widths.cjs static 320 zh,en` 检查无脚本版。测量结果每行一条 JSON，区分整页溢出和局部滚动区域。已有可用的 Chromium 时，可用环境变量 `CHROME_PATH` 指向其可执行文件。
+打开终端显示的预览地址。若从网站根路径提供内容，将 `PAGES_BASE_PATH` 设为 `/`。

@@ -1,0 +1,1 @@
+[{"p":535,"k":"note","e":"<strong><em>This solution is also posted publicly</em></strong>","z":"本解答也已公开发布"},{"p":535,"k":"p","e":"A triangle whose edge weights are all equal is a graph in which every edge is a light edge crossing some cut. But the triangle is a cycle, so it is not a minimum spanning tree.","z":"三条边权重相等的三角形就是这样一个图，其中每条边都是横跨某个割的轻边。但三角形是一个环，所以它不是最小生成树。"}]

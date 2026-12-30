@@ -1,1 +1,0 @@
-Reader.load("clrs-sup-2-s-10-3-4",[{"p":235,"k":"p","e":"The initial call is at <span class=\"math\">T.root</span>.","z":"初始调用从 <span class=\"math\">T.root</span> 开始。"},{"p":236,"k":"code","e":"PRINT-UNBOUNDED-DEGREE-TREE(x)\n  if x ≠ NIL\n    print x.key\n    PRINT-UNBOUNDED-DEGREE-TREE(x.left-child)\n    PRINT-UNBOUNDED-DEGREE-TREE(x.right-sibling)"}]);
